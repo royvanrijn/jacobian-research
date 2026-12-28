@@ -1,4 +1,4 @@
-# Two Gu–Li twists and a rank-sixteen Cassels–Tate pairing
+# The three-primary groups of two Gu–Li twists
 
 Let
 \[
@@ -27,11 +27,11 @@ Both curves have trivial rational torsion and trivial 2-primary \(\Sha\).
 Their analytic ranks equal their rational ranks and both full groups
 \(\Sha\) are finite. In particular
 \[
- \Sha(A)[3^\infty]\simeq C_3^{16}\oplus C_{3^e}^{\,2}
- \quad(e\ge2),\qquad \Sha(B)[3^\infty]=0 .
+ \Sha(A)[3^\infty]\simeq C_3^{16}\oplus C_9^2,
+ \qquad \Sha(B)[3^\infty]=0 .
 \]
-The two-descent on \(A\), the entire pairing and the assertion about
-\(\Sha(A)[9]\) do not require a Selmer converse or finiteness of \(\Sha\).
+The entire three-primary result for \(A\) follows by descent without
+assuming finiteness of \(\Sha\) or using a Selmer converse.
 The rank-one conclusion for \(B\), the analytic ranks and full finiteness
 use [the all-prime converse](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
 as an accepted external input. The [scope of its proof audit](MORDELL_RAY_CASSELS_TATE_PAIRING.md#selected-all-prime-route-application-and-proof-audit)
@@ -43,6 +43,13 @@ Duality thus makes the mixed block a sum of two ordinary ideal evaluations,
 one in each quadratic field. This block already determines the **rank**
 of the full pairing. To find the actual **classes** lifting to nine-Selmer
 we compute the remaining block by nine rational cubic norm certificates.
+
+The next pairing on the two surviving directions rules out any further
+lift. The stable line itself has no lift to 27. Instead an isogeny
+comparison leaves a one-dimensional coefficient module at 27. Two
+specializations suffice at level nine. At 27 we also need the
+quadratic coefficient, recovered from two norms in a cyclic cubic
+extension. This term decides the exponent.
 
 ## Two-descent in one cubic field
 
@@ -455,23 +462,459 @@ On \(A\) the Kummer sequences now identify the two finite Selmer
 groups with \(\Sha[3]\) and \(\Sha[9]\). The latter has three-torsion
 of dimension 18 and image under multiplication by three of dimension
 two. This proves the claimed group killed by nine, of order
-\(3^{20}=3486784401\). With full finiteness the paired cyclic factors
-give the single remaining exponent \(e\).
+\(3^{20}=3486784401\). It remains to exclude
+elements of order 27.
 
-**Open question (Higher exponent).**
+## The next alternating entry
 
-Is \(e=2\)? Equivalently, is the
-image of \(\mathrm{Sel}_{27}(A)\to\mathrm{Sel}_3(A)\) zero? It is the
-whole displayed plane if \(e\ge3\). Choose a nondegenerate
-sixteen-dimensional complement to the radical in \(\Sha[3]\). A next
-test is to lift both vectors to \(\Sha[9]\) and subtract the orthogonal
-projections of the lifts onto that complement. Their mutual pairing
-after this adjustment is independent of the choices of lifts for the
-fixed complement. The remaining ambiguity lies in the radical, which
-pairs trivially with the lifts since each radical element is three
-times an element killed by nine. In a paired basis of the orthogonal
-complement the adjusted entry is nonzero precisely for \(e=2\).
-The calculation here leaves the primary parts at \(\ell>3\) undetermined.
+**Theorem (Isogeny comparison at 27).** Write the two rows above as
+\(r=(a,0)\) and \(s_0=(b,c)\). For any nine-Selmer lifts \(X,Y\) of
+\(r,s_0\) the next entry, in the conventions of (3), is
+\[
+  3\langle X,Y\rangle_A=\langle X,s_0\rangle_A
+    =2\cdot(-1/3)\quad\text{in }\mathbf Q/\mathbf Z.            \tag{6}
+\]
+Thus no nonzero class lifts from level three to level 27 and
+\(\Sha(A)[3^\infty]=C_3^{16}\oplus C_9^2\).
+The proof uses only the finite-level descent results above.
+
+The factor 3 is essential. On the radical the form
+\((v,w)\mapsto\langle\widetilde v,w\rangle\), with
+\(3\widetilde v=v\), is well defined since changing the lift adds a
+class killed by three. It is alternating by bilinearity and alternation
+on \(\Sha\). In particular subtracting projections of both lifts onto a
+nondegenerate complement in \(\Sha[3]\) has no effect on (6).
+The unscaled pairing of the adjusted lifts need not be well defined.
+For example, replacing \(X\) by \(X+3X\) changes the unscaled entry by (6).
+Even in a plane of exponent 27 the two order-nine lifts of a radical
+basis can pair to order three.
+
+An image from level 27 is \(9Z\) and pairs trivially with every lift
+killed by nine. Thus a nonzero (6) makes this image zero by
+nondegeneracy in dimension two. Every element of order 27 would give
+a nonzero such image by rank zero. This also excludes higher orders
+and divisible directions without a finiteness hypothesis.
+
+### The two quotients and their local conditions
+
+Use the chain
+\[
+ A\xrightarrow{\phi} A'=A^{(-3)}
+   \xrightarrow{\lambda} A''=A/\langle T_9\rangle,
+ \qquad \psi=\lambda\phi .
+\]
+Here \(\phi\) has kernel \(I\). For \(y^2=x^3+D_0\) the coordinates
+\(((x^3+4D_0)/x^2,y(x^3-8D_0)/x^3)\) give the target with constant
+\(-27D_0\), as substitution and the poles show. Write
+\(I'=\langle\phi T_9\rangle\), \(J'=\langle\phi Q\rangle\).
+These give the two summands of \(A'[3]\) by (1), with
+\(\ker\lambda=I'\), \(\ker\widehat\phi=J'\) and
+\(\widehat\phi(\phi T_9)=T\). For the cyclic quotient the dual kernel is
+\(A[9]/\langle T_9\rangle\), with character \(\chi\omega\alpha\).
+All curves have rank zero by isogeny, and all their three-torsion
+composition factors are the two nontrivial signs. Thus isogeny Selmer
+groups here identify with the corresponding kernels on \(\Sha\).
+
+We use [Morgan–Smith, Theorem 1.3, Example 1.4 and §6.1](sources/morgan-smith-cassels-tate-2103.08530v3.pdf)
+for the exact Kummer conditions, duality and adjointness. In particular
+adjointness on the primary groups follows by mapping the multiplication
+sequences by the isogeny and using the adjoint Weil pairing at each
+finite level. Compare [Fisher, Theorems 2.1 and 3.1 and the even step of the proof](https://arxiv.org/pdf/1509.03234#page=6).
+The filtration there works for prime degree over a number field.
+The explicit two-isogeny algorithms there and the first three-isogeny
+pairing in van Beek–Fisher do not evaluate the scalar in (6).
+
+At 3, both signs have no fixed vectors, also on the dual side.
+The image of the local three-Kummer condition under \(\phi\) fills
+\(H^1(J')\), since \(J\to J'\) is an isomorphism. It exhausts the
+condition on \(A'\) by dimension one (the local group has an open
+\(\mathbf Z_3\) and no three-torsion). Hence the two forward kernels
+\(I,I'\) have zero condition, their duals full. This follows by taking
+inverse images inside three-torsion, with no invariant quotient.
+Exactness for the composite gives **zero** on \(\ker\psi\) and **full**
+on \(\ker\widehat\psi\). Away from 3 the same unramified and ramified
+sign arguments as before apply to the subquotients. Equivalently, at
+good primes use exactness with unramified Frobenius coinvariants.
+We call the zero condition at 3 with these other conditions *strict*.
+
+Consequently the degree-three kernels each have Selmer dimension nine.
+On the order-nine line the obstruction to lifting \(I\) is precisely
+\(M\) of (3), by naturality. On the dual it is the transpose up to the
+choice of identifications. Thus
+\[
+ \mathrm{Sel}_\psi(A)\simeq\mathrm{Sel}_{\widehat\psi}(A'')
+   \simeq C_3^8\oplus C_9 .
+\]
+Indeed each reduction has one-dimensional image, generated respectively
+by \(a,c\), and the nine-dimensional kernel embeds by absence of
+invariants. Choose \(X\) on this strict line above \(a\).
+Its image in \(\Sha(A')\) is \(a\) in the \(I'\) coordinates.
+The image of any \(Y\) under \(\psi\) on the dual kernel reduces to
+\(c\). These observations identify the surviving directions.
+
+### What replaces a line at 27
+
+Choose compatible anti-real thirds \(Q_{27}\) before twisting and put
+\(T_{27}=jQ_{27}\). As in (1), over \(\mathbf Q(d)\) before the twist
+the matrix is
+\[
+ \begin{pmatrix}u_g&3v_g\\-9v_g&u_g\end{pmatrix}\pmod {27}.
+\]
+Here \(v_g\bmod3=k(g)\) and \(u_g^2=\nu(g)\bmod27\) by the determinant.
+Include the sign factors as in (1), now using
+\(\alpha_{27}=\sqrt{\nu/\omega}\equiv1\pmod3\).
+Frobenius at 7 has \(v_g\ne0\bmod3\) by (2). Every lift of the line
+would be generated by \(T_{27}+9hQ_{27}\). The lower discrepancy
+\(-9v_g\) is independent of \(h\), excluding them all.
+
+Instead pull the sequence \(A[3]\to A[27]\xrightarrow{3}A[9]\)
+back to the stable line. The middle module is generated by
+\(T_{27},Q\). Pushing out by \(A[3]\to I\), that is, killing \(J\),
+gives the scalar sequence
+\[
+  I\longrightarrow \mathbf Z/27(\chi\alpha_{27})
+     \longrightarrow \mathbf Z/9(\chi\alpha).                    \tag{7}
+\]
+At 3 the pullback condition is the image of the local condition
+\(H^1(J)\) on the kernel, since the quotient condition is zero.
+Its pushout is zero. Thus (7) is strict. The test \((0,c)\)
+annihilates \(J\) under the Weil pairing, so its contribution to (6)
+is exactly the pairing of (7) against \(c\). The other contribution is
+\[
+ \langle X,(b,0)\rangle_A
+ =\langle \phi X,b\rangle_{A'}=aH'b^{\mathsf T},                \tag{8}
+\]
+in units of \(-1/3\), with \(H'\) the block on \(I'\).
+This is the correction that a hypothetical stable lift would miss.
+
+### The block on the intermediate curve
+
+Adjointness gives the mixed block \(M\) on \(A'\) and zero on
+\(J'\times J'\), since \(J'=\phi J\). For \(H'\), in the basis
+\(\phi T_{27},\phi Q_9\) of \(A'[9]\) the lower entry over \(H\)
+is \(-3k=3\ell\). The upper entry vanishes. The order-three generators
+have pairing \(\zeta\) by adjointness on torsion, using
+\(\widehat\phi(\phi T_9)=T\). Thus the subquotient for tests on \(I'\)
+is the one used in (4) with the lines exchanged and cocycle sign reversed.
+The latter minus sign cancels the Weil sign from exchanging the lines.
+
+Use the nine new triples \((R,S,D)\) in the
+[isogeny certificate](hecke-slice-profiles/data/gu_li_isogeny.txt).
+For \(S+6D^3s\) the norm is \(R^3\), the ideal is a cube by
+primitivity as before, and the local class is zero by the slope test
+below. Write \(W\) for their row coordinates in the original \(x_i\)
+basis. Evaluating on the original \(\mathfrak b_j\) gives \(WC\)
+and determines \(W\) invertibly. In (4) take \(f=t^3-3Rt-2S\).
+The same root identity now reads
+\[
+  (t_1-t_2)(t_0^2-R)=12D^3ds=-36D^3w .
+\]
+Thus on split primes of \(K\) the same \(v_1-v_2\) rule tests the
+new characters over \(K\) using this \(w\). Here \(D=1,2\), so all
+used roots away from \(6m\) are simple. Every test vanishes at 3.
+The nine signed norm identities give \(WH'W^{\mathsf T}\), alternating
+of rank eight. In original coordinates
+\[
+             aH'=(0,0,0,1,1,1,0,0,0),\qquad aH'b^{\mathsf T}=0 .
+\]
+The correction vanishes for this pair despite the nonzero row.
+
+## Computing the scalar obstruction
+
+The two characters averaged in (3) give only two values of a quadratic
+polynomial at this precision. We recover the missing coefficient by
+reciprocity in the **real cubic subfield of the ninth roots of unity**.
+This requires two relative norms of degree three. All ramification
+introduced to compute the scalar is at the following nine primes
+\[
+  \mathcal P=(593,647,809,863,1511,2699,2753,2861,2969).
+\]
+Each is \(-1\bmod27\), inert in \(K\) and split in \(L\).
+
+### Interpolation with prescribed lifts
+
+Put \(\kappa=\log_4(\nu/\omega)\bmod9\), meaning the unique exponent
+of 4 modulo 27, and set
+\[
+ \mathcal R=(\mathbf Z/27)[U]/(9U,3U^2,U^3),\qquad
+ \mathcal X=\mathcal R\big(\chi(1+U)^{-\kappa}\big).
+\]
+Here \((1+U)^9=1\). Use strict conditions except that ramification
+is allowed at \(\mathcal P\). At these primes record the inertia
+values \(V(U)\in\mathcal R^9\) of a lift of \(a\). Choose a root of
+\(s^2=3m\) and put \(w=s/d\) locally. Measure tame inertia by its
+action on a 27th root of a uniformizer with compatible roots of unity
+\(\zeta_{27}^3=\zeta_9,\ \zeta_9^3=\zeta\). At such a prime an unramified
+class on the first line is zero. On inertia every value is allowed
+since Frobenius acts by \(-1=p\bmod27\), as required by the tame
+relation. Thus taking the inertia value identifies local cohomology
+with the coefficient group, compatibly with quotients.
+
+The values \(U=0,6,12\) give respectively
+\[
+   \mathbf Z/27(\chi),\qquad \mu_{27}\otimes\chi\omega,\qquad
+   \mathbf Z/27(\chi\alpha_{27}).
+\]
+Indeed \(7=4^{-1}\) and \(13=(-2)^{-1}\) modulo 27.
+We can prescribe **any** two relaxed lifts of \(a\) at 0 and 6.
+To see this, reduce \(\mathcal X\) modulo \((3,U)\).
+The dual residual Selmer group for the relaxed problem consists of
+classes in the span of the \(y_j\) vanishing at every auxiliary prime.
+The matrix \(F\) of their Frobenius values there has rank nine, checked
+below. Thus the dual group is zero. For any one-dimensional kernel in
+a composition series of the coefficient ring the local conditions are
+exact. This follows at the auxiliary primes from the inertia description,
+at 3 from zero conditions and absence of residual local invariants,
+and elsewhere as for (3). Morgan–Smith Theorem 1.3 now lifts classes
+at each step. For precision, the map to the fibre product of the
+two specializations over their common reduction is surjective, since
+6 generates the ideal \((3)\) modulo 27. The two prescribed cohomology
+classes glue there by the long exact sequence, also locally since the
+residual invariants vanish at 3. At unramified places the fibre product
+class can be taken unramified since inertia acts trivially and the
+module injects into the direct sum. This proves the assertion.
+
+In the same way the relaxed residual group on the first line equals
+the original one. Indeed global reciprocity against all \(y_j\)
+forces every auxiliary inertia value to vanish by invertibility of
+\(F\). A lift at 0 can be normalized by prescribing its nine values
+on the ideals \(\mathfrak b_j\) modulo nine lifting \(aC\).
+To adjust a lift, add three times a relaxed lift of a residual class
+and use invertibility of \(C\). Here and below these character
+evaluations take place over \(K\).
+
+At the target \(V(12)=2V(6)-V(0)\bmod9\), which is zero, so
+reduction modulo nine gives the required strict \(X\).
+Let \(Y_b\) be any fixed column modulo nine lifting \(Fc^{\mathsf T}\).
+The scalar \(R(U)=V(U)Y_b\) is well defined since \(V\) has zero
+residual value and \(9U=0\). For (7) the global cocycle at 12 lifts
+\(X\) and is strict at 3. Definition 3.2 gives the pairing in units
+of \(-1/3\) as
+\[
+ R(12)/9\bmod3,\qquad
+ R(12)=2R(6)-R(0)+18[U^2]R\bmod27.                            \tag{9}
+\]
+Indeed the discrepancy is the inertia value divided by nine at
+the auxiliary primes. Elsewhere the conditions already hold.
+The coefficient 18 is \(12^2-2\cdot6^2\bmod27\).
+
+### The two specializations
+
+For \(p\in\mathcal P\) define \(F_9(p,j)\) by
+\[
+  b_j^{(p^2-1)/9}=\zeta_9^{\,2F_9(p,j)}
+\]
+in the quadratic residue field, using \(w=s/d\). Thus the first
+nine columns reduce to \(F\). Include a tenth column from the tenth
+Li triple in the certificate. The sum of columns 9 and 10 reduces
+to \(Fc^{\mathsf T}\), so \(b_9 b_{10}\) represents exactly \(c\)
+by the rank test. Use their sum modulo nine for \(Y_b\).
+
+Write \(V_0=V(0),V_1=V(6)\). Normalize the character \(\xi_0\)
+at zero to have values \(d_0=(1,1,0,0,2,0,1,0,0)\), the least
+nonnegative representatives of \(aC\), on the nine ideals modulo
+nine. By reciprocity over \(K\) against the 27th-power Kummer classes
+of the \(b_j\),
+\[
+             2V_0 F_9^{(9)}=3d_0\bmod27.                  \tag{10}
+\]
+In fact away from the auxiliary primes the sum is the evaluation
+on \((b_j)=\mathfrak b_j^3\), with zero term at 3. At each auxiliary
+prime the slots reverse, with the opposite sign, and the residue
+degree is two. Only ninth residues are needed since \(3\mid V_0\).
+Here \(F_9^{(9)}\) denotes the first nine columns. This determines \(V_0\) uniquely.
+
+To construct the value at 6, put \(D_L=3m\) and let \(a'_i\)
+be the nine elements used for \(H'\). Form the product
+\[
+  G=\prod_i (a'_i)^{(a W^{-1})_i}
+     \prod_{(j,e)}(\lfloor\sqrt{D_L}\rfloor+j+s)^{3e}.
+\]
+Take least nonnegative residues for the first exponents and the
+729 supplied pairs for the second product. Use the minus projection
+\((G/\bar G)^{1/2}\) in \(L^\times/L^{\times27}\), with exponent
+\(1/2=14\bmod27\). It reduces to \(a\). Factoring the individual
+norms checks the difference of valuations at every split prime.
+Nonsplit primes have difference zero. At each auxiliary prime the
+difference divided by two at the chosen \(s\) gives \(V_1\).
+All other differences vanish modulo 27.
+
+For the local check at 3 remove powers of \(s\) and rational factors
+and write a unit up to scalar as \(1+z s\), \(z\in\mathbf Z_3\).
+Powers of \(s\) have minus ratio \(\pm1\), a 27th power. The law
+on slopes is \((z+z')/(1+D_Lzz')\). Cubing a nonzero slope gives
+\[
+              \frac{3z(1+m z^2)}{1+9m z^2}.
+\]
+It raises valuation by exactly one since \(m\equiv1\bmod3\).
+Hence slope 1 generates the quotient modulo \(3^n\) for every \(n\),
+and by passage to the inverse limit slopes divisible by 27 are
+exactly the 27th powers. The checker adds the exponents of slope 1
+modulo 27 and obtains zero. It also checks each \(a'_i\) modulo
+cubes. This accounts for the strict condition without approximating
+a local torsion point.
+
+With the smaller positive root at each split quadratic prime and
+the least root \(r_0\) of \(t^3-3t+1\) modulo \(p\), use
+\(\zeta_9=(\zeta+r_0)/(r_0^2-1)\). It has cube \(\zeta\) and
+\(\zeta_9+\zeta_9^{-1}=r_0\). The replay gives
+\[
+\begin{aligned}
+ V_0&=(3,9,3,24,24,18,3,3,3),\\
+ V_1&=(6,9,15,12,21,0,6,6,24),\\
+ Y_b^{\mathsf T}&=(0,4,2,6,6,8,7,4,5),\\
+ (R(0),R(6))&=(9,18)\pmod {27}.
+\end{aligned}
+\]
+In particular \(2V_1-V_0=0\bmod9\), as required.
+The linear interpolation alone gives zero in (9).
+
+### The quadratic term by reciprocity over a cubic extension
+
+Put \(F_+=\mathbf Q(r_0)\), \(r_0=\zeta_9+\zeta_9^{-1}\), with
+\(\sigma\) induced by \(\zeta_9\mapsto\zeta_9^4\).
+The three roots in order are \(r_0,2-r_0-r_0^2,r_0^2-2\).
+The certificate gives two elements \(\beta_i\in KF_+\) in the basis
+\((1,r_0,r_0^2,w,wr_0,wr_0^2)\), satisfying
+\[
+           N_{KF_+/K}\beta_i=b_i,\qquad i=9,10 .                \tag{11}
+\]
+The replay checks (11) exactly. Reduce the interpolating lift modulo
+3 and restrict to \(KF_+\). It is now an ordinary additive character
+\(\xi\) with values in \(\mathbf F_3[U]/U^3\), since both characters
+\(\chi\) and \(\kappa\bmod3\) are trivial there. Use reciprocity
+over this field against \(\beta_9\beta_{10}\), coefficient by coefficient.
+No division by the cubic extension degree occurs.
+
+At any prime split in \(F_+\), fix the prime above a given \(K\)-prime
+by the chosen \(r_0\). At the prime obtained by applying \(\sigma^{-j}\),
+the character on conjugated local elements is multiplied by
+\((1+U)^j\). This follows by the cocycle identity, taking the lift
+of \(\sigma\) to fix \(K\). For inertia we transport the tame generator
+as well. The Kummer exponent modulo three uses the same \(\zeta\)
+in all three embeddings. Thus the valuation or residue of
+\(\sigma^j\beta_i\) at the chosen prime receives weight \((1+U)^j\).
+
+At the auxiliary primes let \(Y_t\) be the column obtained by
+the residue rule for \(F_9\) reduced modulo three, replacing \(b_j\)
+by
+\(\prod_{j=0}^2(\sigma^j(\beta_9\beta_{10}))^j\).
+These elements are units there. The weighted residue column over
+\(K\) through first order is \(2(Y_b+U Y_t)\bmod3\), by (11).
+Write \(V_t=(V_1-V_0)/6\bmod3\), the linear coefficient of \(V\)
+modulo three. As \(V(0)=0\bmod3\), the terms of degrees one and two
+on the auxiliary side are
+\[
+           2 V_t Y_b,\qquad 2\big([U^2]R+V_t Y_t\big).          \tag{12}
+\]
+
+Here are the matching terms outside the auxiliary primes. The only
+possible finite support is over the denominators of the \(\beta_i\)
+and the two \(X_i\), by integrality elsewhere and (11).
+The character is zero at 3 and the ramified sign primes. All remaining
+rational primes in this support split in \(K\). Write \(\mathfrak p\)
+for a prime of \(K\) there, and \(z=a(\mathfrak p)\).
+
+* If \(\mathfrak p\) is inert in \(KF_+\), take the cube of Frobenius.
+  The cocycle multiplier is
+  \(1+(1+U)^{-\kappa}+(1+U)^{-2\kappa}=U^2\bmod(3,U^3)\).
+  The valuation above \(\mathfrak p\) is
+  \(v_{\mathfrak p}(b_i)/3\), so only the quadratic term contributes,
+  with value \(z\,v_{\mathfrak p}(b_i)/3\).
+* If it splits, put \(n_j=v_{\mathfrak P}(\sigma^j\beta_i)\)
+  at the chosen prime and write \(z+U z'\) for the character through
+  first order on Frobenius. As \(\sum n_j=0\bmod3\), the unknown
+  second-order Frobenius value drops out. Multiplying by
+  \(\sum n_j(1+U)^j\) gives the two coefficients
+  \[
+        (n_1+2n_2)z,\qquad (n_1+2n_2)z'+n_2z .                 \tag{13}
+  \]
+  The replay lifts roots modulo \(p^6\), clears the denominator and
+  requires each resulting residue to be nonzero before reading the
+  valuation.
+
+For (13), write \(g,k\) for the Frobenius values at 0 and 6 modulo
+nine. Then \(z'= (k-g)/6\bmod3\), since \(\kappa=0\bmod3\)
+and the two specialized modules are trivial modulo nine on this
+Frobenius. In the Kummer specialization compute \(k\) by the ninth
+residue of the minus projection of \(G\) at \(s=dw\), removing
+uniformizer powers term by term. For \(p\equiv-1\bmod9\) work over
+the quadratic residue field and divide the exponent by two as above.
+Use the same root \(r_0\) for \(\zeta_9\) and the valuations.
+
+To compute \(g\), put \(h=2755289051405732304/3^9\), prime to 3,
+and let \(l=C^{-1}(x_j(\mathfrak p))_j\) modulo three. Form
+\(\mathfrak D=\mathfrak p\prod_j\mathfrak b_j^{-l_j}\).
+The [class number](HECKE_THREE_SELMER_DOUBLING.md#certifying-both-class-numbers)
+and the basis test show that \(\mathfrak D^h=(\gamma)\).
+The checker also verifies this principalization directly by binary
+powering, checking each ideal reduction with its multiplier and
+ending at the unit ideal. Then
+\[
+             g=d_0l+h^{-1}\xi_0((\gamma))\pmod9 .
+\]
+The principal evaluation uses the same reciprocity as (10), summing
+\(2V_0(p)\) times the ninth residue exponent divided by two at
+\(p\in\mathcal P\) on the factors of \(\gamma\). Rational factors
+can be removed since \(9\mid p+1\) and \(p\) is inert. This computes
+all first-order values without building a ray class field.
+
+For example, above \(37270244650774268629\) at the contributing
+root of \(w\), the valuation triple for \(\beta_9\) is \((0,-1,1)\)
+and \((z,g,k,z')=(2,5,8,2)\). Formula (13) gives \((2,1)\).
+The complete sums outside the auxiliary primes, in degrees one and two,
+are \((0,0)\) for \(\beta_9\) and \((0,2)\) for \(\beta_{10}\).
+The order of the slots in the cup product reverses at the auxiliary
+primes, so these sums **equal** (12) when added. With
+\[
+ V_t=(2,0,2,1,1,0,2,2,2),\qquad
+ Y_t^{\mathsf T}=(2,1,2,1,2,0,0,1,1)
+\]
+the linear identity holds and \(V_t Y_t=0\bmod3\).
+Thus \([U^2]R=1\) and
+\[
+          R(12)=2\cdot18-9+18=18\bmod27 .
+\]
+This gives (6) by (8) and (9). The quadratic coefficient supplies the entire
+entry in these coordinates.
+
+## Three-primary groups along the isogenies
+
+For completeness the comparison gives all three groups. Put
+\(S_D=\Sha(D)[3^\infty]\) for a curve \(D\) in the chain.
+Then
+\[
+ S_A\simeq S_{A'}\simeq C_3^{16}\oplus C_9^2,\qquad
+ S_{A''}\simeq C_3^2\oplus C_9^6\oplus C_{27}^2 .
+\]
+All are finite by the result for \(A\) and the finite kernels of
+the dual maps. By adjointness and perfection the image of each
+isogeny is the annihilator of the dual kernel. The equal kernel
+sizes in both directions give order \(3^{20}\) throughout.
+
+On \(A'\) the two summands give three-rank 18 and the matrix
+\(\left(\begin{smallmatrix}H'&M\\-M^{\mathsf T}&0\end{smallmatrix}\right)\)
+has rank 16. Thus the radical \(3S_{A'}\cap S_{A'}[3]\) has dimension
+two. The order gives the claimed group. Moreover this radical meets
+the \(I'\) summand trivially since \(\ker M^{\mathsf T}\) is spanned
+by \(a^{\mathsf T}\) and \(aH'\ne0\).
+
+On \(A''\) the map \(\widehat\lambda\) carries three-torsion onto
+\(\ker\lambda\cap(\ker\lambda)^\perp\) in \(S_{A'}\).
+Indeed the image condition is orthogonality and every preimage of
+a class killed by \(\lambda\) is killed by three. This intersection
+has dimension one by the rank of \(H'\), and the dual kernel has
+dimension nine. Thus the three-rank is ten. Finally
+\[
+         9S_{A''}=\lambda\big(3(\ker\lambda)^\perp\big).
+\]
+Here \(3(\ker\lambda)^\perp=3S_{A'}\), since the annihilator of
+the left side in \(S_{A'}\) consists of \(z\) with
+\(3z\in\ker\lambda\), equivalently \(3z=0\) by the trivial intersection.
+Also \(\lambda\) is injective on \(3S_{A'}\). Hence \(9S_{A''}\)
+has order nine and is killed by three. The ranks and order force the
+displayed elementary divisors. In particular order 27 on the quotient
+does not entail a lift on the original curve.
 
 ## Exact replay
 
@@ -481,10 +924,10 @@ Then run the [checker](hecke-slice-profiles/replay/gu_li_twist_pairing.gp)
 with PARI/GP 2.15.4 on 64-bit Ubuntu.
 
 ~~~sh
-gp -q -f -s 128M research/arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp </dev/null
+gp -q -f -s 256M research/arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp </dev/null
 ~~~
 
-Check the terminal success line, the two sign rows, the blocks \(M,N\)
+Check both success lines, the two sign rows, the blocks \(M,N\)
 and the two radical vectors. Each of the nine three-line records in
 [the input](hecke-slice-profiles/data/gu_li_twist_norms.txt) contains
 the two point triples and local pair followed by the two lists in (4).
@@ -499,3 +942,47 @@ Single corruptions of a norm input, a local cube, the Frobenius sign
 and a radical vector were rejected in four negative controls. These
 are internal checks. Independent replay, mathematical review and formal
 verification remain separate.
+
+The [second input](hecke-slice-profiles/data/gu_li_isogeny.txt) starts
+with nine three-line records for (8), each a point and the two signed
+lists of (4). The next lines hold the tenth Li point and the two
+coefficient columns in (11). The remaining 81 rows each give nine
+pairs \((j,e)\) for \(G\). For (9) check the row of \(H'\), the
+zero correction, both inertia rows, the two sums in (13) including
+the inert terms, the linear reciprocity check and the terminal
+value 18. The proof uses the displayed identities and their exact
+verification. The following details explain how to find small inputs.
+
+* The real quadratic factors come from sieving the norms of
+  \(\lfloor\sqrt{3m}\rfloor+j+s\). Force one split prime divisor
+  (including those of the input ideals), and seek other prime
+  factors up to 16000, allowing ramified factors. Use one row per
+  split prime outside \(\mathcal P\) for the signed valuation and
+  one row for the local slope. After dividing the target by three,
+  solve modulo nine by elimination modulo three and one correction.
+* For (11) one can reverse the norm as in
+  [van Beek–Fisher, (22) and Theorem 3.1](sources/van-beek-fisher-cubic-norm-pairing-1711.02432v1.pdf#page=18).
+  Over \(H\) first represent \(\zeta\) as a norm from
+  \(H(\sqrt[3]{b_i})\). Sieve \(f(a)\) as in (4), now for Eisenstein
+  integers \(a\), taking ratios with the conjugate coefficients to
+  cancel rational factors. Eliminate split valuations modulo cubes
+  and retain the root-of-unity factor. Write the solution as
+  \((A+B\sqrt[3]{b_i})/(C+D\sqrt[3]{b_i})\) by cancelling the
+  quadratic term. Then
+  \((A-C\zeta_9)/(D\zeta_9-B)\) has relative norm \(b_i\) by
+  the identity \(A^3+b_i B^3=\zeta(C^3+b_i D^3)\). Take its norm
+  down to \(KF_+\) and divide \(b_i\) by that result to get norm
+  \(b_i\). For smaller coefficients replace a solution \(\beta\)
+  by \(\beta\sigma(v)/v\). A short \(v\) can be found by lattice
+  reduction in the sum of the integer lattice and its first two
+  images under \(\beta\sigma\), scaled by the corresponding inverse
+  powers of \(\mathfrak b_i\).
+
+As internal checks, changing the choice of the cubic root \(r_0\)
+in all residue calculations to the second and third roots gives
+\((R(0),R(6),[U^2]R)=(9,9,2),(9,0,0)\), respectively. Both give
+18 again. Changing the character normalization and recomputing a
+real quadratic lift also preserved the answer. Perturbing a norm
+element or the exponent multiplier in the real correction was
+rejected. Independent replay and review of the higher calculation
+remain open.

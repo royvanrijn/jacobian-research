@@ -174756,10 +174756,11 @@
           "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sel₂(A)=0, rank A=0, Sha(A)[2^∞]=0 and dim Sel₂(B)≤1. Both rational torsion groups vanish.",
           "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
-          "artifact_hash": "sha256:f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
+          "artifact_hash": "sha256:1c32d8eeecb7999453082db66640c99ce0be7a6c9e397bc8b7b7d195920c11f9",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
-            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt"
+            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+            "arithmetic/hecke-slice-profiles/data/gu_li_isogeny.txt"
           ],
           "proof_type": "written and exact computational",
           "independent_replay": false,
@@ -174771,7 +174772,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
               "locator": "Two-descent in one cubic field and torsion argument"
             }
           ]
@@ -174783,10 +174784,11 @@
           "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sha(A)[3]=C₃^18. In the displayed basis the full three-Selmer pairing has rank 16. The two displayed vectors span the image from nine-Selmer. Sha(A)[9]=C₃^16 ⊕ C₉² without assuming finiteness.",
           "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
-          "artifact_hash": "sha256:f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
+          "artifact_hash": "sha256:1c32d8eeecb7999453082db66640c99ce0be7a6c9e397bc8b7b7d195920c11f9",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
-            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt"
+            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+            "arithmetic/hecke-slice-profiles/data/gu_li_isogeny.txt"
           ],
           "proof_type": "written and exact computational",
           "independent_replay": false,
@@ -174798,7 +174800,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
               "locator": "Pairing conventions and the basis through Matrix and consequences, formulas (1)–(5)"
             }
           ],
@@ -174818,10 +174820,46 @@
           ]
         },
         {
+          "id": "ARITH-GU-LI-ISOGENY-EXPONENT",
+          "title": "The Gu–Li exponent is two by isogeny comparison",
+          "state": "proved",
+          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), the next entry 3⟨X,Y⟩ on the indicated radical basis equals −2/3 mod 1. No nonzero class lifts to level 27. The three-primary groups of A and A^(−3) are C₃^16 ⊕ C₉² and that of A/⟨T₉⟩ is C₃² ⊕ C₉⁶ ⊕ C₂₇². No Selmer converse or prior finiteness assumption.",
+          "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+          "artifact_hash": "sha256:1c32d8eeecb7999453082db66640c99ce0be7a6c9e397bc8b7b7d195920c11f9",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+            "arithmetic/hecke-slice-profiles/data/gu_li_isogeny.txt"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 replay of the strict local tests, principalizations, cubic norms and quadratic interpolation. Changed lifts and root choices reproduce the entry. Independent audit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+              "locator": "Theorem (Isogeny comparison at 27), formulas (6)–(13) and Three-primary groups along the isogenies"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Exponent parameter e in the paired factors of the three-primary group of A",
+              "domain": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m)",
+              "sense": "exact",
+              "expression": "2"
+            }
+          ]
+        },
+        {
           "id": "ARITH-GU-LI-TWISTS-RANKS",
           "title": "Ranks zero and one and the three-primary groups of the Gu–Li twists",
           "state": "proved",
-          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)² for a single unknown e≥2.",
+          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ C₉².",
           "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -174836,8 +174874,8 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
-              "locator": "The two ranks and the role of finiteness, Matrix and consequences"
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+              "locator": "The two ranks and the role of finiteness, Matrix and consequences and Theorem (Isogeny comparison at 27)"
             }
           ]
         },
@@ -175173,7 +175211,7 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
               "locator": "Pairing conventions and the basis, stable line and mixed block through (3), before specialization of evaluations"
             }
           ]
@@ -176820,15 +176858,9 @@
           "source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md"
         },
         {
-          "node": "GOAL-ARITH-GU-LI-THREE-EXPONENT",
-          "kind": "mathematical",
-          "question": "For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?",
-          "source": "arithmetic/HECKE_GU_LI_TWISTS.md"
-        },
-        {
           "node": "VERIFY-ARITH-GU-LI-TWISTS",
           "kind": "verification",
-          "question": "Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.",
+          "question": "Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.",
           "source": "arithmetic/HECKE_GU_LI_TWISTS.md"
         },
         {
@@ -177138,7 +177170,7 @@
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
-        "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.",
+        "For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open."
@@ -177573,7 +177605,6 @@
         "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK",
         "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
         "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER",
-        "GOAL-ARITH-GU-LI-THREE-EXPONENT",
         "VERIFY-ARITH-GU-LI-TWISTS",
         "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
         "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
@@ -535720,8 +535751,8 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
-            "sha256": "f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
-            "locator": "Complete checker including two_descent, calibrate, corrected, norm_row and run"
+            "sha256": "1c32d8eeecb7999453082db66640c99ce0be7a6c9e397bc8b7b7d195920c11f9",
+            "locator": "First part of run, two_descent, calibrate, corrected and norm_row for the original basis"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
@@ -535734,7 +535765,7 @@
       {
         "id": "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
         "title": "Finite-module Cassels–Tate duality, naturality and additivity",
-        "scope": "Over Q for exact sequences of finite modules with compatible local conditions, the pairing has the liftable left kernel, transposes under evaluation duality, is natural and adds under Baer sums. For consecutive Kummer sequences it induces the classical pairing. With zero primitive when the differential cups to zero, local discrepancies compute it. Kummer-first against unramified Frobenius gives minus valuation times the character.",
+        "scope": "Over Q for exact sequences of finite modules with compatible local conditions, the pairing has the liftable left kernel, transposes under evaluation duality, is natural and adds under Baer sums. For consecutive Kummer sequences it induces the classical pairing. With zero primitive when the differential cups to zero, local discrepancies compute it. Kummer-first against unramified Frobenius gives minus valuation times the character. The dual isogeny kernels carry orthogonal Kummer conditions. Isogenies are adjoint on the pairing.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -535744,7 +535775,7 @@
           {
             "path": "arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf",
             "sha256": "af05dc6b94929ef2ec3a39922937ca899194e6e0c38642defc194a199d597c68",
-            "locator": "Morgan–Smith v3 Theorem 1.3, Example 1.4, Definition 3.2, Theorem 3.7 and Proposition 4.4, pp. 5, 11–12, 14–17, 21"
+            "locator": "Morgan–Smith v3 Theorem 1.3, Example 1.4, Definition 3.2, Theorem 3.7 and Proposition 4.4, pp. 5, 11–12, 14–17, 21, §6.1 and Proposition 6.1, pp. 40–41"
           },
           {
             "path": "arithmetic/sources/milne-cft403.pdf",
@@ -535756,27 +535787,27 @@
       },
       {
         "id": "GOAL-ARITH-GU-LI-THREE-EXPONENT",
-        "title": "Determine the remaining Gu–Li three-primary exponent",
-        "scope": "For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?",
+        "title": "Resolved Gu–Li three-primary exponent",
+        "scope": "For the Gu–Li twist A, e=2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². No nonzero radical class lifts to 27-Selmer.",
         "topic": "arithmetic",
         "kind": "goal",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-            "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
-            "locator": "Open question (Higher exponent)."
+            "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+            "locator": "Theorem (Isogeny comparison at 27), formulas (6)–(13) and Three-primary groups along the isogenies"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Test the pairing between lifts to nine-Selmer after orthogonal projection away from a nondegenerate complement to the radical in Sha[3]."
+        "assessment": "The higher alternating entry is nonzero after multiplying the pairing of the lifts by three. Internal proof and computation."
       },
       {
         "id": "VERIFY-ARITH-GU-LI-TWISTS",
         "title": "Review the full Gu–Li twist pairing",
-        "scope": "Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.",
+        "scope": "Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -535785,12 +535816,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-            "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
-            "locator": "Exact replay and formulas (1)–(5)"
+            "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+            "locator": "Exact replay, formulas (1)–(13) and Three-primary groups along the isogenies"
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Check the relative normalization at 7 and (3)–(5) against the exact-sequence pairing."
+        "next_action": "Check the opposite Weil sign, the exact sequences at 3, gluing over the coefficient ring, the residue degree in (10) and (12) and the cyclic ordering in (13)."
       },
       {
         "id": "EXT-ARITH-HERMITIAN-CLASSIFICATION",
@@ -536290,6 +536321,34 @@
             "locator": "Cycle comparison"
           }
         ]
+      },
+      {
+        "id": "CERT-ARITH-GU-LI-ISOGENY",
+        "title": "Gu–Li isogeny block, strict lifts and two cyclic cubic norms",
+        "scope": "The nine opposite norm identities give rank eight and zero correction on the specified rows. For the nine auxiliary primes the two inertia specializations give scalar values 9 and 18 modulo 27. The certified cyclic norms and ideal reductions give quadratic coefficient 1 and value 18 at U=12.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+            "sha256": "1c32d8eeecb7999453082db66640c99ce0be7a6c9e397bc8b7b7d195920c11f9",
+            "locator": "higher, norm_row, real_lift, constant_frob, real_frob, transfer and their helpers"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/gu_li_isogeny.txt",
+            "sha256": "19f2bb06a06cffd6eaabbeadc2f6e2da2ee9b5e62850da154aa8abec5d2f15c4",
+            "locator": "Nine opposite triples and norm lists, tenth Li point, two relative norms and 729 corrections"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+            "sha256": "e0a440389a3a19c27ef17e8c566496f5b4514f249cfdfc202084ddcd5930cece",
+            "locator": "Original points and basis in run"
+          }
+        ],
+        "evidence_type": "exact_computation"
       }
     ],
     "implications": [
@@ -830181,7 +830240,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
           "locator": "Two-descent in one cubic field and torsion argument"
         }
       },
@@ -830199,7 +830258,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
           "locator": "Pairing conventions and the basis through Matrix and consequences, formulas (1)–(5)"
         }
       },
@@ -830210,15 +830269,16 @@
           "ARITH-GU-LI-TWISTS-CASSELS-TATE",
           "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
           "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
-          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "ARITH-GU-LI-ISOGENY-EXPONENT"
         ],
         "conclusion": "ARITH-GU-LI-TWISTS-RANKS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
-          "locator": "The two ranks and the role of finiteness, Matrix and consequences"
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+          "locator": "The two ranks and the role of finiteness, Matrix and consequences and Theorem (Isogeny comparison at 27)"
         }
       },
       {
@@ -830724,6 +830784,39 @@
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
           "sha256": "561cfe51521159fb22eaaa33f79f03c12357c74b007dee5d9fd46ce0855e71c6",
           "locator": "Theorem (Cyclic cubic bound)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-GU-LI-ISOGENY-EXPONENT",
+        "premises": [
+          "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+          "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+          "EXT-ARITH-GU-MORDELL-RANK",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+          "CERT-ARITH-GU-LI-ISOGENY"
+        ],
+        "conclusion": "ARITH-GU-LI-ISOGENY-EXPONENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+          "locator": "Theorem (Isogeny comparison at 27), formulas (6)–(13) and Three-primary groups along the isogenies"
+        }
+      },
+      {
+        "id": "RULE-GOAL-ARITH-GU-LI-THREE-EXPONENT",
+        "premises": [
+          "ARITH-GU-LI-ISOGENY-EXPONENT"
+        ],
+        "conclusion": "GOAL-ARITH-GU-LI-THREE-EXPONENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
+          "locator": "Theorem (Isogeny comparison at 27), formulas (6)–(13) and Three-primary groups along the isogenies"
         }
       }
     ],
@@ -864389,11 +864482,12 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "locator": "III.3.6–7, Frobenius and local invariant convention",
+              "locator": "III.3.6–7, Frobenius and local invariant convention, reciprocity in (10) and (12)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
-                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             },
             {
@@ -865009,11 +865103,12 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "locator": "I, Remarks 6.7 and 6.10(b), Theorem 6.13(a), finite reduced quotient",
+              "locator": "I, Remarks 6.7 and 6.10(b), Theorem 6.13(a), finite reduced quotient, perfection on the three isogenous groups",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
-                "ARITH-GU-LI-TWISTS-RANKS"
+                "ARITH-GU-LI-TWISTS-RANKS",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             }
           ],
@@ -923701,10 +923796,11 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "locator": "Definition 1.2 and Lemma 1.3, comparison with isogeny pairings",
+              "locator": "Definition 1.2 and Lemma 1.3, comparison with isogeny pairings, (22) and Theorem 3.1 for finding the norm inputs",
               "role": "context",
               "nodes": [
-                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             }
           ],
@@ -951371,11 +951467,12 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "locator": "Theorem 1.3, Example 1.4, Definition 3.2 and Proposition 4.4 for the two lines and the Kummer sequence at 3",
+              "locator": "Theorem 1.3, Example 1.4, Definition 3.2 and Proposition 4.4 for the two lines and the Kummer sequence at 3, §6.1 for isogeny kernels and Theorem 1.3 for relaxed lifting and the quotient (7)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
-                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             },
             {
@@ -957127,6 +957224,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-FISHER-TWO-ISOGENY-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Theorems 2.1 and 3.1 and proof at the even step for prime-degree isogenies",
+              "role": "context",
+              "nodes": [
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             }
           ]
@@ -969602,11 +969707,12 @@
             },
             {
               "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-              "locator": "Table 2 and Lemma 5 for virtual units from the two isogenous curves",
+              "locator": "Table 2 and Lemma 5 for virtual units from the two isogenous curves, tenth point and the new virtual units",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GU-MORDELL-RANK",
-                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
             }
           ]
@@ -1335421,12 +1335527,13 @@
         },
         {
           "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
-          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "sha256": "2e6d7defddaa3cd7200e24ad93fa56ba2a2b7fcb249bf07c7051fce155b134a0",
           "role": "proof",
           "claims": [
             "ARITH-GU-LI-TWISTS-TWO-DESCENT",
             "ARITH-GU-LI-TWISTS-CASSELS-TATE",
-            "ARITH-GU-LI-TWISTS-RANKS"
+            "ARITH-GU-LI-TWISTS-RANKS",
+            "ARITH-GU-LI-ISOGENY-EXPONENT"
           ],
           "dependencies": [
             "CERT-ARITH-GU-LI-TWISTS",
@@ -1335435,13 +1335542,13 @@
             "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT",
             "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
             "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
-            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "CERT-ARITH-GU-LI-ISOGENY"
           ],
           "gaps": [
-            "GOAL-ARITH-GU-LI-THREE-EXPONENT",
             "VERIFY-ARITH-GU-LI-TWISTS"
           ],
-          "explanation": "Twist ranks, finite-level descent and explicit full pairing with exponent question.",
+          "explanation": "Twist ranks, finite-level descent and both pairings, including the final exponent by interpolation and the two isogenous groups.",
           "statements": [
             {
               "locator": "Theorem (Ranks and lifting).",
@@ -1335451,16 +1335558,18 @@
               "nodes": [
                 "ARITH-GU-LI-TWISTS-TWO-DESCENT",
                 "ARITH-GU-LI-TWISTS-CASSELS-TATE",
-                "ARITH-GU-LI-TWISTS-RANKS"
+                "ARITH-GU-LI-TWISTS-RANKS",
+                "ARITH-GU-LI-ISOGENY-EXPONENT"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question (Higher exponent).",
-              "kind": "open question",
-              "line": 460,
-              "title": "Open question (Higher exponent).",
+              "locator": "Theorem (Isogeny comparison at 27).** Write the two rows above as",
+              "kind": "theorem",
+              "line": 469,
+              "title": "Theorem (Isogeny comparison at 27).** Write the two rows above as",
               "nodes": [
+                "ARITH-GU-LI-ISOGENY-EXPONENT",
                 "GOAL-ARITH-GU-LI-THREE-EXPONENT"
               ],
               "mapping_kind": "exact-statement"
@@ -1336000,6 +1336109,18 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/gu_li_isogeny.txt",
+          "sha256": "19f2bb06a06cffd6eaabbeadc2f6e2da2ee9b5e62850da154aa8abec5d2f15c4",
+          "role": "evidence",
+          "claims": [
+            "CERT-ARITH-GU-LI-ISOGENY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact input to the Gu–Li isogeny and three-primary exponent calculation.",
+          "statements": []
         }
       ]
     },

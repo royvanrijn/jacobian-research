@@ -3513,6 +3513,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A second finiteness proof for each complex pencil | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
 | Two-descent gives rank zero for the first Gu–Li twist | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 | The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
+| The Gu–Li exponent is two by isogeny comparison | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 | Ranks zero and one and the three-primary groups of the Gu–Li twists | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 | Full product monodromy for the two genus-three characters | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | No persistent fixed or repeated elliptic factor with six fixed branches | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
@@ -3534,7 +3535,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cancellation and matched local data for the mixed pairing | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface | Internal result | proved | [Source](HECKE_KUMMER_TRACE.md) |
 
-**Computed obligations:** 332 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 331 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3808,7 +3809,7 @@ Scope limits:
 - Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 - With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.
 - For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
-- For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
+- For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.
 - In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 - A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
 - For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 1/9. Positive density after excluding lifts is open.
@@ -4062,8 +4063,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each i=1,2 and every fixed k, do the marked triples (15) with two-Selmer dimension k and dyadic corank ≥ e_i+2 number o(X)? This would give the full Sha[3] means 6 and 22/9 using dyadic finiteness.](HECKE_THREE_SELMER_AVERAGES.md) — GOAL-ARITH-THREE-SHA-WEIGHTED-RANK
 - **mathematical / open:** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](COMPLEX_BRANCH_SPECIALIZATION.md) — GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND
 - **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
-- **mathematical / open:** [For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](HECKE_GU_LI_TWISTS.md) — GOAL-ARITH-GU-LI-THREE-EXPONENT
-- **verification / open:** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
+- **verification / open:** [Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.](HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
 - **verification / open:** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.](QUADRATIC_UNITARY_AVERAGE.md) — VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
