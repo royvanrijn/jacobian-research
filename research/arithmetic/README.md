@@ -3487,8 +3487,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Recursive exceptional degree bound from the genus and number of moving branches | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
 | Density of elliptic factors at and above the threshold | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
 | A second finiteness proof for each complex pencil | Internal result | proved | [Source](COMPLEX_BRANCH_SPECIALIZATION.md) |
+| Two-descent gives rank zero for the first Gu–Li twist | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
+| The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
+| Ranks zero and one and the three-primary groups of the Gu–Li twists | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 
-**Computed obligations:** 324 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 326 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3760,6 +3763,7 @@ Scope limits:
 - For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 - Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 - For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
+- For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 
 Tracked obligations (computed states):
 
@@ -4010,5 +4014,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
 - **mathematical / open:** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](COMPLEX_BRANCH_SPECIALIZATION.md) — GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND
 - **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
+- **mathematical / open:** [For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](HECKE_GU_LI_TWISTS.md) — GOAL-ARITH-GU-LI-THREE-EXPONENT
+- **verification / open:** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

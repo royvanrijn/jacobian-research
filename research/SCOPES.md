@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 322 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 324 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69137,6 +69137,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
 **Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
+
+**Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117958,6 +117960,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses Jaswal Proposition 7.1 and Barroero–Dill Theorem 1.1. Neither effective mixed Zilber–Pink nor the zero-free input for real multiplication is needed.
 
+### ARITH-GU-LI-TWISTS-TWO-DESCENT
+
+[Two-descent gives rank zero for the first Gu–Li twist](arithmetic/HECKE_GU_LI_TWISTS.md)
+
+**Exact scope:** For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sel₂(A)=0, rank A=0, Sha(A)[2^∞]=0 and dim Sel₂(B)≤1. Both rational torsion groups vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4 exact signs and norms. No Selmer converse used.
+
+### ARITH-GU-LI-TWISTS-CASSELS-TATE
+
+[The Gu–Li twist has Sha\[9\] of order 3²⁰ and pairing rank sixteen](arithmetic/HECKE_GU_LI_TWISTS.md)
+
+**Exact scope:** For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sha(A)[3]=C₃^18. In the displayed basis the full three-Selmer pairing has rank 16. The two displayed vectors span the image from nine-Selmer. Sha(A)[9]=C₃^16 ⊕ C₉² without assuming finiteness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4, internal second calculation and four negative controls. The radical and group killed by nine do not determine the exponent.
+
+### ARITH-GU-LI-TWISTS-RANKS
+
+[Ranks zero and one and the three-primary groups of the Gu–Li twists](arithmetic/HECKE_GU_LI_TWISTS.md)
+
+**Exact scope:** For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)² for a single unknown e≥2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the accepted October 2026 all-prime converse at (A,2,0) and (B,3,1). Its retrospective proof-audit tasks remain separate. No explicit generator or full order of Sha.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -121418,6 +121462,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND** (mathematical; open): Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER** (verification; open): Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.
+- **GOAL-ARITH-GU-LI-THREE-EXPONENT** (mathematical; open): For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?
+- **VERIFY-ARITH-GU-LI-TWISTS** (verification; open): Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.
 
 Tracked obligations from the catalogue:
 
@@ -121668,6 +121714,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND — mathematical; open.** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER — verification; open.** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
+- **GOAL-ARITH-GU-LI-THREE-EXPONENT — mathematical; open.** [For the Gu–Li twist A, determine e≥2 in Sha(A)\[3^∞\]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](arithmetic/HECKE_GU_LI_TWISTS.md)
+- **VERIFY-ARITH-GU-LI-TWISTS — verification; open.** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](arithmetic/HECKE_GU_LI_TWISTS.md)
 
 ## Combinatorics
 

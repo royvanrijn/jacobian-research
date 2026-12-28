@@ -173881,6 +173881,98 @@
             }
           ],
           "verification_note": "Uses Jaswal Proposition 7.1 and Barroero–Dill Theorem 1.1. Neither effective mixed Zilber–Pink nor the zero-free input for real multiplication is needed."
+        },
+        {
+          "id": "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+          "title": "Two-descent gives rank zero for the first Gu–Li twist",
+          "state": "proved",
+          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sel₂(A)=0, rank A=0, Sha(A)[2^∞]=0 and dim Sel₂(B)≤1. Both rational torsion groups vanish.",
+          "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+          "artifact_hash": "sha256:f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4 exact signs and norms. No Selmer converse used.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "locator": "Two-descent in one cubic field and torsion argument"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+          "title": "The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen",
+          "state": "proved",
+          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sha(A)[3]=C₃^18. In the displayed basis the full three-Selmer pairing has rank 16. The two displayed vectors span the image from nine-Selmer. Sha(A)[9]=C₃^16 ⊕ C₉² without assuming finiteness.",
+          "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+          "artifact_hash": "sha256:f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+            "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4, internal second calculation and four negative controls. The radical and group killed by nine do not determine the exponent.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "locator": "Pairing conventions and the basis through Matrix and consequences, formulas (1)–(5)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Rank of the full three-Selmer Cassels–Tate pairing on A",
+              "domain": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m)",
+              "sense": "exact",
+              "expression": "16"
+            },
+            {
+              "quantity": "Order of Sha(A)[9]",
+              "domain": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m)",
+              "sense": "exact",
+              "expression": "3486784401"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GU-LI-TWISTS-RANKS",
+          "title": "Ranks zero and one and the three-primary groups of the Gu–Li twists",
+          "state": "proved",
+          "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)² for a single unknown e≥2.",
+          "canonical_source": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the accepted October 2026 all-prime converse at (A,2,0) and (B,3,1). Its retrospective proof-audit tasks remain separate. No explicit generator or full order of Sha.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+              "locator": "The two ranks and the role of finiteness, Matrix and consequences"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -175365,6 +175457,18 @@
           "kind": "verification",
           "question": "Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.",
           "source": "arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md"
+        },
+        {
+          "node": "GOAL-ARITH-GU-LI-THREE-EXPONENT",
+          "kind": "mathematical",
+          "question": "For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?",
+          "source": "arithmetic/HECKE_GU_LI_TWISTS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-GU-LI-TWISTS",
+          "kind": "verification",
+          "question": "Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.",
+          "source": "arithmetic/HECKE_GU_LI_TWISTS.md"
         }
       ],
       "scope_notes": [
@@ -175634,7 +175738,8 @@
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
-        "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus."
+        "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
+        "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -176063,7 +176168,9 @@
         "VERIFY-ARITH-THREE-SELMER-DOUBLING",
         "VERIFY-ARITH-THREE-SELMER-AVERAGES",
         "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
-        "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER"
+        "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER",
+        "GOAL-ARITH-GU-LI-THREE-EXPONENT",
+        "VERIFY-ARITH-GU-LI-TWISTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -533959,6 +534066,90 @@
           }
         ],
         "next_action": "Check the uniformity of the proof search across the explicit records of B6 and verify the defect inequalities of B5."
+      },
+      {
+        "id": "CERT-ARITH-GU-LI-TWISTS",
+        "title": "Pure cubic signs, two bases and nine rational cubic norms",
+        "scope": "For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), the pure cubic norm and symbol checks give (+,+,−) and (−,−,+). The cubic certificates, local ninth powers and Frobenius calibration give ranks 9, 8, 16 for C, M and the alternating matrix, with the two displayed kernel vectors.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/gu_li_twist_pairing.gp",
+            "sha256": "f61dcf01db8bfd41ca5fc7fa6d24a06d719878eee23194cfbf00c7ddb49751db",
+            "locator": "Complete checker including two_descent, calibrate, corrected, norm_row and run"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+            "sha256": "e0a440389a3a19c27ef17e8c566496f5b4514f249cfdfc202084ddcd5930cece",
+            "locator": "Nine three-line point, local and signed norm records"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+        "title": "Finite-module Cassels–Tate duality, naturality and additivity",
+        "scope": "Over Q for exact sequences of finite modules with compatible local conditions, the pairing has the liftable left kernel, transposes under evaluation duality, is natural and adds under Baer sums. For consecutive Kummer sequences it induces the classical pairing. With zero primitive when the differential cups to zero, local discrepancies compute it. Kummer-first against unramified Frobenius gives minus valuation times the character.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf",
+            "sha256": "af05dc6b94929ef2ec3a39922937ca899194e6e0c38642defc194a199d597c68",
+            "locator": "Morgan–Smith v3 Theorem 1.3, Example 1.4, Definition 3.2, Theorem 3.7 and Proposition 4.4, pp. 5, 11–12, 14–17, 21"
+          },
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "Chapter III, invariant for unramified extensions and Proposition 3.6, Lemma 3.7, pp. 109–110"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GOAL-ARITH-GU-LI-THREE-EXPONENT",
+        "title": "Determine the remaining Gu–Li three-primary exponent",
+        "scope": "For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+            "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+            "locator": "Open question (Higher exponent)."
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Test the pairing between lifts to nine-Selmer after orthogonal projection away from a nondegenerate complement to the radical in Sha[3]."
+      },
+      {
+        "id": "VERIFY-ARITH-GU-LI-TWISTS",
+        "title": "Review the full Gu–Li twist pairing",
+        "scope": "Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+            "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+            "locator": "Exact replay and formulas (1)–(5)"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check the relative normalization at 7 and (3)–(5) against the exact-sequence pairing."
       }
     ],
     "implications": [
@@ -827295,6 +827486,57 @@
           "sha256": "1a3db8e6baf9a9e9ff25f4e21343ad61423043d8a900169366b16906335fd32c",
           "locator": "B7 and the fibre bound before (2)"
         }
+      },
+      {
+        "id": "RULE-ARITH-GU-LI-TWISTS-TWO-DESCENT",
+        "premises": [
+          "CERT-ARITH-GU-LI-TWISTS",
+          "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT"
+        ],
+        "conclusion": "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "locator": "Two-descent in one cubic field and torsion argument"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GU-LI-TWISTS-CASSELS-TATE",
+        "premises": [
+          "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+          "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+          "CERT-ARITH-GU-LI-TWISTS",
+          "EXT-ARITH-GU-MORDELL-RANK",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM"
+        ],
+        "conclusion": "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "locator": "Pairing conventions and the basis through Matrix and consequences, formulas (1)–(5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GU-LI-TWISTS-RANKS",
+        "premises": [
+          "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+          "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+          "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-GU-LI-TWISTS-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "locator": "The two ranks and the role of finiteness, Matrix and consequences"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -860956,6 +861198,15 @@
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "III.3.6–7, Frobenius and local invariant convention",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -861546,6 +861797,15 @@
                 "EXT-COFINITE-SHA-PRIMARY-STRUCTURE",
                 "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "I, Remarks 6.7 and 6.10(b), Theorem 6.13(a), finite reduced quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+                "ARITH-GU-LI-TWISTS-RANKS"
               ]
             }
           ],
@@ -920176,6 +920436,14 @@
                 "ARITH-MORDELL-RAY-PRIME-BLOCK-NORMS-AND-TERMINATING-MATRIX-ALGORITHM"
               ],
               "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Definition 1.2 and Lemma 1.3, comparison with isogeny pairings",
+              "role": "context",
+              "nodes": [
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -921384,6 +921652,15 @@
               "nodes": [
                 "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Section 4, local squareclasses, supported valuations and unit kernel",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT",
+                "ARITH-GU-LI-TWISTS-TWO-DESCENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -922460,6 +922737,15 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Theorem 1.1 at p=2 and p=3 for the two twists",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-GU-LI-TWISTS-RANKS"
               ]
             }
           ],
@@ -947728,11 +948014,26 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "ARITH-HECKE-DERIVATIVE-MARKED-DROP"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Theorem 1.3, Example 1.4, Definition 3.2 and Proposition 4.4 for the two lines and the Kummer sequence at 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4. Checked the split-sequence calculation for sums of local conditions in Sections 6.1–6.3, especially (6.5). Checked Definition 3.2 and Proposition 3.3 for (T2) with a global cocycle lift, so the auxiliary cochain can be chosen zero. For the integral tower checked Definition 3.2 and the proof of Proposition 3.5, especially the local cup formula on p. 14 when the global lift is a cocycle.",
-          "local_sources": []
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf",
+              "sha256": "af05dc6b94929ef2ec3a39922937ca899194e6e0c38642defc194a199d597c68",
+              "locator": "Morgan–Smith v3 Theorem 1.3, Example 1.4, Definition 3.2, Theorem 3.7 and Proposition 4.4, pp. 5, 11–12, 14–17, 21"
+            }
+          ]
         },
         {
           "id": "REF-ARITH-HECKE-PARITY-GJS",
@@ -965798,6 +966099,15 @@
                 "EXT-ARITH-GU-MORDELL-RANK",
                 "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Table 2 and Lemma 5 for virtual units from the two isogenous curves",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GU-MORDELL-RANK",
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+              ]
             }
           ]
         },
@@ -966248,6 +966558,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-FISHER-NEWTON-CTP3",
+          "title": "Computing the Cassels–Tate pairing on the 3-Selmer group of an elliptic curve",
+          "citation": "Tom Fisher and Rachel Newton, Computing the Cassels–Tate pairing on the 3-Selmer group of an elliptic curve, author PDF dated 6 June 2013.",
+          "urls": [
+            "https://www.dpmms.cam.ac.uk/~taf1000/papers/ctp3.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+              "locator": "Pairing conventions, comparison with introduction (1)–(2)",
+              "role": "context",
+              "nodes": [
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Introduction, (1)–(2) and the discussion of the global and local parts of the plane cubic method. The kernel result here uses Morgan–Smith.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1330462,6 +1330795,78 @@
             }
           ],
           "explanation": "Parameter and special dimensions, degree and fibre bounds, repeated-family effectivity, density at the threshold and a separate pencil finiteness proof."
+        },
+        {
+          "path": "arithmetic/HECKE_GU_LI_TWISTS.md",
+          "sha256": "4859361d0adb0d8e4eb288ac9256a2d97d3e9caa5591dd97f9e32c6fa67feed0",
+          "role": "proof",
+          "claims": [
+            "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+            "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+            "ARITH-GU-LI-TWISTS-RANKS"
+          ],
+          "dependencies": [
+            "CERT-ARITH-GU-LI-TWISTS",
+            "ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN",
+            "EXT-ARITH-GU-MORDELL-RANK",
+            "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "GOAL-ARITH-GU-LI-THREE-EXPONENT",
+            "VERIFY-ARITH-GU-LI-TWISTS"
+          ],
+          "explanation": "Twist ranks, finite-level descent and explicit full pairing with exponent question.",
+          "statements": [
+            {
+              "locator": "Theorem (Ranks and lifting).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Ranks and lifting).",
+              "nodes": [
+                "ARITH-GU-LI-TWISTS-TWO-DESCENT",
+                "ARITH-GU-LI-TWISTS-CASSELS-TATE",
+                "ARITH-GU-LI-TWISTS-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Higher exponent).",
+              "kind": "open question",
+              "line": 460,
+              "title": "Open question (Higher exponent).",
+              "nodes": [
+                "GOAL-ARITH-GU-LI-THREE-EXPONENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/gu_li_twist_norms.txt",
+          "sha256": "e0a440389a3a19c27ef17e8c566496f5b4514f249cfdfc202084ddcd5930cece",
+          "role": "evidence",
+          "claims": [
+            "CERT-ARITH-GU-LI-TWISTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Nine point pairs, local corrections and exact signed norms for the Gu–Li twist pairing.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf",
+          "sha256": "af05dc6b94929ef2ec3a39922937ca899194e6e0c38642defc194a199d597c68",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Morgan–Smith v3, finite-module pairing and comparison for Kummer sequences.",
+          "statements": []
         }
       ]
     },

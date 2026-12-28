@@ -4650,7 +4650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 324 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 326 unresolved; 103 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8133,6 +8133,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Recursive exceptional degree bound from the genus and number of moving branches](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | In the range of B1 the total Segre degree bound can be taken recursive in g,r by applying the period comparison to a repeated family of explicit affine curves. No equations for a varying ambient Shimura variety are required. |
 | [Density of elliptic factors at and above the threshold](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | For g≥2 and g−1≤r≤2g+2, elliptic factors up to isogeny occur on a complex analytically dense subset for every choice of fixed distinct branches. Hence no finite proper algebraic cover is possible. |
 | [A second finiteness proof for each complex pencil](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) | proved | proved | For every individual pencil over C, g≥3, the nonsimple smooth fibres form a finite set. Split by descent of the moduli curve to the algebraic numbers. No uniformity follows from this route. |
+| [Two-descent gives rank zero for the first Gu–Li twist](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sel₂(A)=0, rank A=0, Sha(A)[2^∞]=0 and dim Sel₂(B)≤1. Both rational torsion groups vanish. |
+| [The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), Sha(A)[3]=C₃^18. In the displayed basis the full three-Selmer pairing has rank 16. The two displayed vectors span the image from nine-Selmer. Sha(A)[9]=C₃^16 ⊕ C₉² without assuming finiteness. |
+| [Ranks zero and one and the three-primary groups of the Gu–Li twists](arithmetic/HECKE_GU_LI_TWISTS.md) | proved | proved | For E:y²=x³+16 over Q, m=94574786321691514818630542453164741573, A=E^(−m) and B=E^(−2m), analytic and rational ranks are 0,1. Both Sha are finite with zero 2-primary parts. Sha(B)[3^∞]=0 and Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)² for a single unknown e≥2. |
 
 Tracked obligations (computed states):
 
@@ -8383,6 +8386,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
 - **mathematical / open:** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) — GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND
 - **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
+- **mathematical / open:** [For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](arithmetic/HECKE_GU_LI_TWISTS.md) — GOAL-ARITH-GU-LI-THREE-EXPONENT
+- **verification / open:** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](arithmetic/HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
 
 ## Combinatorics
 
