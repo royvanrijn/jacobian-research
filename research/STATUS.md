@@ -8155,6 +8155,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [A finite rational test for the octic multiplicities](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | In the three LT6 rows, maps to Long’s E of degrees at most floor(√(a^a)), a = ack(6,13), suffice to recover a rational Hom basis for either octic. Elimination enumerates all rational pairs and scalar classes with the target multiplicities before testing the parameter rank. The cutoff is impractical. |
 | [Low-degree obstruction for Long’s genus pattern (2,2,3,3)](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For each LT6 neighbour over Q with a disjoint new pair and arbitrary scalar, a map of degree at most four to the rational isogeny class on either octic bounds the sum of octic contributions by one. Multiplicity two forbids any rational elliptic involution on that octic. |
 | [Positive-rank parameters with four sections in all three rows](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | Each LT6 neighbour admits a disjoint quadratic toggle with positive-rank genus-one parameter, generic rank exactly four and positive sign on infinitely many distinct twists. Two and one independent octic contributions in either order would suffice for rank at least six given infinitely many rational parameters. |
+| [Unramified double covers preserve rank four in the three LT14 examples](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For the three explicit LT14 choices of h,A,B the generic rank of the twist over the parameter curve is four over Qbar, unchanged on all three geometric étale double covers and on pullback by [2]. The mixed pair descends with the chosen rational lift and retains infinitely many distinct positive-sign twists. |
 
 Tracked obligations (computed states):
 
@@ -8409,7 +8410,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) — VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE
 - **mathematical / open:** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) — GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
-- **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
+- **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 
 ## Combinatorics
 

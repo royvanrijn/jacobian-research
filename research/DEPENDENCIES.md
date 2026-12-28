@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23061 claim/source nodes, 18436 implication rules and 153 documented equivalence components. conditional: 249; falsified: 50; open: 854; proved: 21908.
+The graph contains 23063 claim/source nodes, 18437 implication rules and 153 documented equivalence components. conditional: 249; falsified: 50; open: 854; proved: 21910.
 
 The complete endpoint inventory contains 1054 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9425,7 +9425,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 
-**Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open.
+**Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -12928,6 +12928,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-LONG-OCTIC-DEGREE-BOUND](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-TWO-BRANCH-MAPS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-TWO-BRANCH-PARAMETERS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -13169,7 +13170,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-K3-UNIFORM-DEGREE | verification | open | partial | Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3. | VERIFY-ARITH-K3-UNIFORM-DEGREE (open) |
 | VERIFY-ARITH-K3-UNIFORM-IMAGE | verification | open | partial | Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index. | VERIFY-ARITH-K3-UNIFORM-IMAGE (open) |
 | VERIFY-ARITH-LOMBARDO-VERZOBIO | verification | open | partial | Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families. | VERIFY-ARITH-LOMBARDO-VERZOBIO (open) |
-| VERIFY-ARITH-LONG-TWO-BRANCHES | verification | open | partial | Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14. | VERIFY-ARITH-LONG-TWO-BRANCHES (open) |
+| VERIFY-ARITH-LONG-TWO-BRANCHES | verification | open | partial | Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15. | VERIFY-ARITH-LONG-TWO-BRANCHES (open) |
 | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE | verification | open | partial | Specialist review of LY1–LY6: source transcription, bad-prime infinity inequalities, all good-prime valuations, four and five specialized character tests, leading cube normalization c=-2a, mirror Kummer descent, Stewart–Top in degrees10 and30, and abelianization-preserving tower cuts at the stated primes. Broader literature review is required before any priority or current-record claim. | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE (open) |
 | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT | verification | open | partial | Specialist proof review of MO1–MO2 and Corollary MO2a: three specialized virtual classes locally cubic at 3, unramified mirror descent, Stewart–Top fixed-congruence degree-eight squarefree-part count, and injective -3D discriminants. Compare the resulting imaginary-quadratic rank-three bound with Kulkarni–Levin Theorem 1.5 and later literature before any current-record or priority claim. | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT (open) |
 | VERIFY-ARITH-MIXED-HODGE-FLAGS | verification | open | partial | Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags. | VERIFY-ARITH-MIXED-HODGE-FLAGS (open) |
@@ -13905,7 +13906,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8240 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8242 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

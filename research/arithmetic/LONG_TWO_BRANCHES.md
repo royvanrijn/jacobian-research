@@ -30,7 +30,8 @@ rational problem there is a separate finite elimination using an endomorphism di
 Neither large enumeration has been executed. The calculation below
 exhausts maps of degrees at most four, eliminates elliptic involutions
 on a double contributor, and gives positive-rank parameters with four
-sections in all three rows.
+sections in all three rows. For these examples, [LT15](#unramified-double-covers)
+excludes any rank gain from an unramified double cover.
 
 ## The two monodromies
 
@@ -549,19 +550,210 @@ is infinite this would give infinitely many rank-at-least-six
 twists without a parity assumption. Even one suitable isolated
 pair would suffice.
 
+## Unramified double covers
+
+**Theorem LT15 (No gain on a double cover).**
+For each of the three examples in LT14, the generic rank
+of \(E^{(h)}\) is four even over \(\overline{\mathbb Q}(T)\).
+It stays four on **every** connected étale double cover of
+\(T_{\overline{\mathbb Q}}\), and on pullback by \([2]\) on \(T\).
+The cover pairing \(r\) with one root of \(B\) descends to
+\(\mathbb Q\) with a rational lift. Its parameter curve still gives
+infinitely many distinct positive-sign twists.
+
+*Proof.* The key is the same prime in all three rows. At 79 the target has
+trace zero, whereas every new Jacobian is ordinary. This separates
+the factors under every finite extension of constants.
+
+### Descent and the four characters
+
+Let \(u,v\) be the roots of \(B\), with splitting field \(K\)
+and nonidentity automorphism \(\sigma\). At the indicated point
+write \(b_0=b(x_0)\). Put
+\[
+ C=\frac{(x-r)(x-u)}{(x_0-r)(x_0-u)},\qquad
+ D=\frac{x-r}{x_0-r}\frac b{b_0}.
+\]
+Then \(CC^\sigma=D^2\). On \(c^2=C\) extend \(\sigma\) by
+\(c\mapsto D/c\), fixing \(x,a,b\). Since \(D\) is rational the
+extension squares to the identity. Explicitly the descended field
+is obtained by adjoining
+\[
+ w=c+D/c,\qquad w^2=C+C^\sigma+2D.
+\]
+Indeed \(c=(C+D)/w\) in the function field. The lift \(c=1\)
+gives \(w=2\) above the LT14 point.
+
+Over algebraically closed constants \(A,B,C\) are independent
+squareclasses on the line. The second root of \(A\), then \(v\),
+then \(u\) detect their successive exponents. Thus the cover is
+geometrically connected. The zeros \(r,u\) of \(C\) already ramify
+with index two on \(T\) and its pole at infinity has even order.
+Consequently the normalized double cover is étale and has genus one.
+With the lifted point and its image as origins it is a degree-two
+isogeny. Its dual carries a nontorsion rational point upstairs by
+LT14. The compact-group and fixed-squareclass argument there applies
+on this curve too, since the map to the \(x\)-line is still finite.
+
+Over \(K(x)\) the three independent signs give eight eigenspaces
+after tensoring with \(\mathbb Q\). As in
+[Long, Proposition 2](sources/long-quadratic-twists-2612.01930v1.pdf)
+and [the character square](LONG_TWIST_OBSTRUCTIONS.md#the-character-square),
+each space is the rationalized Hom from the corresponding Jacobian
+to \(E\). All characters multiplied by \(h\) are geometrically
+nonsquare, as witnessed by a root of \(h\) outside \(A B\).
+The new characters \(hC,hAC,hBC,hABC\) form two pairs since
+\(C^\sigma/C=D^2/C^2\) has class \(B\) **on the line**.
+Representatives after removing squares are
+\[
+ S=hC/(x-r)^2,\qquad O=fC,
+\]
+of degrees six and eight. In each pair the descent involution
+exchanges the two spaces. Projection to the first is an isomorphism
+from the invariant space, with inverse \(P\mapsto P+\sigma P\)
+using the lifted action. Thus the rational rank gain would be
+\(m_K(S)+m_K(O)\), where the Hom ranks are taken over \(K\).
+There is no further sign condition on those homomorphisms.
+
+### The split prime test
+
+Use \(p=79\) and the place specified by \(u\bmod p\) below.
+Write \(P(X)=X^{2g}+c_1X^{2g-1}+\cdots+c_{2g}\) for the Jacobian
+Frobenius polynomial, so \(c_0=1\) and
+\(c_{2g-i}=p^{g-i}c_i\) for \(0\le i\le g\). Counting gives
+\(P_E=X^2+79\) and the following complete data.
+
+| Row | \(K\) | \(u\bmod p\) | \(S:(c_1,c_2)\) | \(O:(c_1,c_2,c_3)\) |
+|---|---|---:|---|---|
+| 1 | \(\mathbb Q(\sqrt{-551})\) | 6 | \((-8,62)\) | \((-8,109,-752)\) |
+| 2 | \(\mathbb Q(\sqrt{-374})\) | 11 | \((-6,-2)\) | \((6,77,436)\) |
+| 3 | \(\mathbb Q(\sqrt{-374})\) | 11 | \((-2,142)\) | \((0,61,192)\) |
+
+All denominators are units and the reduced binary branch forms
+are squarefree. In row 3 the octic has affine degree seven at 79,
+giving a simple branch at infinity. For \(F=S,O\) compute the first
+\(g\) power sums by summing \(-\chi(F(t))\) over the affine line
+over \(\mathbb F_{p^j}\), \(1\le j\le g\), and subtracting the
+quadratic character of the coefficient of degree \(2g+2\), with
+\(\chi(0)=0\). Newton's identities give the displayed coefficients.
+
+For the trace formula, reciprocal roots, good reduction and the
+Tate module comparison use [Milne, *Abelian Varieties*, II Theorem
+1.1, III Theorem 11.1, IV after Corollary 3.6 and Proposition 4.1](../foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf).
+In general over \(q=p^d\), the roots are integral and pair as
+\(\lambda,q/\lambda\). If \(c_g\) is a unit at \(p\), reduction
+modulo \(p\) gives exactly \(g\) unit roots with multiplicity.
+Their partners have valuation \(d\), normalizing \(v_p(p)=1\).
+Here all six middle coefficients are units. Both target roots have
+valuation \(1/2\) at \(p\), hence \(d/2\) over \(\mathbb F_q\).
+A geometric quotient would be defined over a number field and give
+a quotient on rational \(\ell\)-adic Tate modules for \(\ell\ne p\).
+At a place above the chosen one its eigenvalues must therefore occur
+after raising the spectra to a common residue extension power.
+The valuation discrepancy persists under all powers. This proves
+geometric vanishing for the two representatives and hence for their
+conjugates. In particular neither Hom space in the descent is nonzero.
+
+### Checking every geometric cover
+
+Write \(A=\alpha(x-r)(x-s)\). A coordinate on the first conic is
+\(z=a/(x-r)\), with
+\[
+ x=n/q_0,\quad n=rz^2-\alpha s,\quad q_0=z^2-\alpha,\qquad
+ G=q_0^2 B(n/q_0),\qquad L=q_0^6 h(n/q_0).
+\]
+Here \(n-rq_0=\alpha(r-s)\) is constant. Thus \(G\) has degree
+four and \(L\) degree ten, with simple disjoint roots. In this
+coordinate \(T\) is \(y^2=G\), \(y=q_0 b\), and \(h\) has class
+\(L\). For any pair of roots \(i,j\) of \(G\), put
+\(U=(z-i)(z-j)\). Adjoining \(\sqrt U\) to \(T\) gives an étale
+double cover. Complementary pairs agree, and these are the only
+identifications since the kernel on squareclasses from the line is
+generated by \(G\). This exhausts the three geometric covers.
+Indeed halving the divisor of an unramified squareclass identifies
+such classes with \(\mathrm{Pic}^0(T)[2]\), since constants are
+squares and a divisor class killed by two has principal double.
+
+The pair above \(u\) gives \(C\) up to squares. In fact this is
+the only nontrivial geometric class fixed over \(\mathbb Q\).
+Write the roots as \(\pm i,\pm j\) over \(u,v\) respectively.
+The two cross partitions are distinguished by the product \(ij\)
+or \(-ij\) of either pair in the partition. Its square is
+\(G(0)/\mathrm{lc}(G)=\alpha^2 B(s)/B(r)\), of squareclass \(30,33,89\)
+respectively. Both partitions are thus exchanged by Galois.
+
+For each partition the two new characters over the \(z\)-line
+are \(LU\) and \(L\) times the complementary quadratic, up to
+geometric squares. All six curves have genus five. We give a
+small coefficient test that also checks the old geometric rank.
+
+For a squarefree binary form of degree \(2g+2\) with affine
+polynomial \(F\) over \(\mathbb F_{p^d}\), set
+\[
+ M_{ij}=[z^{pj-i}]F^{(p-1)/2}\quad(1\le i,j\le g),\qquad
+ N=M M^{(p)}\cdots M^{(p^{d-1})},
+\]
+where superscripts denote entrywise powers. Here \(g\le5<p\).
+Then \(P(X)\equiv X^g\det(XI-N)\pmod p\).
+Indeed for \(Q=p^{dk}\), reducing the point count modulo \(p\)
+gives the power sum
+\(\sum_{i=1}^g [z^{i(Q-1)}]F^{(Q-1)/2}\).
+The constant term sums to zero over the field, and the term for
+\(i=g+1\) cancels the correction at infinity. In the product of
+\(dk\) Frobenius twists of \(F^{(p-1)/2}\), the first exponent
+contributing to index \(i\) must be \(pj-i\) with \(1\le j\le g\)
+by the degree bound. Subtract it and divide by \(p\), leaving
+\(ip^{dk-1}-j\). Iteration gives paths returning to \(i\), hence
+the sum is \(\mathrm{tr}(N^k)\). Newton's identities through \(g\)
+and reciprocity prove the congruence.
+
+| Row | Old residual middle coefficients mod 79 | Six values of \(\det N\) mod 79 for \(LU\) |
+|---|---|---|
+| 1 | \(1,16,60,30\) | \(38,52,71,71,71,71\) |
+| 2 | \(1,71,32,4\) | \(9,31,32,32,32,32\) |
+| 3 | \(1,6,32,16\) | \(2,13,13,45,45,76\) |
+
+For the last column work over \(\mathbb F_{79^2}\), where \(G\)
+splits with four distinct roots and \(LG\) stays squarefree.
+Thus \(\det N\) is the norm of \(\det M\). This checks all six
+pairs regardless of the residue fields of their individual labels.
+The simple roots lift over the unramified quadratic extension by
+Hensel's lemma, so these reductions cover every geometric pairing.
+The same valuation test excludes every new geometric factor
+isogenous to \(E\).
+
+For the middle column take \(d=1\) on the original \(x\)-line,
+in order \(h,f,hB,fB\). Divide \(P\) by \(P_E^m\) for the known
+LT14 multiplicities \(m=(2,1,0,1)\) or \((2,1,1,0)\).
+These factors exist by complete reducibility over \(\mathbb Q\)
+(Milne, I Proposition 10.1).
+If \(g\) is the original genus, the residual middle coefficient
+is at degree \(g-m\). Since \(P_E\equiv X^2\), it reduces to the coefficient
+of \(X^m\) in \(\det(XI-M)\), also for a constant quotient.
+Each residual factor is ordinary. Since \(E\) is non-CM
+(\(j=241^3/225\), as in Long, Proposition 2), each known copy
+still contributes just one geometrically. This proves exact rank
+four in all cases. Finally \([2]\) has deck group \(T[2]\) over
+the algebraic closure, and each nontrivial character factors
+through a double cover just checked. This proves LT15. \(\square\)
+
 ## Replay and open problem
 
 Run from the repository root with SageMath 10.9.
 
 ~~~sh
 sage -python research/arithmetic/verify_long_two_branches.py
+sage -python research/arithmetic/verify_long_unramified.py
 ~~~
 
 The [checker](verify_long_two_branches.py) uses the exact arithmetic
 and orbit routines of LT1 and LT4. It checks all five forms, the
 map and involution totals, the good-prime exclusions and the three
-positive lifts. This is an internal calculation. The proofs, external
-inputs and code await independent review.
+positive lifts. The [LT15 checker](verify_long_unramified.py) reuses the
+rows and point counts. It verifies the displayed Frobenius coefficients
+at the split places, the old residual coefficients and all eighteen
+genus-five determinants. These are internal calculations. The proofs,
+external inputs and code await independent review.
 
 It remains to find or exclude a rational \(B\) with octic
 multiplicities at least \(2,1\) in either order and infinitely

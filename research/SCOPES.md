@@ -69170,7 +69170,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 
-**Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Four sections and positive sign occur in each row. Rank six remains open.
+**Authored scope assessment:** In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118280,6 +118280,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review.
 
+### ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS
+
+[Unramified double covers preserve rank four in the three LT14 examples](arithmetic/LONG_TWO_BRANCHES.md)
+
+**Exact scope:** For the three explicit LT14 choices of h,A,B the generic rank of the twist over the parameter curve is four over Qbar, unchanged on all three geometric étale double covers and on pullback by [2]. The mixed pair descends with the chosen rational lift and retains infinitely many distinct positive-sign twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and SageMath 10.9 replay at 79. Descent, coverage of the three geometric classes and the valuation argument await independent review. No independent replay or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -121746,7 +121760,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; open): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
-- **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.
+- **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 
 Tracked obligations from the catalogue:
 
@@ -122001,7 +122015,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC — mathematical; open.** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
-- **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions and parameter lifts of LT9–LT14.](arithmetic/LONG_TWO_BRANCHES.md)
+- **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 
 ## Combinatorics
 
