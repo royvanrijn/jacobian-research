@@ -24,8 +24,8 @@ ramification hypothesis is needed. This includes \(p=2,3\).
 Together with the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md)
 this covers every good prime with full residual image in this family.
 The [ramified twist theorem](#ramification-at-the-coefficient-prime)
-also allows \(p\ge5\) dividing \(d\) when another prime divides
-\(d\). The [conclusion for several primes](#one-quotient-for-several-primes)
+also allows every \(p\ge5\) dividing \(d\) under full residual image,
+including \(d=(-1)^{(p-1)/2}p\). The [conclusion for several primes](#one-quotient-for-several-primes)
 combines both ranges using one copy of \(D\).
 
 The key point is an integral equation for the finite local condition.
@@ -111,6 +111,7 @@ depth as in that lemma. The raising argument uses a cyclic residual
 Frobenius at each added prime, the away trace algebra and the two
 saturated lattice images. It needs no unit eigenvalue of \(T_p\).
 
+In the good supersingular theorem take all added signs \(+1\).
 For each raising set \(W\) write \(R\) for the resulting local signed
 order, \(\mathfrak m\) for its maximal ideal, \(\kappa=\mathbb F_p\)
 for its residue field and \(T=R^2\) for the twisted Galois lattice.
@@ -562,7 +563,6 @@ Let \(E/\mathbb Q\) be semistable of conductor \(N\), and let \(d\)
 be an odd fundamental discriminant prime to \(N\). Suppose
 \[
   p\ge5,\qquad p\mid d,\qquad
-  \ell_0\mid d\text{ for some prime }\ell_0\ne p,\qquad
   \operatorname{im}\bar\rho_{E,p}=\mathrm{GL}_2(\mathbb F_p).
 \]
 Put \(D=E^{(d)},\ r=\operatorname{rank}D(\mathbb Q)\),
@@ -576,11 +576,19 @@ twisted newform varieties. There is a single inclusion over \(\mathbb Q\)
 \]
 killing \(X\) in \(H^1(\mathbb Q,C)\).
 If \(X\ne0\), use \(r\) common primes and \(n\) further primes, one
-per partner, with finite avoidance and arbitrarily large minimum
-\(v_p(q+1-a_q(E))\). If \(X=0\) use \(C=D,\ Q=\varnothing\).
+per partner, with finite avoidance and an arbitrarily large common
+lower bound on both \(v_p(q+1-a_q(E))\) and \(v_p(q+1+a_q(E))\).
+If \(X=0\) use \(C=D,\ Q=\varnothing\).
 Both ordinary and supersingular reduction of \(E\) are allowed.
 In the latter case
 [full image is automatic](#residual-image-and-the-signed-lattice).
+
+The twist field may already lie in the division field. At the
+chosen Frobenius both signs satisfy the raising congruence, so we
+take \(U_q=\chi_d(q)\) **before** twisting. This gives split
+Steinberg primes after twisting even when the character is forced
+to be negative. The Selmer readings must then use the opposite
+untwisted eigenspace.
 
 The level of \(D\) contains \(p^2\). Theorem 4.1.1 of Tamiozzo
 [above](#inputs-and-comparison) requires the coefficient prime to
@@ -609,7 +617,8 @@ image. We take the minus part **before** the length argument.
 Write \(K=\mathbb Q_p,\ F=K(\sqrt d),\ \operatorname{Gal}(F/K)=
 \langle\sigma\rangle\) and \(e^-=(1-\sigma)/2\). Use the signed
 order \(R\) at the **untwisted** raised level \(N\prod_{q\in W}q\),
-with \(W\) as in the [raising lemma](HECKE_ORDINARY_VISIBILITY.md#simultaneous-raising-on-tate-lattices).
+with \(W\) as in the [raising lemma](HECKE_ORDINARY_VISIBILITY.md#simultaneous-raising-on-tate-lattices)
+and signs \(\varepsilon_q=\chi_d(q)\) at \(q\in W\).
 Write \(T^0\) for its rank-two lattice and \(T=T^0\otimes\chi_d\).
 As [in the partner construction](HECKE_ORDINARY_VISIBILITY.md#the-partner),
 \(T\) is a direct summand of \(T_pB_W\) and specializes to \(D[p^a]\).
@@ -756,48 +765,99 @@ distinction in (8) without assuming a value of \(X\).
 ### Passing to the modular quotient
 
 **Proof of the ramified theorem.**
-The following changes suffice in the [simultaneous visibility
-proof](#simultaneous-visibility).
+The zero case follows by modularity and the conductor calculation
+below. Suppose \(X\ne0\). Use the columns, \(H,s_X,j,\mathcal P\)
+and \(W=\mathcal P\cup\{q_i\}\) of the [simultaneous visibility
+proof](#simultaneous-visibility). In (3) take
+\[
+  f=\sum_{\substack{v\mid Nd\\v\ne p}}
+       \log_p|D(\mathbb Q_v)[p^\infty]|,\qquad
+  u=\sum_{\ell\mid N} v_p\big(v_\ell(\Delta_{\min}(E))\big),\qquad
+  a=s_X+2f+H,\quad A\ge a+u .
+\]
 
-* At every depth \(A\), the field \(\mathbb Q(E[p^A])\) is unramified
-  at \(\ell_0\) by good reduction and \(\ell_0\ne p\), whereas
-  \(\mathbb Q(\sqrt d)\) ramifies there. Thus they are disjoint.
-  In the [division-field proof](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
-  the central lift \((-I,1)\) still kills the restriction kernel
-  by the cocycle identity and invertibility of two. Full image on
-  \(U\) still gives joint surjectivity on \(G_{L_A}\) by residual
-  simplicity and lifting. We may prescribe complex conjugation
-  on the division field and identity on the twist field even for
-  negative \(d\). Chebotarev gives the same independent readings,
-  with \(q\equiv-1\bmod p^A\) and \(\chi_d(q)=1\).
-* Apply signed weak specialization to **\(E\) with trivial twist**
-  at these primes. Every original level prime is different from \(p\).
-  Twist the lattice and the newforms only after raising. The
-  [conductor calculation](HECKE_RECIPROCAL_VISIBILITY.md#the-primitive-twisted-level)
-  gives exponent two also at \(p\), since both original characters
-  there are unramified and the twist has conductor exponent one.
-  Thus the elliptic and partner levels are \(Nd^2\) and
-  \(Nd^2\prod_{q\in W}q\). This also gives the zero case by modularity.
-  The local twist sign at \(p\) is the same \(\chi_{d,p}(-1)\)
-  for all these forms. The \(r+1\) added split Steinberg primes
-  still give partner sign \(-1\). Nekovář's Theorem 1.4(a)
-  [as used above](#parity-and-the-matrix) allows the odd coefficient
-  prime to divide the twisted level. Under the same finiteness
-  input every selected factor therefore contains a point line.
-* For \(X\ne0\) in (3) take
-  \[
-       f=\sum_{\substack{v\mid Nd\\v\ne p}}
-            \log_p|D(\mathbb Q_v)[p^\infty]|,\qquad
-       u=\sum_{\ell\mid N} v_p\big(v_\ell(\Delta_{\min}(E))\big),\qquad
-       a=s_X+2f+H,\quad A\ge a+u .
-  \]
-  The terms at \(v\mid d,\ v\ne p\) even vanish, since some inertia
-  element acts by \(-1\) on the twisted torsion. There is no real
-  loss. At \(p\) use the row of (7) in (4). It cuts out the rational
-  finite condition and gives exactly the Kummer condition at
-  every specialized depth, including after cofactor division.
-  In particular the local order bound away from \(p\) is never
-  applied to the positive-rank group \(D(\mathbb Q_p)\).
+**Frobenius and the two lines.**
+Apply the [division-field lemma](HECKE_ORDINARY_VISIBILITY.md#restriction-to-division-fields)
+with complex conjugation on the whole \(L_A=\mathbb Q(E[p^A],\sqrt d)\).
+The square used in the lemma fixes \(\sqrt d\), so the central
+element \((-I,1)\) exists even when the fields intersect.
+At the resulting primes
+\[
+ q\equiv-1\pmod{p^A},\qquad a_q(E)\equiv0\pmod{p^A},\qquad
+ \varepsilon_q=\chi_d(q)=\operatorname{sgn}(d).
+\]
+In particular for \(d=p^*=(-1)^{(p-1)/2}p\), quadratic reciprocity
+gives \(\chi_d(q)=\left(\frac{q}{p}\right)=\left(\frac{-1}{p}\right)\).
+By the Weil pairing this character factors through the determinant
+on \(E[p]\). Thus \(L_A=\mathbb Q(E[p^A])\) in this case.
+
+For \(k\le A\) write \(V_k^\pm\) for the two Frobenius lines of
+\(E[p^k]\), identifying the underlying modules of \(D[p^k]\) and
+\(E[p^k]\) by the twist isomorphism. The untwisted action \(F_q^0\)
+is conjugate to complex conjugation, so the projectors
+\((1\pm F_q^0)/2\) split off free lines at every depth. With
+\(F_q=\varepsilon_q F_q^0\) on \(D[p^k]\) we get
+\[
+ \begin{aligned}
+ H^1_{\rm unr}(\mathbb Q_q,D[p^k])
+   &\simeq D[p^k]/(F_q-1)D[p^k]\simeq V_k^{\varepsilon_q},\\
+ \ker(F_q-q)&=\operatorname{im}(F_q-1)=V_k^{-\varepsilon_q}.
+ \end{aligned}
+\]
+Indeed \(F_q-1\) is zero on the first line and acts by \(-2\)
+on the second. For example, at \(p=7,\ d=-7\) the readings use
+\(V_k^-\) and the tame inertia row tests \(V_k^+\). Projecting the
+arbitrary joint translations to the first line gives the prescribed
+unit and zero readings at the individual column depths. Only the
+restriction to \(L_A\) of the chosen Frobenius is prescribed to be
+complex conjugation. Its lift in the cocycle extension need not
+be an involution. In fact for an involution the cocycle identity
+would force the reading to vanish since \(1+F_q\) kills its value.
+From depth \(a\) to \(j\) the reading reduces
+modulo \(p^j\), and inclusion from \(j\) to \(a\) multiplies it by
+\(p^{a-j}\). This gives the same surjectivity at \(j\) and strict
+bound at \(a\).
+
+**Signed raising and parity.**
+Apply [signed weak specialization](HECKE_ORDINARY_VISIBILITY.md#simultaneous-raising-on-tate-lattices)
+to \(E\) with \(U_\ell=a_\ell(E)\) for \(\ell\mid N\) and
+\(U_q=\varepsilon_q\) at every added prime. Both roots work
+modulo \(p^A\). On the simultaneously new lattice the projector
+\(\prod_{q\in W}\frac{1+\varepsilon_q U_q}{2}\) specializes to
+one, so there is no sign loss. Twist the resulting lattice and
+newforms by \(\chi_d\). The [conductor calculation](HECKE_RECIPROCAL_VISIBILITY.md#the-primitive-twisted-level)
+gives exponent two also at \(p\), since the untwisted local
+characters there are unramified and the twist has conductor
+exponent one. The levels are \(Nd^2\) and
+\(Nd^2\prod_{q\in W}q\).
+
+At \(q\in W\) the unramified Steinberg character now has value
+\(\varepsilon_q\chi_d(q)=1\). Thus the quotient character is
+trivial and the subrepresentation is cyclotomic. Every rational
+local coboundary satisfies (4), and the specialized equation
+forces an unramified localization to vanish by the second line
+above. Keeping \(U_q=1\) when \(\chi_d(q)=-1\) would give a
+nontrivial quotient character, so even coboundaries could violate
+(4). The chosen signs give local root number
+\(-\varepsilon_q\chi_d(q)=-1\). The original signs agree at
+\(\ell\mid N\) after the common twist. Each \(v\mid d\) contributes
+the same \(\chi_{d,v}(-1)\) on both sides, and the infinite factors
+agree. Hence for each twisted partner newform \(g\)
+\[
+ w(g)=w(D)\prod_{q\in W}(-\varepsilon_q\chi_d(q))
+     =(-1)^r(-1)^{r+1}=-1.
+\]
+[Nekovář's Theorem 1.4(a) as applied above](#parity-and-the-matrix)
+allows the odd coefficient prime to divide the twisted level.
+With the same finiteness input it gives the equality for \(w(D)\)
+and a nonzero point subspace on every selected partner factor.
+
+**Precision.**
+At \(p\) use (7) in (4). It gives the rational finite condition and
+the Kummer condition at every specialized depth, including after
+cofactor division. Thus \(p\) is excluded from the local order sum
+\(f\). The terms at \(v\mid d,\ v\ne p\) vanish since some inertia
+element acts by \(-1\) on twisted torsion. There is no real loss.
 
 With these choices the strict Selmer bound is still \(p^{s_X-j}\)
 and the augmented kernel length is at most \(b=s_X-j+f\) by (5).
@@ -813,8 +873,8 @@ level. ∎
 **Corollary (One quotient for good and twist-ramified primes).**
 Keep the semistable curve \(E\) and the coprime odd fundamental twist
 \(D=E^{(d)}\). Let \(S\) be a finite set of primes \(p\nmid N\)
-with full image on \(E[p]\). For each \(p\in S\) require either
-\(p\nmid d\) or \(p\ge5,\ p\mid d\) with another prime dividing \(d\).
+with full image on \(E[p]\). Require \(p\ge5\) whenever
+\(p\in S\) divides \(d\).
 Equivalently the full-image condition can be imposed on \(D[p]\).
 Assume the respective finiteness inputs.
 Put \(X_p=\Sha(D/\mathbb Q)[p^\infty]\) and
@@ -825,17 +885,11 @@ disjoint, empty for \(X_p=0\) and of size \(r+n_p\) otherwise,
 with the same finite avoidance and prescribed minimum depths.
 
 **Proof.**
-The full-image conditions agree trivially for \(d=1\).
-For \(d\ne1\) the twist field is disjoint from
-\(\mathbb Q(E[p])\) by ramification at a prime of \(d\)
-different from \(p\), which exists by hypothesis.
-The twisted image is generated by the original image and \(-I\).
-If adjoining this scalar enlarged a proper image to the whole
-group, the original image would have index two and omit the scalar.
-For odd \(p\) an index-two subgroup of \(\mathrm{GL}_2(\mathbb F_p)\)
-contains \(\mathrm{SL}_2(\mathbb F_p)\), generated by elementary
-matrices of odd order, and so contains \(-I\). At two the twist is
-trivial on \(E[2]\).
+At two the residual twist is trivial. For odd \(p\), if either
+residual image is full, lift a matrix squaring to \(-I\) in that
+image. Its square acts by \(-I\) on both curves since the twist
+is quadratic. Thus both images contain \(-I\) and coincide, as
+corresponding matrices differ by at most this scalar.
 
 Use the [ordinary theorem](HECKE_ORDINARY_VISIBILITY.md) or the
 supersingular theorem for \(p\nmid d\), and the ramified theorem
@@ -856,9 +910,4 @@ argument and the four matrices spanning the residual matrix algebra
 in the raising step. At \(p\mid N\) the original inertia calculation
 away from the coefficient prime no longer applies at \(p\), and
 untwisting does not restore good reduction. At \(p=3\) with \(3\mid d\)
-the formal valuation inequality used for (7) can be an equality. When
-\(p\) is the only prime of \(d\), the quadratic field already lies
-in \(\mathbb Q(\mu_p)\) by the quadratic Gauss sum and hence in the
-division field by the Weil pairing. The local argument for \(p\ge5\)
-still applies, but the independent prescription of the twist in the
-global proof is unavailable.
+the formal valuation inequality used for (7) can be an equality.

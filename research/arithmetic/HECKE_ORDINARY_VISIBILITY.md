@@ -31,7 +31,9 @@ The [supersingular theorem](HECKE_SUPERSINGULAR_VISIBILITY.md)
 gives the same bound at every good supersingular prime, including
 two, with automatic full image. Both the division-field and signed
 specialization lemmas below assume only good reduction at \(p\) and
-full residual image, with the same semistability and twist hypotheses.
+full residual image, with the same semistability hypothesis. At odd
+\(p\) the division-field lemma also allows \(p\mid d\), and the
+raising lemma gives either sign at each added prime before twisting.
 The ordinary local condition and ordinary parity enter after raising.
 
 ## Inputs and comparison
@@ -79,8 +81,10 @@ on coefficients. Inclusion in the other direction preserves the
 Weil–Châtelet class.
 
 **Lemma (Division fields and independent readings).**
-Restriction \(S\to\operatorname{Hom}(G_{L_A},U)\) is injective for
-every \(A\ge1\). For \(t_i\in S_{h_i}\), \(h_i\le A\), with independent
+For this lemma take \(d\) odd fundamental and coprime to \(N\),
+allowing \(p\mid d\). Restriction
+\(S\to\operatorname{Hom}(G_{L_A},U)\) is injective for every \(A\ge1\).
+For \(t_i\in S_{h_i}\), \(h_i\le A\), with independent
 reductions in \(S\), their cocycles on \(G_{L_A}\) have joint image
 \[
                          P=\bigoplus_i D[p^{h_i}].
@@ -89,13 +93,16 @@ One can prescribe arbitrary unramified readings at their respective
 precisions, up to simultaneous transport by conjugation, on a positive
 density of primes satisfying
 \[
- \chi_d(q)=1,\quad a_q(E)\equiv q+1\bmod p^A,\qquad
+ a_q(E)\equiv q+1\bmod p^A,\qquad
  \begin{cases}
    \bar F_q\text{ a transvection},&p=2,\\
    q\equiv-1\bmod p^A,\ \bar F_q\sim\operatorname{diag}(1,-1),&p>2 .
  \end{cases}                                                     \tag{1}
 \]
 Here \(F_q\) denotes arithmetic Frobenius and primes divide none of \(Npd\).
+For \(p\nmid d\) we also require \(\chi_d(q)=1\). For \(p\mid d\)
+take the action of complex conjugation on \(L_A\) up to conjugacy,
+so \(\chi_d(q)=\operatorname{sgn}(d)\).
 
 **Proof.**
 [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9)
@@ -105,14 +112,15 @@ tests a single point with full adic image, including a separate
 four-division condition at two. We need Selmer classes and the whole
 list of precisions. We prove independence directly.
 
-For odd \(p\), the image on \(E[p^A]\) contains \(-I\). Take a lift
-of residual \(-I\) and raise it to a sufficiently large \(p\)-power
-to kill its principal-unit factor. For \(d\ne1\) the quadratic field
-is disjoint from the division field by ramification at any prime of
-\(d\). Thus the group of \(L_A\) has a central element acting by
-\(-1\) on \(U\), taking the identity on the twist field. Comparing
-the cocycle on the two orders of multiplication with this element
-shows that twice every cocycle is a coboundary. This proves injectivity
+For odd \(p\), lift \(\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\)
+on \(E[p]\) to \(h\in G_{\mathbb Q}\) by full image. Then \(h^2\)
+acts by \(-I\) modulo \(p\) and fixes \(\sqrt d\). Since the
+principal congruence kernel modulo \(p^A\) is a \(p\)-group,
+\(h^{2p^s}\) acts by \(-I\) on \(E[p^A]\) for large \(s\).
+Its image \(z\) in \(\operatorname{Gal}(L_A/\mathbb Q)\) is
+central and acts by \(-1\) on \(U\), regardless of the intersection
+of the fields. For a cocycle \(b\) on this group, comparing \(b(zg)\)
+and \(b(gz)\) gives \(-2b(g)=(g-1)b(z)\). This proves injectivity
 by inflation–restriction.
 
 Suppose \(p=2\). We need an odd \(\ell\mid N\) with
@@ -179,9 +187,16 @@ cocycles over \(L_B\) intersects \(L_A\) in exactly \(L_B\), even
 for arbitrarily large \(A\).
 
 Use \(T\) above at two and complex conjugation on the division field
-at odd \(p\), prescribing trivial twist by disjointness. For any lift
-\(g\) of this action, left multiplication by \(G_{L_A}\) adds an
-arbitrary tuple to its cocycle values. Apply
+at odd \(p\). In the latter case the involution has determinant
+\(-1\) by the Weil pairing, hence trace zero at every depth.
+If \(p\nmid d\), prescribe the identity on the twist
+field. Indeed for \(d\ne1\) any prime of \(d\) ramifies there but
+is unramified in the division field by good reduction. If \(p\mid d\),
+use complex conjugation itself on the compositum. The action on
+\(D[p^k]\) for \(k\le A\) then still has eigenvalues \(1,-1\),
+since twisting just multiplies both by the same sign.
+For any lift \(g\) of the chosen action, left multiplication by
+\(G_{L_A}\) adds an arbitrary tuple to its cocycle values. Apply
 [Chebotarev](sources/lenstra-chebotarev-density-notes.pdf#page=3)
 to the finite quotient recording both action and cocycles. On
 unramified classes conjugation transports the readings modulo
@@ -328,7 +343,10 @@ This tests odd prime-power selection on point classes only.
 ## Simultaneous raising on Tate lattices
 
 **Lemma (Signed weak specialization).**
-Let \(W\) be a finite set of primes as in (1). Set
+Work with \(E\) before twisting. Let \(W\) be a finite set of primes
+as in (1) for \(d=1\). Choose \(\varepsilon_q\in\{1,-1\}\)
+independently for \(q\in W\) at odd \(p\), and take
+\(\varepsilon_q=1\) at two. Set
 \[
   \lambda=v_p(2),\qquad
   u=\sum_{\ell\mid N} v_p(m_\ell)+\lambda(\omega(N)+|W|),
@@ -336,15 +354,20 @@ Let \(W\) be a finite set of primes as in (1). Set
 \]
 If \(A>u\), the actual integral Hecke image on forms new at every
 prime of \(N\prod_{q\in W}q\), with \(U_\ell=a_\ell(E)\) for
-\(\ell\mid N\) and \(U_q=1\) for \(q\in W\), admits the elliptic
+\(\ell\mid N\) and \(U_q=\varepsilon_q\) for \(q\in W\), admits the elliptic
 specialization modulo \(p^{A-u}\) on good operators, including \(T_p\).
 One uses the local factor selected by that map.
 
 **Proof.**
 [Tsaknias–Wiese, Theorem 5 and Corollary 6](https://arxiv.org/pdf/1612.05017#page=8)
 give a one-prime weak raise with the stated multiplicity hypothesis
-in characteristic two. Iteration alone would not ensure that earlier
-newness persists. We adapt the [two maps on the lattice](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P12.tex),
+in characteristic two. Their [Lemmas 10 and 12](https://arxiv.org/pdf/1612.05017#page=11)
+give the sign explicitly. When \(T_q x=\varepsilon_q(q+1)x\) the
+degeneracy vector \((x,-\varepsilon_q x)\) has \(U_q\)-eigenvalue
+\(\varepsilon_q\) after pullback. At odd \(p\) both congruences
+hold here since \(q+1\equiv a_q(E)\equiv0\bmod p^A\).
+Iteration alone would not ensure that earlier newness persists.
+We adapt the [two maps on the lattice](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P12.tex),
 proving the ranks directly for the coefficient prime \(p\).
 
 ### The integral matrix action
@@ -496,9 +519,14 @@ simultaneously new rational space.
 On the all-old quotient project at base level onto the rational
 elliptic constituent and take its image lattice. This gives a
 nonzero free \(\mathbb Z_p\)-lattice with scalar elliptic Hecke
-action. Reduce modulo \(p^A\) and set every adjoined root \(U_q=1\),
-permitted by (1). The successive free descriptions show that this
-is a surjection to that lattice modulo \(p^A\). All \(\delta_q\)
+action. Reduce modulo \(p^A\) and evaluate each adjoined root at
+\(U_q=\varepsilon_q\). Indeed
+\[
+  \varepsilon_q^2-a_q(E)\varepsilon_q+q
+     =q+1-\varepsilon_q a_q(E)\equiv0\bmod p^A
+\]
+by (1) and the sign choices above. The successive free descriptions
+give a surjection to that lattice modulo \(p^A\). All \(\delta_q\)
 act by zero, so the surjection factors through the simultaneously
 new projected lattice as well. Therefore every full operator
 annihilating the latter space has elliptic value zero modulo \(p^A\).
@@ -516,8 +544,11 @@ integral conjugacy. The chosen entry kills all \(\ell\)-old parts.
 Multiply all these entries and the operators
 \[
            \prod_{\ell\mid N}(1+a_\ell(E)U_\ell)
-                        \prod_{q\in W}(1+U_q).
+                        \prod_{q\in W}(1+\varepsilon_q U_q).
 \]
+On the simultaneously new lattice \(U_q^2=1\), so for odd \(p\)
+the factors \((1+\varepsilon_q U_q)/2\) are commuting integral
+projectors. Each unnormalized sign factor specializes to \(2\).
 The product has elliptic valuation exactly \(u<A\), and kills
 everything outside the desired signed space. Thus every operator
 zero on that space has weak value zero modulo \(p^{A-u}\).
@@ -552,9 +583,9 @@ lines multiplies by \(p^{a-j}\).
 
 ### The partner
 
-Let \(R\) be the selected local signed order, finite free over
-\(\mathbb Z_p\) with reduced generic fibre, and
-\(\theta:R\to\mathbb Z/p^a\) the specialization. Take the
+Here take every \(\varepsilon_q=1\). Let \(R\) be the selected local
+signed order, finite free over \(\mathbb Z_p\) with reduced generic
+fibre, and \(\theta:R\to\mathbb Z/p^a\) the specialization. Take the
 rank-two matrix model over \(R\) and twist it by \(\chi_d\), giving
 \(T=R^2\) specializing to \(D[p^a]\). By the newform decomposition
 this lattice occurs as a Galois direct summand of \(T_p B_W\) for an
