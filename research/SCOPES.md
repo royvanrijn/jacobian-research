@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 329 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 330 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69187,6 +69187,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
 **Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
+
+**Authored scope assessment:** On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. More generally, under the one-mark and three-torsion hypotheses, a bounded-degree truncated Vojta input gives uniformity off a proper closed subset of marked configurations via toric rank one or two. With four cubic fields the primes can avoid common total ramification. Examples avoiding any fixed list of primes for ranks one and two remain Zariski dense with arbitrarily many additive primes. Rank one alone and uniformity on the exceptional locus remain open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
@@ -117032,6 +117034,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 exact finite checks and written argument.
 
+### ARITH-SERRE-MOVING-LINES
+
+[Moving single nodes and uniformity on both rational four-field lines](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** For A and B at rational parameters of logarithmic height h, the log product of thickness-one primes off any fixed finite list unramified in all four supports is at least (r−4−ε)h−O(1) with r=19,56 respectively, using the stated binary-form input. All smooth full Mumford–Tate members have uniform full large-prime image, without seed congruences.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.
+
+### ARITH-SERRE-MARKED-OPEN
+
+[Uniformity on an open set of marked genus-three configurations](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** For a hyperelliptic genus-three curve over Q with rational Weierstrass mark, nonzero rational three-torsion and potential smooth reduction at all additive primes, all >7, off a proper closed set in the five-dimensional marked branch space, the log product of the listed rank-one or rank-two primes off a fixed list is ≥h/30−O(1) in branch height. For two independent classes with four cubic fields one may omit common total ramification. The geometric component group has order ≤2. With full Mumford–Tate group this gives uniformity even at the residual place. Uses the stated truncated Vojta input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using the stated truncated Vojta input and the internal threefold alternative. Independent review pending.
+
+### ARITH-SERRE-MARKED-DENSITY
+
+[Dense four-field configurations avoiding any finite list of primes for ranks one and two](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** For any finite prime list and n, marked configurations realized over Q with exactly one rational mark, full Mumford–Tate group, rational three-rank two, joint splitting group S₃⁴ and at least n additive primes are Zariski dense. All additive primes exceed seven with potential smooth curve reduction. No listed prime has semistable toric rank one or two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.
+
 ### ARITH-ZHENG-MIXED-INDIVIDUAL
 
 [Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65](arithmetic/ZHENG_MIXED.md)
@@ -122160,6 +122204,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS** (verification; open): Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.
 - **VERIFY-ARITH-FLAG-EXPONENTIALS** (verification; open): Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
+- **GAP-ARITH-SERRE-FOUR-RANK-ONE** (mathematical; open): For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.
 - **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; proved / discharged): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
@@ -122419,6 +122464,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS — verification; open.** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](arithmetic/MIXED_HODGE_FLAGS.md)
 - **VERIFY-ARITH-FLAG-EXPONENTIALS — verification; open.** [Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.](arithmetic/FLAG_EXPONENTIALS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+- **GAP-ARITH-SERRE-FOUR-RANK-ONE — mathematical; open.** [For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
 - **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)

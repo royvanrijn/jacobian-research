@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23113 claim/source nodes, 18475 implication rules and 153 documented equivalence components. conditional: 254; falsified: 50; open: 856; proved: 21953.
+The graph contains 23122 claim/source nodes, 18478 implication rules and 153 documented equivalence components. conditional: 254; falsified: 50; open: 857; proved: 21961.
 
-The complete endpoint inventory contains 1059 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1060 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 205 | 84 | 2 | 119 | 34 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 539 | 148 | 2 | 389 | 58 | 219 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 540 | 148 | 2 | 390 | 58 | 220 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1059 | 307 | 29 | 723 | 146 | 385 |
+| **Distinct endpoints** | 1060 | 307 | 29 | 724 | 146 | 386 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8887,7 +8887,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 329 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 330 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9416,6 +9416,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
 **Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
+
+**Authored scope assessment:** On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. More generally, under the one-mark and three-torsion hypotheses, a bounded-degree truncated Vojta input gives uniformity off a proper closed subset of marked configurations via toric rank one or two. With four cubic fields the primes can avoid common total ramification. Examples avoiding any fixed list of primes for ranks one and two remain Zariski dense with arbitrarily many additive primes. Rank one alone and uniformity on the exceptional locus remain open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
@@ -12846,6 +12848,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SERRE-MARKED-SUPPORT-TEST](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-FOUR-LINES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-SUPPORT-FAMILIES](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MOVING-LINES](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-OPEN](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MARKED-DENSITY](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-INDIVIDUAL](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-GROUPS](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-CYCLES](arithmetic/ZHENG_MIXED.md) | conditional | partial | EXT-ZHENG-MIXED-CHOW (open) |
@@ -13105,6 +13110,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES | mathematical | open | partial | Analyze rational points and infinite Hasse families on the exceptional base divisor A*B*R=0 (A has finitely many rational base pairs, including an explicit elliptic exceptional slice), and control the union of smooth genus2 slices as(pi,ell) varies. Fixed-slice finiteness provides no effective or uniform ambient count. | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES (open) |
 | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER | mathematical | open | partial | For all sufficiently large N=2 mod 6, prove the one-sided signed minor-arc bound (7) for the prime-pair exponential square minus four times the semiprime-pair exponential square, or another pointwise bound giving a strictly positive weighted one-mark margin at N^(1/3) roughness. The circle proof gives the margin off O_A(X/log^A X) exceptions for each fixed A. The exact integer computation covers all targets in this branch from 20 through 20000000. | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER (open) |
 | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY | mathematical | open | partial | Prove a positive one-sided parity margin of order 1/(log X)^2 for the degree-at-most-three squarefree power-rough twin correlation. For the permissive column route, show d=o(b) and lower-bound the mean over prime shifts 2p at the same sparse scale, or obtain the margin directly. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
+| GAP-ARITH-SERRE-FOUR-RANK-ONE | mathematical | open | partial | For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴. | GAP-ARITH-SERRE-FOUR-RANK-ONE (open) |
 | GAP-ARITH-SERRE-MARKED-CUBIC | mathematical | open | partial | Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support. | GAP-ARITH-SERRE-MARKED-CUBIC (open) |
 | GAP-ARITH-SERRE-ONE-ADDITIVE | mathematical | open | partial | Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p. | GAP-ARITH-SERRE-ONE-ADDITIVE (open) |
 | GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY | mathematical | open | partial | Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction. | GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY (open) |
@@ -13945,7 +13951,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8290 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8299 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

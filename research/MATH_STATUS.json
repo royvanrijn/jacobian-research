@@ -172072,7 +172072,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "Three marked points through The residual prime"
             }
           ]
@@ -172096,7 +172096,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "One mark and three-torsion through What the fixed vector measures"
             }
           ]
@@ -172108,7 +172108,7 @@
           "scope": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Uniform full GSp₆(F_p) for sufficiently large p with the global inputs of the alternative if the product R of additive primes is at most 474, or at most 3159 under Dedekind ERH. For one prime the corresponding strict bounds are 479 and 3163.",
           "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
           "checker": "arithmetic/verify_threefold_marked.gp",
-          "artifact_hash": "sha256:f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
           "evidence": [],
           "proof_type": "hybrid",
           "independent_replay": false,
@@ -172120,12 +172120,12 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "The remaining global obstruction, numerical assertions"
             },
             {
               "path": "arithmetic/verify_threefold_marked.gp",
-              "sha256": "f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
               "locator": "examples, testcurve, countpoints and ranges"
             }
           ],
@@ -172159,7 +172159,7 @@
           "scope": "Explicit hyperelliptic genus-three Jacobians over Q with full Mumford–Tate group, semistable away from arbitrarily many additive primes above 31 and smooth curve reduction after local extension. Three rational marks occur with scalar quadratic inertia. Exactly one rational mark and a rational Jacobian point of order three occur with cubic inertia at every additive prime. These are examples of inertia, not exceptional global images.",
           "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
           "checker": "arithmetic/verify_threefold_marked.gp",
-          "artifact_hash": "sha256:f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
           "evidence": [],
           "proof_type": "hybrid",
           "independent_replay": false,
@@ -172171,12 +172171,12 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "Families over the rationals through Checking the Mumford–Tate hypothesis"
             },
             {
               "path": "arithmetic/verify_threefold_marked.gp",
-              "sha256": "f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
               "locator": "examples, testcurve, countpoints and ranges"
             }
           ]
@@ -172200,7 +172200,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "Cubic support fields, Theorem (Specialization of the support)"
             }
           ]
@@ -172224,7 +172224,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "Cubic support fields, Corollary (A uniformity test using cubics)"
             }
           ]
@@ -172236,7 +172236,7 @@
           "scope": "With the rational mark and two independent rational three-torsion classes at an additive q>7 with potential smooth curve reduction, q is 1 mod 3 and all four cyclic ramified cubics have radicals q^h times unit lifts of the four division abscissae of one elliptic quotient, for common h prime to three. Local field multiplicities must be 2+2 at 13 and 2+1+1 at 19.",
           "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
           "checker": "arithmetic/verify_threefold_marked.gp",
-          "artifact_hash": "sha256:f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
           "evidence": [],
           "proof_type": "hybrid",
           "independent_replay": false,
@@ -172248,12 +172248,12 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "Four lines at once"
             },
             {
               "path": "arithmetic/verify_threefold_marked.gp",
-              "sha256": "f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
               "locator": "fourlines and localprofile, exhaustive smooth pairs at 13 and 19"
             }
           ]
@@ -172265,7 +172265,7 @@
           "scope": "Full Mumford–Tate genus-three Jacobians over Q with exactly one rational Weierstrass mark. Infinitely many geometric classes have rational three-rank one with reducible support and everywhere semistable reduction. Two more infinite families have rational three-rank two and joint splitting group S₃⁴. One has no common odd discriminant prime, the other has arbitrarily many additive primes, all greater than seven with potential smooth curve reduction and total ramification in all four cubics. These are ramification examples only.",
           "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
           "checker": "arithmetic/verify_threefold_marked.gp",
-          "artifact_hash": "sha256:f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
           "evidence": [],
           "proof_type": "hybrid",
           "independent_replay": false,
@@ -172277,13 +172277,95 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-              "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+              "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
               "locator": "An infinite family with reducible support through Reduction at all primes"
             },
             {
               "path": "arithmetic/verify_threefold_marked.gp",
-              "sha256": "f897973e9388d5376e5681c68b5118e500c12a1fb7ba84adafe9d3accd1739f3",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
               "locator": "examples, pencil, supports, seedfields, degenerations, checksplit, seedreduction, fourlines and testcurve"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MOVING-LINES",
+          "title": "Moving single nodes and uniformity on both rational four-field lines",
+          "state": "proved",
+          "scope": "For A and B at rational parameters of logarithmic height h, the log product of thickness-one primes off any fixed finite list unramified in all four supports is at least (r−4−ε)h−O(1) with r=19,56 respectively, using the stated binary-form input. All smooth full Mumford–Tate members have uniform full large-prime image, without seed congruences.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "checker": "arithmetic/verify_threefold_marked.gp",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+              "locator": "Which discriminant to use and The two rational lines"
+            },
+            {
+              "path": "arithmetic/verify_threefold_marked.gp",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
+              "locator": "movingfactor, pencil, supports and fourlines"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MARKED-OPEN",
+          "title": "Uniformity on an open set of marked genus-three configurations",
+          "state": "proved",
+          "scope": "For a hyperelliptic genus-three curve over Q with rational Weierstrass mark, nonzero rational three-torsion and potential smooth reduction at all additive primes, all >7, off a proper closed set in the five-dimensional marked branch space, the log product of the listed rank-one or rank-two primes off a fixed list is ≥h/30−O(1) in branch height. For two independent classes with four cubic fields one may omit common total ramification. The geometric component group has order ≤2. With full Mumford–Tate group this gives uniformity even at the residual place. Uses the stated truncated Vojta input.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument using the stated truncated Vojta input and the internal threefold alternative. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+              "locator": "The open set in marked moduli through The cost at a prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MARKED-DENSITY",
+          "title": "Dense four-field configurations avoiding any finite list of primes for ranks one and two",
+          "state": "proved",
+          "scope": "For any finite prime list and n, marked configurations realized over Q with exactly one rational mark, full Mumford–Tate group, rational three-rank two, joint splitting group S₃⁴ and at least n additive primes are Zariski dense. All additive primes exceed seven with potential smooth curve reduction. No listed prime has semistable toric rank one or two.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "checker": "arithmetic/verify_threefold_marked.gp",
+          "artifact_hash": "sha256:1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+              "locator": "Avoiding any fixed list of witness primes and Varying the quintic"
+            },
+            {
+              "path": "arithmetic/verify_threefold_marked.gp",
+              "sha256": "1b305a0f75e5c0bd3b4e46854dc9817afc1f6dd80dc318a743fe67443018288a",
+              "locator": "directions, avoidance, movingfactor and fourlines"
             }
           ]
         },
@@ -176816,6 +176898,12 @@
           "source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md"
         },
         {
+          "node": "GAP-ARITH-SERRE-FOUR-RANK-ONE",
+          "kind": "mathematical",
+          "question": "For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md"
+        },
+        {
           "node": "VERIFY-ARITH-SERRE-MARKED",
           "kind": "verification",
           "question": "Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.",
@@ -177165,6 +177253,7 @@
         "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.",
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
+        "On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. More generally, under the one-mark and three-torsion hypotheses, a bounded-degree truncated Vojta input gives uniformity off a proper closed subset of marked configurations via toric rank one or two. With four cubic fields the primes can avoid common total ramification. Examples avoiding any fixed list of primes for ranks one and two remain Zariski dense with arbitrarily many additive primes. Rank one alone and uniformity on the exceptional locus remain open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
@@ -177597,6 +177686,7 @@
         "VERIFY-ARITH-MIXED-HODGE-FLAGS",
         "VERIFY-ARITH-FLAG-EXPONENTIALS",
         "GAP-ARITH-SERRE-MARKED-CUBIC",
+        "GAP-ARITH-SERRE-FOUR-RANK-ONE",
         "VERIFY-ARITH-SERRE-MARKED",
         "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
         "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
@@ -533308,7 +533398,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "Three marks by quadratic twisting and Checking the Mumford–Tate hypothesis"
           }
         ]
@@ -533326,7 +533416,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "Checking the Mumford–Tate hypothesis"
           }
         ]
@@ -533344,7 +533434,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "The remaining global obstruction"
           }
         ]
@@ -533362,7 +533452,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "A local tensor with cubic inertia at the residual prime"
           }
         ]
@@ -533380,13 +533470,18 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "Evidence and open question"
+          },
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+            "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+            "locator": "Evidence and remaining question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Exclude the occurring totally real PSL₂ tensor for unrestricted common cubic ramification. It becomes unramified over each support field. Even S₃⁴ for four splitting fields allows unbounded common ramification."
+        "next_action": "Exclude the occurring totally real PSL₂ tensor for unrestricted common cubic ramification. It becomes unramified over each support field. Even S₃⁴ for four splitting fields allows unbounded common ramification. The moving-witness argument reduces this to an exceptional closed subset of marked configurations."
       },
       {
         "id": "VERIFY-ARITH-SERRE-MARKED",
@@ -533401,13 +533496,134 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-            "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+            "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
             "locator": "Evidence and open question"
+          },
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+            "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+            "locator": "Evidence and remaining question"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the inputs of the alternative separately and replay the marked family checker."
+        "next_action": "Verify the inputs of the alternative separately and replay the marked family checker. Check the moving-witness height comparison, two boundary loci, cubic specialization on the six-cycle and density argument independently."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-BINARY-FORMS",
+        "title": "Truncated count for a fixed squarefree binary form",
+        "scope": "OpenAI, The abc conjecture, Theorem B over Q. A primitive squarefree binary form of degree r≥3 at a primitive pair off its zeros has log radical at least (r−2−η) times log height minus a form-dependent constant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-abc-2026-12-11.pdf",
+            "sha256": "6397398788d164cf8f11348445afe31452e764741f75aa04069867f339f36dbf",
+            "locator": "Theorem B on p. 2 and conclusion in §16"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Statement and specialization checked. The preprint proof is imported without independent replay."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
+        "title": "Bounded-degree truncated Vojta with discriminant coefficient one",
+        "scope": "OpenAI Theorem A (1.1) on the smooth proper resolution of the marked branch configuration space over Q, reduced normal crossing boundary, degree ≤5040 and tolerance 1/30 for the big pullback of O(1). The log canonical height is bounded above off a proper closed set by the log root discriminant plus the once-per-place contact count, height error and constant.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+            "sha256": "b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a",
+            "locator": "§1.1 Theorem A, Corollary 1.1 field enlargement argument and §11.3–4"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Checked the statement, local normalization, extension argument and proof conclusion. The stated preprint result is an imported input."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-FIXED-THREEFOLD",
+        "title": "Large residual images for a fixed threefold",
+        "scope": "Pink and Serre as stated in Bisatt–Lombardo, Theorem 1.4, arXiv:1508.01293v3. A fixed abelian threefold over Q with geometric endomorphism ring Z has full image for all sufficiently large primes depending on the threefold.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+            "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+            "locator": "The two rational lines, finite maximum over exceptional fibres"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Checked the cited formulation and exceptional dimensions. Used only on a finite set."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+        "title": "Lengths and geometric component groups for semistable septics",
+        "scope": "DDMM, Definition 1.7, Theorems 9.3 and 10.3 and Lemma 2.22. At odd semistable places the geometric component group is the cokernel of the length pairing. The listed isolated even clusters with non-übereven parent give independent loops of length twice relative depth.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/dokchitser-dokchitser-maistret-morgan-local-hyperelliptic.pdf",
+            "sha256": "f46f20a4adf8215c566252779a3b4b9028890df36013c7b747fcec2c0313f3a5",
+            "locator": "Definition 1.7, Lemma 2.22 and Theorems 9.3, 10.3"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Inspected the semistability, basis, length and component formulas for the table."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-UNIT-EXPONENT",
+        "title": "Superelliptic exponents with varying unit coefficient",
+        "scope": "Bérczes et al., arXiv:2310.09704v1, Theorems 2.1(ii) and 2.2. For fixed S and squarefree Q of degree at least two, Q(t)=u y^m in S-integers with S-unit u bounds m for nonzero nonunit y, and bounds the height of t at m=3 even for y=1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+            "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+            "locator": "The two rational lines, alternative for integral parameters"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Read the nonunit hypothesis and S-norm dependence. Only used for the separate S-integral argument."
+      },
+      {
+        "id": "GAP-ARITH-SERRE-FOUR-RANK-ONE",
+        "title": "Does a four-field configuration force toric rank one?",
+        "scope": "For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "open_problem",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+            "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+            "locator": "Evidence and remaining question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Handle the two disjoint half-depth pairs and the exceptional closed subset, or exhibit a fully checked example without any rank-one prime."
       },
       {
         "id": "EXT-ZHENG-GROSS-KOBLITZ",
@@ -828048,7 +828264,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "Three marked points through The residual prime"
         }
       },
@@ -828067,7 +828283,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "One mark and three-torsion through What the fixed vector measures"
         }
       },
@@ -828083,7 +828299,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "The remaining global obstruction, finite inertia and real place"
         }
       },
@@ -828098,7 +828314,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "The remaining global obstruction, numerical assertions"
         }
       },
@@ -828112,7 +828328,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "A local tensor with cubic inertia at the residual prime, quotient maps, pairings and descent"
         }
       },
@@ -828130,7 +828346,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "Families over the rationals through Checking the Mumford–Tate hypothesis"
         }
       },
@@ -828146,7 +828362,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "Cubic support fields, Theorem (Specialization of the support)"
         }
       },
@@ -828162,7 +828378,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "Cubic support fields, Corollary (A uniformity test using cubics)"
         }
       },
@@ -828177,7 +828393,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "Four lines at once"
         }
       },
@@ -828197,8 +828413,64 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "locator": "An infinite family with reducible support through Reduction at all primes"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MOVING-LINES",
+        "premises": [
+          "ARITH-SERRE-MARKED-SUPPORT-FAMILIES",
+          "ARITH-SERRE-TORIC-RANK",
+          "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+          "EXT-ARITH-SERRE-BINARY-FORMS",
+          "EXT-ARITH-SERRE-FIXED-THREEFOLD"
+        ],
+        "conclusion": "ARITH-SERRE-MOVING-LINES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+          "locator": "Which discriminant to use and The two rational lines"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-OPEN",
+        "premises": [
+          "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+          "ARITH-SERRE-MARKED-SUPPORT-ORBIT",
+          "ARITH-SERRE-TORIC-RANK",
+          "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+          "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+          "EXT-ARITH-BLR-REGULAR-SEMISTABLE-JACOBIAN-PICARD",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+          "EXT-ARITH-SERRE-TRUNCATED-VOJTA"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-OPEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+          "locator": "The open set in marked moduli through The cost at a prime"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-DENSITY",
+        "premises": [
+          "ARITH-SERRE-MARKED-SUPPORT-FAMILIES",
+          "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+          "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+          "EXT-ARITH-SERRE-CONNECTED-MONODROMY"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+          "locator": "Avoiding any fixed list of witness primes and Varying the quintic"
         }
       },
       {
@@ -893099,6 +893371,15 @@
                 "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
                 "JAC-PLANE-PERIOD-OPERATOR"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "The log canonical divisor, Theorem 1.10 for the product ideal",
+              "nodes": [
+                "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "title_status": "source_title",
@@ -927374,6 +927655,15 @@
                 "EXT-ARITH-BLR-REGULAR-SEMISTABLE-JACOBIAN-PICARD",
                 "ARITH-SERRE-MARKED-SUPPORT-ORBIT"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "Two small loci on the boundary, Example 9.2/8 and Theorem 9.5/4(b)",
+              "nodes": [
+                "EXT-ARITH-BLR-REGULAR-SEMISTABLE-JACOBIAN-PICARD",
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -927717,6 +928007,16 @@
                 "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
                 "ARITH-SERRE-MARKED-SUPPORT-FAMILIES"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "Which discriminant to use and Two small loci on the boundary, Lemma 2.22, Theorems 9.3 and 10.3",
+              "nodes": [
+                "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+                "ARITH-SERRE-MOVING-LINES",
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -936896,6 +937196,15 @@
                 "ARITH-ERDOS943-FIVE-POSITION-THRESHOLD"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "The two rational lines, Theorem B with a fixed homogenized factor",
+              "nodes": [
+                "EXT-ARITH-SERRE-BINARY-FORMS",
+                "ARITH-SERRE-MOVING-LINES"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -937001,6 +937310,15 @@
                 "ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
                 "ARITH-ERDOS939-FIVE-FULL-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "The cost at a prime, Theorem A (1.1) with degree bound 7! and Corollary 1.1 proof",
+              "nodes": [
+                "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -966543,6 +966861,15 @@
                 "ARITH-SERRE-MARKED-CUBIC-RANGES",
                 "ARITH-SERRE-MARKED-SUPPORT-TEST"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "Residual target in dimension three over Q, Conjecture 8.1",
+              "nodes": [
+                "ARITH-SERRE-MOVING-LINES",
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -967046,7 +967373,8 @@
           "citation": "M. Bisatt and D. Lombardo, arXiv:1508.01293v3.",
           "urls": [
             "https://arxiv.org/pdf/1508.01293#page=33",
-            "https://arxiv.org/pdf/1508.01293#page=29"
+            "https://arxiv.org/pdf/1508.01293#page=29",
+            "https://arxiv.org/pdf/1508.01293v3#page=3"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -967075,10 +967403,41 @@
                 "ARITH-SERRE-FROBENIUS-ORDERS"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "The two rational lines, Theorem 1.4 for a fixed threefold",
+              "nodes": [
+                "EXT-ARITH-SERRE-FIXED-THREEFOLD",
+                "ARITH-SERRE-MOVING-LINES"
+              ],
+              "role": "mathematical_input"
             }
           ],
-          "verification_basis": "Checked the Frobenius tests in §§5, 9.5–9.7 and the scope of the maximal-subgroup reduction. Inspected PDF SHA-256 382a16ebaec9ff26bb6ba4dca4d282f17b6fd39449bb8591b807cf3afea5d1fe. Read the weight and resultant tests with their Jordan–Hölder hypothesis. The tensor factor here requires a separate argument.",
+          "verification_basis": "Checked the Frobenius tests in §§5, 9.5–9.7 and the scope of the maximal-subgroup reduction. Inspected PDF SHA-256 382a16ebaec9ff26bb6ba4dca4d282f17b6fd39449bb8591b807cf3afea5d1fe. Read the weight and resultant tests with their Jordan–Hölder hypothesis. The tensor factor here requires a separate argument. Checked the Pink–Serre formulation in Theorem 1.4 and both lists of dimensions.",
           "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-BERCZES-SUPERELLIPTIC",
+          "title": "Explicit bounds for the solutions of superelliptic equations over number fields",
+          "citation": "A. Bérczes, Y. Bugeaud, K. Győry, J. Mello, A. Ostafe and M. Sha, arXiv:2310.09704v1, Theorems 2.1(ii) and 2.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2310.09704#page=5"
+          ],
+          "resource_type": "preprint",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+              "locator": "The two rational lines, S-integral alternative at the end",
+              "nodes": [
+                "EXT-ARITH-SERRE-UNIT-EXPONENT",
+                "ARITH-SERRE-MOVING-LINES"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked equations (2.3)–(2.7), (2.9), the nonunit hypothesis and S-norm dependence on pp. 3–6, and the proof setup in §§6–7."
         },
         {
           "id": "REF-SERRE-GUNTON",
@@ -1334787,7 +1335146,7 @@
         },
         {
           "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
-          "sha256": "1568475492db1464e03942373ff1b035f848c2e588eabd34b9e52d77a3076cbe",
+          "sha256": "7f005d25f74ab54f5f9c54c0f9419b87c50bb82dfc1c5a27ac3a8248d6fe5159",
           "role": "proof",
           "claims": [
             "ARITH-SERRE-THREE-MARKS",
@@ -1334924,6 +1335283,70 @@
               "title": "Theorem (Common ramification can be absent or unbounded).",
               "nodes": [
                 "ARITH-SERRE-MARKED-SUPPORT-FAMILIES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md",
+          "sha256": "647fed960b4444ae7e630288c36dbdd1e8cee46a62362fb2f02a09032036aa7d",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-MOVING-LINES",
+            "ARITH-SERRE-MARKED-OPEN",
+            "ARITH-SERRE-MARKED-DENSITY"
+          ],
+          "dependencies": [
+            "ARITH-SERRE-MARKED-SUPPORT-FAMILIES",
+            "ARITH-SERRE-TORIC-RANK",
+            "EXT-ARITH-SERRE-CLUSTER-LENGTHS",
+            "EXT-ARITH-SERRE-BINARY-FORMS",
+            "EXT-ARITH-SERRE-FIXED-THREEFOLD",
+            "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+            "ARITH-SERRE-MARKED-SUPPORT-ORBIT",
+            "EXT-ARITH-DDMM-HYPERELLIPTIC-CLUSTER-REDUCTION-AND-CONDUCTOR",
+            "EXT-ARITH-BLR-REGULAR-SEMISTABLE-JACOBIAN-PICARD",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
+            "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+            "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+            "EXT-ARITH-SERRE-UNIT-EXPONENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-FOUR-RANK-ONE",
+            "GAP-ARITH-SERRE-MARKED-CUBIC",
+            "VERIFY-ARITH-SERRE-MARKED"
+          ],
+          "explanation": "Single-node factors on two rational lines, a separate log canonical height calculation off a proper closed set and a density construction. Two nodes suffice for uniformity and need not give rank one.",
+          "statements": [
+            {
+              "locator": "Theorem (Moving single nodes).",
+              "kind": "theorem",
+              "line": 78,
+              "title": "Theorem (Moving single nodes).",
+              "nodes": [
+                "ARITH-SERRE-MOVING-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniformity off a proper closed subset).",
+              "kind": "theorem",
+              "line": 176,
+              "title": "Theorem (Uniformity off a proper closed subset).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-OPEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Density with moving witnesses).",
+              "kind": "proposition",
+              "line": 478,
+              "title": "Proposition (Density with moving witnesses).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-DENSITY"
               ],
               "mapping_kind": "exact-statement"
             }

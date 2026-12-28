@@ -70,7 +70,7 @@ quinticnorm(A) = polresultant(subst(A,x,y), x-(x-1)*y^3, y);
 integralpoly(P) = type(P)=="t_POL" && denominator(P,1)==1 && \
     prod(i=0,poldegree(P),type(polcoef(P,i))=="t_INT" || type(polcoef(P,i))=="t_POL");
 
-pencil(A,m) = {
+pencil(A,m,varying=1) = {
   my(C=(x-1)*A, M=matrix(4,6,i,j,polcoef(x^(j-1)*C,3*i-2)), b0=polcoef(A,0));
   my(B,H,u,v,N1,N2,G1,G2,F,w);
   check(pollead(A)==1 && matdet(M[,2..5])!=0,"quintic system");
@@ -87,7 +87,7 @@ pencil(A,m) = {
   check(F*(x-1)^2==G2^2+4*m^3*(m*v)^3,"second cubic norm");
   my(L=[F,m*u,m*v,G1,G2]);
   check(vector(5,i,poldegree(L[i]))==[7,3,3,4,4] && prod(i=1,5,integralpoly(L[i])),"integrality");
-  check(polcoef(u,0)/pollead(u) != subst(polcoef(u,0)/pollead(u),t,8),"varying support");
+  if(varying, check(polcoef(u,0)/pollead(u) != subst(polcoef(u,0)/pollead(u),t,8),"varying support"));
   L
 };
 
@@ -186,6 +186,66 @@ localprofile(p,expected) = {
   print("q=",p," smooth pairs=",n," multiplicities=",expected)
 };
 
+\\ Simple factors of the septic discriminant. Check that the interpolation
+\\ for both sums specializes regularly even at the chosen bad prime.
+movingfactor(L,d,r,t0,q) = {
+  my(F=L[1],D=poldisc(F),R=gcd(D,deriv(D)),P=D/R,Q=P/gcd(P,R)/d);
+  check(type(Q)=="t_POL" && poldegree(Q)==r && polisirreducible(Q),"simple factor");
+  Q=Q/content(Q);
+  check(gcd(Q,pollead(F)*R*d)==1 && isprime(q) && valuation(subst(Q,t,t0),q)==1,"simple seed");
+  my([f,U,V,G,H]=subst(L,t,t0),z=f*Mod(1,q));
+  check(pollead(f)%q && valuation(poldisc(f),q)==1 && poldegree(gcd(z,deriv(z)))==1,"simple node");
+  check(polresultant(U,V)%q && polcoef(U,0)%q && subst(V,x,1)%q,"regular interpolation");
+  forstep(j=-1,1,2,
+    my(T=lift(chinese(Mod(-G/x,U),Mod(-j*H/(x-1),V))),A=(T^2-f)/(U*V));
+    my(S=lift(Mod(-T,A)),Z=(S^2-f)/A);
+    for(i=1,5,
+      my(g=[U,V,T,A,Z][i]);
+      check(valuation(content(g),q)>=0 && valuation(pollead(g),q)==0,"unit leading term");
+      if(i<=2 || i==5,check(poldegree(g)==3 && valuation(poldisc(g),q)==0,"unramified cubic"))
+    )
+  );
+  print("simple factor degree ",r,", four unit discriminants at ",q)
+};
+
+\\ A general direction through the common quintic B(3).  The two
+\\ resultants and the outer chart give open conditions on the direction.
+directions(A) = {
+  my(C=A+t*(x^4+3*x^3-6*x^2+2*x-5),m=-23*t^2+2*t-3,S=61*t^2-17*t+13);
+  my(T=-(t-1)*(17*t+12),Z=pencil(C,m),F=Z[1],D=deriv(F),E=deriv(D));
+  check(matdet(matrix(4,4,i,j,polcoef(x^j*(x-1)*C,3*i-2)))==polcoef(C,0)*m,"determinant");
+  check(polresultant(C,x^2+x+1)==S && pollead(Z[2])==S*T && pollead(F)==4*(m*S*T)^3,"leading factors");
+  check(poldisc(m*S*T)!=0 && poldegree(F,t)==18 && poldisc(polcoef(F,18,t))!=0,"direction at infinity");
+  my(P=polresultant(F,D),Q=polresultant(F,E));
+  check(poldegree(P)==234 && poldegree(Q)==216 && poldegree(gcd(P,Q))==30,"forced resultant gcd");
+  checksplit(F,S);
+  for(i=1,3,
+    my(w=[m,t-1,17*t+12][i],z=Mod(1,w)*F);
+    check(polisirreducible(w) && poldegree(z)==6 && poldegree(gcd(z,gcd(deriv(z),deriv(deriv(z)))))==0,"finite triple at degree drop")
+  );
+  print("direction through B(3): resultant degrees 234,216 and gcd degree 30")
+};
+
+avoidance(F) = {
+  my(B=subst(F,t,3)/729,h=x^3+x^2+x,C=(B-h^2)/4,bad=[17,233,1831,159023,999907]);
+  check(C*Mod(1,2)==x^4*Mod(1,2),"two dyadic nodes");
+  forstep(q=3,5,2,my(z=B*Mod(1,q));check(poldegree(z)==7 && poldegree(gcd(z,deriv(z)))==2,"two odd nodes"));
+  check(factor(abs(poldisc(B)*pollead(B)))[,1]~==concat([2,3,5,13],bad),"seed bad primes");
+  for(i=1,#bad,my(q=bad[i],z=subst(F,t,Mod(1,q)));check(poldegree(z)==7 && poldisc(z)!=0,"avoid fixed node"));
+  my(A=[x^5-2*x^4-2*x^3+x^2-2,x^5-2*x^4-3*x^3-x-2,x^5+x^3-6*x^2-6*x-2]);
+  for(i=1,3,
+    my(q=[2,3,5][i],m=[6,2,-4][i],a=A[i],f=pencil(a,m,0)[1]);
+    check(matdet(matrix(4,4,j,k,polcoef(x^k*(x-1)*a,3*j-2)))==polcoef(a,0)*m,"local determinant");
+    if(q==2,
+      my(g=(subst(f,x,x/2)/16-h^2)/4,z=x^2+x);
+      check(denominator(g,1)==1 && Mod(1,2)*(g-z*(z+h))==0 && poldisc(f)!=0,"split dyadic chart"),
+      check(pollead(f)%q && poldisc(f)%q,"good small prime")
+    )
+  );
+  print("seed nodes at 2,3,5 replaced by ranks 3,0,0 and good substitutes for ",bad)
+};
+
+
 fourlines() = {
   my(A=x^5+x^3-6*x^2-6*x-3, B=x^5+(t^2-3*t)*x^4+(t^2-t-5)*x^3+(4*t-2*t^2)*x^2+(3-t^2)*x-t);
   my(m=t^4-6*t^3+12*t^2-16*t+18,L=pencil(A+t,t+3),N=pencil(B,m),P);
@@ -194,6 +254,9 @@ fourlines() = {
   check(gcd(poldisc(L[2]),poldisc(L[3]))==1,"coprime discriminant polynomials");
   degenerations(L[1],1,t^2+7*t+13,t+3,1);
   degenerations(N[1],t^2+t+1,7*t^2-38*t+52,m,t^4-8*t^3+16*t^2-3*t-12);
+  movingfactor(L,t+5,19,2,32237);
+  movingfactor(N,t^2-8*t+10,56,3,999907);
+  directions(subst(B,t,3)); avoidance(N[1]);
   L=subst(L,t,2); N=subst(N,t,3);
   seedfields(L,0);seedfields(N,1);
   seedreduction(L[1],31,0);seedreduction(N[1]/729,13,1);

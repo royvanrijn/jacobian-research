@@ -976,8 +976,12 @@ scalar inertia with one mark and three-torsion under the full
 geometric hypotheses. They have uniform large-prime image themselves
 by [toric rank one at the fixed prime 3](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md#positive-toric-rank).
 The two four-field families likewise have a fixed
-toric-rank-one witness, at 7 or 17. Their ramification contrast
-concerns the support test itself. The local curves \(D_q\) demonstrate
+toric-rank-one witness, at 7 or 17. On the [whole rational lines
+and an open set in marked moduli](ABELIAN_THREEFOLD_MOVING_WITNESSES.md),
+moving witnesses give uniformity without bounding the additive
+product, using the height inputs specified there. The open-set
+argument allows a second possibility of two simple nodes and
+leaves a proper closed subset untreated. The local curves \(D_q\) demonstrate
 a compatible ramified tensor, without
 a large global projective image. It remains to exclude an **occurring**
 totally real \(\mathrm{PSL}_2\) tensor with exactly cubic inertia at
