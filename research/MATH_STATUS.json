@@ -171053,7 +171053,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
               "locator": "ZP1 and The joint comparison"
             }
           ]
@@ -171077,7 +171077,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
               "locator": "ZP2, From the residue to the scalar equation and Fixing the constants at the node"
             }
           ]
@@ -171101,8 +171101,56 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
               "locator": "ZP3, Projection to independent coordinates and Ordinary series without Gamma factors"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-THRESHOLDS",
+          "title": "Zheng values over all multiple zeta values and abelian periods with sharp dimension cutoffs",
+          "state": "proved",
+          "scope": "Assuming OpenAI Theorem 7.3 for the finite enlargements in ZP4, adjoin all positive rational Gamma values, convergent multiple zeta values and comparison entries of all abelian varieties over the algebraic numbers of individual dimension at most d. For r distinct ZM2 pairs the 441r ordinary series on (3) have relative transcendence degree 441r for d≤511, 231r for 512≤d≤1023 and zero for d≥1024. The independent blocks are both, only the cubics, then neither. The same holds for the normalized list. Each ratio prescription gives 39r, 20r, zero.",
+          "canonical_source": "arithmetic/ZHENG_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional on (O) for each finite sum. Internal written proof using ZP5–ZP7. Existing finite checks replayed internally for ZP2 and ZM2 only. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "locator": "ZP4, The enlarged coefficient field and Passing to all coefficients"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-CONTAINMENT",
+          "title": "Abelian comparison fields containing the Zheng periods in dimensions 512 and 1024",
+          "state": "proved",
+          "scope": "For each ZM2 quartic (respectively cubic) a single abelian variety over the algebraic numbers of dimension 512 (respectively 1024) supplies the entire twisted primitive comparison matrix in its period field. The corresponding ordinary series lie in that field after adjoining rational Gamma values and are algebraic over all abelian periods up to the stated dimension even without Gamma values.",
+          "canonical_source": "arithmetic/ZHENG_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the abelian-motive input, rational Clifford calculation and absolute Hodge comparison. No use of the orbit bound. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "locator": "ZP5, Attaining both cutoffs and the final Fermat argument in Passing to all coefficients"
             }
           ]
         },
@@ -172827,7 +172875,7 @@
         {
           "node": "VERIFY-ARITH-ZHENG-PERIODS",
           "kind": "verification",
-          "question": "Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.",
+          "question": "Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.",
           "source": "arithmetic/ZHENG_PERIODS.md"
         },
         {
@@ -173100,7 +173148,7 @@
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
-        "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.",
+        "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.",
         "For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations."
       ],
       "gap_ids": [
@@ -528887,7 +528935,7 @@
       {
         "id": "EXT-ZHENG-PERIOD-ORBIT",
         "title": "Period-orbit bound for compatible presentations at a number field point",
-        "scope": "Assumed OpenAI, Monodromy and algebraic relations among periods, December 11 edition, §§5.3, 8.1 and Theorem 7.3. The connected dyadic closure descends in Betti coordinates and algebraic-coefficient polynomial relations at the inverse comparison persist on its orbit. Includes the sums with Tate lines, primitive summands, elliptic and Fermat curve cohomology used here.",
+        "scope": "Assumed OpenAI, Monodromy and algebraic relations among periods, December 11 edition, §§5.3, 8.1 and Theorem 7.3. The connected dyadic closure descends in Betti coordinates and algebraic-coefficient polynomial relations at the inverse comparison persist on its orbit. Includes the sums with Tate lines, primitive summands, elliptic and Fermat curves, finitely many abelian H¹ blocks and the finite mixed Tate presentations of ZP6 used here.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "unverified",
@@ -528896,10 +528944,123 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
-            "locator": "Input (O), The joint comparison and Ordinary series without Gamma factors"
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "Input (O), The joint comparison, Ordinary series without Gamma factors and Passing to all coefficients"
           }
         ]
+      },
+      {
+        "id": "EXT-ZHENG-MULTIPLE-ZETA-PAIR",
+        "title": "Convergent multiple zeta values as relative periods on genus-zero moduli",
+        "scope": "Goncharov–Manin math/0204102v2, (5), Corollary 3.2 and Theorem 4.1, (14)–(15). In weight n the algebraic top form and closed cell on the pole complement of the stable genus-zero moduli space with n+3 marks give the convergent value up to sign relative to the indicated union of boundary components.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "ZP6, cell and form in relative cohomology"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-HODGE-TATE-GRADING",
+        "title": "Hodge–Tate weights for the smooth proper dyadic sum",
+        "scope": "Scholze 1205.3463v2, Theorem 1.6 and Corollary 1.8. For smooth proper varieties over a finite extension of Q₂, the Hodge–Tate multiplicities of étale cohomology are the Hodge numbers, with the corresponding shifts on twists and restriction to the primitive summands.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "ZP7, place above two and twisted grading"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-PRIMITIVE-FORMS",
+        "title": "Rational primitive quadratic forms of quartic K3 surfaces and cubic fourfolds",
+        "scope": "Madapusi Pera §§2.10, 4.1 and 5.13. For primitive degree four K3 polarizations with negative cup form and smooth cubic fourfolds with cup form, the primitive rational spaces have common part 2U + 2E₈ and remaining summand ⟨4⟩ and A₂, respectively.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "Attaining both cutoffs, Rational spin modules"
+          },
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "§§2.10, 4.1 and 5.13, primitive lattices in characteristic zero"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-ABELIAN-HODGE-MAPS",
+        "title": "Absolute Hodge comparison for maps of abelian tensors",
+        "scope": "Deligne, Proposition 2.9(a) and Main Theorem 2.11. Rational Hodge maps between tensor constructions on abelian varieties over the algebraic numbers have compatible algebraic de Rham maps, via products, twists and descent of absolute Hodge classes from C.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "Attaining both cutoffs, From the factor to periods"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-ZHENG-PERIOD-MZV",
+        "title": "Compatible presentations of convergent multiple zeta values",
+        "scope": "For every finite list, the Goncharov–Manin relative groups admit finite compatible presentations with solvable connected dyadic closure. A pair with simple normal crossings embeds up to twist in smooth absolute cohomology by successive suspensions.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "ZP6, Presenting multiple zeta values, including (8)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-ZHENG-PERIOD-SEPARATION",
+        "title": "Orthogonal factors acting trivially on low-dimensional abelian periods",
+        "scope": "For finite selections from ZM2 the connected dyadic closure contains the selected SO product fixing every abelian H¹ and all solvable auxiliaries if each abelian dimension is below 512, or below 1024 for cubic selections alone. No restriction on the finite number of factors.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_PERIODS.md",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "locator": "ZP7, Separating the abelian periods"
+          }
+        ],
+        "evidence_type": "written"
       },
       {
         "id": "EXT-ZHENG-GRIFFITHS-RESIDUE",
@@ -528913,7 +529074,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
             "locator": "From the residue to the scalar equation"
           }
         ],
@@ -528922,7 +529083,7 @@
       {
         "id": "VERIFY-ARITH-ZHENG-PERIODS",
         "title": "Review the mixed period comparison and explicit numbers",
-        "scope": "Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.",
+        "scope": "Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -528931,13 +529092,13 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
             "locator": "Exact checks and scope"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the analytic branch coefficient against the tube residue, then audit the projection on isotropic lines and the group fixing the Fermat periods. Keep the period-orbit input conditional pending separate verification."
+        "next_action": "Check the triple sequence after restriction to the torus, the grading on each isotypic space and the comparison injection into End of the small factor. Retain the orbit assumption pending separate verification."
       },
       {
         "id": "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES",
@@ -820335,7 +820496,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
           "locator": "ZP1, compatible primitive projectors, dyadic product, determinant and cup torsors"
         },
         "assumptions": [
@@ -820353,7 +820514,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
           "locator": "ZP2, Euler and box equations, reflection, normalized vanishing sphere and Vandermonde inversion"
         }
       },
@@ -820368,8 +820529,77 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
           "locator": "ZP3, isotropic projections, differential of the triangular projection and enlarged Fermat comparison"
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-MZV",
+        "premises": [
+          "EXT-ZHENG-MULTIPLE-ZETA-PAIR"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-MZV",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "locator": "ZP6, Tate stratification and iterated injection (8) in all three realizations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-SEPARATION",
+        "premises": [
+          "ARITH-ZHENG-MIXED-GROUPS",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "EXT-ZHENG-HODGE-TATE-GRADING",
+          "EXT-CM-SEN-HODGE-TATE-LIE-OPERATOR"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "locator": "ZP7, joint cocharacter, weight spread, polarization and derived series"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-CONTAINMENT",
+        "premises": [
+          "ARITH-ZHENG-MIXED-INDIVIDUAL",
+          "EXT-ZHENG-MIXED-MUMFORD-TATE",
+          "ARITH-ZHENG-PERIOD-COORDINATES",
+          "EXT-ZHENG-PRIMITIVE-FORMS",
+          "EXT-ZHENG-ABELIAN-HODGE-MAPS"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-CONTAINMENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "locator": "ZP5, Hodge grading calculation of ZP7, Attaining both cutoffs and the last paragraph of Passing to all coefficients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-THRESHOLDS",
+        "premises": [
+          "ARITH-ZHENG-PERIOD-VALUES",
+          "ARITH-ZHENG-PERIOD-CONTAINMENT",
+          "ARITH-ZHENG-PERIOD-MZV",
+          "ARITH-ZHENG-PERIOD-SEPARATION"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-THRESHOLDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_PERIODS.md",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "locator": "ZP4, fixed auxiliary matrices, dominance, finite support of coefficients and (7)"
         },
         "assumptions": [
           "EXT-ZHENG-PERIOD-ORBIT"
@@ -849408,6 +849638,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-BINARY-APPROXIMATION"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP7, §5 Satz 3, p. 360, semisimplicity of the rational Tate module over number fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+                "ARITH-ZHENG-PERIOD-SEPARATION"
               ]
             }
           ],
@@ -891351,7 +891590,8 @@
           "resource_type": "paper",
           "urls": [
             "https://people.math.ethz.ch/~pinkri/ftp/AMT-v3.pdf",
-            "https://people.math.ethz.ch/~pink/ftp/AMT-v3.pdf"
+            "https://people.math.ethz.ch/~pink/ftp/AMT-v3.pdf",
+            "https://people.math.ethz.ch/~pink/ftp/AMT-v3.pdf#page=27"
           ],
           "verification": "source_read",
           "uses": [
@@ -891411,6 +891651,14 @@
               "role": "context",
               "nodes": [
                 "VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP7, Table 4.2 on p. 27, first fundamental coweight versus the standard D representation",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-SEPARATION"
               ]
             }
           ]
@@ -892109,6 +892357,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "CM-NEWTON-A1-ORIGINAL-FIELD-TENSOR-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP5, Proposition 2.9(a) and Main Theorem 2.11 on abelian tensors",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-ABELIAN-HODGE-MAPS",
+                "ARITH-ZHENG-PERIOD-CONTAINMENT"
               ]
             }
           ]
@@ -895224,6 +895481,15 @@
                 "EXT-CM-SEN-HODGE-TATE-LIE-OPERATOR",
                 "CM-MULTIPLICITY-ONE-EXACT-FROBENIUS-POWER"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP7, §1.4 before Théorème 2, the grading in the local algebraic group",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SEN-HODGE-TATE-LIE-OPERATOR",
+                "ARITH-ZHENG-PERIOD-SEPARATION"
+              ]
             }
           ]
         },
@@ -895291,6 +895557,15 @@
               "nodes": [
                 "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
                 "ARITH-HK-BRAUER-RANK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP7, Theorem 1.6 and Corollary 1.8 on all the pure blocks over a dyadic completion",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-HODGE-TATE-GRADING",
+                "ARITH-ZHENG-PERIOD-SEPARATION"
               ]
             }
           ]
@@ -925945,12 +926220,21 @@
             },
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "locator": "Theorem 7.3, pp. 41–42 and §§5.3, 8.1, assumed for the joint sum and its Fermat enlargement",
+              "locator": "Theorem 7.3, pp. 41–42 and §§5.3, 8.1, assumed for each finite sum including the Fermat, mixed Tate and abelian blocks",
               "role": "application_unverified",
               "nodes": [
                 "EXT-ZHENG-PERIOD-ORBIT",
                 "ARITH-ZHENG-PERIOD-FIELDS",
-                "ARITH-ZHENG-PERIOD-VALUES"
+                "ARITH-ZHENG-PERIOD-VALUES",
+                "ARITH-ZHENG-PERIOD-THRESHOLDS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP6 extends the suspension argument from Lemma 8.1 to simple normal crossings",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-MZV"
               ]
             }
           ],
@@ -953174,6 +953458,15 @@
                 "ARITH-K3-TRACE-SUPPORT",
                 "ARITH-K3-RESIDUAL-RECOVERY"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP5, §§2.10, 4.1 and 5.13, both primitive forms over Q",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-PRIMITIVE-FORMS",
+                "ARITH-ZHENG-PERIOD-CONTAINMENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -956266,10 +956559,64 @@
                 "ARITH-ZHENG-MIXED-INDIVIDUAL",
                 "ARITH-ZHENG-MIXED-GROUPS"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP5, §§4.1–4.3 and 4.11–4.12, Remark 10.4(iii)–(iv), abelian source for each summand",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-MIXED-MUMFORD-TATE",
+                "ARITH-ZHENG-PERIOD-CONTAINMENT"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Inspected the pairwise comparison in §9, the direct-sum argument via Lemmas 10.1–10.2 and Theorem 10.3, and the K3 example in Remark 10.4. The application uses the abelian-motive version. Inspected PDF SHA-256 21166c73179fab3aa187cf8d20a64ff015de7cb8d108d93a4e7ad3378794e6ff."
+        },
+        {
+          "id": "REF-ZHENG-CHARLES-KUGA-SATAKE",
+          "title": "Two results on the Hodge structure of complex tori",
+          "citation": "F. Charles, arXiv:2106.11069v1, §§4.1–4.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2106.11069",
+            "https://arxiv.org/pdf/2106.11069#page=16"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP7 and ZP5, special vertex and Kuga–Satake universality in §4",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-SEPARATION",
+                "ARITH-ZHENG-PERIOD-CONTAINMENT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorems 4.3 and 4.8, Lemma 4.6 and Proposition 4.7. PDF SHA-256 cd7b2267c9a3952e60818af3a6878ceb6cf1e625d51f278902ff98c40583004b. Hodge comparison only. The joint dyadic and rational spin arguments are given in ZP7 and ZP5."
+        },
+        {
+          "id": "REF-ZHENG-GONCHAROV-MANIN",
+          "title": "Multiple ζ-motives and moduli spaces M₀,ₙ",
+          "citation": "A. B. Goncharov and Yu. I. Manin, arXiv:math/0204102v2, §§1, 3 and 4.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0204102"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_PERIODS.md",
+              "locator": "ZP6, relative period in (5), Corollary 3.2, Theorem 4.1 and (14)–(15)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-MULTIPLE-ZETA-PAIR",
+                "ARITH-ZHENG-PERIOD-MZV"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected (5), Corollary 3.2 and Theorem 4.1 with the alternating construction (14)–(15) and the two lifts. PDF SHA-256 e49b65d663de60e35c7c33d53b92493ef95a6441b7edabf8f5cdd0393bc3573a. ZP6 treats presentation separately."
         },
         {
           "id": "EXT-CKW-CONSECUTIVE-SYMMETRIC-POLYNOMIALS",
@@ -1316776,13 +1317123,14 @@
           "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
           "role": "reference",
           "claims": [
-            "EXT-ARITH-K3-PERIOD-AND-SPIN"
+            "EXT-ARITH-K3-PERIOD-AND-SPIN",
+            "EXT-ZHENG-PRIMITIVE-FORMS"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-K3-UNIFORM-BRAUER"
           ],
-          "explanation": "Primary source for the uniform K3 argument. §§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1).",
+          "explanation": "Primary source for the uniform K3 argument. §§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1). Also §§2.10, 4.1 and 5.13 for the rational primitive forms in ZP5.",
           "statements": []
         },
         {
@@ -1319407,29 +1319755,41 @@
         },
         {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "9da84f5f6850878c8ff7979911a734f89db8167a95b28e08e2aa816b0c33f72a",
+          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
           "role": "proof",
           "claims": [
             "ARITH-ZHENG-PERIOD-FIELDS",
             "ARITH-ZHENG-PERIOD-COORDINATES",
-            "ARITH-ZHENG-PERIOD-VALUES"
+            "ARITH-ZHENG-PERIOD-VALUES",
+            "ARITH-ZHENG-PERIOD-THRESHOLDS",
+            "ARITH-ZHENG-PERIOD-CONTAINMENT",
+            "ARITH-ZHENG-PERIOD-MZV",
+            "ARITH-ZHENG-PERIOD-SEPARATION"
           ],
           "dependencies": [
             "ARITH-ZHENG-MIXED-GROUPS",
             "EXT-ZHENG-PERIOD-ORBIT",
             "EXT-ZHENG-GRIFFITHS-RESIDUE",
             "EXT-ZHENG-TORUS-MONODROMY",
-            "EXT-SERRE-NONCM-ADELIC-OPEN-IMAGE"
+            "EXT-SERRE-NONCM-ADELIC-OPEN-IMAGE",
+            "ARITH-ZHENG-MIXED-INDIVIDUAL",
+            "EXT-ZHENG-MIXED-MUMFORD-TATE",
+            "EXT-ZHENG-MULTIPLE-ZETA-PAIR",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+            "EXT-ZHENG-HODGE-TATE-GRADING",
+            "EXT-CM-SEN-HODGE-TATE-LIE-OPERATOR",
+            "EXT-ZHENG-PRIMITIVE-FORMS",
+            "EXT-ZHENG-ABELIAN-HODGE-MAPS"
           ],
           "gaps": [
             "VERIFY-ARITH-ZHENG-PERIODS"
           ],
-          "explanation": "Joint period fields and explicit series under the orbit input. Geometric determination of all shifts and constants in the two scalar equations.",
+          "explanation": "Joint period fields and explicit series under the orbit input. Geometric determination of all shifts and constants in the two scalar equations. ZP4–ZP7 give the mixed Tate presentation, the dyadic separation and the sharp abelian thresholds, separating the conditional lower bounds from containment.",
           "statements": [
             {
               "locator": "Theorem ZP1 (full fields, conditional on O).",
               "kind": "theorem",
-              "line": 39,
+              "line": 43,
               "title": "Theorem ZP1 (full fields, conditional on O).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-FIELDS"
@@ -1319439,7 +1319799,7 @@
             {
               "locator": "Proposition ZP2 (period coordinates).",
               "kind": "proposition",
-              "line": 96,
+              "line": 100,
               "title": "Proposition ZP2 (period coordinates).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-COORDINATES"
@@ -1319449,10 +1319809,50 @@
             {
               "locator": "Theorem ZP3 (explicit independence, conditional on O).",
               "kind": "theorem",
-              "line": 108,
+              "line": 112,
               "title": "Theorem ZP3 (explicit independence, conditional on O).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem ZP4 (coefficient fields, conditional on O).",
+              "kind": "theorem",
+              "line": 161,
+              "title": "Theorem ZP4 (coefficient fields, conditional on O).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-THRESHOLDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ZP5 (containment at the cutoffs).",
+              "kind": "proposition",
+              "line": 177,
+              "title": "Proposition ZP5 (containment at the cutoffs).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-CONTAINMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma ZP6 (normal crossings and multiple zeta values).",
+              "kind": "lemma",
+              "line": 532,
+              "title": "Lemma ZP6 (normal crossings and multiple zeta values).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-MZV"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ZP7 (dyadic separation).",
+              "kind": "proposition",
+              "line": 627,
+              "title": "Proposition ZP7 (dyadic separation).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-SEPARATION"
               ],
               "mapping_kind": "exact-statement"
             }

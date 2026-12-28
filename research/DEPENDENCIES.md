@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22831 claim/source nodes, 18299 implication rules and 153 documented equivalence components. conditional: 230; falsified: 50; open: 827; proved: 21724.
+The graph contains 22839 claim/source nodes, 18303 implication rules and 153 documented equivalence components. conditional: 231; falsified: 50; open: 827; proved: 21731.
 
 The complete endpoint inventory contains 1027 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9388,7 +9388,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
-**Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.
+**Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 
 **Authored scope assessment:** For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
 
@@ -12779,6 +12779,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ZHENG-PERIOD-FIELDS](arithmetic/ZHENG_PERIODS.md) | conditional | partial | EXT-ZHENG-PERIOD-ORBIT (open) |
 | [ARITH-ZHENG-PERIOD-COORDINATES](arithmetic/ZHENG_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-PERIOD-VALUES](arithmetic/ZHENG_PERIODS.md) | conditional | partial | EXT-ZHENG-PERIOD-ORBIT (open) |
+| [ARITH-ZHENG-PERIOD-THRESHOLDS](arithmetic/ZHENG_PERIODS.md) | conditional | partial | EXT-ZHENG-PERIOD-ORBIT (open) |
+| [ARITH-ZHENG-PERIOD-CONTAINMENT](arithmetic/ZHENG_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-FOUR-CHARACTER-CEILING](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-OCTIC-RIGIDITY](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
@@ -13052,7 +13054,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ | verification | open | partial | Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates. | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ (open) |
 | VERIFY-ARITH-ZHENG-INTEGRAL | verification | open | partial | Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit. | VERIFY-ARITH-ZHENG-INTEGRAL (open) |
 | VERIFY-ARITH-ZHENG-MIXED | verification | open | partial | Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption. | VERIFY-ARITH-ZHENG-MIXED (open) |
-| VERIFY-ARITH-ZHENG-PERIODS | verification | open | partial | Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks. | VERIFY-ARITH-ZHENG-PERIODS (open) |
+| VERIFY-ARITH-ZHENG-PERIODS | verification | open | partial | Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks. | VERIFY-ARITH-ZHENG-PERIODS (open) |
 | VERIFY-ARITH-ZHENG-QUARTIC | verification | open | partial | Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption. | VERIFY-ARITH-ZHENG-QUARTIC (open) |
 | VERIFY-RATIONAL-LINE-COUNT | verification | open | partial | Review the current rational local converse, exact target-height content/polygon calculation, coprime twisted convolution, uniform stratum tail control and Selberg-Delange hypotheses. Retained finite arithmetic audits and old Lean integer certificates do not certify the new asymptotic. | VERIFY-RATIONAL-LINE-COUNT (open) |
 | WORK-ARITH-ALTERNATING-PASSPORT-PRIORITY | verification | open | partial | Underlying passportexistence is already EKS1984/Pakovich2009, and for evenn>=10 fullAn follows classically. Establish exact historicalpriority only for the displayed rationalcoefficientfamily and explicit stabilizer/orbit certificates; bounded sourceaudit does not prove originality. | WORK-ARITH-ALTERNATING-PASSPORT-PRIORITY (open) |
@@ -13747,7 +13749,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8031 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8039 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

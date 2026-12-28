@@ -69001,7 +69001,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
-**Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric.
+**Authored scope assessment:** Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 
 **Authored scope assessment:** For Long’s E the four-character ceiling concerns generic rank with genera at most two. The sign rigidity assertion for genera 2,1,2,1 does not settle four genus-two characters with a single full contribution or arbitrary arithmetic specializations.
 
@@ -116493,6 +116493,36 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Exact internal interval checks for the two first series at p=11. The derivative projection and coefficient-field argument are written proofs.
 
+### ARITH-ZHENG-PERIOD-THRESHOLDS
+
+[Zheng values over all multiple zeta values and abelian periods with sharp dimension cutoffs](arithmetic/ZHENG_PERIODS.md)
+
+**Exact scope:** Assuming OpenAI Theorem 7.3 for the finite enlargements in ZP4, adjoin all positive rational Gamma values, convergent multiple zeta values and comparison entries of all abelian varieties over the algebraic numbers of individual dimension at most d. For r distinct ZM2 pairs the 441r ordinary series on (3) have relative transcendence degree 441r for d≤511, 231r for 512≤d≤1023 and zero for d≥1024. The independent blocks are both, only the cubics, then neither. The same holds for the normalized list. Each ratio prescription gives 39r, 20r, zero.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ZHENG-PERIOD-ORBIT (open).
+
+**Conditional assumptions:** EXT-ZHENG-PERIOD-ORBIT.
+
+**Verification limits:** Conditional on (O) for each finite sum. Internal written proof using ZP5–ZP7. Existing finite checks replayed internally for ZP2 and ZM2 only. No independent review.
+
+### ARITH-ZHENG-PERIOD-CONTAINMENT
+
+[Abelian comparison fields containing the Zheng periods in dimensions 512 and 1024](arithmetic/ZHENG_PERIODS.md)
+
+**Exact scope:** For each ZM2 quartic (respectively cubic) a single abelian variety over the algebraic numbers of dimension 512 (respectively 1024) supplies the entire twisted primitive comparison matrix in its period field. The corresponding ordinary series lie in that field after adjoining rational Gamma values and are algebraic over all abelian periods up to the stated dimension even without Gamma values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the abelian-motive input, rational Clifford calculation and absolute Hodge comparison. No use of the orbit bound. Independent review pending.
+
 ### ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT
 
 [A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
@@ -117717,6 +117747,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-FIFTH-POWER-RANK-TWO-HESSE-COUNT | claim | proved / partial | For the signed fifth-power coherent path lattice count with complete pairwise coprime moduli at most O(V) and primitive prime vectors in [Z,2Z), the rank-two contribution is O_epsilon(Z^2 V^(7/4+epsilon)). The fifth-power normal congruence gives a plane cubic in the moduli. At most one singular parameter per nonzero normal triple is charged separately. | [arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md](arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md): The cubic in the moduli at ell=5, equations (8)–(9) |
 | ARITH-ERDOS675-COLLISION-CONIC-PRIMES | claim | proved / partial | For fixed nonzero integer coefficients A,B,C and fixed c>0, the number of triples of pairwise distinct primes in [cH,H] with A*p^2+B*p'^2+C*q^2=0 is O_{A,B,C,c}(H/(log H)^2). A rational parametrization bounds the primitive parameter box and two coordinate forms give the sieve saving. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): Prime points on the collision conics |
 | ARITH-ZHENG-MIXED-FROBENIUS | claim | proved / partial | At t=−3 the two quartic and two cubic normalized primitive polynomials at 5 and 13 are exactly the table in ZHENG_MIXED. The four reciprocal factors have no torsion roots or torsion ratios between different roots. For X the first is irreducible over Q17 and the second has a simple Q17 root. | [arithmetic/ZHENG_MIXED.md](arithmetic/ZHENG_MIXED.md): The four Frobenius certificates, Passing to arbitrary powers, Exact trace calculation; [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py): Full standalone verification with CPython 3.12.3, both pencils at 5 and 13, and quartic obstruction at 7 |
+| ARITH-ZHENG-PERIOD-MZV | claim | proved / partial | For every finite list, the Goncharov–Manin relative groups admit finite compatible presentations with solvable connected dyadic closure. A pair with simple normal crossings embeds up to twist in smooth absolute cohomology by successive suspensions. | [arithmetic/ZHENG_PERIODS.md](arithmetic/ZHENG_PERIODS.md): ZP6, Presenting multiple zeta values, including (8) |
 | ARITH-ZHENG-DETERMINANT-CHARACTER | claim | proved / partial | For the smooth quartic pencil the determinant on primitive H²(1) is the Kummer character of 1−t, also generically. It is trivial on the square cover. | [arithmetic/ZHENG_INTEGRAL_POWERS.md](arithmetic/ZHENG_INTEGRAL_POWERS.md): The Galois action on the line, resultant recursion |
 | ARITH-ZHENG-SATURATED-TENSORS | claim | proved / partial | For a perfect symmetric rank-21 lattice over Z_ℓ, ℓ odd, the rational SO invariant lattice in every tensor degree is generated by pairings and at most one signed basis volume. Its reduction gives the algebraic group invariants. The result localizes over Z[1/2]. | [arithmetic/ZHENG_INTEGRAL_POWERS.md](arithmetic/ZHENG_INTEGRAL_POWERS.md): ZI3, Saturation in arbitrary tensor degree |
 | ARITH-ZHENG-MIXED-INERTIA | claim | proved / partial | For p>p′>5 prime the projective inertia orders at p on the 2-adic primitive spaces at t_p are (27,16), while at t_p′ they are (1,1) or (18,24). | [arithmetic/ZHENG_MIXED.md](arithmetic/ZHENG_MIXED.md): Smooth models and determinant characters, Inertia at every indexing prime; [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py): Full standalone verification with CPython 3.12.3, both pencils at 5 and 13, and quartic obstruction at 7 |
@@ -118705,6 +118736,7 @@ Tracked obligations from the catalogue:
 | ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST | claim | conditional / partial | With (P5) and fixed squarefree t>1 as in TD1, the imaginary degree-25 and regular degree-100 compositum exponents are 35/312 and 7/260 up to epsilon. | [arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md](arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md): Upper and lower counts, imaginary row after TD2 |
 | ARITH-SIGNED-DIHEDRAL-COMPOSITE-COUNTS | claim | proved / partial | For each sign, use Theta=3/2 at order 75 and Theta(j) from the signed second moment at order 15^j. For any abelian kernel of these orders n with 1<=j<=6, degree n and regular exponents are 2Theta/(n-1), Theta/n up to epsilon with arbitrary relative ramification. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Higher moments and mixed moments, Powers of the combined group |
 | ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-MOMENTS-GAUSSIAN-ORDERS | claim | proved / partial | For fixed d=-4f^2 and every fixed r, powers of the represented-start normalized distance to the rth following value are uniformly integrable throughout -r<gamma<2. Poisson one-window laws imply the same Gamma moment limits in that wider range. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Moments of the distance to the r-th following value, applying the Gaussian-order positive-power input |
+| ARITH-ZHENG-PERIOD-SEPARATION | claim | proved / partial | For finite selections from ZM2 the connected dyadic closure contains the selected SO product fixing every abelian H¹ and all solvable auxiliaries if each abelian dimension is below 512, or below 1024 for cubic selections alone. No restriction on the finite number of factors. | [arithmetic/ZHENG_PERIODS.md](arithmetic/ZHENG_PERIODS.md): ZP7, Separating the abelian periods |
 | ARITH-ZHENG-PRIME-SEARCH | claim | conditional / partial | Under (D) enumerating 21-dimensional subschemes over Q(m) and testing (5) terminates and yields a finite prime set valid for (1) on the whole certified family. No numerical execution. | [arithmetic/ZHENG_INTEGRAL_POWERS.md](arithmetic/ZHENG_INTEGRAL_POWERS.md): A terminating search for the prime set, (5) and the sheaf Tor calculation |
 | GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE | gap | proved / partial | The original moving-residue Type I and determinant-lattice minor-arc obligations are discharged by the pointwise continuation. The uniform all-target asymptotic with C(T) is established under the retained ZF hypothesis, which enters through the major arcs. | [arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md](arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md): Sections 1-4, exact Type I, (PN.8) and conditional assembly; [arithmetic/PRIME_PLUS_GAUSSIAN_NORM.md](arithmetic/PRIME_PLUS_GAUSSIAN_NORM.md): Sections 2-3, (PN.5) and original proof obligation |
 | AKF-SOLVED-MORRIS-EDGE-SELF-BOUND | claim | proved / partial | Actual selected simple edges have exponent C_k=max(4V/3,(6V+w)/5,V+S/2-1/(6k),V+S-1/6), from both cycle sectors and Morris1.5a with self-term solved by absorption. This is selected-edge count, independent of fixed-edge root multiplicity. | [arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md](arithmetic/ERDOS_943_ALL_K_FULL_COHERENT_CYCLE_SAVINGS.md): Section5 Equation20 |
@@ -120125,7 +120157,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
-- **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.
+- **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX** (mathematical; open): Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE** (verification; open): Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.
 
@@ -120359,7 +120391,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
-- **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
+- **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX — mathematical; open.** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE — verification; open.** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](arithmetic/HECKE_KUMMER_ESCAPE.md)
 
