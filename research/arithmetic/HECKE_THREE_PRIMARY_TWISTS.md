@@ -36,6 +36,10 @@ small Selmer groups and \(2/9\) if we also require \(r(-3t)=0\).
 A [limsup mean below one third](#the-constant-in-discriminant-order)
 for the nonic count would suffice. There is also a
 [signed cubic criterion](#density-and-a-signed-cubic-count).
+The [first cyclotomic layer](#the-linear-iwasawa-coefficient-and-the-two-cubic-actions)
+identifies the two cubic actions with opposite linear coefficient
+tests. A [conditional obstruction frequency below four fifths](#a-one-sided-coefficient-estimate)
+would suffice even within either mirror rank separately.
 
 ## The mixed block on the whole progression
 
@@ -790,11 +794,318 @@ estimating the unramified cohomology. This obstruction concerns the
 general induction theorem. The lower bound in (14) gives no lower
 bound for \(\mathcal N(Z)\).
 
+## The linear Iwasawa coefficient and the two cubic actions
+
+Use \(h=|\mathrm{Cl}(K)|\) for the **full** class number, distinct
+from \(H\). Put \(\Gamma=\operatorname{Gal}(K_\infty/K)\) in the
+cyclotomic \(\mathbf Z_3\)-extension, with arithmetic generator
+\(\langle\nu\rangle(\gamma)=4\), where \(\langle\nu\rangle=\nu/\omega\)
+uses the full cyclotomic character here. Write
+\[
+ L_3(s,\chi_d)=F_t(4^s-1),\qquad F_t(T)=2h+a_1T+\cdots\in\mathbf Z_3[[T]],
+ \qquad a=a_1\bmod3,\quad b=2h/3\bmod3\quad(H>1).
+\]
+Only \(b\) requires \(H>1\). With \(K_0=K,\ K_1=B_t=KU\), put
+\(A_i=\mathrm{Cl}(K_i)[3^\infty]\) for \(i=0,1\), distinct from the
+Tate group \(A\) in (4). Write \(j\) for conjugation over the real
+tower. On \(K_1\) we have \(\gamma=\sigma^2,\ \sigma=j\gamma^2\)
+for \(\sigma:(w,z)\mapsto(-w,z^2-2)\), \(z=\zeta_9+\zeta_9^{-1}\).
+Let \(N'_t\) count the inverse cubic action, replacing \(\chi_t\nu^2\)
+by \(\chi_t\nu^4\) in (10) and dividing the number of surjections
+by six. The descent and discriminant proof applies to this action
+as well. We retain \(N_t\) for the action in (8).
+
+**Theorem (First cyclotomic layer).** On \(H=3\) let \(e=v_3(h)\).
+Then
+\[
+ \frac{B(t)}3=b-a\pmod3,\qquad
+ N_t={\bf1}_{a=b},\qquad N'_t={\bf1}_{a=-b}.                    \tag{15}
+\]
+The following conditions are equivalent.
+
+* \(a=0\).
+* The three-rank grows from \(K\) to \(K_1\).
+* A fixed nonzero \(x\in X\), pulled back by norm, lifts to an
+  equivariant surjection from \(A_1\) to
+  \(\mathbf F_3[\epsilon]/(\epsilon^2)\), with \(j=-1\) and
+  \(\gamma=1+\epsilon\), reducing to \(x\circ\mathrm{Norm}\)
+  modulo \(\epsilon\).
+
+In the other case \(A_1\simeq C_{3^{e+1}}\). Write
+\(\gamma g=(1+3^e u)g\) for a generator. Then
+\[
+             u\in\mathbf F_3^\times,\qquad
+             a=-\frac{2(h/3^e)}u\pmod3.                         \tag{16}
+\]
+In particular even when \(9\mid h\) and the two mod-nine counts agree,
+the first-layer action together with \(h\) recovers the sign.
+
+*Proof.* We use [Mazur–Wiles, Chapter 1, §2 Proposition 1, §§6,9](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0076/LOG_0020.pdf#page=37)
+with the [specialization and control argument (5)–(6)](HECKE_THETA_HIGHER_RANK.md#the-signed-scalar-by-cyclotomic-specialization).
+Here \(3\) is odd, \(\chi_d\) is nontrivial even primitive of
+conductor \(3n\) with \(9\nmid3n\),
+and \(\omega\chi_d^{-1}=\chi_t\) cuts out the imaginary quadratic
+field disjoint from the real tower. At weight one remove the Euler
+factor at the inert prime, giving \(2L(0,\chi_t)=2h\).
+At weight two the character is ramified there, giving
+\(F_t(-3/4)=B(t)\). Since \(-3/4\equiv-3\bmod9\), this proves
+the congruence. Equivalently, by (1) and the
+[short sum \(S=2h\)](HECKE_TATE_FOURTEEN_TWISTS.md#a-short-sum-for-the-exponent),
+on \(H>1\)
+\[
+                     a=2\sum_{1\le k<n/3}k\left(\frac{k}{n}\right)
+                     \pmod3
+\]
+since \(3\mid n-1\). For \(H\ge9\), both \(b\) and \(a\) vanish
+by (4). In that range (15) makes no assertion about multiplicities.
+
+For a direct computation let \(R_1=\mathbf Z_3[\Gamma/\Gamma^3]\),
+\(T=\gamma-1\), and write \(k\equiv\pm4^{i(k)}\bmod9\).
+In this ring \(T^3\in3R_1\), and
+\[
+ \Theta=F_t(T)=
+ -\frac1{9n}\sum_{\substack{1\le k\le9n\\(k,9n)=1}}
+               k\chi_t(k)\gamma^{-i(k)} .                         \tag{17}
+\]
+Indeed specialize at \(\gamma=\xi\), \(\xi^3=1\), and take the
+even character \(\rho\) modulo nine with \(\rho(4)=\xi^{-1}\).
+The weight-one twist in Mazur–Wiles §6, equation (1)
+(see also [Sharifi, Propositions 5.3.15, 5.4.3 and Remark 5.4.4](https://math.ucla.edu/~sharifi/notes/iwasawa-ch05.html))
+gives \(L(0,\chi_t\rho)\) for \(\xi\ne1\), of conductor \(9n\).
+The finite Bernoulli formula gives the displayed sum, including
+the imprimitive factor two at \(\xi=1\). These evaluations separate
+the rational group algebra. Thus \(\Theta\) is integral at three.
+In fact grouping by \(k\bmod9\) kills each numerator modulo nine
+by summing \(\chi_t\) modulo \(n\). Each such class also gives
+a numerator divisible by \(n\), since
+\(\sum_{k=1}^n k\chi_t(k)=-nh\). Reduction by \(\gamma\mapsto1+\epsilon\) gives
+\(2h+a\epsilon\). The first layer alone does not determine the
+full derivative by interpolation, since adding
+\((1+T)^3-1\) changes that derivative by three.
+
+For clarity, the minus norm limit \(\mathcal U\) has characteristic
+ideal \((F_t)\) for the conjugation action on the unramified Galois
+group. The unique prime over three is totally ramified throughout
+and its class is plus. Hence norm identifies
+\(\mathcal U/(\gamma^{3^i}-1)\) with the minus class group at
+layer \(i\), as in the control argument linked above. At our two
+layers this gives all of \(A_i\). Indeed the real cubic \(U\) has
+class number one by the Minkowski bound \(3!\sqrt{81}/3^3=2\)
+and inertness of two by \(z^3-3z+1\bmod2\). The plus part comes
+from the real subfield by norm and extension, since two is a unit.
+In particular \(A_1/TA_1=A_0\) via norm.
+
+As \(A_0\) is cyclic nontrivial, Nakayama gives one generator of
+\(\mathcal U\) over \(\Lambda=\mathbf Z_3[[T]]\). There is exactly
+one relation up to generating the ideal. Indeed \(T\) is injective
+on the finite free \(\mathbf Z_3\)-module \(\mathcal U\), since the
+cokernel is finite. Thus the relation ideal modulo its product
+with \(T\) identifies with \(3^e\mathbf Z_3\) at zero. Lift a
+generator and apply Nakayama. The resulting principal ideal is
+the characteristic ideal, so
+\[
+ A_1\simeq R_1/(\Theta),\qquad
+ A_1/3A_1\simeq\mathbf F_3[T]/(T^3,\overline F_t).                \tag{18}
+\]
+The second quotient has dimension one if \(a\ne0\) and at least
+two otherwise. It maps onto the stated dual numbers exactly in the
+second case. Scale by a unit to obtain the prescribed reduction
+using the norm quotient. Conversely a surjection forces dimension
+at least two. This is an unramified elementary abelian extension
+of \(K_1\) with Galois-stable kernel by class field theory, split
+above three since the prime class is plus.
+
+There is no minus capitulation from \(K\) to \(K_1\).
+If an extended ideal becomes principal, dividing the conjugates
+of a generator by itself gives an injective map of the capitulation
+kernel into \(H^1(\langle\gamma\rangle,\mathcal O_{K_1}^\times)\)
+(a coboundary allows an invariant generator). Conjugation acts
+trivially on this cohomology since \(v/\bar v\) for a unit is
+a root of unity of order prime to three, as in the proof of (14).
+If \(a\ne0\), write \(A_1=C_{3^k}\). Trivial action would make
+norm an isomorphism and extension after norm multiplication by
+three, contradicting injectivity. Thus \(\gamma\) acts by
+\(1+3^{k-1}u\) with \(k\ge2,\ u\ne0\bmod3\), the nontrivial
+solutions of the cube equation. Coinvariants give \(k-1=e\).
+Evaluating \(\Theta\) at this scalar modulo \(3^{e+1}\) gives
+\(2h+3^e u a=0\), proving (16).
+
+Finally \(\gamma\) acts on the two cyclic targets modulo nine by
+\(4^2=7=1-3\) and \(4^4=4=1+3\), respectively. By (18) a
+surjection exists just when \(F_t(-3)\) or \(F_t(3)\), respectively,
+vanishes modulo nine. In each case every one of six unit images
+of the generator works. This proves (15). \(\square\)
+
+Write \(E\) for existence of the elementary abelian quotient.
+The alternatives on \(H=3\) are exhaustive.
+
+| Base order | Coefficient | \(N_t\) | \(N'_t\) | \(E\) | Example \(n\) |
+|---|---|---:|---:|---:|---:|
+| \(e=1\) | \(a=b\) | 1 | 0 | 0 | 31 |
+| \(e=1\) | \(a=-b\) | 0 | 1 | 0 | 139 |
+| \(e=1\) | \(a=0\) | 0 | 0 | 1 | 211 |
+| \(e\ge2\) | \(a\ne0\) | 0 | 0 | 0 | 199 |
+| \(e\ge2\) | \(a=0\) | 1 | 1 | 1 | 1399 |
+
+In (3), \(C=0\) exactly for \(e\ge2\) by cyclicity, and \(D=0\)
+exactly for \(N'_t=1\). Indeed the second lift in the averaging
+proof of (3) has character \(\chi\nu/\omega=\chi\nu^4\bmod9\),
+pairing a nonzero scalar times \(D\), and the same exact local
+conditions. Its left kernel gives the reductions in (10) with
+that character. As \(N_t=1\) tests \(C+D=0\), the table also
+shows \(E=1\) exactly for \(C=D\) over \(\mathbf F_3\).
+Thus on \(H=3\) the valuation-one event is the disjoint union of
+
+* exactly one of \(9\mid h\) and first-layer rank growth, and
+* \(A_1=C_9\) with \(\gamma\) acting by four.
+
+The second case forces \(A_0=C_3\) by coinvariants. On \(G=1\)
+it is equivalent, within \(e=1,\ H=3\), to the local ninth-power
+test on the real fundamental unit in (5).
+
+## A one-sided coefficient estimate
+
+Use the following three choices of population \(P_i\) and weights.
+The two narrower populations distinguish the mirror ranks. Put
+\(m=(H-1)/2\) as in (6), and \(v_i=m w_i\).
+
+| \(i\) | \(P_i\) | \(w_i\) | \(\mu_i=\lim\mathbf E_X w_i\) |
+|---|---|---|---:|
+| \(*\) | \(H=3\) | \(m\) | \(1/2\) |
+| \(0\) | \(H=3,\ G=1\) | \((H-G)/2\) | \(1/3\) |
+| \(1\) | \(H=3,\ G=3\) | \((G-1)/2\) | \(1/6\) |
+
+Here \(w_i\) counts lines in \(Y\), respectively all, nontrivial
+at three, or trivial at three by reflection. Thus \(v_i\) counts
+pairs of a cubic field and such a line on the same discriminant.
+Define the two upper frequencies
+\[
+ \delta_i=\limsup_X\Pr_X(a=b\mid P_i),\qquad
+ \eta_i=\limsup_X\frac{\mathbf E_X[v_i{\bf1}_{a=b}]}{\mathbf E_Xv_i},
+\]
+setting the numerator summand to zero at \(H=1\).
+
+**Proposition (Coefficient thresholds).** Let \(p_i\) be the lower
+proportion in the whole progression satisfying \(P_i\), (2) and
+\(J'=1\). Then
+\[
+ p_i\ \ge\ \mu_i\left(\frac32(1-\eta_i)-\frac16\right)
+       \ \ge\ \frac{\mu_i}6(4-5\delta_i).                        \tag{19}
+\]
+It suffices to prove \(\delta_i<4/5\) or \(\eta_i<8/9\) for **any
+one** row. The stronger \(\delta_*<2/3\) would give \(p_*>1/18\).
+
+*Proof.* The moments used above give
+\(\mathbf E_X HG\to10/3\), since \(HG=G^2+2G^2j\) in the starting
+pool proof. Hence
+\[
+ \mathbf E_X[H w_i]\to4\mu_i,\qquad
+ \mathbf E_X v_i\to3\mu_i/2,\qquad
+ \mathbf E_X[w_i(J'-1)/2]\to\mu_i/6 .
+\]
+For the middle row subtract the last row from the first.
+Pointwise \(w_i(9-H)/6\le{\bf1}_{P_i}\le w_i\), so
+\(\liminf\Pr_X(P_i)\ge5\mu_i/6\) and the upper limit is at most
+\(\mu_i\). Also
+\[
+ v_i{\bf1}_{a\ne b}
+   ={\bf1}_{P_i,\ a\ne b}
+   =w_i{\bf1}_{a\ne b} .
+\]
+Indeed higher ranks force equality and on \(H=3\) each relevant
+weight is one. Thus the lower mean of the middle term is exactly
+\(3\mu_i(1-\eta_i)/2\), at least \(5\mu_i(1-\delta_i)/6\).
+The doubled exceptions cost at most \(\mu_i/6\) by the last mixed
+moment. This proves (19). \(\square\)
+
+For the full row the single-occurrence bound in (13) gives
+\(\delta_*<4/5\) by dividing its strict upper bound \(1/3\) by
+the lower mass \(5/12\). Conversely \(\delta_*<2/3\) gives the
+single-occurrence bound by the upper mass \(1/2\). The marked
+criterion \(\eta_*<8/9\) is equivalent to the full cosine criterion
+in (6), since both ask for lower mass greater than \(1/12\) with
+\(v_3(B(t))=1\). In first-layer terms it would already suffice to
+count \(A_1=C_9,\ \gamma=4\) alone with lower mass above \(1/12\),
+or to prove that exactly one of \(9\mid h\) and rank growth occurs
+on a lower fraction above \(1/5\) of \(P_*\). The latter test uses
+no choice of generator.
+
+### What the marked count supplies
+
+One can use the primitive marks before removing them. In
+[Bhargava, Theorems 4–6 and Proposition 8](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=8)
+give a pair the extra weight \({\bf1}_{a=b}\), constant on its marks.
+Keep both signs of a virtual unit, giving the same factor two in
+the numerator and denominator. For the two restricted rows use
+the local cube class of the virtual unit. The following comparison
+does not require a counting theorem for the extra weight.
+
+Indeed use the normalized imaginary quadratic lattices and primitive
+sums in the [mark removal argument](HECKE_THREE_SELMER_AVERAGES.md#a-character-and-a-virtual-unit-at-the-same-split-prime),
+now without a residue restriction on the marking vector. For a
+nonnegative smooth discriminant weight away from zero and a fixed
+smooth mark weight of positive integral, divide by the mark scale
+\(R^2\) and the common archimedean constant. On lattices with
+shortest length at least \(\epsilon\) the resulting weight per lift
+tends uniformly to one by summing the eight primitive residue classes.
+The total multiplicity is \(O(X)\). On thinner nonidentity lattices
+the primitive weight stays bounded by the triangle argument and
+the total multiplicity is \(O(X\epsilon^2)+o(X)\) by Theorem 4.
+The identity has no qualifying mark for fixed \(R\) and large \(X\).
+Thus the absolute error divided by \(X\) tends to zero in the order
+\(X\to\infty\) (upper limit), \(R\to\infty\), \(\epsilon\downarrow0\).
+The same domination works for interval cutoffs by smooth approximation
+and the unrestricted second moment. In particular a strict saving
+from \(8/9\) uniform as \(R\) grows in the marked ratio suffices.
+Theorem 6 allows fixed congruences on the first cubic and the marked
+coefficient. The extra test (17) varies with the discriminant.
+
+The [abstract distribution above](#density-and-a-signed-cubic-count)
+shows exactly where this argument stops. On \(H=3\) assign \(e=1\),
+\(a=b\) when \(J'=1\) and \(a=-b\) when \(J'=3\).
+On \(H=9\) take \(a=b=0\). This gives
+\(\delta_i=4/5,\ \eta_i=8/9\) in **all three rows**, and no simultaneous
+success. These are formal assignments consistent with the displayed
+size moments and the rank-one alternatives. They say nothing about
+realization by fields. A strict improvement needs arithmetic information
+beyond those moments.
+
+### Comparison with first-layer heuristics
+
+[Ellenberg–Jain–Venkatesh, Conjecture 1.3 and §2.3](https://www.math.ias.edu/~akshay/research/ejv.pdf)
+model the Iwasawa \(\lambda\)-invariant. On \(H=3\), (18) gives
+\(\dim A_1/3A_1=\min(3,\lambda)\) where \(\lambda\) is the order
+of \(\overline F_t\) at zero. Thus \(\lambda=1\) detects a nonzero
+coefficient, leaving its sign undetermined. Compare
+[Kundu–Washington, §§5–7, especially Proposition 7.1](https://arxiv.org/pdf/2410.06193)
+and [Jha–Kundu–Laxmi–Washington, Corollary 5.2, Heuristics 6.1–2 and (9)–(10)](https://arxiv.org/pdf/2610.10452v1)
+for nonsplit primes and cyclic nontrivial base group.
+
+For orientation, apply their inverse module automorphism weights
+**heuristically** at fixed \(e\), fixing the arithmetic generator.
+In the first-layer list write \(S=1+\gamma+\gamma^2\). The modules
+with relations \(T^r+c3^{e-1}S\), \(r\ge1,\ c=1,2\), have weights
+\(1/(2\cdot3^{e+r-1})\) each. Indeed the determinant of multiplication
+by the relation on \(R_1\) has valuation \(e+r\), by the three
+character values. Automorphisms of the cyclic quotient are its units,
+a fraction \(2/3\) since the residue field is \(\mathbf F_3\).
+For \(r=1\) the cyclic groups have \(\gamma=1-c3^e\), by evaluating
+the relation modulo \(3^{e+1}\). For \(r>1\) the rank grows by
+reduction modulo three. Normalizing at fixed \(e\) gives mass
+\(1/3\) to each cyclic action and \(1/3\) to growth. Thus (15)
+selects mass \(1/3\) for every fixed \(e\), the \(c=1\) action
+if \(e=1\) and growth otherwise. These weights are conjectural
+on the progression. Even estimates at each fixed \(e\) would need
+control of the tail to justify averaging over \(e\).
+
 **Open question (Positive density).** Prove positive lower density
 for \(v_3(B(t))=1,\ J'=1\). The bound (13) is equivalent to the
 signed estimate \(\limsup\mathbf E_X W<1\). The single-occurrence
 variant of (13) or the cubic-field bound in (6) also suffices.
-These strict estimates remain open here.
+Equivalently for the full cosine test, seek a marked coefficient
+frequency below \(8/9\). The rank-one frequency below \(4/5\)
+in either mirror population also suffices by (19). These strict
+estimates remain open here.
 
 ## Exact controls and scope
 
@@ -807,16 +1118,29 @@ gp -q -f -s 64M research/arithmetic/hecke-slice-profiles/replay/three_primary_tw
 
 It checks the five rows by certified class groups, fundamental units
 and the two finite formulas for \(B\), together with the cancellation
-at 31. It also checks (10) directly on seven sextic fields. Let
-\(N'_t\) denote the analogous count with \(\lambda_\Omega^4=\nu^4\).
-The same descent and discriminant proof applies to \(\chi_t\nu^4\)
-in place of \(\lambda_t\), with no assertion identifying its count
-with \(T_9\).
+at 31. It also checks both versions of (10) directly on eleven
+certified sextic fields. Here \(a\) comes from (17), computed
+independently of (1) and the class group action.
 
-| \(n=-t\) | \(7\) | \(31\) | \(139\) | \(199\) | \(1399\) | \(5827\) | \(4027\) |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| \(6N_t\) | 0 | 6 | 0 | 0 | 6 | 0 | 18 |
-| \(6N'_t\) | 0 | 0 | 6 | 0 | 6 | 6 | 18 |
+| \(n=-t\) | \(a\) | \(6N_t\) | \(6N'_t\) | \(\dim A_1/3A_1\) | Elementary surjections |
+|---:|---:|---:|---:|---:|---:|
+| 7 | 2 | 0 | 0 | 0 | — |
+| 31 | 2 | 6 | 0 | 1 | 0 |
+| 139 | 1 | 0 | 6 | 1 | 0 |
+| 199 | 1 | 0 | 0 | 1 | 0 |
+| 211 | 0 | 0 | 0 | 2 | 6 |
+| 1399 | 0 | 6 | 6 | 2 | 6 |
+| 5827 | 2 | 0 | 6 | 1 | 0 |
+| 4027 | 0 | 18 | 18 | 2 | — |
+| 247 | 2 | 0 | 6 | 1 | 0 |
+| 1219 | 1 | 6 | 0 | 1 | 0 |
+| 2515 | 0 | 0 | 0 | 2 | 6 |
+
+The last three rows have \(n\equiv4\bmod27\) and full class numbers
+\(6,2,4\) for discriminants \(-n,3n,24n\), respectively. Thus
+\(b=1,\ G=J'=1\), and the same marked data at three through 27
+can be matched by the argument after (5). All three coefficient
+residues occur even with these data fixed.
 
 In detail, for \(z=\zeta_9+\zeta_9^{-1}\) use the generator
 \(\sigma:(w,z)\mapsto(-w,z^2-2)\) of \(\Delta\). On the certified
@@ -832,6 +1156,15 @@ the action test really changes the answer. At \(4027\) one has
 \(\mathrm{Cl}(K)=C_3^2\) and \(B(t)=-92772\) of valuation three.
 By (4) this forces \(A=C_9\oplus C_3\) and hence 18 elements of
 order nine, agreeing with the three fields over one cubic class.
+
+The checker tests the augmentation and action of (17), norm
+coinvariant order, the congruence with (1), and (16) when applicable.
+In the last column it counts both nonzero reductions on \(H=3\)
+and skips other ranks. Put \(T=C^2-1\). Enumerate rows \(v\)
+modulo three killing \(D,T^2,C^3+1\) with \(vT\ne0\).
+The map is \(vT+\epsilon v\), so this counts exactly the indicated
+surjections. When one exists there are six by (18), one for each
+unit of the target.
 
 These are internal finite checks. They do not estimate the
 limiting proportion or independently verify the external theorems.

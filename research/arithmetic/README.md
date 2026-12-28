@@ -3579,6 +3579,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Primitive stable-line classes and nonic fields with prescribed cubic action | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | The nonic counting threshold and the sufficient count of discriminants occurring once | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Nonic counts with relative ramification and a restriction on counting by induction | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| The linear Iwasawa coefficient from the first cyclotomic layer and the two cubic actions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
+| One-sided Iwasawa coefficient criteria in each mirror rank and over marked cubic pairs | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Mixed pairing cancellation, matched local data and the two cubic actions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Scalar Selmer reduction at every positive even Tate twist | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |

@@ -119364,11 +119364,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Ray class argument using fixed-congruence first and second moments. The lower-bound family is disjoint from (8), and supplies no lower bound for the unramified count.
 
-### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
+### ARITH-HECKE-THREE-PRIMARY-IWASAWA
 
-[Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+[The linear Iwasawa coefficient from the first cyclotomic layer and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 
-**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. The certified sextic quotient counts for n=7,31,139,199,1399,5827,4027 distinguish the two actions at 139 and give three counted fields at 4027.
+**Exact scope:** Squarefree t=−n<0 with n≡7 mod 12. Write h=h(−n), F(4ˢ−1)=L₃(s,χ₃ₙ), a=F′(0) mod 3 and b=2h/3 mod 3 when 3 divides h. For three-rank one the two nonic counts are the indicators of a=b and a=−b. Vanishing of a is equivalent to first-layer rank growth and to the elementary abelian lift of a nonzero norm character. Otherwise the cyclic action gives the signed residue by (16).
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -119376,7 +119376,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** PARI/GP 2.15.4, five certified quadratic triples, both finite formulas, direct symbols at 31 and enumeration of equivariant surjections on seven certified sextic class groups. No extrapolation.
+**Verification limits:** Written argument using the Mazur–Wiles characteristic ideal, norm control, no minus capitulation and the two specializations of the first-layer quotient. The first layer gives the derivative modulo three. No distribution is assumed.
+
+### ARITH-HECKE-THREE-PRIMARY-COEFFICIENT-COUNT
+
+[One-sided Iwasawa coefficient criteria in each mirror rank and over marked cubic pairs](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+
+**Exact scope:** Squarefree t=−n<0 with n≡7 mod 12. Order by n. For any one of H=3, (H,G)=(3,1) or (3,3), the lower simultaneous proportion satisfies (19). Either an upper conditional frequency of a=b below 4/5 or a corresponding upper marked frequency below 8/9 suffices. Both constants are attained simultaneously in an abstract model of the stated size moments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The mark removal comparison uses absolute bounds for the extra indicator. No saving over the thresholds follows here. The fixed-order module weights are heuristic.
+
+### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
+
+[Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. Eleven certified sextic examples cover all five rank-one alternatives and three fields at 4027. For 247, 1219, 2515 the residue modulo 27 and three full class numbers agree while a takes all three residues.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4, five quadratic unit tests, direct symbols at 31, eleven certified first-layer groups with both actions, the character sum (17), and the elementary abelian lifts on rank one. No extrapolation.
 
 ### ARITH-HECKE-TATE-SCALAR-REDUCTION
 
@@ -122616,6 +122644,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN | gap | open / partial | The asymptotic basis order of zero together with the primes congruent to 1 modulo 6 is exactly seven. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): PrimeBasisDichotomy at L=6 |
 | ARITH-EISENSTEIN-MACROSCOPIC-VALUE-COUNTS | claim | proved / partial | For every fixed interval I in[0,1] of positive length and every nu>0, all sufficiently large admissible pure or prescribed mixed targets have >>_(I,nu) n/(log n)^(log4+nu) distinct ordered value pairs with first actual summand in nI. A compact interior subinterval supplies coordinate mass from EisAngle; the higher-moment/Holder transfer gives the unweighted lower count. This includes thirds balance but does not prove an unweighted angular equidistribution law or a numerical onset. | [arithmetic/EISENSTEIN_POINTWISE_VALUE_COUNTS.md](arithmetic/EISENSTEIN_POINTWISE_VALUE_COUNTS.md): Corollary EisMacroscopicCounts; compact interior subinterval and Holder transfer |
 | ARITH-HECKE-KUMMER-431-COMMON-TEMPLATE | claim | proved / partial | On the same positive-density set P₀ of the boundary theorem, the enlarged return moduli allow both full exceptional diagonals, the real factor and every full local factor at primes of P₀ simultaneously. | [arithmetic/HECKE_KUMMER_DENSITY.md](arithmetic/HECKE_KUMMER_DENSITY.md): Corollary (One template for both diagonals). |
+| GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT | gap | open / partial | Squarefree t=−n<0 with n≡7 mod 12. Ordered by n, is the limsup frequency of F′(0)≡2h(−n)/3 mod 3 strictly below 4/5 conditional on at least one of H=3, (H,G)=(3,1) or (3,3)? Here F(4ˢ−1)=L₃(s,χ₃ₙ). | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Proposition (Coefficient thresholds), (19) and What the marked count supplies |
 | ARITH-HECKE-MS-FLAT-DEPTH | claim | proved / complete | For the split odd-class-number prime systems of Theorem B.1 of Volume I, paper 1 and eligible repeated-root systems of Theorem I.1.5.3 fix all tame marks to one in characteristic two. Let h=r or j (j=2 for unequal bits) and X=x or c. Removing the dyadic mark and both ordinary equations while keeping finite flatness, determinant, ramification and tame equations gives F2[X]/X^(h+1). The ideal of dyadic trace differences is the socle, generated by X^h for tau paired with any Frobenius lift. The ordinary trace image is its quotient, and adjoining the mark adds one socle line. The terminal defining system has zero global matrix Massey power in degree h. Finite flatness excludes the next step. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex): th:flatdepth |
 | ARITH-HECKE-MS-FLIP-TOWER | claim | proved / complete | At heights r over 431 with 37 and r compatible additional primes, one product (U37+1)(T_l-T3) modulo the fourth radical power has r independent linear readings in six-dimensional quotients. Over the fixed abelian input the least relative governing degree for the readings is 2^r, a lower bound for the full product. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex): th:fliptower |
 | ARITH-HECKE-MS-INTEGRAL-SIGN-LATTICE | claim | proved / complete | For squarefree N>4 congruent to 7 modulo eight, an odd-order nontrivial class character of Q(sqrt(-N)) trivial above two, and t>=0 distinct added odd inert primes, let O=W(k) for the residual trace field. Set b=omega(N)-1, h=b+t, d=2\|P\|/2^b for the quadratic 2-class group P. The full sign group G is the product of the original Fricke w and a complement H including the added signs. On the simultaneous new order or its cusp lattice of rank D there are a=(D-2^h d)/2^(h+1)>0 regular O[G] summands and d copies of O[H] with w acting by (-1)^(t+1). The simultaneous sign congruence group has a binom(h+1,i)+d binom(h,i) copies of O/2^i for 1<=i<=h+1. Imposing all signs gives torsion k^d precisely for the opposite w value. Each joint projector has denominator 2^(omega(N)+t). | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/lattices.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/lattices.tex): th:signlattice |
@@ -122671,6 +122700,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-BUDGET-988-RETARGETED-REWEIGHTING | claim | proved / partial | At radical budget 9880003/10000000, the exact reweighted upper exponent is 53499028958498837/100000000500000000. The sparse strict unit tree reweights to the larger 10700004015481863/20000009240000000. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Reweighting the \(247/250\) certificate |
 | ARITH-ABC-BUDGET-989-RETARGETED-REWEIGHTING | claim | proved / partial | At radical budget 4945001/5000000, the exact reweighted upper exponent is 441830515859/825857500000. The sparse strict unit tree reweights to the larger 5350002010845621/10000004620000000. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Reweighting the \(989/1000\) certificate |
 | ARITH-ABC-BUDGET-990-RETARGETED-REWEIGHTING | claim | proved / partial | At radical budget 9900001/10000000, the exact reweighted upper exponent is 213996134798720789/400000197200000000. The sparse strict unit tree reweights to the larger 10700004027900621/20000009240000000. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Reweighting the \(99/100\) certificate |
+| GAP-ARITH-HECKE-THREE-PRIMARY-MARKED-COEFFICIENT | gap | open / partial | Squarefree t=−n<0 with n≡7 mod 12. Ordered by n, does at least one of the three weighted limsup frequencies ηᵢ of (19) fall strictly below 8/9? The weights are m², m(H−G)/2 and m(G−1)/2 with m=(H−1)/2. | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Proposition (Coefficient thresholds), (19) and What the marked count supplies |
 | ARITH-HECKE-MS-KERNEL-MAP-26855 | claim | proved / complete | At 26855 set J=ker(theta on C), a=U131+T3^2, b=U41+T23^8, w=T23+1, z=T3 T23^4+1, q=z^2. The matrix of w^2 from J/J^2 to J^2 in bases a,b and ab,b^2 over F2[w,z]/(w^2,z^4) vanishes. The odd trace ring C of length 96 is presented by w^2a=w^2b=0, b^2=w^16, a^2=q w^16 and z^4=(1+q)w^16. In A, JA=J. For V=tr(FR) with R an order-three lift as in the paper, X=1+1/V, Z=1+T2/V, W=X^2+X^4+X^8+X^16 and B=(1+X)(1+z), the length-160 full block has the same relations in X replacing w and Z^2=WZ+W^2, Za=qB ab, Zb=q(ab+B b^2). | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex): th:kernel |
 | ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855 | claim | proved / complete | For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex): th:indecomp |
 | ARITH-HECKE-MS-FLAT-STOP | claim | proved / complete | For Theorem I.1.5.4 compute the length L of the relaxed ring by lifting over finite Galois quotients. The ordinary depth h is L-1 and equals the first precision with nonzero sheared lower entry, giving lengths 2(L-1) and 4(L+1) in the two families. The first nonzero trace coefficient uses arbitrary one-step matrix lifts of inertia and Frobenius differences. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex): cor:flatsearch |
