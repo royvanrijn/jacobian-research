@@ -42,9 +42,9 @@ at any finite selection of larger primes in \(S_i^*\).
 Thus the same fixed divisors may recur indefinitely. The size of the
 list is unrestricted, but (1) costs density zero for an infinite list,
 as proved below. The [one-sided boundary result](#an-unconditional-simultaneous-boundary-case)
-applies on the entire positive-density sets without (1). Using Dedekind
-ERH, the [boundary argument](HECKE_KUMMER_BOUNDARY.md) gives simultaneous
-full factors on subsets of the same positive densities.
+applies on the entire positive-density sets without (1). The
+[boundary and collision argument](HECKE_KUMMER_BOUNDARY.md) gives simultaneous
+full factors on subsets of the same positive densities without Dedekind ERH.
 
 Two different escape arguments are useful. The first uses just
 translations and units. The second proves the full-factor theorem
@@ -591,7 +591,7 @@ action with residues 1 on the elliptic groups fixes both curves.
 If the surviving reduction is outside \(\ell B(\mathbb F_q)\),
 a subsequent scalar divisible by \(\ell\) on that side has no
 preimage there. The [two boundary actions](HECKE_KUMMER_BOUNDARY.md#whole-disks-and-opposite-orientations)
-avoid this limitation using Dedekind ERH. They enter through an
+avoid this limitation without Dedekind ERH. They enter through an
 axis using the active characteristic, which is invertible on
 all earlier groups, then move the survivor by units.
 

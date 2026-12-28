@@ -9,7 +9,7 @@ for \(i=0\). Thus \(Y^1\) is the full nonzero Brauer diagonal at
 proved there.
 
 **Theorem (Simultaneous full factors at positive density).**
-Using Dedekind ERH, for each \(i=0,1\) there is a subset
+Without Dedekind ERH, for each \(i=0,1\) there is a subset
 \(P_i\subset S_i\) of the same positive natural density among primes
 such that every basic open meeting
 \[
@@ -19,17 +19,18 @@ contains rational chart points on infinitely many distinct common
 quadratic twists of positive rank on both sides. The set \(P_i\)
 is fixed before choosing the finitely many places and the precisions.
 
-The same lifting argument also gives a result **without Dedekind
-ERH**, using a much narrower zero-free strip. On the sign quotient
-let \(C_p^+\) be the orbit of the directions under unit multipliers,
+The proof uses [Liu's zero-free half-plane and Bhargava's splitting
+estimate](#one-possible-large-prime-per-group). The geometric step
+counts pairs of inputs whose translates have the same first
+abscissa. On the sign quotient let \(C_p^+\) be the orbit of the directions under unit multipliers,
 \(T^{\pm1}\) and \(G_*^{\pm1}\) from the
 [second presentation](HECKE_KUMMER_ESCAPE.md#the-second-presentation-of-the-surface).
 Let \(Z_p\) consist of all disks of \(C_p^+\) on both signs and
 **all disks of both origin curves**, axes included.
 
 **Theorem (Both boundaries and a common prime obstruction).**
-For each \(i\) there is a fixed \(P_i^0\subset S_i\) of the same
-positive natural prime density for which the preceding approximation
+On an intermediate family \(P_i^0\subset S_i\) of the same
+positive natural prime density, the preceding approximation
 and infinitude conclusion holds with \(Z_p\) in place of
 \(X(\mathbb Q_p)\). At every place of \(P_i^0\) where \(Z_p\) is
 a proper subset, there are a sign \(\sigma\in\{+,-\}\) and a prime
@@ -37,9 +38,13 @@ a proper subset, there are a sign \(\sigma\in\{+,-\}\) and a prime
 \[
                         p^{3/14}<\ell<p^{1/4}.                    \tag{0}
 \]
-In particular full factors are simultaneous throughout the subfamily
-avoiding (0) with this common divisibility. We do not have a positive
-lower density estimate for that subfamily without ERH.
+A further density-zero deletion gives \(P_i\) with \(Z_p=X(\mathbb Q_p)\).
+Indeed a missed component is closed under filling out rectangles of
+generators of the two cyclic subgroups. If there are few rectangles,
+the outputs of each must collide often. Summing the second moments
+over the input rectangles cancels the number of possible output
+rectangles. A height bound on these collisions then forces enough
+rectangles for the triple height bound to apply.
 
 There is also a separate sufficient condition, independent
 of the zero-free strip. Outside a density-zero deletion from \(S_i\),
@@ -47,7 +52,7 @@ one may use every prime at which all four smaller factors are
 \(\le p^\theta\), for any fixed \(0<\theta<1/8\). The deletion and
 the geometric proof of this criterion use neither zero-free input.
 
-The proof enters the boundary through the exceptional line at the two
+We enter the boundary through the exceptional line at the two
 origins. At the active prime \(p\) a power of \(p\) puts a direction
 into an axis disk. On the origin curve through that axis we can move
 the reduction anywhere using two elliptic group laws. The second law
@@ -133,9 +138,8 @@ as a Frobenius estimate.
 Here and below take \(x\le p<2x\) dyadic. Write
 \(L=\exp(\log x/\sqrt{\log\log x})\) as in the
 [uniform size bound](HECKE_KUMMER_UNIFORM.md#the-component-and-its-size).
-Thus \(m<x^{1/4}/L\) on the families. The following weaker input
-is used only for the common prime obstruction and the unrestricted
-boundary result.
+Thus \(m<x^{1/4}/L\) on the families. The following input supplies the
+factorization used both on the boundary and in the core.
 
 [Liu, v3, Theorem 1.1, p. 4](https://hexagonmath.org/pdf/2610.00655v3#page=4)
 gives the zero-free half-plane \(\Re s>B_{\rm tw}\) for the Dedekind
@@ -186,11 +190,13 @@ the first prime is bounded, and for the second prime in
 over doubling intervals. This proves the separation.
 
 Take \(P_i^0\) to be the [refined family](HECKE_KUMMER_ESCAPE.md)
-\(S_i^*\) after these and the density-zero deletions below, and a
-sufficiently large lower cutoff. For the geometric criterion alone
-use \(S_i^*\) and just the short-order deletion below. This latter
-family with the four bounds \(m\le p^{1/10}\) gives \(P_i\)
-under Dedekind ERH, independently of Liu's theorem.
+\(S_i^*\) after these deletions, the boundary deletions and the
+deletions through (0) below, with a sufficiently large lower cutoff.
+The [rectangle estimates](#the-second-moment-summed-over-input-rectangles)
+give the last deletion defining \(P_i\). For the geometric criterion alone
+use \(S_i^*\) and just the short-order deletion below. Under
+Dedekind ERH the four bounds \(m\le p^{1/10}\) on this latter family give a separate
+proof of the approximation theorem, independently of Liu's theorem.
 
 ## Two actions on one boundary line
 
@@ -590,41 +596,246 @@ prime weight is
 The remaining window up to \((2x)^{3/14}\) costs \(o(x/\log x)\)
 primes by the interval bound with modulus \(\ell\mid p-1\)
 and the reciprocal prime sum over this window. This proves (0).
-The rectangle bound does not reach \(1/4\). It would suffice
-to force \(\ell^{3} L^{-o(1)}\) such triples in a missed component.
 
-In particular it would suffice for a positive lower density result
-to bound the upper proportion of primes in each template satisfying
-the common divisibility in (0) strictly below one, relative to that
-template. For unchanged density a relative density-zero estimate
-would suffice. Merely summing the progression bounds over this
-fixed power window gives an absolute bound that need not be small
-compared with either template. There is no converse from common
-divisibility to a missed component.
+## Collisions on generator rectangles
 
-For example, write \(A_i(x)\) for the number of primes in
-\(\mathcal F_i\) in \((x,2x)\) and \(A_i(x;\ell)\) for those
-also \(1\bmod\ell\). A sufficient estimate, requiring only an
-upper bound in progressions inside the fixed nonabelian class, is
+Let \(x\le p<2x\) as before. Write \(s,v\) for the two input
+abscissae, with \(v=u+5/12\) in the depressed model, and
 \[
-  \sum_{x^{3/14}<\ell<(2x)^{1/4}} A_i(x;\ell)
-  \ \le\ (6+o(1)) A_i(x)
-        \sum_{x^{3/14}<\ell<(2x)^{1/4}}\frac1{\ell-1},           \tag{6}
+           \psi_s(v)=P(s,v)/Q(s,v)
 \]
-where the sums run over primes. By the prime number theorem the
-last sum tends to \(\log(7/6)<1/6\). A union bound leaves a positive
-fraction on every dyad, so the fixed subfamily avoiding the common
-prime has positive lower density. This would require much less
-information about the other factors of \(p-1\) than the large-\(Q\)
-route. Estimate (6) remains an open input here.
+for the first abscissa of \(T\), using the
+[coprime integral formula](HECKE_KUMMER_ESCAPE.md#the-torsion-obstruction).
+Off a fixed finite set of \(s\), the map has constant
+degree \(d\) with \(1\le d\le17\) and
+\[
+                         \psi_s(\infty)=s.                         \tag{6}
+\]
+Indeed the degree and nonconstancy were proved there. For (6) take
+\(\rho=G(v)/F(s)\) and scale the second coordinate of the pencil
+by \(\rho^{-1/3}\) as \(v\to\infty\). The limit \(V^3=F(X)\) is
+smooth. The three matched points now lie on \(V=0\), so their sum
+minus the line class specializes to zero. Translation fixes the
+limiting point, whose first abscissa is \(s\). This gives (6) over
+the generic \(s\). Exclude the zeros of a fixed nonzero integral
+polynomial in \(s\) obtained by multiplying \(F(s)\), the resultant
+of the degree-\(d\) homogenizations of \(P,Q\) in \(v\) and the
+leading coefficient of \(Q\) in \(v\). Call the remaining \(s\) regular. The same
+facts hold modulo all sufficiently large primes, with \(O(1)\)
+excluded values. On a regular row the formula agrees with the first
+projection of the translation wherever the pencil is smooth by
+equality of morphisms on the common domain.
+
+Put \(B=\exp(\log x/(\log\log x)^{3/4})=L^{o(1)}\). For any prime
+\(x^{0.1254}<\ell\le x^{1/4}/L\), consider **all** generator
+rectangles \(R\) on the two unit twists with orders
+\[
+       a=\ell a_0,\qquad b=\ell b_0,\qquad 1\le a_0,b_0\le B .
+\]
+Each rectangle is the product of the abscissae of generators of
+one cyclic subgroup on each side, on the same twist. Distinct
+rectangles are disjoint since the abscissae determine the twist
+and the subgroups. The templates give \((a,122)=(b,30)=1\).
+We take \(x\) large enough that \(B<\ell\).
+Each rectangle has \(\varphi(a)\varphi(b)/4=\ell^2 L^{o(1)}\)
+entries, with a lower bound \(\ell^2 L^{-o(1)}\).
+
+### Nonvanishing for two inputs
+
+Over \(\overline{\mathbb Q}\) take distinct regular \(E\)-torsion
+abscissae \(s,t\) of order \(a\). Write \(v(U)\) for the abscissa
+of an \(A\)-point \(U\) of order \(b\), and take \(U'=[k]U\)
+with \((k,b)=1\). We claim
+\[
+  P(s,v(U))Q(t,v(U'))-P(t,v(U'))Q(s,v(U))\ne0.                 \tag{7}
+\]
+The two first inputs need not lie in one subgroup for this claim.
+
+Suppose the determinant vanished. By the
+[inertia argument at 61](HECKE_KUMMER_ESCAPE.md#the-torsion-obstruction),
+over the field of \(E[a]\) the conjugates of the \(\ell\)-part of
+\(U\) run over the \(\ell^2-1\) nonzero points of \(A[\ell]\).
+Indeed \(61\nmid a\), and for these large \(\ell\) the conjugates
+of the inertia transvection have at least two fixed lines by
+irreducibility. They fix \(E[a]\) and their powers generate the
+two elementary subgroups. The part of \(U\) killed by \(b_0\) has
+at most \(b_0^2\) images. Thus there is one \(W\in A[b_0]\) for
+which at least \((\ell^2-1)/b_0^2\) distinct \(V\in A[\ell]\)
+give conjugates \(W+V\). The corresponding second points are
+\([k]W+[k]V\). No independence at the small levels is needed.
+
+Choose nonzero integers \(i,j\) of absolute value at most
+\(\lceil\sqrt\ell\rceil\) with \(j\equiv ki\bmod\ell\).
+For instance two of the residues \(kn\), \(0\le n\le
+\lceil\sqrt\ell\rceil\), lie in one of \(\lceil\sqrt\ell\rceil\)
+equal subintervals of \([0,\ell)\). Put \(V=[i]Z\) on \(A[\ell]\).
+The two maps on \(A\)
+\[
+      Z\longmapsto \psi_s(v(W+[i]Z)),\qquad
+      Z\longmapsto \psi_t(v([k]W+[j]Z))
+\]
+agree at all the indicated points by conjugating the vanishing
+and using regularity. Their degrees are \(2di^2,2dj^2\). If distinct, the
+pullback of the diagonal has degree \(2d(i^2+j^2)=O(\ell)\),
+smaller than \((\ell^2-1)/B^2\) for large \(x\). Hence they
+agree identically, and \(j=\epsilon i\) for \(\epsilon=\pm1\).
+
+Write \(H_s=\psi_s\circ v\) and similarly for \(t\). Evenness and
+surjectivity of \([i]\) give
+\[
+             H_s(Y)=H_t(Y+D),\qquad D=[\epsilon k]W-W .
+\]
+Replacing \(Y\) by \(-Y\) shows that \(2D\) is a period of \(H_t\).
+As \(D\) has odd order, \(D\) itself is a period. Thus
+\(H_s=H_t\). Evaluating at the origin gives \(s=t\) by (6),
+a contradiction. This proves (7).
+
+### The second moment summed over input rectangles
+
+For a rectangle \(R\) let \(r_R(L_1,L_2)\) count its entries
+whose \(T\)-images are affine with cyclic subgroups \(L_1,L_2\)
+and both orders in \(\ell[1,B]\), meaning multiples
+\(\ell c\) with \(1\le c\le B\). Include the twist in the labels.
+For this count one may retain any subset of the eligible inputs.
+
+**Proposition (Rectangle collision bound).**
+After a density-zero deletion, simultaneously for every indicated
+\(\ell\) and every collection \(\mathcal R\) of \(M\) distinct
+rectangles at \(p\),
+\[
+ \sum_{R\in\mathcal R}\ \sum_{L_1,L_2} r_R(L_1,L_2)^2
+       \ \ll\ L^{o(1)}\left(M\ell^3+\frac{\ell^4}{L^2}\right).    \tag{8}
+\]
+On the same primes the number of eligible inputs over **all**
+rectangles is at most \(\ell^3/L^2\).
+
+To prove this, count ordered pairs \((s,v),(t,w)\) within one
+rectangle with regular \(s\ne t\) and equal finite first output.
+Let \(C_{p,\ell}\) be their total over all rectangles, without any
+restriction on the second output. Each gives a zero of (7) modulo
+the chosen place. Indeed prime-to-\(p\) torsion lifts uniquely
+at that place on the untwisted curves over the algebraic closure,
+and the two generators on each side still generate the same
+subgroup. Changing signs does not affect the equations. Regular
+reductions lift to regular first inputs.
+
+For fixed orders \(a,b\), the list in characteristic zero has at
+most
+\[
+                  a^2\varphi(a)\, b^2\varphi(b)
+\]
+ordered point quadruples. Choose one point on each curve and
+then a unit multiple on each. This is the saving from imposing
+the **input** rectangle in the collision correspondence. Restrict
+to distinct regular first abscissae, a Galois-stable condition.
+The nonzero determinants (7) have bounded logarithmic height by
+duplication and the fixed polynomial formula. The
+[weighted product formula](HECKE_KUMMER_ESCAPE.md#counting-bad-reductions-with-multiplicity)
+therefore gives
+\[
+        \sum_{x\le p<2x} C_{p,\ell}\log p \ll \ell^6 L^{o(1)},    \tag{9}
+\]
+summing over the permitted orders and restricting to the template
+primes. In detail the sum of positive valuations over the list
+is independent of the place over \(p\). Averaging with local degrees
+bounds its total prime weight by the sum of heights. Each counted
+reduction uses at least one unit of valuation by integrality of
+the finite abscissae and unramifiedness. No ordered pair is counted
+in two input rectangles.
+
+Let \(N_{p,\ell}\) be the number of eligible inputs. The same
+bound (9) holds for \(N_{p,\ell}\) by the
+[nonzero triple formula](HECKE_KUMMER_ESCAPE.md#the-torsion-obstruction)
+with input orders \(a,b\) and first output order \(j\in\ell[1,B]\).
+There are at most \(a^2b^2j^2\) triples per choice of orders,
+and distinct input pairs give distinct triples. Even on an
+exceptional row the cross-multiplied identity holds by regularity
+of \(T\). The first output order is prime to \(122\), as required
+in that argument.
+Deleting primes where either count exceeds \(\ell^3/L^2\) for any
+\(\ell\) costs total log weight at most
+\[
+              L^{2+o(1)}\sum_{\ell\le x^{1/4}/L}\ell^3
+                    \ll x L^{-2+o(1)}=o(x).
+\]
+Thus the deletion has prime density zero.
+
+On one rectangle first omit the \(O(\ell B)\) entries on excluded
+rows. For the remaining eligible inputs write \(c_R(z)\) for the
+multiplicity of a first output abscissa \(z\). In
+\(\sum_z c_R(z)^2\) the terms with \(s=t\) cost \(O(d|R|)\),
+since a regular row has degree \(d\). The others sum to at most
+\(C_{p,\ell}\) across the collection. For a fixed first output
+subgroup there are at most \(\ell B\) possible abscissae, and
+different first subgroups give disjoint sets of them. Summing
+over the second labels before squaring can only enlarge the
+moment. Cauchy–Schwarz on the first abscissae therefore bounds
+the moment on the regular rows. Writing \(Z(L_1)\) for the
+generator abscissae, the bound is
+\[
+  \sum_{L_1}\left(\sum_{z\in Z(L_1)}c_R(z)\right)^2
+                  \le \ell B\sum_z c_R(z)^2 .
+\]
+Reinstate the excluded inputs using \((a+b)^2\le2a^2+2b^2\).
+Summing over \(R\) now gives the upper bound
+\[
+   2\ell B\left(d\sum_R |R|+C_{p,\ell}\right)+O(M\ell^2 B^2),
+\]
+which proves (8).
+
+The estimate gives the \(\ell^{3+o(1)}\) scale on average when
+\(M\ge\ell/L^2\). For smaller collections we keep the second term
+of (8). This does not give a uniform \(\ell^{3+o(1)}\) bound for
+a prescribed single rectangle.
+
+### Closure forces expansion
+
+Fix a missed component on \(P_i^0\) and use the \(\ell\) found
+from its maximal order \(h\) in (5). In particular
+\(x^{0.1254}<\ell\le x^{1/4}/L\). To check the cofactor loss,
+let \(D\) bound the number of row and order classes for one output
+and put \(U=h/\varphi(h)\). A retained class in the first sweep
+has size \(\gg h/(UD)\). Comparing with (4) for \(k=h,\ j\le h\)
+gives \(h\ll (UD)^3\gcd(j,m)\le (UD)^3m\).
+As \(m/\ell\le\exp(\sqrt{\log x})\) and
+\(UD=\exp(O(\log x/\log\log x))\), we have \(h/\ell\le B\)
+for large \(x\).
+
+Take **all** generator rectangles in the component with both
+orders in \(\ell[1,B]\). Write \(M\) for their number. At least
+one exists by the simultaneous retention in (5). Independent
+unit scaling puts the whole rectangle in the component once
+one entry belongs to it. Thus each eligible image belongs to
+one of the same \(M\) rectangles.
+
+On each of these rectangles fix the second input and vary the
+first through its generators. Its order lies between \(\ell\)
+and \(h\), so (4)–(5) for both outputs of \(T\) retain a fixed
+positive fraction together. Separation forces the same \(\ell\),
+and the upper bound \(h\) puts both orders in \(\ell[1,B]\).
+Thus for every \(R\) the sum of the \(r_R\) is at least
+\(\ell^2 L^{-o(1)}\), supported on at most \(M\) labels.
+Cauchy–Schwarz on each rectangle and addition give
+\[
+ \sum_{R,L_1,L_2} r_R(L_1,L_2)^2
+ \ \ge\ \frac{1}{M}\sum_R\left(\sum_{L_1,L_2}r_R(L_1,L_2)\right)^2
+ \ \ge\ \ell^4 L^{-o(1)} .
+\]
+The term \(\ell^4 L^{-2+o(1)}\) in (8) is negligible here.
+It follows that \(M\ge\ell L^{-o(1)}\). Consequently
+\(N_{p,\ell}\ge M\ell^2 L^{-o(1)}\ge\ell^3 L^{-o(1)}\),
+contradicting \(N_{p,\ell}\le\ell^3/L^2\). The core has no
+missed component on the remaining fixed families \(P_i\).
+This argument gives no upper density estimate for common
+divisibility itself. It needs no sieve inside a Frobenius class.
 
 ## Whole disks and opposite orientations
 
 Fix a finite increasing list from \(P_i^0\) or from the geometric
 criterion. Throughout the lifting proof use **core** to mean the
-disks over \(C_p^+\). This is the entire core in the geometric
-criterion, and also whenever (0) with the common divisibility is
-absent on \(P_i^0\). At each place distinguish
+disks over \(C_p^+\). This is the entire core on \(P_i\), under the geometric
+criterion, and whenever (0) with the common divisibility is absent
+on \(P_i^0\). At each place distinguish
 the following three disjoint unions of whole residue disks on the
 smooth model.
 
@@ -759,7 +970,8 @@ induction, with no restriction on the sequence of orientations.
 
 Chart density and the [real approximation and infinitude argument](HECKE_KUMMER_LOCALIZATION.md#precision-real-points-and-infinitude)
 inside finite opens finish the approximation assertions.
-For the ERH result take, for instance, \(\theta=1/10\) and use
+On \(P_i\) this proves the full theorem without Dedekind ERH.
+For the separate ERH route take \(\theta=1/10\) and use
 the four bounds with \(g(p)=\log p\). In particular the real
 approximation argument can shrink the finite opens off the finitely many torsion
 abscissae and off singular pencil members before changing real sign
@@ -772,6 +984,10 @@ obtains a power-saving exceptional count, independent alternating
 groups and density of every orbit for a finitely generated group
 on the CM self-product \(y^2=x^3-x\). His torsion count and passage
 from intermediate to long orders are relevant to the core argument.
+His §4 uses two torsion translates and reduction at three.
+In (7) the inputs vary in one rectangle and inertia at 61 gives
+a functional identity from a putative equality. The application of (8) uses
+closure under independent generator changes on the two curves.
 The present boundary has just one varying abscissa. Estimate (2)
 uses its two elliptic quotients. The conclusion here concerns
 rational approximation on positive-density sets for a distinct,
@@ -783,7 +999,7 @@ For the underlying formulas
 and templates the [graph check](HECKE_KUMMER_ESCAPE.md#evidence-and-scope)
 and the [uniform check](HECKE_KUMMER_UNIFORM.md#replay) were replayed
 internally with PARI/GP 2.15.4, including the direction formulas.
-Both passed in the earlier replay. The asymmetric estimate, counting
-with multiplicity and lift using \(C_p^+\) are written arguments.
+Both passed. The asymmetric estimate, the two-input nonvanishing
+argument, the second moment and the lift using \(C_p^+\) are written arguments.
 The GP checks do not certify them or any imported analytic input.
 Independent mathematical review remains open.
