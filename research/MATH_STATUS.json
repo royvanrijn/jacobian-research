@@ -174525,6 +174525,140 @@
             }
           ],
           "verification_note": "Internal proof and SageMath 10.9 replay at 79. Descent, coverage of the three geometric classes and the valuation argument await independent review. No independent replay or formal verification."
+        },
+        {
+          "id": "ARITH-PRESCRIBED-QUOTIENT-DENSITY",
+          "title": "Sharp density for a fixed elliptic curve or abelian surface",
+          "state": "proved",
+          "scope": "Fix a polarized complex abelian variety of dimension a=1 or 2 and a genus g≥2. With any fixed branches and at least c=ag−binom(a,2) moving branches, rational symplectic Hodge embeddings of its H¹ occur densely among real ones over varying configurations, with transverse fixed-map equations. This gives every surface in full hyperelliptic moduli. For an elliptic target any analytic submanifold of normalized configurations of dimension at least g suffices.",
+          "canonical_source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+              "locator": "PQ1, (1)–(2) and the analytic submanifold argument"
+            }
+          ],
+          "verification_note": "Local proof with rational symplectic approximation. No Zilber–Pink input. Qualitative density also fits general intersection results. No priority determination."
+        },
+        {
+          "id": "ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS",
+          "title": "Local denominator bounds for prescribed quotient maps",
+          "state": "proved",
+          "scope": "Near any good real frame of PQ1 one can approximate both the frame and configuration to O(1/n) with a common denominator O(n³) for an elliptic target or O(n⁷) for a surface. Product targets admit two equal-degree elliptic maps with orthogonal pullbacks.",
+          "canonical_source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+              "locator": "PQ2, two successive symplectic pairs and the product example"
+            }
+          ],
+          "verification_note": "Written rounding estimates with local constants. No optimality or primitivity assertion."
+        },
+        {
+          "id": "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS",
+          "title": "Hyperelliptic maps birational after every isogeny",
+          "state": "proved",
+          "scope": "For every complex abelian surface and every g≥2 a dense set in hyperelliptic moduli admits a generating unramified map equivariant for negation, birational onto its image after every target isogeny. Curves and maps can be taken over any algebraically closed subfield of C defining the surface.",
+          "canonical_source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+              "locator": "PQ3, tangent directions at Weierstrass points, fixed point count and descent"
+            }
+          ],
+          "verification_note": "Direct argument from an open condition on the pencil. No bound on fields of definition over number fields or explicit equation construction."
+        },
+        {
+          "id": "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS",
+          "title": "Uniform exceptional cover for prescribed abelian quotients",
+          "state": "proved",
+          "scope": "For any fixed complex abelian target of dimension 1≤a≤g and g≥2, put c=ag−binom(a,2) and d=min(r,2g−1) for 1≤r≤2g+2 moving branches. For d<c the quotient locus lies in a proper closed algebraic subset of uniformly bounded total Segre degree. For d=c outside such a subset the normalized solutions are countable and dense with full symplectic derived Mumford–Tate group on any nonzero complement and no common simple factor between complement and target.",
+          "canonical_source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+              "locator": "PQ4, (3)–(5) and normalization"
+            }
+          ],
+          "verification_note": "Uses Theorem 1.1 of the December 11 preprint in a fixed product embedding. Only containment is claimed below threshold. No independent review.",
+          "bounds": [
+            {
+              "quantity": "total degree of a proper exceptional cover for prescribed quotient incidence",
+              "domain": "normalized complex hyperelliptic branch space with g≥2, 1≤a≤g, 1≤d≤2g−1 and d<ag−binom(a,2)",
+              "parameters": {
+                "D": "universal paired graph degree",
+                "d": "number of independent moving branches",
+                "S": "fixed embedded product of two genus-g Siegel moduli spaces"
+              },
+              "sense": "upper",
+              "expression": "D d! binom(2d,d) F_S(D)",
+              "units": "Segre degree"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-PRESCRIBED-QUOTIENT-RECURSION",
+          "title": "Recursive bound with a whole solution as the fixed mark",
+          "state": "proved",
+          "scope": "For the cover in PQ4 the total degree can be bounded recursively from g and r alone. One solution serves as mark and the common section uses 2g moving tuples plus the marked tuple, before taking fibres.",
+          "canonical_source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+              "locator": "PQ5, projection retaining the mark and application of the B6 construction"
+            }
+          ],
+          "verification_note": "Uses the B6 transfer of the preprint’s §8 proof with a different repetition count. No numerical evaluation, listing procedure for transcendental targets or independent review."
         }
       ],
       "open_questions": [
@@ -176039,6 +176173,12 @@
           "kind": "verification",
           "question": "Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.",
           "source": "arithmetic/LONG_TWO_BRANCHES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
+          "kind": "verification",
+          "question": "Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.",
+          "source": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md"
         }
       ],
       "scope_notes": [
@@ -176311,7 +176451,8 @@
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
         "For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.",
-        "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open."
+        "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
+        "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -176747,7 +176888,8 @@
         "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
         "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
         "GAP-ARITH-LONG-TWO-BRANCH-SIX",
-        "VERIFY-ARITH-LONG-TWO-BRANCHES"
+        "VERIFY-ARITH-LONG-TWO-BRANCHES",
+        "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -535027,6 +535169,26 @@
             "locator": "Replay and open problem"
           }
         ]
+      },
+      {
+        "id": "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
+        "title": "Review prescribed quotient density and the marked exception argument",
+        "scope": "Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+            "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+            "locator": "Comparison and review"
+          }
+        ],
+        "next_action": "Check PQ1–PQ5 including the B6 transfer for 2g+1 tuples. Compare priority separately from theorem validity."
       }
     ],
     "implications": [
@@ -828835,6 +828997,83 @@
           "sha256": "357c109eac26be1537638f76d7b13dc5eaabfd41b3376e52ec7d9fe6b60a75d0",
           "locator": "Theorem LT15 (No gain on a double cover). and proof"
         }
+      },
+      {
+        "id": "RULE-ARITH-PRESCRIBED-QUOTIENT-DENSITY",
+        "premises": [
+          "SRC-ARITH-COMPLEX-BRANCH-PERIOD-DIFFERENTIAL"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-QUOTIENT-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "locator": "PQ1, (1)–(2) and the analytic submanifold argument"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS",
+        "premises": [
+          "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "locator": "PQ2, two successive symplectic pairs and the product example"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS",
+        "premises": [
+          "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "locator": "PQ3, tangent directions at Weierstrass points, fixed point count and descent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS",
+        "premises": [
+          "ARITH-PRESCRIBED-QUOTIENT-DENSITY",
+          "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+          "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+          "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+          "EXT-ARITH-COMPLEX-BRANCH-OPTIMA"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "locator": "PQ4, (3)–(5) and normalization"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PRESCRIBED-QUOTIENT-RECURSION",
+        "premises": [
+          "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS",
+          "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+          "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+          "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD"
+        ],
+        "conclusion": "ARITH-PRESCRIBED-QUOTIENT-RECURSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "locator": "PQ5, projection retaining the mark and application of the B6 construction"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -922662,6 +922901,15 @@
                 "ARITH-COMPLEX-BRANCH-EXCEPTIONS",
                 "ARITH-COMPLEX-BRANCH-PENCIL-FINITENESS"
               ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "PQ4, finite fibres as in B1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+                "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -967890,7 +968138,8 @@
           "urls": [
             "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L189-L271",
             "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L2792-L2863",
-            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L2943-L3227"
+            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L2943-L3227",
+            "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex#L763-L807"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -967934,6 +968183,25 @@
                 "EXT-ARITH-LONG-OPTIMA-LIST",
                 "ARITH-LONG-DOUBLE-OPTIMAL-POINTS"
               ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "PQ4, Theorem 1.1 in the product of two Siegel spaces",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+                "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "PQ5, Lemma 2.4, Theorem 7.6 and §8 via the B6 argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+                "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+                "ARITH-PRESCRIBED-QUOTIENT-RECURSION"
+              ]
             }
           ]
         },
@@ -967966,6 +968234,15 @@
               "nodes": [
                 "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
                 "ARITH-LONG-DOUBLE-OPTIMAL-POINTS"
+              ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "PQ4, generic flag orbits and the paired Jacobian map",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+                "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS"
               ]
             }
           ]
@@ -968029,7 +968306,8 @@
           "title": "Real moduli spaces and density of non-simple real abelian varieties",
           "citation": "O. de Gaay Fortman, November 13, 2021, Condition 1.1 and Theorem 1.5.",
           "urls": [
-            "https://www.math.ens.psl.eu/~odegaay/realabelianvarieties.pdf#page=2"
+            "https://www.math.ens.psl.eu/~odegaay/realabelianvarieties.pdf#page=2",
+            "https://arxiv.org/pdf/2008.12976#page=2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -968041,6 +968319,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-COMPLEX-BRANCH-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, injectivity on (1) in Condition 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
               ]
             }
           ]
@@ -968262,6 +968548,111 @@
               "nodes": [
                 "ARITH-ELLIPTIC-NOMES-AND-POINT",
                 "ARITH-ELLIPTIC-MARKED-POLES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRESCRIBED-QUOTIENT-LAZARSFELD-MARTIN",
+          "title": "Measures of association between algebraic varieties",
+          "citation": "R. Lazarsfeld and O. Martin, Selecta Math. 29 (2023), 46, Proposition 4.13.",
+          "urls": [
+            "https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.Martin.MOA.pdf#page=32"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected pp. 32–34 on the dense components with three-dimensional image in surface moduli.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, surface planes with dominant moduli map",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRESCRIBED-QUOTIENT-KHELIFA-URBANIK",
+          "title": "Existence and density of typical Hodge loci",
+          "citation": "N. Khelifa and D. Urbanik, arXiv:2303.16179v2, Theorems 1.9 and 3.5.",
+          "urls": [
+            "https://arxiv.org/pdf/2303.16179#page=11"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Definitions 1.8, 3.3–3.4, Theorems 1.9 and 3.5 and Remark 1.12 concerning constant factors and equality.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, constant marked factor",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRESCRIBED-QUOTIENT-KHELIFA",
+          "title": "On the distribution of mixed Hodge loci",
+          "citation": "N. Khelifa, arXiv:2603.20272v2, Definition 1.9 and Theorem 1.11.",
+          "urls": [
+            "https://arxiv.org/pdf/2603.20272#page=4"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the normal quotient criterion, Definition 4.20 and Theorem 8.6 for comparison with the pure marked variation.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, qualitative route by the normal quotient test",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRESCRIBED-QUOTIENT-ETEROVIC-SCANLON",
+          "title": "Likely intersections",
+          "citation": "S. Eterović and T. Scanlon, Forum Math. Sigma 13 (2025), e199, Theorem 3.3.",
+          "urls": [
+            "https://math.berkeley.edu/~scanlon/papers/Likely_intersections.pdf#page=13"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Convention 3.1, Definition 3.2, Theorem 3.3 and §4.1 on translates of homogeneous spaces.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, interior of the set of translating elements",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRESCRIBED-QUOTIENT-GAZAKI-LOVE",
+          "title": "Hyperelliptic curves mapping to abelian varieties and applications to Beilinson’s conjecture for zero-cycles",
+          "citation": "E. Gazaki and J. Love, arXiv:2309.06361v3, Theorems 1.3 and 3.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2309.06361#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the product and genus hypotheses, heuristic after Theorem 1.3 and compatibility after every isogeny in Theorem 3.2.",
+          "uses": [
+            {
+              "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+              "locator": "Comparison and review, every genus and the isogeny condition",
+              "role": "context",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS"
               ]
             }
           ]
@@ -1332969,6 +1333360,84 @@
           "gaps": [],
           "statements": [],
           "explanation": "Point counts, coefficient matrices and the complete three-row double cover test at 79."
+        },
+        {
+          "path": "arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md",
+          "sha256": "cd84c873c7eefbd039a9763b0553a3ea9ea0c0d7f54c84f3269c32597c16ef94",
+          "role": "proof",
+          "claims": [
+            "ARITH-PRESCRIBED-QUOTIENT-DENSITY",
+            "ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS",
+            "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS",
+            "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS",
+            "ARITH-PRESCRIBED-QUOTIENT-RECURSION"
+          ],
+          "dependencies": [
+            "SRC-ARITH-COMPLEX-BRANCH-PERIOD-DIFFERENTIAL",
+            "EXT-ARITH-COMPLEX-BRANCH-SIEGEL",
+            "SRC-ARITH-COMPLEX-BRANCH-MONODROMY",
+            "EXT-SERRE-HYPERELLIPTIC-POLARIZED-TORELLI",
+            "EXT-ARITH-COMPLEX-BRANCH-OPTIMA",
+            "EXT-ARITH-COMPLEX-BRANCH-PROJECTION",
+            "EXT-ARITH-COMPLEX-BRANCH-PERIOD-COMPARISON",
+            "SRC-ARITH-COMPLEX-BRANCH-PERIOD-RECORD"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PQ1 (Density with a prescribed embedding).",
+              "kind": "theorem",
+              "line": 56,
+              "title": "Theorem PQ1 (Density with a prescribed embedding).",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition PQ2 (A local approximation bound).",
+              "kind": "proposition",
+              "line": 160,
+              "title": "Proposition PQ2 (A local approximation bound).",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary PQ3 (Every genus on every surface).",
+              "kind": "corollary",
+              "line": 191,
+              "title": "Corollary PQ3 (Every genus on every surface).",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-SURFACE-MAPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem PQ4 (Uniform cover and the equality case).",
+              "kind": "theorem",
+              "line": 244,
+              "title": "Theorem PQ4 (Uniform cover and the equality case).",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-EXCEPTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition PQ5 (Recursive degree bound).",
+              "kind": "proposition",
+              "line": 367,
+              "title": "Proposition PQ5 (Recursive degree bound).",
+              "nodes": [
+                "ARITH-PRESCRIBED-QUOTIENT-RECURSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Prescribed Hodge frames, denominator estimates, generating maps on every surface, marked exceptions and recursive bounds."
         }
       ]
     },

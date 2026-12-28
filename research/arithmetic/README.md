@@ -3508,8 +3508,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Low-degree obstruction for Long’s genus pattern (2,2,3,3) | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Positive-rank parameters with four sections in all three rows | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Unramified double covers preserve rank four in the three LT14 examples | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
+| Sharp density for a fixed elliptic curve or abelian surface | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
+| Local denominator bounds for prescribed quotient maps | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
+| Hyperelliptic maps birational after every isogeny | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
+| Uniform exceptional cover for prescribed abelian quotients | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
+| Recursive bound with a whole solution as the fixed mark | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
 
-**Computed obligations:** 329 unresolved; 105 resolved within their exact scope.
+**Computed obligations:** 330 unresolved; 105 resolved within their exact scope.
 
 
 Scope limits:
@@ -3784,6 +3789,7 @@ Scope limits:
 - For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 - For the Gu–Li twists the first curve has rank zero and Sha[9]=C₃^16 ⊕ C₉² by descent. Rank one for the partner and finiteness use the accepted all-prime converse. The first three-primary exponent beyond nine is open.
 - In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.
+- A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.
 
 Tracked obligations (computed states):
 
@@ -4039,5 +4045,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](QUADRATIC_UNITARY_AVERAGE.md) — GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
+- **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

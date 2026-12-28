@@ -4652,7 +4652,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 329 unresolved; 105 resolved within their exact scope.
+**Computed obligations:** 330 unresolved; 105 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8156,6 +8156,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Low-degree obstruction for Long’s genus pattern (2,2,3,3)](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For each LT6 neighbour over Q with a disjoint new pair and arbitrary scalar, a map of degree at most four to the rational isogeny class on either octic bounds the sum of octic contributions by one. Multiplicity two forbids any rational elliptic involution on that octic. |
 | [Positive-rank parameters with four sections in all three rows](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | Each LT6 neighbour admits a disjoint quadratic toggle with positive-rank genus-one parameter, generic rank exactly four and positive sign on infinitely many distinct twists. Two and one independent octic contributions in either order would suffice for rank at least six given infinitely many rational parameters. |
 | [Unramified double covers preserve rank four in the three LT14 examples](arithmetic/LONG_TWO_BRANCHES.md) | proved | proved | For the three explicit LT14 choices of h,A,B the generic rank of the twist over the parameter curve is four over Qbar, unchanged on all three geometric étale double covers and on pullback by [2]. The mixed pair descends with the chosen rational lift and retains infinitely many distinct positive-sign twists. |
+| [Sharp density for a fixed elliptic curve or abelian surface](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | Fix a polarized complex abelian variety of dimension a=1 or 2 and a genus g≥2. With any fixed branches and at least c=ag−binom(a,2) moving branches, rational symplectic Hodge embeddings of its H¹ occur densely among real ones over varying configurations, with transverse fixed-map equations. This gives every surface in full hyperelliptic moduli. For an elliptic target any analytic submanifold of normalized configurations of dimension at least g suffices. |
+| [Local denominator bounds for prescribed quotient maps](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | Near any good real frame of PQ1 one can approximate both the frame and configuration to O(1/n) with a common denominator O(n³) for an elliptic target or O(n⁷) for a surface. Product targets admit two equal-degree elliptic maps with orthogonal pullbacks. |
+| [Hyperelliptic maps birational after every isogeny](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For every complex abelian surface and every g≥2 a dense set in hyperelliptic moduli admits a generating unramified map equivariant for negation, birational onto its image after every target isogeny. Curves and maps can be taken over any algebraically closed subfield of C defining the surface. |
+| [Uniform exceptional cover for prescribed abelian quotients](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For any fixed complex abelian target of dimension 1≤a≤g and g≥2, put c=ag−binom(a,2) and d=min(r,2g−1) for 1≤r≤2g+2 moving branches. For d<c the quotient locus lies in a proper closed algebraic subset of uniformly bounded total Segre degree. For d=c outside such a subset the normalized solutions are countable and dense with full symplectic derived Mumford–Tate group on any nonzero complement and no common simple factor between complement and target. |
+| [Recursive bound with a whole solution as the fixed mark](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | proved | For the cover in PQ4 the total degree can be bounded recursively from g and r alone. One solution serves as mark and the common section uses 2g moving tuples plus the marked tuple, before taking fibres. |
 
 Tracked obligations (computed states):
 
@@ -8411,6 +8416,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) — GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
+- **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 
 ## Combinatorics
 
