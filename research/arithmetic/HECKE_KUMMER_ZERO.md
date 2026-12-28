@@ -437,7 +437,7 @@ also caused rejection.
 
 ## Remaining scope
 
-The results leave valuation-one targets with even first index
+The table here leaves valuation-one targets with even first index
 beyond the stated torsion reductions and some mixed ramified
 products. For example a first reduction \(2G+T\) in the
 [nonzero-diagonal notation](HECKE_KUMMER_DIAGONAL.md#coordinates-on-the-whole-nonzero-locus)
@@ -446,5 +446,6 @@ outside the table. On the good \(t=ps\) model, odd first-factor
 multipliers preserve the order of its two-primary part and the
 cubic multipliers cannot increase that order. Obtaining arbitrary
 such pairs requires another supply of inputs or a different move.
-Full adelic density, independent review and independent replay
-remain open.
+The [four-Kummer and disk argument](HECKE_KUMMER_FOUR.md) supplies
+these inputs and finishes the two exceptional places. Full adelic
+density, independent review and independent replay remain open.

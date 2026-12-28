@@ -421,7 +421,7 @@ replay and mathematical review remain open.
 ## Remaining scope
 
 The result concerns the product where **both** old twists ramify.
-The [valuation-one gap](HECKE_KUMMER_ZERO.md#remaining-scope),
-including \(2G+T\), and uncovered products with a unit twist at
-one place still require an argument. Neither density one for the
-additional primes nor density in the full Brauer–Manin set follows.
+The [separate approximation argument](HECKE_KUMMER_FOUR.md) treats
+products with a unit twist, including \(2G+T\) against valuation
+one. Density one for the additional primes and density in the
+full Brauer–Manin set remain open.

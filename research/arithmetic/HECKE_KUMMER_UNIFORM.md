@@ -768,8 +768,9 @@ The separate problem at primes with rational two-torsion includes supplying the
 ordinary disks used in the graph argument and controlling the
 other exceptional lines. At the old places the
 [gluing pencil](HECKE_KUMMER_TRACE.md) handles both opposite
-ramified combinations by odd multipliers. Unit combinations
-including valuation-one cases such as \(2G+T\) remain open.
+ramified combinations by odd multipliers. The [two-place theorem](HECKE_KUMMER_FOUR.md)
+also covers the unit combinations at the old places, including
+valuation-one cases such as \(2G+T\).
 The positive-density regions and the earlier density-zero
 [full factors](HECKE_KUMMER_PERMUTATIONS.md) have different scopes.
 

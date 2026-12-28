@@ -171730,7 +171730,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-              "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+              "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
               "locator": "Theorem (Simultaneous zero regions)."
             }
           ]
@@ -171756,7 +171756,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-              "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+              "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
               "locator": "Corollary (Retaining additional binary conditions)."
             }
           ]
@@ -172782,7 +172782,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+              "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
               "locator": "Theorem (Single intersections)."
             }
           ]
@@ -172809,7 +172809,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+              "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
               "locator": "Theorem (Uniform direction orbit)."
             }
           ]
@@ -172836,7 +172836,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+              "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
               "locator": "Theorem (Simultaneous local regions)."
             }
           ]
@@ -172863,7 +172863,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+              "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
               "locator": "Proposition (Mixed ramified targets)."
             }
           ]
@@ -176113,7 +176113,7 @@
           "id": "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
           "title": "All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface",
           "state": "proved",
-          "scope": "For conductors 431 and 228442499, every pair of ramified chart targets at 61 and 8689 admits simultaneous approximation at arbitrary precision, including both orders of finite–origin and origin–close. The same P₀ of positive natural density, full real factor and infinitely many common positive-rank twists are retained under the boundary theorem’s analytic inputs. The valuation-one gap and full Brauer–Manin density remain open.",
+          "scope": "For conductors 431 and 228442499, every pair of ramified chart targets at 61 and 8689 admits simultaneous approximation at arbitrary precision, including both orders of finite–origin and origin–close. The same P₀ of positive natural density, full real factor and infinitely many common positive-rank twists are retained under the boundary theorem’s analytic inputs. The unit cases require a separate argument.",
           "canonical_source": "arithmetic/HECKE_KUMMER_TRACE.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/kummer_trace_431.gp",
           "artifact_hash": "sha256:d69866851c5d972ac8962e7040a132a0c10a31ba481808427c3e6b9aedfbbcac",
@@ -176131,8 +176131,63 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-              "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+              "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
               "locator": "Theorem (All pairs of ramified twists)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+          "title": "Prescribing the first generator modulo four on the valuation-one region",
+          "state": "proved",
+          "scope": "For conductors 431 and 228442499 with nonsquare units at 61 and 8689 and fixed local data at 2, 431 and infinity of odd–odd parity, a positive natural density subset has both ranks one with the prescribed generators. At each exceptional prime prescribe jT + 2εG modulo four independently for either bit j and ε, and either valuation-one binary class on the second side. This uses the accepted Selmer converse at two.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written comparison of reference four-Kummer lifts against the second Selmer space, using the restricted grid test and the accepted low-corank converse. No general law for marked four-Selmer groups is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+              "locator": "Theorem (Marked generators modulo four)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "title": "Brauer–Manin-compatible approximation at 61, 8689 and infinity",
+          "state": "proved",
+          "scope": "For the Kummer surface of conductors 431 and 228442499, every product open at 61, 8689 and infinity meeting the equal-invariant locus contains rational chart points on infinitely many distinct common twists of positive rank on both sides. This uses the accepted low-corank converse at two for four individual twists. Simultaneous control at arbitrary further places remains open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_disks_431.py",
+          "artifact_hash": "sha256:f25251e1102e4705b25dce17ff43ec016def87f5f406f43233ae6c44820d7ecd",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_disks_431.py",
+            "arithmetic/hecke-slice-profiles/replay/kummer_four_431.gp",
+            "arithmetic/hecke-slice-profiles/data/kummer_disks_431.txt",
+            "arithmetic/hecke-slice-profiles/data/kummer_four_431.txt",
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 and Python 3.12.3 checks of four Selmer bases and radicals, local characters, explicit points, all 112 labels, unit actions, exits and 96 affine types. The local lifting and coordination arguments are written. No independent review or replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+              "locator": "Theorem (Approximation at both exceptional primes)."
             }
           ]
         }
@@ -177257,8 +177312,8 @@
         {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
-          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining zero products with a unit twist at 61 or 8689, including valuation one. Can the simultaneous full factors on either diagonal have density one?",
-          "source": "arithmetic/HECKE_KUMMER_TRACE.md"
+          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The factors at 61, 8689 and infinity are covered. Can the simultaneous full factors on either diagonal have density one?",
+          "source": "arithmetic/HECKE_KUMMER_FOUR.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -177679,6 +177734,12 @@
           "kind": "verification",
           "question": "Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.",
           "source": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
+          "kind": "verification",
+          "question": "Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.",
+          "source": "arithmetic/HECKE_KUMMER_FOUR.md"
         }
       ],
       "scope_notes": [
@@ -177904,7 +177965,7 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
         "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. The summed rectangle moment gives simultaneous full local factors on fixed prime sets of unchanged positive natural density without Dedekind ERH (using Liu and Bhargava), one set for the entire nonzero diagonal and another for the proved zero regions at 61 and 8689. Both include the real place and infinitely many positive-rank common twists. The gluing pencil adds all pairs of ramified twists at 61 and 8689, including both opposite demands, to the positive-density zero result. The two boundary actions allow opposite orientations without reserving earlier orders. Density one and full Brauer–Manin density remain open.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. The earlier zero regions give full precision on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. The summed rectangle moment gives simultaneous full local factors on fixed prime sets of unchanged positive natural density without Dedekind ERH (using Liu and Bhargava), one set for the entire nonzero diagonal and another for the earlier zero regions at 61 and 8689. Both include the real place and infinitely many positive-rank common twists. The gluing pencil adds all pairs of ramified twists at 61 and 8689, including both opposite demands, to the positive-density zero result. The two boundary actions allow opposite orientations without reserving earlier orders. At 61, 8689 and infinity every compatible open is now covered, using four individual Cassels–Tate calculations and the accepted converse at two. Separately, on two nonsquare unit twists the first generator can be marked modulo four with even long index against either valuation-one binary class at each prime. Density one and full Brauer–Manin density remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -178399,7 +178460,8 @@
         "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
-        "VERIFY-ARITH-HECKE-TATE-TWISTS"
+        "VERIFY-ARITH-HECKE-TATE-TWISTS",
+        "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -530045,7 +530107,7 @@
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "title": "Adelic density for the 431 and 228442499 Kummer surface",
-        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining zero products with a unit twist at 61 or 8689, including valuation one. Can the simultaneous full factors on either diagonal have density one?",
+        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The factors at 61, 8689 and infinity are covered. Can the simultaneous full factors on either diagonal have density one?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -530076,7 +530138,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
             "locator": "Remaining scope"
           },
           {
@@ -530086,7 +530148,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+            "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
             "locator": "Comparison and open questions"
           },
           {
@@ -530101,11 +530163,16 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-            "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+            "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
             "locator": "Remaining scope"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+            "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+            "locator": "Conclusion and checks"
           }
         ],
-        "next_action": "At the old pair treat products outside the known regions with a unit twist at one place, especially first reduction 2G+T against valuation one. At further primes with rational two-torsion supply ordinary disks and control the other exceptional curves."
+        "next_action": "Preserve the two exceptional opens while adding arbitrary good and bad primes. At further primes with rational two-torsion supply ordinary disks and control the other exceptional curves."
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
@@ -533712,7 +533779,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
             "locator": "Exact check"
           },
           {
@@ -533735,7 +533802,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
             "locator": "Exact check"
           },
           {
@@ -534706,7 +534773,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+            "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
             "locator": "Replay"
           },
           {
@@ -534735,7 +534802,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+            "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
             "locator": "The component and its size, application of Ford's Theorems 6 and 1(v)"
           }
         ]
@@ -534754,7 +534821,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+            "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
             "locator": "Replay"
           }
         ],
@@ -537500,7 +537567,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-            "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+            "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
             "locator": "Exact check and table in Moving the origin–close demand"
           },
           {
@@ -537528,7 +537595,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-            "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+            "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
             "locator": "Conjugation and the two earlier pencils, then (1)–(4)"
           }
         ]
@@ -537545,7 +537612,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-            "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+            "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
             "locator": "Moving the origin–close demand through One integer at both places"
           }
         ]
@@ -537562,7 +537629,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-            "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+            "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
             "locator": "Equations (1)–(6) and Exact check"
           }
         ],
@@ -537809,6 +537876,92 @@
             "locator": "Defect four"
           }
         ]
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-FOUR",
+        "title": "Quartics, points and finite disk calculations at 61 and 8689",
+        "scope": "Four exact sets of pairing and localization data, sixteen sets of first points and twelve second points. The signs, primitive steps, 112 labels, unit changes, order-four exceptions, exits and affine orbits pass the stated finite tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+            "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+            "locator": "Conclusion and checks"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_four_431.gp",
+            "sha256": "18d6c74a22d10b63b86d8989a0ce5a8122f0bc00a4a13197231eaca006083763",
+            "locator": "test, cross, pairval and checkunits"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/kummer_four_431.txt",
+            "sha256": "09ba181cd9f609cd46e017eef81dca65374e7afa0bdc238e27a94c37399affa8",
+            "locator": "Four rows of quartics and matrices"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_disks_431.py",
+            "sha256": "f25251e1102e4705b25dce17ff43ec016def87f5f406f43233ae6c44820d7ecd",
+            "locator": "sources, units and affine"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/kummer_disks_431.txt",
+            "sha256": "5873ffe5fb610eff333a0d8cd621a615e4684fd31cadd2e5d516a1c8cbb3a381",
+            "locator": "Sixteen twist rows"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_diagonal_431.py",
+            "sha256": "0be1106561087e611b5a71d739ffec268e4dcb1fbbcbc7011cdbc455ed2955b0",
+            "locator": "Reduction tables and primitive"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py",
+            "sha256": "cc6ae02a58b80ada6f37ec66b2498d3a89a965ab3692d29d4f59bc40e294d5ce",
+            "locator": "coord, tangent and table"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS",
+        "title": "Four second generators on the valuation-one region",
+        "scope": "For the four indicated twists of the curve of conductor 228442499 the three-dimensional two-Selmer group has first radical a line. By the accepted converse the rank is one, with odd valuations at both close pairs and the listed unit character at 61.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+            "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+            "locator": "Four individual second generators"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-FOUR",
+        "title": "Review the marked four-Kummer argument and approximation at the exceptional places",
+        "scope": "Independently check the two local lift comparisons, the labelled count, the four two-cover bases and pairing matrices, and the disk proof for both exceptional primes. Audit the 269-part, both relative signs, origin disks and simultaneous returns.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+            "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+            "locator": "Reading the next bit with the other curve through Conclusion and checks"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "evidence_type": "verification_obligation",
+        "next_action": "Replay the independent signs and quartic tests, then verify the local lift formula and the case split with return moduli at the other prime."
       }
     ],
     "implications": [
@@ -829094,7 +829247,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
           "locator": "Theorem (Simultaneous zero regions)."
         }
       },
@@ -829109,7 +829262,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
           "locator": "Corollary (Retaining additional binary conditions)."
         }
       },
@@ -829987,7 +830140,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+          "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
           "locator": "Theorem (Single intersections)."
         }
       },
@@ -830007,7 +830160,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+          "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
           "locator": "Theorem (Uniform direction orbit)."
         }
       },
@@ -830026,7 +830179,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+          "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
           "locator": "Theorem (Simultaneous local regions)."
         }
       },
@@ -830043,7 +830196,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+          "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
           "locator": "Proposition (Mixed ramified targets)."
         }
       },
@@ -832569,7 +832722,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-          "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+          "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
           "locator": "Conjugation and the two earlier pencils and A pencil through the two-gluing"
         }
       },
@@ -832586,7 +832739,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-          "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+          "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
           "locator": "The four nodal rows, (5), (6), and independent odd formal multipliers"
         }
       },
@@ -832604,7 +832757,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-          "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+          "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
           "locator": "One integer at both places, direction initialization and boundary lifting"
         }
       },
@@ -832834,6 +832987,70 @@
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
           "sha256": "481c14e317035f0afd7e1c3331bad59efaa5941eaa191197522d8afa2a548a38",
           "locator": "Theorem (Wild bound for global S3)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+          "locator": "Theorem (Marked generators modulo four)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-FOUR-GENERATORS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "EXT-HECKE-PARI-TWO-COVERS",
+          "EXT-HECKE-FISHER-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+          "locator": "Four individual second generators"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS",
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "ARITH-HECKE-KUMMER-431-MULTISECTION",
+          "ARITH-HECKE-KUMMER-431-OPPOSITE",
+          "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+          "SRC-HECKE-KUMMER-431-TRACE",
+          "SRC-HECKE-KUMMER-431-ZERO",
+          "SRC-HECKE-KUMMER-431-DIAGONAL",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+          "locator": "Theorem (Approximation at both exceptional primes)."
         }
       }
     ],
@@ -926499,6 +926716,15 @@
                 "EXT-HECKE-PARI-TWO-COVERS",
                 "ARITH-HECKE-VISIBILITY-9517"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "locator": "ell2cover, comparison of the four binary bases",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PARI-TWO-COVERS",
+                "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -928219,6 +928445,16 @@
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
                 "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "locator": "Theorem 1.1 at two for rank-one generators",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+                "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS"
               ]
             }
           ],
@@ -953655,6 +953891,15 @@
                 "ARITH-HECKE-TATE-SCALAR-REDUCTION",
                 "ARITH-HECKE-TATE-EXPONENT-NINE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "locator": "Definition 3.2 and proof of Proposition 3.5, the global four-Kummer lift",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+                "ARITH-HECKE-KUMMER-431-MARKED-FOUR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -955990,7 +956235,8 @@
             "https://arxiv.org/pdf/2208.14977#page=2",
             "https://arxiv.org/pdf/2208.14977#page=6",
             "https://arxiv.org/pdf/2208.14977#page=3",
-            "https://arxiv.org/pdf/2208.14977#page=4"
+            "https://arxiv.org/pdf/2208.14977#page=4",
+            "https://www.dpmms.cam.ac.uk/~taf1000/papers/bq-ctp.pdf"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -956135,6 +956381,15 @@
               "nodes": [
                 "EXT-HECKE-FISHER-PAIRING",
                 "ARITH-HECKE-TWO-MARKS-PAIR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+              "locator": "Lemma 2.1, §2, Theorem 3.1 and Remark 3.3, the four individual pairings",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FISHER-PAIRING",
+                "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS"
               ]
             }
           ]
@@ -1335521,7 +1335776,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_ZERO.md",
-          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "sha256": "e9eff5738a69a52c57362385e27453d8d9893d184fd15c3fd43fd84d58ef252b",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
@@ -1336261,7 +1336516,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "4907c5e6201ed10a0ec09dea6e3f669b58f23763aeae2a07fcb76afcd89e118f",
+          "sha256": "f20d04f630099a77a3397f1fc040822cb8f412ef12f62c347ae4af16413419ad",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-INTERSECTION",
@@ -1338945,7 +1339200,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_TRACE.md",
-          "sha256": "28bc7f2afd12cdce6f7d6a5cdcccb1abd1393bc32c45ba26d607367ff081aedf",
+          "sha256": "e1e5c6c125608f4c32fec9db64ce82e14a6eab9dc0ef7ea857cdce663fe83e25",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
@@ -1339161,6 +1339416,110 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_FOUR.md",
+          "sha256": "c43ab5e7c17325e48735f970c7471221ff02534262063c5b7bf8d80f2829a21c",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+            "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS",
+            "SRC-HECKE-KUMMER-431-FOUR"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-HECKE-PARI-TWO-COVERS",
+            "EXT-HECKE-FISHER-PAIRING",
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "ARITH-HECKE-KUMMER-431-MULTISECTION",
+            "ARITH-HECKE-KUMMER-431-OPPOSITE",
+            "ARITH-HECKE-KUMMER-431-MIXED-RAMIFICATION",
+            "SRC-HECKE-KUMMER-431-TRACE",
+            "SRC-HECKE-KUMMER-431-ZERO",
+            "SRC-HECKE-KUMMER-431-DIAGONAL",
+            "EXT-FALTINGS-SATZ7"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
+          ],
+          "explanation": "Local reference lifts read both next bits. Four individual pairing calculations and disk operations give the complete compatible product at the exceptional pair and infinity.",
+          "statements": [
+            {
+              "locator": "Theorem (Approximation at both exceptional primes).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Approximation at both exceptional primes).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Marked generators modulo four).",
+              "kind": "theorem",
+              "line": 62,
+              "title": "Theorem (Marked generators modulo four).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-MARKED-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_disks_431.py",
+          "sha256": "f25251e1102e4705b25dce17ff43ec016def87f5f406f43233ae6c44820d7ecd",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
+          ],
+          "explanation": "Finite signed spans, primitive steps, unit changes, exits and affine coverage.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/kummer_disks_431.txt",
+          "sha256": "5873ffe5fb610eff333a0d8cd621a615e4684fd31cadd2e5d516a1c8cbb3a381",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
+          ],
+          "explanation": "First and second points for the sixteen starting twists.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/kummer_four_431.txt",
+          "sha256": "09ba181cd9f609cd46e017eef81dca65374e7afa0bdc238e27a94c37399affa8",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-FOUR"
+          ],
+          "explanation": "Basis and sum quartics with expected alternating forms for four individual twists.",
+          "statements": []
         }
       ]
     },
