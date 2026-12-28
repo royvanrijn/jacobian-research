@@ -9,10 +9,16 @@ traces. The [binary comparison](#all-spherical-traces-on-the-binary-quotients)
 matches all local data on the whole special fibre at minus thirty-one
 and a quotient of dimension 24 at minus seven. At minus thirty-one
 [the comparison modulo four](#a-marked-comparison-modulo-four)
-retains two more torsion directions and gives length 24 out of 28.
-Matching the local data over
-the full integral image remains open. We also obtain
-an integral comparison with torsion on the locus of rational underlying
+lifts through the whole first torsion layer. A
+[mixed product](#the-first-two-torsion-layers-at-minus-thirty-one)
+in the second layer gives length 25 out of 28, leaving an integral
+obstruction of length at most 13. The
+[linear correction matrix](#linear-corrections-for-every-small-step)
+tests further lifts given a reference with known local values.
+[Six explicit quotient rings](#six-small-quotients-for-the-integral-test)
+of length at most 30 suffice for the integral test.
+Matching the local data over the full integral image remains open.
+We also obtain an integral comparison with torsion on the locus of rational underlying
 representations, and a full special-fibre presentation of the Galois
 ring at discriminant \(-31\).
 
@@ -1262,8 +1268,8 @@ directions are the image of \(2\mathfrak m_T^2\). In particular
   \mathfrak o\ \subseteq\ L\cap(4T+2\mathfrak m_T^2),
   \qquad \ell(\mathfrak o)\le14.
 \]
-We have not proved that the image of \(\mathfrak o\) in those
-four directions vanishes.
+The [next comparison](#the-first-two-torsion-layers-at-minus-thirty-one)
+cuts this space down to dimension three.
 
 **Proof.** The binary comparison and rational base change already
 give the marked solution on \(T/(4T+2L)\), of length \(18+4=22\).
@@ -1694,15 +1700,447 @@ shows that any marked surjection modulo four will be an
 isomorphism. It does not identify the two ring extensions of
 (15). \(\square\)
 
-Run the full calculation in the replay directory with
+## The first two torsion layers at minus thirty-one
+
+**Theorem (A mixed product in the second layer).**
+At \(d=31\) put \(J_i=2\mathfrak m_T^i L\), with
+\(L=T_{\rm tors}\). The successive kernel dimensions for
+\(T/J_{i+1}\to T/J_i\) are
+\[
+                  2,\quad 6,\quad 4,\quad 2,\quad 2,
+             \qquad J_5=0 .
+\]
+The full marked comparison lifts through **all** of the first
+kernel. At the second step it lifts through the following
+one-dimensional quotient of the kernel. Put \(u_1=\beta_1-1\)
+and use the coordinates of (8). Then
+\[
+ \begin{split}
+ N_T&=(4,\,2ax,\,2ay,\,2a(b+u_1))\subset T,\\
+ R/N_R&\ \xrightarrow{\ \sim\ }\ T/N_T,\qquad
+             \ell(T/N_T)=25,                                  \tag{19}\\
+ \mathfrak o&\subseteq L\cap N_T\subset J_1,\qquad
+                  \ell(L\cap N_T)=13 .
+ \end{split}
+\]
+Here \(N_R\) uses the same formula with the first Galois mark,
+and we may choose arbitrary lifts of the binary coordinates.
+The map matches all spherical traces away from \(2,431\), the two
+signs and both ordered marks. In particular both \(2ab\) and
+\(2au_1\) survive and become equal. The lift with the full free
+part retained is over \(T/(L\cap N_T)\).
+
+**Proof.** Write \(e_i\) for the Smith generators, indexed from
+zero. In the torsion coordinates the first remaining ideal is
+\[
+ J_1=\langle4e_4,\,2(e_5+e_6),\,4e_6,\,2e_7,\,2e_8,\,2e_9\rangle_W,
+ \qquad J_i=2^{i-1}J_1\quad(i\ge1).
+\]
+For the calculation start with \(2e_4,\ldots,2e_9\) and multiply
+by 2 and each \(e_i\), \(i>0\). These generate the maximal ideal
+since the latter elements have residue zero. Take the integer row
+lattice together with the Smith orders, and repeat. The
+[checker](hecke-slice-profiles/replay/check_bianchi_four.py)
+compares the lattices themselves and finds lengths
+\(16,14,8,4,2,0\). Each kernel is killed by the maximal ideal
+and hence square zero. By the four product vectors in (15),
+\(J_1=L\cap(4T+2\mathfrak m_T^2)\), since \(4T\cap L=4L\).
+Thus (15) and rational base change give the entire first lift.
+In particular the remaining four products modulo four account
+for only four of the six directions at the next step.
+
+### Separating a mixed product
+
+Use
+\[
+ D=(\mathbb Z/4)[U,V]/(U^2-2U,V^2-2V).
+\]
+The two units \(1+U,1+V\) are involutions and \(2UV\) spans
+the socle. Here is a homomorphism \(q:T\to D\), specified by the
+images of \(e_0,\ldots,e_7\) in order, with all further images zero.
+\[
+ \begin{array}{c|rrrr}
+    &1&U&V&UV\\ \hline
+ 0&1&0&0&0\\
+ 1&0&0&3&2\\
+ 2&2&1&0&1\\
+ 3&2&1&1&3\\
+ 4&0&0&2&0\\
+ 5&0&0&3&0\\
+ 6&0&0&3&1\\
+ 7&0&0&0&3
+ \end{array}
+\]
+The Smith orders are respected. The replay verifies all basis
+products and surjectivity. On \(J_1\) the image is the socle,
+and the functional on \(2ab,2ax,2ay,2au_1\) is \((1,0,0,1)\).
+This explains the choice of quotient. In particular \(J_2\)
+is killed. It remains to construct the prescribed solution on \(D\).
+
+Use \(M,\theta\) from (16), \(\pi=19+2o\), and set
+\[
+ \begin{aligned}
+ h_1&=-2,\qquad h_2=z\pi(69r^2+149r+255),\qquad h_3=(13-6r)o\pi,\\
+ S(g)&=(1+U)^{\chi_{-1}(g)}(1+V)^{\chi_\pi(g)},\\
+ \rho(g)&=S(g)\big(I+2U\theta_{h_1}(g)+2V\theta_{h_2}(g)
+                       +2UV\theta_{h_3}(g)\big)M(g).
+ \end{aligned}                                                 \tag{20}
+\]
+Here \(z\) is the sextic integer in (16), and \(\chi_h\) denotes
+a binary bit. The three coefficients in the correction have zero
+pairwise products and are killed by 2, so the binary adjoint
+cocycle laws suffice. All corrections have trace zero and the
+determinant is cyclotomic. The norms of the \(h_i\) from \(K\)
+are \(64,8\cdot431^5\cdot31^4,8^3\cdot431^3\), respectively.
+At the simple and degree-two primes over 31 the valuation triples
+are \((0,0,0)\) and \((0,2,0)\). Thus inertia is trivial at 31,
+and no primes outside \(2,431\) ramify.
+
+At the fourteen detectors in their given order and then at 31,
+the three orbit readings are
+\[
+ \begin{array}{rrrrr}
+ 000&100&111&000&010\\
+ 001&001&011&001&010\\
+ 000&010&010&010&011 .
+ \end{array}
+\]
+At 31 remove the indicated power of \(2o-1\) first. If the
+bits are \(i,j,k\), the required trace identity is
+\[
+ q(T_{\mathfrak q})=S(\Phi_{\mathfrak q})
+      (a_{\mathfrak q}(E)+2Ui+2Vj+2UVk).
+\]
+This follows for (20) by the orbit rule. The replay checks the
+residues and all fifteen identities on the reconstructed symbols.
+In particular the good traces identify the strict class, without
+imposing a local condition on it first.
+
+### Tame inertia and the two signs
+
+Use the Tate basis and Frobenius of (16), with \(e=1,0\)
+at \(o=206,226\bmod431\) respectively. The valuations on
+the ramified orbit are \((0,3e,2e)\). Hence the inertia trace is
+\((1+V)^e(2+2Ve)=2\). The nonsquare bits after removing these
+powers of \(r+12\) are \((1,0,e)\). Since Frobenius fixes a
+square root of \(r_2+12\) and negates one of \(r_3+12\), the
+third-index bits, giving the lower right corrections, are
+\((1,e,e)\). The upper right entry cannot affect the sign.
+Indeed the normalised coinvariant row is \((c,1)\) with
+\(c\in(V)\), since modulo \(V\) the inertia is the original
+transvection (\(-2\) is unramified). The first correction is
+scalar, and \(V\) kills the other two coefficients. Thus the
+two quotient signs are the prescribed images
+\[
+ (1+U)(1+V)^e(-1+2U+2Ve+2UV e)
+   =\begin{cases}-1+U+V+UV&e=1,\\-1+U&e=0.\end{cases}
+\]
+
+### An explicit dyadic value on a scalar Frobenius locus
+
+Here is a useful consequence of the
+[framed local theorem P10.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex).
+For \(\alpha^2=1\), \(G=\alpha I\),
+\(\operatorname{tr}H=-2\), \(\det H=0\) the actual finite flat
+ordered point is
+\[
+    \rho_*(g)=\psi(g)\big(I+(1-\chi_{\rm cyc}(g))H/2\big),       \tag{21}
+\]
+where \(\psi\) is unramified with Frobenius value \(\alpha\).
+Here division takes place in \(\mathbb Z_2\) before evaluation.
+Indeed the minors give this point uniquely from \(H,G,\alpha\).
+The universal coefficient ring on the indicated locus is
+\[
+ W[[h,b',c',t]]/(h^2+2h+b'c',t^2+2t)
+\]
+with \(h,b',c'\) the entries \(11,12,21\) of \(H\) and
+\(t=\alpha-1\). This ring is 2-torsion-free by the two monic
+distinguished equations. Conjugation by \(I+H\) fixes all three
+data, so uniqueness makes every matrix commute with \(H\).
+After inverting 2 the projectors \(-H/2,I+H/2\) give the two
+summands, and the ordered identities with \(\tau\) in either
+slot give the scalars \(\chi_{\rm cyc}\psi^{-1},\psi\) on them.
+This proves (21) universally and hence also on Artin quotients.
+
+At the dyadic places let \(e=1\) for even \(o\) and \(0\) for
+odd \(o\). In root order \(0,5,3\bmod8\) the valuations of
+\(h_1,h_2,h_3\) are \(1,e,3e\) at each root. The odd parts
+modulo eight are
+\[
+ \begin{array}{c|ccc|c}
+ e&h_1&h_2&h_3&\pi\\ \hline
+ 1&(7,7,7)&(3,3,5)&(7,5,1)&3\\
+ 0&(7,7,7)&(3,3,3)&(1,3,7)&5 .
+ \end{array}
+\]
+Use \(M=\operatorname{diag}(\chi_{\rm cyc},1)\) as before.
+At reciprocity argument 2, a quadratic bit reads the odd parts
+3 and 5 as one and 1 and 7 as zero. Thus the first two matrix
+corrections use \(0,I\), respectively, since
+\(\sum\bar N_i=I\). Modulo \(2UV\) the Frobenius matrix is
+\((1+V)(1+2V)I=(1-V)I\). Both prescribed marks are
+\(\alpha=1-V+2UV\), of square one. On \(\tau\) the matrix has
+trace zero since \(M(\tau)\) does and its reduction is scalar.
+Thus \(H=\rho(\tau)-I\) has trace \(-2\) and determinant zero.
+
+Finally at reciprocity argument 5 the quadratic bits read
+valuation parity. On this generator (20) is exactly
+\[
+                   I+2(U+eV+eUV)I .
+\]
+Indeed the two scalar twists are trivial there and the elliptic
+matrix is the identity modulo four. This equals (21), since
+\((1-\chi_{\rm cyc}(5))/2\equiv2\bmod4\) and
+\(H\bmod2=(U+eV+eUV)I\). In particular when \(e=1\) the
+mixed term is necessary. The restrictions agree on all three
+generators modulo \(2UV\). Their difference on the socle is a
+trace-zero additive character by the determinant and trivial
+residual action. It vanishes on the lift over 5, so has unit
+entries. The framed tangent calculation of (15) therefore
+preserves finite flatness and both ordered equations with the
+given mark. This proves the dyadic test at both places.
+
+### Intersection and remaining tests
+
+Intersect \(\ker q\) with the kernel of (15) on \(T\). The result
+is \(N_T\) by the product reading above. The three local tests
+descend to this intersection quotient by their defining ideals.
+Thus the marked map exists and is onto by generation. By (18)
+the four doubled products form a basis upstairs as well, so
+\(R/N_R\) also has length \(28-3=25\). This proves (19).
+Since the free image is torsion-free, the kernel left on \(L\)
+has length \(14-1=13\). Intersecting once more with \(L\)
+gives the claimed lift retaining the free part. \(\square\)
+
+In particular the image of the obstruction modulo four lies in
+the three-dimensional space with basis
+\(2ax,2ay,2a(b+u_1)\). Equivalently one can now finish modulo
+four by testing three further independent functionals on the
+socle, for instance the individual coefficients of \(2ax,2ay,2ab\).
+Completing the second layer also requires the two directions of
+\(4L/J_2\). Neither the dimensions of the subsequent kernels nor
+the equality of mod-four lengths settles their local tests.
+
+## Linear corrections for every small step
+
+**Proposition (From fourteen trace changes to thirteen local changes).**
+At \(-31\) take any small step in the tower, or an intermediate
+quotient, with kernel \(Q\) killed by the maximal ideal. Suppose
+the lower class is marked. Choose a reference lift with the
+cyclotomic determinant, unramified outside \(S\), reducing to
+that class. The reference need not be marked. Use the actual
+Hecke marks upstairs. There are two parts to the test.
+
+1. Evaluate the minors of \([H\ \ G-\beta I]\) at each dyadic
+   place using any lifts of the lower entries. The answers are
+   independent of the lifts. If a minor fails, no choice of the
+   trace changes below can repair it.
+2. If the minors vanish, let \(\Delta\in Q^{14}\) be the actual
+   Hecke traces minus the reference traces, in detector order.
+   Add \(M_{\rm loc}\Delta\) to the thirteen reference defects
+   defined below. The step passes exactly when the result vanishes.
+   In particular the linear map is onto, and its binary kernel
+   is spanned by the string \(00000110000011\).
+
+Here are the rows of \(M_{\rm loc}\), in three groups, with the
+first detector at the left. The
+[correction checker](hecke-slice-profiles/replay/check_bianchi_layers.py)
+computes them directly over the sextic field.
+
+| Place | Reading | Binary row |
+|---|---|---|
+| 31 | Simple inertia bit | `10000110000000` |
+| 31 | Exchanged inertia bit | `10011110011011` |
+| 31 | Frobenius trace | `00001000110100` |
+| \(431_{206}\) | Tame trace | `00010001110100` |
+| \(431_{206}\) | Quotient sign | `10100101001001` |
+| \(431_{226}\) | Tame trace | `00010000010100` |
+| \(431_{226}\) | Quotient sign | `11000010110010` |
+| Even \(o\) | Generator over 5, root 0 | `00110110011111` |
+| Even \(o\) | Root 5 | `00110110001000` |
+| Even \(o\) | Root 3 | `00100110010111` |
+| Odd \(o\) | Generator over 5, root 0 | `01010111100111` |
+| Odd \(o\) | Root 5 | `01001110010000` |
+| Odd \(o\) | Root 3 | `01011111110111` |
+
+**Proof and conventions.** The residual dyadic matrices are the
+identity, so all factors in the minors are in the maximal ideal.
+The two individual determinants give the required trace conditions
+by the cyclotomic determinant. In fact
+\(\det(\rho(\tau)-I)=-\operatorname{tr}\rho(\tau)\), and
+\(\det(G-\beta I)=1-\beta\operatorname{tr}G+\beta^2\).
+Consequently when the minors pass, the reference entries and mark
+specify a unique point of P10.1. Compare its value on the generator
+over 5 with the actual reference matrix there. The difference
+lies in \(\mathfrak{sl}_2(k)\otimes Q\) by the determinant.
+Use its three permutation coordinates at each place. The predicted
+value on this generator is unchanged by varying the reference
+entries by \(Q\). Indeed the variation of the framed point is a
+tangent, and all its matrix entries are unit characters. Agreement
+on this last generator is necessary and sufficient by the local
+generation argument.
+
+At 31 take the two coordinates of inertia minus identity on
+the simple and exchanged orbits. The exchanged entries agree
+by the tame relation since 31 is odd and residual Frobenius
+exchanges them. Wild and odd tame inertia are trivial. For
+the trace difference from \(T_{\mathfrak d}\) choose Frobenius
+fixing a square root of the local uniformiser \(2o-1\).
+At either level prime subtract 2 from the tame trace. To have
+a sign reading even before that trace is corrected, always take
+the bottom right Frobenius entry in the basis \((Ny,y)\), where
+\(N=\rho(\tau)-I\) and \(y\) reduces to the second vector of
+the Tate basis. Subtract the prescribed sign. Once the trace is
+correct, this is precisely the coinvariant test.
+
+After aligning frames, the difference of two relaxed lifts is
+a trace-zero cocycle with coefficients in \(Q\). Use Shapiro and
+the [fourteen-trace argument](#which-traces-suffice) componentwise.
+The derivatives of the thirteen readings on a squareclass are as
+follows.
+
+* At 31 take the two valuation parities and the nonsquare bit
+  on the degree-two residue field after removing the power of
+  \(2o-1\). This last convention uses the chosen Frobenius even
+  if inertia is nontrivial.
+* At each prime over 431 take the ramified valuation parity and
+  the third-index bit on the Frobenius of (16). The latter is
+  the nonsquare bit after removing powers of \(r+12\), plus
+  the valuation parity because the third uniformiser root
+  changes sign. Variation of the basis does not enter, since
+  residual Frobenius is the identity.
+* At two take the three valuation parities for each embedding,
+  since the argument 5 kills unit characters and reads the
+  class of 2. This computes the entire variation of the last
+  matrix by the tangent observation above.
+
+The replay takes the fifteen generators of the \(S\)-unit group
+modulo squares as in the full image proof. If \(P\) is their
+fourteen-row detector matrix and \(D'\) their local matrix, it
+checks \(M_{\rm loc}P=D'\), \(\operatorname{rank}P=14\) and
+\(\operatorname{rank}M_{\rm loc}=13\). This proves the claimed
+formula since the detector changes prescribe the strict class.
+It also shows that if the minors pass one can solve the local
+problem with the prescribed exceptional trace, signs and marks
+by allowing the good traces to vary. Indeed every detector change
+occurs by multiplying the reference by a cocycle on \(Q\).
+Only the specified \(\Delta\) tests the Hecke comparison.
+\(\square\)
+
+As controls, omit in turn the \(2t\theta_z\) term of (16),
+the \(2t\theta_w\) term of (17) and the \(2UV\theta_{h_3}\)
+term of (20). The local changes on the respective socle lines are
+`0011101111000`, `0100101000000` and `0010100111000`.
+The last case has detector difference `00100111100000`.
+It preserves trivial inertia at 31 and both tame traces, but
+changes the trace at 31, the first quotient sign and the three
+coordinates over 5 at even \(o\). This is a failure of the
+uncorrected reference only. The matrix computes differences
+and does not supply the absolute reference defects on the
+remaining layers.
+
+## Six small quotients for the integral test
+
+**Theorem (Separating the remaining layers).**
+At \(-31\) it suffices, and is necessary, to solve the marked
+comparison on **six** explicit quotients of lengths
+\(23,30,16,18,12,12\), respectively. They can also be used
+one layer at a time. After (19) the remaining five tests to
+reach \(T/J_2\) have lengths \(6,12,8,12,12\). The three of
+length 12 suffice to finish modulo four. No quotient of \(T/4T\)
+of length less than 12 sees any of the three remaining mod-four
+directions.
+
+**Definition of the quotients.** Use the Smith table (5), with
+characters \(\lambda_i\) given by the following vectors padded
+on the right with zeros to length 18. At precision \(2^n\)
+read them modulo \(2^n\).
+```
+1   0 53 24 45  9  8 16 16 32
+2  11 11  4  7 17 23  4 20 24 16 16 16  0  0  0 16
+3  13  7 11 14  6  1  9  0  8  0  8  0  0  0  0  0  0  8
+4   0  2  1  3  0  0  1  3
+5   0  0  0  0  0  0  0  0  1
+6   0  0  0  0  0  0  0  0  0  1
+```
+Put
+\[
+ A_{i,n}=T/\{z:\lambda_i(zt)=0\bmod2^n\text{ for every }t\in T\}.
+\]
+Thus we use the largest ideal in the character kernel. The rows
+below specify \((n,\ell(A_{i,n}))\) at each step. For each column
+the last nonempty entry defines the single quotient required in
+the integral test.
+
+| Kernel to recover | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| \(J_1/J_2\) | (3,6) | (2,12) | (3,8) | (2,8) | (2,12) | (2,12) |
+| \(J_2/J_3\) | (4,9) | (3,18) | (4,16) | (3,18) | | |
+| \(J_3/J_4\) | (5,15) | (4,24) | | | | |
+| \(J_4/J_5\) | (6,23) | (5,30) | | | | |
+
+**Proof.** Each character respects the additive orders for the
+precisions shown. The image of the matrix
+\((\lambda_i(e_j e_k))_{j,k}\) modulo \(2^n\) gives the length by
+Smith reduction. To check a row \(J_s/J_{s+1}\) use the six
+generators of \(J_1\) in the order given above, scaled by \(2^{s-1}\),
+dropping the zero tail. All characters in the row kill \(J_{s+1}\).
+Reading them on these generators in units of \(2^{n-1}\) gives
+the identity matrix with an additional 1 in column two of rows
+three and four whenever present. The
+[checker](hecke-slice-profiles/replay/check_bianchi_layers.py)
+verifies the orders, lengths, vanishing and full ranks. The
+fourth character at \(n=2\) is the \(UV\) coefficient of \(q\).
+It therefore passes by (20). In fact \(A_{4,2}=D\) by surjectivity
+and length. Columns 2, 4, 5 and 6 separate the four products of
+(15) modulo four.
+
+If the solution on \(T/J_s\) is known, each quotient in this row
+requires just one additional binary direction. Indeed the image of
+\(J_s\) is killed by the radical and has length one, since against
+all multipliers only the residue of the multiplier matters. The
+intersection of the kernels on \(J_s\) is \(J_{s+1}\). Apply the
+largest marked quotient criterion. The last entries suffice
+simultaneously since reducing the precision of a character only
+enlarges its pairing kernel. The induction begins with (15) and
+ends with \(J_5=0\). This is a reduction to six local tests on
+specified rings, with **both** places in each split pair. Passing
+the lower stages does not verify these last entries.
+
+**Lower bound modulo four.** If an element survives in a quotient
+of \(T/4T\), an additive character of that quotient into
+\(\mathbb Z/4\) detects it, by the cyclic decomposition. Its
+pairing quotient has no greater length. It therefore suffices to
+range over all characters \(\lambda=v+2w\) on the Smith basis,
+where \(v,w\) are binary and \(v\) vanishes on indices 10 through 17.
+On the four generators
+\(2(e_5+e_6),2e_7,2e_8,2e_9\) the reading is
+\((v_5+v_6,v_7,v_8,v_9)\). The line already tested by \(q\)
+is \(1100\) in this basis.
+
+Write \(C_v=(v(e_i e_j))_{ij}\) using integer representatives
+of the products, \(r=\operatorname{rank}(C_v\bmod2)\), and let
+the rows of \(Z\) lift a basis of its binary kernel. The pairing
+quotient has length
+\[
+  2r+\operatorname{rank}_{k}
+       \big((Z C_v Z^t)/2+ Z C_w Z^t\bmod2\big).
+\]
+Indeed use the kernel basis last and invert the leading nonsingular
+block modulo four. The two off-diagonal blocks are even, so their
+Schur correction vanishes modulo four. Divide the remaining block
+by two. Of the 1024 possible \(v\), 960 have nonzero reading and
+256 of those have \(2r<12\). For the latter the checker traverses
+the binary span of the second summands, giving 22528 cases in
+total. Length below 12 occurs only on \(1100\), with minimum 8.
+Thus every smaller quotient kills the kernel of that reading
+within the four-dimensional product ideal, as claimed. \(\square\)
+
+Run both checks from the replay directory with Sage 10.9 and
+PARI/GP 2.15.4.
 
     OPENBLAS_NUM_THREADS=3 sage -python check_bianchi_four.py
-
-It reconstructs the projected symbol module, checks its Smith
-products against the integral presentation, and evaluates the
-two maps, field identities, local residues and Frobenius formulas.
-The cocycle, finite flatness, sign and length arguments above
-are mathematical parts of the proof.
+    sage -python check_bianchi_layers.py
 
 ## Presentations and replay
 

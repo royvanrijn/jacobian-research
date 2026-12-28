@@ -1,4 +1,4 @@
-"""Two marked mod-four probes at 431 over Q(sqrt(-31)). Sage 10.9, GP 2.15.
+"""Three marked mod-four probes at 431 over Q(sqrt(-31)). Sage 10.9, GP 2.15.
 
 Run OPENBLAS_NUM_THREADS=3 sage -python check_bianchi_four.py in this directory.
 Recomputes the symbol action. The note proves the cocycle and local arguments.
@@ -167,6 +167,114 @@ def binary_products(P, I, ops, V):
     assert gf(m).rank() == 7
 
 
+def layers(P, exp):
+    """Integer row lattices for the ideals 2 m^j L in the Smith presentation."""
+    from sage.all import ZZ, block_matrix, diagonal_matrix, identity_matrix
+
+    orders = diagonal_matrix(ZZ, [2**int(i) for i in exp])
+    e = identity_matrix(ZZ, len(exp))
+    mats = [2*e] + [matrix(ZZ, m.tolist()) for m in P[1:]]
+    assert not P[4:, :, :4].any()
+    ideal = (2*e[4:]).stack(orders).row_module(ZZ)
+    first = 2*e[4:10]
+    first[0, 4], first[1, 6], first[2, 6] = 4, 2, 4
+    for j, length in enumerate([16, 14, 8, 4, 2, 0]):
+        H = ideal.basis_matrix()
+        assert abs(H.det()) * 2**length == orders.det()
+        if j:
+            assert ideal == (2**(j-1)*first).stack(orders).row_module(ZZ)
+        if length:
+            ideal = block_matrix([H*M for M in mats] + [orders], ncols=1).row_module(ZZ)
+    print("Successive kernels on 2L have dimensions 2, 6, 4, 2, 2.")
+
+
+MIXED = r"""
+oddpart(M,T,v)={
+  my(x1=v/2^idealval(M,v,T));
+  forstep(i=1,7,2,if(idealval(M,x1-i,T)>=3,return(i)));
+  error("dyadic residue");
+};
+test(L)={
+  my(f=x^3-x-8,g=x^2-x+8,P=polcompositum(f,g)[1],M=nfinit(P));
+  my(r=Mod(nfisincl(f,P)[1],P),o=Mod(nfisincl(g,P)[1],P),pi=19+2*o);
+  my(z=166+96*r+44*r^2+o*(11+7*r+3*r^2),u=13-6*r,v=69*r^2+149*r+255);
+  my(H=[Mod(-2,P),z*pi*v,u*o*pi],T,j,p,e);
+  if(apply(h->norm(h),H)!=[64,8*431^5*31^4,8^3*431^3],error("support"));
+  for(i=1,2,T=idealprimedec(M,31)[i];
+    if(apply(h->idealval(M,h,T),H)!=[0,2*(T.f-1),0],error("31 inertia")));
+  for(i=1,6,T=idealprimedec(M,2)[i];
+    e=1-lift(nfmodpr(M,o,T));j=if(idealval(M,r,T),0,oddpart(M,T,r));
+    if(apply(h->idealval(M,h,T),H)!=[1,e,3*e],error("dyadic valuations"));
+    print([e,j,oddpart(M,T,pi),apply(h->oddpart(M,T,h),H)]));
+  for(i=1,4,T=idealprimedec(M,431)[i];if(T.e==2,
+    e=(lift(nfmodpr(M,o,T))==206);
+    if(idealval(M,r+12,T)!=1||apply(h->idealval(M,h,T),H)!=[0,3*e,2*e],error("tame"));
+    print([e,apply(h->if(nfmodpr(M,h/(r+12)^idealval(M,h,T),T)^215==1,0,1),H)])));
+  for(i=1,#L,
+    p=L[i][1];j=L[i][2];
+    my(V=select(t->j<0||idealval(M,o-j,t)>0,idealprimedec(M,p)));
+    T=V[1];if(#V==2&&V[2].f>T.f,T=V[2]);
+    if(T.f!=if(j<0,2,1)*if(#V==1,3,2),error("orbit"));
+    my(R=if(p==31,2*o-1,1));
+    print(apply(h->my(h0=h/R^idealval(M,h,T));if(idealval(M,h0,T),error("unit"));
+      if(nfmodpr(M,h0,T)^((p^T.f-1)/2)==1,0,1),H)));
+};
+"""
+
+
+def mixed_field():
+    primes = [[p, -1 if a is None else a] for p, a in LIST]
+    proc = run(["gp", "-fqs", "256M"], input=MIXED + "test(%s)\n" % primes,
+               capture_output=True, check=True, text=True)
+    assert not proc.stderr, proc.stderr
+    rows = list(map(literal_eval, proc.stdout.splitlines()))
+    assert len(rows) == 8 + len(LIST) == 23
+    assert sorted(rows[:6]) == [
+        [0, 0, 5, [7, 3, 1]], [0, 3, 5, [7, 3, 7]], [0, 5, 5, [7, 3, 3]],
+        [1, 0, 3, [7, 3, 7]], [1, 3, 3, [7, 5, 1]], [1, 5, 3, [7, 3, 5]]]
+    assert sorted(rows[6:8]) == [[0, [1, 0, 0]], [1, [1, 0, 1]]]
+    return rows[8:]
+
+
+def mixed(P, T, V, signs, E):
+    """One functional on the second kernel, in the basis 1, U, V, UV."""
+    from sage.all import kronecker
+
+    J = np.array([[1, 0, 0, 0], [0, 0, 3, 2], [2, 1, 0, 1], [2, 1, 1, 3],
+                  [0, 0, 2, 0], [0, 0, 3, 0], [0, 0, 3, 1], [0, 0, 0, 3]]
+                 + [[0]*4]*10)
+    # Product of basis monomials indexed by bit sets, U^2=2U and V^2=2V.
+    def mul(x, y):
+        out = np.zeros(4, dtype=int)
+        for i, j in product(range(4), repeat=2):
+            out[i | j] += x[i]*y[j]*(1 << (i & j).bit_count())
+        return out % 4
+
+    def twist(x, m, n):
+        if m:
+            x = mul(x, [1, 1, 0, 0])
+        if n:
+            x = mul(x, [1, 0, 1, 0])
+        return x % 4
+
+    assert matrix(GF(2), J.tolist()).rank() == 4
+    assert np.array_equal(P @ J % 4, [[mul(x, y) for y in J] for x in J])
+    assert np.array_equal(2*J[7] % 4, [0, 0, 0, 2])
+    assert not (2*(J[5]+J[6]+J[7]) % 4).any()
+    for (p, j), bits, row in zip(LIST, mixed_field(), T):
+        a = int(E.ap(p))
+        if j is None:
+            a = a*a-2*p
+        m = p % 4 == 3 and j is not None
+        n = kronecker(431 if j is None else 19+2*j, p) == -1
+        expect = twist(np.array([a]+[2*i for i in bits]), m, n)
+        assert np.array_equal(row @ J % 4, expect)
+    for e, sign, mark in zip((1, 0), signs, V):
+        assert np.array_equal(sign @ J % 4, twist(np.array([-1, 2, 2*e, 2*e]), 1, e))
+        assert np.array_equal(mark @ J % 4, [1, 0, 3, 2])
+    print("Mixed quotient matches 14 detectors, 31, both signs and both units. Length 25.")
+
+
 def compare(ops, m, traces):
     U = Ring(ops, m, 7, [0, 8, 9, 10])
     coord, _, exp, basis = ext(U, U.close(U.el)[0], U.el)
@@ -210,7 +318,8 @@ def compare(ops, m, traces):
         assert t @ d % 4 == a % 4
         assert t @ s % 4 == (a*bit+2*u) % 4
         assert t @ y % 4 == (deriv[p]+2*v) % 4
-    print("Both marked probes match 14 detectors and 31. Residual kernel in 2L/4L has dimension 4.")
+    layers(P, exp)
+    mixed(P, T, V, signs, E)
 
 
 if __name__ == "__main__":
