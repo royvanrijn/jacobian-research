@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 331 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 332 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69188,7 +69188,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
 
-**Authored scope assessment:** On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. More generally, under the one-mark and three-torsion hypotheses, a bounded-degree truncated Vojta input gives uniformity off a proper closed subset of marked configurations via toric rank one or two. With four cubic fields the primes can avoid common total ramification. Examples avoiding any fixed list of primes for ranks one and two remain Zariski dense with arbitrarily many additive primes. Rank one alone and uniformity on the exceptional locus remain open.
+**Authored scope assessment:** On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. On a nonempty open of marked configurations one rational Weierstrass point suffices for uniformity over a fixed number field with full Mumford–Tate group and potentially smooth curve reduction at additive places outside a fixed finite set. Two blowups at orders six and seven cover the ordering cost in truncated Vojta. Rank one or two suffices. Over Q there are dense examples with prescribed branch inertia including order seven and no rational three-torsion even after quadratic twisting. In the four-field case the witnesses can avoid common total ramification and examples avoiding any fixed list remain dense. Rank one alone and uniformity on the exceptional locus remain open.
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
@@ -117078,11 +117078,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.
 
-### ARITH-SERRE-MARKED-OPEN
+### ARITH-SERRE-MARKED-BLOWUPS
 
-[Uniformity on an open set of marked genus-three configurations](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+[Two point blowups at isolated symmetries of seven ordered roots](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
 
-**Exact scope:** For a hyperelliptic genus-three curve over Q with rational Weierstrass mark, nonzero rational three-torsion and potential smooth reduction at all additive primes, all >7, off a proper closed set in the five-dimensional marked branch space, the log product of the listed rank-one or rank-two primes off a fixed list is ≥h/30−O(1) in branch height. For two independent classes with four cubic fields one may omit common total ramification. The geometric component group has order ≤2. With full Mumford–Tate group this gives uniformity even at the residual place. Uses the stated truncated Vojta input.
+**Exact scope:** For a potentially smooth marked septic at q>7 outside fixed exclusions, root inertia of order e=6 or 7 forces the reduction to an isolated permutation eigenpoint and then to one of five tangent eigenlines for that generator. Two blowups of fixed finite reduced centres on the five-dimensional ordered configuration space give local relative canonical weight ≥8/e away from the generic centres, with v_q(q)=1.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117090,7 +117090,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written argument using the stated truncated Vojta input and the internal threefold alternative. Independent review pending.
+**Verification limits:** Written proof by specialization on the first exceptional fibre and pullback of both exceptional ideals. Independent review pending.
+
+### ARITH-SERRE-MARKED-OPEN
+
+[Uniformity on an open set with one rational Weierstrass point and no torsion hypothesis](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** Fix a number field F and a finite set of places containing those through seven. For hyperelliptic genus-three curves with an F-rational Weierstrass mark, assume potentially smooth curve reduction wherever the Jacobian is nonsemistable outside that set. On a nonempty open in marked configuration space the listed semistable rank-one or rank-two places with geometric component group of order ≤2 have normalized log norm sum ≥h/30−O(1) off any fixed finite list. With full Mumford–Tate group the image is GSp₆(F_p) for every sufficiently large p uniformly in the curve. The open and bound may depend on the fixed field and initial set. Uses truncated Vojta and the threefold alternative.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Checked the local costs and fixed-field normalizations internally. Imported preprint results and the threefold alternative retain their separate audit limits.
+
+### ARITH-SERRE-MARKED-OPEN-FOUR
+
+[Moving witnesses avoiding common total ramification in four cubic fields](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** Over Q in the open-set theorem, two independent rational three-torsion classes with four cubic support fields allow the same h/30−O(1) estimate after deleting primes totally ramified in all four. The open may be shrunk. No joint splitting group condition or assertion of rank one alone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using the two additional boundary loci on a common resolution. Independent review pending.
+
+### ARITH-SERRE-MARKED-PRESCRIBED
+
+[Dense one-mark configurations with prescribed inertia and no three-torsion on any quadratic twist](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+
+**Exact scope:** Over Q fix disjoint finite prime sets A and S. Prescribe orders in {2,3,6,7} at the primes of A, all >7, including order seven at least once. A Zariski dense set of marked genus-three configurations has exactly one rational Weierstrass point, full Mumford–Tate group, additive set exactly A with potentially smooth curve reduction and those branch inertia orders, and good reduction on S. Neither the Jacobian nor any quadratic twist has rational three-torsion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written congruence and density proof with the marked-family monodromy test. Internal PARI/GP 2.15.4 replay of its good fibre at 7. Independent review pending.
 
 ### ARITH-SERRE-MARKED-DENSITY
 
@@ -122293,7 +122335,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-FLAG-EXPONENTIALS** (verification; open): Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
 - **GAP-ARITH-SERRE-FOUR-RANK-ONE** (mathematical; open): For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.
-- **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.
+- **GAP-ARITH-SERRE-MARKED-EXCEPTIONAL** (mathematical; open): For full Mumford–Tate genus-three hyperelliptic Jacobians over Q with a rational Weierstrass point, all additive primes greater than seven and potentially smooth curve reduction there, prove uniformity also on the exceptional closed subset without assuming rational torsion.
+- **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests. Audit the two blowups, the height inequality over a fixed field and density with prescribed inertia.
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; proved / discharged): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
@@ -122554,7 +122597,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-FLAG-EXPONENTIALS — verification; open.** [Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.](arithmetic/FLAG_EXPONENTIALS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GAP-ARITH-SERRE-FOUR-RANK-ONE — mathematical; open.** [For a marked hyperelliptic genus-three curve over Q with full Mumford–Tate group, two independent rational three-torsion classes with four cubic fields and potential smooth reduction at every additive prime, all above seven, must some semistable prime have toric rank one? Test also away from three and common total ramification, even for joint group S₃⁴.](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
-- **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
+- **GAP-ARITH-SERRE-MARKED-EXCEPTIONAL — mathematical; open.** [For full Mumford–Tate genus-three hyperelliptic Jacobians over Q with a rational Weierstrass point, all additive primes greater than seven and potentially smooth curve reduction there, prove uniformity also on the exceptional closed subset without assuming rational torsion.](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md)
+- **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests. Audit the two blowups, the height inequality over a fixed field and density with prescribed inertia.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)

@@ -1,8 +1,26 @@
 # Moving toric witnesses for marked genus-three Jacobians
 
-There are two different answers depending on how much of the
-parameter space we keep.
+A rational Weierstrass point suffices for the
+[open-set theorem](#the-open-set-in-marked-moduli). There is **no
+rational torsion hypothesis**. Assume the curve acquires smooth
+reduction at every prime where the Jacobian is not semistable,
+apart from a fixed finite set. Ordering the seven finite roots can
+then cost almost a full prime in the height inequality. At the two
+largest inertia orders, a second blowup at finitely many tangent
+directions more than covers that cost.
 
+* In the **five-dimensional space of marked branch configurations**,
+  outside one proper closed subset, we obtain a semistable prime of
+  toric rank one or two with geometric component group of order at
+  most two. This gives uniformity. There are
+  [dense examples](#prescribing-the-inertia-orders) with all four
+  nontrivial projective inertia orders and no rational three-torsion
+  on any quadratic twist.
+* With two independent rational three-torsion classes and four cubic
+  support fields the witness can avoid common total ramification.
+  [Dense examples with four fields](#avoiding-any-fixed-list-of-witness-primes)
+  can have arbitrarily many additive primes while avoiding any fixed
+  list of witnesses.
 * On the **whole rational parameter lines** A and B of the
   [four-field construction](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md#two-families-with-four-cubic-fields),
   all but finitely many parameters give a rank-one prime outside any
@@ -10,21 +28,9 @@ parameter space we keep.
   geometric component group is trivial. The full Mumford–Tate
   members of both lines have uniform large-prime image, without the
   seed congruences.
-* In the **five-dimensional space of marked branch configurations**,
-  outside one proper closed subset, rank one **or two** suffices.
-  With two independent classes we can require that the prime is
-  outside the common total ramification of their four supports.
-  The only alternative to a rank-one witness of thickness at most two there is a
-  double collision with two nodes of thickness one. This proves
-  uniformity on a nonempty open set without bounding the additive
-  product. A [density argument](#avoiding-any-fixed-list-of-witness-primes)
-  shows that this applies to four-field examples with arbitrarily
-  many additive primes even after forbidding any finite list of
-  primes as witnesses of rank one or two.
 
-The second result does **not** prove that four compatible cubic
-identities always force rank one. Neither a proof on the exceptional
-locus nor a counterexample to that assertion is given here.
+Whether four compatible cubic identities always force rank one
+remains open. A two-node witness suffices for the image argument.
 
 We work over \(\mathbb Q\). Uniformity means
 \(\bar\rho_{J,p}(G_{\mathbb Q})=\operatorname{GSp}_6(\mathbb F_p)\)
@@ -38,6 +44,16 @@ December 2026 preprint theorems, in particular the coefficient **one**
 on the log root discriminant in the higher-dimensional argument.
 We have checked their statements and applications here, without
 independently verifying those proofs.
+
+For comparison, [Goel, Theorem A and (1)](https://hexagonmath.org/pdf/2612.03335v2)
+bounds adelic monodromy over the function field of a complex curve of
+genus \(b\). For a single absolutely simple principally polarized
+member of bounded dimension it assumes everywhere semistable
+reduction and a bound on
+\((2b-2+s)/t\), with \(s\) bad fibres and \(t>0\) rank-one fibres.
+Here we find a prime of small component group over a number field
+and use the threefold alternative. We need no proportion of rank-one
+primes.
 
 ## Which discriminant to use
 
@@ -163,9 +179,16 @@ concerns the image bound and the finite \(S\)-unit exception.
 
 ## The open set in marked moduli
 
-Use a rational Weierstrass mark at infinity and a nonzero rational
-three-torsion class. Assume every additive prime is greater than
-seven and the curve has potentially smooth reduction there. Write
+Let \(C/\mathbb Q\) be a smooth hyperelliptic curve of genus three,
+\(J=\operatorname{Jac}(C)\). Call a prime additive if \(J\) is not
+semistable there. Fix a finite set \(S_*\) containing the primes
+through seven. At every additive prime outside \(S_*\) assume that
+**the curve** acquires smooth proper reduction. In particular one can
+take \(S_*=\{2,3,5,7\}\).
+
+Put a rational Weierstrass point at infinity. Its image splits the
+genus-zero quotient, so we have a septic equation
+\(y^2=c\prod_{i=1}^7(x-r_i)\). Write
 \[
   Y=\mathbb P(\mathbb Q^7/\mathbb Q(1,\ldots,1))=\mathbb P^5,
   \qquad H=\sum_{i<j} H_{ij},\quad H_{ij}=\{r_i=r_j\}.
@@ -176,12 +199,19 @@ absolute logarithmic projective height in difference coordinates.
 
 **Theorem (Uniformity off a proper closed subset).**
 
-There is a proper permutation-invariant closed subset of \(Y\)
-outside which uniformity holds under the preceding hypotheses.
-More precisely, off such a subset, for any fixed finite exclusion
-list the sum of \(\log q\) over semistable primes \(q>7\) off the list
-with the following cluster pictures is at least \(h/30-O(1)\).
-The list can affect the constant. We omit singletons and the full
+There is a nonempty permutation-invariant open
+\(U\subset Y\setminus H\) over \(\mathbb Q\), depending only on
+\(S_*\), with the following properties. For every such marked curve
+with \(z\in U\) and every fixed finite \(S\supset S_*\),
+\[
+ \sum_{\substack{q\notin S\ \mathrm{semistable}\\
+                  \mathrm{in\ the\ table}}}\log q
+           \ \ge\ h/30-O_S(1).
+\]
+If \(\operatorname{MT}(J)=\operatorname{GSp}_6\), the image on
+\(J[p]\) is \(\operatorname{GSp}_6(\mathbb F_p)\) for every \(p>B\)
+with a single bound independent of the curve. Neither assertion
+requires any rational torsion. We omit singletons and the full
 set and give **relative** depths.
 
 | Remaining clusters | \(t_q\) | \(\#\Phi_q\) |
@@ -190,24 +220,23 @@ set and give **relative** depths.
 | A six-element cluster at depth \(1\) | 1 | 2 |
 | Two disjoint pairs, both at depth \(1/2\) | 2 | 1 |
 
-If there are two independent classes with four cubic fields, we
-can omit all primes totally ramified in all four. This refinement
-uses the compatibility with the same marked curve. No hypothesis
-on the joint splitting group is needed. The estimate alone holds
-without any Mumford–Tate hypothesis.
+**Corollary (Avoiding common total ramification).**
 
-The point of the proof is a small strict inequality. The log canonical
-divisor will give weight at least \(15/14\) at every semistable
-boundary contact other than the displayed cases. Each prime on the
-other side of the height inequality costs at most one, **including**
-the cost of ordering the roots. Additive primes have no collision in
-the normalized coordinates. Their cost is instead absorbed by the
-codimension of the locus with a cubic symmetry.
+If two independent rational three-torsion classes give four
+[cubic support fields](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md#cubic-support-fields), the sum can
+omit all primes totally ramified in all four. This uses compatibility
+with the same marked curve. No hypothesis on the joint splitting
+group is needed.
 
-### Two small loci on the boundary
+The log canonical divisor will give weight at least \(15/14\) at
+each semistable boundary contact outside the table, against cost at
+most one including the cost of ordering the roots. At additive primes
+outside \(S_*\) the normalized roots are distinct. We recover the
+same strict comparison from symmetries in the interior.
 
-We first identify where common total ramification can interfere
-with the table. Use [DDMM, Definition 1.7, Theorems 9.3 and 10.3,
+### Semistable clusters
+
+Use [DDMM, Definition 1.7, Theorems 9.3 and 10.3,
 Lemma 2.22](sources/dokchitser-dokchitser-maistret-morgan-local-hyperelliptic.pdf).
 Semistability gives ramification index at most two on the roots and
 integral depths for principal clusters. In each row the even clusters
@@ -217,6 +246,11 @@ the last two columns. The top depth is integral even when the top has
 a six-element child. Indeed the remaining root is rational locally
 and its distance to the mean of the six gives the top depth. All
 other nonsingleton clusters except pairs have integral depths.
+
+### Two small loci on the boundary
+
+Only the four-field refinement uses this subsection. For the basic
+theorem omit \(Z_f,Z_\infty\) below and retain every table prime.
 
 **Finite pairs.** In either row involving pairs, translate by the
 mean and scale to top depth zero. The leading coefficient can be made
@@ -313,23 +347,121 @@ then clear denominators in the inclusions into their closures.
 No implication from arbitrary common discriminant factors to total
 ramification is being used.
 
+### Inertia and the two blowups
+
+**Lemma (Two point blowups for the isolated symmetries).**
+
+There is a fixed sequence of two blowups of finite reduced centres
+off the boundary, defined over \(\mathbb Q\). Away from finitely
+many primes, if the curve has potentially smooth reduction and the
+root ramification index is \(e=6\) or \(7\), the lift of any ordered
+configuration outside the centres has local relative canonical
+weight at least \(8/e\), normalized by \(v_q(q)=1\).
+
+Let \(K\) be the splitting field of the septic. Fix a place of \(K\)
+over a prime \(q>7\) of potentially smooth reduction. Inertia in \(K\)
+is tame cyclic since \([K:\mathbb Q]\) divides \(7!\). Write \(e\)
+for its order and \(\sigma\) for the corresponding permutation of
+the entries given by a generator. By
+[DDMM, Theorem 10.3(3)](sources/dokchitser-dokchitser-maistret-morgan-local-hyperelliptic.pdf)
+all pairwise differences have the same valuation. A closer pair
+would define a cluster of size two through six. Subtract the mean
+and divide by any one difference. This gives a primitive integral
+vector \(u\) with zero sum and distinct residues.
+
+Identify the translation quotient \(V\) defining \(Y\) with the
+zero-sum space. Inertia fixes the residue field, so the reduction
+\([\bar u]\) is fixed by \(\sigma\) on \(Y\). Indeed Galois acts on
+the tuple by the permutation, up to the scalar from the denominator.
+Write \(\sigma\bar u=\lambda\bar u\). If \(\lambda^j=1\), the
+permutation \(\sigma^j\) fixes each entry by distinctness. Thus
+\(\lambda\) has exact order \(e\). This is also the order on the
+normalized branch line, where the action is multiplication by a
+\(\lambda\) or its inverse according to the permutation convention.
+
+In particular **projectively trivial inertia has \(e=1\)**. The
+root field is unramified even when a ramified quadratic twist acts
+on the double cover. Ordering the roots requires no square root
+of the leading coefficient.
+
+For \(e>1\) at most one entry is zero and all nonzero orbits have
+length \(e\). Thus \(e\) divides six or seven. For each row let \(Z_e\) be the reduced union in
+\(Y\) of the projectivized primitive \(e\)-th root eigenspaces for
+all permutations of that type. Each long cycle contributes one
+dimension to a primitive eigenspace. Passing to \(V\) removes just
+one trivial character.
+
+| \(e\) | Cycle type | Components of \(Z_e\) | Codimension |
+|---:|---|---|---:|
+| 2 | \(1\,2^3\) | planes | 3 |
+| 3 | \(1\,3^2\) | lines | 4 |
+| 6 | \(1\,6\) | points | 5 |
+| 7 | \(7\) | points | 5 |
+
+The loci are defined over \(\mathbb Q\) by taking all conjugates.
+The eigenprojectors are defined over cyclotomic integers with
+\(e\) inverted, so the reduced point lies on the indicated locus
+away from finitely many primes. In the last two rows the nonzero
+entries on the single long orbit exhaust a scalar multiple of the
+\(e\)-th roots of unity. Thus \(P=Z_6\cup Z_7\) is disjoint from \(H\).
+
+Blow up the reduced finite set \(P\). Above \(a=[\ell]\in P\)
+the exceptional fibre is \(\mathbb P(T_aY)\). For every generating
+permutation in the last two rows producing \(a\), mark **all** its
+tangent eigenlines there. To count them, put \(\lambda=\zeta^i\)
+for a primitive \(e\)-th root \(\zeta\). The characters on \(V\)
+have exponents \(0,\ldots,5\) for \(e=6\) and \(1,\ldots,6\) for
+\(e=7\), each once. The tangent space
+\(\operatorname{Hom}(\ell,V/\ell)\) therefore has exponents
+\[
+  \{1,2,3,4,5\}\pmod 6,\qquad
+  (\mathbb Z/7)\setminus\{0,-i\}\pmod 7,
+\]
+respectively. In either case the projective fixed locus consists
+of five points for this permutation. Blow up the reduced union
+\(P'\) of all these points. Both centres are permutation invariant
+and Galois stable. After excluding finitely many primes they spread
+as finite étale centres with the same eigenline description.
+
+Why must a specialization hit the second centre? Assume \(z\)
+avoids the centres generically. On the first blowup the lift of
+\(z\) specializes over \(a\) by properness. The permutation action
+lifts because the first centre is invariant, and the Galois
+generator acts on the lifted point by this permutation too.
+Indeed if \(\gamma z=\sigma z\), both \(\gamma z_1\) and
+\(\sigma z_1\) are the unique lift of \(\sigma z\) on the generic
+fibre, where \(z_1\) lifts \(z\). They specialize to the same point
+by separatedness. Inertia is trivial on residues. Consequently
+the specialization in \(\mathbb P(T_aY)\) is fixed and belongs to
+\(P'\). This argument allows the leading displacement to have
+arbitrary positive order.
+
+Write \(f_1,f_2\) for the two blowups and \(E_1,E_2\) for their
+respective exceptional divisors. In the two isolated cases the
+first blowup alone contributes at least \(4/e\), short of the
+discriminant cost \(1-1/e\). The relative canonical divisor of the
+composite is
+\[
+                    4 f_2^*E_1+4E_2 .
+\]
+Indeed each centre has codimension five, so in a point blowup
+chart the volume form gains four factors of the exceptional
+coordinate. At the point over the valuation ring the orders of
+\(f_2^*E_1\) and \(E_2\) are the orders of the ideal of \(P\) at
+\(z\) and of \(P'\) at its first lift. Both are positive,
+at least \(1/e\) with \(v_q(q)=1\). Hence the local weight
+is at least \(8/e\). The first term uses the **total pullback**,
+so the estimate holds even if the lift misses the strict transform
+of \(E_1\). Further blowups between smooth varieties only add an
+effective relative canonical divisor by the Jacobian determinant.
+
 ### The log canonical divisor
 
-In the open configuration space include also the locus \(Z_3\) of
-the order-three symmetries occurring at additive primes. More
-precisely take the union of the projectivized primitive cube-root
-eigenspaces of permutations of type \(1\,3^2\) on the seven entries.
-Each is a line (two independent eigenvectors), so has codimension
-four. By [cubic inertia and separation](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md#one-mark-and-three-torsion)
-each additive prime gives a reduction here after ordering the
-roots. Indeed after translation to the mean and division by a
-difference all residues are distinct, and the affine order-three
-action becomes multiplication by a primitive cube root after
-centring.
-
-From the blowup of the seven points take a simultaneous
-principalization of the boundary, the inverse images of \(Z_3,Z_f\)
-and the locus \(Z_\infty\) described above. Use the product of their
+The seven sixfold-collision points on \(H\) are disjoint from \(P\).
+Blow them up as well. On this model principalize simultaneously the
+boundary and the pullbacks of the ideals of \(Z_2,Z_3\). For the
+four-field refinement include also the ideals of \(Z_f\) and
+\(Z_\infty\) on their respective models. Use the product of these
 ideals and [Bierstone–Milman, Theorem 1.10](sources/bierstone-milman-resolution-9508005v2.pdf#page=7).
 A factor of an invertible product of nonzero ideals is invertible
 locally, so each inverse image has divisorial support. This gives
@@ -364,7 +496,9 @@ contributes order at least \(j\) in its differential except for a
 possible loss of one along the differential of a local uniformizer
 of \(E\). Only one such loss can occur in a wedge. The additional
 \(c-b\) equations have order at least one. In particular a divisor
-over \(Z_3\) off \(H\) has \(\lambda_E\ge3\).
+centred inside \(Z_2\) or \(Z_3\) off \(H\) has \(\lambda_E\ge2\) or
+\(\lambda_E\ge3\), respectively. These bounds use the centre on
+\(Y\) even where different symmetry loci intersect.
 
 For nonnegative difference valuations \(w_{ij}\) define
 \[
@@ -419,9 +553,21 @@ effective. All model identities, incidences and divisor pullbacks
 used here spread outside a fixed finite set by finite presentation
 and properness.
 
-* At an additive prime, \(e=3\), there is no boundary contact and
-  the point meets a divisor over \(Z_3\) with order at least \(1/3\).
-  The weight is at least \(3/3=1\) against cost \(2/3\).
+* At an additive prime off the exclusions there is no contact with
+  \(D\). For \(e=1\) the cost is zero. For \(e=2,3\) the pullback of
+  the ideal of \(Z_e\) is invertible and vanishes on the reduction,
+  so a divisor over \(Z_e\) is met with order at least \(1/e\).
+  For \(e=6,7\) use the two blowups. In units of \(\log q\) this gives
+
+  | \(e\) | Cost \(1-1/e\) | Lower bound for local weight of \(L\) |
+  |---:|---:|---:|
+  | 2 | \(1/2\) | \(2/2\) |
+  | 3 | \(2/3\) | \(3/3\) |
+  | 6 | \(5/6\) | \(8/6\) |
+  | 7 | \(6/7\) | \(8/7\) |
+
+  Thus cost is at most \(14/15\) times the weight in every case.
+
 * At a semistable prime with no collision in \(Y\), the cost is zero.
   Indeed the top depth is integral and inertia fixes all roots by
   their distinct normalized residues. At a collision the cost is at
@@ -430,6 +576,9 @@ and properness.
   depth at least \(1/2\). Thus \(W\ge15/14\) unless we are in the
   table. For example three shallow pairs cost exactly \(15/14\)
   in this lower bound, and two shallow pairs only \(5/7\).
+
+For the four-field refinement there are two additional estimates.
+
 * For a finite-pair row with common total ramification the reduction
   meets a divisor over \(Z_f\). Its centre has \(c\ge3\), and
   \(b\le1\) for one pair or \(b\le2\) for two pairs, since no other
@@ -448,24 +597,63 @@ and properness.
   three on the blowup. Its excess is at least two, with order at
   least \(1/2\). This again suffices.
 
-Let \(T\) denote the retained table primes off the exclusions. The
+Let \(T\) denote all table primes off the exclusions, deleting
+common total ramification only in the refinement. The
 first two terms on the right of the height inequality together are
 therefore at most
 \[
                       \tfrac{14}{15} h_L+\sum_{q\in T}\log q+O(1).
 \]
-Combining the inequalities gives the asserted lower bound.
+Combining the inequalities gives
+\[
+             \sum_{q\in T}\log q
+               \ge h_L/15-h/30-O(1)\ge h/30-O(1).
+\]
 Remove the images of the exceptional sets, the centres and their
-permutations. For a fixed list including the model exclusions and
-the primes through seven, the remaining points without a witness
-have bounded height, hence are finite by bounded degree. Remove
-those points and their permutations too. The resulting open set
-works for uniformity by the exact toric test. No height bound on
-an exceptional subvariety follows from this use of Theorem A.
+permutations. They form a proper closed subset by properness and
+dimension. Take just \(S_*\) and the model exclusions first.
+Configurations without a witness then have bounded height, hence
+are finite by the bounded degree. Remove these points and their
+conjugates and permutations too. This leaves a nonempty open
+descending to unordered marked configurations by the finite
+quotient. Any further fixed list costs at most the sum of its
+logarithms, so the open is independent of that list. We can
+intersect the opens for the two assertions. For uniformity, one
+retained prime excludes the exceptional tensor for **every** large
+\(p\), including that very prime, by the exact toric test. The
+cyclotomic multiplier gives equality. No height bound on an
+exceptional subvariety follows from this use of Theorem A.
 
-In particular, off this closed subset an absence of rank one outside
-common total ramification forces a product of two-node primes of
-logarithmic size at least \(h/30-O(1)\). At those primes the normalized
+### A fixed number field
+
+The basic theorem also holds over any **fixed** number field \(F\)
+with an \(F\)-rational mark. Use a fixed finite set of places
+including those of residue characteristic at most seven. Replace
+\(\log q\) by \(\log\mathrm N v/[F:\mathbb Q]\) and take depths
+with \(v(F_v^\times)=\mathbb Z\), so all relative depths in the
+table keep their stated values. Apply Theorem A over \(F\)
+with the same degree bound \(7!\) for the splitting field \(K/F\).
+By transitivity of discriminants the field term is
+\[
+ \frac{\log|\operatorname{disc}F|}{[F:\mathbb Q]}
+ +\frac{\log\mathrm N_{F/\mathbb Q}\mathfrak d_{K/F}}{[K:\mathbb Q]},
+\]
+where \(\mathfrak d_{K/F}\) is the relative discriminant ideal.
+The first term is constant. At a tame place the second costs
+\(1-1/e\) in the new units and the truncated count at most \(1/e\).
+The same local proofs and finiteness argument apply. The threefold
+alternative and toric test give symplectic containment. For all
+sufficiently large \(p\), \(F\) is unramified at \(p\) and
+\(\mathbb Q(\zeta_p)\) is totally ramified there, so their
+intersection is \(\mathbb Q\) and the multiplier is onto.
+The open and bound may depend on \(F\). This gives no uniform
+control of the base discriminant for varying fields of bounded degree.
+
+### When rank one is forced
+
+In the four-field refinement, off the exceptional subset, absence of
+rank one outside common total ramification forces a product of
+two-node primes of logarithmic size at least \(h/30-O(1)\). At those primes the normalized
 septic discriminant has valuation two, from two separate unit-thickness
 nodes. Squarefulness alone loses precisely this distinction. In particular
 if the branch permutation group contains no double transposition,
@@ -473,6 +661,85 @@ the table forces rank one. At a two-pair prime the nontrivial
 inertia element must interchange the two members of each pair
 (their difference has nonintegral valuation), and fixes the
 remaining roots since their normalized residues are distinct.
+
+## Prescribing the inertia orders
+
+**Proposition (Dense configurations with prescribed inertia).**
+
+Fix disjoint finite sets of primes \(A,S\), with \(q>7\) for
+\(q\in A\). Assign each \(q\in A\) a number \(e_q\in\{2,3,6,7\}\)
+and require at least one assignment of seven. A Zariski dense set
+of marked configurations modulo permutation has a realization over
+\(\mathbb Q\) with the following properties.
+
+* There is exactly one rational Weierstrass point and \(J\) has full
+  Mumford–Tate group. For every quadratic character \(\chi\),
+  including the trivial one, \(J^\chi(\mathbb Q)[3]=0\).
+* The additive set is exactly \(A\). At each of its primes the
+  curve has potentially smooth reduction and the inertia order on
+  the branch line is \(e_q\). The curve has good reduction on \(S\).
+
+In particular the two isolated symmetry types can occur together,
+arbitrarily often, even after restricting to the open of the theorem.
+
+Use \(y^2+y=g(x)\) for a monic integral septic \(g\). At two the
+affine chart is smooth by the derivative in \(y\). With \(s=1/x\)
+and \(w=s^4y\) the other chart has \(w^2+s^4w=s+O(s^2)\), smooth
+at the unique point over infinity. At odd primes prescribe the
+completed septic \(f=g+1/4\). For \(q\in A\) put \(e=e_q\) and
+write \(7=me+b\), \(b\in\{0,1\}\). Impose
+\[
+              f(x)\equiv x^b\prod_{j=1}^m(x^e-jq)
+                    \pmod {q^{m+1}} .
+\]
+With \(\pi^e=q\), the polynomial \(\pi^{-7}f(\pi X)\) is integral
+and reduces to \(X^b\prod_{j=1}^m(X^e-j)\), squarefree since \(q>7\).
+Indeed the error has valuation at least \(m+1-7/e>0\).
+Hensel lifting over an unramified extension of \(\mathbb Q_q(\pi)\)
+splits it. Each original difference has valuation \(1/e\), so
+the root ramification index divides \(e\) by the splitting
+extension and is divisible by \(e\) by the value group. After also rescaling
+the ordinate by a square root of \(\pi^7\) we have smooth reduction.
+The top cluster is principal of nonintegral depth, ruling out
+semistability by DDMM, Theorem 10.3(1). At a prime assigned seven
+the septic is Eisenstein, so infinity is the only rational branch
+point. Quadratic twisting preserves the branch action, the cluster
+depths and potential smooth reduction.
+Order seven thus rules out any inertia-fixed three-torsion by the
+[one-mark cubic inertia proposition](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md#one-mark-and-three-torsion).
+
+For the good prime 7 prescribe
+\(f\equiv x^7-3x^4+3x+1+x^2/4\bmod 7\).
+This is the \(C_1\) row of the
+[transvection and Frobenius test](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md#checking-the-mumfordtate-hypothesis),
+since multiplying \(f\) by four just rescales the ordinate. Its
+Frobenius polynomial is irreducible modulo 23 with trace \(-3\).
+At 3, 5 and the odd primes of \(S\) other than 7 prescribe the
+squarefree \(x^7+1\). Choose another prime
+\(r>7\) outside \(A\cup S\) and different from 23. Prescribe
+\(f\equiv x^2(x^5-1)\bmod r\). This gives one node, hence a
+transvection on \(V_{23}J\). Together with Frobenius at 7 this gives
+the full Mumford–Tate group by the cited test.
+
+It remains to prevent any other additive primes. First fix the
+six nonconstant coefficients below the leading term subject to
+these congruences and \(\operatorname{disc}(f')\ne0\). Such choices
+are Zariski dense by the Chinese remainder theorem, since the
+discriminant condition is open and holds for \(x^7+x\). Any
+remaining prime \(l\) allowing a triple root divides this nonzero
+integer. For each such \(l>7\), the common zeros of \(f',f''\)
+give at most five forbidden residues for the constant term,
+since \(f''\) has degree five modulo \(l\). Avoid them and meet
+all earlier congruences by the Chinese remainder theorem. There
+are infinitely many choices. At every remaining prime the special
+fibre is smooth or integral nodal, since the septic is monic of odd
+degree with multiplicities at most two. Resolving a node subdivides
+its loop and gives semistable reduction.
+The good fibre at 7 already guarantees smoothness in characteristic
+zero. Infinitely many constants over a dense set of the other
+coefficients give density in monic septic space. The map to
+unordered marked configurations is dominant since the roots
+of a monic septic can be any seven distinct finite points.
 
 ## Avoiding any fixed list of witness primes
 
@@ -648,14 +915,17 @@ from the repository root. The internal PARI/GP 2.15.4 replay
 checks both simple factors, regular interpolation, the sample
 direction, the three small-prime charts and all five good substitutions in `movingfactor`,
 `directions` and `avoidance`, as well as the earlier seed tests.
-The height inequalities, the boundary calculation, specialization
-on the six-cycle and openness and dominance arguments are written
-deductions. Independent mathematical review is pending.
+The same replay checks the good fibre at 7 used for
+prescribed inertia in `examples` and `testcurve`. The two blowups,
+the height comparison, the congruence construction, the boundary
+calculation, specialization on the six-cycle and the density
+arguments are written deductions. Independent mathematical review is pending.
 
 The remaining rank-one question includes configurations on the
 exceptional closed subset and those whose small witnesses are all
-two-node fibres. The remaining uniformity question only needs the
-exceptional subset under these hypotheses. There is no claim that
+two-node fibres. Under the reduction hypotheses, the remaining uniformity
+question for one marked point, with or without three-torsion,
+concerns the exceptional subset. There is no claim that
 the four-field condition avoids that subset. In particular the
 two rational lines were treated separately, since a fixed line
 could be contained in it.
