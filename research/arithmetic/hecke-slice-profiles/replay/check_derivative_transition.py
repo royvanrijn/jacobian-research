@@ -159,6 +159,108 @@ def joint_rates(cl, ch, el, eh, gap, gl):
         left_l, left_h = right_l, right_h
 
 
+def wider_range():
+    # Bound (48), (57) and the conversion to (3) at both fixed tilts.
+    cl, ch = log_bounds(Q(2))
+    xl, xh = (z+Q(8, 3) for z in sqrt_bounds(Q(2)))
+    delta = Q(".00001")
+    width = 1-2*delta
+    g0 = width*Q(7, 24)
+    root = sqrt_bounds(Q(3, 80))
+    el, eh = exp_bounds(Q(1))
+    yh = eh/2+eh**2/3
+
+    def rates(u, c, r):
+        common = Q(1, 3)+u/16+u**2/384
+        one = u/16+u**2/128
+        power = [1/exp_bounds(c/p)[r] for p in (1, 2, 4)]
+        total = Q(0)
+        costs = []
+        for p, b in zip((1, 2, 4), power):
+            extra = common/(2*p)+p*one*(1-b)
+            total += width*extra
+            costs.append(total)
+            if r:
+                assert extra < Q(".38") and ch*(common+one) < 1
+        pair = width*(common*Q(77, 80)+2*one*(1-root[1-r]))
+        return costs, pair
+
+    for theta in (Q(1), Q("1.016")):
+        ul, uh = exp_bounds(theta)
+        lo, pl = rates(ul, cl, 0)
+        hi, ph = rates(uh, ch, 1)
+        assert pl > hi[2] and ph < width*min(ul/2, ul/4+ul**2/8)
+        assert hi[2]/(3*cl) < Q(".42")
+        assert hi[2]/3 < min(g0, lo[0]-Q(".21")*log_bounds(Q(6, 5))[1], lo[1]/2)
+        assert Q(".38")*8 < Q(7, 2)  # B = 10 delta L
+        assert min(ul/2, ul/4+ul**2/8)*(1-10*delta) > ph
+        if theta == 1:
+            for m, guess in enumerate((".3750364", ".6389847", ".8491494"), 1):
+                assert Q(guess) < lo[m-1] < hi[m-1] < Q(guess)+Q(1, 10**7)
+                assert lo[m-1]-Q(".338")*m*ch > Q(".6185131")-Q(".690")*cl
+            assert Q(".4083545") < lo[2]/(3*ch) < hi[2]/(3*cl) < Q(".4083546")
+            lb = 3*cl-log_bounds(Q(32, 31))[1]
+            ub = 3*ch-log_bounds(Q(32, 31))[0]
+            assert Q(".4146859") < lo[2]/ub < hi[2]/lb < Q(".4146860")
+            assert lo[0] > hi[1]/2
+            # Recompute the flag upper endpoints with the upper intensities.
+            common = Q(1, 3)+uh/16+uh**2/384
+            one = uh/16+uh**2/128
+            zhi = [width*(common/8+one/exp_bounds(cl/p)[0]) for p in (1, 2, 4)]
+            assert max(zhi) < Q(".257") and ch*sum(zhi) < lo[2]
+        else:
+            gap = (3*ch/2-theta)*xh-xl+2+(uh-1)/2+(uh**2-1)/6
+            assert gap < (3*cl-2*theta)*(xl-yh)/2
+            assert gap+2*theta*Q(".4223") < lo[2]
+
+
+def two_height_matrices():
+    # Enumerate basis lifts 1+2A on alternating matrices modulo four.
+    ij = ((0, 1), (0, 2), (1, 2))
+    for low in product(range(2), repeat=3):
+        def form(i, j):
+            return sum(value*((i, j) == (a, b)) - value*((j, i) == (a, b))
+                       for (a, b), value in zip(ij, low))
+
+        counts = {}
+        for digits in product(range(2), repeat=9):
+            def entry(i, j):
+                return int(i == j)+2*digits[3*i+j]
+
+            new = tuple(sum(entry(a, i)*form(a, b)*entry(b, j)
+                            for a in range(3) for b in range(3)) % 4 for i, j in ij)
+            counts[new] = counts.get(new, 0)+1
+        assert all(tuple(x % 2 for x in m) == low for m in counts)
+        assert sorted(counts.values()) == ([64]*8 if any(low) else [512])
+        for w in product(range(4), repeat=3):
+            if not any(x % 2 for x in w):
+                continue
+            bins = [0]*4
+            for m, freq in counts.items():
+                bins[sum(a*b for a, b in zip(m, w)) % 4] += freq
+            if any(low):
+                assert bins[0] == bins[2] and bins[1] == bins[3]
+                assert sorted(bins) == [0, 0, 256, 256]
+            else:
+                for high in product(range(2), repeat=3):
+                    # On the even matrix the primitive character is a binary sign.
+                    assert sum(2*a*b for a, b in zip(high, w)) % 4 == (
+                        2*(sum(a*(b % 2) for a, b in zip(high, w)) % 2))
+    # Compare one two-step map to two separate residual images on
+    # a line plus a hyperbolic pair, also when the first step fails.
+    for i in range(2, 7):
+        for h in range(i, i+4):
+            def image(j, step):
+                return {(2**step*x) % 2**h
+                        for x in range(0, 2**h, 2**max(0, h-j-step))}
+            onto = image(i, 2) == image(i, 0)
+            survived = image(1, i) == image(1, 0) and image(1, i+1) == image(1, 0)
+            # Pair two generators 2^(h-i) on opposite axes with denominator 2^h.
+            numerator = (4*2**(i-2)*2**(2*(h-i)) // 2**h) % 4
+            assert onto == survived == (numerator == 0) == (h >= i+2)
+            assert numerator == (1 if h == i else 2 if h == i+1 else 0)
+
+
 def plane_characters():
     def sign(u, v):
         return (-1)**((u & v).bit_count())
@@ -370,7 +472,10 @@ if __name__ == "__main__":
     false_witness_rate()
     plane_characters()
     permanent_survivor()
+    two_height_matrices()
+    wider_range()
     print("PASS rational rate brackets, plane cutoffs and mixed terms through 4, "
           "odd nullities through 31 and conditional orders through 36, "
           "marked classes through height 5, false-witness rate, "
-          "seven plane tests, joint rates, flag profile and D=6041")
+          "seven plane tests, joint rates, flag profile, D=6041, "
+          "two-height matrices, wider test rates and critical cut")

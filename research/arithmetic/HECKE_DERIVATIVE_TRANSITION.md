@@ -19,7 +19,10 @@ forms. Counting every primitive class that fails to lift gives an
 exponentially large error even among the remaining paths.
 [Combining the seven tests](#successive-signed-moments-from-the-seven-planes)
 proves one-step control below \(0.2974419\ldots L\) and extends
-the cutoff in (3) to \(H\le0.3066L\).
+the cutoff in (3) to \(H\le0.3066L\). [Descending differences
+at the late primes](#consecutive-lifts-and-a-wider-range-for-the-prime-test)
+gives the two-height law through \((0.4083545\ldots-\epsilon)L\)
+and the critical cut \(H\le0.4223L\).
 
 ## Family and statement
 
@@ -1917,6 +1920,560 @@ three forever contribute to \(\mu_i\), and the ratio is \(8^b\).
 The one twist has negligible mass against every \(8^{O(L)}\)
 weight as \(X\) grows.
 
+## Consecutive lifts and a wider range for the prime test
+
+On \(n_1=n_i=3\), \(i\ge2\), two consecutive forms vanish
+starting at \(i\) exactly when \(4:S_{i+2}\to S_i\) is onto.
+One alternating matrix modulo four records the obstruction.
+If the low digit is zero, the high digit is the next lifting
+form. If the low digit is nonzero, a random change of lift basis
+already makes the high digit uniform.
+
+We prove a relative law for this event beyond (41), even on
+the shortage in (47). The arithmetic gain comes from descending
+**differences** at the late primes. This keeps the discriminant
+in the off-diagonal term of a high moment. In particular we can
+use early primes all the way up to \(b-\delta L\) in place of
+\(b-2ck-\delta L\). The field used for cancellation varies with
+the paired early primes. We do not obtain a fixed governing field
+for the original twists.
+
+Use \(\theta=1\) or \(1.016\), \(u=e^\theta\), and set
+\[
+ \begin{split}
+ \xi_\theta&=1/3+u/16+u^2/384,\qquad
+ \nu_\theta=u/16+u^2/128,\qquad D_*=1-2\delta,\\
+ K_m(\theta)&=D_*\left[\xi_\theta(1-2^{-m})+
+        \nu_\theta\sum_{g=1}^m p_g(1-2^{-1/p_g})\right],
+                  \qquad p_g=2^{g-1}.                             \tag{48}
+ \end{split}
+\]
+At unit tilt the three rates are \(0.3750364\ldots\),
+\(0.6389847\ldots\), \(0.8491494\ldots\).
+Write \(\alpha_1=K_3(1)/\ell=0.4083545\ldots\).
+
+**Theorem (Consecutive lifts and the critical cut).**
+For the actual twists, (42) holds with \(K_m(1)\) in place of
+\(\Gamma_m\). In particular (40) holds when
+\(i+b-1\le(\alpha_1-\epsilon)L\) for any fixed \(\epsilon>0\).
+Under \(\mathbb P_1\) on \(\mathcal A\), given \(n_i=3\),
+the probability of \(B_i=0\) followed by \(B_{i+1}=0\) is
+\[
+             \frac{1+O(e^{-\eta L})}{64}
+      \qquad (i+1\le(\alpha_1-\epsilon)L).                          \tag{49}
+\]
+Here \(\eta>0\) can depend on \(\epsilon\). This estimate still
+holds on additionally conditioning on the flag event of (47) if
+\(i+1\le0.338L\), for some absolute \(\eta>0\).
+For \(i\ge2\) all 64 matrices in the random lift basis below
+have the same estimate, with the same two ranges. More generally
+for \(1\le b\le i\) each matrix (51) has conditional probability
+\(8^{-b}(1+O(e^{-\eta L}))\) in the corresponding range with
+\(i+b-1\) replacing \(i+1\), even for growing \(b\).
+
+On **all** odd paths and for either tilt, uniformly for \(1\le j\le C\),
+\[
+ \mathbb P_\theta(T\ {\rm odd},H^+\ge j)
+ \le e^{o(L)}(8^{-j}+e^{-K_3(\theta)L}).                            \tag{50}
+\]
+Thus (37) and the stronger form of (18) with \(H^+\) and no
+\(T\) restriction in \(U\) hold through cap
+\(\lfloor K_3(1)L/\log B_0\rfloor\), of coefficient
+\(0.4146859\ldots\). Both conclusions in (3) hold with
+\(B=\{H\le0.4223L\}\), also in union with \(R\).
+The interpretation (1) retains its hypothesis. The unrestricted
+point estimate remains open.
+
+### A single obstruction and its primitive characters
+
+Even after an earlier drop, on \(n_i=3\) the event is one
+lifting condition. With \(O_{i,b}:S_i\to S_b^\vee\) given by
+the pairing for multiplication by \(2^b\), we have
+\[
+ n_{i+b}=3\ \Longleftrightarrow\
+ S_i=2^b S_{i+b}+S_{i-1}\ \Longleftrightarrow\
+ O_{i,b}(S_i)=O_{i,b}(S_{i-1}).
+\]
+Indeed applying \(2^{i-1}\) to the indicated subgroup gives
+\(F_{i+b}\), and the pairing has left kernel \(2^b S_{i+b}\)
+by the exact sequence below. Here \(b\ge1\) is arbitrary.
+Short factors matter. For a divisible three-space with a pair
+of length one and \(i=b=2\), the residual space stays at three
+but multiplication by four misses the short pair.
+
+On \(n_1=n_i=3\), \(S_i\) is free of rank three over
+\(\mathbb Z/2^i\), by the lifting rule. Choose an ordered basis
+of \(F_1\) from first-space data. For \(1\le b\le i\) lift it
+uniformly to a basis \(x_1,x_2,x_3\) of \(S_i\), and put
+\[
+ C_{i,b}(r,s)=\langle x_r,2^{i-b}x_s\rangle_{\rm CT}
+                 \in 2^{-b}\mathbb Z/\mathbb Z\simeq\mathbb Z/2^b .
+                                                                    \tag{51}
+\]
+Use numerator coordinates. By [Morgan–Smith, Theorem 1.3,
+Example 1.4 and §6.1](https://arxiv.org/pdf/2103.08530v3#page=5)
+this is the pairing for
+\(0\to E_D[2^b]\to E_D[2^{i+b}]\xrightarrow{2^b}E_D[2^i]\to0\)
+on the indicated inputs. The local Kummer conditions are exact
+by reduction of points modulo powers of two. The second inputs
+form a basis of \(S_b\), and the pairing on the images in \(\Sha\)
+is alternating. Hence \(C_{i,b}=0\) iff \(2^b S_{i+b}=S_i\),
+equivalently \(n_{i+b}=3\) by sizes. This is equivalent to \(b\)
+consecutive zero forms starting at \(i\).
+
+More precisely, if \(0\le s<b\) and \(n_{i+s}=3\), lift the
+basis by \(2^s\) to \(S_{i+s}\). This is possible by the same
+size calculation. Moving scalars between the inputs in (51)
+shows that \(C_{i,b}\) is divisible by \(2^s\) and
+\[
+                 2^{-s} C_{i,b}\bmod 2=B_{i+s}.                    \tag{52}
+\]
+Indeed multiplying the pairing by \(2^{b-s-1}\) gives the pairing
+of the lifted basis with its residual basis. In particular the
+second bit at a zero first form is intrinsic.
+
+If the first nonzero digit is at \(s\), the higher digits are
+uniform **from the basis choice alone**. After dividing by \(2^s\),
+a basis change \(1+2^h A\), \(h\ge1\), shifts digit \(h\)
+by \(A^t B+BA\) with \(B=B_{i+s}\). This map is onto the
+alternating matrices in dimension three. In coordinates with
+\(B_{12}=B_{21}=1\) the only nonzero entries, the three shifts
+are \(A_{11}+A_{22},A_{23},A_{13}\). Uniform basis lifts are
+invariant under all these changes. Applying them one digit at
+a time proves the claim. Consequently for any primitive character
+of (51), with frequency \(w\) having nonzero reduction \(\bar w\)
+in the three upper-triangular coordinates, its basis average equals
+\[
+             1_{n_{i+b-1}=3}(-1)^{B_{i+b-1}(\bar w)} .             \tag{53}
+\]
+Read an absent form as a zero contribution. Thus merely enlarging
+the torsion module does not bypass the last signed test. For
+\(b=2\) the seven nontrivial even frequencies see \(B_i\) and
+the 56 primitive frequencies give eight copies of each character
+on \(B_{i+1}\) restricted to \(B_i=0\).
+
+[Tong, Theorem 1.1 and §1.3](https://hexagonmath.org/pdf/2612.04853v1)
+treat first pairings on a common quotient for a list of curves
+with two-division field \(\mathbb Q(\sqrt5)\) and twists in (1.2).
+Their relation and realization results concern varying the curve
+at one height. Here the residual image is \(S_3\), and (53)
+retains the lower zero conditions on a single curve. We need
+a quantitative mean for that restricted sign.
+
+### Descending differences at the two late primes
+
+We prove (24) with (19) replaced by
+\[
+ b\ge 2ck+3\delta L,\qquad
+ ci+\delta L\le y(r_i)\le b-\delta L\quad(1\le i\le k).             \tag{54}
+\]
+As in (19), \(b\) here is a working integer cutoff, and the
+positions are increasing and have zero inertia on the tested
+plane. When the \(r_i\) are three-cycles we also obtain the test
+for **every** nonzero \(w\in\bigwedge^2 F_k\). Indeed write
+\(w=\sum_j x_j\wedge y_j\) in basis vectors. All early inertias
+vanish, the products of the phases in (24) have the same proper
+face bounds and (25) adds over \(j\). Choose late \(p,q\) detecting
+the resulting cross term as before. Use the same free presentation
+and all the steps through (25), including the early diagonal
+estimate. No size bound involving \(b-2ck\) was used there.
+We give a different argument from (25) onwards.
+
+Fix the distinct early pairs. Write \(R'=\mathbb F_2[C_2^k]\),
+\(M=V\otimes R'\), \(n=6\cdot 2^k\), and \(F'/\mathbb Q\) for the
+splitting field in (25). There is a perfect invariant pairing
+\[
+        [v\otimes a,v'\otimes a']=e_V(v,v')P(aa') .
+\]
+Indeed \(P\) extracts the coefficient of \(u_1\cdots u_k\) in
+the group basis. Its product pairing permutes that basis and
+each group element squares to one. Write \(f_p^x\) for the free
+cocycle in (25) with value \(x_p\otimes1\). The forward term
+there is \([f_p^x(\operatorname{Fr}_q),y_q\otimes1]\).
+
+We can partition each of the two late lists using \(O(nL^{O(1)})\)
+bits so that **within** a part
+\(f_p^x+f_{p'}^x\) descends to a global cocycle locally trivial
+in cohomology on \(S_*=\{2,431,\infty,r_i,r_i':1\le i\le k\}\).
+It is unramified away from \(S_*,p,p'\). Make the partition
+simultaneously for all the \(x_j,y_j\), also for the other list.
+
+To prove this, in the restricted product of local \(H^1\)'s for
+\(M\) take the open subgroup \(U_*\) equal to zero on \(S_*\)
+and unramified elsewhere. The quotient by \(U_*\) plus the
+global image has binary dimension \(O(n(1+k))\). In fact
+[global image orthogonality, Morgan–Smith, proof of Proposition 3.5,
+(3.7)](https://arxiv.org/pdf/2103.08530v3#page=13)
+identifies its dual with the global image in \(U_*^\perp\).
+This is an image of classes unramified outside \(S_*\), since the
+unramified conditions there are exact annihilators. Filter \(M\)
+by the augmentation ideal powers, refining into \(2^k\) copies
+of \(V\). For \(V\) the \(H^1\) bound is \(O(1+k)\) by restriction
+to \(\mathbb Q(V)\) and the unit, valuation and class group bound
+for square classes. The cohomology sequence on the group unramified
+outside \(S_*\) gives the claimed dimension.
+
+Map arbitrary tame invariant data at the late primes to this
+quotient by prescribing the singular coordinates and zero elsewhere.
+Such local classes exist by the tame presentation, since inertia
+acts trivially on \(M\) there. On the kernel choose a linear
+section to global cocycles realizing the inertias and locally
+trivial on \(S_*\). All these cocycles factor through the quotient
+used in the free presentation, since the image over \(\mathbb Q(V)\)
+is a two-group. Impose also zero **values** on the bounded list
+of generators and on the early inertia generators. This cuts the
+kernel by at most \(O(n(1+k))\) further dimensions. Thus there
+is a subspace of that codimension bound in the original tame
+data whose sparse free assignments descend exactly. At every
+other omitted inertia the action is unramified, so the value
+is already zero. Partition single-position assignments by their
+cosets of this subspace. This proves the assertion, including
+the requirement on the actual free representatives.
+
+Fix a pair of parts and reference primes \(p_0,q_0\) in them.
+The mixed phase in (25) plus its reverse, modulo separate
+\(p\)- and \(q\)-weights, is its rectangle difference at
+\((p,p_0)\times(q,q_0)\). Put \(z_p^x=f_p^x+f_{p_0}^x\).
+The forward difference sums evaluations of \(z_p^x\) at \(q,q_0\)
+against \(y_q\otimes1,y_{q_0}\otimes1\). By global reciprocity
+for \(z_q^x,z_p^y\) the reverse difference is the same expression
+with \(x,y\) exchanged. Indeed only the four late primes can
+contribute. At each the unramified cocycle pairs with the tame
+inertia of the other by the displayed pairing, and at \(S_*\)
+both classes are locally trivial. The \(q_0\) evaluations are
+separate weights. The remaining exponent is
+\[
+  \sum_j\big([z_p^{x_j}(\operatorname{Fr}_q),y_{j,q}\otimes1]
+             +[z_p^{y_j}(\operatorname{Fr}_q),x_{j,q}\otimes1]\big).
+                                                                    \tag{55}
+\]
+We have fixed the residual Frobenius representatives and the
+inertia coordinates in these lists. All paired characters split
+at both late primes by the retained labels in (25).
+
+Let \(K=(F')^{\langle(g_q,1)\rangle}\), with \(g_q\) the residual
+representative. The selected place gives a degree-one prime
+\(\mathfrak q\) of \(K\). The test vectors at \(q\) are invariant
+under \(G_K\). Thus (55) exponentiates to a quadratic character
+\(\chi_p\) of \(G_K\) evaluated at \(\mathfrak q\). It is
+unramified away from \(pp_0\) at finite places. In particular
+a local coboundary on \(S_*\) pairs to zero after restriction to
+\(G_K\), also at conjugate places. By class field theory use the
+corresponding ideal character modulo \(pp_0\mathcal O_K\) for
+\(p\ne p_0\), allowing infinite signs. This modulus is squarefree
+and the odd ramification is tame.
+
+For each \(p\ne p_0\) this character ramifies above \(p\).
+Conjugate \(t_p\) by an element above
+\((h,u_1\cdots u_k)\in\operatorname{Gal}(F'/\mathbb Q)\).
+This inertia lies in \(G_K\) and its value in (55) is
+\(\sum_j(e_V(hx_{j,p},y_{j,q})+e_V(hy_{j,p},x_{j,q}))\).
+Here the coboundary terms cancel since \(t_p\) acts trivially.
+Some \(h\) gives one by the choice of the two positions and
+the spanning argument after (25). In particular
+\(\chi_p\chi_{p'}\) is nontrivial for distinct nonreference
+primes, even if the characters have common ramification above
+\(p_0\).
+
+### Keeping the discriminant inside the moment
+
+Relabel the two lists before (55) so their original lower
+endpoints are \(P_0\le Q_0\) in the order \(p,q\). Use one lift
+per rational prime as in (24). Write \(d_K=[K:\mathbb Q]\le n\),
+\(D_K=|\Delta_K|\). Then
+\[
+ \log D_K\ll L^{O(1)} n\exp(b-\delta L),\qquad \log P_0\ge e^b
+\]
+by the different bound for \(F'\). We use the smoothed ideal
+estimates in [Smith I, proof of Proposition 5.5, (5.3)–(5.4)](https://arxiv.org/pdf/2207.05674v2#page=37)
+and the moment argument of §5.2, keeping the original multiplicity
+one. We spell out the dependence on the field. Extend \(\chi_p\)
+by **zero** on ideals not coprime to \(pp_0\), omitting \(p_0\)
+itself from the sum. All \(\mathfrak q\)'s are prime to the moduli.
+
+For separate real weights of modulus at most one, let \(S\) be
+the weighted bilinear sum of \(\chi_p(\mathfrak q)\) on these
+parts. Complex weights cost a constant by splitting. Put \(t=8n\),
+\(Y_0=Q_0^t\). Hölder in \(p\) bounds \(|S|^t\) by
+\((2P_0)^{t-1}\) times the sum over \(p\) of the even powers
+of the inner sums. Expand and apply Cauchy–Schwarz over products
+of \(t\) ideals \(\mathfrak q\). Their norms are in
+\([Y_0,2Y_0]\) by the mesh, and the sum of squared coefficients
+is at most \(t!(2Q_0)^t\) by unique factorization. The other
+squared norm is bounded by the smoothed sum of
+\(\left|\sum_p\chi_p(\mathfrak a)\right|^2\) over integral ideals
+with majorant \(h_K(Y_0/N\mathfrak a)\) from (5.3). By (5.4)
+each diagonal contributes at most
+\(e^{O(nL)}Y_0+O(1)^n D_K^{3/4}\). Each off-diagonal is bounded
+above by \(O(1)^n D_K^{3/4}(2P_0)^{9n/4}\) by (5.3) with the
+squarefree modulus \(pp'p_0\mathcal O_K\), of norm at most
+\((2P_0)^{3n}\) and at most \(3n\) prime factors.
+In particular
+\[
+ \left(\frac{|S|}{P_0 Q_0}\right)^{2t}
+ \le e^{O(nL)}
+       \left(P_0^{-1}+D_K^{3/4} P_0^{9n/4}Q_0^{-t}\right).          \tag{56}
+\]
+The second term is at most \(P_0^{-2}\) eventually. The important
+point is that \(D_K^{3/4}\) multiplies the term with \(Q_0^{-t}\)
+only. Indeed \(\log D_K=o(n\log P_0)\), while the net power
+of \(P_0\) in that term is at most \(-23n/4\). A single bound with the discriminant outside both terms
+would lose the extra range.
+
+Before taking the \(2^k\)-th root, the log of the normalized
+bound is at most \(nL^{O(1)}-c_0 e^b/n\), including the
+partitions, reference rows and original prime densities, for some \(c_0>0\).
+Indeed each omitted row costs \(O(Q_0)\), and the original
+list sizes are at least the endpoints times \(e^{-O(L^2)}\).
+By (54), \(e^b/n^2\gg e^{3\delta L}\), which also pays for
+the root. The early diagonals use the unchanged lower bound in
+(54). This proves the claimed upgrade of (24), with summed
+errors negligible against \(\exp(L^{O(1)})\) weights. For the
+primitive characters in (53) we use \(k=i+b-1\) on the zero
+history. The smaller conductors use their own lower heights.
+
+### The new shortage costs
+
+Use the largest working cutoff as in (45). Write \(r(P)\) for
+the depth of a plane under (54), and \(R'_g(W)\) for order
+statistics \(1,3,7\) of these depths in \(W\). Let \(d_0\) be
+the depth in (54) using three-cycles only. Thus all forms have
+the full alternating comparison through \(d_0\), and every plane
+has depth at least \(d_0\). On \(n_1\ge5\) write \(D'\) for the
+**second smallest** depth among all planes of \(F_1\), counting
+ties. Use zero for impossible tests.
+
+For each tilt we have (45) with \(R'_g,K_m(\theta)\) in place
+of \(R_g,\Gamma_m\), as well as
+\[
+ \begin{split}
+ \mathbb E_\theta[1_{T\ {\rm odd},\,n_1\ge3}8^{-d_0}]
+      &\le e^{-g_0L+o(L)},\qquad g_0=7D_*/24,\\
+ \mathbb E_\theta[1_{T\ {\rm odd},\,n_1\ge5}(3/80)^{D'}]
+      &\le e^{-K' L+o(L)},\\
+ K'&=D_*[\xi_\theta(1-3/80)+2\nu_\theta(1-\sqrt{3/80})]
+                   > K_3(\theta).                                \tag{57}
+ \end{split}
+\]
+Here and below bounded costs use the first-space replacement
+with transpositions in (26). Both exclusion rates there exceed
+all the displayed rates for small \(\tau\).
+
+Here are details of the common count. Use \(B\) for the cutoff
+as in (45), so the late projection witness saves \(\rho(L-B)\)
+up to \(O(\tau L)+o(L)\). In the second line of (57) mark two
+distinct planes and use a basis of their span, of dimension three
+or four, together with the witness. The same radical estimate
+as in (45) applies to up to five independent vectors with cost
+\(O(2^{5d_o})\), allowing all boundedly many descriptions of
+the planes in the span. For the first line only the witness
+is needed. No working cutoff above \(\tau L\) is treated by
+the late saving alone.
+
+For a plane of failed height \(h=r(P)+1\), or any larger failed
+height satisfying \(2ch+3\delta L\le B\), use the shortage
+\[
+       N_P([\delta L+ci_P,B-\delta L])\le h-i_P
+\]
+for some \(1\le i_P\le h\), as in (27). Majorize with weight
+\(w>0\) by \(\exp(w(h-i_P-N_P))\). First use the entire interval
+\([\delta L,B-\delta L]\) for all these counts. Restoring each
+left endpoint costs at most \(ci_P(\xi_\theta+\nu_\theta)(1-e^{-w})\)
+in the exponent, covered by \(wi_P\) since
+\(c(\xi_\theta+\nu_\theta)<1\). This estimate also works with
+intensity \(1/3\) for the three-cycles. All witness sums are
+polynomial in \(L\) after the tuple estimate.
+
+* For \(R'_g\), group as in (45), using failed heights \(R'_g+1\)
+  with \(w=c/p_g\) per plane. This exactly pays for the \(h\)
+  term from the depth weights up to rounding. If the geometry
+  works for the first \(s\) groups, all right endpoints now
+  agree. All-zero rows cost \(1-2^{-s}\) times their intensity
+  and a row pattern serving one plane costs \(1-2^{-1/p_g}\)
+  times its intensity. This gives
+  \(K_s(\theta)(B-2\delta L)/D_*\), with \(K_0=0\).
+  Each remaining group pays at least \((B-3\delta L)/2-O(1)\)
+  directly. For \(B\ge10\delta L\) this covers the missing
+  increment, since each increment divided by \(D_*\) is below
+  \(0.38\). For smaller \(B\) the late saving alone suffices.
+* For \(d_0\) use \(w=\ell\) on three-cycle positions, giving
+  intensity saving \(7/24\). For \(D'\) use both failing planes
+  at \(D'+1\), each with \(w=\tfrac12\log(80/3)\). The single
+  eligibility intensity is \(\xi_\theta+\nu_\theta\), and the
+  joint intensity is at most \(\xi_\theta\), since the span
+  has dimension at least three. In the saving the joint intensity
+  has coefficient \(-(1-e^{-w})^2\). This gives at least \(K'/D_*\)
+  per unit length. Geometric failure pays respectively
+  \(\ell/(2c)\) and \(\log(80/3)/(2c)\) times \(B-3\delta L\)
+  up to rounding, enough in both cases for \(B\ge10\delta L\).
+
+Add the late cost, using \(\rho\) larger than each saving per
+unit length. Let \(\tau\) decrease to zero. This proves all
+the asserted shortage bounds.
+
+### Relative block law and paths of larger dimension
+
+On \(\mathcal A\), repeat (44) and the proof of (42) with the
+new depths. The error bound holds with any additional first-space
+and box condition, on both terms of the difference. For \(N\)
+steps, even requiring a **specified** nonzero form on step \(N\)
+after \(N-1\) zeros gives the same estimate up to an absolute
+factor, with the predicted mass \(8^{-N}\) times starting mass.
+Indeed on \(R'_1\ge N\) use Fourier inversion at every step.
+On the other histories bound the actual mass by survival through
+\(N-1\), losing at most eight in (44). More explicitly the error
+after multiplication by \(8^N\) is at most
+\[
+           O(1)\sum_{m=1}^3 e^{mcN-K_m(1)L+o(L)} .                 \tag{58}
+\]
+The three ratios \(K_m(1)/(mc)\) decrease. Divide by the starting
+mass, bounded below on \(\mathcal A\), to obtain (40) and (49)
+by ratios of survival probabilities. For the further restriction
+(47) the negative log of the starting mass divided by \(L\) is
+at most \(\Gamma_3-0.690c+o(1)\). For all three \(m\),
+\(K_m(1)-0.338mc>\Gamma_3-0.690c\), proving the claim there.
+For (51) with \(b=2\), each prescribed nonzero low digit has
+probability \(1/8\) up to exponentially small error and then the
+high digit is uniform by the basis argument. Each prescribed
+matrix with zero low digit is covered directly by (58) with
+\(N=i+1\). For general \(b\), a prescribed first nonzero
+digit at \(s\) with specified value costs \(8^{-(s+1)}\) with
+the same relative error by (58) through \(N=i+s\), divided by
+the survival mass to \(i\). The basis choice supplies the remaining
+factor \(8^{-(b-s-1)}\) exactly. For the zero matrix take
+\(N=i+b-1\) zeros directly.
+
+We give the details for (50) since stopping on the first
+unavailable plane would leave too large an error. Write
+\(K_m=K_m(\theta)\). It suffices by monotonicity to consider
+\(j\le\lceil K_3 L/\ell\rceil<0.42L\) for large \(L\).
+Work on the retained first spaces with \(n_1\le\epsilon L\)
+as in (28). Losses \(e^{O(\epsilon L)}\) will be absorbed by
+letting \(\epsilon\downarrow0\). Ignore the trivial \(n_1=1\)
+case. The comparison through \(d_0\) gives the \(8^{H_{d_0}}\)
+bound of (22), before averaging first spaces. It also gives
+the bound \(e^{o(L)}8^{-d_0}\) on the \(4^{H_{d_0}}\) moment
+with terminal factor \(X(n_{d_0+1})1_{n_{d_0+1}\ge5}\), by the
+same ordered-triple argument. As before all such comparisons
+are in mass with negligible summed errors.
+
+Through step \(D'\), at most one plane is unavailable. At
+dimension \(n\ge5\) this changes the first identity in (28)
+to the inequality
+\[
+   \mathbb E X(r)\le 2^{-n}(X(n)+6)
+              \le \tfrac65\,2^{-n} X(n).
+\]
+There are only six ordered pairs on that plane. Thus the
+unweighted contraction is at most \(3/80\), and the contraction
+with weight \(4^{a(n)}\) is at most \(3/5\). By (57) discard
+\(n_{D'+1}\ge5\) on \(n_1\ge5\) with rate at least \(K'>K_3\).
+
+Paths reaching one by \(d_0\) cost \(e^{o(L)}8^{-j}\) by
+the first prefix moment. Otherwise take \(a=d_0\) if already
+at three there. From dimension at least five at \(d_0+1\),
+take the first \(a>d_0\) with \(n_{a+1}\le3\), so \(a\le D'\).
+On this latter part the \(4^{H_a}\) moment for given \(a\)
+is bounded, relative to the first-space mass up to the summed
+errors, by
+\[
+                   e^{o(L)}8^{-d_0}(3/5)^{a-d_0}.                  \tag{59}
+\]
+At a last step falling to one use \(4^{a(n)}\le X(n)\) and
+absorb the missing contraction by a constant. These drops to
+one cost at most \(e^{o(L)}4^{-j}e^{-g_0L}\) after averaging.
+
+For entry to \(W=F_{a+1}\) of dimension three, histories with
+\(H_a\ge j-1\) are covered by the same prefix estimates, using
+base eight for \(a=d_0\) and four otherwise. For \(H_a<j-1\)
+require \(N=j-1-H_a\) further zero forms. In (44) use
+\(\min(N,(R'_g(W)-a)_+)\) since one depth may already have
+expired. With no expired depth by \(a+N\) use \(8^{-N}\) or
+\(4^{-N}\) as before. If \(m\ge1\) depths are below \(a+N\),
+dropping the positive parts gives the upper multiplier
+\[
+  2^{-(3-m)(j-1)}\,2^{(3-m)H_a+ma}\,
+                             2^{-\sum_{g\le m}R'_g(W)} .
+\]
+At \(a=d_0\) the middle factor is at most \(8^{H_a}\).
+At \(a>d_0\) we have \(H_a\ge2a\), so it is at most
+\(4^{H_a}2^{(2-m)a}\). In (59) this costs at most a constant
+for \(m\ge2\) and at most \((6/5)^a\) for \(m=1\), where
+\(a\le j/2\le0.21L\).
+
+Take the maximum over \(W\) before averaging as in (45).
+The terms just obtained are bounded in total by
+\(e^{o(L)}8^{-j}\) in the stated range, since at both tilts
+\[
+        g_0>K_3/3,\quad K_1-0.21\log(6/5)>K_3/3,\quad
+        K_2>2K_3/3.
+\]
+Here \(K_2\) denotes (48), distinct from the constant in (20).
+Summing over \(a\) and using monotonicity proves (50).
+
+Sum (50) at unit tilt against \(B_0^j\) for the capped moment,
+and use the identity following (37). For the point estimate take
+\(\theta=1.016\), \(\Delta_\theta=I_*-\theta x_*+\Lambda(\theta)\).
+Undoing the tilt as after (29) costs
+\(\exp(\Delta_\theta L+2\theta j+o(L))\) relative to \(W_v\).
+For \(T<y_1L\) the lower bound on \(j\) there is unchanged, and
+\[
+ \Delta_\theta<(\ell-2\theta)(x_*-y_1)/2,\qquad
+ \Delta_\theta+2\theta(0.4223)<K_3(\theta).
+\]
+This gives exponential negligibility up to the asserted cut.
+Use (16) and the tightness on \(R\) to conclude. Equations
+(17) at \(y_1\) and (36) can now be restricted to \(j_m>0.4223L\).
+
+### What is still missing after the two-height test
+
+Even for (54) there is an abstract obstruction. In (47) use a
+single interval \([\delta L,(1-\delta)L]\) and take instead
+\[
+ z'_g=D_*(\xi/8+\nu\,2^{-1/p_g}).
+\]
+These are increasing and below \(0.257\). Multiply the common
+intensity by \(1/8\) and the single-plane intensities of group
+\(g\) by \(2^{-1/p_g}\) throughout the interval. Require the
+corresponding upper counts \(\lfloor z'_gL\rfloor\) for each
+plane. These imply failure of (54) above those heights even at
+the top cutoff. The marked factorial lower count of (47) applies
+unchanged, with linearly many untouched transpositions in the
+top interval of length \(\delta L\). Its rate is
+\(K_3(1)-c\sum_g z'_g\), since the common rate parameter is
+\(3c\) and each single rate parameter is \(c/p_g\).
+The flag continuation there with these thresholds obeys all the
+new tests, including the full comparison through \(d_0\). The
+part that never drops before \(C\) has mass at least
+\(\exp(-K_3(1)L+o(L))\). Its scaled moment dominates beyond
+\(\alpha_1 L\) by a fixed linear margin, and the block ratio
+then tends to \(8^b\) for fixed \(b\) within the cap.
+
+This construction also admits the single lifting description.
+On a path dropping at \(h\) use a divisible line and one
+hyperbolic pair of length \(h\), with residual coordinates
+chosen to give the prescribed nonzero form at \(h\). For an
+infinite path use three divisible lines. Thus (51)–(53) alone
+cannot provide the remaining cancellation. The obstruction
+concerns abstract continuations, with no assertion about the
+actual distribution beyond the proved range. In particular the
+primitive average in (53) for \(b=2\) still requires a bound
+after the last usable prime test, and paths entering three late
+or staying above it must also be controlled for (17).
+
+In fact the geometry of (54) alone still allows a wrong point
+rate. Give every odd path fresh uniform forms through
+\(k_*=\lfloor(1-3\delta)L/(2c)\rfloor\), covering every test
+in (54). As in the example before (31), at the nearest odd
+\(m\) to \(5L/6\) keep the paths with \(n_1=n_{k_*+1}=3\)
+at three until the drop at \(j_m\). This is feasible because
+\(j_m/L\to(x_*-5/6)/2>1/(2c)\). It preserves the proved block
+laws, yet adds mass at least
+\(\exp(-\tfrac32(1-3\delta)L+o(L))\) under \(\mathbb P\), since
+\(\mathbb P(T=m,n_1=3)\gg L^{-1/2}\) and survival costs
+\(8^{-k_*}\). This exceeds \(W_v\) exponentially. Even perfect
+comparison throughout (54) needs new information on later lifts.
+
 ## Evidence and limits
 
 These are internal written deductions. The only derivative input
@@ -1939,6 +2496,11 @@ Check in particular the common-row cost in (45), the prefix
 weight on late entry to three, and the simultaneous upper
 counts in (47). The sharpness statement concerns the specified
 test information. It leaves (37) open at its original cap.
+For (48)–(59) review especially the sparse free assignments,
+the reversal in (55), the smoothing and powers of the field
+degree in (56), and the loss of one plane before (59).
+The relative law of lift matrices includes averaging the basis
+lifts. The zero-matrix assertion is independent of those choices.
 
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 the
 following internal checks passed.
@@ -1971,5 +2533,8 @@ and the margins in (39). It also enumerates the 42 wedges and all
 128 subsets of tests, checks the annihilator distributions and
 row counts, brackets (41), (46) and the new cutoffs with rational
 arithmetic, and verifies the points, prime factors and residue
-tests for 6041. These checks do not test the Galois argument,
+tests for 6041. It also checks the two-step image on single hyperbolic pairs,
+the 512 basis lifts for each of eight low digits modulo four,
+the primitive characters, both tilts in (48) and (57), the flag
+margin and the critical cut. These checks do not test the Galois argument,
 equidistribution, the asymptotics or the missing moment.

@@ -69026,7 +69026,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, for the positive coprime family and exact degrees in (3) or unrestricted degree, the central valuation rate changes at x_c=√2/2+2/3. At even v=x_c L+o(√L) the excess V−T divided by √((√2/2+4/3)L) is asymptotically half-normal. The linear branch is proved while its rate is below 0.128.
 
-**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.3066L, H half the two-primary Sha length, or on paths reaching one by depth d. Combining the seven plane tests controls consecutive signed moments below 0.2974419… L and the capped moment through 0.3020536… L. The unrestricted law remains open.
+**Authored scope assessment:** At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.4223L, H half the two-primary Sha length, or on paths reaching one by depth d. Under exp(T) weighting on 𝒜, the conditional two-height survival probability is asymptotic to 1/64 below 0.4083545… L. The capped moment reaches 0.4146859… L. The unrestricted law remains open.
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
@@ -114583,6 +114583,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof using (24) on the zero history, a joint count on three- and four-tuples, and a nested flag for sharpness. Finite checks cover the signs, row counts, rates, flag intervals and the three Kummer images at 6041. No check of the asymptotic comparison or the remaining tail.
+
+### ARITH-HECKE-DERIVATIVE-CONSECUTIVE-LIFTS
+
+[Consecutive lifts and the wider critical derivative window at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Under exp(T) weighting on 𝒜, given nᵢ=3, two zero forms starting at i have probability (1+O(exp(−ηL)))/64 through i+1≤(K₃(1)/log 8−ε)L, K₃(1)/log 8=0.4083545… for fixed ε>0. This holds even on the shortage (47) through i+1≤0.338L. For 1≤b≤i each matrix (51) in a uniform lift basis has probability (1+O(exp(−ηL)))8^(−b) with the corresponding bounds on i+b−1. On all odd paths (50) holds at tilts 1 and 1.016. The capped bounds hold through floor(K₃(1)L/log(31/4)). The cut H≤0.4223L works in (3), also in union with R. The derivative interpretation retains (1). Neither the unrestricted law nor a fixed governing field is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by descent of differences, global reciprocity, smoothed ideal sums and joint plane shortages. Finite checks cover basis lifts modulo four, primitive characters, hyperbolic pairs and rational bounds on both tilted rates. They do not verify descent, cancellation or the full tail.
 
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 
