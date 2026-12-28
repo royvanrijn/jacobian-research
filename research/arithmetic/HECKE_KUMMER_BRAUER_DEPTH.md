@@ -12,16 +12,22 @@ The reason is local along the exceptional lines. A homomorphism on
 measure exactly the obstruction to lifting the homomorphism to
 \(2n\)-torsion. Thus passage to the surface costs one level at two.
 
-In particular, if \(E[2]\) has full \(S_3\) image, then for every \(k\ge1\)
-the following four conditions are equivalent.
+The surface alone detects Selmer near-companionship **without a
+residual image hypothesis**. For every \(h\ge1\) the test is
+\[
+           \exists\,\alpha\in T(X)[2^h]\quad
+                     q_X(2^{h-1}\alpha)=1 .
+\]
+Here \(q_X\) is the [quadratic form](#the-intrinsic-quadratic-form)
+on geometric Brauer two-torsion obtained by halving the transcendental
+pairing and taking its half-norm. It detects invertibility on residual
+torsion. Thus the test is also equivalent to a bounded difference of
+the logarithms of the two \(2^h\)-Selmer sizes on all common quadratic
+twists. [Two rational examples](#two-groups-of-order-two-with-opposite-quadratic-values)
+have the same abstract surface group \(\mathbf Z/2\) and opposite answers.
 
-* \(E,A\) are \(2^k\)-Selmer near-companions under common quadratic twists.
-* \(E[2^{k+1}]\simeq A[2^{k+1}]\) over \(K\).
-* \(T(B)\) contains an element of order \(2^{k+1}\).
-* \(T(X)\) contains an element of order \(2^k\).
-
-For the pair of conductors \(431\) and \(228442499\) the **entire**
-groups are \(\mathbb Z/4\) and \(\mathbb Z/2\), respectively.
+For the pair of conductors \(431\) and \(228442499\) the groups
+\(T(B)\) and \(T(X)\) are \(\mathbb Z/4\) and \(\mathbb Z/2\), respectively.
 The surviving class obstructs weak approximation. Its only nonconstant
 local evaluations are at \(61\) and \(8689\).
 
@@ -205,6 +211,171 @@ transform by injectivity at the generic point. That curve meets
 \(L_{0,0}\) in a rational point, and the Brauer group of the line is
 constant. This fixes the additive constant for evaluation.
 
+## The intrinsic quadratic form
+
+Work over a number field \(K\), still with \(\operatorname{Hom}(\bar E,\bar A)=0\).
+The surface carries a four-dimensional quadratic space over \(\mathbf F_2\).
+Exactly six of its sixteen vectors have value one. They correspond
+to the \((4-1)(4-2)\) possible isomorphisms of the two binary planes.
+
+**Proposition (The residual determinant).**
+
+For \(Y=X,B\) write
+\[
+ L_Y=(\operatorname{NS}(\bar Y)\otimes\mathbf Z_2)^\perp
+       \subset H^2_{\mathrm{et}}(\bar Y,\mathbf Z_2(1))
+\]
+with cup product followed by trace, denoted by \((\, ,\,)_Y\).
+On \(L_X\) the form \(b_X=(\, ,\,)_X/2\) is even and unimodular.
+Regard \(\beta\in\operatorname{Br}(\bar X)[2]\) as a functional on \(L_X\).
+Choose \(v\in L_X\) with \(\beta=b_X(v,-)\bmod 2\). Then
+\[
+ q_X(\beta)=\frac{b_X(v,v)}{2}\bmod 2
+           =\frac{(v,v)_X}{4}\bmod 2
+           =\det(f),                                                \tag{Q}
+\]
+where \(f:E[2]\to A[2]\) represents \(\pi^*\beta\) under [SZ], (17)
+and Proposition 3.3. The form is nonsingular, split, Galois invariant
+and natural under isomorphisms of K3 surfaces. Its definition uses no
+choice of elliptic factors.
+
+*Proof.* The Kummer sequence identifies
+\[
+ \operatorname{Br}(\bar Y)[2]\simeq
+ \operatorname{Hom}(L_Y,\mathbf F_2),\qquad
+ [c]\longmapsto (t\mapsto(c,t)_Y\bmod 2).
+\]
+Here \(c\) lifts a Kummer representative to integral 2-adic cohomology.
+For \(X\) see [Orr–Skorobogatov–Zarhin, v3, (21)–(22)](sources/orr-skorobogatov-zarhin-1809.01440v3.pdf#page=29).
+Indeed \(H^3\) has no 2-torsion, the divisor lattice is primitive,
+and unimodularity of the full \(H^2\) identifies its quotient by
+divisors with \(L_Y^\vee\) by restriction. For \(B\) this also follows
+directly from [SZ], (10) and (17). The two fibre classes span the
+entire divisor lattice, a unimodular hyperbolic plane, and \(L_B\)
+is the mixed summand
+\[
+ (H^1_{\mathrm{et}}(\bar E,\mathbf Z_2)\otimes
+ H^1_{\mathrm{et}}(\bar A,\mathbf Z_2))(1).
+\]
+
+Write \(\sigma:\widetilde B\to B\) for the blow-up and
+\(p:\widetilde B\to X\) for the double cover. The map adjoint to
+Brauer pullback is
+\[
+                 j=p_*\sigma^*:L_B\longrightarrow L_X .
+\]
+It lands in \(L_X\) since \(\sigma_*p^*\) sends divisors to divisors.
+For \(t\in L_B\) the projection formula gives
+\[
+                 (\pi^*\beta)(t)=\beta(jt).
+\]
+Indeed the blow-up decomposition writes \(p^*c=\sigma^*d+e\)
+with \(e\) exceptional, hence orthogonal to \(\sigma^*t\). Then \(d\)
+modulo two represents \(\pi^*\beta\) because \(e\) is algebraic.
+By [SZ], Proposition 1.3, geometric Brauer pullback is an isomorphism
+even on two-torsion. Thus \(j\bmod 2\) is an isomorphism by
+duality, so \(j\) is an isomorphism of free \(\mathbf Z_2\)-modules.
+
+Both \(\widetilde B\) and \(X\) have second Betti number 22. Hence
+\(p_*p^*=2\) gives \(p^*p_*=2\) on rational \(H^2\), and also
+integrally since the blow-up has torsion-free \(H^2\). Consequently
+\[
+                   (jt,js)_X=2(t,s)_B .
+\]
+This proves the scaling for the specific map dual to Brauer pullback.
+In particular, if \(z\in L_B\) represents the mixed class \(\pi^*\beta\)
+modulo two, then \(v=jz\) represents \(\beta\) via \(b_X\).
+
+Choose bases \(e_1,e_2\) and \(a_1,a_2\) of the two first cohomology
+groups with \(\langle e_1,e_2\rangle=\langle a_1,a_2\rangle=1\),
+using a common trivialisation of the Tate twist over \(\bar K\).
+Write \(z=\sum c_{ij}e_i\boxtimes a_j\).
+Interchanging the middle degree-one factors gives
+\[
+ (e_i\boxtimes a_j,e_k\boxtimes a_l)_B
+       =-\langle e_i,e_k\rangle\langle a_j,a_l\rangle,\qquad
+ (z,z)_B=-2(c_{11}c_{22}-c_{12}c_{21}).
+\]
+Writing \(U\) here for a hyperbolic plane over \(\mathbf Z_2\), we have
+\(L_B\simeq U\oplus U\) and \(L_X\simeq U(2)\oplus U(2)\).
+In particular \(v\) is unique modulo \(2L_X\). Changing it by \(2w\)
+changes the half-norm for \(b_X\) by \(2b_X(v,w)+2b_X(w,w)\).
+Its polar form is \(b_X\bmod 2\). Everything defining \(q_X\) is
+preserved by Galois and by surface isomorphisms. Equivalently
+\(L_X^\vee=\tfrac12 L_X\) for the original pairing, and
+\(\beta\mapsto v/2+L_X\) identifies \(q_X\) with the discriminant
+form, whose values here are integral modulo two.
+
+Under [SZ], (17)–(18), the mixed tensor modulo two is the bilinear
+map \((P,Q)\mapsto e_{A,2}(fP,Q)\). In dual bases its coefficient
+matrix is \(f^{\mathsf t}J\), where \(J\) is the binary Weil pairing
+matrix on \(A[2]\). Its determinant is \(\det f\), since \(J\) and
+every binary basis change have determinant one. Hence
+\((v,v)_X/4=(z,z)_B/2\) reduces to \(\det f\), as claimed. \(\square\)
+
+For comparison, [van Geemen, §§3.1 and 3.5](https://arxiv.org/pdf/math/0408006#page=5)
+uses the half-norm on a unimodular transcendental lattice of rank 20
+for a general Jacobian elliptic K3 with Néron–Severi lattice \(U\).
+Here the original rank-four pairing vanishes modulo two. Dividing it
+before identifying functionals with vectors is essential.
+
+## The Selmer criterion without an image hypothesis
+
+**Theorem (Intrinsic detection of Selmer near-companionship).**
+
+For every fixed \(h\ge1\) set
+\[
+ D_h(X)=2^{h-1}T(X)[2^h]\subseteq\operatorname{Br}(\bar X)[2].
+\]
+For geometrically nonisogenous elliptic curves \(E,A\) over a number
+field \(K\), write \(m_h(C)=\log_2|\operatorname{Sel}_{2^h}(C/K)|\).
+Then
+\[
+\begin{aligned}
+ &\sup_{u\in K^\times/K^{\times2}} |m_h(E^u)-m_h(A^u)|<\infty\\
+ &\quad\Longleftrightarrow\ E,A\text{ are }2^h\text{-Selmer near-companions}\\
+ &\quad\Longleftrightarrow\ E[2^{h+1}]\simeq A[2^{h+1}]
+                                    \text{ as }G_K\text{-modules}\\
+ &\quad\Longleftrightarrow\ \exists\,\beta\in D_h(X)
+                                      \text{ with }q_X(\beta)=1 .
+\end{aligned}
+\]
+The last test is intrinsic to \(X/K\). All product presentations over
+\(K\) satisfying the hypotheses therefore give the same answer.
+
+*Proof.* By (4) and compatibility of doubling with restriction,
+\[
+ \pi^*D_h(X)=
+ \operatorname{im}\big(M_{2^{h+1}}\longrightarrow H_2\big).
+\]
+The arrow restricts \(F\) to \(E[2]\), which reduces its matrix modulo
+two in compatible bases. By (Q) the required value is one precisely
+when \(\det F\) is a unit modulo \(2^{h+1}\). In this case \(F\)
+is invertible and its inverse is equivariant. Conversely an equivariant
+isomorphism restricts at level \(2^h\) to a surface class \(\alpha\)
+by (4), with \(q_X(2^{h-1}\alpha)=1\). This already forces \(\alpha\)
+to have exact order \(2^h\), also for \(h=1\). The first two equivalences
+are the [one-size theorem without an image restriction](HECKE_ODD_ISOGENY_SELMER.md#proof-of-the-one-size-theorem).
+Here near-companionship requires maps from the two Selmer groups to a
+common group on each twist, with orders of kernels and cokernels bounded
+uniformly in \(u\). Only the first two equivalences use the Selmer input. \(\square\)
+
+One can also compute the same subspace from the geometric Galois module.
+By [SZ], Propositions 1.3 and 3.3, the product realises all geometric
+invariants, so (4) gives
+\[
+ D_h(X)=2^h\big(\operatorname{Br}(\bar X)[2^{h+1}]^{G_K}\big).
+\]
+Using invariants at level \(2^h\) in place of \(T(X)[2^h]\) in the
+definition would lose the required extra level. For example, the
+431 pair below has a geometric invariant of order four with nonzero
+quadratic value on its double, yet fails the height-two test.
+
+The spaces \(D_h\) decrease with \(h\). To decide whether \(q_X\) is
+nonzero on \(D_h\), it suffices to test a basis and its pairwise sums by
+polarisation. If either residual module is irreducible, every nonzero
+equivariant residual map is invertible, so \(D_h\ne0\) then suffices.
+
 ## Selmer depth
 
 **Corollary (The three depths).**
@@ -238,9 +409,8 @@ For the Selmer assertion use the
 Its comparison is over all common quadratic twists, with kernels and
 cokernels of the two maps to a common group bounded uniformly in the
 twist for fixed \(k\). It identifies that condition precisely with
-\(t\ge k+1\). This proves the equivalences at the start. Only this
-last step uses the internal Selmer theorem. In particular \(t=1\)
-gives a product class, but no surface class at two. \(\square\)
+\(t\ge k+1\). Only this last step uses the internal Selmer theorem.
+In particular \(t=1\) gives a product class, but no surface class at two. \(\square\)
 
 There is also a direct link between the two proofs. At the last
 matching level \(n=2^t\) use bases matched by \(f\), and lift by the
@@ -532,6 +702,89 @@ row gives a point outside the Brauer–Manin set. Disjoint evaluation
 values at the two places give a product of local opens missed by all
 rational points. \(\square\)
 
+## Two groups of order two with opposite quadratic values
+
+**Proposition (A generator of quadratic value zero).**
+
+Over \(\mathbf Q\) let \(C_a:y^2=x^3+ax^2+x\) and take
+\(E=C_1,\ A=C_7\). Then \(T(X)\simeq\mathbf Z/2\) and its generator
+has \(q_X=0\). For the pair of conductors \(431,228442499\) above the
+group is also \(\mathbf Z/2\) and its generator has \(q_X=1\). Thus
+even the abstract group \(T(X)\) does not determine near-companionship
+at height one.
+
+*Proof.* The invariants of \(C_a\) are
+\(\Delta=16(a^2-4)\) and \(c_4=16(a^2-3)\). At 5 the first curve
+has good reduction and the second has \(v_5(j)=-1\), proving geometric
+nonisogeny as in the 431 example. Also \(E[8]\) is unramified at 5 by
+[Serre–Tate, Theorem 1(a,b)](sources/serre-tate-good-reduction-1968.pdf#page=3).
+The two-division fields are \(\mathbf Q(\sqrt{-3})\) and
+\(\mathbf Q(\sqrt5)\). The two transvections therefore act independently.
+Every equivariant binary map factors from the one-dimensional
+coinvariants of the source to the one-dimensional invariants of the
+target, so \(M_2\) has order two and its nonzero map has rank one.
+
+Take \(P=(-1,i)\) on \(E\) and \(Q=(1,3)\) on \(A\). Both double
+to \((0,0)\), and \(P\) transforms by the cyclotomic character modulo
+four. Define \(F:E[4]\to A[4]\) by
+\[
+            F(R)=rQ,\qquad i^r=e_{E,4}(P,R).
+\]
+Since \(e_{E,4}(P,gR)^{\chi_4(g)}=e_{E,4}(gP,gR)=i^{r\chi_4(g)}\)
+for the cyclotomic character \(\chi_4\), the map is equivariant.
+Perfection of the pairing gives surjectivity onto
+\(\langle Q\rangle\). Thus \(F\) restricts to the nonzero residual map
+and (4) gives the claimed order-two class with value zero by (Q).
+
+To rule out order four on the surface, suppose a map in \(M_8\) has
+order eight. Its image is cyclic since it is fixed by inertia at 5,
+whereas any noncyclic subgroup of \(A[8]\) contains the ramified
+\(A[2]\). Its kernel and image are both Galois-stable cyclic groups
+of order eight. Indeed the surjection onto the image has a unit entry
+in bases over \(\mathbf Z/8\), so its kernel is a free line.
+
+On either \(C_a\), let \(R\) generate such a stable subgroup. Its
+unique point of order two is rational, so \(4R=(0,0)\). Translation
+by that point sends \(x\) to \(1/x\), hence the generator abscissas
+are \(x=x(R)\) and \(1/x\). Their sum \(s\) is rational. The duplication
+formula gives
+\[
+ x(2R)=\frac{(x^2-1)^2}{4x(x^2+ax+1)}
+      =\frac{s^2-4}{4(s+a)}=\pm1 ,
+\]
+where the last equality follows by doubling once more. For \(a=1\)
+the rational possibilities are \(s=0,-4\), and for \(a=7\) they are
+\(s=8,-4\). Thus all these generator abscissas lie in
+\(L=\mathbf Q(i,\sqrt3,\sqrt5)\), by \(x^2-sx+1=0\).
+Choose \(g\) fixing \(L\) and negating \(\sqrt2\), possible by
+independence of the four squareclasses. It acts by a sign on both
+kernel and image since it fixes the generator abscissas. Hence its
+determinant on \(E[8]\) is \(\pm1\) modulo eight. But the Weil pairing
+gives determinant \(5\) since \(g\) negates \((1+i)/\sqrt2\). This
+contradiction and (4) exclude order four on the surface.
+
+Finally the point counts at two good primes give trace differences
+of absolute value eight. Here the last column lists all \(x\) where
+the cubic is a nonzero square, so the count is one plus the number
+of roots plus twice the length of that list.
+
+| \(p\) | \(a\) | \(\#C_a(\mathbf F_p)\) | roots | nonzero square values occur at |
+|---:|---:|---:|---|---|
+| 13 | 1 | 16 | 0, 3, 9 | 1, 2, 5, 7, 8, 12 |
+| 13 | 7 | 8 | 0 | 1, 2, 7 |
+| 17 | 1 | 16 | 0 | 4, 5, 7, 11, 13, 14, 16 |
+| 17 | 7 | 24 | 0 | 1, 2, 3, 5, 6, 7, 8, 9, 11, 14, 15 |
+
+For each odd \(\ell\) choose a row pair with \(p\ne\ell\). Subtracting
+the two Frobenius polynomial identities on an intertwiner gives zero
+for eight times its composite with Frobenius, so it vanishes modulo
+\(\ell\). This kills the odd part as in the 431 example. For that
+earlier pair the generator pulls back to an isomorphism on two-torsion,
+giving value one by (Q). The intrinsic criterion therefore gives
+two-Selmer near-companionship for the 431 pair and an unbounded
+absolute difference of log two-Selmer sizes for \(C_1,C_7\).
+\(\square\)
+
 ## Evidence and scope
 
 Run the [exact checker](hecke-slice-profiles/replay/check_kummer_brauer_431.py)
@@ -542,11 +795,23 @@ from the repository root with Python 3.12.3, standard library only.
 The internal run verified the model and root identities by polynomial
 degree bounds, the integral invariants, the residual tests, both full
 point counts at each of \(7,19\), both root tables and both local
-witnesses. It returned invariant \(1/2\) for each row. The arguments
-for all torsion levels, all twists and all other local points are
-written proofs. Independent replay, specialist review and formal
+witnesses. It returned invariant \(1/2\) for each row.
+
+For the rank-one example the four short lists can be checked directly.
+The following internal control with PARI/GP 2.15.4
+also gave counts \((16,16)\) and \((8,24)\) in curve order and doubles
+\((0,0)\) for both points.
+
+~~~gp
+forstep(a=1,7,6, C=ellinit([0,a,0,1,0]); print([ellcard(C,13),ellcard(C,17),ellmul(C,if(a==1,[-1,I],[1,3]),2)]))
+~~~
+
+The arguments for all torsion levels, all twists and all other local
+points are written proofs. Independent replay, specialist review and formal
 verification remain outstanding. In particular the Selmer equivalence
-inherits the review boundary of the near-companion theorem.
+uses the internal one-size theorem. Review should check the adjoint
+map in (Q), the level shift in the criterion, and the exclusion of
+order eight on the product in the example with a rank-one map.
 
 The comparison here concerns products with origins. In the
 [marked 431 construction](HECKE_KUMMER_SIGNS.md#all-the-pair-classes)

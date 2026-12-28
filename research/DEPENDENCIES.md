@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22897 claim/source nodes, 18344 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 834; proved: 21773.
+The graph contains 22900 claim/source nodes, 18347 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 834; proved: 21776.
 
 The complete endpoint inventory contains 1033 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9308,7 +9308,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.
 
-**Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
+**Authored scope assessment:** For geometrically nonisogenous elliptic curves, the product Kummer surface pulls back to twice the product group on Br/Br₁. Over number fields, without image restrictions, the residual determinant is the intrinsic quadratic form on geometric Brauer two-torsion. Value one on 2^(h−1)T(X)[2^h] detects 2^h-Selmer near-companionship and bounded log-size difference on all common twists. Two rational examples have T(X) of order two and opposite answers. For conductors 431 and 228442499 the generator detects failure of weak approximation at 61 and 8689.
 
 **Authored scope assessment:** By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.
 
@@ -12641,10 +12641,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES](arithmetic/HECKE_DERIVATIVE_TRANSITION.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-CUP-RESIDUES](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-EXACT-IMAGE](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-KUMMER-INTRINSIC-SELMER](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-BRAUER-DEPTH](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-PRODUCT](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GRAPH-DISCRIMINANT](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-UNIFORM-FREY-MAZUR](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-UNIFORM-KUMMER-EXPONENT](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md) | proved | partial | none in declared routes |
@@ -13029,7 +13032,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION | verification | open | partial | Independently review the relaxed moments with prescribed localization, inversion, the common pairing difference and simultaneous test, and the cubic switch with its formal disks. Replay all twenty specializations. | VERIFY-ARITH-HECKE-KUMMER-431-LOCALIZATION (open) |
 | VERIFY-ARITH-HECKE-KUMMER-431-SHARED | verification | open | partial | Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates. | VERIFY-ARITH-HECKE-KUMMER-431-SHARED (open) |
 | VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM | verification | open | partial | Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations. | VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM (open) |
-| VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH | verification | open | partial | Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. | VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH (open) |
+| VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH | verification | open | partial | Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example. | VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH (open) |
 | VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER | verification | open | partial | Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step. | VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER (open) |
 | VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY | verification | open | partial | Audit the inertia argument and full ray intersection at 433, saturation of the two Tate lattice images under further cuts, the original-prime precision loss, ordinary comparison and full-exponent pairing for every coefficient prime. Independently replay the two descents and four local rows. | VERIFY-ARITH-HECKE-ORDINARY-VISIBILITY (open) |
 | VERIFY-ARITH-HECKE-REDUCIBLE-SELMER | verification | open | partial | Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument. | VERIFY-ARITH-HECKE-REDUCIBLE-SELMER (open) |
@@ -13783,7 +13786,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8084 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8087 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

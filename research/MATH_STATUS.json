@@ -166596,7 +166596,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Proposition (Residues of the twisted cup product)."
             }
           ]
@@ -166620,8 +166620,56 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Theorem (Exact Kummer image)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+          "title": "The intrinsic quadratic form on Kummer Brauer two-torsion is the residual determinant",
+          "state": "proved",
+          "scope": "For X=Kum(E×A) over a number field with geometrically nonisogenous elliptic factors, b is half the cup pairing on the 2-adic transcendental lattice L. It is even and unimodular. Writing β in Br(X̄)[2] as b(v,−) mod 2 gives the split Galois-invariant quadratic form q_X(β)=(v,v)_X/4 mod 2. Under geometric Kummer pullback and the mixed torsion identification this is det(E[2]→A[2]).",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using the adjoint of geometric Brauer pullback and the signed mixed cup product. Independent review of the integral normalisation is open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+              "locator": "Proposition (The residual determinant)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-INTRINSIC-SELMER",
+          "title": "A quadratic test on the K3 surface detects one bounded Selmer size difference at every height",
+          "state": "proved",
+          "scope": "For X=Kum(E×A) over any number field K with geometrically nonisogenous elliptic factors and each h≥1, T=Br/Br₁, the form q_X takes value one on 2^(h−1)T(X)[2^h] exactly when E[2^(h+1)] and A[2^(h+1)] are G_K-isomorphic. Equivalently the pair is 2^h-Selmer near-companion or the absolute difference of log₂ orders at that height is bounded over all common quadratic twists. The tested subspace also equals 2^h times the geometric Galois invariants killed by 2^(h+1). No residual image hypothesis.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The torsion comparison uses the determinant and exact image only. The Selmer equivalences use the internal one-size theorem and inherit its pending specialist review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+              "locator": "Theorem (Intrinsic detection of Selmer near-companionship)."
             }
           ]
         },
@@ -166644,7 +166692,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Corollary (The three depths)."
             }
           ]
@@ -166668,7 +166716,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Corollary (Symmetry of the split residues)."
             }
           ]
@@ -166694,7 +166742,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Proposition (The two full transcendental groups)."
             }
           ]
@@ -166720,8 +166768,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "Theorem (Two places detect weak approximation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR",
+          "title": "Two rational product Kummer surfaces with the same Brauer group modulo algebraic classes and opposite quadratic values",
+          "state": "proved",
+          "scope": "For y²=x³+ax²+x with a=1,7 over Q, the product Kummer surface has T(X) cyclic of order two and q_X zero on the generator. For the pair of conductors 431 and 228442499 the group is also cyclic of order two with generator of value one. Thus T(X) as an abstract group does not determine two-Selmer near-companionship.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof via inertia at 5 and stable cyclic subgroups of order eight. Explicit square lists at 13 and 17 and a supplementary internal PARI/GP 2.15.4 check of point counts and doubling are in the note. Independent review is open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+              "locator": "Proposition (A generator of quadratic value zero)."
             }
           ]
         },
@@ -173332,7 +173404,7 @@
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
           "kind": "verification",
-          "question": "Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.",
+          "question": "Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.",
           "source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md"
         },
         {
@@ -173893,7 +173965,7 @@
         "At 431, under the December strong BSD input, normalized rank-one derivatives have a half-normal contribution at x_*=√2+8/3. At odd v=x_* L+o(√L) this holds with H≤0.272L, H half the two-primary Sha length, or on paths reaching one by depth d. Testing one plane at a time gives geometric survival from n₁=3 with absolute error exp(−0.549290… L+o(L)) under exp(T) weighting. The unrestricted law remains open.",
         "For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.",
-        "For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.",
+        "For geometrically nonisogenous elliptic curves, the product Kummer surface pulls back to twice the product group on Br/Br₁. Over number fields, without image restrictions, the residual determinant is the intrinsic quadratic form on geometric Brauer two-torsion. Value one on 2^(h−1)T(X)[2^h] detects 2^h-Selmer near-companionship and bounded log-size difference on all common twists. Two rational examples have T(X) of order two and opposite answers. For conductors 431 and 228442499 the generator detects failure of weak approximation at 61 and 8689.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
         "Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.",
         "Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.",
@@ -522961,7 +523033,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "The product and the free quotient, and the proof of (3)"
           }
         ],
@@ -522979,7 +523051,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "The product and the free quotient and Which classes extend"
           }
         ],
@@ -522997,7 +523069,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "Selmer depth, proof of (6)"
           }
         ],
@@ -523015,7 +523087,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "The conductors 431 and 228442499, reduction at 61"
           }
         ],
@@ -523038,7 +523110,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "Evidence and scope"
           }
         ],
@@ -523047,7 +523119,7 @@
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
         "title": "Review the product Kummer descent and local evaluation",
-        "scope": "Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.",
+        "scope": "Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -523058,11 +523130,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-            "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+            "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
             "locator": "Evidence and scope"
           }
         ],
-        "next_action": "Check the completion and two changes of Weil pairing level in (3), the Sylow restriction in (5), the squareclass transport at two and at ramified primes, and independently replay both local rows."
+        "next_action": "Check the completion and two changes of Weil pairing level in (3), the Sylow restriction in (5), the squareclass transport at two and at ramified primes, and independently replay both local rows. Verify (Q) on the integral lattice, compare the two invariant levels and audit the cyclic kernel argument at eight."
       },
       {
         "id": "EXT-GREENBERG-CUBIC-RECIPROCITY",
@@ -817404,7 +817476,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Proposition (Residues of the twisted cup product)."
         }
       },
@@ -817420,8 +817492,40 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Theorem (Exact Kummer image)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+        "premises": [
+          "EXT-ARITH-K3-KUMMER-DUALITY",
+          "EXT-HECKE-KUMMER-SZ-OPEN",
+          "EXT-HECKE-KUMMER-BR-PAIR"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+          "locator": "Proposition (The residual determinant)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-INTRINSIC-SELMER",
+        "premises": [
+          "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+          "ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-INTRINSIC-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+          "locator": "Theorem (Intrinsic detection of Selmer near-companionship)."
         }
       },
       {
@@ -817436,7 +817540,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Corollary (The three depths)."
         }
       },
@@ -817450,7 +817554,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Corollary (Symmetry of the split residues)."
         }
       },
@@ -817466,7 +817570,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Proposition (The two full transcendental groups)."
         }
       },
@@ -817481,8 +817585,27 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "locator": "Theorem (Two places detect weak approximation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-ISOTROPIC-GENERATOR",
+        "premises": [
+          "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "EXT-HECKE-ISOGENY-GOOD-REDUCTION",
+          "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+          "ARITH-HECKE-KUMMER-INTRINSIC-SELMER"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+          "locator": "Proposition (A generator of quadratic value zero)."
         }
       },
       {
@@ -898546,11 +898669,13 @@
             },
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "locator": "The conductors 431 and 228442499, Theorem 1 and Corollary 2 at 61",
+              "locator": "The conductors 431 and 228442499, Theorem 1 and Corollary 2 at 61. Two groups of order two, Theorem 1(a,b) and Corollary 2 at 5",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-ISOGENY-GOOD-REDUCTION",
-                "ARITH-HECKE-KUMMER-431-PRODUCT"
+                "ARITH-HECKE-KUMMER-431-PRODUCT",
+                "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+                "ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR"
               ]
             },
             {
@@ -951303,7 +951428,7 @@
             },
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "locator": "The product and the free quotient, (1)–(4) and symmetry in (8)",
+              "locator": "The product and the free quotient, (1)–(4) and symmetry in (8). The intrinsic quadratic form and the Selmer criterion, Proposition 1.3, (10), (17)–(18), Lemma 3.1 and Proposition 3.3",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-KUMMER-SZ-RESIDUES",
@@ -951311,7 +951436,9 @@
                 "EXT-HECKE-KUMMER-BR-PAIR",
                 "ARITH-HECKE-KUMMER-CUP-RESIDUES",
                 "ARITH-HECKE-KUMMER-EXACT-IMAGE",
-                "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY"
+                "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY",
+                "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+                "ARITH-HECKE-KUMMER-INTRINSIC-SELMER"
               ]
             },
             {
@@ -955223,6 +955350,15 @@
               "nodes": [
                 "EXT-ARITH-K3-KUMMER-DUALITY",
                 "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "locator": "The intrinsic quadratic form, geometric Kummer sequence and dual lattice (21)–(22)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-KUMMER-DUALITY",
+                "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT"
               ]
             }
           ],
@@ -960694,6 +960830,28 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-VAN-GEEMEN-BRAUER-K3",
+          "title": "Some remarks on Brauer groups of K3 surfaces",
+          "citation": "Bert van Geemen, arXiv:math/0408006v2, §§3.1 and 3.5.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0408006#page=5"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "locator": "Comparison following (Q), half-norm for the unimodular rank-twenty lattice",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read §§3.1 and 3.5, including the reduction of the half-norm on Γ/2Γ. The elliptic K3 there has Néron–Severi lattice U. Only a comparison is used."
         }
       ],
       "internal_citations": [
@@ -970756,7 +970914,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-              "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
               "locator": "The product and the free quotient through (5), and symmetry of the split residues"
             }
           ]
@@ -972591,6 +972749,43 @@
               "path": "arithmetic/sources/cesnavicius-selmer-flat-1301.4724v4.pdf",
               "sha256": "5fb7c540d089f967d7432ad1ac2ed66e823d8e42ba2432c4933942bbb0433891",
               "locator": "Proposition 2.5(d)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+          "title": "The half-norm on geometric Brauer two-torsion",
+          "nodes": [
+            "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+            "ARITH-HECKE-KUMMER-INTRINSIC-SELMER"
+          ],
+          "relation": "classical_method",
+          "application": "Use Kummer duality and the adjoint to geometric pullback to transport the divided pairing to the mixed cup product. Its half-norm modulo two detects exactly the invertible maps.",
+          "inspection_scope": "Checked the geometric isomorphism including two-torsion, the divisor splitting and the cup-product description in Skorobogatov–Zarhin, the dual lattice in Orr–Skorobogatov–Zarhin and the unimodular calculation of van Geemen.",
+          "novelty_limit": "Half-norm reduction on even unimodular lattices is classical. The rank-four scaling, comparison with the residual determinant and application to the arithmetic image are proved here without a priority claim.",
+          "remaining_obligation": "Independent review of the integral comparison and of both internal inputs to the Selmer criterion.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-SKOROBOGATOV-ZARHIN-KUMMER-PAIRS",
+              "locator": "v2, Proposition 1.3, (10), (17)–(19), Lemma 3.1 and Proposition 3.3",
+              "statement": "Geometric Kummer pullback on Brauer groups and the mixed Künneth tensor for torsion maps, with no geometric Hom quotient in this case."
+            },
+            {
+              "paper_id": "REF-HECKE-ORR-SKOROBOGATOV-ZARHIN-UNIFORMITY",
+              "locator": "v3, p. 29, (21)–(22)",
+              "statement": "A geometric Brauer class killed by a prime power on a K3 surface is a functional on the transcendental lattice modulo that power."
+            },
+            {
+              "paper_id": "REF-HECKE-VAN-GEEMEN-BRAUER-K3",
+              "locator": "v2, §§3.1 and 3.5",
+              "statement": "For the general Jacobian elliptic K3 with divisor lattice U the unimodular rank-twenty transcendental lattice gives the half-norm on Brauer two-torsion."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
+              "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
+              "locator": "The intrinsic quadratic form and The Selmer criterion without an image hypothesis"
             }
           ]
         }
@@ -1317887,15 +1318082,18 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md",
-          "sha256": "1873aa4f28987c0b0f38c882f653524a412a8df2ea458dc311487373fb0cb143",
+          "sha256": "61e0014ab21726a00f5a435f41f43b5a55298ad8025683320247912989f507d0",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-CUP-RESIDUES",
             "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+            "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+            "ARITH-HECKE-KUMMER-INTRINSIC-SELMER",
             "ARITH-HECKE-KUMMER-BRAUER-DEPTH",
             "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY",
             "ARITH-HECKE-KUMMER-431-PRODUCT",
-            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR"
           ],
           "dependencies": [
             "EXT-HECKE-KUMMER-SZ-RESIDUES",
@@ -1317905,17 +1318103,20 @@
             "EXT-HECKE-KUMMER-BR-PAIR",
             "ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
             "SRC-HECKE-KUMMER-431-ARITHMETIC",
-            "ARITH-HECKE-COMMON-LIFT-DIFFERENCE"
+            "ARITH-HECKE-COMMON-LIFT-DIFFERENCE",
+            "EXT-ARITH-K3-KUMMER-DUALITY",
+            "ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES",
+            "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH"
           ],
-          "explanation": "Proof of the residue and descent formulas, the Selmer equivalence and the full Brauer–Manin condition for the pair.",
+          "explanation": "Residues, exact Kummer descent, the intrinsic residual determinant, Selmer detection at every height, two examples with opposite quadratic values and the full 431 Brauer–Manin calculation.",
           "statements": [
             {
               "locator": "Proposition (Residues of the twisted cup product).",
               "kind": "proposition",
-              "line": 84,
+              "line": 90,
               "title": "Proposition (Residues of the twisted cup product).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-CUP-RESIDUES"
@@ -1317925,7 +1318126,7 @@
             {
               "locator": "Theorem (Exact Kummer image).",
               "kind": "theorem",
-              "line": 151,
+              "line": 157,
               "title": "Theorem (Exact Kummer image).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-EXACT-IMAGE"
@@ -1317933,9 +1318134,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (The residual determinant).",
+              "kind": "proposition",
+              "line": 220,
+              "title": "Proposition (The residual determinant).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Intrinsic detection of Selmer near-companionship).",
+              "kind": "theorem",
+              "line": 323,
+              "title": "Theorem (Intrinsic detection of Selmer near-companionship).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-INTRINSIC-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (The three depths).",
               "kind": "corollary",
-              "line": 209,
+              "line": 380,
               "title": "Corollary (The three depths).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-BRAUER-DEPTH"
@@ -1317945,7 +1318166,7 @@
             {
               "locator": "Corollary (Symmetry of the split residues).",
               "kind": "corollary",
-              "line": 287,
+              "line": 457,
               "title": "Corollary (Symmetry of the split residues).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-RESIDUE-SYMMETRY"
@@ -1317955,7 +1318176,7 @@
             {
               "locator": "Proposition (The two full transcendental groups).",
               "kind": "proposition",
-              "line": 318,
+              "line": 488,
               "title": "Proposition (The two full transcendental groups).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-PRODUCT"
@@ -1317965,10 +1318186,20 @@
             {
               "locator": "Theorem (Two places detect weak approximation).",
               "kind": "theorem",
-              "line": 397,
+              "line": 567,
               "title": "Theorem (Two places detect weak approximation).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A generator of quadratic value zero).",
+              "kind": "proposition",
+              "line": 706,
+              "title": "Proposition (A generator of quadratic value zero).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -68961,7 +68961,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.
 
-**Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
+**Authored scope assessment:** For geometrically nonisogenous elliptic curves, the product Kummer surface pulls back to twice the product group on Br/Br₁. Over number fields, without image restrictions, the residual determinant is the intrinsic quadratic form on geometric Brauer two-torsion. Value one on 2^(h−1)T(X)[2^h] detects 2^h-Selmer near-companionship and bounded log-size difference on all common twists. Two rational examples have T(X) of order two and opposite answers. For conductors 431 and 228442499 the generator detects failure of weak approximation at 61 and 8689.
 
 **Authored scope assessment:** By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.
 
@@ -114509,6 +114509,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument. Independent verification and external review remain outstanding.
 
+### ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT
+
+[The intrinsic quadratic form on Kummer Brauer two-torsion is the residual determinant](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
+
+**Exact scope:** For X=Kum(E×A) over a number field with geometrically nonisogenous elliptic factors, b is half the cup pairing on the 2-adic transcendental lattice L. It is even and unimodular. Writing β in Br(X̄)[2] as b(v,−) mod 2 gives the split Galois-invariant quadratic form q_X(β)=(v,v)_X/4 mod 2. Under geometric Kummer pullback and the mixed torsion identification this is det(E[2]→A[2]).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the adjoint of geometric Brauer pullback and the signed mixed cup product. Independent review of the integral normalisation is open.
+
+### ARITH-HECKE-KUMMER-INTRINSIC-SELMER
+
+[A quadratic test on the K3 surface detects one bounded Selmer size difference at every height](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
+
+**Exact scope:** For X=Kum(E×A) over any number field K with geometrically nonisogenous elliptic factors and each h≥1, T=Br/Br₁, the form q_X takes value one on 2^(h−1)T(X)[2^h] exactly when E[2^(h+1)] and A[2^(h+1)] are G_K-isomorphic. Equivalently the pair is 2^h-Selmer near-companion or the absolute difference of log₂ orders at that height is bounded over all common quadratic twists. The tested subspace also equals 2^h times the geometric Galois invariants killed by 2^(h+1). No residual image hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The torsion comparison uses the determinant and exact image only. The Selmer equivalences use the internal one-size theorem and inherit its pending specialist review.
+
 ### ARITH-HECKE-KUMMER-BRAUER-DEPTH
 
 [Selmer near-companionship is detected at the same two-power level on the K3 surface](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
@@ -114564,6 +114592,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal exact Python 3.12.3 run verifies only the finite inputs. Written argument. Independent verification and external review remain outstanding.
+
+### ARITH-HECKE-KUMMER-ISOTROPIC-GENERATOR
+
+[Two rational product Kummer surfaces with the same Brauer group modulo algebraic classes and opposite quadratic values](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
+
+**Exact scope:** For y²=x³+ax²+x with a=1,7 over Q, the product Kummer surface has T(X) cyclic of order two and q_X zero on the generator. For the pair of conductors 431 and 228442499 the group is also cyclic of order two with generator of value one. Thus T(X) as an abstract group does not determine two-Selmer near-companionship.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof via inertia at 5 and stable cyclic subgroups of order eight. Explicit square lists at 13 and 17 and a supplementary internal PARI/GP 2.15.4 check of point counts and doubling are in the note. Independent review is open.
 
 ### ARITH-HECKE-GRAPH-DISCRIMINANT
 
@@ -120513,7 +120555,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS** (verification; open): Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; proved / discharged): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For a completely split added prime p, after any subset of the other new cuts, the annihilator of the inertia ideal equals (U_p^2−1) modulo every positive power of two. This follows by supplying the minimal parameter presentation. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.
-- **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH** (verification; open): Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.
+- **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH** (verification; open): Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.
 - **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION** (verification; open): Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.
 - **VERIFY-ARITH-GREENBERG-DECOMPOSITION** (verification; open): Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.
@@ -120752,7 +120794,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS — verification; open.** [Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison.](arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md)
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS — verification; open.** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
-- **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH — verification; open.** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair.](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
+- **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH — verification; open.** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../unpublished/greenberg-complex-cubics/README.md)
 - **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION — verification; open.** [Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.](arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
 - **VERIFY-ARITH-GREENBERG-DECOMPOSITION — verification; open.** [Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.](arithmetic/GREENBERG_DECOMPOSITION.md)
