@@ -117938,7 +117938,7 @@ Tracked obligations from the catalogue:
 
 [Hecke action on the quotient of differential lattices at two](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** For N=2^n M with M>1 odd, q prime to N and q≡1 mod 4 prime, some power of T_q carries dualizing differentials on the coarse curve at two into the Néron lattice.
+**Exact scope:** For N=2^n M with M>1 odd, every prime q not dividing 2N gives T_q carrying dualizing differentials on the coarse curve at two into the Néron lattice.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117946,7 +117946,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof using the two fixed isogeny branches, unipotence on finite jets, duality and the Česnavičius–Neururer–Saha local description. Independent review outstanding.
+**Verification limits:** Internal proof by restriction to the fixed scheme and finite duality for the regular cover, using the Česnavičius–Neururer–Saha local description. Lean checks the restriction identity and cancellation assuming regularity. Independent review outstanding.
 
 ### ARITH-HECKE-WATKINS-WILD-S3
 

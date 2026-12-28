@@ -951,131 +951,132 @@ CNS Proposition 5.14. This proves the lemma. \(\square\)
 
 ## Removing the possible Néron loss
 
-The only remaining issue in (3) is the passage from the dualizing
-lattice to the Néron lattice. The auxiliary prime of (8) does not
-work for quadratic resolvent \(\mathbf Q(i)\). Instead we use a
-split prime and examine the two branches with automorphisms.
+An auxiliary prime inert in \(\mathbf Q(i)\) as in (8) cannot
+have odd trace when the quadratic resolvent is \(\mathbf Q(i)\).
+Here is a comparison that includes split primes too.
 
 **Lemma (Hecke action on the differential quotient).**
 
-Write \(N=2^n M\) with \(M>1\) odd. For a prime \(q\nmid N\) with
-\(q\equiv1\bmod4\), a power of \(T_q\) takes the dualizing
-lattice on \(X_0(N)_{\mathbf Z_2}\) into the Néron lattice
-of its Jacobian.
+Write \(N=2^n M\) with \(M>1\) odd. For every prime \(q\nmid 2N\),
+\(T_q\) takes the dualizing lattice on \(X_0(N)_{\mathbf Z_2}\)
+into the Néron lattice of its Jacobian.
 
-*Proof.* Write \(X\) for the normal coarse model. Use
-[CNS, Proposition 6.2, Lemmas 6.8–9, proof of Proposition 6.10 and Remark 6.11](sources/cesnavicius-neururer-saha-manin-degree.pdf).
-By their comparison it suffices to extend the differential to
-a regular resolution. Work at completed strictly local rings
-of the special fibre. For a normal surface ring \(B'\) there
-write
+*Proof.* One application suffices because the two
+exceptional branches agree on the scheme where the extra
+automorphism lifts. We explain why that scheme sees the whole
+obstruction.
+
+By CNS Proposition 6.2 it suffices to extend the differential
+to a regular resolution of the normal coarse model. Test this on
+completed strictly local rings of the special fibre, as in the
+proof of [CNS Proposition 6.10](sources/cesnavicius-neururer-saha-manin-degree.pdf). By Theorem 6.12(c)
+we may assume \(n\ge3\). Write \(W=W(\overline{\mathbf F}_2)\)
+and use relative dualizing modules over \(W\).
+
+Both finite maps in the correspondence are étale on the elliptic
+stacks by unique lifting of prime-to-two level and the dual
+isogeny. Pullback on coarse curves preserves dualizing forms.
+Indeed on the generic fibre this is ordinary pullback, and at
+vertical generic points the stabilizers are the common
+\(\{\pm1\}\), so both maps are étale there. These tests suffice
+by normality. Trace is evaluation at 1 under finite duality.
+Thus pullback followed by trace gives the usual \(T_q\) on
+differentials, with no division by the degree.
+
+At a complete local ring \(B'\) of the target, any trace from a
+finite regular cover extends to the resolution. Indeed normalize
+the resolution in the covering field and resolve again. The
+result dominates the regular source. Forms on that source pull up by
+birational duality (a regular surface has rational singularities).
+Trace down to the normalization, then to the resolution by finite
+duality. This extends the field trace. Normalization is finite by
+excellence.
+
+By CNS (6.10.1) the local ring is the invariant ring of a regular
+deformation ring. Odd stabilizer order modulo signs gives rational
+singularities by Lemma 6.8. Otherwise the curve \(E_0\) is
+supersingular. A 2-Sylow before dividing by signs embeds into
+the units on a preserved odd prime line as in Lemma 6.9, since
+\(M>1\). The stabilizer modulo signs is therefore a subgroup of
+\(A_4\) with nontrivial cyclic 2-Sylow, hence of order two.
+Lift its generator to \(\iota\), with \(\iota^2=-1\), and write
+\(\sigma\) for its action on the regular deformation ring \(A\)
+of the pair. Thus \(B'=A^\sigma\).
+
+*The fixed scheme.*
+Use the universal pair over \(A\) from an étale chart of the
+stack. For regular parameters \(u,v\) put
+\(r=u-\sigma u,\ t=v-\sigma v\). They cut out the fixed scheme
+since \(u,v\) topologically generate \(A\) over \(W\). On this
+scheme \(\iota\) lifts preserving the level, by the definition
+of a marked deformation. The lifts over Artin quotients are unique
+by rigidity and give an automorphism over \(A/(r,t)\) since the
+automorphism scheme is finite. The square is still \(-1\) by rigidity.
+There is no characteristic-zero
+point, since the square of a unit on the cyclic subgroup of order
+four cannot be \(-1\). In characteristic two such an automorphism
+forces \(j=0\), and the level map to the \(j\)-line is finite.
+Thus \(r,t\) form a regular sequence.
+
+Write \(A^-=\ker(1+\sigma)\) and \(L=(1-\sigma)A\). Restriction gives
 \[
-        Q(B')=\omega_{B'}/\pi_*\omega_{\widetilde B'}
+           H=A^-/L\ \hookrightarrow\ A/(r,t).
 \]
-using a regular resolution \(\pi\) and relative dualizing modules
-over the completed unramified base. This finite length quotient
-is independent of the resolution by common domination and trace
-duality for a proper birational map to a regular surface. More
-explicitly, over a regular target the higher direct image of
-the structure sheaf vanishes by rational singularities, so
-duality gives equality on canonical modules. The same duality
-on the normal target identifies the quotient with the finite
-length dual of \(R^1\pi_*\mathcal O\) (use the triangle with
-\(\mathcal O\to R\pi_*\mathcal O\) and dualize in dimension two).
-Thus it is killed by 2 here by CNS Remark 6.11. The tests on
-completed rings suffice by faithful flatness and regular base
-change of the resolution as in CNS. In particular a global
-section passing every test lies in the lattice of the resolution.
+Indeed if \(z=ra+tb\) is anti-invariant, then
+\(r(a-\sigma a)+t(b-\sigma b)=0\). By regularity
+\(a-\sigma a=ht,\ b-\sigma b=-hr\), with \(\sigma h=h\).
+Hence
+\[
+             z=(1-\sigma)(ua+vb-h(\sigma u)v).
+\]
+Thus \(H\) has finite length, and \(2H=0\) since \(2z=(1-\sigma)z\) for \(z\in A^-\).
 
-We give the local functoriality details. The two maps of the
-\(q\)-isogeny correspondence are finite and on the elliptic
-moduli stacks are étale, by unique lifting of prime-to-two
-level and the dual isogeny. Pullback takes dualizing forms to
-dualizing forms on the coarse models. Check in codimension one
-using normality. On the generic fibre this is ordinary pullback
-of differentials, and at vertical generic points the maps are
-étale since the only automorphisms there are the common
-\(\{\pm1\}\). Trace on dualizing modules for a finite map is
-evaluation at 1 under finite duality, agreeing with differential
-trace on the generic fibre. In particular the usual pullback
-then trace defining \(T_q\) preserves the dualizing lattice.
-If a source branch of the trace is regular, its contribution
-vanishes in \(Q(B')\). Indeed normalize the base change to the
-resolution of the target and resolve that normalization. A
-regular source form extends to this dominating resolution by
-the regular-target equality above. Trace first to the normalization
-by birational duality and then by the finite map to the resolved
-target. This gives an extension of the original field trace.
-The normalization here is finite by excellence, taking the
-components dominating the base.
+*Why restriction suffices.*
+The cokernel of \(\omega_A\to\omega_{B'}\) under trace is
+canonically dual to \(H\). Indeed dualize
+\[
+ 0\longrightarrow B'\longrightarrow A\xrightarrow{1-\sigma} L
+ \longrightarrow0,\qquad
+ 0\longrightarrow L\longrightarrow A^-\longrightarrow H
+ \longrightarrow0 .
+\]
+Both \(A\) and \(A^-\) have depth two over \(B'\), the latter
+since \(A/A^-\) embeds in \(B'\). Thus the cokernel is
+\[
+ \operatorname{Ext}^1_{B'}(L,\omega_{B'})
+ =\operatorname{Ext}^2_{B'}(H,\omega_{B'})
+ =\operatorname{Ext}^1_W(H,W).
+\]
+These identifications respect automorphisms over \(W\) commuting
+with \(\sigma\). To see the normalization, take a finite parameter
+map \(W[[s]]\to B'\). By finite duality as in [the trace calculation](#trace-and-division-of-a-volume-form),
+compute Ext over \(W[[s]]\) with target \(W[[s]]\,ds\).
+The depth-two modules are free there. For \(H\) resolve the
+action \(S\) of \(s\) by \(s-S\) on \(H[[s]]\). Dualizing
+leaves \(\operatorname{Ext}^1_W(H,W)\) in degree two by
+evaluation at the transpose action. This identification is
+independent of \(s\). To compare two parameters use both graph
+equations as in [the trace calculation](#trace-and-division-of-a-volume-form). Interchanging them gives
+the same sign on the Koszul determinant and the volume form.
 
-The regular stack model and (6.10.1) of CNS give an invariant
-ring at each point. For stabilizer of odd order modulo signs,
-Lemma 6.8 gives rational singularities, hence zero quotient.
-The only points left to consider have supersingular
-elliptic curve \(E_0\) and stabilizer modulo signs of order two.
-In fact a 2-Sylow subgroup before dividing by signs embeds
-into the units on a preserved odd prime line by semisimplicity
-as in Lemma 6.9. Hence the stabilizer in
-\(\operatorname{Aut}(E_0)/\{\pm1\}\simeq A_4\) has cyclic
-2-Sylow. A subgroup of \(A_4\) of even order with cyclic
-2-Sylow has order two. Write \(\iota\) for a lift, so
-\(\iota^2=-1\). The complete local ring is \(B'=R_0^{\langle\iota\rangle}\)
-for the regular deformation ring \(R_0\) of the pair on the
-stack. In the fibre of the forgetful map the nonfixed orbits
-of lines in \(E_0[q]\) give regular branches, since their
-stabilizer modulo signs is trivial. On the two eigenlines
-both maps of the correspondence induce isomorphisms of
-completed coarse rings. Indeed write \(q=a^2+b^2\), \(a\) odd
-and \(b\) even. The endomorphisms \(a\pm b\iota\) have degree
-\(q\) by duality and distinct eigenline kernels. They carry the
-given level subgroup onto itself since it is stable under
-\(\iota\) and the degrees are prime to \(N\). Thus both quotient
-points identify with the original point and the isomorphisms
-of stack deformation rings identify the stabilizers. On
-\(Q(B')\) the two contributions are an automorphism \(U\)
-and its inverse, since the isogenies are dual and multiplication
-by \(q\) induces the identity on the deformation problem. This
-description applies with either ordering of the two maps.
-
-We verify that \(U\) acts unipotently. Some two-power iterate
-of \(a+b\iota\) is \(1\bmod 2^{n+1}\) in \(\mathbf Z[\iota]\),
-since \(1+2\mathbf Z[\iota]\) modulo \(2^{n+1}\) is a 2-group.
-The corresponding iterate acts trivially on first-order
-characteristic-two deformations. Indeed on a deformation \(E'\)
-over the dual numbers its Frobenius twist is constant. For an
-endomorphism \(u\) of \(E_0\), the composite of relative Frobenius,
-\(u^{(2)}\) and Verschiebung lifts \(2u\). Multiply by \(2^n\)
-and add the identity to lift the given iterate. This preserves
-the dyadic subgroup pointwise and the tame subgroup by unique
-lifting. Its kernel is the unique lift of the composite kernel,
-so the deformed quotient with its marking is the same deformation.
-It follows that the action on the cotangent space of \(R_0\)
-is unipotent, as the remaining class of 2 is fixed. The same
-holds on \(B'\) by finiteness of the invariant extension and
-the induced maximal-ideal filtration. In detail the filtration
-by intersections with powers upstairs is cofinal by Artin–Rees,
-and its graded pieces are subspaces of quotients of symmetric
-powers of the upstairs cotangent space. Thus some two-power
-acts trivially on any prescribed finite jet of \(B'\), using
-the finite filtration and successive doubling on mixed-characteristic
-quotients.
-
-For precision this implies unipotence on the canonical quotient
-as well. Take a parameter ideal \(I=(f_1,f_2)\) in \(B'\)
-annihilating \(Q(B')\). A high enough iterate fixes \(B'/I\)
-and carries the parameters to themselves modulo \(I^2\).
-They form a regular sequence by normality in dimension two.
-Under adjunction \(\omega_{B'}/I\omega_{B'}\), with the
-ordered parameter determinant, is the dualizing module of
-\(B'/I\). The induced action there is the identity by finite
-duality over the unramified base (the dual is \(\operatorname{Ext}^1\)
-over that DVR), and the parameter change has determinant 1
-modulo \(I\). Hence a two-power of \(U\) acts trivially on
-\(Q(B')\). In characteristic two \(U+U^{-1}\) is nilpotent.
-The local tests are finite in number, and the only nonzero
-contributions return to the same point. Iteration proves the
-lemma. \(\square\)
+*The branches.*
+Nonfixed orbits of lines in \(E_0[q]\) give regular branches,
+since their stabilizers modulo signs are trivial. This accounts
+for every line if \(q\equiv3\bmod4\). Otherwise write \(q=a^2+b^2\).
+The action of \(\iota\) has characteristic polynomial \(X^2+1\)
+by the Weil pairing. The fixed lines are the distinct kernels of \(a\pm b\iota\),
+dual isogenies of degree \(q\). Both preserve the level subgroup
+since \(\iota\) does and \(q\nmid N\). Both branches therefore
+return to the same point and induce automorphisms of \(A\)
+commuting with \(\sigma\), since the isogenies intertwine
+\(\iota\) and both stack maps are étale. The maps downstairs are
+isomorphisms on the completed rings by taking invariants.
+On the fixed scheme the lifted \(\iota\) gives the same two
+endomorphisms of the deformed pair. Their kernels are the unique
+lifts of the two lines. Hence both quotient operations are the
+identity there, including on nilpotents. Both act identically on
+\(H\), so their sum vanishes on the trace cokernel. Thus the form is a
+trace from the regular ring \(A\) and extends as claimed. \(\square\)
 
 ## Local algebra checks
 
@@ -1104,10 +1105,8 @@ for(i=0,2, g=if(i==0,[0,1;-1,0],[1,0;2^i,1]); u=if(i==0,[5,0;0,1],[1,2^(2-i);0,1
 
 ## Conclusion
 
-Choose \(q\equiv1\bmod4\) good with three-cycle Frobenius on
-\(V\), possible by Chebotarev since even permutations agree with
-the trivial action on any common quadratic subfield. Then
-\(a_q(E)\) is odd. Apply the lemma to the dualizing form obtained
+Choose an odd good prime \(q\) with three-cycle Frobenius on
+\(V\) by Chebotarev. Then \(a_q(E)\) is odd. Apply the lemma to the dualizing form obtained
 above. The elliptic projection is multiplied by a unit. Pullback
 by the dual of the least-degree quotient as in (8) gives (3),
 since the pullback of \(f_E\) is \(m_E/c_E\) times a minimal
@@ -1147,7 +1146,7 @@ Independent verification should test the trace normalization
 and the CM input, the change of residual completion and Kummer
 calculation, the order-three compact character and principal
 series Frobenius parameters, and the two local branches on the
-resolution quotient. No global complete-intersection or
+fixed scheme and the duality for the trace cokernel. No global complete-intersection or
 Cohen–Macaulay assertion follows from this argument.
 
 ## Keeping more Selmer classes in the twist argument

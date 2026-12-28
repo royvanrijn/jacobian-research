@@ -572,6 +572,64 @@ def twist_checks(rows, out, emit_tex, witness, pair_names, small, quotients, all
         print("Twists CSV SHA256", hashlib.sha256(path.read_bytes()).hexdigest())
 
 
+def differential_checks(rows, out, small):
+    # Theorem 6.12(c) of CNS covers the other levels. For each remaining
+    # transitive curve find the first odd good prime with odd trace.
+    counts, wild = Counter(), Counter()
+    fields = ("lmfdb_label", "conductor", "image", "defect", "q", "trace", "fixed_lines")
+    path = out / "branches.csv"
+    with path.open("w", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(fields)
+        for x in rows:
+            N = x["conductor"]
+            if not x["G"] or x["n"] <= 2 or any(p % 4 == 3 for p, _ in prime_powers(N)):
+                continue
+            require(N >> x["n"] > 1, x)
+            a1, a2, a3, a4, a6 = x["ainvs"]
+            D, _, _, b2, b4, b6 = invariants(x["ainvs"])
+            gaussian = D < 0 and isqrt(-D) ** 2 == -D
+            image = "C3" if x["G"] == 3 else ("S3(i)" if gaussian else "S3(other)")
+            for q in range(3, 32, 2):
+                if N % q == 0 or prime_powers(q) != [(q, 1)]:
+                    continue
+                require(D % q, x)
+                # Compare the cubic test with a direct count on the given equation.
+                roots = sum((4*u**3 + b2*u*u + 2*b4*u + b6) % q == 0 for u in range(q))
+                trace = q - sum(
+                    (v*v + a1*u*v + a3*v - u**3 - a2*u*u - a4*u - a6) % q == 0
+                    for u in range(q) for v in range(q)
+                )
+                require((roots == 0) == (trace % 2 == 1), (x, q))
+                if trace % 2:
+                    break
+            else:
+                raise ValueError(("no prime up to 31", x))
+            # On the projective line the map z -> -1/z interchanges 0 and infinity.
+            fixed = {z for z in range(q) if (z*z + 1) % q == 0}
+            require(len(fixed) == (2 if q % 4 == 1 else 0), q)
+            if fixed:
+                a, b = next(
+                    (a, b) for a in range(1, isqrt(q) + 1) for b in range(1, isqrt(q) + 1)
+                    if a*a + b*b == q
+                )
+                require(fixed == {s*a*pow(b, -1, q) % q for s in (-1, 1)}, q)
+            require(not gaussian or (image == "S3(i)" and fixed), x)
+            counts[image, len(fixed)] += 1
+            if x["e"] in (4, 8, 24):
+                wild[image, len(fixed)] += 1
+            if x["lmfdb_label"] == "5408.d1":
+                require(x["ainvs"] == [0, 1, 0, -225, 1327] and D == -10816**2, x)
+                require((q, trace, x["e"]) == (5, 1, 8), x)
+            writer.writerow([x["lmfdb_label"], N, image, x["e"], q, trace, len(fixed)])
+    print("Differential test", dict(counts), "SHA256", hashlib.sha256(path.read_bytes()).hexdigest())
+    if not small:
+        require(wild == {("S3(other)", 0): 1278, ("S3(other)", 2): 213,
+                         ("C3", 0): 28, ("S3(i)", 2): 24}, wild)
+        require(counts == {("S3(other)", 0): 2341, ("S3(other)", 2): 370,
+                           ("C3", 0): 46, ("S3(i)", 2): 58}, counts)
+
+
 def tables(rows, out, database, small, degree_jobs, online=False, live_batch=None):
     direct, examples, boundary, pairs = database
     witnesses = []
@@ -603,6 +661,7 @@ def tables(rows, out, database, small, degree_jobs, online=False, live_batch=Non
         require(x["v"] >= x["bound"] >= basic(x) >= x["rank"], x)
         if x["allen"]:
             require(x["G"] == 6 and x["bound"] == allen(x), x)
+    differential_checks(rows, out, small)
     family = [x for x in rows if x["allen"]]
     separated = [x for x in family if x["s"] > x["rank"]]
     print(

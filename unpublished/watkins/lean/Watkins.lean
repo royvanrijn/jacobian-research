@@ -4,7 +4,6 @@ import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.Tactic.NoncommRing
-import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.LinearAlgebra.Matrix.Trace
@@ -92,18 +91,47 @@ theorem maximalMinor (A : Matrix m n O) (cols : m → n)
 
 end Minors
 
-/-- Two inverse branches on the characteristic-two differential quotient. -/
-theorem inverseBranches {A : Type*} [Ring A] [CharP A 2]
-    (U V : A) (uv : U * V = 1) (vu : V * U = 1)
-    (k : ℕ) (h : U ^ (2 ^ k) = 1) :
-    (U + V) ^ (2 ^ k) = 0 := by
-  have hc : Commute U V := uv.trans vu.symm
-  have hv : V ^ (2 ^ k) = 1 := by
-    have h' := hc.mul_pow (2 ^ k)
-    rw [uv, one_pow, h, one_mul] at h'
-    exact h'.symm
-  rw [add_pow_char_pow_of_commute _ _ hc, h, hv]
-  simpa only [Nat.cast_ofNat, one_add_one_eq_two] using (CharP.cast_eq_zero A 2)
+section Branches
+
+variable {A : Type*} [CommRing A] [IsDomain A]
+  (σ : A ≃+* A) (inv : Function.Involutive σ) (u v : A)
+  (first : u - σ u ≠ 0)
+  (second : ∀ t, u - σ u ∣ (v - σ v) * t → u - σ u ∣ t)
+
+include inv first second in
+/-- An anti-invariant vanishing on the fixed scheme is a difference.
+The first two hypotheses on the differences of parameters express regularity. -/
+theorem fixedRestriction (z : A) (anti : σ z = -z)
+    (van : ∃ a b, z = (u - σ u)*a + (v - σ v)*b) :
+    ∃ w, z = w - σ w := by
+  obtain ⟨a, b, rfl⟩ := van
+  simp only [map_add, map_sub, map_mul, inv u, inv v] at anti
+  have rel : (u - σ u)*(a - σ a) + (v - σ v)*(b - σ b) = 0 := by
+    linear_combination anti
+  obtain ⟨h, hb⟩ := second (σ b - b) ⟨a - σ a, by linear_combination -rel⟩
+  have ha : a - σ a = (v - σ v)*h := by
+    apply mul_left_cancel₀ first
+    linear_combination rel + (v - σ v)*hb
+  have hs := congrArg σ hb
+  simp only [map_mul, map_sub, inv b, inv u] at hs
+  have hf : σ h = h := by
+    apply mul_left_cancel₀ first
+    linear_combination hs + hb
+  refine ⟨u*a + v*b - h*(σ u)*v, ?_⟩
+  simp only [map_add, map_sub, map_mul, inv u, hf]
+  linear_combination -(σ u)*ha + (σ v)*hb
+
+include inv first second in
+/-- Two branches preserving the anti-invariants and agreeing on the
+fixed scheme add to zero in the quotient by differences. -/
+theorem branchSum (x y : A) (ax : σ x = -x) (ay : σ y = -y)
+    (same : ∃ a b, x - y = (u - σ u)*a + (v - σ v)*b) :
+    ∃ w, x + y = w - σ w := by
+  obtain ⟨w, hw⟩ := fixedRestriction σ inv u v first second (x-y)
+    (by rw [map_sub, ax, ay]; ring) same
+  exact ⟨w+y, by rw [map_add, ay]; linear_combination hw⟩
+
+end Branches
 
 /-- The cofactor accounting for a cone with l columns. -/
 theorem cone (l depth : ℤ) :
@@ -537,7 +565,8 @@ end Homology
 
 #print axioms detOfRank
 #print axioms maximalMinor
-#print axioms inverseBranches
+#print axioms fixedRestriction
+#print axioms branchSum
 #print axioms cone
 #print axioms strictCount
 #print axioms cyclicCount

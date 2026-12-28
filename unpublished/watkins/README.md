@@ -45,6 +45,7 @@ The argument uses the covariant Tate module \(V\) with determinant \(\chi\) cycl
 | Lemma 6.1, spherical quotient | Work on the whole mod-two trace disk. The spherical module is the regular quotient by the inertia ideal \(J\) in the unramified cases. Check \(J^3=0\) and \(\tau J^2=0\) before inverting \(s\). At scalar residue tensor the Steinberg dual with the group algebra of the eight square classes. This gives the entire closed algebra and shows that \(J^2\) has dimension two. |
 | Section 11, support | Completed forms have continuous central character \(\chi^2\). The compact dual gets the inverse twist. Reduce before taking coinvariants. PT Proposition 6.6 and the absence of character quotients identify the two trace actions on the reduced summand. Right exactness gives (Sph) over one disk. The dual of functions on the projective line shows that \(s\) itself annihilates the omitted character quotient. Thus the idempotent is full after inversion. A nonzero right module survives quotient by the sum of the local nilpotent ideals. |
 | Sections 12–13, local parameters | Use [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf) over \(\mathbf Q\) and [Emerton, §§1.3, 2.1–2.3 and 2.5](https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf). Dualizing interchanges the arithmetic quotient with the geometric monodromy kernel. Normalized induction multiplies each Weil character by \(|\cdot|^{1/2}\). With zero monodromy a pair differing by the norm would yield a determinant character, impossible by the first Fourier coefficient. This single test gives the special conductor and the finite-inertia adjoint vanishing. |
+| Section 13, Néron lattice | [CNS, Proposition 6.2, Lemmas 6.8–9, (6.10.1) and Theorem 6.12(c)](https://ems.press/content/serial-article-files/42577) supply the resolution test and the regular cover. The trace cokernel is dual to the anti-invariants modulo differences. Restrict to the full fixed scheme of the involution, including nilpotents. The two fixed isogenies act as the identity there, so their sum vanishes on the cokernel. This works for each good odd prime. |
 
 Compare [Unrestricted pro-modularity at the prime two, Lemmas 3.3–3.6](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf). The test in Section 11 uses the full \(\mathrm{GL}_2(\mathbf Z_2)\) because the local traces on the curve lie on the disks of Lemma 6.1. The proof here uses the explicit quotient and needs no splitting of the Frobenius polynomial.
 
@@ -155,6 +156,18 @@ For the additional numerical check on every curve, add `--degrees` to the full p
 
 All 14,902 transitive curves of defect 4, 8 or 24 gave ratio one. These numerical tests cannot certify the degrees. The [difference list](verification/differences.csv) gives each label, recorded degree, numerical quotient, ratio, global image and Allen indicator. In sample mode the optional row export covers the main 510 curves. The other 119 curves are included in the separate difference list.
 
+### When a split prime is unavoidable
+
+The full command also writes the prime choices of Section 13 to `tables/branches.csv` in the cache. Restrict to transitive curves with \(8\mid N\) and every odd prime divisor of \(N\) congruent to 1 modulo 4. For each curve take the first odd good prime \(q\) with \(a_q\) odd. Compare direct point counts with the root test on the two-division cubic at every prime tried. The last two columns restrict to defects \(4,8,24\), where the level stays the same.
+
+| Global image and resolvent | No fixed lines | Two fixed lines | Same level, none | Same level, two |
+|---|---:|---:|---:|---:|
+| Cyclic cubic | 46 | 0 | 28 | 0 |
+| Symmetric, \(\mathbf Q(i)\) | 0 | 58 | 0 | 24 |
+| Symmetric, other | 2,341 | 370 | 1,278 | 213 |
+
+The lines are in the \(q\)-torsion of a supersingular curve with the extra automorphism. For \(q=a^2+b^2\) the two eigenvalues are \(\pm a/b\) modulo \(q\). In the middle row the sign character cuts out \(\mathbf Q(i)\), so a three-cycle always gives two lines. For [5408.d1](https://www.lmfdb.org/EllipticCurve/Q/5408/d/1) the first such prime is 5. At level \(2^5\cdot13^2\), the roots of \(X^2+1\) modulo \(13^2\) are 70 and 99. These tests check the choice of prime and the action on lines. The trace and dualizing lattices require the written proof. The full CSV digest is `242a0807ce08861cddee41aaf45313e3af9fd5382104180424780fc993a5ba4a`.
+
 ### A stronger bound for dyadic twists
 
 Corollary 14.1 applies when twisting at two takes additive reduction to semistable reduction or defect three. Starting with \(s(E)+b-1\), add \(G-\kappa\). Here \(G\) is the valuation of the transfer factor \(P\) in Section 15, and \(\kappa\) is the number of extra Selmer dimensions that the proof may spend. It suffices to control certain coordinates of the local class. This keeps at least one further factor of two in every row.
@@ -190,7 +203,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [thirty Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, one step for (P), five for (K), the inertia decomposition in Section 8, the determinant parity in Section 9, eight calculations in Section 10, six in Section 11, two projector identities and the two final counts given their numerical premises.
+The [thirty-one Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), five for (K), the inertia decomposition in Section 8, the determinant parity in Section 9, eight calculations in Section 10, six in Section 11, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the kernel vanishes given the adjugate relations and the norm of the commutator. For (K) it checks the inertia identities and the vanishing of every triple product in the two-sided ideal given the generator and commutation hypotheses. The representation theory, identification of the spherical module and sharpness argument are outside those proofs.
 
@@ -201,6 +214,8 @@ The Section 8 identity uses the assumption \(D_{12}-qD_{21}\in(4,q)\). For (Q3) 
 For (Q7) the distinct-root test uses an upper triangular basis, and the three elliptic coordinate tests distinguish all conjugations modulo scalars under the stated unit hypotheses. Two further lemmas prove the projector identity and its exact denominator criterion from the integral maps, image, adjoint and primitivity hypotheses. They do not construct modular homology.
 
 In Section 11 the formal checks identify the fixed matrix classes modulo scalars in the eigenbasis and compute the exact condition on a moving complementary line. For the four trace equations Lean proves the commutator determinant identity after clearing the inverse and the two matrix tests in a diagonal or Jordan basis. Choosing the basis and passing from the three local generators to the whole pro-two image are written arguments. The inequality check takes the cohomology, connectedness and dimension bounds as hypotheses.
+
+For Section 13 the two differences of parameters are assumed to form a regular sequence. Lean proves every anti-invariant vanishing on their common zero scheme is a difference. It then proves that two anti-invariants agreeing there add to a difference. The construction of the cover and the duality argument remain outside Lean.
 
 The proofs use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
