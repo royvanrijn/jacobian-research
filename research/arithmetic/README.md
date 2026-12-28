@@ -3188,6 +3188,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full lifting on one curve by twists at three-cycle primes | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Unbounded difference in the number of cyclic factors of maximal order | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
 | Two-power Selmer near-companionship detects one extra division level over number fields | Internal result | proved | [Source](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) |
+| Commutator pairings for cyclic cubic two-torsion are Hermitian traces | Internal result | proved | [Source](HECKE_CYCLIC_CUBIC_SELMER.md) |
+| Hermitian translations on successive Selmer pairing spaces | Internal result | proved | [Source](HECKE_CYCLIC_CUBIC_SELMER.md) |
+| Two-power rank separation for cyclic cubic residual image | Internal result | proved | [Source](HECKE_CYCLIC_CUBIC_SELMER.md) |
+| Cyclic cubic near-companions detect one extra two-power division level | Internal result | proved | [Source](HECKE_CYCLIC_CUBIC_SELMER.md) |
 | A single two-power Selmer log-size difference detects the next torsion level | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Only the discriminant twist can work, with an exact Cartan test | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
 | Rational quadratic twists with full S3 image at every Selmer height | Internal result | proved | [Source](HECKE_FREY_MAZUR_TWISTS.md) |
@@ -3346,7 +3350,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A uniform cycle multiple for Hodge isometries between linked square quartics | Internal result | proved | [Source](ZHENG_INTEGRAL_POWERS.md) |
 | One exceptional prime set for arbitrary mixed products of square quartics | Internal result | conditional | [Source](ZHENG_INTEGRAL_POWERS.md) |
 
-**Computed obligations:** 294 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 295 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3599,6 +3603,7 @@ Scope limits:
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 - With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.
 - On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
+- For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
 
 Tracked obligations (computed states):
 
@@ -3771,6 +3776,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
+- **verification / open:** [Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.](HECKE_CYCLIC_CUBIC_SELMER.md) — VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS
 - **mathematical / open:** [For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?](HECKE_FREY_MAZUR_TWISTS.md) — GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS
 - **verification / open:** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](HECKE_FREY_MAZUR_TWISTS.md) — VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS
 - **mathematical / open:** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT

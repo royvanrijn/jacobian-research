@@ -164572,6 +164572,106 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+          "title": "Commutator pairings for cyclic cubic two-torsion are Hermitian traces",
+          "state": "proved",
+          "scope": "For V of cyclic cubic image over a number field, evaluations on a finite F4-space in H¹(K,V) give precisely traces of Hermitian forms of rank at most two per commutator. Sums give all invariant alternating forms. On a binary subspace W the sole restriction is invariance on W intersected with ωW, of F4-dimension c, giving binary codimension c(c−1).",
+          "canonical_source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_cyclic_cubic_selmer.py",
+          "artifact_hash": "sha256:c4dacf9d5a644661344b3bd1c35c71afa72a4ec53b88781ce47e5a8eee7976c1",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_cyclic_cubic_selmer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof by trace duality and extension of forms. The optional internal check on F4³ covers 232 single forms, 512 sums and 2,825 binary subspaces. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+              "locator": "Proposition (Image of commutators)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+          "title": "Hermitian translations on successive Selmer pairing spaces",
+          "state": "proved",
+          "scope": "For an elliptic curve over a number field with cyclic cubic residual image and fixed s≥1, there is a nonempty collection of realised histories of s forms under twists ramifying at s new inert primes, square on any prescribed finite set covering bad, infinite and dyadic places. Above each prefix the next forms are closed under all restricted Hermitian translations.",
+          "canonical_source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal finite averaging proof using the elementary ray quotient, Weil restrictions, and conditional Fourier inversion. No assertion that a given coset occurs or that the twists have positive density.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+              "locator": "Lemma (Translation of successive pairings)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION",
+          "title": "Two-power rank separation for cyclic cubic residual image",
+          "state": "proved",
+          "scope": "Over a number field let two elliptic curves with common cyclic cubic two-torsion agree at 2^k and disagree at 2^(k+1), k≥1. For each m≥1 infinitely many common quadratic twists square at a prescribed finite set give 2m+O(1) and O(1) factors of order 2^k in the respective 2^k-Selmer groups, in either ordering, uniformly in m.",
+          "canonical_source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_cyclic_cubic_selmer.py",
+          "artifact_hash": "sha256:c4dacf9d5a644661344b3bd1c35c71afa72a4ec53b88781ce47e5a8eee7976c1",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_cyclic_cubic_selmer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof with strict lifts on a bounded-codimension subspace. The finite checker also verifies the three-prime block over F4. The number-field construction and higher-level induction are written arguments.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+              "locator": "Theorem (Cyclic cubic separation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+          "title": "Cyclic cubic near-companions detect one extra two-power division level",
+          "state": "proved",
+          "scope": "If K is a number field, E has cyclic cubic two-division field, A/K is arbitrary and h≥1 is fixed, 2^h-Selmer near-companionship, uniformly bounded absolute log-size difference at 2^h on all common quadratic twists, and isomorphic 2^(h+1)-torsion as G_K-modules are equivalent. Near-companionship at n divisible by 2^h already forces that torsion isomorphism.",
+          "canonical_source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using Yu for distinct residual fields and Mazur–Rubin for sufficiency and the lower terms. No external review, formal verification or priority claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+              "locator": "Theorem (Cyclic cubic near-companions)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
           "title": "A single two-power Selmer log-size difference detects the next torsion level",
           "state": "proved",
@@ -170450,6 +170550,12 @@
           "source": "arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+          "kind": "verification",
+          "question": "Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.",
+          "source": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
           "kind": "mathematical",
           "question": "For rational curves with a rational point of order two, which of the classes generated by -1 and the discriminant give near-companionship at each two-power height?",
@@ -170998,7 +171104,8 @@
         "At every odd good supersingular prime the same semistable family and twists have one quotient killing the full primary Sha with r+n auxiliary primes when nonzero, under the same finiteness input. A finite-flat equation over the signed order commutes with all finite coefficient quotients. The primes can vary with the requested elliptic depth.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
         "With the stated FM and Tang preprint inputs the Watkins rank divisibility extends to every quadratic twist of every semistable curve. For S3 image, (1) allows arbitrary odd reduction when semistable up to quadratic twist at two. Cyclic image has a class-group criterion. The remaining dyadic test has unproved hypotheses and the general conjecture is open here.",
-        "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs."
+        "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
+        "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -171343,6 +171450,7 @@
         "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
+        "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
         "GAP-ARITH-HECKE-UNIFORM-TWO-POWER-FREY-MAZUR",
         "GAP-ARITH-HECKE-RATIONAL-TWO-TORSION-TWISTS",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
@@ -519268,6 +519376,44 @@
         "next_action": "Check the comparison on the paired Weil restrictions and the common distribution for all off-diagonal terms. Audit the signed Fourier inversion on successive radicals, then check the local comparison and the uniform dimension bound."
       },
       {
+        "id": "SRC-HECKE-CYCLIC-HERMITIAN-IMAGE",
+        "title": "Evaluation and trace duality over the residual endomorphism field",
+        "scope": "Restriction to the cubic field and scalar conjugation fill the F4-dual, even after imposing abelian splitting. Hermitian diagonalisation and binary basis extension determine the image of the resulting pairings.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+            "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+            "locator": "Proposition (Image of commutators)."
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+        "title": "Review the cyclic cubic Selmer separation argument",
+        "scope": "Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+            "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+            "locator": "Finite checks and limits"
+          }
+        ],
+        "next_action": "Check the Hermitian translation support at fixed prefixes, the semilinear digit under conjugation and the intersection of changing strict spaces. Replay the small binary checks separately."
+      },
+      {
         "id": "EXT-HECKE-YU-RESIDUAL-GROWTH",
         "title": "One two-Selmer dimension grows and the other stays fixed",
         "scope": "Yu, arXiv:1610.01195v2, Theorems 4.4 and 5.2. For distinct two-division fields of degrees divisible by three, either dimension can rise by two with the other fixed on common quadratic twists. With degrees one or two versus three or six, this holds for growth on the smaller-degree side.",
@@ -810834,6 +810980,74 @@
         }
       },
       {
+        "id": "RULE-HECKE-CYCLIC-HERMITIAN-IMAGE",
+        "premises": [
+          "SRC-HECKE-CYCLIC-HERMITIAN-IMAGE"
+        ],
+        "conclusion": "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+          "locator": "Proposition (Image of commutators)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+        "premises": [
+          "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-PRIME-TWIST"
+        ],
+        "conclusion": "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+          "locator": "Lemma (Translation of successive pairings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CYCLIC-TWO-POWER-SEPARATION",
+        "premises": [
+          "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+          "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT"
+        ],
+        "conclusion": "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+          "locator": "Theorem (Cyclic cubic separation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+        "premises": [
+          "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION",
+          "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+          "EXT-HECKE-YU-RESIDUAL-GROWTH"
+        ],
+        "conclusion": "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+          "locator": "Theorem (Cyclic cubic near-companions)."
+        }
+      },
+      {
         "id": "RULE-HECKE-SINGLE-HEIGHT-SELMER-SIZES",
         "premises": [
           "EXT-HECKE-YU-RESIDUAL-GROWTH",
@@ -848799,6 +849013,16 @@
                 "ARITH-GREENBERG-RANK-TWO-TRANSFER",
                 "ARITH-GREENBERG-CAPITULATION-CONVERSE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Moving higher forms within their cosets and The residual graph, V.3.5–3.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -852023,6 +852247,16 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-K3-PICARD-CERTIFICATE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Moving higher forms within their cosets and The residual graph, Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
               ]
             }
           ],
@@ -933706,6 +933940,15 @@
               "nodes": [
                 "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "The residual graph, proof of Theorem 3.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -934773,6 +935016,17 @@
               "nodes": [
                 "ARITH-HECKE-SUPERSINGULAR-VISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Moving higher forms within their cosets and What the self-comparison fixes, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "EXT-HECKE-RADO-RELAXED-LIFT",
+                "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -935643,6 +935897,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-LAMBDA-TRANSITION-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Moving higher forms within their cosets, §2.2, Lemma 2.8 and Proposition 3.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS"
               ]
             }
           ],
@@ -937732,6 +937995,15 @@
                 "EXT-HECKE-TWISTED-TATE-UNIFORMIZATION",
                 "ARITH-HECKE-TATE-MARKED-LIFT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Deduction and scope, Theorem 7.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+              ]
             }
           ]
         },
@@ -937974,6 +938246,15 @@
               "nodes": [
                 "EXT-HECKE-YU-RESIDUAL-GROWTH",
                 "ARITH-HECKE-SINGLE-HEIGHT-SELMER-SIZES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Deduction and scope, Theorems 4.4 and 5.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-YU-RESIDUAL-GROWTH",
+                "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
               ]
             }
           ]
@@ -941510,10 +941791,44 @@
                 "ARITH-HECKE-SHA-COMMON-MULTIPLIER",
                 "ARITH-HECKE-SPECTRUM-TOWER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Theorem (Cyclic cubic near-companions).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Read the first pairing rank definition, dimension and rank increments for arbitrary elliptic curves, elementary direct summand, rank bound and comparison with Smith on pp. 2–5."
+        },
+        {
+          "id": "REF-HECKE-BARTEL-MORGAN-ENDOMORPHISMS",
+          "title": "On 2-Selmer distributions for abelian varieties with extra endomorphisms",
+          "title_status": "source_title",
+          "citation": "Alex Bartel and Adam Morgan, arXiv:2612.02246v1, Assumption 1.1, Condition 1.2, Theorem 1.3 and Remark 1.5.",
+          "identifiers": {
+            "arxiv": "2612.02246"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.02246#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+              "locator": "Theorem (Cyclic cubic near-companions).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the hypotheses, distribution and Hermitian count on pages 1–2. The theorem uses full rational two-torsion over Q and actual endomorphisms. Here only the residual centralizer is available."
         },
         {
           "id": "REF-COMB-SNARK-ODDNESS",
@@ -1306466,6 +1306781,89 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md",
+          "sha256": "a495f5fc380eff68b7f7fb5b6ca9bbfb2faf1204e5457765b60db045e14ffb06",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+            "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS",
+            "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION",
+            "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS",
+            "SRC-HECKE-CYCLIC-HERMITIAN-IMAGE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
+            "EXT-HECKE-YU-RESIDUAL-GROWTH"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+          ],
+          "explanation": "Cyclic cubic commutator image, translation on higher pairings, strict self-comparison and two-power separation, including the scalar three-prime construction.",
+          "statements": [
+            {
+              "locator": "Theorem (Cyclic cubic near-companions).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (Cyclic cubic near-companions).",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Image of commutators).",
+              "kind": "proposition",
+              "line": 64,
+              "title": "Proposition (Image of commutators).",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Translation of successive pairings).",
+              "kind": "lemma",
+              "line": 133,
+              "title": "Lemma (Translation of successive pairings).",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-HERMITIAN-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Cyclic cubic separation).",
+              "kind": "theorem",
+              "line": 488,
+              "title": "Theorem (Cyclic cubic separation).",
+              "nodes": [
+                "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_cyclic_cubic_selmer.py",
+          "sha256": "c4dacf9d5a644661344b3bd1c35c71afa72a4ec53b88781ce47e5a8eee7976c1",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-CYCLIC-HERMITIAN-IMAGE",
+            "ARITH-HECKE-CYCLIC-TWO-POWER-SEPARATION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+          ],
+          "explanation": "Supplementary enumeration over F4 cubed of commutators and restriction dimensions, and verification of the three-prime block for both binary coefficients.",
+          "statements": []
         },
         {
           "path": "arithmetic/HECKE_FREY_MAZUR_TWISTS.md",
