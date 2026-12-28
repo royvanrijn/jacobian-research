@@ -3473,6 +3473,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Watkins rank divisibility at split two with defect 24 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | A weight-zero canonical form at split quaternionic two | Internal result | proved | [Source](HECKE_WATKINS_QUATERNIONIC.md) |
 | Watkins divisibility for all elliptic curves with cyclic cubic two-division | Internal result | proved | [Source](HECKE_WATKINS_QUATERNIONIC.md) |
+| Even plane multiplicity from a quadratic determinant twist | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Trace divisions of a canonical form on a framed ring | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Variable principal series in the dualizing lattice at conductor 256 | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Hecke action on the quotient of differential lattices at two | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |

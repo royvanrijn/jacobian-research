@@ -239,12 +239,27 @@ Put
  \xi\begin{pmatrix}a&b\\2c&d\end{pmatrix}=(-1)^{b+c},\qquad
  H=ZI\langle w\rangle .
 \]
-Extend \(\xi\) to \(H\) trivially on the centre and by
-\(\xi_\eta(w)=\eta=\pm1\). By [Knightly, §5.2, (5.9)–(5.13)
-and Proposition 5.3](https://arxiv.org/pdf/2310.17047#page=36)
-these are exactly the two compact inductions to \(G\) for conductor
-exponent three. Indeed the residue parameter \(t\) has just one
-value. Their signs differ by the unramified quadratic twist.
+The same calculation works at all three odd exponents
+\(n=2m-1=3,5,7\). The Weil representation is irreducible
+by DFV. Its higher ramification invariants are therefore
+zero or the whole space, giving the single break \(n/2-1\).
+A character has integral conductor, so no twist lowers this break. By Loeffler–Weinstein
+[Theorem 3.3, Proposition 3.4 and Theorems 3.5–6](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=6)
+the smooth representation is compactly induced from a
+representation \(\lambda\) of \(H\), trivial on
+\(1+\mathfrak P^{2m-2}\), where \(\mathfrak P\) is the
+radical of the Iwahori order. Their proof on p. 8 gives
+each upper unipotent character of conductor \(2^{m-1}\)
+once in \(\lambda\), hence dimension \(2^{m-2}\).
+
+At \(m=2\) this determines the inducing character. Indeed
+\(\mathfrak P^2\) is twice the Iwahori order, so
+\(I/(1+\mathfrak P^2)\) has just the two bits \(b,c\).
+Conjugation by \(w\) exchanges them. Nontriviality on the
+first forces \(\lambda|_I=\xi\). With trivial central character
+the extensions \(\xi_\eta\) have \(\xi_\eta(w)=\eta=\pm1\),
+exchanged by unramified quadratic twist.
+
 The common \(K\)-type lattice is \(\sigma={\rm Ind}_I^K\xi\).
 It is irreducible in characteristic zero by the two double cosets
 and failure of intertwining on the nontrivial coset (test an

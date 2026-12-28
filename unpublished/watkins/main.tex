@@ -2489,12 +2489,27 @@ Put
  \xi\begin{pmatrix}a&b\\2c&d\end{pmatrix}=(-1)^{b+c},\qquad
  H=ZI\langle w\rangle .
 \]
-Extend \(\xi\) to \(H\) trivially on the centre and by
-\(\xi_\eta(w)=\eta=\pm1\). By Knightly~\cite{Kn}, \S5.2, (5.9)--(5.13)
-and Proposition 5.3
-these are exactly the two compact inductions to \(G\) for conductor
-exponent three. Indeed the residue parameter \(t\) has just one
-value. Their signs differ by the unramified quadratic twist.
+The same calculation works at all three odd exponents
+\(n=2m-1=3,5,7\). The Weil representation is irreducible
+by DFV. Its higher ramification invariants are therefore
+zero or the whole space, giving the single break \(n/2-1\).
+A character has integral conductor, so no twist lowers this break. By Loeffler--Weinstein
+\cite[Theorem 3.3, Proposition 3.4 and Theorems 3.5--6]{r3018}
+the smooth representation is compactly induced from a
+representation \(\lambda\) of \(H\), trivial on
+\(1+\mathfrak P^{2m-2}\), where \(\mathfrak P\) is the
+radical of the Iwahori order. The proof in \cite[p.~8]{r3018} gives
+each upper unipotent character of conductor \(2^{m-1}\)
+once in \(\lambda\), hence dimension \(2^{m-2}\).
+
+At \(m=2\) this determines the inducing character. Indeed
+\(\mathfrak P^2\) is twice the Iwahori order, so
+\(I/(1+\mathfrak P^2)\) has just the two bits \(b,c\).
+Conjugation by \(w\) exchanges them. Nontriviality on the
+first forces \(\lambda|_I=\xi\). With trivial central character
+the extensions \(\xi_\eta\) have \(\xi_\eta(w)=\eta=\pm1\),
+exchanged by unramified quadratic twist.
+
 The common \(K\)-type lattice is \(\sigma={\rm Ind}_I^K\xi\).
 It is irreducible in characteristic zero by the two double cosets
 and failure of intertwining on the nontrivial coset (test an
@@ -3660,8 +3675,8 @@ points. In what follows \(D_3\) denotes the exponent-three
 \subsection{Multiplicities at five, seven and eight}
 
 We need only relations among cycles. We first obtain them with
-varying determinant, then intersect them all with the same divisor.
-This order matters at 2.
+varying determinant. One quadratic cover will then give the
+fixed-determinant lengths for every type at once.
 
 Fix the actual binary matrices, including their extension class.
 Use Emerton--Gee~\cite{EG}, \S1.12, Theorem 8.2.1, (8.3.2)
@@ -3681,106 +3696,94 @@ For the types here the same relations hold for the four-dimensional
 cycles with determinant \(\chi\), before choosing a sign.
 \end{lemma}
 \begin{proof}
-Work over a common splitting DVR \(O'\) with uniformizer \(\pi\).
-Write \(A_\tau,D_\tau\) for the framed potentially crystalline
-rings with varying and fixed determinant. Write \(F\) for a
-Frobenius lift. In the common ambient ring take
-\(d=(\det\rho/\chi)(F)-1\). By Section~\ref{weiltraces} the
-determinant ratio is unramified on \(A_\tau\). There is an
-integral isomorphism
+Work over a splitting DVR \(O'\) with uniformizer \(\pi\).
+Write \(A_\tau,D_\tau\) for the varying and fixed determinant
+rings of type \(\tau\), both before sign selection.
+Use the common framed space where the determinant ratio
+\(\det\rho/\chi\) is unramified, as it is on every ring in
+question by Section~\ref{weiltraces}. Put
+\(1+d=(\det\rho/\chi)(F)\) for a Frobenius lift \(F\).
+Adjoin a square root \(1+z\) of \(1+d\). Untwisting by the
+unramified character of value \(1+z\) identifies this cover
+with the fixed-determinant space times a formal disk. On the
+respective type quotients this gives
 \[
  A_\tau[[z]]/\big((1+z)^2-1-d\big)
                    \simeq D_\tau[[z]].                         \tag{Det}
 \]
-Indeed the left side is free quadratic over \(A_\tau\), étale
-after inverting 2, hence flat over \(O'\) and reduced. The right
-side is also flat and reduced. On the left untwist by the
-unramified character sending \(F\) to \(1+z\). On the right
-twist by it. These operations preserve the type at every
-coefficient point, so factor through the indicated quotients by
-density. They fix \(z\) and are inverse on framed matrices.
+Indeed the cover is free quadratic, étale after inverting two.
+Both sides are therefore reduced and flat over \(O'\).
+Twisting and untwisting preserve type on coefficient points,
+so descend by density and remain inverse.
 
-Setting \(z=0\) gives \(A_\tau/(d)=D_\tau\) scheme-theoretically.
-Modulo \(\pi\) the faithfully flat extension sends \(d\) to \(z^2\),
-a non-zero-divisor. Hence \(d\) is regular on \(A_\tau/\pi\).
-To see explicitly why the cut is linear on cycles, localize
-at a prime containing \(d\) whose closure in the ambient
-special fibre has dimension four. On modules supported here in local dimension
-at most one with finite length modulo \(d\), the difference
+Modulo \(\pi\) the cover is \(z^2=d\). Above a generic
+prime \(P\) of a five-cycle there is just one prime, of
+residue degree \(f_P=1\) or 2. On the right it is the
+extension of a generic prime \(Q\) of the four-cycle.
+Writing \(m\) for generic length gives
 \[
-               \ell(M/dM)-\ell(M[d])
+                 f_P\,m_Q(D_\tau/\pi)=2m_P(A_\tau/\pi).
 \]
-is additive by the kernel-cokernel sequence. In a prime filtration
-the finite-length terms contribute zero. Each one-dimensional
-factor contributes the length of its cut, counted with the
-multiplicity of its prime in the five-cycle. For \(M\) the
-localized \(A_\tau/\pi\) the second length vanishes. Thus the
-four-cycle depends linearly on the five-cycle, even with embedded
-primes. Finally the flat reduced closures commute with finite
-coefficient extension by the same point criterion and separability
-in characteristic zero. Reduction modulo \(\pi\) extends the
-residue field of the original unramified ring. Such an extension
-is faithfully flat and separable, so equality of cycles descends.
+Indeed a disk preserves generic length by flatness with
+field fibre at the extended prime. On the left of (Det),
+compute length over the lower ring by freeness or by counting
+each upper composition factor \(f_P\) times. Both the prime
+correspondence and \(f_P\) come from the common ambient
+cover. Thus every cycle relation survives, even when the
+residue extension is inseparable. Finite coefficient extension
+commutes with the reduced flat closures by the same point
+criterion and characteristic-zero separability. Equality
+descends along the resulting separable residue extension.
 \end{proof}
 
-For the supercuspidal types use Gee--Geraghty~\cite{r3017},
-Theorem 3.2 and Proposition 3.7. Here fixed inertia determines
-an unramified twist class. For irreducible inertia this is
-Schur's lemma. For two lines exchanged by Frobenius, rescale one
-line after matching the two Frobenius squares by an unramified twist.
-We check the principal series separately below.
+We now identify the compact types. For a supercuspidal
+representation \(\pi\) here the inertia determines exactly
+one unramified twist class. For irreducible inertia use
+Schur's lemma. For two lines exchanged by Frobenius, match
+the Frobenius squares by an unramified twist and rescale
+one line. Thus the detecting \(K\)-type is unique by
+Pašk\=unas~\cite[Theorem 1.3]{PasType}, also at two.
 
-Let \(Z_0\) be the fixed-determinant cycle for cubic inertia
-(the sign representation reduces to the trivial weight), and
-let \(Z_1\) be the cycle for the full exponent-three type minus
-\(Z_0\). Its compact class before subtraction is
-\(\mathbf1+\mathrm{St}\). Thus a type of class
-\(a\mathbf1+b\mathrm{St}\) has cycle \(aZ_0+bZ_1\). This only
-uses relations, with no assertion of positivity for the difference.
-In particular
+In the notation of the edge calculation the type at odd
+exponent \(2m-1\) is
+\(\operatorname{Ind}_I^K(\lambda|_I)\).
+Indeed this maps nontrivially to \(\pi^{K(m)}\), where
+\(K(m)\) is the principal congruence subgroup, since
+\(K(m)\subset1+\mathfrak P^{2m-2}\).
+The target is irreducible of the same dimension
+\(3\cdot2^{m-2}\) by Loeffler--Weinstein, Theorem 3.5.
+Any smooth irreducible representation containing this type has the same central
+character on units. Match it on the uniformizer too by an
+unramified twist. Inducing \(\lambda|_{ZI}\) back to \(H\)
+gives \(\lambda\) and its unramified quadratic twist.
+Compact induction in stages and reciprocity now give the
+assertion.
+
+Let \(Z_0\) be the crystalline cycle with trivial inertia and
+\(D_3\) the one-sign exponent-three ring. The compact type
+for the first is trivial. Indeed it must occur in the trivial
+representation by Emerton--Gee, Theorem 8.2.1.
+For the second, before selecting a sign we found
+\(\mathbf1+\mathrm{St}\).
+Thus by Lemma~\ref{detcut} a compact class
+\(a\mathbf1+b\mathrm{St}\) gives the cycle
 \[
-                      Z_0+Z_1=2 Z(D_3/2),                         \tag{Cycle}
+           (a-b)Z_0+2b\,Z(D_3/2).                               \tag{Cycle}
 \]
-where \(D_3\) now denotes the one-sign exponent-three ring at
-that residue. This uses the addition of the two cycles by
-sign twisting,
-including if coefficients are enlarged to split types. For a
-quadratic residue the preceding construction gives \(D_3\)
-even without an elliptic lift of exponent three. For split or
-local \(S_3\) use the earlier charts.
+The quadratic chart constructs \(D_3\) even without an elliptic
+lift of exponent three. For split or local \(S_3\) use the
+earlier charts.
 
-At odd minimal exponent \(2m-1=3,5,7\), the compact class is
-\(2^{m-2}(\mathbf 1+\mathrm{St})\) by the
-edge calculation.
-Indeed Gee--Geraghty, Theorem 3.6 and Proposition 3.7~\cite{r3017}
-identify the compact induction from the Iwahori and
-Loeffler--Weinstein, Theorems 3.5--6 and p. 8~\cite{r3018}
-give one copy of each primitive upper character of conductor
-\(2^{m-1}\) in the inducing space. The Iwahori is pro-two.
-At exponent six for \(e=8\) untwist to five. At exponent
-eight use CNS, (3.1.1) and Lemma 3.7~\cite{r1757}
-to see that a minimal supercuspidal twist has exponent six or
-seven and the twisting character has conductor exponent four.
-Its values on units have two-power order, hence twisting preserves
-the compact reduction. The unramified quadratic self-twist
-distinguishes the even minimal exponent from the odd one. Indeed
-induction from centre times maximal compact has this self-twist,
-whereas for the edge normalizer twisting negates the action of
-the element exchanging the ends. For the latter, inequivalence
-also follows from the irreducible inertia in the cases used here.
-More directly, an irreducible Weil representation with this
-self-twist splits on the unramified quadratic subgroup (use the
-two eigenspaces of the intertwiner), hence has even conductor
-by the induction formula. By DFV, Propositions 6.4.1 and 6.5.1~\cite{r2908}
-the minimal exponents are therefore seven for \(e=8\) and six
-for the supercuspidal \(e=4\).
+At odd exponent the pro-two group \(I\) has only trivial
+simple reductions. Induction therefore gives
+\(a=b=2^{m-2}\) by the permutation representation on three
+letters. After separating the signs we obtain
+\(2Z(D_3/2)\) at exponent five and \(4Z(D_3/2)\) at seven.
+At six for \(e=8\) untwist to five. A quadratic twist acts
+trivially on the entire framed special fibre.
 
-Consequently at \(e=8,\ n=5,6\) the \emph{one-sign} cycle is
-\(2Z(D_3/2)\), and at \(e=24,n=7\) or \(e=8,n=8\) it is
-\(4Z(D_3/2)\). The latter equality uses that twisting a minimal
-type commutes with the two extension choices. In particular
-the support used in the global comparison holds and the trace
-lemma gives \(g=1\). At quadratic residue \(c\le4\), and at
+These cycles give the support used in the global comparison
+and the trace lemma gives \(g=1\). At quadratic residue \(c\le4\), and at
 local \(S_3\) even \(c\le3\) by the dimension of all cocycles.
 At \emph{split} residue take instead \(g=2\) by the
 quaternionic volume form
@@ -3788,74 +3791,87 @@ in a conjugate slicing basis, transporting the class by the
 integral change of frame. Here \(c\le5\). This proves
 \(c-g-h\le2\) throughout these rows.
 
-\subsection{Defect four}
+\subsection{The common cone at exponent eight}
 
-Now \(n=8,\ \xi(C)=1\), so \(D_3/2=D_{\rm nil}\) locally.
-Moreover \(Z_0=0\) here. Indeed the sign compact type at
-defect three reduces to the trivial weight. Its quadratic residue
-has unit discriminant class by the
-tame chart
-or directly as follows. In that block the disk lattice has
-\(\rho(i)=1+2D_i\) on inertia, with the reductions of \(D_i\)
-at the closed point in the binary quadratic field and trace
-the determinant bit, by the calculation preceding (T).
-The disk order contains \(2M_2\) by the four-element
-basis in (T). Thus, scaling a stable lattice to contain a
-primitive vector puts it between \(2O^2\) and \(O^2\).
-On \(C\) the reduced divided matrix has trace zero, hence is scalar,
-so on every such lattice \(C\) acts trivially residually.
-These arguments apply to any coefficient lift, also over a
-ramified extension since \(2\) times a matrix vanishing modulo
-the coefficient uniformizer still vanishes after one division
-by 2. Thus no such lift exists, and (Cycle) gives \(Z_1=2[D_{\rm nil}]\).
+Here \(\xi(C)=1\) by odd discriminant valuation, so
+\(D_3/2=D_{\rm nil}\) locally. Moreover \(Z_0=0\).
+Indeed the crystalline type would give a finite flat binary
+representation by Section~\ref{good}. After any coefficient
+extension take the binary copy in the reduction modulo the uniformizer by schematic
+closure. The finite flat test there makes the extension of
+the two trivial characters a unit Kummer class, contradicting
+the odd valuation. Thus there are no coefficient points.
 
-For the principal series the two inverse characters \(\mu,\mu^{-1}\)
-on units have order four and conductor 16, with \(\mu^2\)
-of conductor 8. Untwist by \(\mu\) on the determinant, which
-has no effect on reduction, and put \(\psi=\mu^2\).
-We compute the reduction of \emph{any} compact type detecting
-the pair \(\{1,\psi\}\). This avoids a uniqueness assumption at 2.
+\paragraph{A parity test for both supercuspidal cases.}
+At exponent eight the formula is now simply
+\(2b[D_{\rm nil}]\) before sign selection. Here \(b>0\),
+since the elliptic point gives a nonempty flat closure.
+We need only that \(b\) is even.
 
-In characteristic zero the restriction of the principal series
-to \(K\) is the union, by local constancy, of
+For \(e=8\) the Weil representation is induced from a
+ramified quadratic field by DFV, Proposition 6.5.1.
+The quadratic character of that field fixes the induction.
+For supercuspidal \(e=4\), the two inverse order-four inertia
+characters are exchanged by Frobenius (DFV, Proposition 6.4.1).
+Their common square is nontrivial and Frobenius invariant,
+so extends to a quadratic character by giving a Frobenius lift
+value one. Twisting exchanges the two inertia characters.
+In either case the compact type is therefore fixed by a
+twist \(\eta\circ\det\) with \(\eta\) nontrivial quadratic
+on units, by uniqueness.
+
+Take \(w\) of order three acting by multiplication by a
+primitive cube root in the unramified quadratic ring.
+Its centralizer contains a unit \(t\) with
+\(\eta(\det t)=-1\), since the norm on units is onto.
+On the compact type the twist intertwiner commutes with \(w\)
+and conjugates the action of \(t\) to its negative.
+Each primitive \(w\)-eigenspace has dimension \(b\), since the
+cube roots stay distinct on reduction and only the plane weight
+contains them, once each. Taking determinants there gives
+\((-1)^b=1\). Thus the one-sign
+cycle for \(e=8\) is even, and the full cycle for \(e=4\)
+is divisible by four. At defect eight the trace lemma therefore gives
+\(g=1\), which suffices since \(c\le4\) and \(h=1\).
+
+\paragraph{The principal series.}
+For \(e=4\) the other possibility is the pair of unit
+characters \(\mu,\mu^{-1}\) of order four and conductor 16
+(DFV, Proposition 6.2.1). Twist by \(\mu\) on the determinant.
+This preserves reduction and gives \(1,\psi\) with
+\(\psi=\mu^2\) of conductor 8. We allow any detecting type.
+
+The compact restriction is the union by local constancy of
+\(V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d)\), \(j\ge3\),
+with \(d\) the lower-right entry. For unit characters
+\(\alpha\beta=\psi\), the dimension of Hom from \(V_j\)
+to the principal series of \(\alpha,\beta\) is
 \[
- V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d),\qquad j\ge3,
+             \max(0,j+1-c(\alpha)-c(\beta))
 \]
-where \(d\) is the lower-right entry. Compare this with the
-restriction of the principal series of unit characters
-\(\theta,\theta\psi\), for \(\theta\) primitive modulo 4.
-Both principal series are irreducible since the ratio is ramified.
-We claim that the dimensions of Hom from \(V_j\) into these two
-restrictions are respectively \(j-2\) and \(\max(0,j-4)\).
+where \(c\) is the conductor exponent. Indeed upper triangular
+orbits on lines modulo \(2^j\) have representatives
+\([1:-2^i]\), \(0\le i\le j\), by the truncated valuation of the lower
+entry. Conjugate an upper triangular matrix with entries
+\(a,b,d\) by the lower shear of entry \(2^i\). Its new
+lower-right entry is \(u=d+2^i b\), and the lower-left
+entry is \(2^i(a-u)\). Thus \(a/u\) and \(d/u\) range
+independently over units congruent to 1 modulo \(2^{j-i}\)
+and \(2^i\), respectively. The orbit contributes one precisely
+when \(\alpha(a/u)\beta(d/u)\) is identically one,
+giving the formula.
 
-Indeed use the upper triangular subgroup of \(K\) on the left
-and \(K_0(2^j)\) on the right. The orbits of the first column
-up to scaling have representatives \(1\), the swap, and
-\(g_i^{-1}\) for \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
-\(1\le i<j\), according to the valuation of the lower entry.
-The identity contributes only in the first test. The swap fails
-both tests on \(\operatorname{diag}(5,1)\). For
-\(M=\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)\)
-the condition \(g_i M g_i^{-1}\in K_0(2^j)\) reads
-\[
-                a-d\equiv2^i b\pmod{2^{j-i}},
-\]
-and the new lower-right entry is \(d+2^i b\). For \(i=1,2\)
-use \((a,b,d)=(5,2^{2-i},1)\), which fails both tests since
-\(\psi(5)=-1\) and \(\theta(5)=1\). For \(i\ge3\) the
-\(\psi\)-value is unchanged. The additional factor \(\theta(ad)\)
-is always one exactly when \(j-i\ge2\) (otherwise take
-\(a=3,d=1,b=0\)). This gives the two counts.
-
-The first count equals \(\dim\operatorname{End}_K V_j\), since
-the principal congruence invariants at level \(2^j\) are \(V_j\).
-Semisimplicity therefore makes \(V_3\) and each successive layer
-irreducible and pairwise distinct. Every layer from \(j=5\)
-on occurs also in the second series by the second count, so cannot
-detect the original pair. Finally \(V_j\) reduces in the
-Grothendieck group to \(2^{j-1}(\mathbf1+\mathrm{St})\) by
-induction through the pro-two Iwahori. Thus both \(V_3\) and
-\(V_4/V_3\) give four copies, proving the cycle is \(8[D_{\rm nil}]\).
+For \(1,\psi\) the count \(j-2\) is \(\dim\operatorname{End}_K V_j\)
+since \(V_j\) is exactly the \(K(j)\)-fixed space.
+Thus \(V_3\) and all successive layers are irreducible
+and distinct by semisimplicity. For \(\theta,\theta\psi\)
+with \(\theta\) primitive modulo four the count is
+\(\max(0,j-4)\). Hence every layer from \(j=5\) occurs
+also for this different inertial pair. Only \(V_3\) and
+\(V_4/V_3\) remain. Both reduce to four copies of
+\(\mathbf1+\mathrm{St}\) in the Grothendieck group, by
+induction through \(I\) of index \(2^{j-1}\) over \(K_0(2^j)\).
+Thus the cycle is \(8[D_{\rm nil}]\).
 
 There is a finite check of the two Hom counts. Use the
 \(3\cdot2^{j-1}\) lines over \(\mathbf Z/2^j\) as cosets.
@@ -3868,40 +3884,8 @@ The supplementary program \texttt{verification/types.py} uses
 the translation by one and diagonal generators \(-1,5\) in
 each position. It gives the stated counts for \(3\le j\le12\).
 
-For the supercuspidal case the minimal type has dimension four
-by the same Gee--Geraghty and Loeffler--Weinstein theorems, now
-with the four primitive upper characters modulo 8. We check its
-Brauer character at order three. The abelian kernel modulo 8
-of reduction modulo 4 has characters
-\(1+4X\mapsto(-1)^{\operatorname{tr}(HX)}\).
-Each occurring \(H\) pairs nontrivially with every conjugate
-of \(E_{12}\), by the primitive upper characters. Thus \(H\)
-has no binary eigenline. There are exactly two such matrices,
-conjugate, the two order-three elements. Each character space
-has dimension two. An order-three lift \(w\) of either commutes
-modulo two with both. It cannot be scalar on either space.
-Indeed the kernel of reduction modulo two preserves each space.
-If \(w\) were scalar, the commutator of \(w\) with \(1+2X\)
-would act trivially there. Commuting again with \(1+2Y\) would
-give
-\(\operatorname{tr}(H[\operatorname{Ad}(\bar w)X-X,Y])=0\)
-for all \(X,Y\). This is impossible since the image of
-\(\operatorname{Ad}(\bar w)-1\) is complementary to the
-centralizer of \(H\) by odd order and the trace pairing is perfect.
-
-On each space the eigenvalues must be the two primitive cube
-roots. Indeed coefficient conjugation interchanging them and
-fixing all two-power roots of unity preserves the compact type
-and each character label. For the type this follows already
-before minimal twisting from the rational elliptic local packet
-and the multiplicity-one type characterization, and the twisting
-character on units is fixed. Equivalently take the conjugation
-over the totally ramified two-power cyclotomic extension of
-\(\mathbf Q_2\). Hence the total trace is \(-2\), giving
-two copies of the simple two-dimensional weight and cycle
-\(4[D_{\rm nil}]\).
-
-In both cases the unramified twist preserves \(D\). The only
+\paragraph{The numerical test at defect four.}
+For both types of defect four the unramified twist preserves \(D\). The only
 scalar characters in the common nilpotent tangent are multiples
 of \(\xi\), from varying the common line. Indeed variations of
 the amplitudes alone have just the upper entry, and the lower
@@ -6317,7 +6301,9 @@ the cone contribution and both final counts from their
 numerical hypotheses. For (P) they check the argument killing
 the matrix kernel given the adjugate identities. For (K)
 they check the inertia calculation and vanishing of the cubic
-products after moving Frobenius factors to the right. For (Q3) they check the adjoint
+products after moving Frobenius factors to the right. At
+exponent eight they check parity from the anticommutation
+of the two invertible matrices. For (Q3) they check the adjoint
 expansion and the calculation on the relation. For (Q4)--(Q5)
 they check polynomial specialization after clearing denominators
 and the differential dependence given the cone identities.
@@ -6399,12 +6385,12 @@ J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 \href{https://jvoight.github.io/articles/inertial-types-042325.pdf}{\emph{On Galois inertial types of elliptic curves over \(\Q_p\)}}.
 \bibitem{r2941} John Rognes and Charles Weibel,
 \href{https://sites.math.rutgers.edu/~weibel/archive/papers-dir/RognesWeibel.pdf}{\emph{Two-primary algebraic K-theory of rings of integers in number fields}}.
-\bibitem{r3017} Toby Gee and David Geraghty,
-\href{https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf}{\emph{The Breuil--Mézard conjecture for quaternion algebras}}.
+\bibitem{PasType} Vytautas Pašk\=unas,
+\href{https://arxiv.org/abs/math/0306124v1}{\emph{Unicity of types for supercuspidals}}.
+
 \bibitem{r3018} David Loeffler and Jared Weinstein,
 \href{https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf}{\emph{On the computation of local components of a newform}}.
 
-\bibitem{Kn} A. Knightly, \href{https://arxiv.org/abs/2310.17047}{\emph{Counting locally supercuspidal newforms}}.
 \bibitem{Du} A. Dujella, \emph{Number Theory}, Zagreb, 2021.
 \bibitem{Ser} J.-P. Serre,
 \href{https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf}{\emph{Propriétés galoisiennes des points d'ordre fini des courbes elliptiques}},

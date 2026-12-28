@@ -265,6 +265,23 @@ theorem inertiaCube (s : Set A) (gen : Subring.closure s = ⊤)
 end Fibres
 
 
+section Types
+open Matrix
+/-- The order-three eigenspace in the exponent-eight supercuspidal case.
+Here U is the quadratic twist intertwiner and T is the torus unit. -/
+theorem twistParity {k n : Type*} [Field k] [CharZero k] [Fintype n] [DecidableEq n]
+    (U T : Matrix n n k) (hu : U.det ≠ 0) (ht : T.det ≠ 0)
+    (anti : U * T = -(T * U)) : Even (Fintype.card n) := by
+  have eq := congrArg Matrix.det anti
+  rw [Matrix.det_neg, Matrix.det_mul, Matrix.det_mul, mul_comm T.det U.det] at eq
+  have h : (-1 : k) ^ Fintype.card n = 1 := by
+    exact mul_right_cancel₀ (mul_ne_zero hu ht) (eq.symm.trans (one_mul _).symm)
+  rcases Nat.even_or_odd (Fintype.card n) with e | o
+  · exact e
+  · rw [o.neg_one_pow] at h
+    norm_num at h
+end Types
+
 section Quaternionic
 open Matrix
 variable {A : Type*} [CommRing A]
@@ -516,6 +533,7 @@ end Homology
 #print axioms moveAcross
 #print axioms inertiaSpan
 #print axioms inertiaCube
+#print axioms twistParity
 #print axioms adjointModEight
 #print axioms adjointEntries
 #print axioms scalarRelation

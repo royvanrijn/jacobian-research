@@ -117838,6 +117838,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using the stated FM preprint, geometric Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
 
+### ARITH-HECKE-WATKINS-EVEN-PLANE
+
+[Even plane multiplicity from a quadratic determinant twist](arithmetic/HECKE_WATKINS_STRICT.md)
+
+**Exact scope:** A smooth finite-dimensional characteristic-zero representation of GL₂(Z₂) fixed by twisting by a nontrivial quadratic character of the determinant has even multiplicity of the plane simple after reduction modulo two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a unit of prescribed norm in the unramified quadratic centralizer of an element of order three. Lean checks the dimension parity of the eigenspace from the anticommutation and invertibility hypotheses. The representation theory is a written argument.
+
 ### ARITH-HECKE-WATKINS-TRACE-DIVISIONS
 
 [Trace divisions of a canonical form on a framed ring](arithmetic/HECKE_WATKINS_STRICT.md)

@@ -89,7 +89,7 @@ inverting 2.
 Apply the [fixed-determinant cycle calculation](HECKE_WATKINS_STRICT.md#multiplicities-at-five-seven-and-eight)
 at the trivial representation. It uses [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218)
 with [Tung v3](sources/tung-1908.06174v3.pdf) for the last numerical
-cases. The regular determinant cut preserves all linear relations
+cases. The common quadratic cover preserves all linear relations
 among compact classes. Here the multiplicities at exponent five
 are twice those at exponent three.
 
@@ -98,8 +98,11 @@ upper break \(n/2-1\), since a character has integral break.
 With \(I=K_0(2),\ K=\mathrm{GL}_2(\mathbf Z_2)\) and \(H\) the
 edge normalizer including the centre, compactly induce from \(H\)
 and use the restriction of the inducing representation to \(I\)
-induced up to \(K\). See [Gee–Geraghty, Theorem 3.2 and Proposition 3.7](https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7)
-and [Loeffler–Weinstein, Theorems 3.3, 3.5–6 and proof on p. 8](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8).
+induced up to \(K\). See [Paškūnas, Theorem 1.3](https://arxiv.org/pdf/math/0306124v1#page=3)
+for uniqueness in a supercuspidal twist class and
+[Loeffler–Weinstein, Theorem 3.3, Proposition 3.4, Theorems 3.5–6 and proof on p. 8](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8)
+for the inducing representation.
+
 For \(n=2m-1\) the inducing space has the upper unipotent characters
 of conductor \(2^{m-1}\) once each, hence dimensions one and two
 respectively. Equivalently, inducing its restriction from \(ZI\)

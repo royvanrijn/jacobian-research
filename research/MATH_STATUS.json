@@ -173067,7 +173067,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "fields (Lemma 11.2), the two layers and strict local conditions for the cyclic component argument"
             }
           ]
@@ -173289,7 +173289,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Dyadic triples)."
             }
           ]
@@ -173313,7 +173313,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (Edge coinvariants)."
             }
           ]
@@ -173342,7 +173342,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "spherical"
             }
           ]
@@ -173366,7 +173366,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (Signed trace disks)."
             }
           ]
@@ -173390,7 +173390,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Lemma (Projected tangent cost)."
             }
           ]
@@ -173414,7 +173414,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (Fixed-extension charts for the exceptional twists)."
             }
           ]
@@ -173438,7 +173438,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Exceptional tangent and failure of the uniform fixed-extension test)."
             }
           ]
@@ -173462,7 +173462,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Lemma (Rank loss from a one-step Selmer bound)."
             }
           ]
@@ -173486,7 +173486,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (A half-difference integral at the cusps)."
             }
           ]
@@ -173510,7 +173510,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (Opposite signs in the exceptional three-cycle blocks)."
             }
           ]
@@ -173534,7 +173534,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Split elliptic lattices and their orders)."
             }
           ]
@@ -173558,7 +173558,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Proposition (Saturated cost at split exceptional points)."
             }
           ]
@@ -173582,7 +173582,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Integral order and choice of leaf)."
             }
           ]
@@ -173606,7 +173606,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Split exceptional family and conormal index)."
             }
           ]
@@ -173630,7 +173630,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Watkins bounds in the three-cycle blocks)."
             }
           ]
@@ -173654,7 +173654,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Split exceptional bound for global S3)."
             }
           ]
@@ -173678,7 +173678,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Lemma (Cusp comparison with a sign variable)."
             }
           ]
@@ -173702,7 +173702,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Theorem (Split exceptional bound for cyclic cubic image)."
             }
           ]
@@ -173726,7 +173726,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+              "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
               "locator": "Corollary (Watkins at split two with defect 24)."
             }
           ]
@@ -173750,12 +173750,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+              "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
               "locator": "Proposition (Quaternionic volume form)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+              "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
               "locator": "What the unmarked joint order measures"
             }
           ]
@@ -173779,8 +173779,37 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+              "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
               "locator": "Theorem (Cyclic cubic bound)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-EVEN-PLANE",
+          "title": "Even plane multiplicity from a quadratic determinant twist",
+          "scope": "A smooth finite-dimensional characteristic-zero representation of GL₂(Z₂) fixed by twisting by a nontrivial quadratic character of the determinant has even multiplicity of the plane simple after reduction modulo two.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_STRICT.md",
+          "proof_type": "written",
+          "verification_note": "Use a unit of prescribed norm in the unramified quadratic centralizer of an element of order three. Lean checks the dimension parity of the eigenspace from the anticommutation and invertibility hypotheses. The representation theory is a written argument.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_STRICT.md",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
+              "locator": "Lemma (Even plane multiplicity)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
+              "locator": "A parity test for both supercuspidal cases"
             }
           ]
         },
@@ -173803,7 +173832,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
               "locator": "Lemma (Trace divisions)."
             }
           ]
@@ -173827,7 +173856,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
               "locator": "Lemma (Variable principal series at conductor 256)."
             }
           ]
@@ -173851,7 +173880,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
               "locator": "Lemma (Hecke action on the differential quotient)."
             }
           ]
@@ -173875,7 +173904,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
               "locator": "Theorem (Wild bound for global S3)."
             }
           ]
@@ -173899,32 +173928,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+              "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
               "locator": "Corollary (Watkins with the stated inputs)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -532748,7 +532777,7 @@
       {
         "id": "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
         "title": "Weight-two crystalline charts and infinitesimal points at two",
-        "scope": "Khare–Wintenberger II gives the smooth fixed-determinant crystalline ring in the irreducible weight-two case and the ordinary description at ramified reducible residue. Kisin gives the potentially crystalline condition over finite coefficient algebras and formal smoothness and dimension of the entire framed potentially crystalline generic fibre. The period module carries commuting Frobenius and Galois descent data compatible with specialization.",
+        "scope": "Khare–Wintenberger II gives the smooth fixed-determinant crystalline ring in the irreducible weight-two case and the ordinary description at ramified reducible residue. Kisin gives the potentially crystalline condition over finite coefficient algebras and formal smoothness and dimension of the entire framed potentially crystalline generic fibre. The period module carries commuting Frobenius and Galois descent data compatible with specialization. For the crystalline obstruction at odd discriminant valuation use Liu Theorem 2.2.1 and the finite flat binary extension test.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -534551,12 +534580,12 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "The middle cusp for principal series"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Removing the possible Néron loss"
           }
         ]
@@ -534574,7 +534603,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Theorem (Wild bound for global S3)."
           }
         ],
@@ -534594,7 +534623,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Theorem (Cyclic cubic bound)."
           }
         ],
@@ -534629,17 +534658,17 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "What is still missing"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Global comparison"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Conclusion"
           }
         ],
@@ -536233,92 +536262,92 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Dyadic triples)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Edge coinvariants)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Signed trace disks)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Lemma (Projected tangent cost)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Fixed-extension charts for the exceptional twists)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Exceptional tangent and failure of the uniform fixed-extension test)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Watkins bounds in the three-cycle blocks)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Lemma (Rank loss from a one-step Selmer bound)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (A half-difference integral at the cusps)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Opposite signs in the exceptional three-cycle blocks)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Split elliptic lattices and their orders)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Saturated cost at split exceptional points)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Integral order and choice of leaf)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Split exceptional family and conormal index)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Split exceptional bound for global S3)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Lemma (Cusp comparison with a sign variable)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Split exceptional bound for cyclic cubic image)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Corollary (Watkins at split two with defect 24)."
           }
         ]
@@ -536341,7 +536370,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Theorem (Dyadic triples)."
           }
         ]
@@ -536349,7 +536378,7 @@
       {
         "id": "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL",
         "title": "Conductor-three compact inductions with trivial central character",
-        "scope": "Knightly, arXiv:2310.17047 §5.2, Proposition 5.3 with residue cardinality 2 and trivial central character. The two extensions to the edge stabilizer induce the two supercuspidals.",
+        "scope": "Loeffler–Weinstein Theorem 3.3, Proposition 3.4 and Theorems 3.5–6 at conductor exponent three. On the first Iwahori quotient conjugation by the edge swap determines the second bit of the inducing character from the first.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -536359,7 +536388,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Edge coinvariants)."
           }
         ]
@@ -536377,12 +536406,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Edge coinvariants)."
           },
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Proposition (Signed trace disks)."
           }
         ]
@@ -536400,7 +536429,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-            "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+            "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
             "locator": "Lemma (Projected tangent cost)."
           }
         ]
@@ -538854,32 +538883,32 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Three generators"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "The integral self-twist quotient"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Which generator detects a scalar tangent?"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "The half-trace on the cone"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "The fourth direction and a weight-zero form"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Global comparison"
           }
         ]
@@ -538887,7 +538916,7 @@
       {
         "id": "EXT-HECKE-WATKINS-GEOMETRIC-BM",
         "title": "Geometric Breuil–Mézard at two",
-        "scope": "Emerton–Gee §§1.12 and 8.2, (8.3.2) and §8.5 for framed potentially crystalline cycles in dimension two over Q₂, with unrestricted determinant. Uses the numerical input of Tung, Corollary 8.0.2. The twist by the inverse cyclotomic character gives Hodge type (1,0) in that convention. The fixed-determinant cycle comparison at trivial, quadratic and local S3 residual images is proved in the strict calculation.",
+        "scope": "Emerton–Gee §§1.12 and 8.2, (8.3.2) and §8.5 for framed potentially crystalline cycles in dimension two over Q₂, with unrestricted determinant. Uses the numerical input of Tung, Corollary 8.0.2. The twist by the inverse cyclotomic character gives Hodge type (1,0) in that convention. The fixed-determinant cycle comparison at trivial, quadratic and local S3 residual images is proved in the strict calculation. The common quadratic determinant cover gives the generic length formula with the residue degree included.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -538902,12 +538931,12 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Cycle comparison"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Multiplicities at five, seven and eight"
           }
         ]
@@ -538915,7 +538944,7 @@
       {
         "id": "EXT-HECKE-WATKINS-ODD-TYPES",
         "title": "Compact types at twist-minimal conductor exponents three and five",
-        "scope": "Gee–Geraghty Theorem 3.2 and Proposition 3.7 and Loeffler–Weinstein Theorems 3.3, 3.5 and 3.6. For primitive supercuspidals at 2 of exponent 3 or 5 use the edge normalizer, with inducing space of dimension 1 or 2 and compact type induced from the Iwahori.",
+        "scope": "Loeffler–Weinstein Theorem 3.3, Proposition 3.4 and Theorems 3.5–6, with Paškūnas Theorem 1.3 for uniqueness of the compact type in a supercuspidal twist class. At odd conductor exponents three and five the inducing dimensions are one and two.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -538925,7 +538954,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+            "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
             "locator": "Cycle comparison"
           }
         ]
@@ -538971,47 +539000,47 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "A strict comparison using a canonical class"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Finiteness and packets"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Determinant at the elliptic projector"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "The exceptional disk at a quadratic residual point"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Odd discriminant and the Kummer test"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Multiplicities at five, seven and eight"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Defect four"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Conclusion"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Local algebra checks"
           }
         ]
@@ -539029,7 +539058,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Finiteness and packets"
           }
         ]
@@ -539047,15 +539076,15 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "The middle cusp for principal series"
           }
         ]
       },
       {
         "id": "EXT-HECKE-WATKINS-COMPACT-TYPES",
-        "title": "Minimal twists and inducing spaces for the wild supercuspidal types",
-        "scope": "Česnavičius–Neururer–Saha (3.1.1) and Lemma 3.7, Gee–Geraghty Theorem 3.6 and Proposition 3.7 and Loeffler–Weinstein Theorems 3.5–6. Use minimal conductors six and seven at exponent eight and the primitive upper characters of the inducing spaces. The order-three trace is computed internally.",
+        "title": "Inducing spaces and uniqueness for the wild supercuspidal types",
+        "scope": "Loeffler–Weinstein Theorem 3.3, Proposition 3.4 and Theorems 3.5–6. Paškūnas Theorem 1.3 gives uniqueness only for the supercuspidal classes used here. At exponent eight the main proof uses parity. The separate exact multiplicity check uses Česnavičius–Neururer–Saha (3.1.1) and Lemma 3.7.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -539065,13 +539094,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
             "locator": "Multiplicities at five, seven and eight"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-            "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
-            "locator": "Defect four"
+            "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
+            "locator": "The common cone at exponent eight"
           }
         ]
       },
@@ -832134,7 +832163,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Dyadic triples)."
         }
       },
@@ -832152,7 +832181,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (Edge coinvariants)."
         }
       },
@@ -832190,7 +832219,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (Signed trace disks)."
         }
       },
@@ -832206,7 +832235,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Lemma (Projected tangent cost)."
         }
       },
@@ -832226,7 +832255,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (Fixed-extension charts for the exceptional twists)."
         }
       },
@@ -832245,7 +832274,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Exceptional tangent and failure of the uniform fixed-extension test)."
         }
       },
@@ -832262,7 +832291,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Lemma (Rank loss from a one-step Selmer bound)."
         }
       },
@@ -832278,7 +832307,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (A half-difference integral at the cusps)."
         }
       },
@@ -832300,7 +832329,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (Opposite signs in the exceptional three-cycle blocks)."
         }
       },
@@ -832318,7 +832347,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Split elliptic lattices and their orders)."
         }
       },
@@ -832336,7 +832365,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Proposition (Saturated cost at split exceptional points)."
         }
       },
@@ -832353,7 +832382,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Integral order and choice of leaf)."
         }
       },
@@ -832371,7 +832400,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Split exceptional family and conormal index)."
         }
       },
@@ -832400,7 +832429,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Watkins bounds in the three-cycle blocks)."
         }
       },
@@ -832428,7 +832457,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Split exceptional bound for global S3)."
         }
       },
@@ -832445,7 +832474,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Lemma (Cusp comparison with a sign variable)."
         }
       },
@@ -832476,7 +832505,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Theorem (Split exceptional bound for cyclic cubic image)."
         }
       },
@@ -832493,7 +832522,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "locator": "Corollary (Watkins at split two with defect 24)."
         }
       },
@@ -834711,7 +834740,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+          "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
           "locator": "Proposition (Quaternionic volume form)."
         }
       },
@@ -834742,7 +834771,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+          "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
           "locator": "Global comparison"
         }
       },
@@ -834756,7 +834785,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+          "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
           "locator": "Theorem (Cyclic cubic bound)."
         }
       },
@@ -834794,6 +834823,20 @@
         }
       },
       {
+        "id": "RULE-HECKE-WATKINS-EVEN-PLANE",
+        "premises": [
+          "SRC-HECKE-WATKINS-STRICT"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-EVEN-PLANE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_STRICT.md",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
+          "locator": "Lemma (Even plane multiplicity)."
+        }
+      },
+      {
         "id": "RULE-HECKE-WATKINS-TRACE-DIVISIONS",
         "premises": [
           "SRC-HECKE-WATKINS-STRICT"
@@ -834803,7 +834846,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Lemma (Trace divisions)."
         }
       },
@@ -834822,7 +834865,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Lemma (Variable principal series at conductor 256)."
         }
       },
@@ -834837,7 +834880,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Lemma (Hecke action on the differential quotient)."
         }
       },
@@ -834881,14 +834924,15 @@
           "SRC-HECKE-WATKINS-LOCAL-DEFECT",
           "SRC-HECKE-WATKINS-RAMIFIED-TWO",
           "ARITH-HECKE-SCALAR-RAISES",
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+          "ARITH-HECKE-WATKINS-EVEN-PLANE"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-WILD-S3",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Conclusion"
         }
       },
@@ -834908,7 +834952,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Conclusion"
         }
       },
@@ -834922,7 +834966,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "locator": "Theorem (Wild bound for global S3)."
         }
       },
@@ -926197,7 +926241,7 @@
             },
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "locator": "Multiplicities at five, seven and eight",
+              "locator": "Exact multiplicities as a separate check",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-COMPACT-TYPES"
@@ -951944,7 +951988,8 @@
           "citation": "Matthew Emerton and Toby Gee, §§1.12, 8.2, 8.3 and 8.5. Author PDF, pp. 15–17 and 204–208.",
           "urls": [
             "https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf",
-            "https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218"
+            "https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218",
+            "https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=214"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -952854,7 +952899,8 @@
           "citation": "Tong Liu, The correspondence between Barsotti-Tate groups and Kisin modules when p = 2, author PDF.",
           "identifiers": {},
           "urls": [
-            "https://www.math.purdue.edu/~tongliu/pub/2BT.pdf"
+            "https://www.math.purdue.edu/~tongliu/pub/2BT.pdf",
+            "https://www.math.purdue.edu/~tongliu/pub/2BT.pdf#page=5"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -952914,10 +952960,18 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_STRICT.md",
+              "locator": "The common cone at exponent eight",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-CRYSTALLINE-TWO"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Theorem 2.2.1, p. 5. The equivalence for all stable lattices in crystalline representations of weights 0 and 1 over a finite extension of Q2 gives a finite flat model at every Artinian reduction of the Hecke lattice. P10.1 uses Theorem 2.2.1 over Q2 for crystalline lattices of weights zero and one.",
+          "verification_basis": "Theorem 2.2.1, p. 5. The equivalence for all stable lattices in crystalline representations of weights 0 and 1 over a finite extension of Q2 gives a finite flat model at every Artinian reduction of the Hecke lattice. P10.1 uses Theorem 2.2.1 over Q2 for crystalline lattices of weights zero and one. For Watkins rechecked Theorem 2.2.1 on p. 5 (PDF SHA-256 0ce78fbc6516df3c6168433ad7d2b0c4d2ab270b26e713eed0abcae9a1fce8b3). Reduce the crystalline lattice modulo the coefficient uniformizer before taking the binary subrepresentation.",
           "local_sources": [
             {
               "path": "arithmetic/sources/liu-barsotti-tate-2.pdf",
@@ -973613,7 +973667,7 @@
             },
             {
               "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-              "locator": "Multiplicities at five, seven and eight",
+              "locator": "The common cone at exponent eight",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-INERTIAL-TYPES"
@@ -974359,38 +974413,6 @@
           ],
           "verification": "source_read",
           "verification_basis": "Inspected §8.3, first table and the definition of rank bound.",
-          "local_sources": []
-        },
-        {
-          "id": "REF-HECKE-KNIGHTLY-SUPERCUSPIDAL",
-          "title": "Counting locally supercuspidal newforms",
-          "citation": "Andrew Knightly, arXiv:2310.17047, §5.2 and Proposition 5.3.",
-          "urls": [
-            "https://arxiv.org/pdf/2310.17047#page=36",
-            "https://arxiv.org/abs/2310.17047"
-          ],
-          "resource_type": "paper",
-          "title_status": "source_title",
-          "uses": [
-            {
-              "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-              "locator": "Proposition (Edge coinvariants).",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL"
-              ]
-            },
-            {
-              "path": "../unpublished/watkins/main.tex",
-              "locator": "bibitem Kn",
-              "role": "application_unverified",
-              "nodes": [
-                "ARITH-HECKE-WATKINS-RANK"
-              ]
-            }
-          ],
-          "verification": "source_read",
-          "verification_basis": "Read (5.9)–(5.13) and Proposition 5.3 including its converse and central character hypothesis at residue cardinality two.",
           "local_sources": []
         },
         {
@@ -976463,14 +976485,14 @@
           ]
         },
         {
-          "id": "REF-HECKE-GEE-GERAGHTY-QUATERNION",
-          "title": "The Breuil–Mézard conjecture for quaternion algebras",
-          "citation": "Toby Gee and David Geraghty, The Breuil–Mézard conjecture for quaternion algebras.",
+          "id": "REF-HECKE-PASKUNAS-UNICITY-SUPERCUSPIDALS",
+          "title": "Unicity of types for supercuspidals",
+          "citation": "Vytautas Paškūnas, arXiv:math/0306124v1, Theorem 1.3.",
           "resource_type": "paper",
           "identifiers": {},
           "urls": [
-            "https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7",
-            "https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf"
+            "https://arxiv.org/pdf/math/0306124v1#page=3",
+            "https://arxiv.org/abs/math/0306124v1"
           ],
           "local_sources": [],
           "uses": [
@@ -976492,7 +976514,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "locator": "bibitem r3017",
+              "locator": "bibitem PasType",
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
@@ -976500,7 +976522,7 @@
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Theorem 3.2 and Proposition 3.7 identify the multiplicity-one compact type for minimal supercuspidal inertia by induction from the compact subgroup. Theorems 3.2 and 3.6 and Proposition 3.7 are used for supercuspidal types. The principal-series calculation tests every compact type satisfying the occurrence criterion."
+          "verification_basis": "Read Definitions 1.1–2 and Theorem 1.3 for GL_N over a nonarchimedean local field, N > 1, with no odd residue characteristic restriction (v1 PDF SHA-256 199f142f27c7b4d4f5c997cc8a986badf3ae799328cfffbaa16a1368f6ee65dc). Applied to the unramified twist class of a supercuspidal. The principal-series argument is separate."
         },
         {
           "id": "REF-HECKE-LOEFFLER-WEINSTEIN-LOCAL",
@@ -976510,7 +976532,9 @@
           "identifiers": {},
           "urls": [
             "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8",
-            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf"
+            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf",
+            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=6",
+            "https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=7"
           ],
           "local_sources": [],
           "uses": [
@@ -976537,10 +976561,18 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
+              "locator": "Proposition (Edge coinvariants).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Theorems 3.3, 3.5 and 3.6 and the odd case on page 8 identify the normalizer representation by the upper unipotent characters of conductor 2 or 4."
+          "verification_basis": "Inspected Theorem 3.3, Proposition 3.4, Theorems 3.5–6 and the proof on p. 8 (PDF SHA-256 620ff50a0b4827b0702850e004434abb2ed2bd6382889780b7af25792b4d6f35). Odd conductor gives the edge normalizer and the primitive upper characters of half-level. At exponent three the character on the first Iwahori quotient is derived in the edge calculation."
         },
         {
           "id": "REF-HECKE-WATKINS-2002",
@@ -989066,7 +989098,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+              "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -995281,7 +995313,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "f16c848bf7214c5bc50f37db42272c876e65953edc87fa2b5cc6792885b77b84",
+          "sha256": "36abadf789db542dca25edc2ca4793c982bcb6d82559296a52bff5fed91cc419",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -995295,7 +995327,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "6044366216b66353defc979a0a338ff97b1a4dc86cb8cc5ba0503c34d98d9bb0",
+          "sha256": "5aa397b8b8d90b22f4283f5067ddecb2603a64f4e701c944e2cc51e22012c781",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -995309,7 +995341,7 @@
         },
         {
           "path": "../unpublished/watkins/lean/Watkins.lean",
-          "sha256": "feb7d826b8257768d5db04ddcb06eb02b9e61d787985208b13e14cf8028e45b2",
+          "sha256": "7bef7e80efe88c52e313dbf6d0a50b11c6f554afa5561b4303906614c6907dcd",
           "role": "formal-support",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
@@ -995319,13 +995351,14 @@
             "ARITH-HECKE-WATKINS-RANK",
             "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM",
             "ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS",
-            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+            "ARITH-HECKE-WATKINS-EVEN-PLANE"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Twenty-five auxiliary results on minors, nilpotence, the matrix kernel and cubic inertia products, integral scalar tangents, specialization on the cone, differential dependence, transverse lines, the six-trace test, dimension inequalities and projector denominators. No formal proof of the geometric inputs or global theorem.",
+          "explanation": "Twenty-six auxiliary results on minors, nilpotence, the matrix kernel and cubic inertia products, quadratic twist parity, integral scalar tangents, specialization on the cone, differential dependence, transverse lines, the six-trace test, dimension inequalities and projector denominators. No formal proof of the geometric inputs or global theorem.",
           "statements": [
             {
               "locator": "detOfRank",
@@ -995398,6 +995431,12 @@
               "locator": "inertiaCube",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+              ]
+            },
+            {
+              "locator": "twistParity",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-PLANE"
               ]
             },
             {
@@ -995484,7 +995523,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "2adbc1eaa8fc53fe3670e409952f94c10dd35987b8d0fa19275f9c1fbc447f62",
+          "sha256": "3314c9f051451e4a6bfed1f02bf3c8703dcfb4c33ab80ce1496161411e456124",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -995493,7 +995532,8 @@
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
             "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+            "ARITH-HECKE-WATKINS-EVEN-PLANE"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -995506,7 +995546,9 @@
             "EXT-HECKE-GENERIC-ADJOINT",
             "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
             "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
-            "EXT-HECKE-WATKINS-GLOBAL-DUALITY"
+            "EXT-HECKE-WATKINS-GLOBAL-DUALITY",
+            "EXT-HECKE-WATKINS-COMPACT-TYPES",
+            "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
@@ -995574,7 +995616,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "13bd4942802e80e3ab13c4984966a28659491df4d1ed75421acc977fe1909f2b",
+          "sha256": "aec4c0bea3590f0c870ba1bf709b7506a5ba33be676f9c446567df71632042a8",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -995885,7 +995927,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "fb8fbe272fd1a41008ea09c22c9cf4efcb481411005a4c062b5b38194b4491ed",
+          "sha256": "767c7a656a24303225be9dcde45fcad4fa4f22f83b123b9bd1ac374c4050f974",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -995894,7 +995936,8 @@
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
             "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+            "ARITH-HECKE-WATKINS-EVEN-PLANE"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -1341120,7 +1341163,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
-          "sha256": "73d85bcaf3dcd932b4c004a91c2b734dc7c85252fa113df38b657390118a6e25",
+          "sha256": "642e9151c3c73172bf28ecfcf362826ef1974de3fe311c143428993340b74e90",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-DYADIC-TRIPLES",
@@ -1341205,7 +1341248,7 @@
             {
               "locator": "Proposition (Signed trace disks).",
               "kind": "proposition",
-              "line": 331,
+              "line": 346,
               "title": "Proposition (Signed trace disks).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS"
@@ -1341215,7 +1341258,7 @@
             {
               "locator": "Lemma (Projected tangent cost).",
               "kind": "lemma",
-              "line": 360,
+              "line": 375,
               "title": "Lemma (Projected tangent cost).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-PROJECTED-COST"
@@ -1341225,7 +1341268,7 @@
             {
               "locator": "Proposition (Fixed-extension charts for the exceptional twists).",
               "kind": "proposition",
-              "line": 388,
+              "line": 403,
               "title": "Proposition (Fixed-extension charts for the exceptional twists).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-EXCEPTIONAL-CHARTS"
@@ -1341235,7 +1341278,7 @@
             {
               "locator": "Theorem (Exceptional tangent and failure of the uniform fixed-extension test).",
               "kind": "theorem",
-              "line": 505,
+              "line": 520,
               "title": "Theorem (Exceptional tangent and failure of the uniform fixed-extension test).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-EXCEPTIONAL-OBSTRUCTION"
@@ -1341245,7 +1341288,7 @@
             {
               "locator": "Lemma (Rank loss from a one-step Selmer bound).",
               "kind": "lemma",
-              "line": 570,
+              "line": 585,
               "title": "Lemma (Rank loss from a one-step Selmer bound).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-ONE-STEP-PARITY"
@@ -1341255,7 +1341298,7 @@
             {
               "locator": "Proposition (A half-difference integral at the cusps).",
               "kind": "proposition",
-              "line": 612,
+              "line": 627,
               "title": "Proposition (A half-difference integral at the cusps).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-HALF-DIFFERENCE"
@@ -1341265,7 +1341308,7 @@
             {
               "locator": "Proposition (Opposite signs in the exceptional three-cycle blocks).",
               "kind": "proposition",
-              "line": 680,
+              "line": 695,
               "title": "Proposition (Opposite signs in the exceptional three-cycle blocks).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-OPPOSITE-SIGNS"
@@ -1341275,7 +1341318,7 @@
             {
               "locator": "Theorem (Watkins bounds in the three-cycle blocks).",
               "kind": "theorem",
-              "line": 762,
+              "line": 777,
               "title": "Theorem (Watkins bounds in the three-cycle blocks).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS"
@@ -1341285,7 +1341328,7 @@
             {
               "locator": "Theorem (Split elliptic lattices and their orders).",
               "kind": "theorem",
-              "line": 873,
+              "line": 888,
               "title": "Theorem (Split elliptic lattices and their orders).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-LATTICES"
@@ -1341295,7 +1341338,7 @@
             {
               "locator": "Proposition (Saturated cost at split exceptional points).",
               "kind": "proposition",
-              "line": 1043,
+              "line": 1058,
               "title": "Proposition (Saturated cost at split exceptional points).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-COST"
@@ -1341305,7 +1341348,7 @@
             {
               "locator": "Theorem (Integral order and choice of leaf).",
               "kind": "theorem",
-              "line": 1192,
+              "line": 1207,
               "title": "Theorem (Integral order and choice of leaf).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-FAMILY-ORDER"
@@ -1341315,7 +1341358,7 @@
             {
               "locator": "Theorem (Split exceptional family and conormal index).",
               "kind": "theorem",
-              "line": 1358,
+              "line": 1373,
               "title": "Theorem (Split exceptional family and conormal index).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-INDEX"
@@ -1341325,7 +1341368,7 @@
             {
               "locator": "Theorem (Split exceptional bound for global S3).",
               "kind": "theorem",
-              "line": 1700,
+              "line": 1715,
               "title": "Theorem (Split exceptional bound for global S3).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-S3"
@@ -1341335,7 +1341378,7 @@
             {
               "locator": "Lemma (Cusp comparison with a sign variable).",
               "kind": "lemma",
-              "line": 1803,
+              "line": 1818,
               "title": "Lemma (Cusp comparison with a sign variable).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL"
@@ -1341345,7 +1341388,7 @@
             {
               "locator": "Theorem (Split exceptional bound for cyclic cubic image).",
               "kind": "theorem",
-              "line": 1847,
+              "line": 1862,
               "title": "Theorem (Split exceptional bound for cyclic cubic image).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-CYCLIC"
@@ -1341355,7 +1341398,7 @@
             {
               "locator": "Corollary (Watkins at split two with defect 24).",
               "kind": "corollary",
-              "line": 2033,
+              "line": 2048,
               "title": "Corollary (Watkins at split two with defect 24).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL"
@@ -1343676,7 +1343719,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "24f60b99c0ec171220e88ae7344db8a9d5000e9e558c353c1cc39cb1e71754d0",
+          "sha256": "507a151c169c591491b4f4da7b2020a3460e108e0fc481bc17d96677b2eb53ff",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM",
@@ -1343725,7 +1343768,7 @@
             {
               "locator": "Proposition (Quaternionic volume form).",
               "kind": "proposition",
-              "line": 379,
+              "line": 382,
               "title": "Proposition (Quaternionic volume form).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
@@ -1343748,7 +1343791,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_STRICT.md",
-          "sha256": "3dfcc2476476e221a1dece9e244d7e24a913953dd75e03031b8965d032710c7f",
+          "sha256": "8f09e173e220950f24e7124b310baa891e29fa6283277bbda8e3f933d4744cb8",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-WILD-S3",
@@ -1343761,7 +1343804,8 @@
             "EXT-HECKE-WATKINS-GEOMETRIC-BM",
             "EXT-HECKE-WATKINS-KATO-CM",
             "EXT-HECKE-WATKINS-PRINCIPAL-NEWVECTOR",
-            "EXT-HECKE-WATKINS-CUSP-LATTICE"
+            "EXT-HECKE-WATKINS-CUSP-LATTICE",
+            "ARITH-HECKE-WATKINS-EVEN-PLANE"
           ],
           "dependencies": [
             "ARITH-HECKE-SCALAR-RAISES",
@@ -1343834,9 +1343878,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Even plane multiplicity).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-EVEN-PLANE"
+              ],
+              "kind": "lemma",
+              "line": 681,
+              "title": "Lemma (Even plane multiplicity).",
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (Variable principal series at conductor 256).",
               "kind": "lemma",
-              "line": 793,
+              "line": 833,
               "title": "Lemma (Variable principal series at conductor 256).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-PRINCIPAL-CUSP"
@@ -1343846,7 +1343900,7 @@
             {
               "locator": "Lemma (Hecke action on the differential quotient).",
               "kind": "lemma",
-              "line": 915,
+              "line": 955,
               "title": "Lemma (Hecke action on the differential quotient).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
@@ -1360079,13 +1360133,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 4394",
+          "locator": "proof of vertical; reference fields at line 4378",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4287",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4271",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]
@@ -1360093,13 +1360147,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 4599",
+          "locator": "proof of vertical; reference fields at line 4583",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4287",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4271",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]
