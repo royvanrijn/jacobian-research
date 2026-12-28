@@ -34,8 +34,12 @@ Here are the distinctions that matter for longer runs.
   this range triples are eventually excluded.
 * For the binary cubic the maximum is two at [almost every start](#the-sharp-cubic-window-at-almost-every-start),
   through start 10000 and whenever any of \(m+1,m+2,m+3\) is prime.
-  In any sequence of triples with growing starts, both nodes would
-  have linear size and one would approach the scaled Laguerre zeros.
+  A [single large prime factor](#a-large-prime-factor-in-any-of-the-three-degrees)
+  \(p>\sqrt{3j}\) of \(j=m+1\) or \(m+2\) also suffices, and
+  the same holds at \(j=m+3\) for all sufficiently large starts.
+  Along growing triples the field degree would tend to infinity,
+  both nodes would have linear size and one would approach the
+  scaled Laguerre zeros in each complex embedding.
 * In every dimension an explicit window works for arbitrary coefficients.
   If \(s\) counts the distinct values among **all** \(a_i\), including zero
   when present, its length is \(n+s+(D-1)s^2\), improved to \(n+s\)
@@ -1355,6 +1359,493 @@ For \(q>H^3\) the left side of (20) is \(O((1+\log X)/H)=o(1)\).
 Proposition 12 now gives the claimed dyadic estimate. Summing dyadically
 and shifting from \(N\) to \(m=N-1\) proves Theorem 11.
 
+## What all the conjugates force
+
+Keep \(N=m+1\) and put \(d=[\mathbb Q(a,b):\mathbb Q]\).
+The choice of the near node in (15) need never be made globally.
+For instance, for any integral polynomial \(P\) the symmetric auxiliary
+\(P(a)P(b)\) satisfies
+\[
+ |\operatorname{Norm}(P(a)P(b))|^{1/d}
+ \le \sup_{w\in U}|P(w)|\,\sup_{w\in V}|P(w)|
+\]
+if each conjugate pair lies in \(V^2\) and meets \(U\subset V\).
+One can use the actual largest normalized distance in (15) over the
+embeddings. It tends to zero since a maximizing embedding at each
+start gives another sequence of triples. The same argument applies to
+the size bounds. A norm contradiction still needs a nonzero value and
+enough divisibility.
+
+Here is a limitation even for arbitrary bivariate auxiliaries. At every
+prime \(q\mid N(N+1)\), both nodes reduce to zero at **every** place,
+by the two reductions in the proof of Proposition 12 applied
+at the degree divisible by \(q\). These reductions, integrality, any
+degree bound at least one and (15) together admit the following
+integer pairs for arbitrarily large \(N\).
+
+Take \(x+y\sqrt2=(1+\sqrt2)^{3\cdot5^h}\), \(N=x^2\), so
+\(N+1=2y^2\). We have \(5^{h+1}\mid y\) by starting at \(7+5\sqrt2\)
+and taking fifth powers. Thus
+\[
+ R=\operatorname{rad}(N(N+1))\le 2xy/5^h=o(N).
+\]
+Since \(N\) is odd, \(Z_N\) has a real root in \([-3N,-N]\) by
+Proposition 1. Take the nearest multiple of \(R\) to it and the
+next multiple as the two nodes. Even **both** distances are \(o(N)\).
+In fact one can impose all the reductions of the three divided
+differences at these primes. For degrees \(j,j+1\) with \(q\mid j\)
+this follows from the two reductions used above. For degree \(j-1\)
+or \(j+2\) it also requires the linear coefficient to vanish modulo
+\(q\). In the example \(q\le 2y+x=o(N)\), so the rising product
+in that coefficient has length at least \(q\) for large \(N\).
+These are examples for the listed necessary conditions only. They
+preclude a strict norm contradiction with nonvanishing deduced solely
+from those conditions, even with degree one. They do not model the
+higher congruences of the three rows.
+
+### A prime power test in the coefficient field
+
+**Theorem 13 (Escape from bounded degree).**
+For each fixed integer \(D_0\ge1\) only finitely many starts admit a binary cubic
+triple of degree \(d\le D_0\). More explicitly, for \(j=N,N+1\) and
+each prime power \(q^h\Vert j\) with \(q>4d+1\), a triple requires
+\[
+                   q^h-1\le 2d\log_q(3j).                         \tag{28}
+\]
+In particular a bounded offset \(L\) in (19) suffices for eventual
+exclusion without choosing the second prime in (20).
+
+Indeed fix a place over \(q\). Both nodes have valuation at least
+\(1/d\) by the reductions above. In degree \(j\), writing \(c_e\) for
+the coefficient of \(w^e\), we have
+\[
+ c_e/c_1=\binom{j-1}{e-1}\Big/\Big(e\prod_{i=2}^e(3j-i)\Big).
+\]
+For \(2\le e<q^h\) the denominator valuation is
+\(v_q(e)+v_q(e!)\le 2(e-1)/(q-1)\). For \(e\ge q^h\) it is at most
+\(2(e-1)/(q-1)+\log_q(3j)\), by counting multiples in the interval
+and using \(v_q(e)\le(e-1)/(q-1)\). Failure of (28) makes both bounds
+strictly less than \((e-1)/d\) in their respective ranges.
+The linear term would then be the unique minimum in the divided
+difference, which is impossible.
+
+For the finiteness assertion fix the primes \(S_0=\{q:q\le4D_0+1\}\).
+The part of each \(j\) outside \(S_0\) is \(N^{o(1)}\). In fact (28)
+gives \(q^h\log q=O_{D_0}(\log N)\), hence
+\(q=O_{D_0}(\log N/\log\log N)\). First powers contribute
+\(o(\log N)\) to the logarithm by the elementary prime sum bound
+used in Theorem 11. Higher powers occur only for
+\(q=O_{D_0}(\sqrt{\log N})\), each contributing \(O_{D_0}(\log\log N)\).
+
+Apply [Schlickewei, Theorem 4.1, pp. 395–396](../../arithmetic/sources/schlickewei-special-linear-forms-1976.pdf)
+to the integer vectors \((N,N+1)\) with independent real forms
+\(X,Y-X\). At each \(q\in S_0\) take just the coordinate divisible
+by \(q\), or \(X\) if neither is. There are finitely many choices of
+systems, so apply the theorem separately to each fixed system. The
+product of absolute values is
+\[
+ N\prod_{q\in S_0}|N(N+1)|_q=N^{-1+o(1)}.
+\]
+Thus the theorem with exponent \(1/2\) puts all sufficiently large
+such vectors in finitely many proper rational subspaces. Each line
+contains at most one. This argument supplies no numerical final start.
+
+## A large prime factor in any of the three degrees
+
+**Theorem 14 (One large prime factor).**
+Suppose \(n=kp\) is one of \(N,N+1,N+2\), with \(p\ge11\) prime
+and \(1\le k<p/3\).
+
+* For \(n=N\) or \(N+1\) there is no triple.
+* For \(n=N+2\) every triple satisfies \(d\le8\). In particular (28)
+  with 8 in place of \(d\) is necessary at primes \(q>33\).
+  Also \(p\mid\mathcal R_k\) for the nonzero integer (R) below.
+
+Consequently at all sufficiently large starts admitting a triple,
+every prime factor of each of the three degrees \(j\) is at most
+\(\sqrt{3j}\). This last assertion uses Theorem 13. The first two
+placements give an all-start exclusion on their stated domain.
+
+For \(d>8\), the bound (28) also holds for \(j=N+2\) without
+any restriction on its factorization.
+
+The proof below excludes two nonunits locally in all three placements.
+In the last placement there is a residual unit problem. Two symmetric
+polynomials of fixed degree then bound the length of the reduction of
+the **whole** conjugate set, even in the presence of ramification.
+
+### The unit calculation
+
+Modulo \(p\) we have \(Z_n=w^n,\ Z_{n+1}=w^n(w+2)\).
+These force two nonunits when both occur. In the last placement one
+unit forces two, and \(Z_{n-l}=w^n P_l(1/w)\) on units for
+\(l=1,2\), with \(P_l\) from Theorem 9. These identities follow
+from the same first coefficients there since \(n\equiv0\bmod p\).
+Suppose the nonunit case has been excluded at every embedding.
+Use the finite free ring \(R_p=\mathbb Z_p[a,b]\) as in Proposition 12.
+Both nodes are invertible. In \(R_p/pR_p\) put \(t=1/a,\ u=1/b\).
+Both divided differences \([t,u]P_l\) vanish by the product rule
+and \([a,b]w^n=0\). This uses \([a,b](1/w)=-1/(ab)\), a unit.
+
+Writing \(s=t+u,\ z=tu\), the first equation gives
+\(z=s^2+s+1/2\). Substituting it into the second gives
+\[
+                  144s^4+348s^3+336s^2+143s+20=0.                \tag{29}
+\]
+For example, the divided differences of the powers follow from
+\(D_1=1,D_2=s,D_{i+2}=sD_{i+1}-zD_i\).
+The leading coefficient in (29) is a unit. Adjoining \(t\) by
+\(t^2-st+z=0\) gives dimension at most eight, since \(u=s-t\) and
+the inverses of \(t,u\) already lie in their finite subalgebra
+(multiplication by either is injective there). This proves the
+degree claim once the local exclusion is established.
+
+There is also a symmetric polynomial test on the ratio. Put
+\[
+ Q(Z)=181Z^4-1571Z^3+4503Z^2-4489Z+800,\qquad
+ A(U)=U^4 Q(2+U+U^{-1}).
+\]
+The resultant in \(s\) of the quartic (29) and
+\((s^2+s+1/2)Z-s^2\) is \(Q(Z)/2\), by the Sylvester determinant.
+Thus \(Q((a+b)^2/(ab))=0\) in \(R_p/pR_p\). Equivalently
+\((ab)^4 Q((a+b)^2/(ab))\) is an integral symmetric auxiliary
+divisible by \(p\) in \(R_p\). Its field norm is divisible by \(p^d\).
+The rational expression before clearing denominators is bounded at
+every complex embedding along growing triples by (15), but the
+cleared expression has only an \(O(N^8)\) bound there. The second
+equation at the **same residue pair** removes this height loss locally.
+In the residue field \(U=a/b\) satisfies \(U^k=1\) since
+\(U^{kp}=1\). Hence
+\[
+               p\mid\mathcal R_k=\operatorname{Res}_U(A(U),U^k-1).
+                                                               \tag{R}
+\]
+This test includes the diagonal. The integer \(\mathcal R_k\) is
+nonzero for every \(k\). Indeed \(Q\) is primitive and irreducible
+modulo 7 up to its leading unit. Modulo 7 the remainder of
+\(Z^{49}-Z\) by \(Q\) is \(2Z^3+2Z-1\), whose inverse modulo \(Q\)
+is \(-2Z^3-Z^2+Z+3\). Thus there is no factor of degree one or two.
+As the leading coefficient over the integers is 181, no root of \(Q\)
+is an algebraic integer, whereas \(2+U+U^{-1}\) is one at a root
+of unity. For instance, for \(k=2\) the only prime divisors are
+\(2,3,5,19\), from \(Q(4)=684,\ Q(0)=800\).
+
+In fact the test gives information even without \(3k<p\).
+For **any** \(p\ge11\) dividing \(N+2=kp\), the same unit
+reductions hold, since only the leading terms through \(2l\)
+survive in the row at \(-l\). One unit embedding forces (R).
+If every embedding gives units then (29) gives \(d\le8\) as
+before. Consequently for \(d>8\) there must be a nonunit
+embedding, with both nodes nonunits, at every such prime. The
+proof of (28) needs only one such embedding. Thus **when \(d>8\),
+(28) applies to all three degrees**, including \(N+2\).
+
+### Reducing the nonunit case to a single valuation
+
+Suppose \(s=\min(v_p(a),v_p(b))>0\), with \(v_p(p)=1\).
+First consider \(s>1/p\). In rows \(n-l\) for \(l=0,1,2\)
+the unique minimizing exponent in the divided difference is
+\(p-3l\) strictly below the respective thresholds
+\[
+                     2/(p-1),\quad 1/(p-4),\quad 1/(p-7).
+\]
+Above the threshold the linear term wins. For \(l=1,2\) this is
+(24), valid here since \(p>3k,\ p\ge11\). For \(l=0\) the
+coefficient at exponent \(ip\) has valuation \(k-i\), and at
+\(ip+h,\ 1\le h<p\), valuation \(k-i+1\). This follows by counting
+multiples of \(p\) in the rising factorial and one binomial borrow.
+In row \(n+1\) the coefficients at \(ip,ip+1\) have valuation
+\(k-i\), those at \(ip+h,\ 2\le h<p\), at least \(k-i\).
+Thus the linear term wins for \(s>1/(p-1)\). When \(n+1\) occurs
+and \(s\le1/(p-1)\), the middle placement uses the coprime
+minimizers \(p,p-3\). The last placement uses \(p,p-6\)
+through \(1/(p-4)\). Two such coprime powers cannot have zero
+divided differences after scaling.
+
+The first placement at \(1/p<s\le1/(p-1)\) needs a separate check.
+In \(Z_n\) the minimizer \(p\) forces equal nonzero scaled residues.
+Write \(D_i=[a,b]w^i\). In row \(n\), subtracting the terms at
+multiples of \(p\) leaves terms of valuation at least \(k+1\)
+in the divided difference. Since \(D_{ip}=D_p[a^p,b^p]w^i\)
+and \(ps>1\), the coefficient multiplying \(D_p\) has valuation
+\(k-1\). Hence \(v_p(D_p)\ge2\).
+In \(Z_{n+1}\) all multiples of \(p\) now contribute valuation
+at least \(k+1\), leaving the linear term alone at \(k\).
+
+Next let \(0<s<1/p\), and take \(v_p(a)=s\). The leading power
+in \(Z_n\) forces \(b/a\) to reduce to a \(k\)-th root of unity.
+In the first placement use \(Z_{n+2}-10 Z_{n+1}\). The unique
+minimum is at \(n+1\) with coefficient \(8-10=-2\bmod p\).
+Indeed at \(ip,ip+1,ip+2\) in \(Z_{n+2}\) the coefficients have
+valuation at least \(k-i\), as do those at \(ip+h,\ 3\le h<p\)
+by a binomial borrow. At \(ip\) the coefficients in the combination
+have valuation at least \(k-i+1\), by the common factor computed
+below in (31). The consecutive leading powers \(n,n+1\)
+exclude this placement.
+
+In the other placements row \(n-1\) forces \(\bar r\), for \(r=b/a\),
+to be a primitive cube root by its minimizing exponent \(n-3\).
+Put \(\lambda_w=p/w^p,\ \eta=1-ps\). At \(w=a,b\),
+\[
+ \begin{aligned}
+ Z_n(w)/w^n&=1-2k^2\lambda_w+o(\lambda_w),\\
+ Z_{n-l}(w)/w^{n-3l}&=H_l(w)+O(\lambda_w)\quad(l=1,2),\\
+ Z_{n+1}(w)/w^n&=(2+w)(1-k(2k+1)\lambda_w)+o(\lambda_w).
+ \end{aligned}                                                    \tag{30}
+\]
+Here little \(o\) means strictly higher valuation. These follow by
+grouping powers in blocks of \(p\) as in (24) and (31). In the
+last row the terms at \(ip+h,\ h\ge2\) are of order at least
+\(\lambda_w^{k-i}w^h\), with \(i<k\).
+The ratio \(Z_{n-1}/Z_n\) gives \(r^3=1+O(a)+O(\lambda_a)\).
+So \(r\) differs from its cube root lift by valuation at least
+\(\min(s,\eta)\). Since \(3\mid k\), \(r^n-1\) has valuation
+strictly greater than \(\min(s,\eta)\), by taking the \(p\)-th
+power. If \(\eta\le s\), equality in the first row of (30)
+is impossible since \(\lambda_b/\lambda_a=r^{-p}\not\equiv1\).
+If \(\eta>s\), the middle placement contradicts equality in the
+last row. For \(\eta>s\) in the last placement use \(Z_{n-2} Z_n/Z_{n-1}^2\).
+Up to errors of valuation greater than \(s\) it is
+\(H_2(w)/H_1(w)^2\), with logarithmic derivative \(4/5-2\)
+at zero, a unit. The values cannot agree.
+
+### Expansions at the tie
+
+Now \(s=1/p\). Choose \(\rho^p=p\), put \(a=\rho u,\ b=\rho v\)
+with \(u\) a unit, and write \(\nu=pv_p\), so \(\nu(\rho)=1\).
+Use \(O_i\) for valuation \(\nu\ge i\), also coefficientwise.
+Set \(w=\rho z,\ T=z^p,\ X=u^p,\ Y=v^p,\ r=v/u\).
+Write \(\Delta=[u,v]\) in the variable \(z\).
+The following polynomials control all five possible rows:
+\[
+ F(T)=(-1)^k Z_k(-T),\qquad B=TF'/k,\qquad C=(3F-B)/2 .
+\]
+In this formula \(Z_1=w+2\). The differential equation (21) gives
+\[
+ B'=3F'+F-B,\qquad C'=(B-F)/2.
+\]
+Modulo \(p\), \(F\) has only simple roots by (21) and \(F(0)\ne0\).
+Thus \(F,B\) have no common root. The roots of \(B\) and of \(C\)
+are simple, since at a root of either its derivative equals \(F\),
+except that \(B'(0)=F'(0)/k\ne0\). The latter follows from
+\(3k<p\). All root lifts used below can be taken in an unramified
+extension by Hensel's lemma.
+
+For the rest of the proof let \(P_i(z)=Z_{n+i}(\rho z)/p^k\),
+replacing the unit-case notation. We have
+\[
+ \begin{aligned}
+ P_0&=F(T)+O_p,\\
+ P_1&=(2+w) C(T)+w^3 (B-F)(T)(1+w/2)/12+O_5,\\
+ P_2&=(20+8w+w^2) C(T)+w^6(B-F)(T)(1+4w/7)/720+O_8,\\
+ \rho^{3l}P_{-l}&=B(T) z^{-3l}H_l(w)
+       +\rho^{3l}d_l(F-B)(T)g_l(w)+O_p\quad(l=1,2).               \tag{31}
+ \end{aligned}
+\]
+Here \(O_p\) means \(\nu\ge p\), including after a divided difference.
+The last line is (25), with \(TG_k=B\) and \(B'-3kG_k=F-B\).
+Its coefficient proof only needs \(p>3k,\ p>3l+1\) here.
+The negative powers of \(z\) cancel. In particular
+\(g_l(w)=1+l w/(3l+1)+O_2\).
+
+For detail let \(f_i=(-1)^{k-i}\binom ki(2k)_{k-i}\), the
+coefficient of \(T^i\) in \(F\). At exponent \(ip\) in \(Z_n\)
+the coefficient divided by \(p^{k-i}\) reduces to \(f_i\), by
+Lucas' theorem and the product \(-1\) of each block of nonzero
+residues. For \(Z_{n+j}\), \(j=1,2\), the same division at
+\(ip+h,\ 0\le h\le j\), gives modulo \(p\)
+\[
+ \binom jh (2j)_{j-h}(-1)^{k-i}\binom ki(2k+1)_{k-i}
+   =\binom jh(2j)_{j-h}[T^i]C .
+\]
+Indeed the multiples now start at \((2k+1)p\).
+For \(j<h<3j\) a binomial borrow adds a factor \(p\).
+For \(3j\le h<p\) it compensates for one fewer multiple.
+In row \(n+1\) the ratio at \(ip+3\) to \(ip+1\) reduces to
+\(-(k-i)/(6(3k-i))\) by cancelling \(p\) in
+\[
+ \frac{(n-ip)(n-ip-1)}
+ {(ip+2)(ip+3)(3n-ip+1)(3n-ip)} .
+\]
+The next ratio reduces to \(1/2\) where present. In row \(n+2\)
+the corresponding ratio at \(ip+6\) to \(ip+2\) reduces to
+\(-(k-i)/(360(3k-i))\), since after cancelling the same factor
+of \(p\) the remaining numerator is \((-1)(-2)(-3)\) and the
+denominator is \(3\cdot4\cdot5\cdot6\cdot3!\). The next ratio
+is \(4/7\) modulo \(p\). This proves (31).
+
+We will use the following observation on rotations. Suppose
+\(r=\zeta+O_1\) for a primitive cube root \(\zeta\).
+Then \(Y=\gamma X+O_p\), where \(\gamma=\zeta^p\). If the two
+\(P_0\) values agree, \(D(T)=F(\gamma T)-F(T)\) satisfies
+\(D(X)=O_p\). Its reduction is nonzero since \(F'(0)\) is a unit.
+At a residue root of multiplicity \(h\) choose any unramified lift
+\(x\). Expansion there gives \(\nu(X-x)\ge p/h\), since the
+coefficients below degree \(h\) in the expansion are divisible
+by \(p\). In particular
+\[
+             B(Y)-B(X)=O_{p/h}\quad(h\ge2),                       \tag{32}
+\]
+by \(T D'(T)/k=B(\gamma T)-B(T)\). Here \(h\le k<p/3\).
+If \(C(X),C(Y)\) vanish in the residue field, the multiplicity
+is exactly two. Indeed \(B=3F\) gives \(D'=0\) there, and
+\(\gamma C'(\gamma X)-C'(X)\) reduces to \((\bar\gamma-1)\overline{F(X)}\ne0\),
+so \(D''\) is a unit by \(2C=3F-B\).
+
+### The first placement at the tie
+
+Suppose \(P_0,P_1,P_2\) have zero divided differences.
+Eliminating \(C(Y)\) between the last two equations gives
+\(C(X)=O_2\), since the divided difference of
+\((20+8w+w^2)/(2+w)\) has valuation one. The same holds at \(Y\).
+Thus both \(X,Y\) reduce to nonzero roots of \(C\), with the
+same nonzero \(F\)-value and \(B=3F\) in the residue field.
+
+If \(\bar u=\bar v\), then \(\Delta T=O_p\) by \(P_0\), since
+\(F'\) is a unit there. Thus \(\Delta C=O_p\), and \(P_2\)
+gives \(C(X)=O_5\). But the cubic term of \(P_1\) then has
+divided difference of valuation three, since \(B-F\) and
+\(\Delta z^3\) are units. This includes coincident nodes.
+
+Otherwise lift the residues of \(X,Y\) to roots \(x,y\) of \(C\).
+The values \(F(x),F(y)\) agree modulo \(p\) by unramifiedness.
+Use the two equations
+\[
+ F(X)-F(Y)=O_p,\qquad
+ (20+8a+a^2)C(X)-(20+8b+b^2)C(Y)=O_6 .
+\]
+Their linearization at \(x,y\)
+has unit determinant, since \(C'=F\) and \(F'=3kF/T\) there
+and \(\bar x\ne\bar y\). Equivalently, factor the differences
+from their values at \(x,y\) by \(X-x,Y-y\) and reduce that
+\(2\times2\) matrix. Hence \(X-x,Y-y=O_6\).
+
+Now \(P_1\) gives \(r^3=1-(b-a)/2+O_2\). Thus
+\(r=\zeta(1-(b-a)/6+O_2)\) for a primitive cube root \(\zeta\).
+By (32) and its proof we have \(X-x,Y-y=O_{p/2}\).
+For \(p\ge17\) the leading contribution to the difference in
+\(P_2\) is now the sixth power term with its first correction.
+After removing the unit \((B-F)(X)/720\) and \(a^6\) the difference
+(second minus first) is
+\[
+ r^6(1+4b/7)-(1+4a/7)+O_2=(-1+4/7)(b-a)+O_2,
+\]
+which cannot vanish.
+
+For \(p=11,13\) there is no nonzero double root of \(D\) to start
+with. For \(k\le3\), \(D/T\) modulo \(p\) has degree at most one
+with nonzero constant. The only other case is \(k=4,\ p=13\).
+Here \(F\) has ascending coefficients \(3,6,3,7,1\bmod13\).
+For \(\gamma=3,9\) the cubics \(D/T\) are respectively
+\(2T^3+11T+12,\ 8T^3+6T+9\) with discriminants \(8,7\bmod13\).
+
+### The middle and last placements at the tie
+
+Let \(l=1\) for the middle placement and \(l=2\) for the last.
+Write
+\[
+ W=B(T) z^{-3l}H_l(w),\qquad V_i=(F-B)(T)g_i(w),\qquad
+ A=z^3 H_1(w)/H_2(w).
+\]
+We have \(\Delta F=O_p\) and
+\[
+ \Delta W=-\rho^{3l}d_l\Delta V_l+O_p.
+\]
+For \(l=2\) also
+\[
+ W(u)\Delta A+A(v)\Delta W=-\rho^3 d_1\Delta V_1+O_p .             \tag{33}
+\]
+The denominators are units and the negative powers cancel.
+
+First suppose \(B(X)\) is a unit. Reducing the equation for
+\(\Delta W\) shows that \(v\) must be a unit since \(W(0)=0\).
+For \(l=1\), \(P_1\) gives \(\Delta B=O_1\) by (31).
+For \(l=2\), (33) gives \(\Delta A=O_3\). In both cases
+\(\Delta z^3=O_1\), in the first by writing
+\(B=W z^3/H_1(w)\). Hence \(r=\zeta+O_1\) for a primitive cube
+root. Both \(B\)-values agree in the residue field by \(W\), so
+\(D'\) vanishes there and (32) gives \(B(Y)-B(X)=O_3\).
+For \(l=2\) this contradicts the row at \(-1\), which requires
+\[
+ B(Y)/B(X)=r^3 H_1(a)/H_1(b)+O_3
+          =1-(1+1/5)(b-a)+O_2 .
+\]
+Indeed \(A(v)-A(u)=O_3\) gives \(r^3=1-(b-a)/5+O_2\)
+since the logarithmic derivatives of \(H_1,H_2\) at zero are \(1,4/5\).
+
+For \(l=1\), \(P_1\) now forces \(C(X),C(Y)\) to vanish modulo
+the maximal ideal, since \(b-a\) has valuation one and
+\(C(Y)-C(X)=O_3\). The rotation argument gives
+\(C(X),C(Y)=O_{p/2}\) and \(B(Y)-B(X)=O_{p/2}\).
+The row at \(-1\) then forces \(r^3=1+(b-a)+O_2\).
+In \(P_1\) the difference of the cubic corrections, after removing
+\(a^3(B-F)(X)/12\), equals
+\((1+1/2)(b-a)+O_2\). This gives valuation four before division,
+impossible since \(p/2>4\).
+
+It remains to consider \(\lambda=\nu B(X)>0\), provisionally
+allowing infinity. Since \(B=W z^{3l}/H_l(w)\),
+\[
+ B(Y),\ \Delta B=O_{\min(\lambda,3l)},\qquad
+ \overline{F(X)}=\overline{F(Y)}\ne0
+\]
+where bars denote reduction. In the middle placement
+the equation for \(P_1\) gives \(\nu(\Delta B)=1\) since
+\(C(X)\) is a unit. Consequently \(\lambda\le1\).
+In the last placement \(\lambda\le4\), for otherwise
+\(\Delta V_1\) has valuation one from \(g_1'(0)=1/4\),
+contradicting (33).
+
+Put \(h=3l,\ j=h-2\). Thus \(j=1,4\) respectively and
+\(0<\lambda\le j\). We have
+\[
+ \frac{B(Y)}{B(X)}=r^h(1+O_1),\qquad
+ \Delta B=W(u)\Delta\big(z^h/H_l(w)\big)+O_h .                    \tag{34}
+\]
+For \(l=1\) the second formula gives \(\lambda=1\) whenever
+\(\Delta z^3\) is a unit. For \(l=2\), if \(\Delta z^3\) is
+a unit then \(\Delta A\) is too, and (33) first gives
+\(\lambda\ge3\), then \(\lambda=4\) since now
+\(\nu(\Delta V_1)=1\). Indeed \(\Delta(F-B)=O_3\) and
+\(\Delta g_1(\rho z)=\rho/4+O_2\). These arguments include \(v=0\).
+
+To compare the two \(F\)-values, lift the residues of \(X,Y\)
+to roots \(x,y\) of \(B\), respectively. Then
+\(F(x)-F(y)=O_p\). At the nonzero root \(x\), \(B'(x)=F(x)\)
+and \(F''(x)=kF(x)/x\). Taylor expansion gives
+\[
+ F(X)=F(x)+\frac{k B(X)^2}{2x F(x)}+O_{3\lambda}.                  \tag{35}
+\]
+The same formula holds at a nonzero \(y\) with the corresponding
+valuation.
+
+* If \(\bar v=0\), then \(\lambda=j\), and \(F'(0)\) is a unit.
+  Since \(2j<p\), (35) and \(\Delta F=O_p\) imply
+  \(\nu Y=\nu B(Y)=2j\). But (34) would give
+  \(2j=j+2jh/p\), impossible.
+* If \(\bar v=\bar u\), then \(\lambda=j\) and (34) gives
+  \(\nu\Delta B=j\) since \(p\nmid h\). Hence \(\nu\Delta T=j\)
+  by simplicity. Also \(Y-X\) has valuation strictly greater than
+  \(j\), so \([X,Y]F\) has valuation \(j\) by \(F'(X)=k B(X)/X\).
+  The chain rule gives \(\nu\Delta F=2j<p\), impossible even
+  at coincident nodes.
+* Finally suppose \(\bar v\ne0,\ \bar v\ne\bar u\). We have
+  \(\nu B(Y)=\lambda\) by (34). Comparing (35) at both nodes gives
+  \[
+                 r^{2h-p}=1+O_{\min(\lambda,1,p-2\lambda)}.
+  \]
+  If \(\bar r^3=1\), reduction already contradicts
+  \(\bar r\ne1\). Otherwise \(\lambda=j\), so the error is \(O_1\).
+  Since \(p\nmid 2h-p\), \(r\) is within \(O_1\) of an unramified
+  root of unity \(\xi\) of order dividing \(|2h-p|\).
+  Therefore \(Y=\xi^p X+O_p\) and \(y=\xi^p x+O_p\).
+  Expanding \(B\) at both roots and using \(B'=F\) there shows
+  that \(B(Y)/B(X)\) reduces to \(\bar r^p\). By (34) this is
+  \(\bar r^h\), while \(\bar r^{2h}=\bar r^p\). Thus
+  \(\bar r^p=1\), again impossible.
+
+This excludes all nonunit cases and proves Theorem 14.
+
 ## Remaining question
 
 For \(r\) nonempty independently weighted groups and any unused
@@ -1362,8 +1853,17 @@ coordinates, can \(r+1\) consecutive moments vanish? The finite
 test in Theorem 2 depends on the start and the multiplicities.
 For the binary cubic, the remaining starts form a set of density zero.
 They exceed 10000, have \(m+1,m+2,m+3\) all composite and admit no
-certificate from Proposition 12. Failure of that criterion alone gives
-no triple. For an unbounded sequence, (15)
+certificate from Proposition 12. Apply (28) to both \(N,N+1\)
+whenever a degree bound is available. Theorem 14 excludes a prime
+factor above \(\sqrt{3j}\) in either of those degrees. At \(j=N+2\)
+such a prime forces \(d\le8\) and must divide (R). Theorem 13
+leaves only finitely many starts in this last case, without an
+explicit cutoff. For a growing sequence all three degrees therefore
+have only prime factors at most \(\sqrt{3j}\) and \(d\to\infty\).
+A remaining arithmetic problem is to control the nonunit reductions
+when \(3k\ge p\) in \(j=kp\). Extra multiples of \(p^2\) can
+then change (31). The coarse norm conditions alone admit the
+integer examples preceding Theorem 13. Analytically, (15)
 leaves the region near the scaled Laguerre zeros. The next analytic
 step is to compare both columns of the transfer matrix there, retaining
 both oscillating contributions and the transition at the endpoints.

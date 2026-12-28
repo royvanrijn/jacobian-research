@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22876 claim/source nodes, 18333 implication rules and 153 documented equivalence components. conditional: 236; falsified: 50; open: 831; proved: 21759.
+The graph contains 22878 claim/source nodes, 18335 implication rules and 153 documented equivalence components. conditional: 236; falsified: 50; open: 831; proved: 21761.
 
 The complete endpoint inventory contains 1031 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6662,6 +6662,8 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-RANGE](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-TWO-PRIMES](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-BINARY-CUBIC-DENSITY](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-BINARY-CUBIC-DEGREE-ESCAPE](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
@@ -7326,7 +7328,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4284 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4286 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

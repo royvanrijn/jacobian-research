@@ -1278,6 +1278,8 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Sharp binary cubic window through start 10000 and at all starts with a prime among the three degrees | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
 | Two primes bound the field degree and exclude binary cubic triples | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
 | A sharp three-moment window for the binary cubic at almost every start | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
+| A binary cubic triple forces growing field degree and bounds prime powers in two consecutive degrees | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
+| A large prime factor excludes binary cubic triples in the first two degrees and bounds the degree in the third | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
 | Explicit all-start factorial windows for a flat top with arbitrary linear form | Internal result | proved | [Source](image-rigidity/FLAT_TOP_LINEAR_FORMS.md) |
 
 **Computed obligations:** 85 unresolved; 55 resolved within their exact scope.

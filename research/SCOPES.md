@@ -60586,6 +60586,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof using Proposition 12, elementary prime sums and Matomäki and Radziwiłł, Theorem 1, applied to two real multiplicative indicators with a moving smoothness cutoff. No assumption on primes in every short interval.
 
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-DEGREE-ESCAPE
+
+[A binary cubic triple forces growing field degree and bounds prime powers in two consecutive degrees](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y), only finitely many starts m admit a triple over C of degree d=[Q(a,b):Q] below any fixed bound. For j=m+1,m+2 and q^h exactly dividing j with q prime above 4d+1, q^h-1<=2d log_q(3j). Integrality, (15), bounded degree and the reductions modulo primes dividing (m+1)(m+2) alone admit integer pairs along a Pell sequence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by the linear coefficient test at each prime power and Schlickewei, Theorem 4.1, applied to the two consecutive degrees. No effective final start. The Pell pairs do not satisfy the full moment conditions.
+
+### FACTORIAL-FLAT-TOP-BINARY-CUBIC-LARGE-FACTOR
+
+[A large prime factor excludes binary cubic triples in the first two degrees and bounds the degree in the third](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For (x+y)^3+(x+y)(a x+b y), if j=kp with prime p>=11 and 1<=k<p/3, a triple starting at m is impossible for j=m+1 or m+2. At j=m+3 it forces [Q(a,b):Q]<=8 and p dividing the nonzero resultant (R). At all sufficiently large starts admitting triples, every prime factor of each j=m+1,m+2,m+3 is at most sqrt(3j). For d=[Q(a,b):Q]>8 the prime power bound (28) also holds at j=m+3 without a large prime hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by simultaneous divided differences at valuation 1/p, the symmetric quartic in the algebra of all reductions and Theorem 13. The last placement alone does not provide an effective cutoff. The nonunit exclusion requires 3k<p.
+
 ### FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW
 
 [Explicit all-start factorial windows for a flat top with arbitrary linear form](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
