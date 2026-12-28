@@ -163165,7 +163165,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_RECIPROCITY.md",
-              "sha256": "bc78c44291344df00174878930c29e79a9fd66ad6fa1f3ef0154e96cbf9ef58c",
+              "sha256": "958f15ad048a14bc581355a9a0f5c6fd60b1631665431972d90599c49e3c80ad",
               "locator": "Theorem (All traces through length 28)."
             },
             {
@@ -163184,6 +163184,62 @@
               "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
               "sense": "upper",
               "value": 10,
+              "units": "Z₂-length",
+              "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+          "artifact_hash": "sha256:920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_EIGHT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-EIGHT",
+          "title": "One more marked Bianchi direction and three remaining scalar readings at discriminant −31",
+          "scope": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The three scalar bits remain undetermined.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments. No independent replay, formal verification or external review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
+              "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+              "locator": "Theorem (One more direction and a scalar test)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+              "sha256": "920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+              "locator": "symbols, compare, norms, finite, level, dyadic_radicals and swap8"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+              "sha256": "1214b8685b564e82fd627c73f8082d0f13547013653e95e8d7754c0ef6ed893c",
+              "locator": "Three norm pairs and the two sextic radicands"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
+              "sense": "upper",
+              "value": 9,
               "units": "Z₂-length",
               "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
             }
@@ -178596,8 +178652,8 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "At level 431 the marked comparison over the field of discriminant −31 matches all traces modulo four. Does it lift through the two remaining directions of the second layer and integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 10 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
-          "source": "arithmetic/HECKE_BIANCHI_MARKS.md"
+          "question": "At level 431 and discriminant −31, do the three scalar readings on the length-six dual numbers vanish, completing the second layer? Does the marked comparison lift integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 9 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+          "source": "arithmetic/HECKE_BIANCHI_EIGHT.md"
         },
         {
           "node": "GAP-ARITH-HECKE-MANIN-EIGHT",
@@ -503357,7 +503413,7 @@
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "title": "A marked quotient after the Bianchi obstruction",
-        "scope": "At level 431 the marked comparison over the field of discriminant −31 matches all traces modulo four. Does it lift through the two remaining directions of the second layer and integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 10 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+        "scope": "At level 431 and discriminant −31, do the three scalar readings on the length-six dual numbers vanish, completing the second layer? Does the marked comparison lift integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 9 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -503418,11 +503474,16 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_RECIPROCITY.md",
-            "sha256": "bc78c44291344df00174878930c29e79a9fd66ad6fa1f3ef0154e96cbf9ef58c",
+            "sha256": "958f15ad048a14bc581355a9a0f5c6fd60b1631665431972d90599c49e3c80ad",
             "locator": "Theorem (All traces through length 28)."
+          },
+          {
+            "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
+            "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+            "locator": "Theorem (One more direction and a scalar test)."
           }
         ],
-        "next_action": "At −31 test the two remaining second-layer quotients A₁,₃ and A₃,₃ of lengths 6 and 8, then continue through J₅=0. At −7 solve the discarded eight binary directions and the integral tests through 128. The derived action is separate."
+        "next_action": "Determine the scalar difference of (5) at inertia above 31, one level Frobenius and one dyadic generator above 5. If all vanish, test the next separating row for J₂/J₃. The −7 comparison and the derived action remain separate."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -508239,6 +508300,79 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "sha256": "7bd7efa8ab4fd3a6bd85566009ab4cddc73351abbb127880cc780c8d123ff1b7",
+            "locator": "symbols, certificates, projective, scalar, level and dy"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "sha256": "06a7cf4d3e52bb79b0279d6bd849dc2b54cbb03fb13f57e19c38781a6c415570",
+            "locator": "Norm factors and fifteen octic S-units"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "sha256": "d1d32a58ad294140ba25beffa0941455c0292ee5691f32d810a4327668007565",
+            "locator": "corrections, pairings and short_quotients"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+            "locator": "isometry, tr, dyadic_radicals, field and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "sha256": "63a38d6bfc3ea9afd9693d6d091e6788bc1a87b5832f8cfae3b10a035e3d93a1",
+            "locator": "field, derivative, symbols, layers, mixed_field, mixed and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "sha256": "59cd7c3444b78f66cfc4e3e0bfa6ecceab00e9855811647df4fc866c3016d16e",
+            "locator": "Entire Sage and GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
+            "locator": "Projected symbol columns and edge action"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Integral projected operator algorithm"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "sha256": "29ec9efb99fc66075509cd7e7f7df0fa35528fd87cad99906e15c52d719ced4a",
+            "locator": "Smith multiplication closure and original binary local tests"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json",
+            "sha256": "9b4b1c68fde5341db41df7b5c7b206329b5a22368afc9ac694f6e5a08b23af4c",
+            "locator": "Finite presentation and ideal coordinates"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-EIGHT",
+        "title": "Norm and trace certificate for two small mod-eight quotients at level 431",
+        "scope": "Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "sha256": "920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+            "locator": "symbols, compare, norms, finite, level, dyadic_radicals and swap8"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "sha256": "1214b8685b564e82fd627c73f8082d0f13547013653e95e8d7754c0ef6ed893c",
+            "locator": "Three norm pairs and the two sextic radicands"
+          },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
             "sha256": "7bd7efa8ab4fd3a6bd85566009ab4cddc73351abbb127880cc780c8d123ff1b7",
@@ -810750,8 +810884,34 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_RECIPROCITY.md",
-          "sha256": "bc78c44291344df00174878930c29e79a9fd66ad6fa1f3ef0154e96cbf9ef58c",
+          "sha256": "958f15ad048a14bc581355a9a0f5c6fd60b1631665431972d90599c49e3c80ad",
           "locator": "Theorem (All traces through length 28)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-EIGHT",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-RECIPROCITY",
+          "ARITH-HECKE-BIANCHI-PAIRINGS",
+          "ARITH-HECKE-BIANCHI-TWIST-7",
+          "ARITH-HECKE-BIANCHI-CUBIC",
+          "ARITH-HECKE-BIANCHI-CORRECTIONS",
+          "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+          "ARITH-HECKE-BIANCHI-FOUR-COMPARISON",
+          "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+          "ARITH-HECKE-BIANCHI-LAYERS",
+          "SRC-HECKE-BIANCHI-RECIPROCITY",
+          "SRC-HECKE-BIANCHI-CUBIC",
+          "SRC-HECKE-BIANCHI-LAYERS",
+          "SRC-HECKE-BIANCHI-EIGHT"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-EIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
+          "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+          "locator": "Theorem (One more direction and a scalar test)."
         }
       },
       {
@@ -1309887,6 +1310047,18 @@
           "statements": []
         },
         {
+          "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+          "sha256": "1214b8685b564e82fd627c73f8082d0f13547013653e95e8d7754c0ef6ed893c",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-EIGHT"
+          ],
+          "gaps": [],
+          "explanation": "Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
           "sha256": "8eac40341eacf346e636be4622f88ae3adca5df0f19d3f0ea7adf18b94a9a357",
           "role": "evidence",
@@ -1310117,7 +1310289,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_RECIPROCITY.md",
-          "sha256": "bc78c44291344df00174878930c29e79a9fd66ad6fa1f3ef0154e96cbf9ef58c",
+          "sha256": "958f15ad048a14bc581355a9a0f5c6fd60b1631665431972d90599c49e3c80ad",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-RECIPROCITY"
@@ -1310145,6 +1310317,45 @@
               "title": "Theorem (All traces through length 28).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-RECIPROCITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
+          "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-EIGHT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-RECIPROCITY",
+            "ARITH-HECKE-BIANCHI-PAIRINGS",
+            "ARITH-HECKE-BIANCHI-TWIST-7",
+            "ARITH-HECKE-BIANCHI-CUBIC",
+            "ARITH-HECKE-BIANCHI-CORRECTIONS",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+            "ARITH-HECKE-BIANCHI-FOUR-COMPARISON",
+            "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+            "ARITH-HECKE-BIANCHI-LAYERS",
+            "SRC-HECKE-BIANCHI-RECIPROCITY",
+            "SRC-HECKE-BIANCHI-CUBIC",
+            "SRC-HECKE-BIANCHI-LAYERS",
+            "SRC-HECKE-BIANCHI-EIGHT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
+          ],
+          "explanation": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The three scalar bits remain undetermined.",
+          "statements": [
+            {
+              "locator": "Theorem (One more direction and a scalar test).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (One more direction and a scalar test).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-EIGHT"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1324017,6 +1324228,18 @@
           ],
           "gaps": [],
           "explanation": "Rebuilds the transposition and rotation operators at level 431, verifies two quadratic norms and their support, certifies the octic S-class group and checks the global readings and local arithmetic at 2, 31 and 431. The written argument relates the carries and the two character calculations to the actual representation.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+          "sha256": "920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-EIGHT"
+          ],
+          "gaps": [],
+          "explanation": "Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments.",
           "statements": []
         },
         {

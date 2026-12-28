@@ -591,7 +591,9 @@ for the rings are written arguments. The
 [cubic replay](HECKE_BIANCHI_CUBIC.md#replay) supplies the prior
 coefficient maps and minors.
 
-The next two tests for the full second layer are
-\(A_{1,3},A_{3,3}\) of lengths 6 and 8 in the
+The [mod-eight calculation](HECKE_BIANCHI_EIGHT.md) resolves
+\(A_{3,3}\) of length eight and reduces \(A_{1,3}\) of length
+six to three scalar readings. These are the last two columns
+needed for the second layer in the
 [separating table](HECKE_BIANCHI_MARKS.md#six-small-quotients-for-the-integral-test).
 The higher integral obstruction and the derived action remain open.
