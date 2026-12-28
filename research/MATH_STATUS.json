@@ -59775,8 +59775,8 @@
         },
         {
           "id": "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
-          "title": "Partial-degree gcd four forces degrees at least 36 and 52",
-          "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.",
+          "title": "Partial-degree gcd four forces degrees at least 68 and 100",
+          "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees in one variable of gcd four, the degrees in increasing order are 4(2j+1), 4(3j+1) with j at least eight and not divisible by three. Thus they are at least 68 and 100 respectively. No minimality assumption is needed.",
           "state": "proved",
           "canonical_source": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
           "checker": null,
@@ -59788,7 +59788,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written argument and internal proof audit."
+          "verification_note": "Written transfer of both boundary conditions and the nonzero constant to the differential exclusion, including its finite ideal calculation. Internal checks only."
         },
         {
           "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
@@ -62730,7 +62730,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
           "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-          "artifact_hash": "sha256:31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
+          "artifact_hash": "sha256:d1d85b9439057a14d6985fba776bcfddaeda302a0739f11ed5bf4079a6c3a6a2",
           "evidence": [
             "jacobian/monodromy-theory/verify_ggv_dyadic.py"
           ],
@@ -62806,7 +62806,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
           "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-          "artifact_hash": "sha256:31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
+          "artifact_hash": "sha256:d1d85b9439057a14d6985fba776bcfddaeda302a0739f11ed5bf4079a6c3a6a2",
           "evidence": [
             "jacobian/monodromy-theory/verify_ggv_dyadic.py"
           ],
@@ -62817,6 +62817,25 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal Python 3.12.3 and SymPy 1.14.0 checks of the parity equations, linearization and controls. The inequalities, reduction arguments and conclusions are written proofs."
+        },
+        {
+          "id": "JAC-PLANE-GGV-DYADIC-TRANSPORT",
+          "title": "Dyadic jump bounds, propagation of the cubic and full degree before balance",
+          "scope": "For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, take a=0 and n=r=1. From the inner endpoint of (12) to the balance |N|=|2||O| in scaled coordinates, max(1,|O|^3/|N|) is nondecreasing. Above one the odd jump covers the whole width. On intervals of equality the cubic propagates through interior ties. Reaching full degree strictly before balance forces d congruent to 80 mod 96. Beyond balance (36) bounds jumps where the odd part is large. The terminal discs selected by all poles are disjoint and odd in number per odd cluster. For nonzero a the three endpoint regimes give (23) or (39). No global exclusion follows.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "checker": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
+          "artifact_hash": "sha256:d1d85b9439057a14d6985fba776bcfddaeda302a0739f11ed5bf4079a6c3a6a2",
+          "evidence": [
+            "jacobian/monodromy-theory/verify_ggv_dyadic.py"
+          ],
+          "proof_type": "Written valuation and degree arguments with symbolic identity checks",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 and SymPy 1.14.0 checks of (38), a higher odd row, a missing leading coefficient and (39). The slope, multiplicity and propagation arguments are written proofs."
         }
       ],
       "open_questions": [
@@ -508967,7 +508986,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Lemma PlanarCoprimeScalarEdge."
           }
         ],
@@ -508986,7 +509005,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Proposition PlanarTwentyOneTwentyEightExclusion."
           },
           {
@@ -509010,7 +509029,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Theorem PlanarFourNormalForm."
           }
         ],
@@ -509029,7 +509048,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Proposition PlanarFourSecondExclusion."
           },
           {
@@ -509051,14 +509070,14 @@
       },
       {
         "id": "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
-        "title": "Evidence for partial-degree gcd four forces degrees at least 36 and 52",
+        "title": "Evidence for partial-degree gcd four forces degrees at least 68 and 100",
         "kind": "source",
         "status": "proved",
-        "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.",
+        "scope": "In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees in one variable of gcd four, the degrees in increasing order are 4(2j+1), 4(3j+1) with j at least eight and not divisible by three. Thus they are at least 68 and 100 respectively. No minimality assumption is needed.",
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Corollary PlanarFourQuotientFloor."
           }
         ],
@@ -509077,7 +509096,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Theorem PlanarCommonPartialDegreeTwentyNine."
           },
           {
@@ -509101,7 +509120,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Corollary WeylCommonDifferentialOrderTwentyNine."
           }
         ],
@@ -509121,7 +509140,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Corollary SexticQuinticGenericFibreChart."
           }
         ],
@@ -509140,7 +509159,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-            "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+            "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
             "locator": "Corollary HessianDirectionalDegreeTwentyNine."
           }
         ],
@@ -524998,7 +525017,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Splitting the fibre differential and Exactness and variation of the parameter"
           }
         ]
@@ -525015,7 +525034,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "The boundary conditions in a ruled chart, explicit pair and determinant"
           },
           {
@@ -525037,7 +525056,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Free boundary values and the triple component, and A finite scalar test at all four offsets"
           },
           {
@@ -525059,7 +525078,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "A uniform obstruction at 3, equations (8) through (10)"
           }
         ]
@@ -525076,7 +525095,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Finite calculation, including transfer argument and table"
           },
           {
@@ -525099,7 +525118,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Restricted exclusion, equations (4) and (5) and the uniform lemma"
           }
         ]
@@ -525116,7 +525135,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Restricted exclusion, equations (4) and (5) and the finite lemma"
           }
         ]
@@ -525133,17 +525152,17 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-            "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+            "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
             "locator": "Theorem (dyadic restrictions), equations (11)–(27) and degree-twelve test"
           },
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Equation (5) and boundary conditions"
           },
           {
             "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-            "sha256": "31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
+            "sha256": "d1d85b9439057a14d6985fba776bcfddaeda302a0739f11ed5bf4079a6c3a6a2",
             "locator": "residual, identities and transition_checks"
           }
         ]
@@ -525160,19 +525179,19 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-            "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+            "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
             "locator": "Open question (remaining indices)"
           },
           {
             "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-            "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+            "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
             "locator": "What remains"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Use (S) to control the remaining Q rows or extend (28) to nonzero a. At d=12 with a=0 handle other contact degrees and paths with intermediate dominant indices. For full endpoint degree test the remaining d congruent to 32 mod 48."
+        "next_action": "For a=0 control the odd coefficients when (36) no longer gives the slope of T_odd, and the paths reaching full degree before balance with d congruent to 80 mod 96. For nonzero a classify mixed endpoint forms satisfying (39) and extend (28). The scalar tests at two and three are compatible."
       },
       {
         "id": "SRC-HECKE-WATKINS-LOCAL-DEFECT",
@@ -803279,7 +803298,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Lemma PlanarCoprimeScalarEdge."
         },
         "dependency_coverage": "complete"
@@ -803300,7 +803319,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Proposition PlanarTwentyOneTwentyEightExclusion."
         },
         "dependency_coverage": "complete"
@@ -803319,7 +803338,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Theorem PlanarFourNormalForm."
         },
         "dependency_coverage": "complete"
@@ -803333,7 +803352,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Proposition PlanarFourSecondExclusion."
         },
         "dependency_coverage": "complete"
@@ -803343,15 +803362,13 @@
         "premises": [
           "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
           "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
-          "EXT-JC2-DEGREE-100",
-          "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
-          "JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION"
+          "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION"
         ],
         "conclusion": "JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Corollary PlanarFourQuotientFloor."
         },
         "dependency_coverage": "complete"
@@ -803370,7 +803387,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Theorem PlanarCommonPartialDegreeTwentyNine."
         },
         "dependency_coverage": "complete"
@@ -803387,7 +803404,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Corollary WeylCommonDifferentialOrderTwentyNine."
         },
         "dependency_coverage": "complete"
@@ -803403,7 +803420,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Corollary SexticQuinticGenericFibreChart."
         },
         "dependency_coverage": "complete"
@@ -803420,7 +803437,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "locator": "Corollary HessianDirectionalDegreeTwentyNine."
         },
         "dependency_coverage": "complete"
@@ -816991,7 +817008,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "locator": "(4), (5) and the lemma for indices divisible by three"
         },
         "dependency_coverage": "partial"
@@ -817006,7 +817023,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "locator": "(4), (5) and the lemma for indices one through seven"
         },
         "dependency_coverage": "partial"
@@ -817020,7 +817037,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+          "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
           "locator": "Theorem (dyadic restrictions), six assertions and the test in What remains"
         },
         "dependency_coverage": "partial"
@@ -817035,7 +817052,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "locator": "Theorem (restricted exclusion) and conclusion after the finite lemma"
         },
         "dependency_coverage": "partial"
@@ -817050,7 +817067,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "locator": "The boundary conditions in a ruled chart, triple component obstruction and (4)"
         },
         "dependency_coverage": "partial"
@@ -817066,7 +817083,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "locator": "The relaxed chart, the multiplicity corollary and the residue criterion (S)"
         },
         "dependency_coverage": "partial"
@@ -817080,8 +817097,22 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+          "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
           "locator": "Full degree at the inner endpoint and Excluding the direct jump from four to twelve, (28)–(34)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GGV-DYADIC-TRANSPORT",
+        "premises": [
+          "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
+        ],
+        "conclusion": "JAC-PLANE-GGV-DYADIC-TRANSPORT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
+          "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
+          "locator": "Transport of the odd coefficients, Counting the terminal discs and The endpoint with nonzero cubic coefficient, (35)–(39)"
         },
         "dependency_coverage": "partial"
       },
@@ -1304515,7 +1304546,7 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md",
-          "sha256": "363878758b810df610bc6269d8bf3a7dca9f9605bde4d92638e75ea5ce212024",
+          "sha256": "1a5004e296d3f10d8e64c86280858fad556f347a0e8ff1b8aecf482715c320f6",
           "role": "proof",
           "claims": [
             "JAC-PLANE-COPRIME-SCALAR-EDGE",
@@ -1304547,7 +1304578,7 @@
             "EVIDENCE-JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR",
             "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
             "JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION",
-            "JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION",
+            "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
             "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE",
             "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-SEVEN",
             "JAC-PLANE-TWENTY-ONE-TWENTY-EIGHT-EXCLUSION",
@@ -1304618,7 +1304649,7 @@
             }
           ],
           "gaps": [],
-          "explanation": "Scalar slope lemma, six gcd-seven rows, gcd-four chart and polynomial agreement, extension ideals, partial-degree theorem and transfers."
+          "explanation": "Scalar slope lemma, six gcd-seven rows, gcd-four chart and polynomial agreement, extension ideals, the differential exclusion applied to the quotient bound, partial-degree theorem and transfers."
         },
         {
           "path": "jacobian/planar-degree-frontier/verify_partial_twenty_nine.py",
@@ -1315150,12 +1315181,13 @@
         },
         {
           "path": "jacobian/monodromy-theory/GGV_DYADIC.md",
-          "sha256": "230e731eae9f09258031a95a5844528007a3f56a76cff8aeb758d2b4b1583c08",
+          "sha256": "3b5ba4a950793629fe212589f1a940474514154350665ad354c150d5a91e3e84",
           "role": "proof",
           "claims": [
             "SRC-GGV-DYADIC-FORMS",
             "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
-            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
+            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP",
+            "JAC-PLANE-GGV-DYADIC-TRANSPORT"
           ],
           "dependencies": [
             "SRC-GGV-FIBRE-EXACTNESS"
@@ -1315167,7 +1315199,7 @@
             {
               "locator": "Theorem (dyadic restrictions).",
               "kind": "theorem",
-              "line": 10,
+              "line": 11,
               "title": "Theorem (dyadic restrictions).",
               "nodes": [
                 "JAC-PLANE-GGV-DYADIC-RESTRICTIONS",
@@ -1315178,7 +1315210,7 @@
             {
               "locator": "Theorem (full degree forces a congruence).",
               "kind": "theorem",
-              "line": 686,
+              "line": 692,
               "title": "Theorem (full degree forces a congruence).",
               "nodes": [
                 "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
@@ -1315188,32 +1315220,43 @@
             {
               "locator": "Theorem (no lift of the direct transition).",
               "kind": "theorem",
-              "line": 750,
+              "line": 756,
               "title": "Theorem (no lift of the direct transition).",
               "nodes": [
                 "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (transport and the leading coefficient).",
+              "kind": "theorem",
+              "line": 941,
+              "title": "Theorem (transport and the leading coefficient).",
+              "nodes": [
+                "JAC-PLANE-GGV-DYADIC-TRANSPORT"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Dyadic norm bounds, degree loss, transition classes, translated discs, the full endpoint congruence and exclusion of the direct jump from four to twelve."
+          "explanation": "Dyadic forms, translated discs, the direct jump exclusion, monotone bounds for odd coefficients, the balance radius and endpoint restrictions."
         },
         {
           "path": "jacobian/monodromy-theory/verify_ggv_dyadic.py",
-          "sha256": "31a465c2080795d980c64c0d312294307bc40437cfb5c65b082cddd667d977f7",
+          "sha256": "d1d85b9439057a14d6985fba776bcfddaeda302a0739f11ed5bf4079a6c3a6a2",
           "role": "evidence",
           "claims": [
             "SRC-GGV-DYADIC-FORMS",
-            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP"
+            "JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP",
+            "JAC-PLANE-GGV-DYADIC-TRANSPORT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Algebra checks for the dyadic forms, translated differential, parity equations and degree-twelve controls."
+          "explanation": "Algebra checks for the dyadic forms, translated differential, parity equations, degree-twelve controls, balance identity and endpoint equations."
         },
         {
           "path": "jacobian/monodromy-theory/GGV_DIFFERENTIAL.md",
-          "sha256": "613a35a31a92c40c8874a7ceba8a0b1cbe58fb9e9b5369ef87aaf8677ee0870c",
+          "sha256": "7073ed6b6b69925dc548ec80702200ff1f954b4820266798849644e97e6c0b02",
           "role": "proof",
           "claims": [
             "SRC-GGV-FIBRE-EXACTNESS",

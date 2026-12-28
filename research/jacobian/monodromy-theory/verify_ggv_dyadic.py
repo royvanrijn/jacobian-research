@@ -165,8 +165,51 @@ def direct_jump_checks():
         raise ArithmeticError("34 accepted a two-term odd correction")
 
 
+def transport_checks():
+    # Build (38) from the odd part of the unscaled residual. At balance
+    # pi^2=2, with DE, DF even derivatives at the indicated scales.
+    t, p, q, J, F, Z, e, j, f, z = symbols("t p q J F Z e j f z")
+    B = E**2 + t**2*J**2 + 8*F + 2*t**5*q*x**2
+    DB = 8*E*e + 2*t**2*J*(J+2*j) + 16*f + 4*t**5*q*x**2
+    A = B + 2*(2*t*p*x + 8*t*Z)
+    DA = DB + 2*(2*t*p*x + 8*t*(Z+2*z))
+    G = expand(residual(A, E+t*J, DA).subs({a: 0, N: 2*t*p, R: t**5*q})/4)
+    other = G.xreplace({v: -v for v in (x, J, j, Z, z)})
+    odd = expand((G-other)/(16*t))
+    # Reduce in the ramified ring before setting its uniformizer to zero.
+    lifted = Poly(odd, t, domain="EX").rem(Poly(t**2-2, t, domain="EX")).as_expr()
+    if not Poly(lifted).domain.is_ZZ:
+        raise ArithmeticError("balance scaling")
+    reduced = lifted.subs(t, 0)
+    zero(reduced-E**2*Z-p*x*J**2-(p*x+E*J)*F, "38", True)
+
+    # d=80, k=27. Test the order argument with a free higher odd term.
+    h = symbols("h")
+    V, Jc = x**80, x**27+h*x**29
+
+    def low_part(fc):
+        expr = expand(x*Jc**2+(x+V*Jc)*fc)
+        return sum(expr.coeff(x, i)*x**i for i in range(163))
+
+    zero(low_part(Jc**2+V**2), "38 low coefficients", True)
+    zero(low_part(Jc**2)-x**161, "38 missing top coefficient", True)
+    if Poly(low_part(Jc**2), x, h, modulus=2).is_zero:
+        raise ArithmeticError("38 accepted a missing top coefficient")
+
+    # The combined endpoint equation, and both surviving pure even choices.
+    H, W, g, i2, j1 = symbols("H W g i2 j1")
+    V = E+O
+    odd = V**2*W + f*O*H + g*x*O**2 + E*O**3
+    even = H**2 + f*E*H + g*x*E*O + V**2*(E*i2+O*j1) + E**2*O**2
+    combined = H**2 + f*V*H + V*O*(g*x+E*O) + V**2*(E*i2+O*j1+W)
+    zero(even+odd-combined, "39", True)
+    for value in (0, f*E):
+        zero((even+odd).subs({H: value, W: 0, O: 0, i2: 0}), "39 pure even", True)
+
+
 if __name__ == "__main__":
     identities()
     transition_checks()
     direct_jump_checks()
+    transport_checks()
     print("Dyadic identities, transitions, translated differential and controls passed.")

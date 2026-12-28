@@ -423,7 +423,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | All six primitive corner rows at partial degrees (21,28) are impossible | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Polynomial normal form with boundary equality from partial-degree gcd four | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Two leading possibilities at j equal to two fail the boundary equality | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
-| Partial-degree gcd four forces degrees at least 36 and 52 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
+| Partial-degree gcd four forces degrees at least 68 and 100 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Planar inversion through common partial degree twenty-nine | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | Sextic inversion from a quintic generic fibre chart with a common leading zero | Internal result | proved | [Source](planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md) |
 | A necessary recursion at all roots exceeding the face threshold | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TOTAL_DEGREE_134.md) |
@@ -589,6 +589,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | A nonzero Jacobian constant does not force the two GGV boundary equalities | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 | One boundary discrepancy, triple components and a four-offset residue criterion | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 | Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
+| Dyadic jump bounds, propagation of the cubic and full degree before balance | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 
 **Computed obligations:** 31 unresolved; 17 resolved within their exact scope.
 

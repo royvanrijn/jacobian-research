@@ -341,20 +341,22 @@ bracket conditions and cannot arise by our construction.
 ## Consequences for partial degrees
 
 **Corollary PlanarFourQuotientFloor.**
-For any noninvertible pair of positive nondividing partial
-degrees with gcd four, the integer \(j\) in (2) is at least
-four. Thus the partial degrees are at least \(36,52\) respectively.
+For a noninvertible characteristic-zero plane Keller pair with positive
+nondividing partial degrees in one variable of gcd four, the integer
+\(j\) in (2) satisfies \(j\ge8\) and \(3\nmid j\). Thus the degrees
+in increasing order are at least \(68,100\), respectively.
 
-For \(j=1\) the normalized total degrees are \(48,64\),
-excluded by the degree-100 theorem. We have excluded \(j=2\)
-above. At \(j=3\) use the
-[polynomial exclusion for the GGV normal form](../monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md#relation-to-the-literature).
-The \((1,-1)\)-forms in (2) are precisely
-\(X^3Y+\mu_3X^2,\ X^2Y+\mu_3X\), and the other face
-has both required endpoints. The finitely generated field
-of the coefficients embeds into the complex numbers, giving
-the contradiction. Only the polynomial implication is used
-here. This step is separate from the proof through twenty-nine.
+*Proof.* Apply PlanarFourNormalForm and set \((X,Y)=(y,x)\),
+\((P,Q)=(U,V)\) with these arguments. The Jacobian changes sign.
+The weight bounds give degrees at most \(j+1,2j+1,3j+1,j+1,2j+1\)
+for the five coefficient polynomials, with equality for the two
+pure endpoints. In the [differential formulation](../monodromy-theory/GGV_DIFFERENTIAL.md#splitting-the-fibre-differential)
+we have \(d=j+1,\ p_2(0)=2u(0)=\mu_3=2a\), and (4) gives
+\(nr=3\mu_0\ne0\). Thus the [restricted exclusion](../monodromy-theory/GGV_DIFFERENTIAL.md#exact-differentials-in-the-degree-gcd-16-normal-form)
+applies over the algebraic closure, excluding all positive multiples
+of three and every index through seven. Substitution of eight in
+\(4(2j+1),4(3j+1)\) gives the bounds. This implication uses no
+minimality or ruling assumption. \(\square\)
 
 **Proof of PlanarCommonPartialDegreeTwentyNine.**
 Extend scalars to an algebraic closure. As in the

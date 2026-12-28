@@ -588,7 +588,10 @@ denominators after normalizing both parameters to one. It classifies
 the first reductions, forces a degree drop for \(d\equiv2\bmod4\)
 and fixes one binary digit of all dominant degrees on the outer
 interval. The recentered test there bounds the parameters at an odd
-cluster. For zero cubic coefficient, full degree at the inner endpoint
-requires \(d\equiv32\bmod48\). The direct transition from four at first
-contact to twelve is excluded for
-\(a=0\). Other paths remain open. There is no conclusion here that \(B>20\).
+cluster. For zero cubic coefficient the
+[transport argument](GGV_DYADIC.md#transport-of-the-odd-coefficients)
+forces \(d\equiv80\bmod96\) if full degree occurs before the
+balance radius. This is compatible with the restriction at three.
+The direct transition from four at first contact to twelve is
+excluded for \(a=0\). Other paths remain open. There is no
+conclusion here that \(B>20\).

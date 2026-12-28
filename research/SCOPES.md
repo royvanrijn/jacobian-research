@@ -40099,9 +40099,9 @@ Tracked obligations from the catalogue:
 
 ### JAC-PLANE-PARTIAL-GCD-FOUR-QUOTIENT-FLOOR
 
-[Partial-degree gcd four forces degrees at least 36 and 52](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
+[Partial-degree gcd four forces degrees at least 68 and 100](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_NINE.md)
 
-**Exact scope:** In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees of gcd four, the integer j of the polynomial normal form is at least four. Thus those partial degrees are at least 36 and 52 in increasing order.
+**Exact scope:** In a noninvertible characteristic-zero planar Keller pair with positive nondividing partial degrees in one variable of gcd four, the degrees in increasing order are 4(2j+1), 4(3j+1) with j at least eight and not divisible by three. Thus they are at least 68 and 100 respectively. No minimality assumption is needed.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -40109,7 +40109,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written argument and internal proof audit.
+**Verification limits:** Written transfer of both boundary conditions and the nonzero constant to the differential exclusion, including its finite ideal calculation. Internal checks only.
 
 ### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-NINE
 
@@ -42420,6 +42420,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of the parity equations, linearization and controls. The inequalities, reduction arguments and conclusions are written proofs.
+
+### JAC-PLANE-GGV-DYADIC-TRANSPORT
+
+[Dyadic jump bounds, propagation of the cubic and full degree before balance](jacobian/monodromy-theory/GGV_DYADIC.md)
+
+**Exact scope:** For (5) over the dyadic algebraic closure, d >= 2, degrees 2d,d and nr nonzero, take a=0 and n=r=1. From the inner endpoint of (12) to the balance |N|=|2||O| in scaled coordinates, max(1,|O|^3/|N|) is nondecreasing. Above one the odd jump covers the whole width. On intervals of equality the cubic propagates through interior ties. Reaching full degree strictly before balance forces d congruent to 80 mod 96. Beyond balance (36) bounds jumps where the odd part is large. The terminal discs selected by all poles are disjoint and odd in number per odd cluster. For nonzero a the three endpoint regimes give (23) or (39). No global exclusion follows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of (38), a higher odd row, a missing leading coefficient and (39). The slope, multiplicity and propagation arguments are written proofs.
 
 ### Supporting statements and targets
 

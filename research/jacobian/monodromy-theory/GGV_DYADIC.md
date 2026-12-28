@@ -80,6 +80,11 @@ open. The [endpoint congruence](#full-degree-at-the-inner-endpoint)
 restricts full degree for \(a=0\). The [direct transition theorem](#excluding-the-direct-jump-from-four-to-twelve)
 below excludes the degree-twelve pattern in the final example by
 retaining further compatibility conditions.
+[Transport of the odd coefficients](#transport-of-the-odd-coefficients)
+strengthens the full-degree congruence to \(80\bmod96\) and gives
+jump bounds across multiple transitions. The [disc count](#counting-the-terminal-discs)
+and [nonzero parameter tests](#the-endpoint-with-nonzero-cubic-coefficient)
+use the same reductions.
 
 ## Normalization and the first reduction
 
@@ -917,6 +922,302 @@ and this coefficient has unchanged norm. Thus \(o\ge\sqrt\epsilon\).
 Only degrees nine and eleven can attain this norm. Both grow faster
 than every lower odd degree until the tie. At the tie \(o>\sqrt\epsilon\), and again (34) is impossible. \(\square\)
 
+## Transport of the odd coefficients
+
+Continue with \(a=0\). There is a second distinguished radius, at which
+the two multipliers of \(Y-O^2\) in (28) have the same norm. It is
+useful to follow the odd part at **its own** norm, even when it
+disappears from \(V\). In the coordinates at each radius put
+\[
+ b_N=|N|,\quad o=|O|,\quad l=|E|,\quad F=Y-O^2,\quad
+ z=\frac{|Z|}{b_N},\qquad \lambda=\frac{o^3}{b_N}.
+\]
+Thus \(z=|T_{\rm o}|_\rho/(2\rho)\) in the original coordinates.
+Its logarithmic slope is at least two and never decreases, since
+\(Z_3\ne0\) and \(Z\) starts in degree three. The interval considered
+below starts at the inner endpoint \(\rho_1\) of (12). There
+\(b_N=\epsilon,\ o<1,\ |R|<\epsilon\), and the last bound persists.
+
+**Theorem (transport and the leading coefficient).**
+The odd part is nonzero. There is a unique \(\rho_c>\rho_1\) with
+\(b_N=\epsilon o\). The following restrictions allow arbitrary
+intermediate rows.
+
+* On \([\rho_1,\rho_c)\) all dominant indices are even.
+  The function \(\max(1,\lambda)\) is nondecreasing. Wherever
+  \(\lambda>1\), one has \(z=o^2\). At every such tie the reduction
+  \(J_*\) of \(O\) at its own norm is divisible by \(xV\).
+  In particular a jump of size \(w\) requires a simultaneous jump of
+  at least \(w\) in the odd indices. For \(d\equiv2,3\bmod4\) this
+  regime occupies the entire interval.
+* Wherever \(\lambda=1\) on this interval, either
+  \(J_*^3\) is proportional to \(xV\), or
+  \(\deg J_*>\deg V\) and \(\lambda\) immediately increases above one.
+  Thus on an interval of equality the cubic propagates through
+  every interior tie. The jumps there are divisible by twelve.
+* If the largest maximizing index reaches \(d\) anywhere in
+  \([\rho_1,\rho_c)\), then
+  \[
+                 v_2(d)=4,\qquad d\equiv 80\pmod{96}.              \tag{35}
+  \]
+* Beyond \(\rho_c\), wherever \(o>\epsilon^{1/4}\) (or just
+  \(o>\sqrt\epsilon\) for \(d\equiv0,1\bmod4\)),
+  \[
+                       |Z|=\epsilon l o^3.                        \tag{36}
+  \]
+  On the open pieces there, if \(i,h,k\) are the maximizing
+  indices of \(u,E,O\), respectively, then \(h+3k-2i\) is the
+  maximizing index of \(T_{\rm o}\). Its values are nondecreasing
+  even across gaps between such pieces. At a tie with \(o<1\)
+  in this range, a jump \(w\) of \(u\) requires an odd-index
+  jump of at least \(w/3\), rounded up to an even integer.
+
+### Norms before the balance
+
+The ratio \(b_N/o=2\rho/(U_\rho |O|_\rho)\), when defined, is
+strictly decreasing to zero. Temporarily allow \(O=0\) and use
+\(b_N>\epsilon o\) throughout in that case. Before equality we
+have \(o<1,\ l=1\), since \(b_N\le\epsilon\). Thus \(V\) is even
+and supported on a single class \(0\) or \(2\bmod4\), by the
+endpoint argument and (19). Set \(D_0=\max(|DE|,o^2)\).
+The estimates used with (28) above give the dichotomy
+\[
+ \begin{array}{ll}
+ |F|\le\epsilon D_0, & z\le\epsilon D_0,\quad\text{or}\\
+ |F|=z>\epsilon D_0, & F_*=V^2 K,\qquad \operatorname{ord}K\ge2 ,
+ \end{array}                                                       \tag{37}
+\]
+where a star denotes reduction at the polynomial's own norm,
+up to nonzero scalars. Indeed the \(Z\)-terms have norm \(|Z|\)
+with initial form from \(B DZ\). Apart from \(-3NxF\), the other
+terms divided in norm by \(b_N\) are bounded by
+\[
+ \max(\epsilon D_0,\epsilon^2 |F|,
+      (\epsilon o/b_N)|F|, \epsilon o\sqrt z).
+\]
+Here \(|R|^2\le b_N^2 z\) by the fourth coefficient. If
+\(\max(z,|F|)>\epsilon D_0\), these errors are strictly smaller
+than that maximum. The resulting identity \(V^2 Z_*\sim x F_*\)
+gives (37) by the order of \(Z\). We write \(\sim\) for equality
+up to a nonzero constant in the residue field.
+
+If the class is two, (22) and the endpoint calculation give
+\(|Y|=\sqrt\epsilon,\ \overline{Y/\pi}=V^2\).
+If \(o^2\le\sqrt\epsilon\), then \(F\) still has this norm and
+its scaled reduction still has the term of degree
+\(2\operatorname{ord}V\). A square of an odd polynomial has
+exponents two modulo four. This contradicts (37).
+So \(o^2>\sqrt\epsilon\), giving \(\lambda>1\).
+
+In class zero (32) holds with
+\(M=\max(\epsilon^2,\epsilon o^2,b_N o)\) throughout this interval.
+Its proof uses only the even expansion, \(|R|<\epsilon\),
+\(b_N\le\epsilon\), the class of \(V\) and the bounds on \(Y,Z\)
+from (18), all valid here. If \(\lambda>1\), then
+\(o^2>\epsilon\) and \(M<o^4\). Thus in either class when
+\(\lambda>1\) we have \(|Y|<o^2,\ |F|=o^2>\epsilon D_0\).
+Now (37) gives \(z=o^2\) and \(xV\mid J_*\).
+On an open piece with indices \(i,k\) this gives \(k\ge i+1\),
+so \(o\) increases and \(\lambda\) increases strictly. Continuity
+and the finite number of pieces give the asserted monotonicity.
+At a tie take degrees minus orders in \(xV\mid J_*\) to get the
+jump bound.
+
+### When the cubic propagates
+
+Suppose \(\lambda=1\), necessarily in class zero. Then
+\(o^2>\epsilon,\ |DE|\le o^4,\ |Y|\le o^2\) by (32).
+At scale \(o^4\) the even equation retains only
+\[
+                 E^3 DE-3Y^2+3NxEO .
+\]
+Indeed \(o^4>\epsilon^2,\epsilon o^2\), and the terms involving
+\(Z\) are smaller by \(|Z|<\epsilon\). The derivative contributes
+only in class two. If \(e=\deg V,\ k=\deg J_*\le e\), the class
+zero projection therefore bounds the degree of the reduction of
+\(Y\) at scale \(o^2\) by \((1+e+k)/2\). Thus \(|F|=o^2\)
+is impossible by (37), which would require degree at least \(2e+2\).
+With \(Y\) now reducing to the square of \(J_*\) at this scale,
+the class two equation would require \(V^2\mid x(J_*)_1\),
+where the subscript selects degree one modulo four. This forces
+\((J_*)_1=0\) by degree, and the remaining equation gives
+\(J_*^3\sim xV\). If \(k>e\), the right slope of \(\log\lambda\)
+against \(\log\rho\) is \(3k-e-1>0\). On an interval of equality the cubic
+therefore holds also at interior ties, and the width is divisible
+by three as well as by four.
+
+### Reaching full degree
+
+Suppose full degree is attained before the balance. Move slightly
+outwards, so that \(V\) is a monomial of degree \(d\), necessarily
+even, and \(\deg O<d\). Throughout the remaining interval before
+balance, (37) gives \(|F|,z\le\epsilon D_0\) by degree, and
+\(|R|\le b_N\sqrt{\epsilon D_0}\). If \(o^3<b_N\), including
+\(o=0\), repeat the even expansion at scale
+\[
+                      \max(|DE|,\epsilon |R|,b_N o,o^4).
+\]
+As in the full endpoint proof, only \(E^3 DE, -3O^4, 2Rx^2 E^2\)
+and \(3NxEO\) can contribute. In particular \(\epsilon D_0\)
+is strictly below this scale since \(\epsilon o<b_N\), and
+\(|Z|\le b_N\epsilon D_0\). The fourth power disappears and
+the other three have distinct degrees as in that proof. This
+contradiction also rules out \(O=0\), since it would allow the
+interval to extend to full degree. The case \(o^3>b_N\) would
+require \(\deg O>d\). Thus \(o^3=b_N\) until balance and
+\(d=3k-1\) with the same odd maximizing index \(k\) throughout.
+
+At \(\rho_c\), by continuity,
+\[
+ o=\sqrt\epsilon,\quad b_N=\epsilon^{3/2},\quad
+ |DE|\le\epsilon^2,\quad |F|\le\epsilon^2,\quad
+ |R|\le\epsilon^{5/2},\quad |Z|\le\epsilon^{7/2}.
+\]
+Write \(p=\overline{N/(2\pi)},\ J_c=\overline{O/\pi}\),
+\(F_c=\overline{F/4},\ Z_c=\overline{Z/(8\pi)}\).
+Here \(V\) is still a monomial. The order of \(J_c\) is \(k\),
+since that index dominates immediately to the left. Additional
+terms of larger degree are allowed. The coefficient at degree
+\(3k\) in \(J_c^3\) equals that in \(pxV\), by the cubic with
+these normalizations on the preceding interval. Indeed the
+ratio of the two coefficients before reduction is unchanged by
+rescaling, since \(3k=d+1\).
+
+Divide (28) by \(8\pi\) and reduce. Since
+\(DB-4Rx^2=2EDE+2O DO+2DF\), the result is
+\[
+                 V^2 Z_c=pxJ_c^2+(px+VJ_c)F_c .                  \tag{38}
+\]
+After division by \(px\), the left side has order at least
+\(2d+2\). The multiplier \(VJ_c/(px)\) has positive order
+\(d+k-1\). Inverting \(1+VJ_c/(px)\) through degree \(2d\) gives
+\[
+                F_c\equiv J_c^2+VJ_c^3/(px)\pmod{x^{2d+1}} .
+\]
+The second term starts in degree \(2d\), with the coefficient
+of \(V^2\). The first has smaller degree. This computation
+explains why additional odd rows cannot change the comparison.
+Consequently \(|Y_{2d}|=\epsilon^2\), and (6) gives
+\(|d|^{1/2}=\epsilon^2\). Combining \(v_2(d)=4\) with
+\(d\equiv2\bmod3\) proves (35).
+
+### After the balance
+
+At \(\rho_c\) we have \(l=1\), since \(b_N<\epsilon\). The ratio
+\(b_N/(l o)=2\rho/(|E|_\rho |O|_\rho)\) strictly decreases.
+Hence \(b_N<\epsilon l o\) afterwards, even when the dominant
+index is odd. For \(o>\epsilon^{1/4}\) we have
+\(|F|=|C|=o^2>\sqrt\epsilon\). In the additional range
+\(\sqrt\epsilon<o\le\epsilon^{1/4}\) with \(d\equiv0,1\bmod4\),
+\(V\) is even of class zero. Now (32) gives \(|Y|^2\le
+\epsilon o^2<o^4\), so again \(|F|=|C|=o^2>\epsilon\).
+In (28), \(B\) has norm one
+and \(|DB|\le\epsilon\). Thus \(6EO C\) strictly dominates all
+other terms free of \(Z\), proving (36). In original coordinates
+this reads
+\[
+            |T_{\rm o}|_\rho=
+            \epsilon |E|_\rho |O|_\rho^3/U_\rho^2 .
+\]
+Taking slopes proves the assertion, including comparison across
+separated pieces since the left side is a single polynomial norm.
+When \(o<1\) on the tie, both neighboring indices are even, so
+\(\Delta h=\Delta i=w\) and \(3\Delta k\ge w\).
+Equivalently (28) gives \(V\mid J_*^3\) there. \(\square\)
+
+The two primes give compatible tests in (35). Indeed \(j=d-1\)
+is one modulo three there. For every \(d=80+96t\), \(t\ge0\),
+either root of (6) in a number field satisfies the dyadic test
+and has \(|\alpha|_3=|3|_3^{1/2}\) at every place above three,
+by \(3(\alpha-1)^2=4d\alpha^2\). This verifies compatibility
+of the scalar conditions only. It does not construct \(A,u\).
+
+
+## Counting the terminal discs
+
+For \(a=0\) the descent from an odd cluster of multiplicity \(m\)
+in (12) can select an **odd** number \(q_\beta\) of disjoint terminal
+discs, \(1\le q_\beta\le m\). In fact follow every pole at each
+strict split in (27). The proper function \(Z=\bar C/\bar H\)
+there has degree difference one, with leading term \(\beta/z\)
+at infinity by \(\beta Z'=Z^2\). Each finite pole is simple with
+residue \(\beta\) by the same equation. Partial fractions therefore
+give an odd number of poles. Each supplies a distinct residue disc
+on which the slope relation continues. The finite set of centres
+and breakpoints in the descent proves termination along each branch.
+An odd sum of odd numbers is odd, starting with one at each terminal
+disc. The argument counts the selected discs and does not assert
+that all other residue classes are empty.
+
+All selected discs have radius strictly smaller than the absolute
+value of their centres. Those arising at different radii of the
+original Newton polygon therefore cannot meet. Different residue
+classes at the same radius are disjoint too. At each root \(\beta\)
+there are \(2m\) roots of \(A\) in the parent class by
+\(\bar A=V^2\), and each selected disc accounts for two.
+This proves the upper bound. In particular the total over all ties
+in (12) satisfies
+\[
+  \sum q_\beta\le d-i_{\rm in},\qquad
+  \sum q_\beta\equiv d-i_{\rm in}\pmod 2 ,
+\]
+where the sum uses only odd clusters and \(i_{\rm in}\) is the
+first dominant index on (12). Indeed the sum of *all* cluster
+multiplicities at a tie is its width. There is no nesting between
+terminal discs from different transitions and this count alone
+never demands more roots than the available widths.
+
+## The endpoint with nonzero cubic coefficient
+
+Return to (18), allowing \(a\ne0\). At the inner endpoint write
+\(s=\operatorname{ord}V\ge2\). In the original normalization
+\(n=r=1\), compare \(|a|^2\) with \(2\rho\) there. The \(b\)-term
+has already been excluded. The three regimes are therefore
+\[
+ \begin{array}{c|c}
+ |a|^2<2\rho & f=0,\ g\ne0\\
+ |a|^2=2\rho & f g\ne0\\
+ |a|^2>2\rho & f\ne0,\ g=0 .
+ \end{array}
+\]
+The first case is the single even class proved at (23). In both
+remaining cases we have
+\[
+ V\mid H,\qquad
+ V\mid J(gx+IJ),\qquad
+ J=0\ \Longrightarrow\ V=I_0,\ H\in\{0,fI\},\ W=0.                           \tag{39}
+\]
+In the middle case every odd multiplicity away from zero is
+simple and satisfies \(g=\beta V'(\beta)^2\). In the last case
+there are no simple nonzero roots. For a purely odd \(V\) only
+the last case is possible, with \(V=J_1\) or \(V=J_3\).
+
+To prove this, add the two equations of (18), obtaining
+\[
+ H^2+fVH+VJ(gx+IJ)=V^2(II_2+JJ_1+W).
+\]
+At a root of multiplicity \(m\) of \(V\), the order of \(J=xV'\)
+is at least \(m-1\). If \(H\) had order below \(m\), its square
+would have strictly smaller order than any other term. Division
+by \(V\) proves the second divisibility. At an odd nonzero root
+the order of \(J\) is exactly \(m-1\), so \(gx+IJ\) vanishes there.
+For \(m>1\) this forces \(g=0\), and for \(m=1\) it gives the
+stated nonzero value.
+
+For \(J=0\), put \(K=H/I\), an even polynomial. Then
+\(K^2+fK=I I_2\), so \(\deg K\le\deg I\) when nonzero.
+Projection to class two gives \(fK_2=I_0 I_2\).
+Both parts of \(I\) cannot be present by degree, since neither
+has a constant term. If only \(I_2\) occurs then \(K_2=0\) and
+the top degree of \(K^2\) is a multiple of eight, whereas that
+of \(I_2^2\) is four modulo eight. Thus \(I=I_0\) and \(K=0\)
+or \(f\). Both choices of \(H\) satisfy (18) with \(W=0\).
+
+For \(I=0\), (18) gives \(H^2=J^3 J_1\). Projection to class two
+gives \(J^2 J_1 J_3=0\), hence \(H=J^2\) or \(0\), respectively.
+The odd equation gives \(W=gx+fH/J\), and the order of \(W\)
+forces \(g=0\). These are tests of the first reductions only.
+
 ## What remains
 
 The earlier tests through (27) allow even jumps. Here is a polynomial
@@ -953,11 +1254,14 @@ The theorem above rules out **all** repairs retaining this direct
 transition, even if the contact parameters, the tie radius and the
 coefficients of every intermediate row are allowed to vary.
 
-A uniform exclusion still needs control of the intervening
-coefficients, other jumps and clusters where
-(24) fails. The endpoint with \(f\ne0\) also retains extra terms.
-Even at degree twelve the theorem leaves other contact degrees,
-intermediate dominant degrees and nonzero \(a\).
+For \(a=0\) the monotonicity before \(\rho_c\) does not force
+entry into the cubic relation. A path can also leave that relation
+with an odd maximizing index above the current even degree.
+After \(\rho_c\) the slope of \(T_{\rm o}\) remains nondecreasing
+but (36) need not identify it when the odd part is small. A uniform
+obstruction would have to control these coefficients, the surviving
+class (35) and the mixed endpoint forms for \(a\ne0\).
+Even at degree twelve other paths and nonzero \(a\) remain open.
 No conclusion \(B>20\) follows.
 
 ## Algebra checks
@@ -975,5 +1279,7 @@ checks the quotient formulas, the simple-root calculation in (23),
 the translated residuals and the leading and failed coefficients of
 the degree-twelve example. It also checks (28), the linear terms in
 (30), the even expansion used in (32) and controls for (33)–(34).
-These are local symbolic checks. The Gauss
+The transport checks expand (38) after the change to \(F\), test
+a higher odd row, reject a missing top coefficient, and check the
+combined equation for (39). These are local symbolic checks. The Gauss
 bounds, transitions and descents are written arguments.
