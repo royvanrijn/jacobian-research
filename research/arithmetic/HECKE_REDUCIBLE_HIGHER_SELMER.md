@@ -42,9 +42,11 @@ the theorem successively for \(2\le k\le h\). For irreducible \(V\)
 use the [full-image](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) and
 [cyclic cubic](HECKE_CYCLIC_CUBIC_SELMER.md) theorems. \(\square\)
 
-The proof below is an internal argument requiring review. It does not
-assert that the log-size at just the top level suffices. For reducible
-image the auxiliary primes can add Selmer classes. We first prove
+This proof uses lower layers. For the [single-height size test and uniform
+odd-isogeny theorem](HECKE_ODD_ISOGENY_SELMER.md) see the separate
+argument controlling cancellation. Both arguments require review.
+
+For reducible image the auxiliary primes can add Selmer classes. We first prove
 that this causes bounded losses in a construction prescribing changes
 of pairings. We then choose inertia vectors on which the changes
 available at successive levels reflect the endomorphisms still lifting
@@ -105,6 +107,10 @@ At step \(i\) above any prefix, one can choose any sum (1). The forms
 reference form for that prefix plus the chosen sum, on close domains
 in the fixed residual cohomology. The reference may depend on the prefix.
 The next domains are given by radicals up to bounded error.
+The assertion holds simultaneously for a finite list of initial curves
+with common split primes and common twist parameters, using the same
+pairs of primes and the same absolute Galois elements in (1), acting
+on the respective residual modules.
 
 *Proof.* We detail the uniformity because the number of branches can
 grow with the initial Selmer group. Use finite lists of factors
@@ -118,7 +124,7 @@ prime parameters or their pair products, all split at \(P\), and
 \(a\) is a product of earlier parameters. A parameter has exactly
 one odd valuation, at its own fresh prime, and is square on the
 protected set at its selection. Protect all old supports on later
-choices. Use the same \(B\) across the list. The pairing on \(W\)
+choices. Allow each factor its own initial curve \(B\). The pairing on \(W\)
 is the sum of the coordinate pairings. Use (1) simultaneously on
 the list, replacing \(e\) by this sum and \(g\) by the action of
 one common Galois element on the modules. The group of choices is
@@ -127,6 +133,10 @@ The bound on the dimensions may double in passing to \(s-1\).
 Each new pair field is disjoint from the old fields of its
 factor since the defining squareclass has a fresh odd valuation.
 Different pairs in a pool need not give independent fields.
+The comparisons below always pair two parameters for the same
+factor. Across factors we take the joint finite Galois quotient and
+record all histories in the colouring. Inertia at a fresh pool prime
+fixes every old module, also when the initial curves differ.
 
 **One step.** Choose representatives of bases of the old \(D_1(C)\)
 and cochains \(d\gamma=a_1\cup a_2\) for each pair of representatives

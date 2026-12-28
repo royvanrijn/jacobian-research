@@ -1,4 +1,4 @@
-"""Small binary witnesses for the two reducible Selmer proofs. No number-field input."""
+"""Small binary witnesses for the reducible Selmer proofs. No number-field input."""
 
 from itertools import permutations, product
 
@@ -152,8 +152,95 @@ def check_higher():
     print("4096 commutator identities, all 9 algebras and 16 cross matrices passed")
 
 
+def check_plane_pairs():
+    """Enumerate pair algebras with a common plane and matching invertibility."""
+    allowed = {(a, b) for a, b in product(ALL, repeat=2)
+               if (a in UNITS) == (b in UNITS)}
+
+    def enlarge(space, letter):
+        # Linear closure on adjoining a letter, then adjoin any missing product.
+        while True:
+            space = space | frozenset((add(a, letter[0]), add(b, letter[1]))
+                                      for a, b in space)
+            if not space <= allowed:
+                return None
+            products = {(mul(a, c), mul(b, d))
+                        for (a, b), (c, d) in product(space, repeat=2)}
+            if products <= space:
+                return space
+            letter = next(iter(products - space))
+
+    def line_test(space, side):
+        for p in space:
+            j = p[side]
+            if p[1-side] != ZERO or j == ZERO or mul(j, j) != ZERO:
+                continue
+            v, = [x for x in range(1, 4) if not act(j, x)]
+            if all(act(a[side], v) in (0, v) and act(star(a[side]), v) in (0, v)
+                   for a in space):
+                return True
+        return False
+
+    seen = {frozenset((b, b) for b in (ZERO, I, a, add(I, a)))
+            for a in ALL if a not in (ZERO, I)}
+    assert len(seen) == 7
+    todo = list(seen)
+    exceptional = 0
+    while todo:
+        space = todo.pop()
+        if not any(all(mul(s, a) == mul(b, s) for a, b in space) for s in UNITS):
+            assert line_test(space, 0) or line_test(space, 1)
+            exceptional += 1
+        for letter in allowed - space:
+            larger = enlarge(space, letter)
+            if larger and larger not in seen:
+                seen.add(larger)
+                todo.append(larger)
+    assert exceptional
+    print(f"{len(seen)} pair algebras with matching invertibility, "
+          f"{exceptional} requiring the invariant-line test")
+
+
+def check_last_rank():
+    """Two independent pairs in L + L, dim L = 4, with disjoint supports."""
+    # Interleave the two coordinates at each of the four primes.
+    def local(bits):
+        rows = [0] * 4
+        for bit, (i, j) in enumerate((i, j) for i in range(4) for j in range(i)):
+            if bits >> bit & 1:
+                rows[i] ^= 1 << j
+                rows[j] ^= 1 << i
+        return rows
+
+    def translate(rows, s):
+        return [row ^ sum(1 << (2*j + 1 - i % 2) for j in range(4)
+                          if s[i//2] >> j & 1) for i, row in enumerate(rows)]
+
+    def rank(rows):
+        return len(span(rows)).bit_length() - 1
+
+    # x1 = (e1,e2), x2 = (e3,e4). For the extra rank-two form use
+    # ell = e1^* + e4^*, which sends these to the two target basis vectors.
+    outer = [9, 0, 0, 9]
+    for a, b in product(range(64), repeat=2):
+        rows = local(a) + [v << 4 for v in local(b)]
+        s = []
+        for i in (0, 4):
+            row = rows[i] ^ rows[i+3]
+            for parity in (1, 0):
+                s.append(sum(((row >> (2*j+parity)) & 1) << j for j in range(4)))
+        assert all((s[i] >> j ^ s[j] >> i) & 1 == 0
+                   for i, j in product(range(4), repeat=2))
+        old = translate(rows, s)
+        assert old[0] == old[3] and old[4] == old[7]
+        assert rank(translate(old, outer)) == rank(old) + 2
+    print("4096 alternating block pairs passed the last rank change")
+
+
 if __name__ == "__main__":
     check_colours()
     check_blocks()
     print("16 colours, both minus-one blocks, and quadratic-field tests passed")
     check_higher()
+    check_plane_pairs()
+    check_last_rank()

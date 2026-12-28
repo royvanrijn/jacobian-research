@@ -594,8 +594,8 @@ and gives the [matrix and subgroup tests](HECKE_REDUCIBLE_HIGHER_SELMER.md#conse
 At height one, with full rational two-torsion, the minus-one twist works
 exactly when the product of consecutive root gaps is square by the
 [three-prime test](HECKE_REDUCIBLE_SELMER.md#the-minus-one-twist-and-frengleys-test).
-The single log-size criterion at arbitrary height remains restricted
-to the irreducible cases here.
+The [single-height size test without image restrictions](HECKE_ODD_ISOGENY_SELMER.md)
+also applies to these reducible pairs.
 
 ## Review boundary
 

@@ -68487,7 +68487,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 307 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 308 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68915,7 +68915,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.
 
-**Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange. The remaining rational two-torsion twist classes are open here.
+**Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, pullback identifies the transcendental Brauer group of the product Kummer surface with twice that of the product. With one full S3 image at two over a number field, the surface exponent at two detects exactly the two-power Selmer near-companion levels. For conductors 431 and 228442499 the full group modulo constants on the surface has order two and detects failure of weak approximation at 61 and 8689.
 
@@ -68991,7 +68991,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
 
-**Authored scope assessment:** For arbitrary elliptic curves over a number field, near-companionship at 2^h is equivalent to Galois isomorphism at 2^(h+1). The reducible argument uses lower Selmer ranks, allowing bounded errors from auxiliary primes. The written proof awaits independent review.
+**Authored scope assessment:** For arbitrary elliptic curves over a number field, near-companionship at 2^h and one bounded logarithmic Selmer size difference on all common quadratic twists both detect Galois isomorphism at 2^(h+1). For [K:Q]≤d and h≥floor(log_4((ad)^a)), a=ack(6,11), both detect odd-degree K-isogeny. The written proofs await independent review.
 
 **Authored scope assessment:** At three over Q, a split residual module gives full Selmer dimension twice the corresponding quadratic three-rank up to bounded error. For y²=x³+16 and its twist by two the Mazur–Rubin implication is equivalent to unbounded rank gaps at d and 2d, still open here. Pagano’s second moment gives a bounded mean full group size for each rational three-isogeny twist family, including nonsplit modules.
 
@@ -113807,7 +113807,7 @@ Tracked obligations from the catalogue:
 
 [Successive Cassels–Tate translations up to bounded rank](arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md)
 
-**Exact scope:** For an initial quadratic twist at a list of split odd good primes over a number field, at each of s successive steps the alternating translations (1) from pairs of distinct listed inertias are available above each prefix up to bounded codimension and rank, using s fresh auxiliary primes. The errors are uniform in the list and Selmer dimensions.
+**Exact scope:** For an initial quadratic twist at a list of split odd good primes over a number field, at each of s successive steps the alternating translations (1) from pairs of distinct listed inertias are available above each prefix up to bounded codimension and rank, using s fresh auxiliary primes. The errors are uniform in the list and Selmer dimensions. The same choices work for a finite list of initial curves using common split primes and the respective actions of the same absolute Galois elements.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -113843,7 +113843,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Uses all lower subgroup sizes. No claim that bounded log-size difference at one higher level alone suffices for reducible image. All review obligations remain.
+**Verification limits:** Internal written proof using all lower subgroup sizes. The one-size proof is separate. All review obligations remain.
 
 ### ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON
 
@@ -116844,6 +116844,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. Existing GP checks for the graph and uniform templates were replayed. No independent review, formal verification or local replay of the imported ERH proof.
+
+### ARITH-HECKE-UNIFORM-MARKED-LIFT
+
+[Uniform loss for a prescribed torsion map of elliptic curves](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For [K:Q]≤d and any equivariant f:E[n]→A[n], let t be its order modulo actual K-homomorphisms. Then t²≤(ad)^a, a=ack(6,11), even with common simple factors. At a divisor m of n the restriction lifts exactly when m divides n/t.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Pineda Montoya v1 §4 and the imported ground-field surface theorem. The change-of-basis ratios for the two trace conventions agree. No local Lean replay.
+
+### ARITH-HECKE-UNIFORM-ODD-ISOGENY
+
+[Uniform detection of odd-degree isogeny by Selmer near-companionship](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For elliptic curves over [K:Q]≤d and h≥b=floor(log_4((ad)^a)), a=ack(6,11), 2^h-Selmer near-companionship is equivalent to an odd-degree K-isogeny. Every Galois marking at 2^(h+1) lifts on 2^(h+1−b) by such an isogeny. No image restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof independent of the one-size argument. Uses the unrestricted near-companion criterion and uniform loss of level. No optimality claim.
+
+### ARITH-HECKE-LAST-PAIRING-VARIATION
+
+[Last pairing variation after fixing the earlier Selmer layers](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** In the simultaneous split-prime construction for two elliptic curves over a number field, fix j<h. If at step j one inertia model contains arbitrarily many vectors with all their coordinate columns independent and the other takes values on one line, the absolute 2^h-Selmer log-size difference is unbounded on the common twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The internal CPython 3.12.3 check covers 4096 pairs of alternating blocks with two fixed independent pairs and q=1. The repeated choices and number-field argument require review.
+
+### ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES
+
+[One two-power Selmer size detects the next division level without image restrictions](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For elliptic curves over any number field and any fixed h≥1, bounded absolute differences of log₂ orders of the 2^h-Selmer groups over all common quadratic twists, near-companionship at 2^h and Galois isomorphism at 2^(h+1) are equivalent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal CPython 3.12.3 controls on 46 pair algebras with matching invertibility and on the last rank change supplement the argument. Independent review of the simultaneous constructions, the two radicals and scalar continuation is open.
 
 ### Supporting statements and targets
 
@@ -120279,6 +120335,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX** (mathematical; open): Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE** (verification; open): Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.
 - **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY** (verification; open): Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.
+- **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER** (verification; open): Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.
 
 Tracked obligations from the catalogue:
 
@@ -120514,6 +120571,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX — mathematical; open.** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE — verification; open.** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](arithmetic/HECKE_KUMMER_ESCAPE.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY — verification; open.** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](arithmetic/HECKE_KUMMER_BOUNDARY.md)
+- **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER — verification; open.** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
 
 ## Combinatorics
 
