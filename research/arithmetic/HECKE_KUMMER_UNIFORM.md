@@ -766,9 +766,10 @@ zero for an infinite list. The [boundary theorem](HECKE_KUMMER_BOUNDARY.md)
 removes that bound on sets of the same densities without Dedekind ERH.
 The separate problem at primes with rational two-torsion includes supplying the
 ordinary disks used in the graph argument and controlling the
-other exceptional lines. At the old places the two opposite
-ramified combinations, the remaining unit combinations and
-valuation-one cases such as \(2G+T\) are not settled here.
+other exceptional lines. At the old places the
+[gluing pencil](HECKE_KUMMER_TRACE.md) handles both opposite
+ramified combinations by odd multipliers. Unit combinations
+including valuation-one cases such as \(2G+T\) remain open.
 The positive-density regions and the earlier density-zero
 [full factors](HECKE_KUMMER_PERMUTATIONS.md) have different scopes.
 

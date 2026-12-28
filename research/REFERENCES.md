@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3004 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3005 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-319 scoped comparisons name 869 DAG nodes, including 380 of 8342 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+319 scoped comparisons name 869 DAG nodes, including 380 of 8343 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1145,6 +1145,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Elliptic curves over real quadratic fields are modular](https://arxiv.org/abs/1310.7088v4) | paper | source_read | [arithmetic/sources/freitas-lehung-siksek-1310.7088v4.pdf](arithmetic/sources/freitas-lehung-siksek-1310.7088v4.pdf) :: Theorem 1 and definition of modularity, p. 2 | 5 uses; EXT-HECKE-HILBERT-FLS |
 | [Elliptic Curves, Lecture13](https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec13.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CIB-ELLIPTIC-CHANGE-AND-J-FORMULA, CIB-SMOOTH-CONSTANT-J-IFF-CONSTANT-PROJECTIVE-INVARIANT |
 | [Elliptic K3 surfaces associated with the product of two elliptic curves: Mordell-Weil lattices and their fields of definition](https://arxiv.org/pdf/1409.2931) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KUMMER-431-NONZERO-DENSITY |
+| [Elliptic parameters and defining equations for elliptic fibrations on a Kummer surface](https://arxiv.org/pdf/math/0609473#page=16) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KUMMER-431-MULTISECTION |
 | [Elliptic Surfaces](https://arxiv.org/pdf/0907.0298) | paper | source_read | [arithmetic/sources/schuett-shioda-elliptic-surfaces-0907.0298.pdf](arithmetic/sources/schuett-shioda-elliptic-surfaces-0907.0298.pdf) :: Corollary 6.13 and Section 11.8 | 2 uses; ARITH-ABC-CUBIC-TANGENT-SURFACE-GENERIC-GALOIS-RANKS, ARITH-ABC-CUBIC-TANGENT-SURFACE-REAL-INTEGRAL-MORDELL-WEIL-BASES, ARITH-PELL-MORDELL-GENERIC-INTEGRAL-MORDELL-WEIL-BASES, EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS |
 | [Elliptic surfaces over P1 and large class groups of number fields](https://arxiv.org/pdf/1811.08166) | paper | source_read | [arithmetic/sources/gillibert-levin-1811.08166v2.pdf](arithmetic/sources/gillibert-levin-1811.08166v2.pdf) :: Theorem 1.6 | 3 uses;  |
 | [Elman, Karpenko and Merkurjev, The Algebraic and Geometric Theory of Quadratic Forms](https://sites.ualberta.ca/~karpenko/publ/Kniga.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

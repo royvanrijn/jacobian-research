@@ -4652,7 +4652,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 332 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 333 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8178,6 +8178,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [A ninth for the three simultaneous class-rank restrictions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. Lower relative density at least 1/9 for (r(t),r(−3t),r(−6t))=(1,0,0). |
 | [Two sufficient averages for the simultaneous complete primary groups](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. The desired lower proportion is bounded below by (6) and (7). It is positive if the limsup mean cosine over cubic fields is below 1/2 or the limsup mean number of exact order-nine elements of K₂ of the reflected field is below 3/2. |
 | [Cancellation and matched local data for the mixed pairing](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | proved | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16. On the rank pair (1,0), C vanishes exactly for class number divisible by nine and D for the mirror fundamental unit locally a ninth power. At −31 the terms cancel. At −1399 and −5827 the marked local data through 27 agree but the scalar has opposite vanishing behavior. |
+| [All simultaneous ramified pairs at 61 and 8689 on the 431 Kummer surface](arithmetic/HECKE_KUMMER_TRACE.md) | proved | proved | For conductors 431 and 228442499, every pair of ramified chart targets at 61 and 8689 admits simultaneous approximation at arbitrary precision, including both orders of finite–origin and origin–close. The same P₀ of positive natural density, full real factor and infinitely many common positive-rank twists are retained under the boundary theorem’s analytic inputs. The valuation-one gap and full Brauer–Manin density remain open. |
 
 Tracked obligations (computed states):
 
@@ -8367,7 +8368,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md) — VERIFY-ARITH-K3-UNIFORM-BRAUER
 - **verification / open:** [Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.](arithmetic/K3_BRAUER_GROWTH.md) — VERIFY-ARITH-K3-BRAUER-GROWTH
 - **verification / open:** [Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md) — VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER
-- **mathematical / open:** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have density one?](arithmetic/HECKE_KUMMER_BOUNDARY.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
+- **mathematical / open:** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining zero products with a unit twist at 61 or 8689, including valuation one. Can the simultaneous full factors on either diagonal have density one?](arithmetic/HECKE_KUMMER_TRACE.md) — GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY
 - **verification / open:** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL
 - **verification / open:** [Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.](arithmetic/HECKE_KUMMER_19.md) — VERIFY-ARITH-HECKE-KUMMER-431-19
 - **verification / open:** [Independently verify the three connected kernels, the two uses of translation, the fixed-coordinate double covers and subgroup counts, and the shifted-prime sieve. Replay the direction tables and prime witnesses.](arithmetic/HECKE_KUMMER_INFINITE.md) — VERIFY-ARITH-HECKE-KUMMER-431-INFINITE
@@ -8436,6 +8437,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
+- **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 
 ## Combinatorics
 

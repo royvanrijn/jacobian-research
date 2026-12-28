@@ -6,7 +6,9 @@ Use the [two families and old regions](HECKE_KUMMER_UNIFORM.md)
 \(S_i,Y^i\), including the [mixed ramified enlargement](HECKE_KUMMER_UNIFORM.md#a-second-pencil-and-the-mixed-ramified-regions)
 for \(i=0\). Thus \(Y^1\) is the full nonzero Brauer diagonal at
 61 and 8689. On the zero diagonal \(Y^0\) specifies only the regions
-proved there.
+proved there. The [gluing pencil](HECKE_KUMMER_TRACE.md) extends
+the conclusion below to all pairs of ramified twists at the old
+places, with the same \(P_0\).
 
 **Theorem (Simultaneous full factors at positive density).**
 Without Dedekind ERH, for each \(i=0,1\) there is a subset
