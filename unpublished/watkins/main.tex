@@ -1878,8 +1878,7 @@ Colmez functor vanishes by PT \S4.4, contradicting
 This pairing descends to diagonal coinvariants, kills the
 central character relations by precomposition, and is nonzero
 since the annihilator of the image of \(f\) in \(\Pi\) is a
-proper closed invariant subspace. In particular use \(L\)
-itself here, including when it has dimension two. This proves
+proper closed invariant subspace. This proves
 nonvanishing for the sign of the permutation action at cubic
 inertia and for the spherical line on the supersingular
 crystalline disk of Khare--Wintenberger II,
@@ -3157,6 +3156,7 @@ subgroup is
 \[
                              B^2[F,C].                           \tag{Rel}
 \]
+Our convention is \([g,h]=ghg^{-1}h^{-1}\).
 Precisely, divide the free group by the squares of its Frattini
 subgroup and the commutators of that subgroup with the whole group.
 The six central coordinates are the three squares and three
@@ -3190,12 +3190,13 @@ These substitutions can be made in the fraction field of the
 complete local component with the Frobenius roots adjoined, since
 the difference of the roots is inverted only for the basis change.
 The series converge before that fixed denominator, or one can
-use a valuation centred at the closed point. Multiply \(C\) by
-the product of the iterated commutators of \(F\) with \(B\)
-corresponding to the positive powers in \(P/Q\). The \(j\)-fold
-commutator translates by \(T^j b\), and the product converges in
-the pro-2 group. This leaves the abelianization unchanged and
-gives the promised choice on every component. Formula (Rel)
+use a valuation centred at the closed point. Write \(P/Q=\sum_{j\ge1}a_j T^j\)
+and set \(W_0=B,\ W_{j+1}=[F,W_j]\). Conjugation by \(F\)
+multiplies a translation by \(1+T\), so \(W_j\) translates by
+\(T^j b\). Replace \(C\) by \(C\prod_{j\ge1} W_j^{a_j}\)
+in increasing order. The product terminates in each finite
+2-group quotient by nilpotence. It preserves the abelianization
+and cancels \(c\) on every distinct component. Formula (Rel)
 still holds.
 
 \subsection{The exceptional disk at a quadratic residual point}
@@ -3743,9 +3744,15 @@ Now (D) gives \(c\le3\) and \(g=1\) suffices. This proves the
 numerical test with \(h=0\).
 
 \section{A second division at split quaternionic points}\label{quat}
-The multiplicity calculation by itself gives only one division
-on each of two special-fibre components. We use the ramified
-quadratic self-twist to obtain another division on their quotient.
+The two factors of two come from different places. The ramified
+self-twist gives a quadratic equation with derivative twice a
+unit. On its quotient the special fibre has multiplicity one
+on each of two components. We will divide a differential by two
+there by showing that it vanishes on both. The difficulty is
+the component where all matrices are unipotent. On this cone
+a change of frame can scale all three nilpotent parts at once.
+This will let us read a trace congruence at its generic point
+from the single elliptic section.
 
 Take trivial local residue, fixed cyclotomic determinant and weights
 \(0,1\). Untwist exponent six locally to five throughout the local
@@ -3777,6 +3784,30 @@ cyclic calculation. The construction in this frame works also
 on a strict slice by an unramified coefficient extension.
 
 \subsection{The integral self-twist quotient}
+
+We first check that the locus with distinct Frobenius roots
+has just one component, including after completion. In the
+formal matrix coordinates at the identity, adjoin a line
+\(\ell\) and impose
+\[
+  C=I,\qquad \operatorname{im}(B-I)\subseteq\ell
+     \subseteq\ker(B-I),\qquad F\ell=\ell,\qquad \det F=1 .
+\]
+These conditions hold for some line at every distinct point by
+the choice of \(C\). The incidence scheme is projective over
+the spectrum of \(k[[B-I,C-I,F-I]]\), with closed fibre
+\(\mathbf P^1_k\). At every closed point its completed local
+ring is regular of dimension four. In a basis starting with
+the line, the parameters are the line coordinate, the two
+upper entries and the first diagonal entry of \(F\) minus one.
+Indeed \(B\) has diagonal \(1,1\) and \(F\) has reciprocal
+diagonal entries. This calculation also works over the residue
+field of any closed point. Every component meets the closed
+fibre by properness. Since that fibre is connected and distinct
+components cannot meet at a regular point, the scheme is
+irreducible. Its closed image has dimension at most four
+(lift chains of specializations by properness). As each
+distinct component has dimension four, there is only one.
 
 Write \(\epsilon(g)=(1-\eta(g))/2\), \(x=B_{11}\) in the global
 slicing basis of (J), and \(P=R^{\eta}\) for the fixed subring
@@ -3812,80 +3843,128 @@ The vertical height-one rings of \(P\) are DVRs with uniformizer 2.
 
 \subsection{Invariant trace functions}
 
-For any \(A\) lifting Frobenius with \(\eta(A)=1\) put
-\(S=\operatorname{tr} A\). We claim the following inclusion on the whole framed ring.
+We need to know where a divided trace takes its residue. Denote
+the scalar vertical prime of \(P\) by \(\mathfrak n\), and the
+distinct one by \(\mathfrak d\). They correspond to the primes
+upstairs by (Q2). We will prove that \(P\) is a domain and that
+every \(h\in P[1/2]\) invariant under formal changes of frame
+and regular at both vertical primes satisfies
 \[
-    \text{every twist-invariant polynomial in traces lies in }
-                         O[[S]] .                               \tag{Q3}
+           h(E)\in O,\qquad
+           \overline h_{\mathfrak n}=\overline{h(E)}
+             \quad\text{in } k\subseteq\kappa(\mathfrak n).      \tag{Q3}
 \]
-One can take \(A=F\) if \(\eta(F)=1\) and \(A=BF\) otherwise, keeping
-the original \(F\) in the group relation. In the compact
-calculation (E) take \(H=ZI\langle w\rangle\) and a stable
-lattice \(L\) in the two-dimensional inducing representation
-for the chosen extension. Its central character is trivial,
-so \(w^2=2I_2\) acts as one. Work over a splitting DVR \(O'\)
-with uniformizer \(\pi\) and residue field \(k'\). Set
+The bar on the left means reduction in the vertical DVR.
+On the right we first evaluate at the elliptic point in
+characteristic zero and then reduce. The two ingredients
+are finiteness over a power series ring and scaling on the cone.
+
+\paragraph{Integrality.}
+Let \(H\) be the coordinate ring of any irreducible component
+of \(P\). It is a complete flat local domain of dimension five
+by (Q2) and the generic dimension calculation. Its primes
+minimal over 2 are among the two just listed by catenarity,
+and at each the localization is the same DVR as for \(P\).
+An element of \(H[1/2]\) regular at these primes is integral
+over \(H\). Indeed, lifting parameters modulo two gives a finite
+inclusion \(A=O[[t_1,\ldots,t_4]]\hookrightarrow H\).
+Over \(A_{(2)}\) the element belongs to the finite semilocal
+algebra by testing at its maximal ideals. Its characteristic
+polynomial over \(\operatorname{Frac} A\) thus has coefficients
+in both \(A_{(2)}\) and \(A[1/2]\) by normality, hence in \(A\).
+
+\paragraph{Scaling.}
+Suppose this component contains \(\mathfrak n\) and the element
+is invariant under formal conjugation. Its residue there is
+constant. Indeed by (Q2) the residue field is the function
+field of the completed common nilpotent cone upstairs. Use
 \[
- U=(P'_{O'}\otimes_{O'} L)_I,\qquad
- U/(w-1)U=(P'_{O'}\otimes_{O'} L)_H .
+  B=I+bN_l,\quad C=I+cN_l,\quad F=I+fN_l,\qquad
+  N_l=g_l E_{12}g_l^{-1},\qquad
+  g_l=\begin{pmatrix}1&0\\l&1\end{pmatrix}.
 \]
-Here \(P'_{O'}=O'\otimes_O P'\) for the Steinberg projective
-and \(w\) acts diagonally. Restriction to \(I\) preserves
-compact projectivity by finite index in \(K\), and coefficient
-extension by adjunction. Thus \(U\) is torsion free and the
-coinvariant construction modulo \(\pi\) is exact in \(L/\pi\)
-(dualize to Hom from the reduced projective with fixed centre).
-Use \(\pi\) even if \(2\) is a higher power up to a unit.
+This embeds the cone ring into \(k[[l,b,c,f]]\). The
+parametrization is dominant on the ordinary cone, and degrees
+in its matrix entries remain distinct total degrees in \(b,c,f\)
+on completion. The residue belongs to this power series ring
+by integrality and normality.
 
-Since \(H/Z\) is pro-two, the two composition factors of
-\(L/\pi\) are trivial. Each resulting graded piece of \(U/\pi\)
-is free of rank two over \(k'[[S]][w]/(w^2-1)\) by (E),
-which uses any Frobenius lift modulo two. The sequence splits
-as modules over this ring. Lifting a basis gives
+The conjugations used here really act on the residue.
+Conjugation by a matrix of formal variables congruent to \(I\)
+at the origin commutes with the twist, hence acts on \(P\)
+with the variables adjoined. It preserves the extended minimal
+primes and the primes minimal over 2, since it is the identity
+at the origin. At a generic vertical point denominators outside
+the prime still have nonzero constant term in its residue field.
+Thus one can reduce the invariance identity there, then
+substitute series in \(T\) with zero constant term for the
+matrix increments. Conjugation by
+\(g_l\operatorname{diag}(1+T,1)g_l^{-1}\) multiplies \(b,c,f\)
+by \(1+T\). On the homogeneous part of degree \(j\) in these
+three variables it acts by the polynomial \((1+T)^j\).
+Comparing the coefficient of \(T^j\) kills this part for every
+\(j>0\), even in characteristic two. Conjugation by \(g_T\)
+translates \(l\) by \(T\), leaving only a constant in \(k\).
+
+\paragraph{Why the two primes lie on the same component.}
+If \(H\) had only the scalar vertical prime, every invariant
+\(a\in H\) would be constant. Subtract a lift in \(O\) of
+its constant residue and divide by two. The result is again
+regular at that DVR, hence integral by the first argument and
+again constant on reduction by the second. Iterating determines
+all digits in \(O\) since the DVR is separated and \(O\)
+complete. Apply this to \((\operatorname{tr}\rho(g))^2\) for
+every \(g\). On any component upstairs over \(H\), each trace
+would be algebraic over the coefficient field after inverting 2.
+
+Take a coefficient point there, for instance one over \(t_i=0\)
+in the finite parametrization above. The representation is
+absolutely irreducible by its inertial type. All trace
+differentials on this component vanish by separability.
+But a fixed-trace variation is inner. Indeed choose four group
+elements spanning the matrix algebra at the point. Pairing
+with them by trace recovers the coordinates of every group
+element and every product in this basis. Thus the variation
+of the basis is a derivation of the matrix algebra, hence
+inner. This gives only three tangent directions in a smooth
+framed germ of dimension four. Smoothness ensures that no
+other component contributes to this tangent space.
+Thus every component contains \(\mathfrak d\).
+Its local ring is a DVR, so there is only one component, and
+\(P\) is reduced.
+
+Finally \(P[h]\) is a finite domain over the complete local
+ring \(P\), hence local by lifting idempotents. Evaluation at
+\(E\) lands in \(O\) by integrality. Reduce this map modulo two.
+For the other map, reduction in the vertical DVR followed
+by the cone parametrization gives
 \[
-            U\simeq\big(O'[[S]][w]/(w^2-1)\big)^4 .
+  P[h]\longrightarrow\kappa(\mathfrak n)
+       \hookrightarrow\operatorname{Frac} k[[l,b,c,f]] .
 \]
-Indeed compact Nakayama gives surjectivity and torsion freeness
-allows repeated division of any relation by \(\pi\).
-Consequently the \(H\)-coinvariants are free of rank four over
-\(O'[[S]]\), without averaging over the two ends of the edge.
-
-Every coefficient lift of our sign pairs nontrivially with this
-module by the compact pairing applied to \(L\). At its central
-character the quotient has dimension at least two by the
-Cayley--Hamilton action and absolute irreducibility. Distinct
-characters at the same \(S\) give disjoint quotients by the
-Chinese remainder theorem for their central ideals. Hence at most two
-traces occur there. Outside the zero set of the trace of an
-\(\eta\)-odd Frobenius lift these are exactly a twist pair whenever
-there is one lift. There are infinitely many such \(S\), since
-on the distinct component of (Q1) both Frobenius traces agree
-and vary, and coefficient points are dense. For example finitely
-many values would give a monic polynomial vanishing there after
-multiplication by the odd trace and reduction.
-
-On these fibres any invariant trace polynomial acts by one scalar
-on the entire four-space. Its matrix over \(O'[[S]]\) is therefore
-scalar by Weierstrass preparation. At every lifted point its
-value is that scalar by the same pairing, hence the identity holds
-on \(R\) after extension by density. Since \(O[[S]]\to R\) is
-injective by variation modulo 2 and flatness, expansion in an
-integral basis containing 1 descends the identity. This proves (Q3).
+By integrality the image lies in \(k[[l,b,c,f]]\), so we can
+set all four variables to zero. This last step sends \(P\) to its closed point and
+leaves the constant residue of \(h\) unchanged. The two maps
+to \(k\) have the same kernel by locality and agree on the
+coefficient ring, which surjects onto \(k\). Hence they agree
+on \(h\). This proves (Q3).
 
 \subsection{A trace congruence at the scalar component}
 
-We need two inertia traces and one Frobenius trace. Take \(G=B\)
-or \(BC\). At the distinct generic vertical point of \(P\),
-\(\operatorname{tr}(G)/x\) reduces to zero by unipotence. Thus
-\((\operatorname{tr}G)^2\) belongs to \(4O[[S]]\) by (Q3).
-Indeed the map on residual series is injective there since \(S\)
-varies. At the elliptic point \(G=I+2D\) and
-\(\det G\equiv-1\bmod4\), so \(\operatorname{tr}D\) is odd and
-\(\operatorname{tr}G\) is divisible by four. Consequently
-\((\operatorname{tr}G)^2/4\) vanishes at \(2=S=0\). At the scalar
-vertical DVR we have \(S=0\) in the residue field and \(x^2\)
-is a unit. The valuation of \((\operatorname{tr}G/x)^2\) is
-therefore at least three, hence at least four. We have proved
+For \(G=B,BC\) the function \(\operatorname{tr}(G)/x\) belongs
+to \(P\) and vanishes at both generic vertical points modulo two
+by unipotence. Consequently
+\[
+             h=\frac{(\operatorname{tr}G)^2}{4}
+               =x^2\left(\frac{\operatorname{tr}G}{2x}\right)^2
+\]
+is regular at both DVRs and invariant under changes of frame.
+At the elliptic point \(G=I+2D\) and
+\(\det G\equiv-1\bmod4\), so \(\operatorname{tr}D\) is odd
+and \(\operatorname{tr}G\) is divisible by four. By (Q3) the
+residue of \(h\) at \(\mathfrak n\) is zero. Since \(x^2\)
+is a unit there, \(\operatorname{tr}G/(2x)\) also has residue
+zero. Thus at the scalar DVR
 \[
              \operatorname{tr}(B)/x,\quad
              \operatorname{tr}(BC)/x \in (4).                    \tag{Q4}
@@ -3925,9 +4004,10 @@ since \(y^2 I\in U_0\).
 The subgroup on the three matrices is finite. Reorder any word
 into three binary powers followed by the three central squares
 and three central commutators, each with exponent zero or one.
-It is also the full pro-2 image, since the kernel of reduction
-to this localized ring is closed by contraction to the original
-complete Noetherian ring. Hence (Rel) holds. By (Q4) and
+This finite subgroup is the full image. Indeed the kernel of
+reduction to this localized ring is closed by contraction to
+the original complete Noetherian ring. In the Hausdorff quotient
+the finite subgroup generated by the three images is dense. Hence (Rel) holds. By (Q4) and
 \(\det B=-1\), Cayley--Hamilton gives \(B^2=I\). It follows
 that \(F\) commutes with \(C\). As \(C_{12}\) is a unit at
 the generic point of the common nilpotent cone, \(e_2,Ce_2\)
@@ -3957,22 +4037,15 @@ vectors
                    X=E_{11},E_{12},E_{21},
 \]
 independent modulo two by (F).
-To construct a fourth, choose a unit three-row minor of these
-columns. Set those three entries of a generic tangent vector to
-zero. Take a nonzero vector on the remaining line by signed maximal
-minors of five independent conormal rows restricted to the six
-remaining coordinates, then divide by the common entry power
-of two, clearing denominators first. Projection to the chosen
-three entries splits the conjugations integrally, so this gives
-a basis of \(\mathcal T\). This is a construction from the
-generic equations, independent of generators for the integral
-ideal. The sign equation alone cannot be used for the last
-column.
+Choose three coordinates giving a unit minor of these columns.
+Projection onto them splits off their span in \(\mathcal T\).
+The kernel is free of rank one, and any generator gives a
+primitive fourth column by saturation. We will not need its
+entries.
 
 Let \(W=\mathcal T/2\) in the ambient binary tangent, and \(p\)
 the projection to the two off-diagonals on each generator.
-We now give forms that work without knowing the five chosen
-rows. Use the actual slicing basis with conjugate nonbinary
+Use the actual slicing basis with conjugate nonbinary
 axes. On \(W\) conjugation of coefficients interchanges the two
 off-diagonal lists up to units. This follows by descent of the
 rational elliptic representation and the sign condition, since
@@ -5654,7 +5727,10 @@ degrees or supply any premise of the proof.
 The Lean proofs check the maximal minor bound in
 Section~\ref{functional}, nilpotence for the inverse branches,
 the cone contribution and both final counts from their
-numerical hypotheses. For (Q5) they check the square and
+numerical hypotheses. For (Q3)--(Q4) they check the scaling
+identity degree by degree, the digit argument, agreement of
+the two closed specializations and the final divisibility,
+given the geometric inputs. For (Q5) they check the square and
 centrality formulas and deduce the trace implication from (Q4),
 \(\det B=-1\), invertibility of \(C_{12}\) and \(B^2FC=CF\).
 For (Q7) they verify the three coordinate tests modulo scalars.

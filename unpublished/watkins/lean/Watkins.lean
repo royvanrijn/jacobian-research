@@ -1,3 +1,7 @@
+import Mathlib.Algebra.Polynomial.Eval.Defs
+import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.Notation
@@ -126,6 +130,102 @@ theorem cyclicCount (s loss d r u depths c g h nullity base target : ℤ)
     (hl : c - g - h ≤ 2) (hw : base + loss ≤ target) :
     s ≤ target ∧ s + u - 1 + (depths-r) ≤ target := by
   omega
+
+section Residues
+
+/-- Group the terms in b,c,f by total degree. Each scaling factor
+is polynomial in T, so the specialization T = -1 is coefficientwise. -/
+theorem coneScaling {A : Type*} [CommRing A] (f : PowerSeries A)
+    (invariant : PowerSeries.rescale (1 + Polynomial.X)
+      (PowerSeries.map (Polynomial.C : A →+* Polynomial A) f) =
+      PowerSeries.map (Polynomial.C : A →+* Polynomial A) f) :
+    f = PowerSeries.C (PowerSeries.constantCoeff f) := by
+  rw [← PowerSeries.rescale_zero_apply]
+  ext n
+  have h := congrArg (PowerSeries.coeff n) invariant
+  rw [PowerSeries.coeff_rescale, PowerSeries.coeff_map] at h
+  have e := congrArg (Polynomial.eval (-1)) h
+  rw [PowerSeries.coeff_rescale]
+  simpa using e.symm
+
+
+/-- In a component having only the scalar vertical prime, take A to be
+its vertical DVR and S the invariant elements in H[1/2] regular there.
+The geometric input is the digit step. No completeness of A is needed. -/
+theorem invariantDigits {O A : Type*} [CommRing O] [CommRing A]
+    (i : O →+* A) (p : O)
+    [IsPrecomplete (Ideal.span {p}) O]
+    [IsHausdorff (Ideal.span {i p}) A]
+    (S : Set A) (step : ∀ x : S, ∃ d : O, ∃ y : S, x.val = i d + i p * y.val)
+    (x : S) : ∃ c : O, x.val = i c := by
+  classical
+  choose d next h using step
+  let z : ℕ → S := Nat.rec x (fun _ a => next a)
+  let f : ℕ → O := Nat.rec 0 (fun n b => b + p ^ n * d (z n))
+  have hs (n : ℕ) : f (n+1) = f n + p ^ n * d (z n) := rfl
+  have approx (n : ℕ) : x.val = i (f n) + (i p) ^ n * (z n).val := by
+    induction n with
+    | zero => simp [f, z]
+    | succ n ih =>
+      calc
+        x.val = i (f n) + (i p) ^ n * (z n).val := ih
+        _ = _ := by
+          rw [h (z n), hs, map_add, map_mul, map_pow, pow_succ]
+          change _ = _ + _ * (next (z n)).val
+          ring
+  have compatible {m n : ℕ} (hmn : m ≤ n) : p ^ m ∣ f m - f n := by
+    induction n, hmn using Nat.le_induction with
+    | base => simp
+    | succ n hn ih =>
+      rw [hs, ← sub_sub]
+      exact dvd_sub ih (dvd_mul_of_dvd_left (pow_dvd_pow p hn) _)
+  obtain ⟨c, hc⟩ := IsPrecomplete.prec' (I := Ideal.span {p}) f (by
+    intro m n hmn
+    rw [SModEq.sub_mem, Ideal.smul_eq_mul, Ideal.mul_top,
+        Ideal.span_singleton_pow, Ideal.mem_span_singleton]
+    exact compatible hmn)
+  refine ⟨c, (IsHausdorff.eq_iff_smodEq (I := Ideal.span {i p})).mpr ?_⟩
+  intro n
+  specialize hc n
+  rw [SModEq.sub_mem, Ideal.smul_eq_mul, Ideal.mul_top,
+      Ideal.span_singleton_pow, Ideal.mem_span_singleton] at hc ⊢
+  obtain ⟨t, ht⟩ := hc
+  refine ⟨i t + (z n).val, ?_⟩
+  have eq := congrArg i ht
+  rw [map_sub, map_mul, map_pow] at eq
+  rw [approx n, add_sub_right_comm, eq, mul_add]
+
+/-- Two closed specializations of the finite local algebra P[h]
+agree if each residue scalar has a common lift. -/
+theorem closedResidues {A k : Type*} [CommRing A] [IsLocalRing A] [Field k]
+    (f g : A →+* k) (lift : ∀ a : k, ∃ b : A, f b = a ∧ g b = a) (x : A) :
+    f x = g x := by
+  by_contra hn
+  obtain ⟨a, fa, ga⟩ := lift (g x)
+  obtain ⟨b, fb, _⟩ := lift (f x - g x)⁻¹
+  rcases IsLocalRing.isUnit_or_isUnit_one_sub_self ((x - a) * b) with h | h
+  · have ne := (h.map g).ne_zero
+    simp [ga] at ne
+  · have ne := (h.map f).ne_zero
+    simp [fa, fb, mul_inv_cancel₀ (sub_ne_zero.mpr hn)] at ne
+
+/-- Transfer the zero residue of the squared half-trace. In the
+vertical DVR u is the unit x² and 2d is the normalized trace. -/
+theorem dividedTrace {A k K V : Type*} [CommRing A] [IsLocalRing A] [Field k]
+    [Field K] [CommRing V] (f g : A →+* k) (lift : ∀ a : k, ∃ b : A, f b = a ∧ g b = a)
+    (j : k →+* K) (r : V →+* K) (ker : ∀ v, r v = 0 → 2 ∣ v) (u d : V) (hu : IsUnit u)
+    (h : A) (zero : f h = 0) (scalar : j (g h) = r u * r d ^ 2) :
+    (4 : V) ∣ 2 * d := by
+  rw [← closedResidues f g lift h, zero, map_zero] at scalar
+  have hd : r d = 0 := by
+    by_contra hne
+    exact mul_ne_zero (hu.map r).ne_zero (pow_ne_zero 2 hne) scalar.symm
+  obtain ⟨t, ht⟩ := ker d hd
+  refine ⟨t, ?_⟩
+  rw [ht]
+  ring
+
+end Residues
 
 section Quaternionic
 open Matrix
@@ -262,6 +362,10 @@ theorem projectorDenominator (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V 
 end Homology
 
 
+#print axioms coneScaling
+#print axioms invariantDigits
+#print axioms closedResidues
+#print axioms dividedTrace
 #print axioms projectorIdentity
 #print axioms projectorDenominator
 #print axioms conjugationRows

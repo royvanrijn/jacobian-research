@@ -173541,12 +173541,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+              "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
               "locator": "Proposition (Quaternionic volume form)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+              "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
               "locator": "What the unmarked joint order measures"
             }
           ]
@@ -173570,7 +173570,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-              "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+              "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
               "locator": "Theorem (Cyclic cubic bound)."
             }
           ]
@@ -173695,27 +173695,27 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -533739,7 +533739,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Theorem (Cyclic cubic bound)."
           }
         ],
@@ -533779,7 +533779,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Global comparison"
           },
           {
@@ -537666,7 +537666,7 @@
       {
         "id": "SRC-HECKE-WATKINS-QUATERNIONIC",
         "title": "Self-twist quotient, integral forms and cyclic global comparison",
-        "scope": "The split defect-eight proof uses the fixed-sign special cycle, invariant traces, the class-two group relation and two possible tangent projections. A canonical cocycle suffices in the invariant complex.",
+        "scope": "The split defect-eight proof uses the fixed-sign special cycle, conjugation on the common nilpotent cone and rigidity of a fixed trace at a smooth characteristic-zero point. The residue of the squared half-trace, the class-two relation and the two tangent projections give the form. A canonical cocycle suffices in the invariant complex.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -537676,32 +537676,32 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Three generators"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "The integral self-twist quotient"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Invariant trace functions"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "A trace congruence at the scalar component"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "The fourth direction and a weight-zero form"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Global comparison"
           }
         ]
@@ -537724,7 +537724,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Cycle comparison"
           },
           {
@@ -537747,7 +537747,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-            "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+            "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
             "locator": "Cycle comparison"
           }
         ]
@@ -832789,9 +832789,6 @@
           "EXT-HECKE-WATKINS-ODD-TYPES",
           "EXT-HECKE-WATKINS-INERTIAL-TYPES",
           "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
-          "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
-          "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
-          "ARITH-HECKE-WATKINS-EDGE-COINVARIANTS",
           "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-INDEX",
           "ARITH-HECKE-WATKINS-SPLIT-LATTICES",
           "SRC-HECKE-WATKINS-WILD-TWO"
@@ -832801,7 +832798,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+          "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
           "locator": "Proposition (Quaternionic volume form)."
         }
       },
@@ -832829,7 +832826,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+          "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
           "locator": "Global comparison"
         }
       },
@@ -832843,7 +832840,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+          "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
           "locator": "Theorem (Cyclic cubic bound)."
         }
       },
@@ -986088,7 +986085,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+              "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -992261,7 +992258,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "915bf7e7f179f7b7aba8c11af7df3b75f56b3c9aaa19afec734583855cf1a398",
+          "sha256": "37e3d72746422f9090003ebf000815584a471c709016d1021c1b610a4addfac9",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -992275,7 +992272,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "720fc09417a6f65ad4f8bcd568f4b98e129b2e166db55b5715b4687406e07875",
+          "sha256": "ab8a95909163d0f9443a3bd1022ff5bcc2f77c6dd538fbd29e795bf5a1ce40e3",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -992289,20 +992286,21 @@
         },
         {
           "path": "../unpublished/watkins/lean/Watkins.lean",
-          "sha256": "216168508a5d846efad7bf992fb15226be10a22966a38f9820b2a4cf4674301e",
+          "sha256": "9ad5f0727886db4f8387c52df94453ccc0e57d943b800287c4bb71d0e168d1ca",
           "role": "formal-support",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
             "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
             "ARITH-HECKE-WATKINS-WILD-S3",
-            "ARITH-HECKE-WATKINS-RANK"
+            "ARITH-HECKE-WATKINS-RANK",
+            "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Fourteen auxiliary results on minors, nilpotence, quaternionic trace congruences, counts and projector denominators. No formal proof of the global theorem.",
+          "explanation": "Eighteen auxiliary results on minors, nilpotence, scaling, successive residues, quaternionic trace congruences, counts and projector denominators. No formal proof of the geometric inputs or global theorem.",
           "statements": [
             {
               "locator": "detOfRank",
@@ -992338,6 +992336,30 @@
               "locator": "cyclicCount",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CYCLIC-BOUND"
+              ]
+            },
+            {
+              "locator": "coneScaling",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
+              ]
+            },
+            {
+              "locator": "invariantDigits",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
+              ]
+            },
+            {
+              "locator": "closedResidues",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
+              ]
+            },
+            {
+              "locator": "dividedTrace",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM"
               ]
             },
             {
@@ -992412,7 +992434,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "a6de2b05717727721da9e06b2eeab23634c57082ce97fb2a95c614c5a9c11818",
+          "sha256": "2e08ea6fa7a59b422734063536a372978a96f6ddbdde5beee48b07bc00f6878f",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -992435,7 +992457,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Conditional Selmer estimate and rank corollary with Tang. Includes the unrestricted-to-fixed determinant cycle calculation, compact pairing, rank-four lattice, propagation and survival over the local pseudo-base. Comparison with Allen and exact projectors at two levels.",
+          "explanation": "Conditional Selmer estimate and rank corollary with Tang. Includes the unrestricted-to-fixed determinant cycle calculation, compact pairing, invariant residues on the nilpotent cone, propagation and survival over the local pseudo-base. Comparison with Allen and exact projectors at two levels.",
           "statements": [
             {
               "locator": "main",
@@ -992486,7 +992508,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "6a8792023d91edbe3368254858539527ae9d7445db5d00d1a6125da1da3250bd",
+          "sha256": "3033ed72c062a4b67a13f6940bc903f08ba01f7c29d997285070d1b81dea8c34",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -992668,7 +992690,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "be8c7588c1e8015a940aaa8857a85d8de2c96d6753597e3a0743c0fa175dd25e",
+          "sha256": "f872658c7e8635b642cef0e39f4df2ffe936db113d666392b065169f0805717c",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -1340104,7 +1340126,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_QUATERNIONIC.md",
-          "sha256": "037c9d54f53e5061b5c90f16446b421f52bddab3050a01444b51b39e2f8775de",
+          "sha256": "ff71b690168f62dbc2a77550da4e70296b6a6f33f6293beedbf75f8f1e609318",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-QUATERNIONIC-FORM",
@@ -1340117,7 +1340139,6 @@
             "ARITH-HECKE-SCALAR-RAISES",
             "ARITH-HECKE-WATKINS-CYCLIC-EIGENLINE",
             "ARITH-HECKE-WATKINS-DYADIC-TRIPLES",
-            "ARITH-HECKE-WATKINS-EDGE-COINVARIANTS",
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-CYCLIC",
             "ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-INDEX",
@@ -1340125,11 +1340146,9 @@
             "ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS",
             "EXT-HECKE-GENERIC-ADJOINT",
             "EXT-HECKE-SAITO-COMPATIBILITY",
-            "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
             "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
             "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
             "EXT-HECKE-WATKINS-INERTIAL-TYPES",
-            "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
             "SRC-HECKE-WATKINS-ADDITIVE",
             "SRC-HECKE-WATKINS-CYCLIC",
             "SRC-HECKE-WATKINS-LOCAL-DEFECT",
@@ -1340139,7 +1340158,7 @@
             "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "The fixed-sign self-twist quotient gives a canonical form in both tangent cases. A separate sign mark and the invariant complex give the cyclic bound.",
+          "explanation": "On the one-sign quotient the residue of an invariant regular at both vertical primes is constant on the nilpotent cone. The resulting trace congruences give an integral form for both tangent projections. A separate sign mark and the invariant complex give the cyclic bound.",
           "statements": [
             {
               "locator": "Theorem (Cyclic cubic bound).",
