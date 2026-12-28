@@ -68630,7 +68630,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 328 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 329 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69160,7 +69160,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.
 
-**Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
+**Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.
 
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
@@ -118088,6 +118088,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Only the doubled side needs a rank input beyond Smith. Zero divisible two-primary corank there suffices. Alternative via the accepted low-corank converse at three. No independent audit of either preprint proof chain.
 
+### ARITH-HECKE-THREE-SELMER-SHA-ROOTS
+
+[Square-root means of \|Sha\[3\]\| on the two twists are 2 and 4/3](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. At t the mean is 2 with no Sha finiteness input. At 2t it is 4/3 using rank one for almost all doubles of dyadic corank one. For each fixed power strictly between zero and one the mean absolute difference from the corresponding power of the rank-normalized Selmer size tends to zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Hölder comparison. The doubled side uses the accepted October converse at two or the December finiteness theorem. Restricting that input to three-Selmer dimension one would not suffice.
+
+### ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS
+
+[All fixed two-Selmer size moments stay bounded under either three-Selmer weight](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For each fixed a>0 and i in {1,2}, the mean of |Sel₃(E_it)| times max(|Sel₂(E_t)|, |Sel₂(E_2t)|)^a is bounded uniformly in X. No finiteness of Sha is used.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by a sieve on prime factors and local squareclasses followed by a codimension comparison. No assertion that the full weighted two-Selmer distribution agrees with the unweighted one.
+
+### ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF
+
+[Weighted dyadic corank exceptions below a growing class-group cutoff](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For some c>0 and L=√(log log log X), the mean normalized three-Selmer weight on dyadic corank above the parity minimum and h_i≤exp(cL) is O(exp(−cL)). Both square-root means have errors of that order with the corank-one input at two for the double.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Smith II for the full S₃ two-division field, with the transition defined by alternating matrices. Only the square-root error for the double needs the corank-one input.
+
+### ARITH-HECKE-THREE-SELMER-SHA-CRITERION
+
+[Bounds for the full Sha\[3\] means and a criterion at fixed two-Selmer dimension](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. Every limit point lies in [5,6] at t and [7/3,22/9] at 2t. The second row uses rank at least one everywhere and one almost always. Attainment of each right endpoint as the mean is equivalent to negligible independent cubic pairs on excess rank for every fixed two-Selmer dimension. The marked count (15) is equivalent. Under dyadic finiteness one may test excess corank.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal equivalences and bounds only. Neither endpoint equality nor existence of the full means follows. Two-primary finiteness on the double suffices for its rank assumptions.
+
 ### ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA
 
 [Full three-Selmer dimensions in the two ramified squareclasses](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
@@ -120492,6 +120548,7 @@ Tracked obligations from the catalogue:
 | ARITH-C12-COPRIME-LEADING | claim | proved / complete | For every sufficiently large N=2 mod 12, the ordered numerical-pair count with a,b in C12 and gcd(a,b)=1 equals A12 J12(N) P12(N) N/(log N)^(3/2) times (1+O((log N)^(-1/65536))), uniformly in all target valuations; P12(N)=product_(p\|N,p=1 mod 12)(1-1/p). Other residue classes have zero count. This is a deduction from the target-uniform unrestricted C12 theorem, with the same analytic dependencies and no numerical onset. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Coprime summands: C12CoprimeCorrelation S.C1-S.C4 and its Mobius divisor-tail proof |
 | ARITH-SPLITTING-ORDINARY-BASIS-ORDER | claim | proved / partial | For proper H, C_H union{0} has exact asymptotic basis order min{s>=2: union_(j=2..s)jH=Z/L}, with d+1<=order<=L+1. Full H gives order2 ifLpower2, else3. For every q>=3, {0}unionC_q has exact orderlcm(2,q)+1: C4order5, C3order7, C12order13. A finite residue algorithm determines the order; no integer cutoff or exact initial exception list follows. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingOrdinaryBasisOrder G.8-G.9, finite algorithm and exact examples |
 | ARITH-SPLITTING-RELATIVE-BASIS-ORDER | claim | proved / partial | For subgroup H and C_H, put d=gcd(L,{h-1}), m=L/d, S=(H-1)/d. The exact least k>=2 covering every sufficiently large N=kmodd is min{k>=2:kS=Z/m}<=max(2,m-\|H\|+1). Every fixed later order also works. For H={+/-1}, evenL>=8, order=L/2-1, so no universal relative order. All claims are eventual, fixed-parameter consequences of Goldbach existence. | [arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md](arithmetic/SPLITTING_SEMIGROUP_LOCAL_GLOBAL.md): Theorem SplittingRelativeBasisOrder G.7; increasing sumsets and sharp +/-1 family |
+| ARITH-HECKE-THREE-SELMER-SMALL-PRIMES | claim | proved / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³. For y=X^(1/u)≥5 and u≥2, match the law of (m,t mod 24m²), m the product of primes dividing t up to y. Total variation from uniform counting is O(exp(−cu log u)+X^(−c)) under either normalized weight. | [arithmetic/HECKE_THREE_SELMER_AVERAGES.md](arithmetic/HECKE_THREE_SELMER_AVERAGES.md): Lemma (Small prime factors and local squareclasses), (8) |
 | ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29 | claim | open / partial | For E=X_0(11), Cremona 11a1 (LMFDB 11.a2), negative squarefree radicands d with gcd(d,55)=1 and (d/11)=-1, X>=2 and every epsilon>0, sum_(\|d\|<=X) \|Sel_5(E^(d)/Q)\|^2 <<_epsilon X^(59/29+epsilon). This route requires the open uniform occupancy estimate through the fifth-torsion fourth moment. The separate pointwise bound bypasses occupancy. | [arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md](arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md): Conditional occupancy improvement, Corollary (Conditional five-Selmer second moment), (7) |
 | ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS | claim | conditional / partial | Under (P5), arbitrary abelian kernels of order n=5^j, 1<=j<=6, have exponents 2Theta/(n-1), Theta/n up to epsilon with Theta the improved imaginary jth moment. In degree 125 and regular degree 250 these are 11/403 and 22/1625. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Higher moments and mixed moments, Powers of the combined group |
 | ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST | claim | conditional / partial | Under (P5) the negative h3 h5^2 moment has exponent 297/208, and the negative h15^k moment has exponent Theta(k) with A(k)=1+(k-2/3)39/92, 1<=k<=6. Allow epsilon throughout. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Higher moments and mixed moments, Powers of the combined group |
@@ -121939,7 +121996,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; proved / discharged): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
-- **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.
+- **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion.
+- **GOAL-ARITH-THREE-SHA-WEIGHTED-RANK** (mathematical; open): Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For each i=1,2 and every fixed k, do the marked triples (15) with two-Selmer dimension k and dyadic corank ≥ e_i+2 number o(X)? This would give the full Sha[3] means 6 and 22/9 using dyadic finiteness.
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND** (mathematical; open): Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER** (verification; open): Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.
 - **GOAL-ARITH-GU-LI-THREE-EXPONENT** (mathematical; open): For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?
@@ -122196,7 +122254,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
-- **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+- **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
+- **GOAL-ARITH-THREE-SHA-WEIGHTED-RANK — mathematical; open.** [For each i=1,2 and every fixed k, do the marked triples (15) with two-Selmer dimension k and dyadic corank ≥ e_i+2 number o(X)? This would give the full Sha\[3\] means 6 and 22/9 using dyadic finiteness.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
 - **GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND — mathematical; open.** [Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six?](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER — verification; open.** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **GOAL-ARITH-GU-LI-THREE-EXPONENT — mathematical; open.** [For the Gu–Li twist A, determine e≥2 in Sha(A)\[3^∞\]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](arithmetic/HECKE_GU_LI_TWISTS.md)

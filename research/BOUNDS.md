@@ -1475,6 +1475,12 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-HECKE-THREE-SELMER-PROGRESSION | proved | Mean full three-Selmer size at 2t | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | exact: 22/3 |  |
 | ARITH-HECKE-THREE-SELMER-PROGRESSION | proved | Lower density of Selmer dimensions (2,1) | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | lower: 1/4 |  |
 | ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY | proved | Lower density of ranks (0,1) and Sha[3] dimensions (2,0) | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | lower: 1/4 |  |
+| ARITH-HECKE-THREE-SELMER-SHA-ROOTS | proved | Mean square root of \|Sha(E_t)[3]\| | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³ | exact: 2 |  |
+| ARITH-HECKE-THREE-SELMER-SHA-ROOTS | proved | Mean square root of \|Sha(E_{2t})[3]\| | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³, using rank one for almost all doubles of dyadic corank one | exact: 4/3 |  |
+| ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS | proved | Three-Selmer weighted tail of the maximum two-Selmer dimension ≥ k | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³, each fixed a>0 and either weight | upper: O_a(2^(−ak)) |  |
+| ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF | proved | Normalized three-Selmer mass on excess dyadic corank below the cutoff | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³, h_i≤exp(c√(log log log X)) for some c>0 | upper: O(exp(−c√(log log log X))) |  |
+| ARITH-HECKE-THREE-SELMER-SHA-CRITERION | proved | Limit points of the mean \|Sha(E_t)[3]\| | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³ | range: [5,6] |  |
+| ARITH-HECKE-THREE-SELMER-SHA-CRITERION | proved | Limit points of the mean \|Sha(E_{2t})[3]\| | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E_u given by y²=x³+16u³, with dyadic finiteness on the doubles | range: [7/3,22/9] |  |
 | ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT | proved | Mean (A−1)(B−1) | Fixed sign and positive-density congruence restrictions on fundamental D split at 3, by \|D\|. A and B as in the two tests lemma. | exact: 1/3 |  |
 | ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN | proved | Mean full three-Selmer size at t | Squarefree nonzero t of both signs ordered by \|t\|, E:y²=x³+16 | exact: 58/9 |  |
 | ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN | proved | Mean full three-Selmer size at t | Squarefree nonzero t positive ordered by \|t\|, E:y²=x³+16 | exact: 19/3 |  |

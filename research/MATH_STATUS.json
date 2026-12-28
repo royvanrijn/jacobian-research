@@ -174066,7 +174066,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
               "locator": "Theorem (Simultaneous small Selmer groups).** For \\(t<0\\) squarefree,"
             }
           ],
@@ -174110,7 +174110,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
               "locator": "Corollary (Simultaneous asymmetry).** On the same progression, the"
             }
           ],
@@ -174120,6 +174120,146 @@
               "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E:y²=x³+16",
               "sense": "lower",
               "expression": "1/4"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+          "title": "Square-root means of |Sha[3]| on the two twists are 2 and 4/3",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. At t the mean is 2 with no Sha finiteness input. At 2t it is 4/3 using rank one for almost all doubles of dyadic corank one. For each fixed power strictly between zero and one the mean absolute difference from the corresponding power of the rank-normalized Selmer size tends to zero.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Hölder comparison. The doubled side uses the accepted October converse at two or the December finiteness theorem. Restricting that input to three-Selmer dimension one would not suffice.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "locator": "Theorem (Square-root means), (5)–(7)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Mean square root of |Sha(E_t)[3]|",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³",
+              "sense": "exact",
+              "expression": "2"
+            },
+            {
+              "quantity": "Mean square root of |Sha(E_{2t})[3]|",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³, using rank one for almost all doubles of dyadic corank one",
+              "sense": "exact",
+              "expression": "4/3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+          "title": "All fixed two-Selmer size moments stay bounded under either three-Selmer weight",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For each fixed a>0 and i in {1,2}, the mean of |Sel₃(E_it)| times max(|Sel₂(E_t)|, |Sel₂(E_2t)|)^a is bounded uniformly in X. No finiteness of Sha is used.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by a sieve on prime factors and local squareclasses followed by a codimension comparison. No assertion that the full weighted two-Selmer distribution agrees with the unweighted one.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "locator": "Theorem (Mixed Selmer moments), (9)–(11)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Three-Selmer weighted tail of the maximum two-Selmer dimension ≥ k",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³, each fixed a>0 and either weight",
+              "sense": "upper",
+              "expression": "O_a(2^(−ak))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF",
+          "title": "Weighted dyadic corank exceptions below a growing class-group cutoff",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For some c>0 and L=√(log log log X), the mean normalized three-Selmer weight on dyadic corank above the parity minimum and h_i≤exp(cL) is O(exp(−cL)). Both square-root means have errors of that order with the corank-one input at two for the double.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Smith II for the full S₃ two-division field, with the transition defined by alternating matrices. Only the square-root error for the double needs the corank-one input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "locator": "Corollary (A growing cutoff), (12)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Normalized three-Selmer mass on excess dyadic corank below the cutoff",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³, h_i≤exp(c√(log log log X)) for some c>0",
+              "sense": "upper",
+              "expression": "O(exp(−c√(log log log X)))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THREE-SELMER-SHA-CRITERION",
+          "title": "Bounds for the full Sha[3] means and a criterion at fixed two-Selmer dimension",
+          "state": "proved",
+          "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. Every limit point lies in [5,6] at t and [7/3,22/9] at 2t. The second row uses rank at least one everywhere and one almost always. Attainment of each right endpoint as the mean is equivalent to negligible independent cubic pairs on excess rank for every fixed two-Selmer dimension. The marked count (15) is equivalent. Under dyadic finiteness one may test excess corank.",
+          "canonical_source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal equivalences and bounds only. Neither endpoint equality nor existence of the full means follows. Two-primary finiteness on the double suffices for its rank assumptions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+              "locator": "Proposition (Full-mean criterion), (13)–(15) and Counting the remaining weight"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limit points of the mean |Sha(E_t)[3]|",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³",
+              "sense": "range",
+              "expression": "[5,6]"
+            },
+            {
+              "quantity": "Limit points of the mean |Sha(E_{2t})[3]|",
+              "domain": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³, with dyadic finiteness on the doubles",
+              "sense": "range",
+              "expression": "[7/3,22/9]"
             }
           ]
         },
@@ -174142,7 +174282,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
               "locator": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has"
             }
           ]
@@ -174166,7 +174306,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
               "locator": "Lemma (Two tests at three).** Fix a sign and a positive-density"
             }
           ],
@@ -174198,7 +174338,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-              "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+              "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
               "locator": "Theorem (Complete mean).** The mean of \\(3^{s(t)}\\) is \\(58/9\\)."
             }
           ],
@@ -176378,7 +176518,13 @@
         {
           "node": "VERIFY-ARITH-THREE-SELMER-AVERAGES",
           "kind": "verification",
-          "question": "Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.",
+          "question": "Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion.",
+          "source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md"
+        },
+        {
+          "node": "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK",
+          "kind": "mathematical",
+          "question": "For each i=1,2 and every fixed k, do the marked triples (15) with two-Selmer dimension k and dyadic corank ≥ e_i+2 number o(X)? This would give the full Sha[3] means 6 and 22/9 using dyadic finiteness.",
           "source": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md"
         },
         {
@@ -176701,7 +176847,7 @@
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
-        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
+        "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.",
@@ -177137,6 +177283,7 @@
         "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
         "VERIFY-ARITH-THREE-SELMER-DOUBLING",
         "VERIFY-ARITH-THREE-SELMER-AVERAGES",
+        "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK",
         "GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND",
         "VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER",
         "GOAL-ARITH-GU-LI-THREE-EXPONENT",
@@ -534830,6 +534977,78 @@
         ]
       },
       {
+        "id": "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+        "title": "Uniform first and second three-torsion moments on discriminant congruences",
+        "scope": "For either sign and arbitrary residue sets modulo N among fundamental discriminants up to X, (70) compares the sum of h² to the number times 1+4/ν+1/ν² with error O(N^A X^(1−δ)). Equation (68) gives the oriented first cubic count with the same type of error.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+            "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+            "locator": "Bhargava 2612.02815v1, Theorem 32 (68), (70), pp. 58–59, and §17.6, pp. 63–64"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES",
+        "title": "Smith’s fixed-point moments and quantitative dyadic twist law",
+        "scope": "For the elliptic two-primary module over Q with S₃ two-division group, Theorem 2.6 bounds each fixed g-th moment of two-Selmer size after dividing by the maximum Tamagawa ratio. For each local choice the favored alternating rank-sequence law in Theorem 2.14 has absolute error sum at most exp(−c√(log log log H)). Height omits the fixed places. No three-Selmer weights in either input.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/smith-twist-families-ii-2207.05143v2.pdf",
+            "sha256": "d8f2b5f5d033d7163d292da86d794f4a3e2b780755c5eebb6f3ce093a68abcee",
+            "locator": "Smith II v2, Notation 2.1, Definitions 2.2, 2.4, Theorem 2.6, Case 2.13, Theorem 2.14, §3.1 Example 3.3, §§9–10"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+        "title": "Small prime divisors and the remaining unit residues under three-Selmer weight",
+        "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For y=X^(1/u)≥5 and u≥2, match the law of (m,t mod 24m²), m the product of primes dividing t up to y. Total variation from uniform counting is O(exp(−cu log u)+X^(−c)) under either normalized weight.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "locator": "Lemma (Small prime factors and local squareclasses), (8)"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK",
+        "title": "Full three-Selmer mass on exceptional dyadic coranks",
+        "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|, E_u given by y²=x³+16u³. For each i=1,2 and every fixed k, do the marked triples (15) with two-Selmer dimension k and dyadic corank ≥ e_i+2 number o(X)? This would give the full Sha[3] means 6 and 22/9 using dyadic finiteness.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "locator": "Open question (Weighted rank exceptions), after (15)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Control the marked orbits above the growing cutoff at fixed two-Selmer dimension, beginning with dimension two and corank two at t. The small-prime estimate loses the local conditions at the remaining primes."
+      },
+      {
         "id": "EXT-ARITH-KMR-THREE-KUMMER",
         "title": "Tate orthogonality for elliptic three-Kummer images",
         "scope": "For the Weil pairing on E[3] the symmetric local Tate form is perfect, the usual Kummer spaces are isotropic and the pairings of global classes sum to zero. KMR v4 at p=3 on each fixed elliptic curve over Q, using the trivial twisting character.",
@@ -534867,8 +535086,8 @@
       },
       {
         "id": "VERIFY-ARITH-THREE-SELMER-AVERAGES",
-        "title": "Review the exact twist means and simultaneous Sha asymmetry",
-        "scope": "Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.",
+        "title": "Review the twist means, weighted rank estimates and simultaneous Sha asymmetry",
+        "scope": "Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition. Check the block sieve, weighted tail, growing cutoff and fixed-dimension marked criterion.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -534877,8 +535096,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-            "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
-            "locator": "Progression, local images, two tests at three and assembly"
+            "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+            "locator": "Progression, local images, two tests at three, assembly, weighted moments and the full-mean criterion"
           }
         ],
         "gap_kind": "verification",
@@ -828977,7 +829196,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "The progression and the two discriminants, including the inverse D′ ↦ −D′/24"
         }
       },
@@ -828995,7 +829214,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "From Selmer dimensions to Sha, dyadic coranks and the doubled primary part"
         }
       },
@@ -829014,8 +829233,112 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "From Selmer dimensions to Sha, alternative via three-primary corank one on the double"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-ROOTS-CONVERSE",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "EXT-ARITH-NEKOVAR-FERMAT-SIGN",
+          "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "Square roots and exceptional ranks, (5)–(7), corank-one converse at two"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-ROOTS-FINITENESS",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "EXT-ARITH-NEKOVAR-FERMAT-SIGN",
+          "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO",
+          "EXT-COFINITE-SHA-PRIMARY-STRUCTURE",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "Square roots and exceptional ranks, (5)–(7), finiteness route"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-SMALL-PRIMES",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "Small prime factors and local squareclasses, (8), block truncation and the product tail"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-MIXED-MOMENTS",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "Mixed Selmer moments, (9)–(11), common Kummer subspace and summation"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-GROWING-CUTOFF",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+          "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES",
+          "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+          "EXT-ARITH-NEKOVAR-FERMAT-SIGN",
+          "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "A growing cutoff, (12), parity and the alternating rank sequence"
+        }
+      },
+      {
+        "id": "RULE-THREE-AVERAGE-SHA-CRITERION",
+        "premises": [
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "EXT-ARITH-NEKOVAR-FERMAT-SIGN",
+          "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO",
+          "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+          "EXT-COFINITE-SHA-PRIMARY-STRUCTURE",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-THREE-SELMER-SHA-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
+          "locator": "Full-mean criterion, (13)–(15), independent cubic pairs and bounded primitive marks"
         }
       },
       {
@@ -829030,7 +829353,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "The ramified local conditions, (1)–(2) and the two exceptions"
         }
       },
@@ -829046,7 +829369,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "A character and a virtual unit at the same split prime, (3)–(4) and removal of the mark"
         }
       },
@@ -829063,7 +829386,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "locator": "Assembly of the means and the opening table"
         }
       },
@@ -924860,6 +925183,16 @@
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-THREE-PRIMARY-TEST"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "Theorem 1.1 at p=2, all corank-one doubles",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+                "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
+              ]
             }
           ],
           "verification": "source_read",
@@ -927210,6 +927543,16 @@
               "nodes": [
                 "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO",
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "Theorem 1.1 and (1.1)–(1.2), density and pointwise parity in (6) and (13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SMITH-EVEN-ROOT-QUADRATIC-TWISTS-RANK-ZERO",
+                "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+                "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
               ]
             }
           ],
@@ -951993,7 +952336,13 @@
             "https://arxiv.org/pdf/2207.05143v2#page=45",
             "https://arxiv.org/pdf/2207.05143v2#page=10"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/smith-twist-families-ii-2207.05143v2.pdf",
+              "sha256": "d8f2b5f5d033d7163d292da86d794f4a3e2b780755c5eebb6f3ce093a68abcee",
+              "locator": "Smith II v2, Notation 2.1, Definitions 2.2, 2.4, Theorem 2.6, Case 2.13, Theorem 2.14, §3.1 Example 3.3, §§9–10"
+            }
+          ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
@@ -952227,6 +952576,16 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ODD-STOPPING-COST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "Smith II v2, Notation 2.1, Definitions 2.2, 2.4, Theorem 2.6, Case 2.13, Theorem 2.14, §3.1 Example 3.3, §§9–10",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES",
+                "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+                "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
               ]
             }
           ]
@@ -954709,6 +955068,16 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-SHA-FINITENESS",
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "Theorem 1.1, two-primary finiteness on the double for (6) and (13), both rows for the corank version",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-SHA-FINITENESS",
+                "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+                "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
               ]
             }
           ]
@@ -968361,7 +968730,7 @@
             {
               "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
               "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
-              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i), Theorem 6, Corollary 7, Proposition 8, Lemma 11, Theorem 26 and Corollary 29(ii), §§11.3, 15.2–15.3, (62) and Propositions 27–28"
+              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i), Theorem 6, Corollary 7, Proposition 8, Lemma 11, Theorem 26 and Corollary 29(ii), §§11.3, 15.2–15.3, (62) and Propositions 27–28, Theorem 32 (68), (70), §17.6 and the proof after Theorem 22"
             }
           ],
           "uses": [
@@ -968425,6 +968794,25 @@
                 "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
                 "ARITH-HECKE-THREE-PRIMARY-COUNT",
                 "ARITH-HECKE-THREE-PRIMARY-EXAMPLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "Bhargava 2612.02815v1, Theorem 32 (68), (70), pp. 58–59, and §17.6, pp. 63–64",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+                "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+                "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
+              "locator": "§§2–3, Proposition 8 and deduction of Theorem 4 on p. 39, primitive marks in (15)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+                "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
               ]
             }
           ]
@@ -981329,6 +981717,45 @@
               "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
               "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
               "locator": "Corollary 29(i)–(ii) and proof, pp. 55–56, including both first moments"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-THREE-SHA-MIXED",
+          "title": "Small prime divisors and two-Selmer dimensions under the cubic weight",
+          "nodes": [
+            "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+            "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+            "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF",
+            "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
+          ],
+          "relation": "classical_method",
+          "application": "Use congruence counts for the small prime divisors with their unit residues. Compare two-Selmer dimensions within each fibre and transfer the unweighted moment bound.",
+          "inspection_scope": "Inspected the absolute mark removal, invariant discriminant tests, level dependence, Smith’s height and Tamagawa denominator, S₃ case and alternating transition. The fixed-dimension marked comparison uses both the shortest-vector and primitive packing arguments.",
+          "novelty_limit": "The marginal moments and unweighted rank estimates are imported. No priority claim for the sieve or the mixed bound.",
+          "remaining_obligation": "The weighted excess-corank count for bounded two-Selmer dimension and independent mathematical review remain open.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-BHARGAVA-2612-02815",
+              "locator": "Theorem 32 (68), (70), Proposition 8, pp. 9–12, 39, 58–64",
+              "statement": "Uniformity in the discriminant residue set and correspondence between fundamental orbits and primitive marks."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SMITH-II",
+              "locator": "Definitions 2.2, 2.4, Theorems 2.6, 2.14 and Example 3.3",
+              "statement": "Fixed-point Selmer moments with Tamagawa normalization and quantitative rank sequences on favored twists."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+              "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+              "locator": "Bhargava 2612.02815v1, Theorem 32 (68), (70), pp. 58–59, and §17.6, pp. 63–64"
+            },
+            {
+              "path": "arithmetic/sources/smith-twist-families-ii-2207.05143v2.pdf",
+              "sha256": "d8f2b5f5d033d7163d292da86d794f4a3e2b780755c5eebb6f3ce093a68abcee",
+              "locator": "Smith II v2, Notation 2.1, Definitions 2.2, 2.4, Theorem 2.6, Case 2.13, Theorem 2.14, §3.1 Example 3.3, §§9–10"
             }
           ]
         }
@@ -1333430,11 +1333857,24 @@
             "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
             "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
             "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-            "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS"
+            "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
+            "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Short lifts, split matrix counts, quadratic moments in local families, cubic orders and primitive marks at the conductor.",
+          "explanation": "Short lifts, split matrix counts, quadratic moments in local families, cubic orders and primitive marks at the conductor. Also the power saving with polynomial dependence on the congruence level.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/smith-twist-families-ii-2207.05143v2.pdf",
+          "sha256": "d8f2b5f5d033d7163d292da86d794f4a3e2b780755c5eebb6f3ce093a68abcee",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Smith II v2 for unweighted two-Selmer moments and the quantitative dyadic corank estimate.",
           "statements": []
         },
         {
@@ -1333537,14 +1333977,19 @@
         },
         {
           "path": "arithmetic/HECKE_THREE_SELMER_AVERAGES.md",
-          "sha256": "fec0938f541a64a20202f7ee9e4afdcd170c4b3d9bc6247b2ddcd4e2e9de434f",
+          "sha256": "914b4187de4dbc37df4c9ba532feddffd2c475b570f55601526a81a025e1a7b2",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN",
             "ARITH-HECKE-THREE-SELMER-PROGRESSION",
             "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY",
             "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA",
-            "ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT"
+            "ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT",
+            "ARITH-HECKE-THREE-SELMER-SHA-ROOTS",
+            "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES",
+            "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
+            "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF",
+            "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
           ],
           "dependencies": [
             "ARITH-HECKE-THREE-SELMER-UNIT-FORMULA",
@@ -1333557,17 +1334002,20 @@
             "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
             "EXT-ARITH-KMR-THREE-KUMMER",
             "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
-            "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+            "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+            "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+            "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
           ],
           "gaps": [
-            "VERIFY-ARITH-THREE-SELMER-AVERAGES"
+            "VERIFY-ARITH-THREE-SELMER-AVERAGES",
+            "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK"
           ],
-          "explanation": "Four local conditions, restricted marked count, full mean, and a separate progression with simultaneous rank and Sha consequences.",
+          "explanation": "Four local conditions, restricted marked count, full mean, and a separate progression with simultaneous rank and Sha consequences. Square-root means, small prime comparison, mixed Selmer moments and the remaining weighted count.",
           "statements": [
             {
               "locator": "Theorem (Complete mean).** The mean of \\(3^{s(t)}\\) is \\(58/9\\).",
               "kind": "theorem",
-              "line": 10,
+              "line": 17,
               "title": "Theorem (Complete mean).** The mean of \\(3^{s(t)}\\) is \\(58/9\\).",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-COMPLETE-MEAN"
@@ -1333577,7 +1334025,7 @@
             {
               "locator": "Theorem (Simultaneous small Selmer groups).** For \\(t<0\\) squarefree,",
               "kind": "theorem",
-              "line": 31,
+              "line": 38,
               "title": "Theorem (Simultaneous small Selmer groups).** For \\(t<0\\) squarefree,",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-PROGRESSION"
@@ -1333587,7 +1334035,7 @@
             {
               "locator": "Corollary (Simultaneous asymmetry).** On the same progression, the",
               "kind": "corollary",
-              "line": 90,
+              "line": 97,
               "title": "Corollary (Simultaneous asymmetry).** On the same progression, the",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SHA-ASYMMETRY"
@@ -1333597,7 +1334045,7 @@
             {
               "locator": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has",
               "kind": "proposition",
-              "line": 159,
+              "line": 166,
               "title": "Proposition (Ramified formula).** For \\(d\\equiv-1\\bmod3\\) one has",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA"
@@ -1333607,10 +1334055,70 @@
             {
               "locator": "Lemma (Two tests at three).** Fix a sign and a positive-density",
               "kind": "lemma",
-              "line": 276,
+              "line": 283,
               "title": "Lemma (Two tests at three).** Fix a sign and a positive-density",
               "nodes": [
                 "ARITH-HECKE-THREE-SELMER-SPLIT-MOMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Square-root means).",
+              "kind": "theorem",
+              "line": 450,
+              "title": "Theorem (Square-root means).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-SHA-ROOTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Small prime factors and local squareclasses).",
+              "kind": "lemma",
+              "line": 490,
+              "title": "Lemma (Small prime factors and local squareclasses).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-SMALL-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Mixed Selmer moments).",
+              "kind": "theorem",
+              "line": 584,
+              "title": "Theorem (Mixed Selmer moments).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A growing cutoff).",
+              "kind": "corollary",
+              "line": 652,
+              "title": "Corollary (A growing cutoff).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Full-mean criterion).",
+              "kind": "proposition",
+              "line": 686,
+              "title": "Proposition (Full-mean criterion).",
+              "nodes": [
+                "ARITH-HECKE-THREE-SELMER-SHA-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Weighted rank exceptions).",
+              "kind": "open question",
+              "line": 792,
+              "title": "Open question (Weighted rank exceptions).",
+              "nodes": [
+                "GOAL-ARITH-THREE-SHA-WEIGHTED-RANK"
               ],
               "mapping_kind": "exact-statement"
             }

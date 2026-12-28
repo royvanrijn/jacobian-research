@@ -8,6 +8,13 @@ All proportions below are relative to the indicated family. All uses of
 [Bhargava's second moment](sources/bhargava-ternary-cubic-2612.02815v1.pdf)
 refer to Hexagon 2612.02815v1.
 
+On the negative squarefree progression \(t\equiv5\bmod12\), the
+[square-root means for \(\Sha[3]\)](#square-roots-and-exceptional-ranks)
+are \(2\) and \(4/3\) at \(t\) and \(2t\), using the stated rank input
+for the double. The [full means](#the-full-means-and-the-remaining-marked-count)
+are still open. The mixed moment estimate (9) reduces the missing
+weighted rank estimate to fixed two-Selmer dimensions.
+
 **Theorem (Complete mean).** The mean of \(3^{s(t)}\) is \(58/9\).
 It is \(19/3\) for positive twists and \(59/9\) for negative twists.
 Here are the separate means in the four squareclasses of \(\mathbf Q_3^\times\).
@@ -417,6 +424,394 @@ residue in each case. This gives the displayed weights. The two
 unit rows contribute \(5\) to either sign, the ramified rows add
 \(4/3\) for positive and \(14/9\) for negative parameters. Averaging
 the two signs gives \(58/9\). \(\square\)
+
+## Square roots and exceptional ranks
+
+Let \(\mathcal T(X)=\{t<0:|t|\le X,\ t\equiv5\bmod12,\ t\text{ squarefree}\}\).
+Write \(\mathbb E_X\) for its uniform mean and \(\mathbb P_X\) for its
+probability. Use the following two rows separately.
+
+| \(i\) | curve | field discriminant \(D_i\) | \(h_i\) | \(\nu_i\) | \(e_i\) | \(M_i\) |
+|---|---|---:|---|---:|---:|---:|
+| 1 | \(E_t\) | \(t\) | \(h(t)\) | 1 | 0 | 6 |
+| 2 | \(E_{2t}\) | \(-24t\) | \(h(-6t)\) | 3 | 1 | \(22/9\) |
+
+For \(i=1,2\) put \(R_i=\operatorname{rank} E_{it}(\mathbf Q)\),
+\(C_i=\operatorname{corank}_{\mathbf Z_2}\mathrm{Sel}_{2^\infty}(E_{it})\),
+\(d_i=\dim_{\mathbf F_2}\mathrm{Sel}_2(E_{it})\), and
+\(Z_i=|\Sha(E_{it})[3]|\). The progression calculation and Kummer give
+\[
+ W_i=h_i^2=3^{-e_i}|\mathrm{Sel}_3(E_{it})|,\qquad
+ Z_i=W_i\,3^{e_i-R_i},\qquad
+ \mathbb E_X h_i\to 1+1/\nu_i,\quad \mathbb E_X W_i\to M_i .
+ \tag{5}
+\]
+In particular \(Z_2=|\mathrm{Sel}_3(E_{2t})|/3\) holds exactly at rank one.
+
+**Theorem (Square-root means).**
+On this progression,
+\[
+ \lim_{X\to\infty}\mathbb E_X\sqrt{Z_1}=2,\qquad
+ \lim_{X\to\infty}\mathbb E_X\sqrt{Z_2}=\frac43 .
+ \tag{6}
+\]
+The first assertion needs no finiteness of Sha. For the second it
+suffices that \(R_2=1\) off a density-zero set among the doubles with
+\(C_2=1\). This follows from the
+[October converse, Theorem 1.1 at \(p=2\)](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
+or the [December finiteness input](sources/openai-sha-finiteness-2026-12-25.pdf#page=1).
+Here the rank input must cover all but negligibly many of the
+corank-one doubles, including those with \(s(2t)>1\).
+
+*Proof.* By [Smith and the signs above](#from-selmer-dimensions-to-sha),
+\(C_i=e_i\) off a set of density zero and \(R_i\le C_i\).
+Thus \(\delta_i=\mathbb P_X(R_i\ne e_i)=o(1)\) with the indicated
+inputs. Even if \(R_2=0\) on some exceptions, \(\sqrt3-1<1\). Hence
+\[
+ \mathbb E_X|\sqrt{Z_i}-h_i|
+ \le\mathbb E_X[h_i\mathbf1_{R_i\ne e_i}]
+ \le(\delta_i\,\mathbb E_X W_i)^{1/2}.
+\]
+This proves (6). More generally, for \(0<\theta<1\), Hölder gives
+\[
+ \mathbb E_X|Z_i^\theta-W_i^\theta|
+ \le 2(\mathbb E_X W_i)^\theta\delta_i^{1-\theta}.
+ \tag{7}
+\]
+Only the comparison is asserted at general \(\theta\). \(\square\)
+
+## How much weight can exceptional ranks carry?
+
+The following estimate controls large **two-Selmer dimensions** under
+the full three-Selmer weight. The point is to match two parameters at
+every small prime dividing either one. The unmatched large prime
+divisors then cost few dimensions. We first prove the needed uniform
+sieve estimate.
+
+**Lemma (Small prime factors and local squareclasses).**
+Let \(\mathbb P_{i,X}\) give \(t\) probability proportional to \(W_i(t)\).
+Take \(y=X^{1/u}\ge5\), \(u\ge2\), and set
+\[
+ m_y(t)=\prod_{\substack{5\le p\le y\\p\mid t}}p,\qquad
+ L_y(t)=(m_y(t),\,t\bmod 24m_y(t)^2).
+\]
+For some \(c>0\), uniformly over all sets \(B\) of these data,
+\[
+ |\mathbb P_{i,X}(L_y\in B)-\mathbb P_X(L_y\in B)|
+ \ll \exp(-cu\log u)+X^{-c}.
+ \tag{8}
+\]
+
+*Proof.* For either measure, every set of residues of \(t\bmod q\)
+has probability equal to its limiting squarefree density in the
+progression, with error \(O(q^A X^{-\eta})\) for some \(A,\eta>0\).
+For uniform counting this follows by summing
+\(\sum_{a^2\mid t}\mu(a)\) and counting residue classes, with
+unnormalized error \(O(q\sqrt X)\). For \(W_i\) use
+[Bhargava, Theorem 32 (70), pp. 58–59 and §17.6](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=59).
+Intersect the first discriminant family with the test modulo \(q\).
+In the second use the image under multiplication by \(-24\) modulo
+\(24q\) and intersect with the condition modulo 288. The new moduli
+are \(O(q)\). Theorem 32 compares the weighted count with \(M_i\)
+times the actual unweighted count, with a power saving even for an
+arbitrary union of residues. Divide by the total, which is \(\asymp X\).
+This use of the marked count requires no rank condition on its orbits.
+
+In the limiting local model, the primes \(p\ge5\) divide \(t\)
+independently with probabilities \(\lambda_p=1/(p+1)\), by counting
+allowed residues modulo \(p^2\). Conditional on the divisibilities,
+the nonzero multiples of \(p\bmod p^2\) are uniform. The two allowed
+residues 5 and 17 modulo 24 are equally likely and independent of
+these primes.
+We compare each measure with this model. Write \(m=m_y\).
+Choose \(b>0\) so that \((2+3A)b<\eta/2\). It suffices to treat
+large \(u\) depending on \(b\).
+
+Fix a possible \(m\le X^b\). First impose \(m\mid t\) and the desired
+residues modulo \(24m^2\), with model probability \(\rho_m\).
+For the remaining primes up to \(y\) we must exclude every divisor.
+Group them into blocks
+\((y^{2^{-j-1}},y^{2^{-j}}]\), \(j\ge0\), omitting primes below 5
+and primes dividing \(m\). There are \(O(1+\log\log X)\) relevant
+blocks. Each has \(\sum\lambda_p\le C\) for an absolute \(C\).
+Indeed \(\sum_{p\le z}(\log p)/p\le 2\log z\) follows from
+\(\log(\lfloor z\rfloor!)\ge\sum_{p\le z}\lfloor z/p\rfloor\log p\).
+Thus \(V_j=\prod_{p\text{ in block }j}(1-\lambda_p)\gg1\).
+
+Let \(n_j\) count the prime divisors in block \(j\), and \(k_j\) be
+the smallest even integer at least \(bu/8+2j\). Put
+\[
+ U_j=\sum_{a=0}^{k_j}(-1)^a\binom{n_j}{a},\qquad
+ T_j=\binom{n_j}{k_j}.
+\]
+The two consecutive Bonferroni bounds give
+\(0\le U_j-\mathbf1_{n_j=0}\le T_j\). Hence the product of the
+\(U_j\) overestimates the required exclusion indicator by at most
+\(\sum_j T_j\prod_{\ell\ne j}U_\ell\). In the model,
+\(\mathbb E T_j\le C^{k_j}/k_j!\) and
+\(V_j\le\mathbb E U_j\le V_j+\mathbb E T_j\). Independence and
+\(\sum_j C^{k_j}/(k_j!V_j)\ll e^{-c u\log u}\) show that the
+upper product and the error bound have respective expectations
+\[
+ (1+O(e^{-cu\log u}))\prod_j V_j,\qquad
+ O(e^{-cu\log u})\prod_j V_j .
+\]
+The same comparisons after imposing the initial residues carry
+the additional factor \(\rho_m\).
+
+Every expanded product tests divisibility by a squarefree \(a\)
+coprime to \(6m\), with
+\(a\le y^{\sum_j 2^{-j}k_j}\le y^{bu}=X^b\), since the exponent
+is at most \(bu/4+8\) and we are treating large \(u\).
+For each product a given \(a\) occurs at most once. The combined
+test uses modulus \(24m^2a\). Over all \(m,a\) and products, the
+total absolute cost of replacing actual probabilities by model
+probabilities is
+\(O((1+\log\log X)X^{(2+3A)b-\eta})\).
+The main errors sum to \(O(e^{-cu\log u})\) since
+\(\sum_m\rho_m\prod_j V_j\le1\), using the blocks for each \(m\).
+
+Finally in the model put \(s=\log u/\log y\). Convexity gives
+\(p^s-1\le(u-1)\log p/\log y\) for \(p\le y\), so
+\[
+ \mathbb P(m>X^b)\le X^{-bs}
+ \prod_{5\le p\le y}(1+\lambda_p(p^s-1))
+ \le \exp(-bu\log u+2u).
+\]
+Apply the comparison just proved to the whole event \(m\le X^b\)
+to control the complementary probability under each actual measure.
+This proves (8) after decreasing \(c\). \(\square\)
+
+**Theorem (Mixed Selmer moments).**
+For either \(i\) and every fixed \(a>0\),
+\[
+ \mathbb E_X\!\left[W_i\,2^{a\max(d_1,d_2)}\right]\ll_a 1.
+ \tag{9}
+\]
+In particular for \(j=1,2\), the \(W_i\)-mass in the uniform mean
+where \(R_j\ge k\) is \(O_a(2^{-ak})\), uniformly in \(X,k\).
+This assertion uses no finiteness of Sha.
+
+*Proof.* First, for each fixed positive integer \(g\),
+\(\mathbb E_X 2^{g d_j}\ll_g1\) by
+[Smith II v2, Definitions 2.2, 2.4, Theorem 2.6 and §3.1](sources/smith-twist-families-ii-2207.05143v2.pdf#page=6).
+Take \(N=E[2^\infty]\), \(\xi=-1\), the elliptic Kummer conditions
+and \(V_0=\{2,3,\infty\}\). The fixed group \(N[-2]=E[2]\)
+is irreducible since \(x^3+16\) has no rational root. The only
+submodules in the Tamagawa denominator are zero and the whole
+\(E[2]\). Both ratios equal one since multiplication by two
+identifies \(N/E[2]\) with \(N\). The theorem's size condition
+\(4^{200g}\le\log\log X\) holds eventually. All quadratic characters
+are admissible. Their height is the product of ramified primes
+outside \(V_0\), here \(|t|\) for both twists. Each row injects into
+the twists of height at most \(X\), of which there are \(O(X)\)
+by the bounded choices at \(2,3,\infty\). Use
+\(|\mathcal T(X)|\asymp X\) and positivity.
+
+If \(L_y(t)=L_y(t')\), the two twists in row \(j\) have identical
+local squareclasses at \(2,3,\infty\) and the primes of \(m_y\).
+Indeed the ratio is 1 modulo 8 at two and 1 modulo each relevant
+odd prime, after cancelling the common valuation. All twists have
+the same two-torsion module \(V\), since twisting acts by a sign.
+At any odd prime of common good reduction the Kummer conditions
+in \(H^1(\mathbf Q_p,V)\) are both unramified. To see this, division
+by two on the good model is finite étale, so division points are
+unramified. The local quotient by two has order \(|V^{G_p}|\),
+the size of \(V/(\mathrm{Frob}_p-1)V\) at good primes. The order
+formula holds also at bad odd primes by quotienting by an open
+pro-\(p\) subgroup on which doubling is bijective. Thus a change
+at any odd prime costs at most two dimensions. Indeed imposing
+zero localization on one Selmer group at the changed places gives
+a common subspace. Its codimension in the first group is at most
+the sum of the original local image dimensions. Interchange the groups
+for the reverse bound. There are at most \(2u\) primes above \(y\)
+dividing \(tt'\), whence
+\[
+ |d_j(t)-d_j(t')|\le4u.
+ \tag{10}
+\]
+
+Write \(d=\max(d_1,d_2)\). For \(k\) large take \(u=k/8\) in (8).
+Use the union of the fibres of \(L_y\) meeting \(\{d\ge k\}\).
+By (10) the union lies inside \(\{d\ge k/2\}\). Thus
+\[
+ \mathbb P_{i,X}(d\ge k)
+ \ll_g 2^{-gk/2}+\exp(-c' k\log k)+X^{-c'} .
+ \tag{11}
+\]
+To check the range and the last error, comparison with the untwisted
+curve costs \(O(1)\) dimensions at \(2,3,\infty\) and at most
+\(2\omega(|t|)\) elsewhere, where \(\omega\) counts distinct primes.
+The local groups at the fixed places are bounded over the finitely
+many squareclasses. Since \(\omega(|t|)!\le X\), the maximum possible
+\(d\) is \(O(\log X/\log\log X)\). Thus \(y\ge5\) for all relevant
+\(k\) once \(X\) is large. Summing (11) against \(2^{ak}\) up to
+this maximum costs \(O_a(1)\) for \(g>2a\), with total contribution
+\(X^{-c'+o(1)}\) from the last term. This gives (9) by (5).
+Finally \(R_j\le d_j\) by Kummer. \(\square\)
+
+**Corollary (A growing cutoff).**
+Write \(L=\sqrt{\log\log\log X}\). For some \(c_0>0\),
+\[
+ \mathbb E_X[W_i\mathbf1_{\{C_i>e_i,\ h_i\le\exp(c_0 L)\}}]
+       \ll \exp(-c_0 L).
+ \tag{12}
+\]
+With the corank-one converse at two for row 2, both errors in (6)
+are \(O(\exp(-c_0 L))\), decreasing \(c_0\) if necessary.
+
+*Proof.* The cubic \(x^3+16\) is irreducible of nonsquare discriminant,
+so the two-division group is \(S_3\). Apply
+[Smith II, Case 2.13, Theorem 2.14 and Example 3.3](sources/smith-twist-families-ii-2207.05143v2.pdf#page=9)
+with the same height and local conditions as in (9). All twists
+are favored by the two ratios above. For each of the finitely many
+represented local twist choices at \(V_0\), the theorem bounds
+the sum of absolute errors for entire rank sequences by
+\(\exp(-cL)\). In the alternating model the probability of staying
+forever at a given dimension \(n\ge2\) is zero, since remaining
+there at each step requires the zero alternating matrix, of
+probability \(2^{-\binom n2}<1\). Every nonincreasing sequence of
+nonnegative integers stabilizes. Its terminal value for the actual
+twist is the corank, as the finite part drops out. Summing the
+errors and using the size comparison in (9) gives
+\(\mathbb P_X(C_i>e_i)\ll\exp(-cL)\) by parity.
+Multiplication by \(\exp(2c_0L)\) proves (12) for \(3c_0\le c\).
+For (6) apply Cauchy–Schwarz as before. The first moments in (5)
+have power-saving errors by
+[Bhargava, Theorem 32 (68) and §17.6](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=59)
+with the fixed discriminant tests, since the oriented cubic count
+is \(h_i-1\). \(\square\)
+
+## The full means and the remaining marked count
+
+**Proposition (Full-mean criterion).**
+The first row requires no finiteness hypothesis. For the second assume
+rank one on a density-one set as in (6) and \(R_2\ge1\) everywhere.
+Finiteness of the two-primary part on all doubles suffices for both
+requirements by parity. Then
+\[
+ \begin{aligned}
+ 5&\le\liminf_X\mathbb E_X Z_1\le\limsup_X\mathbb E_X Z_1\le6,\\
+ 7/3&\le\liminf_X\mathbb E_X Z_2\le\limsup_X\mathbb E_X Z_2\le22/9 .
+ \end{aligned}
+ \tag{13}
+\]
+In each row the following statements are equivalent.
+
+1. \(\mathbb E_X Z_i\to M_i\).
+2. \(\mathbb E_X[W_i\mathbf1_{R_i>e_i}]\to0\).
+3. \(\mathbb E_X[W_i(R_i-e_i)]\to0\).
+4. For every fixed \(k\) the sum of \((h_i-1)(h_i-3)\) on
+   \(R_i>e_i,\ d_i=k\) in \(\mathcal T(X)\) is \(o(X)\).
+
+If the two-primary part is finite everywhere on the row, one may
+replace \(R_i\) throughout the tests by \(C_i\), and the exceptional
+threshold becomes \(C_i\ge e_i+2\).
+
+*Proof.* Put \(B_i=\{R_i>e_i\}\), of probability \(o(1)\). Pointwise
+\[
+ \tfrac23 W_i\mathbf1_{B_i}\le W_i-Z_i
+   =(1-3^{e_i-R_i})W_i\le W_i\mathbf1_{B_i}.
+ \tag{14}
+\]
+With rank parity the lower factor improves to \(8/9\).
+This proves the first equivalence. The third implies the second by
+integrality. Conversely Cauchy–Schwarz bounds the third expression
+by \((\mathbb E_X[W_i\mathbf1_{B_i}])^{1/2}
+(\mathbb E_X[W_i d_i^2])^{1/2}\), whose second factor is bounded by (9).
+
+For \(Q_i=(h_i-1)(h_i-3)\), the identity
+\[
+ W_i=4h_i-3+Q_i,\qquad Q_i\ge0,\qquad
+ \mathbb E_X Q_i\longrightarrow 1/\nu_i^2
+\]
+uses the powers of three and (5). On any subset of \(B_i\) the
+contribution of \(4h_i-3\) to the mean is \(o(1)\) by Cauchy–Schwarz.
+This proves (13) and reduces statement 2 to the vanishing of the
+exceptional \(Q_i\)-mean. By (9) the part with \(d_i>K\) is uniformly
+\(O_a(2^{-aK})\), proving equivalence with 4 by letting \(X\) tend
+to infinity first. The assertion for \(C_i\) follows from the
+two-primary Kummer sequence and Smith's parity formula. \(\square\)
+
+The lower bound \(7/3\) actually needs only Smith. Off the negligible
+set \(C_2>1\) one has \(R_2\le1\), hence \(Z_2\ge W_2\ge4h_2-3\).
+Removing this set from the linear term costs \(o(1)\). For the
+upper bound the difference matters. Even with the corank-one
+converse, rank zero on the remaining exceptions would give
+\(Z_2=3W_2\). Thus the sign in (14) needs the additional input.
+
+**Counting the remaining weight.** There are \((h_i-1)/2\) cubic
+fields of discriminant \(D_i\), up to isomorphism. Thus \(Q_i/4\)
+counts **ordered pairs of distinct fields**. Equivalently \(Q_i\)
+counts ordered independent cubic characters. One can instead use
+the marked parametrization with a single bounded region as follows.
+On any subset of \(B_i\), replacing \(Q_i\) by
+\((h_i-1)(\nu_i h_i-1)/\nu_i\) changes the sum by \(o(X)\), since
+the difference is \(O(h_i)\).
+
+For \(D=D_i\) use the lifts \((J,\alpha)\) of
+[Bhargava, §§2–3, Proposition 8](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=8).
+Here \(V_D\) is the group of virtual units defined above by
+\(J^3=(\alpha)\) modulo principal scaling. Write
+\(M=\alpha^{1/3}J^{-1}\), using real cube roots at real embeddings.
+For a vector \(w\in M\) set
+\[
+ x=w\bar w,\qquad c(w)=(w^3-\overline{w^3})/\sqrt D .
+\]
+The bar exchanges the two embeddings. At a complex place changing
+the cube root merely rotates \(M\) and its marks. Count triples
+consisting of a cubic field of discriminant \(D\), a lift in \(V_D\)
+and a primitive \(w\in M\) with
+\[
+             \|w\|\le 2|D|^{1/4},\qquad c(w)>0 .
+ \tag{15}
+\]
+Use the maximum norm in the real case and the complex absolute value
+otherwise. This is a restriction of the orbit count in Proposition 8,
+with its factor of one half. Indeed \(w^3\) has trace of absolute
+value \(\sqrt{4x^3+Dc^2}\) and norm \(x^3\), so the bound is invariant
+under the trace sign and is determined by \(D,c,x\).
+
+For all large \(|D|\) the number of triples is bounded above and
+below by positive absolute multiples of \((h_i-1)(\nu_i h_i-1)\).
+Here are the details. The identity lattice has no qualifying mark,
+since a nonrational integer in the field has length at least
+\(\sqrt{|D|}/2\) and rational marks have \(c=0\). Every other lift
+has a primitive shortest vector in the ball by Minkowski, since the
+covolume is \(\sqrt{|D|}\) or \(\sqrt{|D|}/2\), respectively.
+Its \(c\) is nonzero by the
+[proof following Theorem 22, p. 39](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=39).
+Indeed \(w^3\in\mathbf Q\) would give \((w^3)^2=x^3\), hence
+\(w^3=n^3\) for a rational integer \(n\), and for \(w=\alpha^{1/3}z\)
+this gives \(zJ=n\mathcal O\), the identity lift. Choose the sign
+giving \(c>0\). The number of primitive vectors in the ball is
+uniformly bounded by the triangle argument used above. Multiply by
+the number of cubic fields and use \(|V_D|=\nu_i h_i\).
+Thus the same \(o(X)\) test in statement 4 can use (15), without
+an interchange of mark and height limits.
+
+**Open question (Weighted rank exceptions).**
+For each fixed \(k\), are there \(o(X)\) such triples on
+\(d_i=k,\ C_i\ge e_i+2\)? Under the stated finiteness input this
+would give exactly \(6\) and \(22/9\). Bhargava’s Theorem 32 allows
+congruences on the first cubic. It supplies (8), but (10) still loses dimensions
+at the large primes and gives no comparison of the higher Selmer
+pairings inside a fibre. By (12) and the upper bound for the count in (15) it
+suffices to count on \(h_i>\exp(c_0 L)\). Even after (9) a fixed
+exceptional rank could carry a positive portion of the independent pairs.
+
+For example, the numerical moment constraints alone admit the
+following probability models, separately in each row. Take
+\(L=3^n\), \(n\ge2\), give \(h=L\) probability
+\(p=1/(\nu_i^2(L-1)(L-3))\), give \(h=3\) probability
+\((1/\nu_i-p(L-1))/2\) and put the rest at \(1\).
+Then \(\mathbb E h=1+1/\nu_i\) and \(\mathbb E h^2=M_i\) exactly.
+Set \(R=e_i+2\) at \(L\) and \(R=e_i\) elsewhere, and even take
+\(d=R\). All fixed exponential moments of \(d\) under \(h^2\)
+weight are bounded and the exceptional probability tends to zero.
+Yet the mean deficit in (14) tends to \(8/(9\nu_i^2)\).
+This is a test of the moment inference only. It makes no claim
+about arithmetic realization or the marked orbit distribution.
 
 ## Scope and comparison
 
