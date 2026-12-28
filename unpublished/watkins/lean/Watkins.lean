@@ -1,8 +1,7 @@
 import Mathlib.Algebra.Algebra.Basic
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.RingTheory.PowerSeries.Basic
-import Mathlib.RingTheory.AdicCompletion.Basic
-import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.NoncommRing
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.Notation
@@ -160,169 +159,84 @@ theorem offDiagonalZero (e g h : A) (x y : K)
 
 end Fibres
 
-section Residues
-
-/-- Group the terms in b,c,f by total degree. Each scaling factor
-is polynomial in T, so the specialization T = -1 is coefficientwise. -/
-theorem coneScaling {A : Type*} [CommRing A] (f : PowerSeries A)
-    (invariant : PowerSeries.rescale (1 + Polynomial.X)
-      (PowerSeries.map (Polynomial.C : A →+* Polynomial A) f) =
-      PowerSeries.map (Polynomial.C : A →+* Polynomial A) f) :
-    f = PowerSeries.C (PowerSeries.constantCoeff f) := by
-  rw [← PowerSeries.rescale_zero_apply]
-  ext n
-  have h := congrArg (PowerSeries.coeff n) invariant
-  rw [PowerSeries.coeff_rescale, PowerSeries.coeff_map] at h
-  have e := congrArg (Polynomial.eval (-1)) h
-  rw [PowerSeries.coeff_rescale]
-  simpa using e.symm
-
-
-/-- In a component having only the scalar vertical prime, take A to be
-its vertical DVR and S the invariant elements in H[1/2] regular there.
-The geometric input is the digit step. No completeness of A is needed. -/
-theorem invariantDigits {O A : Type*} [CommRing O] [CommRing A]
-    (i : O →+* A) (p : O)
-    [IsPrecomplete (Ideal.span {p}) O]
-    [IsHausdorff (Ideal.span {i p}) A]
-    (S : Set A) (step : ∀ x : S, ∃ d : O, ∃ y : S, x.val = i d + i p * y.val)
-    (x : S) : ∃ c : O, x.val = i c := by
-  classical
-  choose d next h using step
-  let z : ℕ → S := Nat.rec x (fun _ a => next a)
-  let f : ℕ → O := Nat.rec 0 (fun n b => b + p ^ n * d (z n))
-  have hs (n : ℕ) : f (n+1) = f n + p ^ n * d (z n) := rfl
-  have approx (n : ℕ) : x.val = i (f n) + (i p) ^ n * (z n).val := by
-    induction n with
-    | zero => simp [f, z]
-    | succ n ih =>
-      calc
-        x.val = i (f n) + (i p) ^ n * (z n).val := ih
-        _ = _ := by
-          rw [h (z n), hs, map_add, map_mul, map_pow, pow_succ]
-          change _ = _ + _ * (next (z n)).val
-          ring
-  have compatible {m n : ℕ} (hmn : m ≤ n) : p ^ m ∣ f m - f n := by
-    induction n, hmn using Nat.le_induction with
-    | base => simp
-    | succ n hn ih =>
-      rw [hs, ← sub_sub]
-      exact dvd_sub ih (dvd_mul_of_dvd_left (pow_dvd_pow p hn) _)
-  obtain ⟨c, hc⟩ := IsPrecomplete.prec' (I := Ideal.span {p}) f (by
-    intro m n hmn
-    rw [SModEq.sub_mem, Ideal.smul_eq_mul, Ideal.mul_top,
-        Ideal.span_singleton_pow, Ideal.mem_span_singleton]
-    exact compatible hmn)
-  refine ⟨c, (IsHausdorff.eq_iff_smodEq (I := Ideal.span {i p})).mpr ?_⟩
-  intro n
-  specialize hc n
-  rw [SModEq.sub_mem, Ideal.smul_eq_mul, Ideal.mul_top,
-      Ideal.span_singleton_pow, Ideal.mem_span_singleton] at hc ⊢
-  obtain ⟨t, ht⟩ := hc
-  refine ⟨i t + (z n).val, ?_⟩
-  have eq := congrArg i ht
-  rw [map_sub, map_mul, map_pow] at eq
-  rw [approx n, add_sub_right_comm, eq, mul_add]
-
-/-- Two closed specializations of the finite local algebra P[h]
-agree if each residue scalar has a common lift. -/
-theorem closedResidues {A k : Type*} [CommRing A] [IsLocalRing A] [Field k]
-    (f g : A →+* k) (lift : ∀ a : k, ∃ b : A, f b = a ∧ g b = a) (x : A) :
-    f x = g x := by
-  by_contra hn
-  obtain ⟨a, fa, ga⟩ := lift (g x)
-  obtain ⟨b, fb, _⟩ := lift (f x - g x)⁻¹
-  rcases IsLocalRing.isUnit_or_isUnit_one_sub_self ((x - a) * b) with h | h
-  · have ne := (h.map g).ne_zero
-    simp [ga] at ne
-  · have ne := (h.map f).ne_zero
-    simp [fa, fb, mul_inv_cancel₀ (sub_ne_zero.mpr hn)] at ne
-
-/-- Transfer the zero residue of the squared half-trace. In the
-vertical DVR u is the unit x² and 2d is the normalized trace. -/
-theorem dividedTrace {A k K V : Type*} [CommRing A] [IsLocalRing A] [Field k]
-    [Field K] [CommRing V] (f g : A →+* k) (lift : ∀ a : k, ∃ b : A, f b = a ∧ g b = a)
-    (j : k →+* K) (r : V →+* K) (ker : ∀ v, r v = 0 → 2 ∣ v) (u d : V) (hu : IsUnit u)
-    (h : A) (zero : f h = 0) (scalar : j (g h) = r u * r d ^ 2) :
-    (4 : V) ∣ 2 * d := by
-  rw [← closedResidues f g lift h, zero, map_zero] at scalar
-  have hd : r d = 0 := by
-    by_contra hne
-    exact mul_ne_zero (hu.map r).ne_zero (pow_ne_zero 2 hne) scalar.symm
-  obtain ⟨t, ht⟩ := ker d hd
-  refine ⟨t, ?_⟩
-  rw [ht]
-  ring
-
-end Residues
-
 section Quaternionic
 open Matrix
 variable {A : Type*} [CommRing A]
 
-/-- A lift of a unipotent upper triangular matrix modulo two. -/
-def dyadicLift (b : A) (H : Matrix (Fin 2) (Fin 2) A) :=
-  !![1 + 2 * H 0 0, b + 2 * H 0 1; 2 * H 1 0, 1 + 2 * H 1 1]
+/-- Adjoint expansion for the part 2Y of the cocycle, with the inverse
+cleared on the right. Scalar terms commute and cancel. -/
+theorem adjointModEight {R : Type*} [Ring R] (eight : (8 : R) = 0) (D Y : R) :
+    (1 + 2 * D) * (2 * Y) =
+      (2 * Y + 4 * (D * Y - Y * D)) * (1 + 2 * D) := by
+  calc
+    _ = (2 * Y + 4 * (D * Y - Y * D)) * (1 + 2 * D) -
+        8 * ((D * Y - Y * D) * D) := by noncomm_ring
+    _ = _ := by rw [eight, zero_mul, sub_zero]
 
-/-- The central subgroup in the modulo-four calculation. -/
-def dyadicCentre (a d : A) := !![1 + 2*a, 2*d; 0, 1 + 2*a]
+/-- The two divided off-diagonal entries in the reduction of (Q3). -/
+theorem adjointEntries (two : (2 : A) = 0) (D Y : Matrix (Fin 2) (Fin 2) A) :
+    (D * Y - Y * D) 0 1 = D.trace * Y 0 1 + D 0 1 * Y.trace ∧
+    (D * Y - Y * D) 1 0 = D.trace * Y 1 0 + D 1 0 * Y.trace := by
+  simp only [Matrix.trace, Matrix.diag_apply, Matrix.sub_apply, Matrix.mul_apply,
+    Fin.sum_univ_two]
+  constructor
+  · linear_combination -(D 1 1 * Y 0 1 + D 0 1 * Y 0 0) * two
+  · linear_combination -(D 0 0 * Y 1 0 + D 1 0 * Y 1 1) * two
 
-/-- Every square has the required two-parameter form. -/
-theorem squareModFour (four : (4 : A) = 0) (b : A) (H : Matrix (Fin 2) (Fin 2) A) :
-    dyadicLift b H * dyadicLift b H =
-      dyadicCentre (b * H 1 0) (b * (1 + H 0 0 + H 1 1)) := by
-  ext i j
-  fin_cases i <;> fin_cases j <;>
-    simp [dyadicLift, dyadicCentre, Matrix.mul_apply, Fin.sum_univ_two]
-  · linear_combination (H 0 0 + H 0 0 ^ 2 + H 0 1 * H 1 0) * four
-  · linear_combination (H 0 1 + H 0 0 * H 0 1 + H 0 1 * H 1 1) * four
-  · linear_combination (H 1 0 + H 1 0 * H 0 0 + H 1 1 * H 1 0) * four
-  · linear_combination (H 1 1 + H 1 1 ^ 2 + H 0 1 * H 1 0) * four
+/-- Last coordinates of B²·FC = CF for the law of (Q3).
+The map j identifies the residue field with the doubles in O/4. -/
+theorem scalarRelation {M : Type*} [AddCommGroup M] (j : A →+ M)
+    (inj : Function.Injective j) (two : (2 : A) = 0)
+    (yB yF yC : M) (bF vC vF y : A)
+    (doubleB : yB + yB = j y)
+    (rel : (yB + yB + j y) + (yF + yC + j (bF * vC)) = yC + yF + j vF) :
+    vF = bF * vC := by
+  have zero : y + y = 0 := by rw [← two_mul, two, zero_mul]
+  rw [doubleB, ← map_add, zero, map_zero, zero_add, add_comm yF yC] at rel
+  exact inj (add_left_cancel rel.symm)
 
-/-- This subgroup commutes with every lift. -/
-theorem centralModFour (four : (4 : A) = 0) (b a d : A) (H : Matrix (Fin 2) (Fin 2) A) :
-    dyadicLift b H * dyadicCentre a d = dyadicCentre a d * dyadicLift b H := by
-  ext i j
-  fin_cases i <;> fin_cases j <;>
-    simp [dyadicLift, dyadicCentre, Matrix.mul_apply, Fin.sum_univ_two]
-  · linear_combination -(d * H 1 0) * four
-  · linear_combination (d * (H 0 0 - H 1 1)) * four
-  · ring
-  · linear_combination d * H 1 0 * four
+/-- The only possible normalized scalar line, and its exclusion when bF ≠ cF. -/
+theorem scalarConstraint {k : Type*} [Field k] (b c v w : k)
+    (nonzero : v ≠ 0 ∨ w ≠ 0) (hb : w = b * v) (hc : w = c * v) :
+    v ≠ 0 ∧ b = c ∧ w / v = b := by
+  have hv : v ≠ 0 := by
+    intro h
+    simp [h, hb] at nonzero
+  exact ⟨hv, mul_right_cancel₀ hv (hb.symm.trans hc), (div_eq_iff hv).mpr hb⟩
 
-/-- If F commutes with C and the top right entry of C is a unit, the
-two inertia trace equations imply the Frobenius trace equation. -/
-theorem frobeniusTrace (B C F : Matrix (Fin 2) (Fin 2) A)
-    (unit : IsUnit (C 0 1)) (h : F * C = C * F)
-    (hb : B.trace = 0) (hbc : (B * C).trace = 0) :
-    (B * F).trace = 0 := by
-  have h₀ := congrArg (fun M => M 0 0) h
-  have h₁ := congrArg (fun M => M 0 1) h
-  apply unit.mul_right_cancel
-  simp [Matrix.trace, Matrix.mul_apply, Fin.sum_univ_two] at h₀ h₁ hb hbc ⊢
-  linear_combination (F 0 0 * C 0 1 - F 0 1 * C 0 0) * hb + F 0 1 * hbc -
-    B 0 1 * h₀ - B 1 1 * h₁
+/-- Group by degree in the amplitudes. The denominator-cleared powers of
+the residue are the fixed factors p, and only the coefficients a move.
+The leading monic term is the unscaled term q. -/
+theorem coneSpecialization {ι : Type*} [Fintype ι]
+    (q : PowerSeries A) (a p : ι → PowerSeries A)
+    (h : PowerSeries.map (Polynomial.C : A →+* Polynomial A) q +
+      ∑ i, PowerSeries.rescale (1 + Polynomial.X) (PowerSeries.map Polynomial.C (a i)) *
+        PowerSeries.map Polynomial.C (p i) = 0) :
+    q + ∑ i, PowerSeries.C (PowerSeries.constantCoeff (a i)) * p i = 0 := by
+  let ev := Polynomial.evalRingHom (-1 : A)
+  have fixed (v : PowerSeries A) :
+      PowerSeries.map ev (PowerSeries.map Polynomial.C v) = v := by
+    ext n
+    simp [PowerSeries.coeff_map, ev]
+  have moving (v : PowerSeries A) :
+      PowerSeries.map ev (PowerSeries.rescale (1 + Polynomial.X)
+        (PowerSeries.map Polynomial.C v)) = PowerSeries.C (PowerSeries.constantCoeff v) := by
+    rw [← PowerSeries.rescale_map, fixed]
+    simp [ev]
+  have e := congrArg (PowerSeries.map ev) h
+  simpa only [map_zero, map_add, map_sum, map_mul, moving, fixed] using e
 
-/-- Cayley–Hamilton in the normalization of the inertia generator. -/
-theorem inertiaSquare (B : Matrix (Fin 2) (Fin 2) A)
-    (hb : B.trace = 0) (hd : B.det = -1) : B * B = 1 := by
-  simp [Matrix.det_fin_two, Matrix.trace, Fin.sum_univ_two] at hb hd
-  ext i j
-  fin_cases i <;> fin_cases j <;>
-    simp [Matrix.mul_apply, Fin.sum_univ_two]
-  · linear_combination B 0 0 * hb - hd
-  · linear_combination B 0 1 * hb
-  · linear_combination B 1 0 * hb
-  · linear_combination B 1 1 * hb - hd
-
-/-- (Q5) from the image of (Rel), after clearing the inverses on the right.
-The input relation is B²FC = CF, obtained from B²[F,C] = 1. -/
-theorem traceFromRelation (B C F : Matrix (Fin 2) (Fin 2) A)
-    (unit : IsUnit (C 0 1)) (rel : B * B * (F * C) = C * F)
-    (hd : B.det = -1) (hb : B.trace = 0) (hbc : (B * C).trace = 0) :
-    (B * F).trace = 0 := by
-  rw [inertiaSquare B hb hd, one_mul] at rel
-  exact frobeniusTrace B C F unit rel hb hbc
+/-- Test (Q5) against any linear functional killing the three fixed rows,
+in particular wedge with their product. Use C₂₁ = l(C₁₁−1) and r = H(1+lw). -/
+theorem coneDifferential {k M : Type*} [Field k] [AddCommGroup M] [Module k M]
+    (f : M →ₗ[k] k) (t l w H : k) (dt dl dw ds dr : M)
+    (ht : t ≠ 0) (hs : ds = l • dt + t • dl)
+    (hr : dr = H • (w • dl + l • dw))
+    (h₁ : f dt = 0) (h₂ : f ds = 0) (h₃ : f dw = 0) :
+    f dr = 0 := by
+  have h : t * f dl = 0 := by simpa [hs, h₁] using h₂
+  have hl := (mul_eq_zero.mp h).resolve_left ht
+  simp [hr, h₃, hl]
 
 
 /-- The three coordinate tests of (Q7) distinguish conjugations modulo scalars.
@@ -484,29 +398,25 @@ theorem projectorDenominator (B : H →ₗ[ℤ] H) (p : H →ₗ[ℤ] V) (i : V 
 
 end Homology
 
-
-#print axioms fixedClass
-#print axioms markedLine
-#print axioms sixTraces
-#print axioms crossingCount
-#print axioms cornerTrace
-#print axioms offDiagonalZero
-#print axioms coneScaling
-#print axioms invariantDigits
-#print axioms closedResidues
-#print axioms dividedTrace
-#print axioms projectorIdentity
-#print axioms projectorDenominator
-#print axioms conjugationRows
-#print axioms inertiaSquare
-#print axioms traceFromRelation
-#print axioms squareModFour
-#print axioms centralModFour
-#print axioms frobeniusTrace
 #print axioms detOfRank
 #print axioms maximalMinor
 #print axioms inverseBranches
 #print axioms cone
 #print axioms strictCount
 #print axioms cyclicCount
+#print axioms cornerTrace
+#print axioms offDiagonalZero
+#print axioms adjointModEight
+#print axioms adjointEntries
+#print axioms scalarRelation
+#print axioms scalarConstraint
+#print axioms coneSpecialization
+#print axioms coneDifferential
+#print axioms conjugationRows
+#print axioms fixedClass
+#print axioms markedLine
+#print axioms sixTraces
+#print axioms crossingCount
+#print axioms projectorIdentity
+#print axioms projectorDenominator
 end Watkins

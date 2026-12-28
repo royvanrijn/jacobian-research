@@ -17,15 +17,17 @@ where \(u\) counts all odd additive primes and \(d\) is the
 dimension of the unrestricted cohomology used in
 [(J)](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image).
 
-The two factors of two come from different places. The ramified
-self-twist gives a quadratic equation with derivative twice a
-unit. On its quotient the special fibre has multiplicity one
-on each of two components. We will divide a differential by two
-there by showing that it vanishes on both. The difficulty is
-the component where all matrices are unipotent. On this cone
-a change of frame can scale all three nilpotent parts at once.
-This will let us read a trace congruence at its generic point
-from the single elliptic section.
+One factor of two comes from the derivative of the ramified
+self-twist equation. To get the other we work on the quotient.
+There the special fibre is generically reduced, so we can divide
+a volume form by two if it vanishes at each generic point.
+
+Which four coordinates should we use? If the off-diagonal entries
+see all four tangent directions, they suffice. Otherwise we must
+detect a scalar direction. We will show that inertia already sees
+it, and use just the trace of \(BC\). The key point on the
+nilpotent cone is that we need control of a differential.
+We can leave the value of the half-trace undetermined.
 
 This is an internal argument. It uses the same FM preprint,
 local Langlands, Hecke and differential comparisons as (J), and
@@ -214,30 +216,6 @@ still holds.
 
 ## The integral self-twist quotient
 
-We first check that the locus with distinct Frobenius roots
-has just one component, including after completion. In the
-formal matrix coordinates at the identity, adjoin a line
-\(\ell\) and impose
-\[
-  C=I,\qquad \operatorname{im}(B-I)\subseteq\ell
-     \subseteq\ker(B-I),\qquad F\ell=\ell,\qquad \det F=1 .
-\]
-These conditions hold for some line at every distinct point by
-the choice of \(C\). The incidence scheme is projective over
-the spectrum of \(k[[B-I,C-I,F-I]]\), with closed fibre
-\(\mathbf P^1_k\). At every closed point its completed local
-ring is regular of dimension four. In a basis starting with
-the line, the parameters are the line coordinate, the two
-upper entries and the first diagonal entry of \(F\) minus one.
-Indeed \(B\) has diagonal \(1,1\) and \(F\) has reciprocal
-diagonal entries. This calculation also works over the residue
-field of any closed point. Every component meets the closed
-fibre by properness. Since that fibre is connected and distinct
-components cannot meet at a regular point, the scheme is
-irreducible. Its closed image has dimension at most four
-(lift chains of specializations by properness). As each
-distinct component has dimension four, there is only one.
-
 Write \(\epsilon(g)=(1-\eta(g))/2\), \(x=B_{11}\) in the global
 slicing basis of (J), and \(P=R^{\eta}\) for the fixed subring
 under twisting. The notation denotes invariance under the
@@ -270,180 +248,132 @@ fields the upper length is twice the lower length, and the
 upper length is two by the cycle comparison.
 The vertical height-one rings of \(P\) are DVRs with uniformizer 2.
 
-### Invariant trace functions
+### Which generator detects a scalar tangent?
 
-We need to know where a divided trace takes its residue. Denote
-the scalar vertical prime of \(P\) by \(\mathfrak n\), and the
-distinct one by \(\mathfrak d\). They correspond to the primes
-upstairs by (3). We will prove that \(P\) is a domain and that
-every \(h\in P[1/2]\) invariant under formal changes of frame
-and regular at both vertical primes satisfies
+Consider an integral fixed-determinant tangent at \(\rho_E\).
+Since the residual representation is trivial, a scalar reduction
+has the form \(v(g)I\) for an additive character \(v\) with values
+in \(k\). We claim
 \[
-           h(E)\in O,\qquad
-           \overline h_{\mathfrak n}=\overline{h(E)}
-             \quad\text{in } k\subseteq\kappa(\mathfrak n).      \tag{4}
+           v(B)=0,\qquad v(F)=b_F v(C)=c_F v(C).                 \tag{4}
 \]
-The bar on the left means reduction in the vertical DVR.
-On the right we first evaluate at the elliptic point in
-characteristic zero and then reduce. The two ingredients
-are finiteness over a power series ring and scaling on the cone.
+Here we temporarily use the binary root axes of [(L)](HECKE_WATKINS_WILD_TWO.md#the-order-and-the-three-conjugation-directions). Write
+\(D_g=(\rho_E(g)-I)/2\), let \(b_g,c_g\) be its upper and lower
+off-diagonal entries modulo two and put \(t_g=\operatorname{tr}
+\overline D_g\). These are characters. The determinant gives
+\((t_B,t_C,t_F)=(1,0,0)\), and \(b_C=c_C=1\) since the first
+two classes in (L) have odd valuation at depth one.
 
-**Integrality.**
-Let \(H\) be the coordinate ring of any irreducible component
-of \(P\). It is a complete flat local domain of dimension five
-by (3) and the generic dimension calculation. Its primes
-minimal over 2 are among the two just listed by catenarity,
-and at each the localization is the same DVR as for \(P\).
-An element of \(H[1/2]\) regular at these primes is integral
-over \(H\). Indeed, lifting parameters modulo two gives a finite
-inclusion \(A=O[[t_1,\ldots,t_4]]\hookrightarrow H\).
-Over \(A_{(2)}\) the element belongs to the finite semilocal
-algebra by testing at its maximal ideals. Its characteristic
-polynomial over \(\operatorname{Frac} A\) thus has coefficients
-in both \(A_{(2)}\) and \(A[1/2]\) by normality, hence in \(A\).
-
-**Scaling.**
-Suppose this component contains \(\mathfrak n\) and the element
-is invariant under formal conjugation. Its residue there is
-constant. Indeed by (3) the residue field is the function
-field of the completed common nilpotent cone upstairs. Use
+Write the trace-zero cocycle of the lift as
 \[
-  B=I+bN_l,\quad C=I+cN_l,\quad F=I+fN_l,\qquad
-  N_l=g_l E_{12}g_l^{-1},\qquad
-  g_l=\begin{pmatrix}1&0\\l&1\end{pmatrix}.
+ Z_g=d\rho(g)\rho_E(g)^{-1}=s_g I+2Y_g,\qquad
+ s_g=(Z_g)_{11},\quad \operatorname{tr}Y_g=-s_g .
 \]
-This embeds the cone ring into \(k[[l,b,c,f]]\). The
-parametrization is dominant on the ordinary cone, and degrees
-in its matrix entries remain distinct total degrees in \(b,c,f\)
-on completion. The residue belongs to this power series ring
-by integrality and normality.
-
-The conjugations used here really act on the residue.
-Conjugation by a matrix of formal variables congruent to \(I\)
-at the origin commutes with the twist, hence acts on \(P\)
-with the variables adjoined. It preserves the extended minimal
-primes and the primes minimal over 2, since it is the identity
-at the origin. At a generic vertical point denominators outside
-the prime still have nonzero constant term in its residue field.
-Thus one can reduce the invariance identity there, then
-substitute series in \(T\) with zero constant term for the
-matrix increments. Conjugation by
-\(g_l\operatorname{diag}(1+T,1)g_l^{-1}\) multiplies \(b,c,f\)
-by \(1+T\). On the homogeneous part of degree \(j\) in these
-three variables it acts by the polynomial \((1+T)^j\).
-Comparing the coefficient of \(T^j\) kills this part for every
-\(j>0\), even in characteristic two. Conjugation by \(g_T\)
-translates \(l\) by \(T\), leaving only a constant in \(k\).
-
-**Why the two primes lie on the same component.**
-If \(H\) had only the scalar vertical prime, every invariant
-\(a\in H\) would be constant. Subtract a lift in \(O\) of
-its constant residue and divide by two. The result is again
-regular at that DVR, hence integral by the first argument and
-again constant on reduction by the second. Iterating determines
-all digits in \(O\) since the DVR is separated and \(O\)
-complete. Apply this to \((\operatorname{tr}\rho(g))^2\) for
-every \(g\). On any component upstairs over \(H\), each trace
-would be algebraic over the coefficient field after inverting 2.
-
-Take a coefficient point there, for instance one over \(t_i=0\)
-in the finite parametrization above. The representation is
-absolutely irreducible by its inertial type. All trace
-differentials on this component vanish by separability.
-But a fixed-trace variation is inner. Indeed choose four group
-elements spanning the matrix algebra at the point. Pairing
-with them by trace recovers the coordinates of every group
-element and every product in this basis. Thus the variation
-of the basis is a derivation of the matrix algebra, hence
-inner. This gives only three tangent directions in a smooth
-framed germ of dimension four. Smoothness ensures that no
-other component contributes to this tangent space.
-Thus every component contains \(\mathfrak d\).
-Its local ring is a DVR, so there is only one component, and
-\(P\) is reduced.
-
-Finally \(P[h]\) is a finite domain over the complete local
-ring \(P\), hence local by lifting idempotents. Evaluation at
-\(E\) lands in \(O\) by integrality. Reduce this map modulo two.
-For the other map, reduction in the vertical DVR followed
-by the cone parametrization gives
+Expanding the adjoint action gives
 \[
-  P[h]\longrightarrow\kappa(\mathfrak n)
-       \hookrightarrow\operatorname{Frac} k[[l,b,c,f]] .
+ Z_{gh}\equiv Z_g+Z_h+4(D_gY_h-Y_hD_g)\pmod8 .
 \]
-By integrality the image lies in \(k[[l,b,c,f]]\), so we can
-set all four variables to zero. This last step sends \(P\) to its closed point and
-leaves the constant residue of \(h\) unchanged. The two maps
-to \(k\) have the same kernel by locality and agree on the
-coefficient ring, which surjects onto \(k\). Hence they agree
-on \(h\). This proves (4).
-
-### A trace congruence at the scalar component
-
-For \(G=B,BC\) the function \(\operatorname{tr}(G)/x\) belongs
-to \(P\) and vanishes at both generic vertical points modulo two
-by unipotence. Consequently
+In particular \(s\bmod4\) is additive. Since \(B\) has order two
+in the abelianization, \(v(B)=0\). Put \(y_g=(Y_g)_{12}\bmod4\).
+The upper entry gives
 \[
-             h=\frac{(\operatorname{tr}G)^2}{4}
-               =x^2\left(\frac{\operatorname{tr}G}{2x}\right)^2
+ y_{gh}=y_g+y_h+2(t_g\bar y_h+b_gv(h))\quad\text{in }O/4,
 \]
-is regular at both DVRs and invariant under changes of frame.
-At the elliptic point \(G=I+2D\) and
-\(\det G\equiv-1\bmod4\), so \(\operatorname{tr}D\) is odd
-and \(\operatorname{tr}G\) is divisible by four. By (4) the
-residue of \(h\) at \(\mathfrak n\) is zero. Since \(x^2\)
-is a unit there, \(\operatorname{tr}G/(2x)\) also has residue
-zero. Thus at the scalar DVR
+where \(2u\) for \(u\in k\) uses any lift. In particular
+\(\bar y\) is additive.
+
+Apply (2) to this formula. Indeed the tuples \((t,b,v,y)\)
+with the first three coordinates added and the last combined
+as above form a finite 2-group. The correction is bilinear on
+the reductions, so the law is associative, and the kernel of
+reduction is central of exponent two. All squares and commutators
+lie in this kernel. The last coordinate of \(B^2\) is
+\(2y_B+2\bar y_B=0\). That of \([F,C]\) is
+\(2(b_Fv(C)+v(F))\), hence zero. The lower entry gives the
+same formula with \(c\) in place of \(b\). This proves (4).
+
+Thus every nonzero scalar reduction has \(v(C)\ne0\).
+For instance if the third class in (L) is 3, the first two
+have product 5, so \(b_F+c_F=1\) and there is no such direction.
+The argument applies to the saturated lattice since its elements
+are integral tangents satisfying the cocycle and determinant
+identities. Scalar reduction is independent of the frame.
+
+### The half-trace on the cone
+
+Return to the slicing basis and put
 \[
-             \operatorname{tr}(B)/x,\quad
-             \operatorname{tr}(BC)/x \in (4).                    \tag{5}
+ T=\operatorname{tr}(BC)/x\in P,\qquad
+ \alpha=\operatorname{tr}(BC)/2=x(T/2)\in R[1/2].
 \]
-The remaining assertion at this DVR is
+Here \(\eta(BC)=-1\). At every vertical DVR of \(P\) we have
+\(T\in(2)\), since inertia acts by unipotents on both parts
+of the reduced fibre. Let \(\mathfrak n\) correspond to the common
+nilpotent cone and \(K=\kappa(\mathfrak n)\). In the common residue
+field of (3) put \(r=\overline{T/2}\), \(x_0=\bar x\) and
+\(H=x_0r\). We claim
 \[
-            \operatorname{tr}(BF)/x^{\epsilon(BF)}\in(4).         \tag{6}
+                         H\text{ is algebraic over }k.           \tag{5}
 \]
 
-Here is the useful feature of working modulo four. Write \(A\)
-for the scalar vertical DVR modulo four and \(N=E_{12}\).
-Let \(D_0\subset\mathrm{GL}_2(A)\) consist of matrices reducing
-to \(I+bN\) modulo two. All their squares lie in the central
-elementary abelian subgroup
-\[
-              U_0=\{I+2(aI+dN):a,d\in A\}.
-\]
-Indeed for \(M=I+bN+2H\) we have
-\[
- M^2=I+2b\big(H_{21}I+(1+\operatorname{tr}H)N\big),
-\]
-and centrality follows by reduction. The quotient has exponent
-two, so all commutators also belong to \(U_0\).
+First \(\alpha\) satisfies a monic equation over \(R\).
+Indeed lift a system of parameters modulo two to make \(R\)
+finite over \(A=O[[t_1,\ldots,t_4]]\). The composite into each component
+ring is injective by dimension, so \(R\) is torsion-free over
+\(A\) by reducedness. Over \(A_{(2)}\) the element \(\alpha\)
+belongs to the finite algebra. This can be tested at each
+maximal ideal there, since each lies over a generic vertical
+point of \(P\) and \(\alpha=x(T/2)\).
+The characteristic polynomial of multiplication over
+\(\operatorname{Frac} A\) has coefficients in \(A_{(2)}\)
+by freeness there and in \(A[1/2]\) by integrality over that
+normal ring. Their intersection is \(A\). Write the resulting
+equation as \(\alpha^m+\sum_{i<m}a_i\alpha^i=0\).
 
-Pass to the free extension \(A\otimes_P R\). The residue fields
-agree by (3) and the argument following it. Choose a unit \(u\)
-of \(A\) lifting the residue of \(x\). Then \(y=x/u\) satisfies
-\(y^2\in1+2A\), even though \(y\) need not lie in \(A\).
-Align the common residual nilpotent with \(N\) by lifting a
-change of basis over the residue field. For \(G=B,C,F\) the
-matrix \(G/y^{\epsilon(G)}\) belongs to \(D_0\), by invariance
-before reduction and the common nilpotent description.
-Thus the actual matrices belong to \(\langle D_0,yI\rangle\).
-Adjoining this scalar preserves both assertions about \(U_0\)
-since \(y^2 I\in U_0\).
+Now a change of frame fixes \(\alpha\) and moves only the
+coefficients of this equation. On the cone use
+\[
+ B=I+bN_l,\quad C=I+cN_l,\quad F=I+fN_l,\qquad
+ N_l=g_l E_{12}g_l^{-1},\qquad
+ g_l=\begin{pmatrix}1&0\\l&1\end{pmatrix}.
+\]
+This embeds the completed cone ring into \(k[[l,b,c,f]]\).
+The parametrization is dominant on the ordinary cone, and
+different homogeneous degrees in the matrix increments remain
+different degrees in \(b,c,f\) on completion.
 
-The subgroup on the three matrices is finite. Reorder any word
-into three binary powers followed by the three central squares
-and three central commutators, each with exponent zero or one.
-This finite subgroup is the full image. Indeed the kernel of
-reduction to this localized ring is closed by contraction to
-the original complete Noetherian ring. In the Hausdorff quotient
-the finite subgroup generated by the three images is dense. Hence (2) holds. By (5) and
-\(\det B=-1\), Cayley--Hamilton gives \(B^2=I\). It follows
-that \(F\) commutes with \(C\). As \(C_{12}\) is a unit at
-the generic point of the common nilpotent cone, \(e_2,Ce_2\)
-are a basis. A commuting matrix is therefore in the span of
-\(I,C\), determined by its value on \(e_2\). Both are killed
-by \(\operatorname{tr}(B\,\cdot)\) by (5), proving (6) by
-faithful flatness.
+Conjugate the equation by a formal matrix near the identity.
+Since \(\alpha\) is fixed, we may read the identity coefficient
+by coefficient in \(R\otimes_P P_{\mathfrak n}\), where
+\(\alpha\) is integral and 2 is a nonzerodivisor. Reduce to
+\(K\), then take the conjugating matrix to be
+\(g_l\operatorname{diag}(1+U,1)g_l^{-1}\). Its increments have
+zero constant term in \(U\), so the substitution is defined.
+It scales the three amplitudes, giving
+\[
+ H^m+\sum_{i<m}\bar a_i(l,(1+U)b,(1+U)c,(1+U)f)H^i=0 .
+\]
+Clear the denominators of \(H\) in \(k[[l,b,c,f]]\). Each
+homogeneous part in the amplitudes is now polynomial in \(U\),
+so we may evaluate it at \(U=-1\). Reassemble and cancel the
+common denominator. Every coefficient has become its value at
+the identity triple, in \(k\). The equation is still monic,
+proving (5).
+
+Take differentials in \(K\) itself. Since \(k\) is perfect,
+\(dH=0\). For \(w=\overline{B_{12}/x}\) we have
+\[
+ x_0^{-1}=1+lw,\qquad l=\frac{\bar C_{21}}{\bar C_{11}-1}.
+\]
+Indeed \(x_0=1+bl\) and \(c,l\) are generically nonzero.
+Thus \(r=H(1+lw)\) gives
+\[
+        dr\wedge dw\wedge d\bar C_{21}\wedge d\bar C_{11}=0
+                          \quad\text{in }\Omega^4_{K/k}.          \tag{6}
+\]
+This computation uses the parametrization only for identities
+of field elements. No separability of its field extension is
+needed.
 
 ## The fourth direction and a weight-zero form
 
@@ -535,7 +465,7 @@ two are independent by conjugation since
 common kernel the opposite lists span together and have equal
 rank by conjugacy. Thus one from each can be chosen independently.
 Write \(\Omega\) for the wedge of all four. It has weight zero
-and unit value at the elliptic point. On either reduced vertical
+and unit value at the elliptic point. On every reduced vertical
 component the first two differentials are dependent. In fact
 \(B-I\) is a square-zero matrix and the ratio of its off-diagonals
 is a square in the common residue field, by the determinant.
@@ -544,35 +474,31 @@ It follows that \(\Omega/2\) is integral on \(P\). Equation (7)
 gives the desired valuation.
 
 **Three plane directions.** Otherwise the three conjugations
-together with a nonzero scalar cocycle \(vI\) span \(W\).
-We have \(v(B)=0\). To see this lift that vector integrally in
-\(\mathcal T\) and use the trace-zero cocycle
-\(Z_g=d\rho(g)\rho_E(g)^{-1}\). Modulo four the adjoint action
-on its values is trivial since \(\rho_E(g)\equiv I\bmod2\)
-and every value is scalar modulo two. Hence the upper diagonal
-entry is an additive character modulo four and kills the
-order-two element of the abelianization after reduction modulo two.
-Choose \(G=C\) or \(F\) with \(v(G)\ne0\). Put
+together with a nonzero scalar cocycle \(vI\) span \(W\). Indeed the
+kernel of projection consists of scalars by trace zero.
+By (4) we can normalize \(v(C)=1\). Take
 \[
-             T=\operatorname{tr}(BG)/x^{\epsilon(BG)},\qquad
  \theta=\frac{dT\wedge d(B_{12}/x)\wedge dC_{21}\wedge dC_{11}}{4}.
                                                                     \tag{8}
 \]
-This form on \(P\) has weight zero. At a distinct vertical prime
-both \(C_{21}\) and \(C_{11}-1\) are divisible by 2 by the choice
-of generator. At the scalar vertical prime \(T\) is divisible
-by four by (5) or (6). Hence (8) is integral by the same test.
+This form on \(P\) has weight zero. At each distinct vertical
+prime both \(C_{21}\) and \(C_{11}-1\) are divisible by 2 by
+the choice of generator. At the cone write \(dT=2d(T/2)\)
+in the vertical DVR. The remaining numerator reduces to (6),
+so we can divide once more. This proves integrality on \(P\).
 
 At the elliptic point \(dT/2\) is integral on \(\mathcal T\)
 and reduces to zero on the conjugations. Indeed the trace of
-\(BG\) is zero modulo four since its determinant is \(-1\)
-modulo four. The derivative of the normalizing unit therefore
-drops out, and
+\(BC\) is zero modulo four since \(BC\equiv I\bmod2\) and its
+determinant is \(-1\) modulo four. The derivative of the
+normalizing unit therefore drops out, and
 \[
-             \frac12 d\operatorname{tr}(BG)
-                 =\operatorname{tr}\big(Z_{BG}(\rho_E(BG)-I)/2\big)
+             \frac12 d\operatorname{tr}(BC)
+                 =\operatorname{tr}\big(Z_{BC}(\rho_E(BC)-I)/2\big)
 \]
-has reduction \(v(G)\) on the scalar vector. On conjugations
+has reduction \(v(B)+v(C)=1\) on the scalar vector.
+
+On conjugations
 the three remaining rows of (8) are independent. In fact
 \(D_C=(\rho_E(C)-I)/2\bmod2\) has trace zero and in the binary
 root axes both off-diagonals equal 1 by [(L)](HECKE_WATKINS_WILD_TWO.md#stable-lattices-at-split-two):

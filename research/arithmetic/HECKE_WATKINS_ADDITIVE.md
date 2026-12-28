@@ -919,7 +919,8 @@ are obtained.
   and the action on the quotient of differential lattices.
 * For cyclic image audit the [quaternionic proof](HECKE_WATKINS_QUATERNIONIC.md),
   particularly the cycle multiplicities, the self-twist quotient,
-  the scalar trace congruence and the degree-five cocycle.
+  the scalar tangent test, the differential of the half-trace on
+  the cone and the degree-five cocycle.
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
   argument and the cusp calculation. For the extensions also
