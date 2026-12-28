@@ -756,12 +756,14 @@ count. The two large actions are on pairs and their sign flips.
 The multipliers vary with the local problems. There is no claim
 of a finitely generated automorphism group with every orbit dense.
 
-For a full-factor theorem it remains to enter the direction orbit
-from any remaining small cyclic subgroups, and to arrange one-origin
-targets with arbitrary surviving orders. The decreasing order
-argument works for units. A multiplier killing a reduction can
-destroy a previously prescribed surviving component. The separate
-problem at primes with rational two-torsion includes supplying the
+The [small-order escape argument](HECKE_KUMMER_ESCAPE.md) gives
+a full factor at each prime of positive-density subfamilies and
+simultaneous full factors under a bound on the shared parts of
+the orders. One orientation of one-origin targets can be prescribed
+simultaneously without that bound. The bound still forces density
+zero for an infinite list. Arbitrary simultaneous targets on one
+positive-density set remain open.
+The separate problem at primes with rational two-torsion includes supplying the
 ordinary disks used in the graph argument and controlling the
 other exceptional lines. At the old places the two opposite
 ramified combinations, the remaining unit combinations and

@@ -170724,7 +170724,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+              "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
               "locator": "Theorem (Single intersections)."
             }
           ]
@@ -170751,7 +170751,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+              "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
               "locator": "Theorem (Uniform direction orbit)."
             }
           ]
@@ -170778,7 +170778,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+              "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
               "locator": "Theorem (Simultaneous local regions)."
             }
           ]
@@ -170805,7 +170805,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-              "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+              "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
               "locator": "Proposition (Mixed ramified targets)."
             }
           ]
@@ -171149,6 +171149,132 @@
               "path": "arithmetic/HECKE_WATKINS_WILD_TWO.md",
               "sha256": "6b23d128219d04dc5d62cfe37ac60d1c0e21b3da5b3074d9f7b57591b737c3b1",
               "locator": "Theorem (Watkins bounds in the three-cycle blocks)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+          "title": "Full Kummer factors with a positive density of next primes after each fixed admissible list",
+          "scope": "On each positive-density family for the 431 and 228442499 surface every singleton and each finite list satisfying (1) gives simultaneous full local factors with the corresponding old regions, the real factor and infinitely many common positive-rank twists. After any fixed such list a relative density one of the family qualifies next. Larger primes retain the uniform regions. This does not give simultaneous full factors on the entire family.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp",
+          "artifact_hash": "sha256:40613769c0ecd509378f3910dc54b8ffbb36687331ba7875ea1747300d916950",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+              "locator": "Theorem (Full local factors with shared orders)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+          "title": "One translation after independent scalings escapes the small Kummer torsion range",
+          "scope": "In both uniform families outside density zero, every affine pair with both orders at most the specified dyadic p^(1/7−o(1)) cutoff has an independent unit rescaling whose T-image reaches infinity or exceeds the cutoff in the first entry. Other orbits are not excluded.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp",
+          "artifact_hash": "sha256:40613769c0ecd509378f3910dc54b8ffbb36687331ba7875ea1747300d916950",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+              "locator": "Proposition (Small torsion exclusion)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
+          "title": "Core transitivity in two presentations under a small invariant factor bound",
+          "scope": "For sufficiently large primes of either refined family where all four smaller invariant factors are at most p^η, the original and graph-conjugated unit and translation actions together connect the entire core. No density is asserted for this extra hypothesis.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.",
+          "state": "proved",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp",
+          "artifact_hash": "sha256:40613769c0ecd509378f3910dc54b8ffbb36687331ba7875ea1747300d916950",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp"
+          ],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+              "locator": "Proposition (Unit escape in two presentations)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-ONE-ORIENTATION",
+          "title": "Simultaneous one-origin targets on one side at positive density",
+          "scope": "On both refined positive-density sets arbitrary one-origin disks of the same orientation, on individually chosen unit twists, can be prescribed simultaneously with direction-orbit disks elsewhere, the stated old regions and the real place. There is no shared-order condition in this assertion.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+              "locator": "Proposition (One boundary orientation)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY",
+          "title": "Reserving the shared parts of earlier orders still forces density zero",
+          "scope": "An infinite list satisfying (1) has upper relative prime density zero. Even the existence at each step of a prime divisor of the first square-twist order absent from all earlier orders forces this conclusion.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+              "locator": "Proposition (Density cost of reserving orders)."
             }
           ]
         }
@@ -172256,7 +172382,7 @@
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
           "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?",
-          "source": "arithmetic/HECKE_KUMMER_UNIFORM.md"
+          "source": "arithmetic/HECKE_KUMMER_ESCAPE.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -172521,6 +172647,12 @@
           "kind": "mathematical",
           "question": "Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.",
           "source": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE",
+          "kind": "verification",
+          "question": "Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.",
+          "source": "arithmetic/HECKE_KUMMER_ESCAPE.md"
         }
       ],
       "scope_notes": [
@@ -172745,7 +172877,7 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
         "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. On separate positive-density sets for the two diagonals, the direction orbit covers a proportion tending to one of the disks with simultaneous approximation, including all ramified charts at the new primes. Full factors at positive density and full Brauer–Manin density remain open.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. On separate positive-density sets for the two diagonals, the direction orbit covers a proportion tending to one of the disks with simultaneous approximation, including all ramified charts at the new primes. Each prime of refined sets gives a full factor individually. After any fixed list meeting the shared-order bound, a relative density one of the family can be added next. This bound still forces density zero for an infinite list. One orientation of one-origin targets works simultaneously without the bound. Simultaneous full factors at positive density and full Brauer–Manin density remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -173188,7 +173320,8 @@
         "VERIFY-ARITH-ZHENG-MIXED",
         "VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM",
         "VERIFY-ARITH-ZHENG-PERIODS",
-        "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+        "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
+        "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -524041,11 +524174,16 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+            "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
             "locator": "Comparison and open questions"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "Limitation of the shared-order bound"
           }
         ],
-        "next_action": "Handle pairs of orders at most p^(1/2+o(1)) outside the direction orbit and control one-origin targets with shared surviving orders. At split primes supply the ordinary disks. At 61 and 8689 treat the opposite ramified types and remaining unit products including 2G+T at valuation one."
+        "next_action": "Handle opposite boundary orientations and arbitrary small components across unbounded finite lists without (1). The density of possible next primes after a fixed prefix does not suffice. At split primes supply the ordinary disks. At 61 and 8689 treat opposite ramified types and remaining unit products including 2G+T at valuation one."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -528244,7 +528382,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+            "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
             "locator": "Replay"
           },
           {
@@ -528273,7 +528411,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+            "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
             "locator": "The component and its size, application of Ford's Theorems 6 and 1(v)"
           }
         ]
@@ -528292,7 +528430,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-            "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+            "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
             "locator": "Replay"
           }
         ],
@@ -528804,6 +528942,108 @@
             "locator": "Propositions 9 and 10 and Open question. Internal determinacy"
           }
         ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+        "title": "Potential good reduction away from two for prime isogenies",
+        "scope": "Mazur, Corollary 4.4. A rational isogeny over Q of degree 11 or a prime at least 17 forces potentially good reduction at all odd primes.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/mazur-rational-isogenies-1978.pdf",
+            "sha256": "f3da9ef0d3d184225c4799951897be7b90d8b25050c5d508b69aeff70fd2ead3",
+            "locator": "Corollary 4.4, p. 145"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "The torsion obstruction, (2)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-TATE-FOUR",
+        "title": "An inertia transvection at j-valuation minus four",
+        "scope": "Kedlaya, Proposition 3. Negative j-valuation prime to an odd prime ℓ gives an inertia transvection on ℓ-torsion, including ℓ equal to the residue characteristic. Used at 61 for valuation −4.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "The torsion obstruction, (2)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-BOURGAIN",
+        "title": "Bourgain’s modular incidence bound for hyperbolas",
+        "scope": "Proposition 1, (2)–(6), with ε=1/4 and r=4. For large primes, 1≪|U|<p^(3/4), |U|<|S|^4 and fewer than |S|^(3/4) matrices of S in each coset of a proper subgroup of SL₂(F_p), the number of incidences within U is below |S||U|^(1−δ) for fixed δ>0.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "Incidences, (4)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-ESCAPE",
+        "title": "The graph presentation and the available cyclic preimages",
+        "scope": "Equations (3), (5) and (6) on the 431 surface, including the pencil change of coordinates, count of first invariant factor times its supported part of the exponent, and primary subgroup enlargement with prescribed returns.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written+exact_certificate",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "The second presentation of the surface, Allowing nonunits and Two stages of preimages"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_escape_431.gp",
+            "sha256": "40613769c0ecd509378f3910dc54b8ffbb36687331ba7875ea1747300d916950",
+            "locator": "Graph and square identities"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE",
+        "title": "Review the Kummer escape and shared-order argument",
+        "scope": "Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+            "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+            "locator": "Evidence and scope"
+          }
+        ],
+        "next_action": "Check the two presentations and the increasing and decreasing prime inductions independently. Verify the density-zero limitation separately."
       }
     ],
     "implications": [
@@ -819522,7 +819762,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+          "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
           "locator": "Theorem (Single intersections)."
         }
       },
@@ -819542,7 +819782,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+          "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
           "locator": "Theorem (Uniform direction orbit)."
         }
       },
@@ -819561,7 +819801,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+          "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
           "locator": "Theorem (Simultaneous local regions)."
         }
       },
@@ -819578,7 +819818,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+          "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
           "locator": "Proposition (Mixed ramified targets)."
         }
       },
@@ -819959,6 +820199,96 @@
           "path": "set-theory/CANONICAL_MODEL_GAMES.md",
           "sha256": "778bd5e989399d11412749a8540691a7265c42ca47a294018ae13652a2647594",
           "locator": "Proposition 8.1 and the dense subset argument following it"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "EXT-HECKE-KUMMER-431-BOURGAIN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-INFINITE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "locator": "Theorem (Full local factors with shared orders)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-FOUR"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "locator": "Proposition (Small torsion exclusion)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "EXT-HECKE-KUMMER-431-BOURGAIN",
+          "SRC-HECKE-KUMMER-431-UNIFORM"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "locator": "Proposition (Unit escape in two presentations)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-ONE-ORIENTATION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+          "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-UNIFORM"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ONE-ORIENTATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "locator": "Proposition (One boundary orientation)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-INFINITE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "locator": "Proposition (Density cost of reserving orders)."
         }
       }
     ],
@@ -856763,6 +857093,16 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-KUMMER-431-INTERSECTION",
                 "ARITH-HECKE-KUMMER-431-LARGE-ORBIT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "locator": "Fact 2.1 and Theorem 3.1 for fixed torsion levels and independent residual tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+                "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY"
               ]
             }
           ],
@@ -947865,6 +948205,15 @@
                 "EXT-HECKE-KUMMER-INERTIA",
                 "ARITH-HECKE-KUMMER-431-PRIME-SIEVE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "locator": "Proposition 3 at 61, valuation −4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-TATE-FOUR",
+                "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -952082,6 +952431,16 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
                 "ARITH-HECKE-KUMMER-431-LARGE-REGIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "locator": "§§4–5, comparison of torsion exclusion, matrices and the two long rows",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+                "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
+                "ARITH-HECKE-KUMMER-431-SHARED-PARTS"
               ]
             }
           ]
@@ -956566,7 +956925,8 @@
           "title": "Rational isogenies of prime degree",
           "citation": "Barry Mazur, Inventiones mathematicae 44 (1978), 129–162.",
           "urls": [
-            "https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf"
+            "https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf",
+            "https://www.math.columbia.edu/~goldfeld/Mazur-Goldfeld1978.pdf#page=17"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -956578,10 +956938,19 @@
               "nodes": [
                 "EXT-ARITH-MAZUR-RATIONAL-PRIME-ISOGENIES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "locator": "Corollary 4.4, p. 145, applied at 61",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+                "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected Theorem 1 and §7.",
+          "verification_basis": "Inspected Theorem 1 and §7. Checked Corollary 4.4 and its deduction from the Eisenstein quotient at odd primes.",
           "local_sources": [
             {
               "path": "arithmetic/sources/mazur-rational-isogenies-1978.pdf",
@@ -956704,6 +957073,29 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-KUMMER-BOURGAIN",
+          "title": "A modular Szemerédi–Trotter theorem for hyperbolas",
+          "citation": "J. Bourgain, C. R. Acad. Sci. Paris, Ser. I 350 (2012), 793–796.",
+          "urls": [
+            "https://www.numdam.org/item/10.1016/j.crma.2012.09.011.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 1, the flattening estimate and the incidence argument. The graph matrices are normalized on one unit twist and the coset and size hypotheses checked in the note.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+              "locator": "Proposition 1, (2)–(6), at ε=1/4 and r=4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-BOURGAIN",
+                "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+                "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE"
               ]
             }
           ]
@@ -1318140,7 +1318532,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_UNIFORM.md",
-          "sha256": "9c57a3650a93d7be1428ed36d517b404d9d5ba404ccd2f042d71d6705342aa16",
+          "sha256": "77af3668246b2808f5c77eb05784f2345dd6d398a2efd6cb817038d86e5a4bde",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-INTERSECTION",
@@ -1318557,6 +1318949,88 @@
               "title": "Theorem (Watkins bounds in the three-cycle blocks).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-THREE-CYCLE-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_ESCAPE.md",
+          "sha256": "00a7d4923cb599749c36d33f9080d80521daad52f8dbc76c13131dbcbaac561a",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-SHARED-PARTS",
+            "ARITH-HECKE-KUMMER-431-SMALL-TORSION",
+            "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE",
+            "ARITH-HECKE-KUMMER-431-ONE-ORIENTATION",
+            "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY",
+            "SRC-HECKE-KUMMER-431-ESCAPE",
+            "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+            "EXT-HECKE-KUMMER-431-TATE-FOUR",
+            "EXT-HECKE-KUMMER-431-BOURGAIN"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-LARGE-ORBIT",
+            "ARITH-HECKE-KUMMER-431-LARGE-REGIONS",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE"
+          ],
+          "explanation": "Small torsion exclusion, two Kummer presentations, shared primary parts, the one-sided boundary case and a density obstruction to the sufficient condition.",
+          "statements": [
+            {
+              "locator": "Theorem (Full local factors with shared orders).",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (Full local factors with shared orders).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SHARED-PARTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Small torsion exclusion).",
+              "kind": "proposition",
+              "line": 56,
+              "title": "Proposition (Small torsion exclusion).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SMALL-TORSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Unit escape in two presentations).",
+              "kind": "proposition",
+              "line": 262,
+              "title": "Proposition (Unit escape in two presentations).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-UNIT-ESCAPE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One boundary orientation).",
+              "kind": "proposition",
+              "line": 507,
+              "title": "Proposition (One boundary orientation).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ONE-ORIENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Density cost of reserving orders).",
+              "kind": "proposition",
+              "line": 568,
+              "title": "Proposition (Density cost of reserving orders).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY"
               ],
               "mapping_kind": "exact-statement"
             }
