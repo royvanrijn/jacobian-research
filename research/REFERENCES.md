@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-317 scoped comparisons name 860 DAG nodes, including 372 of 8256 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+317 scoped comparisons name 860 DAG nodes, including 372 of 8257 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -387,7 +387,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A Deformation of Commutative Polynomial Algebras in Even Numbers of Variables](https://arxiv.org/abs/0907.3990v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-FC2-PRODUCT-LAGUERRE-IMAGE |
 | [A density deficit for sums of three cube-full numbers](https://arxiv.org/abs/2609.35772) | preprint | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-ABC-POWERED-ADAPTIVE-FULL-DIVISOR-PROGRESSION-COUNT, ARITH-ERDOS940-PROGRESSION-FIRST-MOMENT, GAP-ARITH-ERDOS940-FIXED-CUBIC-POSITIVE-DENSITY, GAP-ARITH-ERDOS940-HIGHER-DEGREE-COMPLEMENT |
 | [A Deuring criterion for abelian varieties](https://arxiv.org/pdf/1311.5454v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SS-RATIONAL-CM-FROBENIUS-TEST, EXT-CM-SS-BLAKE-SLOPES |
-| [A differential equation for polynomials related to the Jacobian conjecture](https://arxiv.org/abs/1310.8249) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION, JAC-OREVKOV-TWENTY-ONE-NEWTON-OBSTRUCTION, JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION, SRC-GGV-FIBRE-EXACTNESS, SRC-OREVKOV-TWENTY-ONE-POLYNOMIAL-SYSTEMS |
+| [A differential equation for polynomials related to the Jacobian conjecture](https://arxiv.org/abs/1310.8249) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION, JAC-OREVKOV-TWENTY-ONE-NEWTON-OBSTRUCTION, JAC-PLANE-GGV-DESCENDING-RECURRENCE, JAC-PLANE-GGV-J2-BOUNDARY-EXCLUSION, SRC-GGV-FIBRE-EXACTNESS, SRC-OREVKOV-TWENTY-ONE-POLYNOMIAL-SYSTEMS |
 | [A digestion of the Jacobian conjecture counterexample](https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/) | web_note | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [A Diophantine definition of ℤ in ℚ](https://arxiv.org/pdf/2611.16130v2#page=5) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-KUMMER-MINIMUM-PRIMARY, ARITH-HECKE-KUMMER-QUARTIC |
 | [A Face-Isolation Proof of the Two-Variable Gaussian Moments Conjecture](https://arxiv.org/abs/2607.23887v1) | paper | source_read | not retained; citation/application boundary recorded | 18 uses; EXT-WILSON-GMC2, GAP-TERNARY-PURE-PREFIX |

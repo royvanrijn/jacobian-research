@@ -1130,7 +1130,10 @@ is one modulo three there. For every \(d=80+96t\), \(t\ge0\),
 either root of (6) in a number field satisfies the dyadic test
 and has \(|\alpha|_3=|3|_3^{1/2}\) at every place above three,
 by \(3(\alpha-1)^2=4d\alpha^2\). This verifies compatibility
-of the scalar conditions only. It does not construct \(A,u\).
+of the scalar conditions only. The [further even equation](GGV_FREE_BOUNDARY.md#a-further-coefficient-at-balance)
+rules out full degree anywhere on \([\rho_1,\rho_c]\), including
+at balance. Indeed \(a=b=0\) gives \(\sigma=0\) in (51), and
+\(\epsilon o\le b_N\le\epsilon\) on this interval.
 
 
 ## Counting the terminal discs
@@ -1259,8 +1262,8 @@ entry into the cubic relation. A path can also leave that relation
 with an odd maximizing index above the current even degree.
 After \(\rho_c\) the slope of \(T_{\rm o}\) remains nondecreasing
 but (36) need not identify it when the odd part is small. A uniform
-obstruction would have to control these coefficients, the surviving
-class (35) and the mixed endpoint forms for \(a\ne0\).
+obstruction would have to control these coefficients, the paths reaching
+full degree only after balance and the mixed endpoint forms for \(a\ne0\).
 Even at degree twelve other paths and nonzero \(a\) remain open.
 No conclusion \(B>20\) follows.
 

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22926 claim/source nodes, 18363 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 837; proved: 21799.
+The graph contains 22927 claim/source nodes, 18364 implication rules and 153 documented equivalence components. conditional: 240; falsified: 50; open: 837; proved: 21800.
 
 The complete endpoint inventory contains 1036 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3316,7 +3316,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. The free boundary transport gives the conditional degree class 80 mod 96 under (51). At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
+**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires an intermediate coefficient above (d+1)/3 for d ≥ 10. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3903,6 +3903,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-GGV-ENDPOINT-AND-DIRECT-JUMP](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-GGV-DYADIC-TRANSPORT](jacobian/monodromy-theory/GGV_DYADIC.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-GGV-FREE-BOUNDARY-TRANSPORT](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-GGV-DESCENDING-RECURRENCE](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4445,7 +4446,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1635 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1636 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -9,22 +9,28 @@ with \(d=j+1\ge2\) and characteristic zero. In particular
  -J=xy^4+2ay^3+ny^2+\ell y+k,\qquad
  b=u(0),\qquad \delta=b-a.
 \]
-A solution with \(k\ne0\) must pass two tests.
+The following restrictions apply to a solution with \(k\ne0\).
 
+* [Descending from infinity](#descending-from-the-leading-coefficient)
+  determines \(A\) for each \(u\) and leading root. For \(d\ge10\),
+  \(u\) must have an index strictly between \((d+1)/3\) and \(d\).
+  The borderline case gives a nonzero resultant in \(d\).
 * At 3, for \(3\mid j\), a nonzero constant requires \(a\ne0\)
   and \(b\) close to **\(2a\)**. This also holds for \(j\equiv1\bmod3\)
   if \(n=0\).
 * At 2, the odd coefficient identity and the outer transition test
-  extend to arbitrary \(\delta\). With sufficiently small scaled
-  \(a,b\), reaching full degree before the specified balance still
-  forces \(d\equiv80\bmod96\). On that branch the odd reduction at
-  balance is a single monomial and the odd norm is determined at
-  every larger radius.
+  extend to arbitrary \(\delta\). With the two scaled boundary
+  values small as in (51), [full degree through balance](#reaching-full-degree-with-two-small-boundary-values)
+  is impossible. The congruence \(d\equiv80\bmod96\) survives the
+  first reductions, but the next even equation rules out that path.
 
-Neither result proves eventual vanishing. In fact the local residue
+These results leave eventual vanishing open. The local residue
 and arbitrarily many Taylor equations alone admit \(k\delta\ne0\)
-in arbitrarily high degrees. The full [test (S)](GGV_DIFFERENTIAL.md#a-finite-scalar-test-at-all-four-offsets)
-includes the global polynomial condition.
+in arbitrarily high degrees. Compare the [test (S)](GGV_DIFFERENTIAL.md#a-finite-scalar-test-at-all-four-offsets)
+for fixed \(Q\). The [primary Abel equation and boundary comparison](GGV_DIFFERENTIAL.md#comparison-with-the-abel-equation)
+explains the difference from Theorem 2 of Valqui, Guccione and Guccione.
+Their §3.2 uses a square in the case \(a=n=\ell=k=0\).
+Here the prescribed terms remain in the coefficient comparisons.
 
 ## One equation and its local limitations
 
@@ -81,6 +87,196 @@ reduction. Rescale at \(|s|=\rho\) by
 \]
 We reuse letters after rescaling. All isolated crossings below are
 in the value group by piecewise monomiality.
+
+## Descending from the leading coefficient
+
+**Theorem (a necessary intermediate coefficient).**
+Let \(d\ge10\), \(h=\lfloor(d+1)/3\rfloor\). For any solution of
+(40)–(41) in characteristic zero,
+\[
+           k\ne0 \quad\Longrightarrow\quad
+           u_i\ne0\ \text{for some } h<i<d .
+\]
+This holds for both leading roots and arbitrary \(a,b,n\). At
+\(d=80+96s\) it requires an index from \(28+32s\) through \(79+96s\).
+The index \((d+1)/3\) suggested by the dyadic cubic is too low by
+itself, even allowing **every** coefficient below it.
+
+*Proof.* Make \(u\) monic. Write \(t=1/\alpha-1\), so
+\(3t^2=4d\). The leading branch is fixed throughout the descent.
+At offset \(q\) from degree \(4d\) the new coefficients enter as
+\[
+ 2\alpha(4d-q+3t) A_{2d-q}
+       +12(\alpha-1)u_{d-q}.                                    \tag{58}
+\]
+Indeed the derivative term is \(D(A^2)\). The rest of the row is
+obtained by setting these two entries and all lower entries to zero,
+keeping the parameters fixed. Ignore terms with negative subscripts.
+Since \(2d>3|t|\), all \(2d\) pivots for \(A\) are nonzero.
+Thus for arbitrary \(u\) this gives an exact compatibility test.
+Reconstruct \(A\), compare its constant and linear coefficients,
+impose (41) and test degrees \(4,\ldots,2d-1\) of (40). The lower
+rows then hold by the jet calculation. The high rows alone still
+leave the coefficients of \(u\) free.
+
+Suppose \(u=X+L\), \(X=x^d\), \(\deg L\le h\). The test will use
+three successive powers of \(L\). The essential step is that the
+cubic contribution, after a diagonal change of coefficients, is
+a product of a series and a weighted square of the same series.
+This allows the single missing coefficient \(u_1\) to eliminate
+a whole interval of coefficients.
+
+### The linear and quadratic terms
+
+Write \(A=\alpha X^2+XB+C\), \(\deg B,\deg C<d\), with
+\(C_1=n,\ C_0=b(b-2a)\). In the following formulas sums are ordered.
+For \(i>0\) and \(2\le l<d\) the descent gives
+\[
+ \begin{aligned}
+ B_i&=\beta_i L_i,\qquad \beta_i=\frac{6t}{3d+i+3t},\\
+ C_l&=\sum_{i+j=l,\ i,j>0}\gamma_{ij}L_iL_j
+                   +\text{a scalar multiple of }L_l,\\
+ \gamma_{ij}&=\frac{18-6\alpha-6(\beta_i+\beta_j)
+                 -(2d+i+j-3)\beta_i\beta_j}
+                  {2\alpha(2d+i+j+3t)} .                         \tag{59}
+ \end{aligned}
+\]
+The scalar depends only on \(a,b,d,t\). Indeed the first line
+comes from degree \(3d+i\), where two positive indices sum to at
+most \(2h<d\). Degree \(3d\) determines \(B_0\) linearly in \(a,b\).
+At degree \(2d+l\) the terms with two positive indices come from
+\((D-3)(X^2 B^2)+6X^2(\alpha L^2+2BL)-18X^2L^2\).
+A cubic term would need index sum \(d+l>3h\).
+These comparisons can also be made successively in (58), assigning
+weight \(d-i\) to \(L_i\), \(d\) to \(a\), \(2d-1\) to \(n\),
+\(3d-2\) to \(\ell\) and \(4d-3\) to \(k\). Each reconstructed
+coefficient has weight equal to its offset. Thus if \(m\ge2\) is
+the largest positive index of \(L\), then \(\deg B\le m\),
+\(\deg C\le 2m\).
+
+### The cubic coefficient
+
+For \(2m<s\le3m\) with \(s<d\), row \(d+s\) reads
+\[
+ 0=\sum_{i+j+l=s,\ i,j,l>0} T(i,j,l)L_i L_j L_l,\qquad
+ T(i,j,l)=2(d+s-3)\beta_i\gamma_{jl}+6\beta_i+12\gamma_{jl}-12 .
+                                                                    \tag{60}
+\]
+Indeed \(4m<d+s<2d\), so only the terms with one \(X\) remain.
+They come from \(2(D-3)(XBC)+6X(BL^2+2LC)-12XL^3\)
+and terms of index at most \(2m\), including those with \(n\).
+Put
+\[
+ \lambda_i=\frac{d-i}{3d+i+3t},\qquad
+ M=3t^2+6t,\qquad C_* =6t^2+10t+4 .
+\]
+Substitution of (59) and collection over cyclic permutations gives
+\[
+ \frac13\sum_{\rm cyc} T(i,j,l)=
+ -12\lambda_i\lambda_j\lambda_l
+ \left(C_*\sum_{\rm cyc}\frac1{M+2j+2l}-1\right).                 \tag{61}
+\]
+For example, after dividing by the prefactor and multiplying by
+the three denominators \(U,V,W\), the numerator is
+\(C_*(UV+VW+WU)-UVW\). This factorization also shows that the
+diagonal value in (60) cannot vanish. In either real embedding
+\(M>0,\ 3C_*>M+4h\), since \(4h\le t^2+4/3\) and
+\(|t|\ge\sqrt{40/3}\). These comparisons concern the rational
+functions of \(t\) alone.
+
+If \(3m<d\), use \(s=3m\). The only triple is \((m,m,m)\), a
+contradiction. If \(L\) is constant, (59) gives \(A_2=A_3=0\)
+and (41) gives \(k=0\). Thus only \(m=h,\ 3h=d\) or \(d+1\)
+needs consideration.
+
+### How the linear jet forces a gap
+
+Use the reversed series
+\[
+ W(z)=\sum_{q=0}^{h-1}
+       \frac{\lambda_{h-q}L_{h-q}}{\lambda_h L_h}z^q,\quad
+ W(0)=1,\quad [z^{h-1}]W=0 .
+\]
+For \(0\le q<h\) set
+\[
+ c_q=\frac{3C_*}{M+4h-2q}-1,\qquad
+ \mathcal L(z^q)=c_q z^q .
+\]
+Then \(0<c_0<c_1<\cdots<c_{h-1}\).
+By symmetry in the ordered sum, (60)–(61) with \(s=3h-q\)
+give
+\[
+                   [z^q]\,W\mathcal L(W^2)=0                    \tag{62}
+\]
+for \(2\le q<h\), also for \(q=1\) if \(3h=d\). Indeed the
+denominator involving \(j,l\) depends only on
+\((h-j)+(h-l)\). All operations here are modulo \(z^h\).
+
+If \(W_1=0\), successive coefficients vanish since the pivot is
+\(c_0+2c_q\). Otherwise replace \(z\) by a scalar multiple to make
+\(W_1=-1\). This preserves (62), and the pivot shows that the
+normalized coefficients belong to \(\mathbb Q(t)\) even for a
+solution over a larger field. In a real embedding write \(S=W^2\).
+We claim \(S_q,W_q<0\) for \(1\le q<h\). This starts with
+\(S_1=-2\). At the next index \(q\ge2\), temporarily set \(S_q=0\)
+and use
+\[
+ W\mathcal L(S)=c_0 S^{3/2}
+       +S^{1/2}\sum_{j\ge1}(c_j-c_0)S_j z^j .
+\]
+The coefficient of degree \(q\) is strictly positive. In
+\((1-Z)^{3/2}\), \(Z=1-S\), all coefficients of \(Z^i\) for
+\(i\ge2\) are positive and \(Z_1=2\). In the second term the two
+factors have nonpositive coefficients at the contributing positive
+indices. Restoring \(S_q\) adds \((c_q+c_0/2)S_q\), so (62)
+forces \(S_q<0\). The expansion of \((1-Z)^{1/2}\) gives
+\(W_q<0\) as well. This contradicts \(W_{h-1}=0\).
+
+Consequently \(L=b+L_hx^h\). If \(3h=d\), (59) gives
+\(A_2=A_3=0\) since \(h\ge4\), and again \(k=0\).
+
+### The resultant when \(3h=d+1\)
+
+Put \(g=d-h=2h-1\), so \(3g=2d-1\). Up through offset \(4g\)
+the rows of offsets \(g,2g,3g,4g\) see only \(L_h\) and \(n\)
+besides the leading data. Indeed \(d\) and \(2d=3g+1\) are
+not multiples of \(g\), \(3d>4g\), and \(3d-2>4g\).
+In particular neither \(a\) nor \(b\) affects these rows.
+Use \(z=L_h x^{-g}\), \(N_*=n/L_h^3\), and write
+\[
+ U=1+z,\quad B_*=\alpha+\beta_h z+\gamma_{hh} z^2+N_* z^3 .
+\]
+The last coefficient uses \(A_1=n\), and there is no fourth
+coefficient since \(4g>2d\). After removing \(x^{4d}\) we must have
+\[
+ 2B_*(2d B_*-gzB_*')-3(B_*-U^2)^2+
+                         N_*z^3(B_*-3U^2)=0
+                   \quad\bmod z^5 .                             \tag{63}
+\]
+Write \(P=6t^2+9t+2,\ Q=15t^2+18t+2\). Row three solves for
+\[
+ N_*=\frac{4(3t^2-2)^3(21t^2+36t+16)}{t P Q^3}.
+\]
+After substitution row four is \(3(3t^2-2)^3 R(t)/(t P^2 Q^4)\),
+where
+\[
+ R(t)=3645t^7+17388t^6+35046t^5+40824t^4+
+                   31464t^3+16128t^2+4704t+512 .
+\]
+All denominators are nonzero for the indicated \(|t|\). The
+resultant \(\operatorname{Res}_t(3t^2-4d,R(t))\) is
+\[
+ -8957952(24300d^7-64276d^6+38991d^5+9414d^4
+                    -8639d^3-2562d^2+1827d-64).
+\]
+The parenthesis is positive for \(d\ge10\), by grouping the
+first two terms, the three starting at \(9414d^4\), and the last
+two. This proves the theorem. \(\square\)
+
+The resultant uses the forced gap in \(u\). For general support the
+row of offset \(4g\) also contains products of other coefficients.
+The same univariate polynomial cannot be read off that row without
+eliminating them.
 
 ## The exceptional ratio at three
 
@@ -294,134 +490,192 @@ are even and the slope of \(\log |Z|_\rho\) cannot decrease. \(\square\)
 
 ## Reaching full degree with two small boundary values
 
-**Theorem (full degree before balance).**
-Suppose at **one** radius in the value group, after scaling as above,
+**Theorem (full degree is impossible through balance).**
+No solution of (40)–(41) has even one scaled radius with
 \[
  0<\nu\le\epsilon,\qquad
- \epsilon o<\nu,\qquad
+ \epsilon o\le\nu,\qquad
  \sigma<\min(\epsilon^3,\nu^2),\qquad
                         \deg\bar u=d .                           \tag{51}
 \]
-Then \(\nu>\epsilon^{3/2}\) already at that radius and
-\(v_2(d)=4,\ d\equiv80\bmod96\). At the larger radius where
-\(\nu=\epsilon^{3/2}\), one has \(o=\sqrt\epsilon\), and \(O\)
-reduced at its own norm is a **single monomial** of degree
-\((d+1)/3\). At every larger radius
-\[
-                 |Z|_\rho=\epsilon^3 |u|_\rho |O|_\rho .          \tag{52}
-\]
-This test does not require \(r\ne0\) or \(\delta=0\).
+In particular this excludes the entire early full-degree path
+leading to \(d\equiv80\bmod96\), including ties at balance. It
+requires neither \(r\ne0\) nor \(\delta=0\). The contradiction
+comes from one further precision in the even equation after the
+odd equation has determined the leading coefficient of \(F\).
 
-*Proof.* Work first at the given radius. The reduction \(V=\bar u\)
-has degree \(d\), necessarily even since \(o<1\). Apply (47) and set
-\[
-                 m=\max(|DE|,\epsilon|R|,\nu o,o^4).
-\]
-Then \(0<m<1\) and \(\epsilon o^2< m\) for \(o>0\). We claim
-\[
-                   |F|<m,\qquad |Z|<\nu m .                     \tag{53}
-\]
-First allow \(m'=\max(m,\epsilon o |R|/\nu)\).
-If \(\max(|F|,|Z|/\nu)>m'\), the only terms at the maximal scale
-in (46) can be \(B DZ-3NxF\). Indeed \(\epsilon o<\nu\)
-on the \(F\) part of \(C\), the \(R\) part costs at most
-\(\nu m'\), and (50) applies with \(\sigma<\nu^2\).
-They cannot cancel. The first would have reduced degree at least
-\(2d+3\), since \(B\) reduces to \(V^2\) and \(Z\) starts in degree
-at least three. The second has degree at most \(2d+1\).
-Thus \(|F|,|Z|/\nu\le m'\).
+### Bounds up to equality
 
-The fourth row (46a) now gives \(|R|^2\le\nu^2 m'\). Indeed \(|w|\le o\),
-\(\epsilon^2 |t|,\epsilon |v|\le|DE|\), and
-\(|Y|\le\max(m',o^2)\le m'/\epsilon\) since
-\(\epsilon o^2\le m\). The terms after \(3NZ_3\) are bounded by
-\(\max(\sigma,\sigma^2/\epsilon)m'\).
-Consequently \(\epsilon o |R|/\nu\le\epsilon o\sqrt{m'}<m'\).
-So \(m'=m\) and the same degree argument excludes equality too,
-proving (53).
-
-In the even equation the terms of possible norm \(m\) sum to
+*Proof.* Suppose (51) holds. By (47) we have \(o<1\), using the
+even reduction at \(\nu=\epsilon\) if necessary. Write \(V=\bar E\)
+of degree \(d\), so \(d\) is even. Put
 \[
-                  E^3 DE-3O^4+2Rx^2 E^2+3NxEO .                 \tag{54}
+ m=\max(|DE|,\epsilon |R|,\nu o,o^4),\quad
+ S=\max(m,\epsilon o|R|/\nu,|F|,|Z|/\nu).
 \]
-To see this use the [even expansion after (28)](GGV_DYADIC.md#full-degree-at-the-inner-endpoint)
-plus \(\Psi_{\rm e}\). The correction is strictly smaller by
-(50), and \(|R|^2\le\nu^2 m\). We have
-\(\epsilon|Y|<m\), \(Y^2-O^4=F(F+2O^2)\) of norm below \(m\),
-and \(|DO\pm3O|\le\epsilon o\). The remaining products with \(Z\)
-are smaller by (53).
-
-The first, third and fourth terms of (54), when present, have
-degrees at least \(3d+2\), exactly \(2d+2\), and at most \(2d\),
-respectively. Thus the fourth power must survive and \(m=o^4\ge\nu o\)
-with \(o>0\). Hence \(\nu\le o^3<(\nu/\epsilon)^3\), proving
-\(\nu>\epsilon^{3/2}\). From here move slightly outwards, so
-\(V\) is a monomial. The preceding argument applies at every such
-radius while \(\nu>\epsilon^{3/2}\) and \(\nu>\epsilon o\),
-since full degree persists and \(\sigma<\epsilon^3\le\nu^2\).
-In particular \(m>\epsilon^2\), so the \(R\) term disappears
-by \(|R|^2\le\nu^2m\). If \(d\equiv2\bmod4\) the derivative has norm \(\epsilon\)
-and a term of degree \(4d\) in (54) at that scale. For \(m=\epsilon\)
-this is unmatched, and for \(m>\epsilon\) only the fourth power
-could survive since \(\nu o<\epsilon\). Both are impossible.
-Thus \(4\mid d\). Any surviving \(DE\) has exponents two modulo
-four, so its contribution cannot cancel a fourth power and its degree
-is too high for the last term. Hence
+Here \(0<m<1,\ \epsilon o^2\le m\). The fourth row gives
 \[
-           o^3=\nu,\qquad J_*^3\sim xV,\qquad h=(d+1)/3,           \tag{55}
+                      |R|^2\le\nu^2 S .
 \]
-where \(J_*\) denotes reduction of \(O\) at its own norm and
-\(\sim\) allows a nonzero scalar. The odd maximizing index is \(h\)
-throughout the interval. These equalities persist to its outer
-endpoint by continuity of the norms. Since \(\nu\) strictly decreases
-to zero, the endpoint has \(\nu=\epsilon^{3/2},\ o=\sqrt\epsilon\).
+Indeed \(|w|\le o,\ \epsilon^2 |t|,\epsilon |v|\le|DE|\),
+and \(|Y|\le S/\epsilon\). In (46a) the terms after \(3NZ_3\)
+are bounded by \(\max(\sigma,\sigma^2/\epsilon)S\), using also
+\(|v|,|R|\le1\). Hence \(\epsilon o|R|/\nu\le\epsilon o\sqrt S<S\).
 
-Take \(\pi^2=2\) at this endpoint and use
+If \(S>m\), at scale \(\nu S\) the only possible contributions in
+(46) are
 \[
- p=\overline{N/(2\pi)},\quad J=\overline{O/\pi},\quad
- H=\overline{DE/4},\quad F_c=\overline{F/4},\quad
- Z_c=\overline{Z/(8\pi)} .
+                  B DZ-3NxF+6EOF .
 \]
-These are defined by the preceding bounds, including
-\(|R|\le\epsilon^{5/2}\). The order of \(J\) is \(h\) by the
-left slope. To rule out new higher odd terms, reduce the **even**
-equation divided by four. It gives
+Indeed \(|DB|\le\epsilon,\ |C|<1\), the derivative terms with
+\(Nx\) cost at most \(\nu\max(\epsilon |DE|,\epsilon o^2,
+\epsilon^2 |F|)\), and (50) applies since \(\sigma<\nu^2\).
+Consequently \(V^2 G=(p_* x+VJ_*)F_*\) after reduction, where
+\(p_*\ne0\), \(G,F_*\) are the reductions of \(Z,F\) at scales
+\(\nu S,S\), and \(J_*=0\) for strict inequality \(\epsilon o<\nu\).
+Here and below a reduction at a specified scale divides by a scalar
+of that norm, absorbing units into the notation. At least one of
+\(G,F_*\) is nonzero, hence both are. The multiplier has order
+one and is coprime to \(V\) away from zero. Since \(G\) has order
+at least three, \(V^2\mid F_*\) with at least two additional zeros
+at zero, contrary to \(\deg F_*\le2d\). We obtain
 \[
-            V^3 H+J^4+V^2 J J_{[1]}+pxVJ=0,                     \tag{56}
+          |F|\le m,\quad |Z|\le\nu m,\quad |R|^2\le\nu^2m.        \tag{53}
 \]
-where here \([1]\) selects exponents one modulo four. Indeed the
-new terms at this scale combine to
-\(E^2(DY-O(DO+3O))=E^2(DF+O(DO-3O))\), with
-\(|DF|\le\epsilon^3\). All errors from (50) are strictly smaller.
-Now \(h\equiv3\bmod4\). In class zero, \(J^4\) has degree
-\(4\deg J<4d\), while \(pxVJ_{[3]}\) has degree at most
-\(3h+\deg J\). The only possible class zero term from \(H\)
-comes from a row of \(E\) divisible by four of unit norm, hence
-only at degree \(d\) of \(E\). So it contributes nothing below
-\(4d\). It follows that \(\deg J=h,\ J^3=pxV\).
 
-Divide (46) by \(8\pi\) and reduce. Here \(|\Psi_{\rm o}|<
-\epsilon^{7/2}\). The result is
+At scale \(m\) the even equation retains at most
 \[
-                 V^2 Z_c=pxJ^2+(px+VJ)F_c .                    \tag{57}
+ E^3 DE-3O^4+2Rx^2 E^2+3NxEO+E^2 O(DO-3O).                       \tag{54}
 \]
-Indeed in \(2EDE+2O DO+2DF\) only \(2O DO\) survives after
-division by four, and \(C/4\) reduces to \(F_c\).
-Modulo \(x^{2d+1}\) after division by \(px\), the left side vanishes.
-Inverting \(1+VJ/(px)\) gives \(F_c=J^2+V^2\), since the second
-term is \(VJ^3/(px)=V^2\), later terms start above \(2d\), and
-\(\deg F\le2d\). Thus the leading coefficient of \(Y\) has norm
-\(\epsilon^2\), as \(\deg O<d\). This coefficient is
-\((\alpha-1)u_d^2/2\), of norm \(|d|^{1/2}\) by the leading
-equation and \(|\alpha|=1\). This proves \(v_2(d)=4\) and (55)
-gives the claimed residue modulo 96.
+Indeed in the [even expansion after (28)](GGV_DYADIC.md#full-degree-at-the-inner-endpoint)
+combine \(DY-O(DO+3O)=DF+O(DO-3O)\).
+Here \(|DF|\le\epsilon m,\ |DY|\le\max(\epsilon m,\epsilon o^2)\),
+\(|Y^2-O^4|\le m\max(m,\epsilon o^2)<m\), and
+\(|DO\pm3O|\le\epsilon o\). The remaining products are smaller
+by (53), \(|R|<1\), \(o<1\) and (50).
 
-Finally \(|F|=\epsilon^2\) persists outwards by its leading term.
-The bounds on \(|R|,|DE|,\sigma,o\) persist too by degree and
-\(l=1\). Now \(\nu/ o\) strictly decreases since in original
-coordinates it equals \(|n/2|\rho/(|u|_\rho |O|_\rho)\).
-So \(\nu<\epsilon o\) and (48) holds with
-\(|C|=|F|=\epsilon^2\). This proves (52). \(\square\)
+For \(\epsilon o<\nu\) the last term disappears. The first, third
+and fourth terms have reduced degrees at least \(3d+2\), exactly
+\(2d+2\) and at most \(2d\), respectively, whenever present.
+Thus \(m=o^4\ge\nu o>0\) (if \(o=0\), the first and third
+terms already contradict the definition of \(m\)). Hence
+\(\nu>\epsilon^{3/2}\). Increase the radius up to
+\(\nu=\epsilon^{3/2}\) or the first equality \(\nu=\epsilon o\),
+whichever comes first. Full degree persists, \(\sigma\) decreases,
+and \(\nu\) decreases strictly to zero, so (51) continues to hold.
+By the strict-case bound the endpoint must have equality.
+
+Now \(\nu=\epsilon o\). Since \(|R|^2\le\nu^2m\) and
+\(\nu^2=\epsilon\nu o\), we have \(|R|<m\).
+If \(m>\nu o\), (54) reduces to the derivative and fourth power.
+They must both survive. Then \(m=o^4>\epsilon^2\), so the leading
+degree of the reduced derivative is two modulo four. Its product
+with \(V^3\) has degree two modulo four if \(4\mid d\), impossible.
+If \(d\equiv2\bmod4\), the derivative has full degree, also
+impossible since \(\deg O<d\). Thus \(m=\epsilon o^2\) and
+\(o\le\sqrt\epsilon\). Since \(|DE|\le\epsilon^2\), \(V\) is
+supported on multiples of four. If \(o<\sqrt\epsilon\), the
+fourth power disappears. Dividing the remaining reduction by
+\(V\) gives \(V\mid xJ_*\), now with \(J_*\) the reduction of
+\(O\) at its norm. Hence \(xJ_*\) is proportional to \(V\).
+All its odd indices before multiplication by \(x\) are three
+modulo four, so \(|DO-3O|<\epsilon o\). The last term disappears
+as well, forcing \(V^2\mid xJ_*\), impossible. We have proved
+\[
+           o=\sqrt\epsilon,\quad \nu=\epsilon^{3/2},\quad
+           m=\epsilon^2,\quad |R|\le\epsilon^{5/2}.              \tag{55}
+\]
+
+### The two balance equations
+
+Take \(\pi^2=2\). Use **integral lifts**
+\[
+ p=N/(2\pi),\quad J=O/\pi,\quad H=DE/4,\quad
+ f=F/4,\quad G=Z/(8\pi),\quad j_*=(DJ-3J)/2 .
+\]
+The bounds follow from (53) and (55). With bars for reduction in
+the residue field, and subscripts in brackets selecting exponents
+modulo four, the even and odd equations give
+\[
+ V^3\bar H+\bar J^4+V^2\bar J\bar J_{[1]}+\bar p xV\bar J=0,    \tag{56}
+\]
+\[
+ V^2\bar G=\bar p x\bar J^2+(\bar p x+V\bar J)\bar f .           \tag{57}
+\]
+For (56) divide (54) by four. For (57) divide (46) by \(8\pi\).
+Only \(2O DO\) survives from \(2EDE+2O DO+2DF\) at scale
+\(\epsilon^2\), and \(|\Psi_{\rm o}|<\epsilon^{7/2}\).
+
+First take **class two** of (56). It yields
+\(V\mid x\bar J_{[1]}\), so \(\bar J_{[1]}=0\) by degree
+since \(4\mid d\). Also \(\bar H_{[2]}=0\). Taking class zero
+first would leave a mixed term \(V^2\bar J_{[3]}\bar J_{[1]}\).
+To handle arbitrary ties, write \(z=x^4,\ V=B_0(z),\
+\bar J=x^3 T_0(z)\), so \(\bar H=zB_0'(z)\).
+Put \(b_0=\deg B_0,\ s_0=\deg T_0<b_0\). Dividing (56) by
+\(z B_0\) and differentiating in characteristic two gives
+\[
+ B_0^2 B_0'+z^2 T_0^4/B_0+\bar p T_0=0,\qquad
+ \bar p T_0'=z^2 T_0^4 B_0'/B_0^2 .
+\]
+If \(B_0'\ne0\) has degree \(l_0\), then the first identity
+forces \(2+4s_0=3b_0+l_0\). The right side of the second would
+have degree \(b_0+2l_0>s_0-1\). Thus both derivatives vanish.
+It follows that
+\[
+   \bar H=0,\qquad \bar J^3=\bar p x V,\qquad
+   \deg\bar J=h=(d+1)/3,\qquad
+   \operatorname{supp}\bar J\subset 3+8\mathbb Z .
+\]
+Equation (57) has \(\bar f=\bar J^2+V^2,\ \bar G=V\bar J\)
+by substitution. Uniqueness follows by applying the divisibility
+argument above (53) to the difference of two answers.
+Thus \(|Y_{2d}|=\epsilon^2\). Since
+\(Y_{2d}=(\alpha-1)u_d^2/2\) and \(|\alpha|=1\), the leading
+equation gives \(v_2(d)=4\), hence \(d\equiv80\bmod96\).
+
+### A further coefficient at balance
+
+Retain the even part of \(\mathcal E/16\) modulo terms of norm
+**strictly below** \(\epsilon\). It is
+\[
+ 0\simeq E^3H+E^2J j_*+E^2 Df+2EHJ^2
+              -pxEJ-J^4+2J^3 j_* .                              \tag{64}
+\]
+For a direct expansion use \(Y=2J^2+4f,\ DY=4J DJ+4Df\)
+in the even part after (28). The \(R\) term \(E^2Rx^2/2\)
+is smaller by (55), as is \(\Psi_{\rm e}/4\) by (50).
+All terms with \(G\) are smaller too. In (64) the two terms
+with an explicit factor two disappear since \(\bar H=\bar j_*=0\).
+
+We must allow fractional valuations. Put
+\(M_1=\max(\epsilon,|H_{[2]}|,|J_{[1]}|)\).
+Then \(|E_{[2]}|=\epsilon|H_{[2]}|\) and
+\(|(j_*)_{[3]}|\le\epsilon\) with **strict** inequality since
+\(\bar J\) is supported on \(3\bmod8\).
+Also \(|(j_*)_{[1]}|\le|J_{[1]}|<1\). In class two of (64),
+\(J j_*\) therefore contributes below \(M_1\) since its two
+same-class products do, and \(|(E^2)_{[2]}|\le\epsilon|E_{[2]}|\).
+The mixed terms in \(J^4\) have a factor two and a factor
+\(J_{[1]}\). Thus only
+\[
+        E_{[0]}^3 H_{[2]} - px E_{[0]}J_{[1]}
+                         + E_{[0]}^2 (Df)_{[2]}
+\]
+can contribute. If \(M_1>\epsilon\), the last term disappears,
+and after division by \(V\) the first two have distinct degrees
+when present. Hence \(M_1=\epsilon\).
+
+Divide this class by two and reduce. As \(\bar f=\bar J^2+V^2\),
+\(\overline{(Df)_{[2]}/2}=\bar J^2\). We obtain
+\[
+       V^3\overline{H_{[2]}/2}
+       +\bar p x V\overline{J_{[1]}/2}+V^2\bar J^2=0 .            \tag{65}
+\]
+The three degrees are at least \(3d+2\), at most \(2d\), and
+exactly \(2d+2h\), respectively, for the nonzero terms. Since
+\(2h<d\), the last term cannot cancel. This proves the theorem.
+\(\square\)
 
 ## Scope and checks
 
@@ -440,12 +694,17 @@ degree two in \(y\) has been treated here. Higher family parameters
 give \(Q\) of degree \(3a_{\rm family}-1>2\), outside the involution
 used to derive (40). Even for the quadratic chart it remains to
 exclude or construct polynomial solutions of (40)–(41) with
-\(k\delta\ne0\) for unbounded \(d\). In particular (43) allows a
-boundary ratio near two, and (51) requires full degree early and
-says nothing when \(n=0\). For family parameter one and
-\(6j+3\le120\) we have \(d\le20\), so **no** candidate in this
-range can have even one radius satisfying (51). This is a necessary
-restriction on its coefficients. It excludes no sheet label outright.
+\(k\delta\ne0\) for unbounded \(d\). For \(d=80+96s\) and \(n\ne0\), any remaining
+solution must have a higher intermediate coefficient as in the
+descent theorem and avoid (51) at every dyadic place. For example,
+the leading term might first attain the norm strictly after
+\(\nu=\epsilon o\), or the scaled boundary values could be too
+large. The argument at three makes no assumption that \(n\)
+disappears in this degree class. A further elimination would have
+to control the contributions of indices \(h<i<d\) in (58)–(63).
+For \(n=0\), (51) is unavailable and (43) still permits the
+boundary ratio near two. These polynomial tests alone do not
+exclude any geometric sheet label.
 
 From the repository root with Python 3.12.3 and SymPy 1.14.0 run
 
@@ -454,6 +713,9 @@ From the repository root with Python 3.12.3 and SymPy 1.14.0 run
 ~~~
 
 The [symbolic checks](verify_ggv_free_boundary.py) cover the jets,
-(42), the two decompositions of (40), the fourth row, the balance
-equations and a higher odd row. The valuation arguments are written
-proofs. All checks are internal.
+(42), the pivots, cubic factorization, sparse residual and resultant,
+the two decompositions of (40), the fourth row, both balance
+equations and the additional precision in (64). A tied degree-80
+example passes (56)–(57) and fails (65) in degree 214. The sign
+induction, degree and valuation arguments are written proofs.
+All checks are internal.

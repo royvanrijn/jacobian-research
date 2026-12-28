@@ -590,7 +590,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | One boundary discrepancy, triple components and a four-offset residue criterion | Internal result | proved | [Source](monodromy-theory/GGV_DIFFERENTIAL.md) |
 | Full degree at the dyadic endpoint and exclusion of the direct jump from four to twelve | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
 | Dyadic jump bounds, propagation of the cubic and full degree before balance | Internal result | proved | [Source](monodromy-theory/GGV_DYADIC.md) |
-| A necessary boundary ratio at three and dyadic transport with a free discrepancy | Internal result | proved | [Source](monodromy-theory/GGV_FREE_BOUNDARY.md) |
+| A boundary ratio at three and dyadic exclusion of full degree through balance | Internal result | proved | [Source](monodromy-theory/GGV_FREE_BOUNDARY.md) |
+| Descending recurrence and necessary intermediate coefficient in the cubic and quadratic chart | Internal result | proved | [Source](monodromy-theory/GGV_FREE_BOUNDARY.md) |
 
 **Computed obligations:** 32 unresolved; 17 resolved within their exact scope.
 
@@ -633,7 +634,7 @@ Scope limits:
 - The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.
 - In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
-- In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. The free boundary transport gives the conditional degree class 80 mod 96 under (51). At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
+- In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires an intermediate coefficient above (d+1)/3 for d ≥ 10. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 Tracked obligations (computed states):
 

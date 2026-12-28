@@ -34285,7 +34285,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
-**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree at the dyadic endpoint requires d congruent to 32 mod 48. The direct transition from four at first contact to twelve is impossible in that case. Other paths remain open. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. The free boundary transport gives the conditional degree class 80 mod 96 under (51). At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
+**Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires an intermediate coefficient above (d+1)/3 for d ≥ 10. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 
 ### JACOBIAN-MONODROMY
 
@@ -42437,9 +42437,9 @@ Tracked obligations from the catalogue:
 
 ### JAC-PLANE-GGV-FREE-BOUNDARY-TRANSPORT
 
-[A necessary boundary ratio at three and dyadic transport with a free discrepancy](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
+[A boundary ratio at three and dyadic exclusion of full degree through balance](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
 
-**Exact scope:** For (40)–(41) in characteristic zero with free b and d=j+1 at least two, k nonzero requires ab nonzero and |b−2a|₃ at most |3|₃^(1/2)|a|₃ if 3 divides j or if j is 1 mod 3 and n=0. At 2, (47) suffices for the outer forms and (48) gives the odd norm. If full degree occurs at a radius with ε=1/2, 0<ν≤ε, εo<ν and σ<min(ε³,ν²) in the scaled variables of (51), then d is 80 mod 96, the odd reduction at balance is monomial and (52) holds afterwards. No unconditional sheet exclusion follows.
+**Exact scope:** For (40)–(41) in characteristic zero with free b and d=j+1 at least two, k nonzero requires ab nonzero and |b−2a|₃ at most |3|₃^(1/2)|a|₃ if 3 divides j or if j is 1 mod 3 and n=0. At 2, (47) suffices for the outer forms and (48) gives the odd norm. No scaled radius has 0<ν≤ε, εo≤ν, σ<min(ε³,ν²) and full degree together. This excludes the early path to d congruent to 80 mod 96, including ties at balance. It does not exclude that degree class without the radius hypotheses.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -42447,7 +42447,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 expansion of the free jets, index-two pair, parity, fourth coefficient and both balance equations. The all-degree assertions use written proofs.
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 expansion of the free jets, index-two pair, parity, fourth coefficient, both balance equations, the even form modulo four and a tied degree-80 control. Norm, degree and derivative arguments are written proofs.
+
+### JAC-PLANE-GGV-DESCENDING-RECURRENCE
+
+[Descending recurrence and necessary intermediate coefficient in the cubic and quadratic chart](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
+
+**Exact scope:** For (40)–(41) over characteristic zero, degrees 2d,d and d ≥ 10, either leading root determines A from monic u and the parameters. If k is nonzero, u has a nonzero coefficient at some (d+1)/3 < i < d, with arbitrary a,b,n. When d=3h−1 the exclusion with all lower indices ≤ h uses u₁=0 and a nonvanishing resultant. The resultant is restricted to that support.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of the pivots, quadratic coefficients, cubic factorization, sparse compatibility and resultant. The all-degree induction is a written argument.
 
 ### Supporting statements and targets
 
