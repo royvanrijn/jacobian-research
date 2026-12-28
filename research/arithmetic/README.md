@@ -3393,6 +3393,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Three-torsion bounds orthogonal inertia by four for smooth genus-three reduction | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
 | Uniform threefold images below 257 with local three-torsion, without ERH | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
 | Uniform threefold images below 1303 with local three-torsion, with Dedekind ERH | Internal result | proved | [Source](ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) |
+| Uniform threefold images with three marked Weierstrass points | Internal result | proved | [Source](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) |
+| One marked point and fixed three-torsion force cubic inertia at additive primes | Internal result | proved | [Source](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) |
+| Uniformity with one mark and three-torsion for additive products through 474 or 3159 | Internal result | proved | [Source](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) |
+| Full Mumford–Tate marked Jacobians with arbitrarily many additive primes | Internal result | proved | [Source](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) |
 | Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65 | Internal result | proved | [Source](ZHENG_MIXED.md) |
 | A prime progression with joint Hodge and full algebraic Galois groups | Internal result | proved | [Source](ZHENG_MIXED.md) |
 | Compatible rational Chow representatives for the explicit mixed family under Zheng’s Chow inputs | Internal result | conditional | [Source](ZHENG_MIXED.md) |
@@ -3442,7 +3446,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | No transcendental extended periods algebraic over Zheng top-line ratios | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 | The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 
-**Computed obligations:** 312 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 314 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3707,6 +3711,7 @@ Scope limits:
 - Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 - For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.
 - Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
+- With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open.
 
 Tracked obligations (computed states):
 
@@ -3945,5 +3950,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
 - **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
+- **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
+- **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -171303,6 +171303,134 @@
           ]
         },
         {
+          "id": "ARITH-SERRE-THREE-MARKS",
+          "title": "Uniform threefold images with three marked Weierstrass points",
+          "state": "proved",
+          "scope": "Over Q let J be a full Mumford–Tate hyperelliptic genus-three Jacobian. At each additive prime q suppose q is odd and the curve has potential smooth reduction and three individually Q_q-rational Weierstrass points. Then J[p] has full GSp₆(F_p) image for all sufficiently large p uniformly, including additive p, with the global inputs of the threefold alternative. No bound on additive support or ERH.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+              "locator": "Three marked points through The residual prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+          "title": "One marked point and fixed three-torsion force cubic inertia at additive primes",
+          "state": "proved",
+          "scope": "At q>7 a potentially smooth hyperelliptic genus-three curve over Q_q with a rational Weierstrass point and nonzero inertia-fixed Jacobian three-torsion has good Jacobian reduction or inertia of order three with polynomial (T³−1)² on every auxiliary Tate module. In the latter case the branch action has type 1²3², the fixed three-torsion is the pullback of the elliptic quotient three-torsion, and the large-p exceptional orthogonal factor has inertia order exactly three even at p=q.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+              "locator": "One mark and three-torsion through What the fixed vector measures"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MARKED-CUBIC-RANGES",
+          "title": "Uniformity with one mark and three-torsion for additive products through 474 or 3159",
+          "state": "proved",
+          "scope": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Uniform full GSp₆(F_p) for sufficiently large p with the global inputs of the alternative if the product R of additive primes is at most 474, or at most 3159 under Dedekind ERH. For one prime the corresponding strict bounds are 479 and 3163.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "checker": "arithmetic/verify_threefold_marked.gp",
+          "artifact_hash": "sha256:2560d41a78466e9c188ce306163e5f691741d94ac0d66bbddf49823f1037aefb",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 exact finite checks and written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+              "locator": "The remaining global obstruction, numerical assertions"
+            },
+            {
+              "path": "arithmetic/verify_threefold_marked.gp",
+              "sha256": "2560d41a78466e9c188ce306163e5f691741d94ac0d66bbddf49823f1037aefb",
+              "locator": "examples, testcurve, countpoints and ranges"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "sufficient inclusive ceiling for the product of additive primes",
+              "domain": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7.",
+              "parameters": {
+                "hypotheses": "without ERH"
+              },
+              "sense": "upper",
+              "expression": "474",
+              "units": "integer product"
+            },
+            {
+              "quantity": "sufficient inclusive ceiling for the product of additive primes",
+              "domain": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7.",
+              "parameters": {
+                "hypotheses": "Dedekind ERH"
+              },
+              "sense": "upper",
+              "expression": "3159",
+              "units": "integer product"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MARKED-FAMILIES",
+          "title": "Full Mumford–Tate marked Jacobians with arbitrarily many additive primes",
+          "state": "proved",
+          "scope": "Explicit hyperelliptic genus-three Jacobians over Q with full Mumford–Tate group, semistable away from arbitrarily many additive primes above 31 and smooth curve reduction after local extension. Three rational marks occur with scalar quadratic inertia. Exactly one rational mark and a rational Jacobian point of order three occur with cubic inertia at every additive prime. These are examples of inertia, not exceptional global images.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "checker": "arithmetic/verify_threefold_marked.gp",
+          "artifact_hash": "sha256:2560d41a78466e9c188ce306163e5f691741d94ac0d66bbddf49823f1037aefb",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 exact finite checks and written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+              "locator": "Families over the rationals through Checking the Mumford–Tate hypothesis"
+            },
+            {
+              "path": "arithmetic/verify_threefold_marked.gp",
+              "sha256": "2560d41a78466e9c188ce306163e5f691741d94ac0d66bbddf49823f1037aefb",
+              "locator": "examples, testcurve, countpoints and ranges"
+            }
+          ]
+        },
+        {
           "id": "ARITH-ZHENG-MIXED-INDIVIDUAL",
           "title": "Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65",
           "state": "proved",
@@ -173864,6 +173992,18 @@
           "kind": "verification",
           "question": "Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.",
           "source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md"
+        },
+        {
+          "node": "GAP-ARITH-SERRE-MARKED-CUBIC",
+          "kind": "mathematical",
+          "question": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-MARKED",
+          "kind": "verification",
+          "question": "Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md"
         }
       ],
       "scope_notes": [
@@ -174126,7 +174266,8 @@
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
         "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.",
         "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.",
-        "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M)."
+        "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
+        "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. The unrestricted one-mark case remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -174543,7 +174684,9 @@
         "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE",
         "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
         "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
-        "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS"
+        "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
+        "GAP-ARITH-SERRE-MARKED-CUBIC",
+        "VERIFY-ARITH-SERRE-MARKED"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -529891,6 +530034,138 @@
         "next_action": "Replay the rational comparisons through 1303. Check both single-branch exclusions, compatibility at three, the separate use of tame descent at p, the Frobenius projectors and Gaussian norm at order four, and the fixed-support parity and weighted discriminant inputs."
       },
       {
+        "id": "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+        "title": "Potential good reduction of a septic hyperelliptic model",
+        "scope": "DDMM v2, Theorem 10.3(3). At odd residue characteristic a genus-three hyperelliptic curve with separable septic equation has potential good reduction precisely when there is no proper cluster of size two through six.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/dokchitser-dokchitser-maistret-morgan-local-hyperelliptic.pdf",
+            "sha256": "f46f20a4adf8215c566252779a3b4b9028890df36013c7b747fcec2c0313f3a5",
+            "locator": "Theorem 10.3(3), proof via Theorem 8.5"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+        "title": "Stable curve reduction gives semistable Jacobian reduction",
+        "scope": "Deligne–Mumford, Theorems 2.4 and 2.5. For a smooth genus-three curve with a stable model over a local DVR, the Jacobian has semistable reduction. The degree-zero Picard scheme of the regular semistable model gives the connected special fibre.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "Three marks by quadratic twisting and Checking the Mumford–Tate hypothesis"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+        "title": "Connected monodromy is contained in the Mumford–Tate group",
+        "scope": "Zywina, Proposition 2.11. For an abelian variety over a number field and any prime ell the identity component of the Zariski closure on the rational Tate module is contained in the Mumford–Tate group over Q_ell under comparison.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "Checking the Mumford–Tate hypothesis"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-MARKED-CUBIC-FIELD",
+        "title": "The cubic obstruction is totally real and has simple projective group",
+        "scope": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. At an exceptional large p the field of the orthogonal factor is totally real with group PSL₂(F_p), ramified exactly at those primes with index three, and root discriminant R^(2/3) for their product R. This includes varying support and p in the support. Absence of double three-cycles on the branch points or rational three-rank at least three forces semistability everywhere.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "The remaining global obstruction"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-MARKED-LOCAL-TENSOR",
+        "title": "A ramified symplectic tensor in the coefficient characteristic",
+        "scope": "For every prime q>31 congruent to 11 mod 12, y²=x⁷+q⁴x over Q_q has a rational Weierstrass point, rational Jacobian three-torsion and smooth reduction after a cubic extension. For every prime p>3 including q, its p-torsion admits a symplectic 2 by 3 tensor with orthogonal inertia of order three. This local example has extra endomorphisms.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "A local tensor with cubic inertia at the residual prime"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-SERRE-MARKED-CUBIC",
+        "title": "One marked point and three-torsion with unrestricted cubic ramification",
+        "scope": "Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "open_problem",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "Evidence and open question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Use compatibility with the other tensor factor or global geometry to exclude totally real PSL₂ fields with index three at every additive prime. Local scalarity fails."
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-MARKED",
+        "title": "Audit marked threefold uniformity and the cubic examples",
+        "scope": "Independently check the local quadratic twist at p, cubic descent, fixed space, real-place obstruction, symplectic quotient maps, stable models and full Mumford–Tate argument.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+            "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+            "locator": "Evidence and open question"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Verify the inputs of the alternative separately and replay the marked family checker."
+      },
+      {
         "id": "EXT-ZHENG-GROSS-KOBLITZ",
         "title": "Gross–Koblitz for the rotated multiplicative indices",
         "scope": "Robert, Theorem 4, pp. 168–169. For q=s^r and 0≤m<q−1 the negative Gauss sum with inverse Teichmüller exponent m equals π to the base-s digit sum times the product of Morita gamma values at the cyclic rotations divided by q−1, for the matching additive character and π^(s−1)=−s.",
@@ -822327,6 +822602,105 @@
         }
       },
       {
+        "id": "RULE-ARITH-SERRE-THREE-MARKS",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-TENSOR-INERTIA",
+          "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+          "EXT-ARITH-SERRE-CURVE-SPECIALIZATION"
+        ],
+        "conclusion": "ARITH-SERRE-THREE-MARKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "Three marked points through The residual prime"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-CUBIC-INERTIA",
+        "premises": [
+          "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+          "EXT-ARITH-SERRE-CURVE-SPECIALIZATION",
+          "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+          "EXT-ARITH-SERRE-TAME-HURWITZ",
+          "ARITH-SERRE-TAME-DESCENT",
+          "ARITH-SERRE-INERTIA-TYPES"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "One mark and three-torsion through What the fixed vector measures"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-CUBIC-FIELD",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+          "EXT-ARITH-SERRE-ABHN"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-CUBIC-FIELD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "The remaining global obstruction, finite inertia and real place"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-CUBIC-RANGES",
+        "premises": [
+          "ARITH-SERRE-MARKED-CUBIC-FIELD",
+          "ARITH-SERRE-WEIGHTED-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-CUBIC-RANGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "The remaining global obstruction, numerical assertions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-LOCAL-TENSOR",
+        "premises": [
+          "EXT-ARITH-SERRE-TATE-SPECIALIZATION"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-LOCAL-TENSOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "A local tensor with cubic inertia at the residual prime, quotient maps, pairings and descent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MARKED-FAMILIES",
+        "premises": [
+          "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+          "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+          "EXT-ARITH-SERRE-CURVE-SPECIALIZATION",
+          "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS",
+          "ARITH-SERRE-MARKED-CUBIC-INERTIA"
+        ],
+        "conclusion": "ARITH-SERRE-MARKED-FAMILIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "locator": "Families over the rationals through Checking the Mumford–Tate hypothesis"
+        }
+      },
+      {
         "id": "RULE-ARITH-ZHENG-MIXED-FROBENIUS",
         "premises": [
           "EXT-ZHENG-GROSS-KOBLITZ"
@@ -894953,6 +895327,15 @@
                 "EXT-ZHENG-ABELIAN-HODGE-MAPS",
                 "ARITH-ZHENG-PERIOD-CONTAINMENT"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Proposition 2.9 and Theorem 2.11 underlying connected monodromy containment",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+                "ARITH-SERRE-MARKED-FAMILIES"
+              ]
             }
           ]
         },
@@ -899004,6 +899387,15 @@
                 "EXT-ARITH-SERRE-TATE-SPECIALIZATION",
                 "ARITH-SERRE-SUPERSPECIAL",
                 "ARITH-SERRE-SPLIT-FOUR"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "One mark and three-torsion, Theorem 1. Local realization, Lemma 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+                "ARITH-SERRE-MARKED-LOCAL-TENSOR"
               ]
             }
           ],
@@ -919999,6 +920391,16 @@
                 "EXT-ARITH-SEMISTABLE-GRAPH-LENGTH-COMPONENT-PAIRING",
                 "ARITH-GENUS-THREE-SPLIT-SEMISTABLE-LOCAL-THREE-TORSION"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Separation of the marks, Theorem 10.3(3) for the curve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+                "ARITH-SERRE-THREE-MARKS",
+                "ARITH-SERRE-MARKED-CUBIC-INERTIA"
+              ]
             }
           ]
         },
@@ -933347,6 +933749,14 @@
               "nodes": [
                 "CM-RICCATI-DICKSON-ORDINARY",
                 "CM-RICCATI-TWISTED-COVERS"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Theorem 1 and p. 6 for the two quotient maps over finite fields. Characteristic-zero maps checked directly.",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-MARKED-LOCAL-TENSOR"
               ]
             }
           ],
@@ -958504,6 +958914,15 @@
                 "ARITH-SERRE-THREE-TORSION-1303"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Conjecture 8.1 on p. 19, degree one and dimension three",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-THREE-MARKS",
+                "ARITH-SERRE-MARKED-CUBIC-RANGES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -958528,6 +958947,17 @@
                 "ARITH-SERRE-SMOOTH-CURVE",
                 "ARITH-SERRE-THREE-TORSION-INERTIA",
                 "ARITH-SERRE-THREE-TORSION-DESCENT"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Separation of the marks, Theorem 1.5 and (1.2). Checking the Mumford–Tate hypothesis, Remark 1.7 and Corollary 4.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-CURVE-SPECIALIZATION",
+                "ARITH-SERRE-THREE-MARKS",
+                "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+                "ARITH-SERRE-MARKED-FAMILIES"
               ]
             }
           ]
@@ -959982,6 +960412,14 @@
                 "ARITH-SERRE-ONE-SMALL-ADDITIVE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Theorem 4, parity of the real obstruction for the double cover",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-SERRE-MARKED-CUBIC-FIELD"
+              ]
             }
           ],
           "verification_basis": "Read the global exact sequence with the sum of local invariants. Applied to double-cover obstructions of order at most two. Inspected PDF SHA-256 e6f68682d2268e10ef630987e20efe7b0916fb55d939a325dc2eb49f76f82023.",
@@ -961270,6 +961708,48 @@
               "nodes": [
                 "EXT-K3-LSY-MODELS",
                 "ARITH-K3-MULTIPLICITY-ONE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-STABLE-CURVE",
+          "title": "The irreducibility of the space of curves of given genus",
+          "citation": "P. Deligne and D. Mumford, Publ. Math. IHÉS 36 (1969), 75–109.",
+          "urls": [
+            "https://www.numdam.org/item/PMIHES_1969__36__75_0.pdf#page=16"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Theorems 2.4–2.5 and the stable-to-semiabelian direction on p. 89, including residue characteristic two",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+                "ARITH-SERRE-MARKED-FAMILIES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-CONNECTED-MONODROMY",
+          "title": "An effective open image theorem for abelian varieties",
+          "citation": "David Zywina, arXiv:1910.14171.",
+          "urls": [
+            "https://arxiv.org/pdf/1910.14171#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+              "locator": "Proposition 2.11 on connected monodromy containment under comparison. No use of the converse.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+                "ARITH-SERRE-MARKED-FAMILIES"
               ]
             }
           ]
@@ -1324442,6 +1324922,94 @@
               "title": "Theorem PR5 (smooth projective flags, conditional on M).",
               "nodes": [
                 "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md",
+          "sha256": "7b65aec25eb2f0daf18d66bf018a4ca572e4de6c8e5de6f476a53778af662652",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-THREE-MARKS",
+            "ARITH-SERRE-MARKED-CUBIC-INERTIA",
+            "ARITH-SERRE-MARKED-CUBIC-FIELD",
+            "ARITH-SERRE-MARKED-CUBIC-RANGES",
+            "ARITH-SERRE-MARKED-LOCAL-TENSOR",
+            "ARITH-SERRE-MARKED-FAMILIES"
+          ],
+          "dependencies": [
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TENSOR-INERTIA",
+            "EXT-ARITH-SERRE-SEPTIC-CLUSTER",
+            "EXT-ARITH-SERRE-CURVE-SPECIALIZATION",
+            "EXT-ARITH-SERRE-TATE-UNRAMIFIED-TATE-MODULE-GOOD-REDUCTION-CRITERION",
+            "EXT-ARITH-SERRE-TAME-HURWITZ",
+            "ARITH-SERRE-TAME-DESCENT",
+            "ARITH-SERRE-INERTIA-TYPES",
+            "EXT-ARITH-SERRE-ABHN",
+            "ARITH-SERRE-WEIGHTED-DISCRIMINANT",
+            "EXT-ARITH-SERRE-TATE-SPECIALIZATION",
+            "EXT-ARITH-SERRE-STABLE-JACOBIAN",
+            "EXT-ARITH-SERRE-CONNECTED-MONODROMY",
+            "EXT-ARITH-SERRE-SEMISTABLE-FROBENIUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-MARKED-CUBIC",
+            "VERIFY-ARITH-SERRE-MARKED",
+            "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
+          ],
+          "explanation": "Quadratic twists remove all odd additive places for three marks. One mark with rational three-torsion leaves exactly cubic inertia, realized by global families and by local symplectic tensors.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniformity with three marks).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem (Uniformity with three marks).",
+              "nodes": [
+                "ARITH-SERRE-THREE-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exactly cubic inertia).",
+              "kind": "proposition",
+              "line": 125,
+              "title": "Proposition (Exactly cubic inertia).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-CUBIC-INERTIA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (One-mark restrictions and ranges).",
+              "kind": "corollary",
+              "line": 214,
+              "title": "Corollary (One-mark restrictions and ranges).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-CUBIC-FIELD",
+                "ARITH-SERRE-MARKED-CUBIC-RANGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Local realization).",
+              "kind": "proposition",
+              "line": 271,
+              "title": "Proposition (Local realization).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-LOCAL-TENSOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Unbounded additive support).",
+              "kind": "proposition",
+              "line": 350,
+              "title": "Proposition (Unbounded additive support).",
+              "nodes": [
+                "ARITH-SERRE-MARKED-FAMILIES"
               ],
               "mapping_kind": "exact-statement"
             }
