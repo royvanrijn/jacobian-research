@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 342 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 344 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69221,6 +69221,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 
 **Authored scope assessment:** The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
+
+**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -119470,6 +119472,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** An identity of Hecke actions on q-expansions. No implication for the fourth Selmer pairing is assumed.
 
+### ARITH-HECKE-THETA-HIGHER-DESCENT
+
+[A two-dimensional radical at arbitrary initial three-rank](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, the nine-image has basis (a,0),(b,c) with bM=−cN. The next alternating entry is σ+aH′bᵗ with σ=0 exactly for b₁₄≥r+2. Its nonvanishing is equivalent to rank zero and Sha[3^∞]≃C₃^(2r−2)⊕C₉². The nullity hypothesis is equivalent to exactly one cyclic factor of order ≥9 in K₂ or K₂₆ at three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the Gu–Li isogeny comparison with Kummer classes allowed. No rank converse or BSD input.
+
+### ARITH-HECKE-THETA-HIGHER-SCALAR
+
+[A signed determinant formula for the scalar at 27](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, λσ=u Sₙ/3^(r+1) mod 3 in the arithmetic Frobenius convention, with u from the cyclic ideal coordinates and λ from adj(M). The normalized isogeny term is basis independent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cyclotomic main conjecture, ray reciprocity and determinant specialization. No invertibility of the ordinary ideal block assumed.
+
+### ARITH-HECKE-THETA-HIGHER-DIVISORS
+
+[The theta valuation determines all finite elementary divisors](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, if c(−n)≠0 and j=v₃(c(−n)), both isogenous curves have rank zero and Sha[3^∞]≃C₃^(2r−2)⊕C_(3^(j−r+1))², j≥r+1. If c(−n)=0 the full three-primary Selmer group has corank two and finite quotient C₃^(2r−2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The nonzero case uses the CM rank-zero theorem. Only the zero case uses the accepted corank-zero converse. No general rational rank claim for that case.
+
+### ARITH-HECKE-THETA-HIGHER-CANCELLATION
+
+[The modular and isogeny terms detect the same cancellation](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, Sₙ/3^(r+1)+ρₙ vanishes mod 3 exactly when 3^(r+2) divides c(−n). Thus ρₙ agrees with (c(−n)−Sₙ)/3^(r+1) mod 3 on cancellation. At r=2 this digit is Rₙ. For r≥3 the fixed Rₙ is zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the CM route and the accepted converse. The general signed equality off cancellation remains open.
+
+### ARITH-HECKE-THETA-HIGHER-EXAMPLES
+
+[Four signed pairings including a nonzero correction at three-rank three](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For n=4027,124231,124771,3321607 the next entries are 0,2,1,0 in the displayed bases, and the normalized corrections are 2,2,0,1. The ranks are 2,0,0,2 with three-primary Sha respectively C₃², C₃²⊕C₉², C₃²⊕C₉², C₃⁴. At 3321607 Rₙ=0 despite nonzero correction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Four negative controls rejected. The descent and point arguments do not require the CM rank-zero formula.
+
 ### ARITH-HECKE-THETA-ARTIN-LIFT
 
 [The divided weight-one Shimura lift and two inverses for the correction](arithmetic/HECKE_THETA_ARTIN.md)
@@ -123161,6 +123233,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS** (mathematical; open): Recover Watkins divisibility for split real quadratic newform quotients with coincident absolutely irreducible residual systems at even squarefree level. Formula (3) leaves an internal loss h+g before the Lie correction.
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES** (verification; open): Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY** (verification; open): Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.
 
 Tracked obligations from the catalogue:
 
@@ -123431,6 +123505,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS — mathematical; open.** [Coincident residual systems for split quadratic coefficients.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES — verification; open.** [Review the split modular Watkins argument.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY — verification; open.** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](arithmetic/HECKE_KUMMER_DENSITY.md)
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 
 ## Combinatorics
 

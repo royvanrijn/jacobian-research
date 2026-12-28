@@ -176985,6 +176985,128 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-THETA-HIGHER-DESCENT",
+          "title": "A two-dimensional radical at arbitrary initial three-rank",
+          "state": "proved",
+          "scope": "For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, the nine-image has basis (a,0),(b,c) with bM=−cN. The next alternating entry is σ+aH′bᵗ with σ=0 exactly for b₁₄≥r+2. Its nonvanishing is equivalent to rank zero and Sha[3^∞]≃C₃^(2r−2)⊕C₉². The nullity hypothesis is equivalent to exactly one cyclic factor of order ≥9 in K₂ or K₂₆ at three.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the Gu–Li isogeny comparison with Kummer classes allowed. No rank converse or BSD input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "locator": "A plane inside a larger Selmer group, (1)–(3)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-SCALAR",
+          "title": "A signed determinant formula for the scalar at 27",
+          "state": "proved",
+          "scope": "For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, λσ=u Sₙ/3^(r+1) mod 3 in the arithmetic Frobenius convention, with u from the cyclic ideal coordinates and λ from adj(M). The normalized isogeny term is basis independent.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Cyclotomic main conjecture, ray reciprocity and determinant specialization. No invertibility of the ordinary ideal block assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-DIVISORS",
+          "title": "The theta valuation determines all finite elementary divisors",
+          "state": "proved",
+          "scope": "For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, if c(−n)≠0 and j=v₃(c(−n)), both isogenous curves have rank zero and Sha[3^∞]≃C₃^(2r−2)⊕C_(3^(j−r+1))², j≥r+1. If c(−n)=0 the full three-primary Selmer group has corank two and finite quotient C₃^(2r−2).",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The nonzero case uses the CM rank-zero theorem. Only the zero case uses the accepted corank-zero converse. No general rational rank claim for that case.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "locator": "The full theta test and the limit of the comparison, (9)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-CANCELLATION",
+          "title": "The modular and isogeny terms detect the same cancellation",
+          "state": "proved",
+          "scope": "For squarefree n>0 with n≡7 mod 12, imaginary three-rank r and mixed nullity one, Sₙ/3^(r+1)+ρₙ vanishes mod 3 exactly when 3^(r+2) divides c(−n). Thus ρₙ agrees with (c(−n)−Sₙ)/3^(r+1) mod 3 on cancellation. At r=2 this digit is Rₙ. For r≥3 the fixed Rₙ is zero.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the CM route and the accepted converse. The general signed equality off cancellation remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "locator": "The full theta test and the limit of the comparison, (10)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+          "title": "Four signed pairings including a nonzero correction at three-rank three",
+          "state": "proved",
+          "scope": "For n=4027,124231,124771,3321607 the next entries are 0,2,1,0 in the displayed bases, and the normalized corrections are 2,2,0,1. The ranks are 2,0,0,2 with three-primary Sha respectively C₃², C₃²⊕C₉², C₃²⊕C₉², C₃⁴. At 3321607 Rₙ=0 despite nonzero correction.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
+          "artifact_hash": "sha256:68da7b009a78a386d64b0d7b7fd5663fe7d68e42b8f1eb9cdad0c2c9b82eaf00",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Four negative controls rejected. The descent and point arguments do not require the CM rank-zero formula.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "locator": "Exact examples and Replay and local checks"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-THETA-ARTIN-LIFT",
           "title": "The divided weight-one Shimura lift and two inverses for the correction",
           "state": "proved",
@@ -178919,6 +179041,18 @@
           "kind": "verification",
           "question": "Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.",
           "source": "arithmetic/HECKE_KUMMER_DENSITY.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
+          "kind": "mathematical",
+          "question": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.",
+          "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
+          "kind": "verification",
+          "question": "Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.",
+          "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         }
       ],
       "scope_notes": [
@@ -179202,7 +179336,8 @@
         "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.",
         "In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).",
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
-        "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open."
+        "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
+        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -179654,7 +179789,9 @@
         "VERIFY-ARITH-SERRE-UNMARKED",
         "GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS",
         "VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES",
-        "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY"
+        "VERIFY-ARITH-HECKE-KUMMER-431-DENSITY",
+        "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
+        "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -539186,6 +539323,114 @@
         "gap_kind": "verification"
       },
       {
+        "id": "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
+        "title": "Cyclotomic class groups and the interpolating series at three",
+        "scope": "At p=3 and n squarefree positive, n≡7 mod 12, χ₃ₙ is even primitive with 9∤3n. The odd dual cuts out Q(√−n). Its unramified minus module is finite free over Z₃, with characteristic ideal generated by f(4ˢ−1)=L₃(s,χ₃ₙ) in the conjugation variable.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "locator": "The signed scalar by cyclotomic specialization, (5)–(6). Mazur–Wiles, Chapter 1 §2 Proposition 1, §§6,9, pp. 191–194, 205–207, 214. Göttingen scan SHA-256 4cb3aa5017548e342a221724c3c5d38c3f19721053ccbbdd8a20bb3e0ba463d9."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-HIGHER-CM-RANK-ZERO",
+        "title": "Rank-zero BSD for rational CM elliptic curves",
+        "scope": "For CM elliptic curves over Q of nonzero central value, the rational point group and Sha are finite and the BSD formula holds, including at three. Used on the j=0 curve with full Eisenstein CM.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "locator": "The full theta test, proof of (9). Burungale–Flach v3, Theorem 1.1 and Corollary 2 with proof and CM observation, pp. 2, 4–5. PDF SHA-256 99f26d0fceadc3f3cca1740adef3c0fa5d823b21ed49cb824295ac0542722f9a."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-HIGHER-NEKOVAR",
+        "title": "The negative Fermat twist central value with Tamagawa normalization",
+        "scope": "For squarefree t<0 with |t|≡1 mod 3 the central value on tY²=4X³−27 divided by the real Néron volume and Tamagawa factors equals (c⁰(t)/2^β(t))².",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/nekovar-class-numbers-shimura.pdf",
+            "sha256": "8174a546e249f47b9293d16303c9954a0ac4da6c15d6c56141b5b588fe2a6533",
+            "locator": "§4 Proposition 4.4, Theorem 6.6 and Proposition 7.1, pp. 9, 16–18. Negative twists of the Fermat model and their normalized central value."
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+        "title": "Cubic norms, signed digits and radical bases on four twists",
+        "scope": "At n=4027,124231,124771,3321607 verify the two ideal blocks, both alternating blocks, class group orientation, Bernoulli and lattice coefficients, radical equations and point reductions on the two zero rows.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
+            "sha256": "68da7b009a78a386d64b0d7b7fd5663fe7d68e42b8f1eb9cdad0c2c9b82eaf00",
+            "locator": "virtual, corrected, orientation, norm_entry, diagonal, theta_value, cohen, points, example and literal inputs in run"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
+        "title": "Identify the signed digit at variable three-rank",
+        "scope": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "locator": "Open signed comparison after (10)"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
+        "title": "Audit the higher-rank comparison",
+        "scope": "Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "locator": "(1)–(10), Exact examples and Replay and local checks"
+          }
+        ],
+        "gap_kind": "verification"
+      },
+      {
         "id": "GAP-ARITH-HECKE-THETA-TATE-81",
         "title": "Compare the corrected coefficient with the Selmer image at 81",
         "scope": "For squarefree n ≡ 7 mod 12 of imaginary three-rank one with 27 dividing c(−n), does λ+γ vanish exactly when n⁷L(−13,χ₃ₙ)/27 + Rₙ vanishes mod 3? Compare the cubic lift on b ≥ 4 and the cancellation ratios on b = 3 without BSD.",
@@ -835411,6 +835656,93 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-DESCENT",
+        "premises": [
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "locator": "A plane inside a larger Selmer group, (1)–(3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-SCALAR",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-DESCENT",
+          "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-SCALAR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-DIVISORS",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-DESCENT",
+          "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+          "EXT-ARITH-HECKE-THETA-HIGHER-NEKOVAR",
+          "EXT-ARITH-HECKE-THETA-HIGHER-CM-RANK-ZERO",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-DIVISORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "locator": "The full theta test and the limit of the comparison, (9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-CANCELLATION",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-SCALAR",
+          "ARITH-HECKE-THETA-HIGHER-DIVISORS",
+          "ARITH-HECKE-THETA-TATE-27"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-CANCELLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "locator": "The full theta test and the limit of the comparison, (10)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-SCALAR",
+          "CERT-ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+          "ARITH-HECKE-THETA-TATE-27",
+          "ARITH-HECKE-THREE-PRIMARY-NONIC"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "locator": "Exact examples and Replay and local checks"
+        }
+      },
+      {
         "id": "RULE-ARITH-HECKE-THETA-ARTIN-LIFT",
         "premises": [
           "ARITH-HECKE-THETA-TATE-27",
@@ -963094,6 +963426,14 @@
               "nodes": [
                 "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "Theorems 2.1 and 3.1, isogeny filtration and adjointness",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-DESCENT"
+              ]
             }
           ]
         },
@@ -976299,6 +976639,14 @@
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-NEKOVAR"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "§4 Proposition 4.4, Theorem 6.6 and Proposition 7.1, pp. 9, 16–18. Negative twists of the Fermat model and their normalized central value.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-HIGHER-NEKOVAR"
+              ]
             }
           ]
         },
@@ -977787,6 +978135,46 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-COHEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-HIGHER-MAZUR-WILES",
+          "title": "Class fields of abelian extensions of Q",
+          "citation": "B. Mazur and A. Wiles, Inventiones mathematicae 76 (1984), 179–330, Chapter 1.",
+          "urls": [
+            "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0076/LOG_0020.pdf#page=37"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "The signed scalar by cyclotomic specialization, (5)–(6). Mazur–Wiles, Chapter 1 §2 Proposition 1, §§6,9, pp. 191–194, 205–207, 214. Göttingen scan SHA-256 4cb3aa5017548e342a221724c3c5d38c3f19721053ccbbdd8a20bb3e0ba463d9.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-THETA-HIGHER-BURUNGALE-FLACH",
+          "title": "The conjecture of Birch and Swinnerton-Dyer for certain elliptic curves with complex multiplication",
+          "citation": "A. Burungale and M. Flach, arXiv:2206.09874v3, Theorem 1.1 and Corollary 2.",
+          "urls": [
+            "https://arxiv.org/pdf/2206.09874v3#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "The full theta test, proof of (9). Burungale–Flach v3, Theorem 1.1 and Corollary 2 with proof and CM observation, pp. 2, 4–5. PDF SHA-256 99f26d0fceadc3f3cca1740adef3c0fa5d823b21ed49cb824295ac0542722f9a.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-HIGHER-CM-RANK-ZERO"
               ]
             }
           ]
@@ -1344695,6 +1345083,72 @@
               "title": "Proposition (A nontrivial Hecke extension).",
               "nodes": [
                 "ARITH-HECKE-THETA-TATE-DEFECT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-THETA-HIGHER-DESCENT",
+            "ARITH-HECKE-THETA-HIGHER-SCALAR",
+            "ARITH-HECKE-THETA-HIGHER-DIVISORS",
+            "ARITH-HECKE-THETA-HIGHER-CANCELLATION",
+            "ARITH-HECKE-THETA-HIGHER-EXAMPLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THREE-PRIMARY-MIXED",
+            "ARITH-HECKE-THREE-PRIMARY-KERNEL",
+            "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+            "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+            "EXT-ARITH-HECKE-THETA-HIGHER-NEKOVAR",
+            "EXT-ARITH-HECKE-THETA-HIGHER-CM-RANK-ZERO",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "ARITH-HECKE-THETA-TATE-27",
+            "CERT-ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+            "ARITH-HECKE-THREE-PRIMARY-NONIC"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
+            "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS"
+          ],
+          "explanation": "The mixed radical, signed specialization, theta elementary divisors and four exact certificates.",
+          "statements": [
+            {
+              "locator": "Theorem (Descent at mixed nullity one).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem (Descent at mixed nullity one).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Signed scalar).",
+              "kind": "theorem",
+              "line": 169,
+              "title": "Theorem (Signed scalar).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-SCALAR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Elementary divisors from the coefficient).",
+              "kind": "theorem",
+              "line": 362,
+              "title": "Theorem (Elementary divisors from the coefficient).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-DIVISORS"
               ],
               "mapping_kind": "exact-statement"
             }

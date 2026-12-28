@@ -3587,6 +3587,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The exact signed normalization of the negative Fermat coefficients | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
 | The theta coefficient tests exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
 | A Hecke Jordan block measures the split trace defect at 81 | Internal result | proved | [Source](HECKE_THETA_TATE.md) |
+| A two-dimensional radical at arbitrary initial three-rank | Internal result | proved | [Source](HECKE_THETA_HIGHER_RANK.md) |
+| A signed determinant formula for the scalar at 27 | Internal result | proved | [Source](HECKE_THETA_HIGHER_RANK.md) |
+| The theta valuation determines all finite elementary divisors | Internal result | proved | [Source](HECKE_THETA_HIGHER_RANK.md) |
+| The modular and isogeny terms detect the same cancellation | Internal result | proved | [Source](HECKE_THETA_HIGHER_RANK.md) |
+| Four signed pairings including a nonzero correction at three-rank three | Internal result | proved | [Source](HECKE_THETA_HIGHER_RANK.md) |
 | The divided weight-one Shimura lift and two inverses for the correction | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
 | A scalar pairing and a cubic permutation pairing test exponent 27 | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
 | Two rank-zero twists with three-primary group C₂₇² from opposite pairing terms | Internal result | proved | [Source](HECKE_THETA_ARTIN.md) |
@@ -3601,7 +3606,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Split Watkins bound via Allen for systems ramified at two, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 | Polarization type (4,104) and unequal augmented lengths at level 318 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 
-**Computed obligations:** 344 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 346 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3887,6 +3892,7 @@ Scope limits:
 - In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).
 - For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 - The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
+- At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
 
 Tracked obligations (computed states):
 
@@ -4157,5 +4163,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Coincident residual systems for split quadratic coefficients.](HECKE_WATKINS_SPLIT_SURFACES.md) — GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS
 - **verification / open:** [Review the split modular Watkins argument.](HECKE_WATKINS_SPLIT_SURFACES.md) — VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES
 - **verification / open:** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](HECKE_KUMMER_DENSITY.md) — VERIFY-ARITH-HECKE-KUMMER-431-DENSITY
+- **mathematical / open:** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](HECKE_THETA_HIGHER_RANK.md) — GAP-ARITH-HECKE-THETA-HIGHER-SIGNED
+- **verification / open:** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](HECKE_THETA_HIGHER_RANK.md) — VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
