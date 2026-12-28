@@ -166232,7 +166232,7 @@
           "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Under exp(θT) weighting for 0≤θ≤(3/2)log 2, the joint odd path discrepancy in (8) is at most exp(−gL+o(L)), g=0.2714474… from (2). The undecided mass has this exact rate, even with n₁=3 and a central odd T fixed at the tilted mean up to o(L). Equation (9) gives the cost at every odd m/L→y in [5/6,x_*].",
           "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
-          "artifact_hash": "sha256:c7ccb41ef3f13107f82ae0fb49e9241b42a7e9f54c7026770741b522fb7f5bca",
+          "artifact_hash": "sha256:989edc725c0dadd3cc9aa7712121ffd48227fb5aed723bf2a9e324623d6abe69",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -166244,7 +166244,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Odd path comparison and sharp stopping cost)."
             }
           ],
@@ -166276,7 +166276,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Lemma (Weighted comparison on the tested paths)."
             }
           ],
@@ -166301,7 +166301,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Two branches on paths reaching one)."
             }
           ],
@@ -166326,7 +166326,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Critical mass and the missing tail)."
             }
           ],
@@ -166358,7 +166358,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Corollary (Interpretation as a derivative)."
             }
           ],
@@ -166383,7 +166383,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Proposition (Indistinguishable prefixes)."
             }
           ],
@@ -166396,7 +166396,7 @@
           "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On odd T, H⁺ sums (nᵢ−1)/2 allowing infinity. D₂ is the depth (19), testing zero inertia on each plane separately. Under exp(T) weighting, (21) gives geometric survival from n₁=3 through j≤ceil(2.05L) with absolute error exp(−G₂L+o(L)), retaining the original shortage. Stopping at n₁=n_(D₂+1)=3 with T<y₁L costs G₂=0.549290… from (20). On U, (22) gives (18) with cap floor(0.268L) even for H⁺ without a T cut. The original cap works on n_(d+1)=3 and n_(D₂+1)=1. At odd v with (v−x_* L)/σ_*→z finite, (3) holds with H≤0.272L or its union with R. The unrestricted law and full (18) remain open.",
           "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
-          "artifact_hash": "sha256:c7ccb41ef3f13107f82ae0fb49e9241b42a7e9f54c7026770741b522fb7f5bca",
+          "artifact_hash": "sha256:989edc725c0dadd3cc9aa7712121ffd48227fb5aed723bf2a9e324623d6abe69",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -166408,7 +166408,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Plane survival and the longer cutoff)."
             }
           ],
@@ -166424,6 +166424,63 @@
               "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. Condition on Selmer corank one. Count Y=v and H≤0.272L jointly.",
               "sense": "exact",
               "expression": "(3 log 2/2)(√2+8/3)−√2−2/3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+          "title": "A signed first moment for the final Selmer drop at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On n₁=3, (31) counts 6·8^(j−1) classes exactly at H⁺=j by signing the failures to lift according to whether the residual image is zero. Equations (32)–(35) give the weighted point mass, the extension from n_(a+1)=3, and the difference of consecutive signed sizes. For odd v in the critical window, (36) reduces this stratum of (17) at y₁ to a sum of untested signs. The sufficient bound (37) is equivalent to the stronger capped moment on n₁=3, T<y₁L. Neither estimate is proved.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
+          "artifact_hash": "sha256:989edc725c0dadd3cc9aa7712121ffd48227fb5aed723bf2a9e324623d6abe69",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The first moment uses the lifting kernels with one marked class. The removal of tested signs uses (24) and the shorter cut. Finite tests compare with doubling through height five and check the discounted identity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+              "locator": "Theorem (A first moment for the final drop)."
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES",
+          "title": "Primitive lift failures after an earlier drop at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. For odd v with (v−x_* L)/σ_* tending to a finite limit, (39) gives at least exp(0.036L) in critical tilted mean from primitive classes at j_T that fail to lift although their residual images continue. This holds even with n₁=n_(D₂+1)=3, T<y₁L, j_T>0.272L and H⁺<j_T, for all sufficiently large X.",
+          "canonical_source": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
+          "artifact_hash": "sha256:989edc725c0dadd3cc9aa7712121ffd48227fb5aed723bf2a9e324623d6abe69",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal lower count using the existing box and single-plane comparisons. Check the conditioned transposition rows and the use of one sign just after D₂. The checker verifies the row counts and rational margins only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+              "locator": "Proposition (False witnesses on the remaining twists)."
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Mean number of primitive false witnesses at the derivative point",
+              "domain": "For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Under the critical tilt θ_*, with odd v in the critical window, count A_(j_T) on n₁=n_(D₂+1)=3, T<y₁L, H⁺<j_T and j_T>0.272L. For all sufficiently large X.",
+              "sense": "lower",
+              "expression": "exp(0.036L)"
             }
           ]
         },
@@ -496151,11 +496208,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-            "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+            "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
             "locator": "Open question (Continuation of odd paths)."
           }
         ],
-        "next_action": "Bound the terms of (17) at y=y₁ with j_m>0.272L on the two events (30). For n₁=3 only paths surviving D₂ remain. Equation (21) retains the shortage in (13) but its absolute error cannot pay the full cap in (18)."
+        "next_action": "Prove cancellation in (36) or the upper bound (37) for one marked Selmer lift on n₁=3. Keep the signs within each fibre since (39) rules out the primitive unsigned count. Use (33) after n_(d+1)=3, and control paths with n_(d+1)≥5 in (30) separately."
       },
       {
         "id": "ARITH-HECKE-MS-DETERMINANT-BAR",
@@ -816429,7 +816486,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Theorem (Odd path comparison and sharp stopping cost)."
         }
       },
@@ -816446,7 +816503,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Lemma (Weighted comparison on the tested paths)."
         }
       },
@@ -816464,7 +816521,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Theorem (Two branches on paths reaching one)."
         }
       },
@@ -816482,7 +816539,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Theorem (Critical mass and the missing tail)."
         }
       },
@@ -816499,7 +816556,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Corollary (Interpretation as a derivative)."
         }
       },
@@ -816514,7 +816571,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Proposition (Indistinguishable prefixes)."
         }
       },
@@ -816535,8 +816592,43 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "locator": "Theorem (Plane survival and the longer cutoff)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-MARKED-DROP",
+        "premises": [
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "ARITH-HECKE-GROWING-SHA",
+          "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
+          "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+          "locator": "Theorem (A first moment for the final drop)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DERIVATIVE-FALSE-WITNESSES",
+        "premises": [
+          "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+          "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL",
+          "ARITH-HECKE-ODD-STOPPING-COST",
+          "ARITH-HECKE-TILTED-PRIMES"
+        ],
+        "conclusion": "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+          "locator": "Proposition (False witnesses on the remaining twists)."
         }
       },
       {
@@ -940763,7 +940855,8 @@
             "https://arxiv.org/pdf/2207.05674v2#page=35",
             "https://arxiv.org/pdf/2207.05674v2#page=42",
             "https://arxiv.org/pdf/2207.05674v2#page=16",
-            "https://arxiv.org/pdf/2207.05674v2#page=20"
+            "https://arxiv.org/pdf/2207.05674v2#page=20",
+            "https://arxiv.org/pdf/2207.05674v2#page=29"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -941061,6 +941154,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "v2, Definition 4.11 and (4.6), p. 29",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "ARITH-HECKE-DERIVATIVE-MARKED-DROP"
               ]
             }
           ],
@@ -941850,6 +941952,15 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
                 "ARITH-HECKE-REDUCIBLE-HIGHER-SEPARATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "locator": "v3, Theorem 1.3 and Example 1.4, p. 5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "ARITH-HECKE-DERIVATIVE-MARKED-DROP"
               ]
             }
           ],
@@ -969760,12 +969871,14 @@
             "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
             "ARITH-HECKE-DERIVATIVE-BSD",
             "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT",
-            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL",
+            "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+            "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES"
           ],
-          "application": "Use the odd chain to isolate the critical contribution and a separate conditional derivative identification. The prefix comparison retains the first space. An exact shortage cost shows the limitation for longer paths. Represent lifts on a common free presentation and compare only the mixed term on a marked plane with the binary ramification section.",
-          "inspection_scope": "Inspected the leading term and conventions, fixed-corank matrix weight, whole-path error and prime-subset theorem. The arithmetic proof imports the existing first-matrix and prefix calculations. Checked the grid height restriction, unpacking argument, double-coset symbols, bilinear bound, local pairing and relaxed dimension formula.",
+          "application": "Use the odd chain to isolate the critical contribution and a separate conditional derivative identification. The prefix comparison retains the first space. An exact shortage cost shows the limitation for longer paths. Represent lifts on a common free presentation and compare only the mixed term on a marked plane with the binary ramification section. For the final drop, use both lifting kernels to cancel the earlier failures over zero, then count false witnesses by separating two planes at the same depth.",
+          "inspection_scope": "Inspected the leading term and conventions, fixed-corank matrix weight, whole-path error and prime-subset theorem. The arithmetic proof imports the existing first-matrix and prefix calculations. Checked the grid height restriction, unpacking argument, double-coset symbols, bilinear bound, local pairing and relaxed dimension formula. For (34) checked both kernels in the multiplication sequence with Kummer conditions and the higher radical formula.",
           "novelty_limit": "The preprint supplies the leading term as an explicit assumption. Neither the matrix weight nor the whole-path error gives the needed relative upper bound. No priority claim.",
-          "remaining_obligation": "Audit (24)–(26) including the free words at moving places, the correction by a fixed cocycle on each separate part and the rank-three count. The tail on (30) remains open.",
+          "remaining_obligation": "Audit (24)–(26) including the free words at moving places, the correction by a fixed cocycle on each separate part and the rank-three count. Bound (36) or establish (37) and treat the higher initial dimensions in (30).",
           "references": [
             {
               "paper_id": "REF-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
@@ -969801,43 +969914,63 @@
               "paper_id": "REF-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER",
               "locator": "Lemma 3.2",
               "statement": "Base vanishing gives all single-prime inertia coordinates by the strict-relaxed dimension formula."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "v3, Theorem 1.3 and Example 1.4, p. 5",
+              "statement": "With Kummer conditions the two kernels at levels i and one are the images from level i+1."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "v2, Definition 4.11 and (4.6), p. 29",
+              "statement": "The pairing of a higher lift with a residual class restricts to the higher pairing with the next image as radical."
             }
           ],
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Odd path comparison and sharp stopping cost)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Lemma (Weighted comparison on the tested paths)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Two branches on paths reaching one)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Critical mass and the missing tail)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Corollary (Interpretation as a derivative)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Proposition (Indistinguishable prefixes)."
             },
             {
               "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-              "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
               "locator": "Theorem (Plane survival and the longer cutoff)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+              "locator": "Theorem (A first moment for the final drop)."
+            },
+            {
+              "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
+              "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
+              "locator": "Proposition (False witnesses on the remaining twists)."
             }
           ]
         },
@@ -997683,7 +997816,7 @@
         },
         {
           "path": "arithmetic/HECKE_DERIVATIVE_TRANSITION.md",
-          "sha256": "0c7a4f0607d4833f84d632edd34d0842468bfd1f9e69e855598080912cf5afb4",
+          "sha256": "0710f165c93dd73ed086781afccdf918466c9fa5fb5ccff78a1c715246b5bea3",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ODD-STOPPING-COST",
@@ -997692,7 +997825,9 @@
             "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
             "ARITH-HECKE-DERIVATIVE-BSD",
             "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT",
-            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL",
+            "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+            "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES"
           ],
           "dependencies": [
             "ARITH-HECKE-TILTED-PRIMES",
@@ -997702,17 +997837,18 @@
             "EXT-HECKE-SMITH-BILINEAR-SYMBOLS",
             "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
             "EXT-HECKE-RADO-RELAXED-LIFT",
-            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION"
+            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-DERIVATIVE-TAIL"
           ],
-          "explanation": "The odd path comparison, two-sided stopping cost, weighted comparison, critical mass on stated cuts, sharp prefix obstruction and conditional derivative identification. The one-plane extension counts marked lifts on prime boxes and leaves the two continuation events (30).",
+          "explanation": "The odd path comparison, two-sided stopping cost, weighted comparison, critical mass on stated cuts, sharp prefix obstruction and conditional derivative identification. The one-plane extension counts marked lifts on prime boxes and leaves the two continuation events (30). A signed first moment isolates the final drop from three. The unsigned primitive count has exponentially large false contributions even on the first event in (30).",
           "statements": [
             {
               "locator": "Corollary (Interpretation as a derivative).",
               "kind": "corollary",
-              "line": 38,
+              "line": 41,
               "title": "Corollary (Interpretation as a derivative).",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-BSD"
@@ -997722,7 +997858,7 @@
             {
               "locator": "Theorem (Critical mass and the missing tail).",
               "kind": "theorem",
-              "line": 104,
+              "line": 107,
               "title": "Theorem (Critical mass and the missing tail).",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW"
@@ -997732,7 +997868,7 @@
             {
               "locator": "Theorem (Two branches on paths reaching one).",
               "kind": "theorem",
-              "line": 140,
+              "line": 143,
               "title": "Theorem (Two branches on paths reaching one).",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-BRANCHES"
@@ -997742,7 +997878,7 @@
             {
               "locator": "Theorem (Odd path comparison and sharp stopping cost).",
               "kind": "theorem",
-              "line": 186,
+              "line": 189,
               "title": "Theorem (Odd path comparison and sharp stopping cost).",
               "nodes": [
                 "ARITH-HECKE-ODD-STOPPING-COST"
@@ -997752,7 +997888,7 @@
             {
               "locator": "Lemma (Weighted comparison on the tested paths).",
               "kind": "lemma",
-              "line": 413,
+              "line": 416,
               "title": "Lemma (Weighted comparison on the tested paths).",
               "nodes": [
                 "ARITH-HECKE-ODD-WEIGHTED-COMPARISON"
@@ -997762,7 +997898,7 @@
             {
               "locator": "Proposition (Indistinguishable prefixes).",
               "kind": "proposition",
-              "line": 542,
+              "line": 545,
               "title": "Proposition (Indistinguishable prefixes).",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-PREFIX-LIMIT"
@@ -997772,7 +997908,7 @@
             {
               "locator": "Open question (Continuation of odd paths).",
               "kind": "open question",
-              "line": 573,
+              "line": 576,
               "title": "Open question (Continuation of odd paths).",
               "nodes": [
                 "GAP-ARITH-HECKE-DERIVATIVE-TAIL"
@@ -997782,10 +997918,30 @@
             {
               "locator": "Theorem (Plane survival and the longer cutoff).",
               "kind": "theorem",
-              "line": 645,
+              "line": 648,
               "title": "Theorem (Plane survival and the longer cutoff).",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A first moment for the final drop).",
+              "kind": "theorem",
+              "line": 1261,
+              "title": "Theorem (A first moment for the final drop).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-MARKED-DROP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (False witnesses on the remaining twists).",
+              "kind": "proposition",
+              "line": 1440,
+              "title": "Proposition (False witnesses on the remaining twists).",
+              "nodes": [
+                "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -997793,7 +997949,7 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_derivative_transition.py",
-          "sha256": "c7ccb41ef3f13107f82ae0fb49e9241b42a7e9f54c7026770741b522fb7f5bca",
+          "sha256": "989edc725c0dadd3cc9aa7712121ffd48227fb5aed723bf2a9e324623d6abe69",
           "role": "evidence",
           "claims": [],
           "dependencies": [
@@ -997801,10 +997957,12 @@
             "ARITH-HECKE-ODD-WEIGHTED-COMPARISON",
             "ARITH-HECKE-DERIVATIVE-CRITICAL-WINDOW",
             "ARITH-HECKE-GROWING-SHA",
-            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+            "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL",
+            "ARITH-HECKE-DERIVATIVE-MARKED-DROP",
+            "ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES"
           ],
           "gaps": [],
-          "explanation": "Rational brackets for the rate, cutoffs and moment margin, odd nullity contraction and finite conditional order checks using the growing-group recurrence. Includes the plane rate, longer cutoffs, triple bound and scalar mixed differences through four early positions.",
+          "explanation": "Rational brackets for the rate, cutoffs and moment margin, odd nullity contraction and finite conditional order checks using the growing-group recurrence. Includes the plane rate, longer cutoffs, triple bound and scalar mixed differences through four early positions. Checks marked classes by doubling through height five and the margins for (39).",
           "statements": []
         },
         {

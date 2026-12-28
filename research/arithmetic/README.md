@@ -3245,6 +3245,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Normalized first derivatives at 431 on the rank-one branch | Internal result | conditional | [Source](HECKE_DERIVATIVE_TRANSITION.md) |
 | Limits of relative comparison from the tested odd Selmer paths | Internal result | proved | [Source](HECKE_DERIVATIVE_TRANSITION.md) |
 | One-plane lifting tests and a longer derivative window at 431 | Internal result | proved | [Source](HECKE_DERIVATIVE_TRANSITION.md) |
+| A signed first moment for the final Selmer drop at 431 | Internal result | proved | [Source](HECKE_DERIVATIVE_TRANSITION.md) |
+| Primitive lift failures after an earlier drop at 431 | Internal result | proved | [Source](HECKE_DERIVATIVE_TRANSITION.md) |
 | Exceptional residues of the twisted Kummer cup product | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
 | The transcendental Brauer group of a product Kummer surface pulls back to twice the product group | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |
 | Selmer near-companionship is detected at the same two-power level on the K3 surface | Internal result | proved | [Source](HECKE_KUMMER_BRAUER_DEPTH.md) |

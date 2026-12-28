@@ -114407,6 +114407,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Audit the free cocycle and section comparison (25), separation of local conditions, and simultaneous plane and projection count. Exact finite checks cover the constants, weighted contraction and mixed terms only.
 
+### ARITH-HECKE-DERIVATIVE-MARKED-DROP
+
+[A signed first moment for the final Selmer drop at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. On n₁=3, (31) counts 6·8^(j−1) classes exactly at H⁺=j by signing the failures to lift according to whether the residual image is zero. Equations (32)–(35) give the weighted point mass, the extension from n_(a+1)=3, and the difference of consecutive signed sizes. For odd v in the critical window, (36) reduces this stratum of (17) at y₁ to a sum of untested signs. The sufficient bound (37) is equivalent to the stronger capped moment on n₁=3, T<y₁L. Neither estimate is proved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The first moment uses the lifting kernels with one marked class. The removal of tested signs uses (24) and the shorter cut. Finite tests compare with doubling through height five and check the discounted identity.
+
+### ARITH-HECKE-DERIVATIVE-FALSE-WITNESSES
+
+[Primitive lift failures after an earlier drop at 431](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. For odd v with (v−x_* L)/σ_* tending to a finite limit, (39) gives at least exp(0.036L) in critical tilted mean from primitive classes at j_T that fail to lift although their residual images continue. This holds even with n₁=n_(D₂+1)=3, T<y₁L, j_T>0.272L and H⁺<j_T, for all sufficiently large X.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal lower count using the existing box and single-plane comparisons. Check the conditioned transposition rows and the use of one sign just after D₂. The checker verifies the row counts and rational margins only.
+
 ### ARITH-HECKE-KUMMER-CUP-RESIDUES
 
 [Exceptional residues of the twisted Kummer cup product](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)

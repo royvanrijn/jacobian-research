@@ -1,6 +1,7 @@
 """Finite controls for HECKE_DERIVATIVE_TRANSITION.md. Python 3.12, stdlib."""
 
 from fractions import Fraction as Q
+from itertools import product
 from math import factorial, isqrt
 
 from check_growing_sha import d, transitions
@@ -159,11 +160,100 @@ def odd_chains():
     assert table[3][1] == Q(7, 8)
 
 
+def marked_classes():
+    # Coordinates in (Q_2/Z_2)^rank plus hyperbolic pairs of the given
+    # lengths. At height i use numerators over 2^i, also for the short pairs.
+    def elements(i):
+        return product(*(range(0, 2**i, 2**max(i-h, 0)) for h in lengths))
+
+    def size(i):
+        return 2**sum(min(i, h) for h in lengths)
+
+    def residual(x):
+        return sum((a % 2) << k for k, a in enumerate(x))
+
+    cap = 5
+    base = Q(31, 4)
+    t = base/8
+    for rank, pairs in ([(1, (h,)) for h in range(1, cap+2)] +
+                        [(3, ()), (1, (1, 3)), (1, (2, 2)), (3, (1,))]):
+        lengths = [cap+1]*rank + [h for h in pairs for _ in range(2)]
+        start = next((a for a in range(cap) if sum(h > a for h in lengths) == 3), None)
+        if start is not None:
+            space = sum(1 << k for k, h in enumerate(lengths) if h > start)
+        discounted = Q(0)
+        for i in range(1, cap+1):
+            # Reduction of all actual (i+1)-numerators computes liftability
+            # independently of the obstruction. Double each class in Q_2/Z_2.
+            image = {tuple(a % 2**i for a in x) for x in elements(i+1)}
+            next_residual = {residual(x) for x in image}
+            mass = signs = lost = signed = raw = 0
+            for x in elements(i):
+                r = residual(x)
+                obs = 0
+                for p, h in enumerate(pairs):
+                    k = rank + 2*p
+                    # Pair against the two order-two basis elements.
+                    if i >= h:
+                        obs |= ((x[k+1] >> (i-h)) % 2) << k
+                        obs |= ((x[k] >> (i-h)) % 2) << (k+1)
+                assert (obs == 0) == (x in image)
+                assert (obs & r).bit_count() % 2 == 0
+                weight = 1 if r else -1
+                mass += weight
+                lost += r not in next_residual
+                if start is not None and i > start and obs & space:
+                    signed += weight
+                if r:
+                    raw += bool(obs)
+                    signs += sum((-1)**((w & obs).bit_count())
+                                 for w in range(1, 2**len(lengths)) if w != r)
+            assert mass == size(i)-2*size(i-1)
+            assert signs == size(i+1)-2*size(i)-mass
+            if start is not None and i > start:
+                assert signed == lost and 8*lost == 7*mass-signs
+                if i == max(lengths[rank:], default=cap+1):
+                    assert signed == 6*size(start)*8**(i-start-1)
+                else:
+                    assert signed == 0
+            if start == 0:
+                if pairs and i > pairs[0]:
+                    assert lost == 0 < raw == 3*2**i*4**pairs[0]//8
+                discounted += (t**i-t**cap)*signs
+        if start == 0:
+            limit = min(cap, pairs[0]) if pairs else cap
+            assert base**limit == 1 + (base-1)/(1-t)*(1-t**cap+discounted/6)
+
+
+def false_witness_rate():
+    # Lower bound in (39). Check the transposition restriction and the
+    # endpoint margins for the affine greedy count in units of L.
+    rows = set(product(range(2), repeat=3)) - {(0, 0, 1)}
+    p = sum(u == v == 0 for u, v, w in rows)
+    q = sum(u == w == 0 for u, v, w in rows)
+    assert (p, q, len(rows)) == (1, 2, 7)
+    assert Q(1, 3) + Q(p, 7) + Q(2, 48) == Q(29, 56)
+    assert Q(1, 3) + Q(q, 7) + Q(2, 48) == Q(37, 56)
+    cl, ch = log_bounds(Q(2))
+    zl, zh = sqrt_bounds(Q(2))
+    k, delta = Q(".32"), Q(".00001")
+    assert 1-2*cl*k-delta < Q(".56") and Q(".56")*Q(29, 56) < k
+    assert 3*ch*k+3*delta < Q(".98")
+    assert Q(".98")-2*ch*k-delta > Q(".53")
+    for z in [0, k]:
+        assert Q(37, 56)*(Q(".52")-ch*z) > k-z
+    gamma = cl*(zl+Q(8, 3))/2 + 1 - zh - Q(2, 3)
+    assert gamma-k*ch-Q(".56")*log_bounds(Q(8, 7))[1] > Q(".036")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled.")
     constants()
     mixed_terms()
     odd_chains()
+    marked_classes()
+    false_witness_rate()
     print("PASS rational rate brackets, plane cutoffs and mixed terms through 4, "
-          "odd nullities through 31 and conditional orders through 36")
+          "odd nullities through 31 and conditional orders through 36, "
+          "marked classes through height 5 and false-witness rate")

@@ -13,7 +13,10 @@ That cost gives a limitation even if the tested paths were known
 exactly under every Tamagawa tilt. A [separate test of one
 plane](#testing-one-plane-beyond-the-three-cycle-cutoff) more than
 doubles the proved cutoff to \(H\le0.272L\). The capped moment
-(18) is still open at its stated cap.
+(18) is still open at its stated cap. A [signed first moment](#counting-one-class-that-stops-lifting)
+isolates the final drop from three without prescribing the preceding
+forms. Counting every primitive class that fails to lift gives an
+exponentially large error even among the remaining paths.
 
 ## Family and statement
 
@@ -1234,6 +1237,315 @@ They give no counterexample for twists. They show that a proof
 must control later lifts even if all the comparisons on (19)
 are granted without error.
 
+## Counting one class that stops lifting
+
+There is an exact first moment for the part of (17) starting at
+three. The obstruction to lifting the marked class itself gives
+a **signed** count. The sign matters even if one keeps only the
+first event in (30).
+
+Write \(S_i=\operatorname{Sel}_{2^i}(E_D/\mathbb Q)\), \(S_0=0\)
+in this section, and \(r(x)=2^{i-1}x\in F_i\) for \(x\in S_i\).
+The residual space is \(S_1=F_1\). Use the binary obstruction
+\[
+ O_i:S_i\longrightarrow S_1^\vee,\qquad
+ O_i(x)(w)=\langle x,w\rangle_{\rm CT}
+\]
+with \(1/2\) read as one. In particular \(w\) needs no chosen
+higher lift. Put
+\[
+ \epsilon(r)=1-2\,1_{r=0},\qquad
+ N_i(W)=\sum_{x\in S_i}\epsilon(r(x))\,1_{O_i(x)|_W\ne0}
+ \quad(W\subseteq S_1).
+\]
+
+**Theorem (A first moment for the final drop).**
+On \(n_1=3\), for every \(j\ge1\),
+\[
+ \begin{aligned}
+ N_j(S_1)
+ &=\#\{x\in S_j:r(x)\notin F_{j+1}\}\\
+ &=6\cdot8^{j-1}1_{H^+=j}.                                        \tag{31}
+ \end{aligned}
+\]
+Thus for odd \(m<yL\) with \(j_m=(v-m)/2\ge1\), the \(n_1=3\)
+summand in (17) is exactly
+\[
+ \frac43\,\mathbb E_{\theta_*}
+    [1_{n_1=3,T=m,\,d<j_m}N_{j_m}(S_1)] .                           \tag{32}
+\]
+More generally, if \(n_{a+1}=3\) for \(a\ge0\), set
+\(W=F_{a+1}\), \(H_a=\sum_{i\le a}(n_i-1)/2\) and
+\(\lambda=H^+-H_a\). For \(s\ge1\),
+\[
+ N_{a+s}(W)=6|S_a|8^{s-1}1_{\lambda=s}.
+                                                                    \tag{33}
+\]
+For example on \(n_{d+1}=3\) use \(a=d\), \(s=j_m-H_d\).
+When \(s>0\) the corresponding integrand \(8^{j_m}1_{H^+=j_m}\)
+equals \((4/3)2^{H_d-d}N_{d+s}(F_{d+1})\), since
+\(|S_d|=2^{d+2H_d}\). It vanishes when \(s\le0\).
+
+**Proof.** There is no rational two-torsion. The torsion inclusions
+identify \(S_{i-1}\) with the kernel of \(r\) on \(S_i\), by exactness
+and the Kummer conditions as in the
+[lifting rule](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
+In particular \(|S_i|=2^{n_i}|S_{i-1}|\). Apply
+[Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5)
+to multiplication by two from \(E_D[2^{i+1}]\) to \(E_D[2^i]\),
+with the usual Kummer conditions and the principal polarization.
+The left kernel is \(2S_{i+1}\) and the right kernel is
+\(2^i S_{i+1}=F_{i+1}\). The restriction to \(S_{i-1}\) in the
+first input is the preceding pairing, since both are induced on
+the images in \(\Sha\). Hence
+\[
+ O_i(S_{i-1})=F_i^\perp,\qquad
+ O_i(x)|_{F_i}=B_i(r(x),\cdot).
+                                                                    \tag{34}
+\]
+The first equality follows by taking annihilators, including
+\(i=1\). This is the higher pairing in
+[Smith I, Definition 4.11 and (4.6)](https://arxiv.org/pdf/2207.05674v2#page=29).
+In particular the obstruction on \(F_i\) detects whether **some**
+lift of \(r(x)\) continues. The full obstruction detects whether
+\(x\) continues.
+
+Take \(i=a+s\). Until the drop \(F_i=W\), so all lifts of a
+residual vector agree on \(W\). At the drop \(B_i\) has radical
+a line. The six residual vectors outside it have
+\(|S_{i-1}|=|S_a|8^{s-1}\) lifts each, all with positive sign.
+Before the drop there is no obstruction on \(W\), including
+on a path staying at three forever. After the drop \(F_i\)
+is a line and \(F_{i+1}=F_i\). By (34) the two fibres over
+this line have identical multisets of functionals on \(S_1\).
+Their signs are opposite. This proves (33) and (31). On the
+support of (31), membership in \(U\) is exactly \(d<j\), giving
+(32). No finiteness assumption on \(\Sha\) enters.
+
+### A sum of local signs with no preceding forms specified
+
+Here is a version that uses only nontrivial characters on
+independent residual inputs. On any odd path define
+\[
+ \begin{split}
+ M_i&=\sum_{x\in S_i}\epsilon(r(x))=|S_i|-2|S_{i-1}|,\\
+ P_i&=\sum_{\substack{x\in S_i\\r(x)\ne0}}
+          \ \sum_{w\in S_1\setminus\langle r(x)\rangle}
+                     (-1)^{O_i(x)(w)} .
+ \end{split}
+\]
+Then
+\[
+ P_i=M_{i+1}-M_i,\qquad
+ N_i(F_{a+1})=(7M_i-P_i)/8\quad(i>a,\ n_{a+1}=3).                  \tag{35}
+\]
+Indeed for fixed \(r\ne0\) in \(F_i\), summing on the fibre of
+\(r\) kills every \(w\notin F_i\) by (34). For \(w\in F_i\)
+it gives \(|S_{i-1}|(-1)^{B_i(r,w)}\). Summing over \(w\)
+and removing \(0,r\) by alternation gives
+\[
+ P_i=|S_{i-1}|\big[2^{n_i}(2^{n_{i+1}}-1)-2(2^{n_i}-1)\big].
+\]
+This proves the difference formula. For \(i=a+s\) in (33) we
+have \(M_i=6|S_a|8^{s-1}1_{\lambda\ge s}\), giving the second
+formula. One check on the dimension restriction is the path
+\(5,5,1,\ldots\). There \(8M_1-M_2=8\cdot30-32\cdot30<0\).
+
+To count \(P_i\) directly, take one normalized global cocycle at
+precision \(i+1\) whose reduction is Selmer at precision \(i\).
+For each independent residual test \(w\), use the product of the
+local signs of the differences from Kummer lifts against \(w\).
+Divide by the number of global lifts per class, \(2^{b_0+T}\)
+where \(b_0\) is the dimension of residual cohomology unramified
+outside \(2,431,\infty\). Use the same ramification restriction,
+three-cycle normalization and local formula as in
+[the free presentation](#encoding-lifts-on-one-free-group).
+Thus one imposes the relations at precision \(i+1\) and the
+Selmer conditions at precision \(i\) only. There is no division by
+\(|S_{i-1}|\) and no need to specify earlier forms. The factor
+\(|S_{i-1}|\) in (35) is precisely what this count retains.
+
+Call a plane testable at \(i\) if it alone meets (19) with a
+working \(b\). Write \(P_i^{\rm bad}\) for the part of \(P_i\)
+where \(\langle r(x),w\rangle\) is untestable. With
+\[
+ \mathcal B_v=\{n_1=3,\ T<y_1 L,\ j_T>0.272L\},
+\]
+the entire \(n_1=3\) part of (17) at \(y=y_1\) equals
+\[
+ \frac16\mathbb E_{\theta_*}\!\left[1_{\mathcal B_v}
+       \left(7\sum_{i<j_T}P_i^{\rm bad}-P_{j_T}^{\rm bad}\right)\right]
+       +o(1).                                                      \tag{36}
+\]
+Here and below sums over heights start at one. Indeed the shorter
+part is negligible by (3) on the longer cut and (16), and on
+\(\mathcal B_v\) we have \(j_T>d\). Telescope (35) from \(M_1=6\)
+in (32). The constant term costs \(7\mathbb P_{\theta_*}(\mathcal B_v)=o(1)\)
+by (10). For each tested pair, the fibre sum vanishes unless both
+inputs survive, in which case \(F_i=S_1\). Its multiplicity is then
+\(8^{i-1}\) and (24) applies on the zero history. This use of
+(24) is only to discard the tested terms. All weights cost
+\(\exp(O(L))\) since \(j_T\le C\) eventually. The initial geometric
+box exceptions can be made smaller than this with arbitrary
+exponential margin. In particular (36) asks for one signed
+average, with neither a supremum over histories nor a uniform
+relative estimate on individual boxes.
+
+There is also a single sufficient estimate independent of \(v\).
+Set \(t=B_0/8=31/32\) and \(\mathcal A=\{n_1=3,T<y_1L\}\). Then
+\[
+ \mathbb E_1\!\left[1_{\mathcal A}
+       \sum_{i<C}(t^i-t^C)P_i^{\rm bad}\right]\le e^{o(L)}           \tag{37}
+\]
+is equivalent to the stronger capped bound
+\(\mathbb E_1[1_{\mathcal A}B_0^{\min(H^+,C)}]\le e^{o(L)}\).
+In fact on \(n_1=3\) one has the exact identity
+\[
+ B_0^{\min(H^+,C)}
+ =1+\frac{B_0-1}{1-t}
+   \left(1-t^C+\frac16\sum_{i<C}(t^i-t^C)P_i\right).
+\]
+Expand the left side in survival indicators, replace each by
+\(M_j/(6\cdot8^{j-1})\) and telescope. The tested terms again have
+negligible mean. Thus an **upper** bound suffices in (37).
+For instance, on this stratum a sufficient bound at each \(i<C\)
+would be \(\mathbb E_1[1_{\mathcal A}P_i]\le
+\mathbb E_1[1_{\mathcal A}M_i]/31\). By (35) the means of \(M_i\)
+would grow by at most \(32/31\) per step, leaving \(O(C)\) in
+the capped moment. On survival the ratio \(P_i/(7M_i)\) is
+the average of the 42 ordered independent signs. The sufficient
+bias is therefore \(1/217\) in the aggregate over survivors.
+The signed sum in (37) itself requires no survivor selection.
+
+### Why counting only primitive failed lifts is too large
+
+On \(n_1=3\) put
+\[
+ A_j=\#\{x\in S_j:r(x)\ne0,\ O_j(x)\ne0\}.
+\]
+Suppose the drop was at \(h<j\). There is just one nonzero
+residual vector left. On its fibre \(O_j\) is uniform on the
+four functionals killing the surviving line, by (34). Hence
+\[
+ A_j=\tfrac34 |S_{j-1}|=\tfrac38\,2^j4^h .                         \tag{38}
+\]
+For \(h=1,j=2\) this gives six false witnesses and six cancelling
+classes over zero. In fact no nonnegative function of the single
+pair \((r(x),O_j(x))\) can universally select the drop for
+\(j\ge2\) in the abstract three-dimensional model. Every nonzero
+\(r\) and nonzero functional killing it occurs after an earlier
+drop with surviving line \(\langle r\rangle\), and these include
+all true witnesses. The pairs with zero functional or zero vector
+at the drop also occur after an earlier drop.
+
+**Proposition (False witnesses on the remaining twists).**
+In the critical window, even on the first event in (30),
+\[
+ \mathbb E_{\theta_*}\!\left[
+    1_{\mathcal B_v,\, n_{D_2+1}=3,\, H^+<j_T}\, A_{j_T}\right]
+      \ \ge\ \exp(0.036L)                                         \tag{39}
+\]
+for all sufficiently large \(X\). This is a lower bound for
+actual twists using the same arithmetic comparison (24).
+Every twist counted here contributes zero to (32).
+
+**Proof.** Write \(c=\log 2\). The factor \(2^{j_T}\) in (38)
+changes the tilt from \(\theta_*\) to \(c\), with multiplier
+\[
+ 2^{v/2}Z_X(c)/Z_X(\theta_*)=\exp((\gamma+o(1))L),\qquad
+ \gamma=c x_*/2+1-\sqrt2-2/3 .
+\]
+Under \(\mathbb P_c\) arrange for one plane to fail (19) at
+\(k=\lceil0.32L\rceil\) while another passes at \(k\). Then
+\(D_2<k\), and the second plane can force a drop at \(D_2+1\).
+
+Here are the first-space costs in detail. Use odd \(T\) in
+\([2.3L,2.4L]\), so \(j_T>0.8L\) eventually. At the tilt \(c\)
+the prime intensities for \(b_p=0,1,2\) are
+\((1/3,1,2/3)\) per unit of \(y(p)\). For fixed small
+\(0<\tau<\delta\), exclude primes below \(\tau L\) in this
+coordinate and require the indicated counts to within \(O(1)\)
+of their means on a fixed fine partition of \([\tau L,L]\).
+Include the endpoints \(\delta,0.01,0.53,0.56,0.98\) in the
+partition after dividing by \(L\). The cost is at most
+\(2\tau L+o(L)\) in negative log probability by the
+[lower count for (13)](#matching-lower-bound-with-t-fixed).
+Indeed each type and interval gives the same reciprocal factorial
+factor, with the sum of omitted means \(2\tau L\). Use one last
+three-cycle above \(X^{1/L^2}\) as there, and round the
+transposition count for parity. This puts \(T/L\) near
+\((1-\tau)7/3\). Use the resulting box event without the
+auxiliary product restrictions of that lower count.
+
+There are moving transpositions and three-cycles, and no old
+positions. In the first-matrix replacement \(n_1=3\) has probability
+bounded below. Draw an ordered basis \(u,v',w'\) of its uniform
+space. As in the [proof of (23)](#sharpness-of-the-plane-stopping-estimate),
+these are three independent uniform draws conditioned on linear
+independence. Take planes \(P=\langle u,v'\rangle\) and
+\(Q=\langle u,w'\rangle\). At each transposition with
+\(y(p)/L\in[\delta,0.56]\) forbid the one row \((0,0,1)\).
+Before conditioning, this costs at most
+\(0.56L\log(8/7)+o(L)\) in negative log probability.
+The eligibility probabilities there become \(1/7\) for \(P\)
+and \(2/7\) for \(Q\). The other prime types are unaffected.
+Thus throughout this interval the two respective intensities
+of eligible positions are
+\[
+  1/3+1/7+(2/3)/16=29/56,\qquad
+  1/3+2/7+(2/3)/16=37/56 .
+\]
+The independent rows concentrate about these means on all the
+fixed intervals. Above \(0.98L\) there are linearly many untouched
+transpositions. Their rows give injectivity even after any one
+deletion with probability \(1-o(1)\), by a union bound over
+deletions and the seven nonzero combinations. This also supplies
+linear independence for the conditioning.
+
+The entire early interval for \(P\) at \(k\) lies inside
+\([\delta L,0.56L]\), even with \(b=L\), and
+\(0.56(29/56)<0.32\). For \(Q\) take \(b=\lfloor0.98L\rfloor\).
+It meets the first constraint in (19) and its upper endpoint
+exceeds \(0.53L\). For \(1\le i\le k\) there are at least
+\(k-i+1\) eligible positions in \([ci+0.01L,0.53L]\) with
+probability \(1-o(1)\), since
+\[
+   (37/56)(0.52-cz)>0.32-z\qquad(0\le z\le0.32)
+\]
+with uniform slack. A sufficiently fine fixed partition suffices
+by rounding the left endpoints up. Greedy choice from the right
+gives (19). Existence of such a pair of planes costs no more than
+success for this random basis. The summed first-matrix replacement
+and geometric box errors are negligible at this scale.
+
+Now choose a successful \(Q\) by first-space data alone and write
+\(D_2=l<k\). Through \(l\) the zero forms have mass \(8^{-l}\)
+times starting mass up to the summed errors of (24), by the
+seven nontrivial characters of the space of alternating forms.
+At \(l+1\), on this history, the single sign for \(Q\) has
+negligible mean by (24), since its positions work at every
+smaller positive depth too. A negative sign forces the drop.
+The comparison retains all the imposed box and first-space
+conditions and applies at \(c\) since the tilt is constant on
+each box. Thus we get at least half the surviving mass up to the
+same negligible errors with \(h=l+1\). These paths lie in \(U\)
+and \(n_{D_2+1}=3\). Multiplying by \(4^h\) in (38) leaves
+\(4^{l+1}8^{-l}=4\cdot2^{-l}\ge4\cdot2^{-k}\).
+The lower limit of the logarithm in (39) divided by \(L\) is
+therefore at least
+\[
+ \gamma-0.32c-0.56\log(8/7)>0.036
+\]
+on letting \(\tau\) decrease to zero. This proves (39).
+
+The subtraction over zero in (31) removes this entire contribution
+before averaging. The unresolved arithmetic step on \(n_1=3\)
+is cancellation in (36), or the sufficient upper bound (37).
+The local sign representation alone supplies no such estimate
+on untestable planes. Formula (33) also covers paths already
+at three just after the prefix. Paths still at five or more
+there require further control in (30).
+
 ## Evidence and limits
 
 These are internal written deductions. The only derivative input
@@ -1247,6 +1559,10 @@ review especially the use of one presentation on the whole grid,
 the local phase at a moving prime,
 the passage from a free cocycle to a section in (25), and the
 joint count before (26). The proof of (21)–(30) is internal.
+The class identities (31)–(35) use only the lifting kernels and
+alternation. The removal of tested terms and the lower bound (39)
+use (24). For (39) check in particular the two different eligibility
+probabilities and the use of just one sign after the common depth.
 
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 the
 following internal checks passed.
@@ -1269,5 +1585,11 @@ of half-length \(j\ge1\) given that initial dimension is
 and the two improved cutoffs, checks the weighted triple estimate
 through dimension 31, and tests scalar mixed differences through
 four early variables, including a failure with odd early inertia.
-These checks do not test the Galois argument, equidistribution,
-the asymptotics or the missing moment.
+It enumerates the classes through height five for a divisible line
+with one hyperbolic pair of length one through six, a divisible
+three-space, a line with pairs of lengths \((1,3)\) or \((2,2)\),
+and a divisible three-space with a pair of length one. It compares
+the obstruction with explicit doubling, tests the signed counts,
+the difference formula, the discounted identity in dimension three
+and the margins in (39). These checks do not test the Galois
+argument, equidistribution, the asymptotics or the missing moment.
