@@ -41,6 +41,12 @@ places with either group in (1). For \(\mathbb Q\) the exclusion follows
 from Minkowski's discriminant bound. The general bounded-degree
 conjecture remains open in this argument.
 
+The [toric, modular and additive tests](ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+also give uniformity over \(\mathbb Q\) with at most one additive
+prime below 127 and semistability everywhere else. They isolate the
+exact component-group exceptions for toric ranks one and two, even
+above \(p\), and give a weight-two modular form in the tensor case.
+
 [Bisatt–Lombardo, v3, §§5 and 9.5–9.7](https://arxiv.org/pdf/1508.01293#page=33)
 use relations on eigenvalues at a good place to test the tensor and
 symmetric-fifth cases. A uniform small witness of that kind is not

@@ -4632,7 +4632,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 285 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 287 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7948,6 +7948,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Polynomial total degree for all bounded-degree K3 Hodge jumps](arithmetic/K3_HODGE_LOCI.md) | proved | proved | At primitive square H the compact real multiplication loci of dimensions 5 and 1 have total degree ≤(10). Together with Noether–Lefschetz divisors they cover every failure of full primitive SO at model degree ≤D, with total degree ≤C(H,D) on the level-three period space. Coarse and other weights as in (11). |
 | [An effective exceptional parameter count for K3 pencils](arithmetic/K3_HODGE_LOCI.md) | proved | proved | For a primitively polarized family over a smooth curve over k with very general primitive group SO₂₁, (12) bounds all exceptional geometric parameters of relative degree ≤b. The bound is linear in positive logarithmic base degree and polynomial in H and [k:Q]b. It counts parameters without bounding heights. |
 | [An effective bound for the quartic Hodge group exceptions in the Zheng pencil](arithmetic/K3_HODGE_LOCI.md) | proved | proved | On Zheng (1.1), at most w C(4,b) smooth geometric parameters of absolute degree ≤b fail rank one with full SO. Uses the fibre at −3 in ZQ1 for genericity. No cycle assumption, height cutoff or joint cubic assertion. |
+| [Exact toric exclusion at semistable places including those above p](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | For the large-prime threefold alternative over bounded-degree fields, toric rank minus geometric component p-rank must be zero or three in the tensor case. In ranks one and two only primes dividing the first Smith entry survive, including at the residual place. |
+| [A weight-two modular form for the normalized tensor factor](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | Over Q in the large-prime tensor alternative the two-space has cyclotomic determinant and a weight-two lift of trivial character and level N(u)pᵇ dividing the conductor of A, b≤2. At semistable p, ranks zero and three give Serre weights 2 and p+1 respectively. |
+| [The same orthogonal inertia orders at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | For the large-prime threefold tensor alternative with p>30d+1, the cyclic inertia image on W above p has order in {1,2,3,4,5,6,7,8,12} and the reduction-type tests use a two-dimensional auxiliary descent spectrum. |
+| [Uniform residual images with one additive prime below 127](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | proved | For full Mumford–Tate abelian threefolds over Q semistable outside at most one prime q<127, the mod-p image is GSp₆(F_p) for p above an absolute existence bound. No restriction on semistable bad primes. |
 
 Tracked obligations (computed states):
 
@@ -8161,6 +8165,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 - **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
 - **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
+- **mathematical / open:** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) — GAP-ARITH-SERRE-ONE-ADDITIVE
+- **verification / open:** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) — VERIFY-ARITH-SERRE-TENSOR-TESTS
 
 ## Combinatorics
 

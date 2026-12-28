@@ -168415,7 +168415,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
               "locator": "Proposition (Inertia on a tensor factor), through The symmetric fifth."
             }
           ],
@@ -168451,7 +168451,7 @@
           "sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
               "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
             }
           ]
@@ -168768,6 +168768,112 @@
               "sense": "upper",
               "expression": "w C(4,b)",
               "units": "parameters"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-TORIC-RANK",
+          "title": "Exact toric exclusion at semistable places including those above p",
+          "state": "proved",
+          "scope": "For the large-prime threefold alternative over bounded-degree fields, toric rank minus geometric component p-rank must be zero or three in the tensor case. In ranks one and two only primes dividing the first Smith entry survive, including at the residual place.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the threefold alternative and the cited inputs. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "locator": "The exact toric test"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-MODULAR-FACTOR",
+          "title": "A weight-two modular form for the normalized tensor factor",
+          "state": "proved",
+          "scope": "Over Q in the large-prime tensor alternative the two-space has cyclotomic determinant and a weight-two lift of trivial character and level N(u)pᵇ dividing the conductor of A, b≤2. At semistable p, ranks zero and three give Serre weights 2 and p+1 respectively.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the threefold alternative and the cited inputs. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "locator": "The modular factor over the rationals"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-TAME-DESCENT",
+          "title": "The same orthogonal inertia orders at the residual prime",
+          "state": "proved",
+          "scope": "For the large-prime threefold tensor alternative with p>30d+1, the cyclic inertia image on W above p has order in {1,2,3,4,5,6,7,8,12} and the reduction-type tests use a two-dimensional auxiliary descent spectrum.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the threefold alternative and the cited inputs. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "locator": "Recovering the same orders at the residual prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+          "title": "Uniform residual images with one additive prime below 127",
+          "state": "proved",
+          "scope": "For full Mumford–Tate abelian threefolds over Q semistable outside at most one prime q<127, the mod-p image is GSp₆(F_p) for p above an absolute existence bound. No restriction on semistable bad primes.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "checker": "arithmetic/verify_threefold_tensor.py",
+          "artifact_hash": "sha256:b9500411f6de4f9ab7d599fe10480ec147ef82116d712ae67c8bd5a03c8d2fa8",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Internal CPython 3.12.3 cross-check of 34 order pairs, 29 spectra and boundary primes through 127. The checker does not verify the arithmetic geometry or give an effective uniform cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "locator": "One small additive prime, parity test and Proof of the one-prime theorem"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "largest allowed sole additive prime in the one-prime theorem",
+              "domain": "full Mumford–Tate abelian threefolds over Q semistable outside at most one prime",
+              "parameters": {},
+              "sense": "upper",
+              "expression": "113",
+              "units": "rational prime"
             }
           ]
         }
@@ -170032,6 +170138,18 @@
           "kind": "verification",
           "question": "Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.",
           "source": "arithmetic/K3_HODGE_LOCI.md"
+        },
+        {
+          "node": "GAP-ARITH-SERRE-ONE-ADDITIVE",
+          "kind": "mathematical",
+          "question": "Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-TENSOR-TESTS",
+          "kind": "verification",
+          "question": "Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md"
         }
       ],
       "scope_notes": [
@@ -170275,7 +170393,7 @@
         "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.",
         "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.",
         "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
-        "Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.",
+        "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff."
@@ -170667,7 +170785,9 @@
         "VERIFY-ARITH-SERRE-TENSOR",
         "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
         "VERIFY-ARITH-ZHENG-QUARTIC",
-        "VERIFY-ARITH-K3-HODGE-LOCI"
+        "VERIFY-ARITH-K3-HODGE-LOCI",
+        "GAP-ARITH-SERRE-ONE-ADDITIVE",
+        "VERIFY-ARITH-SERRE-TENSOR-TESTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -523073,7 +523193,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "From semistability to six Smith exponents"
           }
         ],
@@ -523091,7 +523211,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "The finite image in dimension six, full symplectic case"
           }
         ],
@@ -523109,7 +523229,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "From the local invariant to a global obstruction, adjoining torsion and the away-from-p step"
           }
         ],
@@ -523178,7 +523298,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "Lemma (Six-dimensional alternatives)."
           }
         ]
@@ -523215,7 +523335,7 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "What remains for arbitrary fields"
           }
         ],
@@ -523235,13 +523355,13 @@
         "sources": [
           {
             "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-            "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+            "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
             "locator": "What remains for arbitrary fields"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Use compatibility with the two-dimensional factor to obstruct the large projective orthogonal quotient unramified over K(A[12]). Its root discriminant is not bounded here."
+        "next_action": "Beyond the local rank tests, exclude the large unramified quotient over K(A[12]). The separate one-additive-prime target over Q still allows moving ramification."
       },
       {
         "id": "ARITH-ZHENG-FROBENIUS",
@@ -523580,6 +523700,312 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check (3) on the integral Clifford filtration and (5) on split blocks. Audit the marking and level factors, cusp metrics, weight and degree normalization in (6)–(12), then the quartic application."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-COMPONENTS",
+        "title": "Monodromy, maximal finite flat submodules and components",
+        "scope": "Gunton v3, §2, Proposition 2.14 and Proposition 2.27, Theorems 3.5 and 5.3 and Lemma 5.7. For semistable abelian varieties over p-adic fields the monodromy cokernel is the geometric component group. The maximal finite flat subrepresentation of p-torsion has dimension 2g minus toric rank plus component p-rank.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "The exact toric test"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-FINITE-MONODROMY",
+        "title": "Finite inertia action on the semiabelian fibre",
+        "scope": "Silverberg–Zarhin v2, Propositions 2.3–2.4, Theorems 4.2, 5.2. The finite semistability quotient acts faithfully on the toric and abelian pieces with integral spectra, and the invariant dimensions recover the original ranks.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Additive reduction and inertia orders"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SMALL-RAMIFICATION",
+        "title": "Finite flat models at small ramification",
+        "scope": "Raynaud 1974, Theorem 3.3.3 and Corollaries 3.3.6 and 3.4.4. For absolute ramification e below p−1 the model is unique when it exists and generic maps extend. Simple inertia weights over the strict henselization have digits at most e.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "The modular factor over the rationals and Recovering the same orders at the residual prime"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+        "title": "Odd residual modularity and weight-two lifts over Q",
+        "scope": "Khare–Wintenberger I, §§1, 4–5 and 9 with the Kisin input, II §§3.3 and 10, Wintenberger §§1–2. For p odd, Serre modularity and the weight recipe permit a cyclotomic twist of weight 2 through p+1. If irreducible on Q(μ_p), Theorems 5.1(2) and 4.1(2)(ii) give a modular weight-two minimal lift of the twist with the stated inertial type.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "The modular factor over the rationals"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-MODULAR-WITNESSES",
+        "title": "Modular abelian varieties and coprimality after connected base change",
+        "scope": "Conrad, Theorem 5.14, for weight-two newforms. Hui v1, Theorem 4.1, for non-isogenous simple varieties over a number field with connected joint monodromy, gives coprime Frobenius polynomials on a density-one set.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "From polynomial divisibility to a geometric factor"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-DIEUDONNE",
+        "title": "Finite part and Dieudonné functor with tame descent",
+        "scope": "Conrad in Larson–Vaintrob v4, Appendix A.2, on semistable p-adic Tate modules. Chai–Oort, Theorem 4.33 and Proposition 4.53, on perfect fields. The finite part has height 2g−t with dual toric quotient up to isogeny, and the exact covariant functor on finite commutative p-groups agrees with reduction for p-torsion in p-divisible groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Recovering the same orders at the residual prime"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-ABHN",
+        "title": "Local invariants of global double-cover obstructions",
+        "scope": "Hürlimann, Theorem 4. A Brauer class over Q is detected by its local invariants whose sum vanishes. For 2-torsion this gives even parity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Odd projective images at fixed ramification"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-WEIGHT-ONE",
+        "title": "Minimal deformations of odd representations unramified at p",
+        "scope": "Calegari–Geraghty, Theorem 1.4 and Corollary 1.6 for odd absolutely irreducible mod-p representations unramified at p≥3. With the local twist condition in §3.1 and no level prime congruent to ±1 modulo p, the minimal ring is a localized weight-one Hecke algebra on X₁ of the Serre level. Minimal lifts have finite image.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Odd projective images at fixed ramification"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-REAL-DISCRIMINANT",
+        "title": "Unconditional totally real root discriminant inequality",
+        "scope": "Tsfasman–Vlăduţ v1, §3.2 Proposition 3.1 for asymptotically exact families of number fields, retaining the real term with coefficient (1+γ+log(4π))/2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "The even case and the last two inertia orders"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-TAME-PGL2",
+        "title": "Finite subgroups of projective degree two of order invertible in the field",
+        "scope": "Faber v4, Theorem C, over a separably closed field. The prime-to-characteristic possibilities are cyclic, dihedral, A₄, S₄ and A₅, also covering characteristic zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Additive reduction and inertia orders and Odd projective images at fixed ramification"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SERRE-ENDO-POLYNOMIAL",
+        "title": "Integral endomorphism polynomials and the Weil bound",
+        "scope": "Milne, Abelian Varieties v2.0, I.10.9, I.10.20 and II.1.1. In residue characteristic q the auxiliary Tate polynomial of an endomorphism is integral with determinant its degree. Frobenius over a field of size q has all complex absolute values √q.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Frobenius when the tame action splits"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-SERRE-FIXED-WITNESS",
+        "title": "Residual modular witnesses and characteristic-zero factor criterion",
+        "scope": "For fixed A/Q and finitely many candidate weight-two forms of trivial character, a common root on a density-one set for a fixed form forces a common geometric simple factor with its modular variety. Full Mumford–Tate precludes this and gives a simultaneous good witness and norm test with A-dependent parameters.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "From polynomial divisibility to a geometric factor"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-INERTIA-TYPES",
+        "title": "Cyclotomic spectra and possible inertia subgroups away from p",
+        "scope": "In the threefold tensor case away from p, each inertia element on W has order 1,2,3,4,5,6,7,8 or 12. The two-factor order table classifies the rational spectrum test. Noncyclic candidates are restricted at 2,3,5,7. No sufficiency for local realization.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Additive reduction and inertia orders"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-FIXED-ODD",
+        "title": "Fixed finite ramification and projective parity",
+        "scope": "A projective representation of G_Q into PGL₂(F_p) containing PSL₂(F_p), unramified outside a fixed finite set at finite places and with uniformly bounded inertia orders, kills complex conjugation for sufficiently large p.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Odd projective images at fixed ramification"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-SPLIT-TAME",
+        "title": "Split local Frobenius excludes three large tame orders",
+        "scope": "For the threefold tensor over Q at q>7 different from p, order n on W equal to 7, 8 or 12 and q≡1 modulo n imply p≤(2q)^φ(n).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Frobenius when the tame action splits"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-SERRE-ONE-ADDITIVE",
+        "title": "One additive prime of arbitrary size",
+        "scope": "Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Remaining one-prime problem"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test nonsplit order eight at q=127. For moving q seek control of weight-one torsion or an obstruction to simultaneous congruences with the weight-two form."
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-TENSOR-TESTS",
+        "title": "Review the toric, modular and single-prime arguments",
+        "scope": "Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+            "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+            "locator": "Remaining one-prime problem"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check small-ramification specialization, local minimality and the two different meanings of weight one and weight two."
       }
     ],
     "implications": [
@@ -812404,7 +812830,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
           "locator": "Proposition (Inertia on a tensor factor), through The symmetric fifth."
         }
       },
@@ -812419,7 +812845,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
           "locator": "The finite image in dimension six, algebraic closure, descent and polynomial grid count"
         }
       },
@@ -812436,7 +812862,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
           "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
         }
       },
@@ -812708,6 +813134,145 @@
           "path": "arithmetic/K3_HODGE_LOCI.md",
           "sha256": "321f168d8488a03b9c31a1bd52076c8878f611b95334e9ec80d23b5f3989572d",
           "locator": "Corollary (Zheng quartic)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-TORIC-RANK",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "EXT-ARITH-SERRE-COMPONENTS",
+          "EXT-ARITH-SERRE-SEMISTABILITY"
+        ],
+        "conclusion": "ARITH-SERRE-TORIC-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "The exact toric test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-MODULAR-FACTOR",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-TORIC-RANK",
+          "ARITH-SERRE-RESIDUAL-SPLITTING",
+          "EXT-ARITH-SERRE-PGL2",
+          "EXT-ARITH-SERRE-SMALL-RAMIFICATION",
+          "EXT-ARITH-SERRE-FINITE-MONODROMY",
+          "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+          "EXT-HECKE-SAITO-COMPATIBILITY"
+        ],
+        "conclusion": "ARITH-SERRE-MODULAR-FACTOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "The modular factor over the rationals"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-FIXED-WITNESS",
+        "premises": [
+          "ARITH-SERRE-MODULAR-FACTOR",
+          "EXT-ARITH-SERRE-MODULAR-WITNESSES",
+          "EXT-ARITH-SERRE-ENDO-POLYNOMIAL"
+        ],
+        "conclusion": "ARITH-SERRE-FIXED-WITNESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "From polynomial divisibility to a geometric factor"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-INERTIA-TYPES",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "EXT-ARITH-SERRE-FINITE-MONODROMY",
+          "EXT-ARITH-SERRE-TAME-PGL2"
+        ],
+        "conclusion": "ARITH-SERRE-INERTIA-TYPES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "Additive reduction and inertia orders"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-TAME-DESCENT",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-INERTIA-TYPES",
+          "EXT-ARITH-SERRE-FINITE-MONODROMY",
+          "EXT-ARITH-SERRE-SMALL-RAMIFICATION",
+          "EXT-ARITH-SERRE-COMPONENTS",
+          "EXT-ARITH-SERRE-DIEUDONNE",
+          "EXT-ARITH-SERRE-ENDO-POLYNOMIAL"
+        ],
+        "conclusion": "ARITH-SERRE-TAME-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "Recovering the same orders at the residual prime"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-FIXED-ODD",
+        "premises": [
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-ARITH-SERRE-WEIGHT-ONE",
+          "EXT-ARITH-SERRE-TAME-PGL2"
+        ],
+        "conclusion": "ARITH-SERRE-FIXED-ODD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "Odd projective images at fixed ramification"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SPLIT-TAME",
+        "premises": [
+          "ARITH-SERRE-INERTIA-TYPES",
+          "EXT-ARITH-SERRE-ENDO-POLYNOMIAL"
+        ],
+        "conclusion": "ARITH-SERRE-SPLIT-TAME",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "Frobenius when the tame action splits"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-ONE-SMALL-ADDITIVE",
+        "premises": [
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-INERTIA-TYPES",
+          "ARITH-SERRE-FIXED-ODD",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-ARITH-SERRE-REAL-DISCRIMINANT",
+          "ARITH-SERRE-SPLIT-TAME"
+        ],
+        "conclusion": "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "locator": "One small additive prime, parity test and Proof of the one-prime theorem"
         }
       }
     ],
@@ -874084,7 +874649,8 @@
           "identifiers": {},
           "urls": [
             "https://jmilne.org/math/CourseNotes/AV.pdf",
-            "https://www.jmilne.org/math/CourseNotes/AV.pdf"
+            "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+            "https://jmilne.org/math/CourseNotes/AV.pdf#page=52"
           ],
           "local_sources": [
             {
@@ -874232,11 +874798,22 @@
                 "ARITH-LV-QUARTIC-CRITERION",
                 "ARITH-LV-EVEN-DEGREE-EXAMPLES"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "I, Theorem 10.9 and Proposition 10.20, II, Theorem 1.1",
+              "nodes": [
+                "EXT-ARITH-SERRE-ENDO-POLYNOMIAL",
+                "ARITH-SERRE-TAME-DESCENT",
+                "ARITH-SERRE-SPLIT-TAME",
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "resource_type": "book",
           "verification": "source_read",
-          "verification_basis": "Actual stated v2.0 theorem/category definition and entire supplied rigidity proof inspected internally; no whole-book, Chow-proof, external-human or formal verification. Actual indicated primary statements were also inspected during the HG16/HG17 internal review; no external review or complete proof replay is inferred. Read Remark 8.12 and Lemma 2.1 on p. 135 for the graph quotient over a number field.",
+          "verification_basis": "Actual stated v2.0 theorem/category definition and entire supplied rigidity proof inspected internally; no whole-book, Chow-proof, external-human or formal verification. Actual indicated primary statements were also inspected during the HG16/HG17 internal review; no external review or complete proof replay is inferred. Read Remark 8.12 and Lemma 2.1 on p. 135 for the graph quotient over a number field. Checked the degree polynomial and auxiliary Tate realization, and the absolute values over finite fields in v2.0. Inspected PDF SHA-256 f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef.",
           "title_status": "source_title"
         },
         {
@@ -919175,7 +919752,9 @@
           "title": "Subgroups of inertia groups arising from abelian varieties",
           "citation": "A. Silverberg and Yu. G. Zarhin, arXiv:alg-geom/9706002v2, Propositions 2.3 and 4.3, Theorem 4.2 and §5.",
           "urls": [
-            "https://arxiv.org/abs/alg-geom/9706002"
+            "https://arxiv.org/abs/alg-geom/9706002",
+            "https://arxiv.org/pdf/alg-geom/9706002#page=3",
+            "https://arxiv.org/pdf/alg-geom/9706002#page=7"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -919187,8 +919766,20 @@
               ],
               "locator": "Propositions 2.3 and 4.3, Theorem 4.2 and §5",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Propositions 2.3–2.4 and Theorems 4.2, 5.2",
+              "nodes": [
+                "EXT-ARITH-SERRE-FINITE-MONODROMY",
+                "ARITH-SERRE-INERTIA-TYPES",
+                "ARITH-SERRE-MODULAR-FACTOR",
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "mathematical_input"
             }
-          ]
+          ],
+          "verification_basis": "Checked the filtration, invariant dimensions, minimal extension and integral characteristic polynomials. Inspected PDF SHA-256 30c6403c897d5dce9bab263320f7cf7ed09397f8954a2fea22906434b1cac4e2."
         },
         {
           "id": "REF-CM-ZARHIN-FINITE-CHAR-TATE",
@@ -927243,10 +927834,19 @@
               "locator": "bibitem I.3-KhW",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§1 and Theorems 1.2, 9.1, 4.1(2)(ii), 5.1(2)",
+              "nodes": [
+                "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+                "ARITH-SERRE-MODULAR-FACTOR"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the nonsolvable-image hypothesis of Theorem 4.1(1) for the comparison in the introduction. For the icosahedral systems, checked Theorem 1.2(2) and the finite-at-2 weight convention on p. 2 of the author PDF. Checked the odd irreducible Artin case and the passage to the weight-one form.",
+          "verification_basis": "Checked the nonsolvable-image hypothesis of Theorem 4.1(1) for the comparison in the introduction. For the icosahedral systems, checked Theorem 1.2(2) and the finite-at-2 weight convention on p. 2 of the author PDF. Checked the odd irreducible Artin case and the passage to the weight-one form. Checked modularity including the even-level qualification, twists to the weight interval, cyclotomic irreducibility and minimal lift including Steinberg type. Inspected PDF SHA-256 3c389dc33e09fe847f5d8189ffd8915b5c1a73424e64e4fed6769829883bad82.",
           "local_sources": [
             {
               "path": "arithmetic/sources/khare-wintenberger-serre-i.pdf",
@@ -927554,12 +928154,13 @@
             "https://www.math.ucla.edu/~shekhar/papers/proofs.pdf",
             "https://doi.org/10.1007/s00222-009-0206-6",
             "https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=24",
-            "https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=90"
+            "https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=90",
+            "https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=92"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Read Corollary 7.5 on freeness at auxiliary level and passage to coinvariants. Used as context for the direct scalar twist proof. P10.1 uses only the local crystalline results. Checked Lemma 3.5, §3.2.2, Proposition 3.6 and its ordinary-line construction. Checked §3.3.4, Lemmas 4.3 and 4.6 and Theorem 10.1 with the nonsolvable-image restriction for P10.2. Its finiteness theorem uses patching via Proposition 9.3. In P13 checked Lemma 4.3(2) on projective image in characteristic two and the trace field argument. For ramified two in the Watkins argument also checked §§3.2.3–4, including the p=2 irreducible weight-two case and the displayed integral filtered-module matrix.",
+          "verification_basis": "Read Corollary 7.5 on freeness at auxiliary level and passage to coinvariants. Used as context for the direct scalar twist proof. P10.1 uses only the local crystalline results. Checked Lemma 3.5, §3.2.2, Proposition 3.6 and its ordinary-line construction. Checked §3.3.4, Lemmas 4.3 and 4.6 and Theorem 10.1 with the nonsolvable-image restriction for P10.2. Its finiteness theorem uses patching via Proposition 9.3. In P13 checked Lemma 4.3(2) on projective image in characteristic two and the trace field argument. For ramified two in the Watkins argument also checked §§3.2.3–4, including the p=2 irreducible weight-two case and the displayed integral filtered-module matrix. Checked the proof passages on existence and modularity of weight-two lifts and minimality of the prime-to-p conductor. Inspected PDF SHA-256 53f45f8be3b3c7de19f42417920d34a809e908412826490ebed90f07c8e86ed4.",
           "uses": [
             {
               "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
@@ -927627,6 +928228,15 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-CRYSTALLINE-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§§3.2–3.3 and §§10.2–10.3",
+              "nodes": [
+                "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+                "ARITH-SERRE-MODULAR-FACTOR"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "local_sources": [
@@ -927720,12 +928330,13 @@
           },
           "urls": [
             "https://arxiv.org/abs/math/0612077v2",
-            "https://arxiv.org/pdf/math/0612077v2"
+            "https://arxiv.org/pdf/math/0612077v2",
+            "https://arxiv.org/pdf/math/0612077v2#page=10"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Read the local statements in Theorems 0 and 1, including the even-degree qualification. Applied over Q to the 2-adic representation after the finite order twist is absorbed. Checked the discrete-series hypothesis in even degree in Theorems 0 and 1 for the Hilbert example. P10.2 uses Theorem 1 over Q gives compatibility at two.",
+          "verification_basis": "Read the local statements in Theorems 0 and 1, including the even-degree qualification. Applied over Q to the 2-adic representation after the finite order twist is absorbed. Checked the discrete-series hypothesis in even degree in Theorems 0 and 1 for the Hilbert example. P10.2 uses Theorem 1 over Q gives compatibility at two. Checked local compatibility at and away from p over Q without an even-degree assumption. Inspected PDF SHA-256 fb5b69b76d2257ce20f47366c4bd165ccdb571333e7f25a4ed6e92dbb4b55df7.",
           "uses": [
             {
               "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
@@ -927806,6 +928417,15 @@
               "nodes": [
                 "EXT-HECKE-SAITO-COMPATIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorems 0–1",
+              "nodes": [
+                "EXT-HECKE-SAITO-COMPATIBILITY",
+                "ARITH-SERRE-MODULAR-FACTOR"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "local_sources": [
@@ -946099,6 +946719,14 @@
                 "ARITH-K3-RESIDUAL-DERIVED",
                 "ARITH-K3-LOCAL-DERIVED-DEPTH"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Conjecture 8.1",
+              "nodes": [
+                "ARITH-SERRE-ONE-SMALL-ADDITIVE"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -946457,9 +947085,20 @@
                 "ARITH-SERRE-SIX-ALTERNATIVES"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorems C and D",
+              "nodes": [
+                "EXT-ARITH-SERRE-TAME-PGL2",
+                "ARITH-SERRE-MODULAR-FACTOR",
+                "ARITH-SERRE-FIXED-ODD",
+                "ARITH-SERRE-INERTIA-TYPES"
+              ],
+              "role": "mathematical_input"
             }
           ],
-          "verification_basis": "Read the finite-field classification including the subfield cases, fixed-point groups and prime-to-p cases. Inspected PDF SHA-256 2c32c6ec0cef4f6a5d92fba5cf899e67d16c2413ccbb517df1c03be5ab3f1e00.",
+          "verification_basis": "Read the finite-field classification including the subfield cases, fixed-point groups and prime-to-p cases. Inspected PDF SHA-256 2c32c6ec0cef4f6a5d92fba5cf899e67d16c2413ccbb517df1c03be5ab3f1e00. Checked Theorem C including the characteristic-zero and prime-to-characteristic cases.",
           "local_sources": []
         },
         {
@@ -946467,7 +947106,8 @@
           "title": "Explicit open image theorems for abelian varieties with trivial endomorphism ring",
           "citation": "M. Bisatt and D. Lombardo, arXiv:1508.01293v3.",
           "urls": [
-            "https://arxiv.org/pdf/1508.01293#page=33"
+            "https://arxiv.org/pdf/1508.01293#page=33",
+            "https://arxiv.org/pdf/1508.01293#page=29"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -946480,9 +947120,17 @@
                 "ARITH-SERRE-SIX-ALTERNATIVES"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§9.2, Theorem 9.14 and Lemma 9.16",
+              "nodes": [
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "context"
             }
           ],
-          "verification_basis": "Checked the Frobenius tests in §§5, 9.5–9.7 and the scope of the maximal-subgroup reduction. Inspected PDF SHA-256 382a16ebaec9ff26bb6ba4dca4d282f17b6fd39449bb8591b807cf3afea5d1fe.",
+          "verification_basis": "Checked the Frobenius tests in §§5, 9.5–9.7 and the scope of the maximal-subgroup reduction. Inspected PDF SHA-256 382a16ebaec9ff26bb6ba4dca4d282f17b6fd39449bb8591b807cf3afea5d1fe. Read the weight and resultant tests with their Jordan–Hölder hypothesis. The tensor factor here requires a separate argument.",
           "local_sources": []
         },
         {
@@ -946490,7 +947138,11 @@
           "title": "Semistable abelian varieties and maximal torsion 1-crystalline submodules",
           "citation": "C. Gunton, arXiv:1812.07936v3, Example 3.4.",
           "urls": [
-            "https://arxiv.org/pdf/1812.07936v3#page=12"
+            "https://arxiv.org/pdf/1812.07936v3#page=12",
+            "https://arxiv.org/pdf/1812.07936v3#page=11",
+            "https://arxiv.org/pdf/1812.07936v3#page=30",
+            "https://arxiv.org/pdf/1812.07936v3#page=7",
+            "https://arxiv.org/pdf/1812.07936v3#page=9"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -946510,9 +947162,20 @@
               "nodes": [
                 "ARITH-K3-LABELLED-HODGE-TYPE"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§§2.1–2.2, Propositions 2.14, 2.27, Theorems 3.5, 5.3 and Lemma 5.7",
+              "nodes": [
+                "EXT-ARITH-SERRE-COMPONENTS",
+                "ARITH-SERRE-TORIC-RANK",
+                "ARITH-SERRE-MODULAR-FACTOR",
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "mathematical_input"
             }
           ],
-          "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922. Read Example 3.4, including the convention dual to cohomology.",
+          "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922. Read Example 3.4, including the convention dual to cohomology. Checked the semistable identity component, period lattice, monodromy cokernel, finite flat equivalence, maximal submodule and finite-level quotient.",
           "local_sources": []
         },
         {
@@ -947068,6 +947731,262 @@
             }
           ],
           "verification_basis": "Read the filtered Breuil construction, (2.3.2) and the comparison diagram (2.3.4) on pp. 6–8. The graded reduction argument is given separately. Inspected PDF SHA-256 802b0ad66c5682d5fdda6ed701c0502ec81efb39dd4a84e894b1913a0dc34adf.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-RAYNAUD-FLAT",
+          "title": "Schémas en groupes de type (p,…,p)",
+          "citation": "M. Raynaud, Bull. Soc. Math. France 102 (1974), 241–280.",
+          "urls": [
+            "https://www.numdam.org/article/BSMF_1974__102__241_0.pdf#page=30"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorem 3.3.3 and Corollaries 3.3.6 and 3.4.4",
+              "nodes": [
+                "EXT-ARITH-SERRE-SMALL-RAMIFICATION",
+                "ARITH-SERRE-MODULAR-FACTOR",
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the small-ramification uniqueness, extension of maps and simple character digits over a strictly henselian DVR. Inspected PDF SHA-256 05cad2f5c2c33a2eea5739d255a8bb7de724e48e38dadb30507adc5e84f2edfe.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-WINTENBERGER-WEIGHTS",
+          "title": "On Serre’s modularity conjecture",
+          "citation": "J.-P. Wintenberger, §§1–2, author lecture text.",
+          "urls": [
+            "https://math.sbg.ac.at/fuchsc/A%26G/Wintenberger-2009.pdf#page=4",
+            "https://math.sbg.ac.at/fuchsc/A%26G/Wintenberger-2009.pdf#page=6",
+            "https://math.sbg.ac.at/fuchsc/A%26G/Wintenberger-2009.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorems 1.1 and 2.1, §2 and §2.1",
+              "nodes": [
+                "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+                "ARITH-SERRE-MODULAR-FACTOR",
+                "ARITH-SERRE-FIXED-ODD"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the conductor formula, Serre weight conventions and the unit Kummer criterion for weights 2 and p+1. Inspected PDF SHA-256 600108fdd1369092a0eba852e4045c2f3edb651d2e25d62a2496f4b86517267e.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-RIBET-STEIN-CONRAD",
+          "title": "Lectures on Serre’s conjectures",
+          "citation": "K. Ribet and W. Stein, with B. Conrad’s appendix on the Shimura construction.",
+          "urls": [
+            "https://www.wstein.org/papers/serre/ribet-stein.pdf#page=77"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Conrad, appendix, Theorem 5.14, with Theorems 5.12 and 5.16",
+              "nodes": [
+                "EXT-ARITH-SERRE-MODULAR-WITNESSES",
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the Hecke field, dimension, Frobenius polynomial and the Eichler–Shimura relation in the proof. Inspected PDF SHA-256 e1bf2b5cd14de064bcb48c4ca843251198db74dd8bcfaad63c26f6773f63f604.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-HUI-RADICAL",
+          "title": "A radical characterization of abelian varieties",
+          "citation": "T. Hui, arXiv:1708.07899v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1708.07899#page=13"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§2.1 and Theorem 4.1, Lemmas 4.3–4.4",
+              "nodes": [
+                "EXT-ARITH-SERRE-MODULAR-WITNESSES",
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked simplicity over the ground field, connected joint monodromy and the disjoint-weights argument before applying the theorem after base change. Inspected PDF SHA-256 d9f476f84ecbd8b9d40bb534d8a874abb7d87f7b2a2621d093ca292e1ba88eb0.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-ANNI-LEMOS-SIKSEK",
+          "title": "Residual representations of semistable principally polarized abelian varieties",
+          "citation": "S. Anni, P. Lemos and S. Siksek, arXiv:1508.00211v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1508.00211#page=7"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§3 before and after Lemma 3.5",
+              "nodes": [
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Checked the resultant construction for an actual two-dimensional constituent in the semistable principally polarized setting. Inspected PDF SHA-256 3c7c92ede9c47c6c64dbde652c7ad72a50e8672b6951146e730a04c5fef38f24.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-TAO-SUPPORT",
+          "title": "A cyclotomic support bound for residual inertia of abelian varieties, with a sharp example at 83",
+          "citation": "L. Tao, Hexagon 2612.02295v2.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02295v2#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§2, equations (4)–(8) and Theorem 2.1",
+              "nodes": [
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "context"
+            }
+          ],
+          "verification_basis": "Checked the simultaneous support statement and finite part over the unramified union. The multiplicity comparison here uses small absolute ramification. Inspected PDF SHA-256 edcc86748d1bfad683bf3b49bf937dbc7c591e2473476872f0206748c551a3f8.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-CHAI-OORT",
+          "title": "Moduli of abelian varieties and p-divisible groups",
+          "citation": "C.-L. Chai and F. Oort, Clay Mathematics Proceedings 8 (2008), §4.",
+          "urls": [
+            "https://cims.nyu.edu/~tschinke/books/cmi-chai-oort/chai-oort-num.pdf#page=41"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorem 4.33 and Proposition 4.53",
+              "nodes": [
+                "EXT-ARITH-SERRE-DIEUDONNE",
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Read the perfect-field exact equivalence, height and kernel statements, using finite commutative p-groups only. Inspected PDF SHA-256 106331fedc93c8fdd3d8c7359fd3c5d31643fb833efb3a3bc8c4b3209ea7c2a7.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-LARSON-VAINTROB",
+          "title": "Determinants of subquotients of Galois representations associated to abelian varieties",
+          "citation": "E. Larson and D. Vaintrob, with appendix by B. Conrad, arXiv:1110.0255v4.",
+          "urls": [
+            "https://arxiv.org/pdf/1110.0255v4#page=47"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Conrad, Appendix A.2, p. 47",
+              "nodes": [
+                "EXT-ARITH-SERRE-DIEUDONNE",
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked identity-component finite part, its height and the dual toric quotient in the isogeny category. Inspected PDF SHA-256 a94392c302cab29c44d88f6b67ca5bf58716913e9f97a12a5cbbec4b964325a2.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-HURLIMANN-BRAUER",
+          "title": "A short proof of the Albert-Brauer-Hasse-Noether theorem",
+          "citation": "W. Hürlimann, Astérisque 209 (1992), 215–220.",
+          "urls": [
+            "https://www.numdam.org/article/AST_1992__209__215_0.pdf#page=6"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorem 4",
+              "nodes": [
+                "EXT-ARITH-SERRE-ABHN",
+                "ARITH-SERRE-FIXED-ODD",
+                "ARITH-SERRE-ONE-SMALL-ADDITIVE"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Read the global exact sequence with the sum of local invariants. Applied to double-cover obstructions of order at most two. Inspected PDF SHA-256 e6f68682d2268e10ef630987e20efe7b0916fb55d939a325dc2eb49f76f82023.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-CALEGARI-GERAGHTY",
+          "title": "Modularity lifting beyond the Taylor–Wiles method",
+          "citation": "F. Calegari and D. Geraghty, Invent. Math., DOI 10.1007/s00222-017-0749-x.",
+          "urls": [
+            "https://www.math.uchicago.edu/~fcale/papers/CG.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "Theorem 1.4, Corollary 1.6, §§3.1, 3.3 and 3.8",
+              "nodes": [
+                "EXT-ARITH-SERRE-WEIGHT-ONE",
+                "ARITH-SERRE-FIXED-ODD"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the local twist condition, absence of vexing primes, fixed level with trivial p-part of diamonds, ordinary coherent cohomology and finiteness of minimal lifts. Inspected PDF SHA-256 c0ba8de04d5ee92fe1a967f9487df6cb49295590dfd03762a9150a92838225c5.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-SERRE-TSFASMAN-VLADUT",
+          "title": "Infinite global fields and the generalized Brauer–Siegel theorem",
+          "citation": "M. A. Tsfasman and S. G. Vlăduţ, arXiv:math/0205129v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0205129#page=22"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "locator": "§3.2 Proposition 3.1",
+              "nodes": [
+                "EXT-ARITH-SERRE-REAL-DISCRIMINANT",
+                "ARITH-SERRE-ONE-SMALL-ADDITIVE"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "verification_basis": "Checked the unconditional explicit formula argument and the real coefficient using half the logarithmic discriminant as genus. Inspected PDF SHA-256 f03b3dad40f1ab5ddbc29a3f50ef824082ab63edc61bdb0d99c3ad7dab64f677.",
           "local_sources": []
         }
       ],
@@ -958313,7 +959232,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-              "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+              "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
               "locator": "The local calculation and From the local invariant to a global obstruction"
             }
           ]
@@ -958499,6 +959418,32 @@
               "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
               "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
               "locator": "Proposition 4.6 and §1"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-SERRE-FIXED-MODULAR-WITNESSES",
+          "title": "Common roots and geometric simple factors",
+          "relation": "classical_corollary",
+          "nodes": [
+            "ARITH-SERRE-FIXED-WITNESS"
+          ],
+          "application": "Apply coprimality after splitting both abelian varieties into simple factors with connected joint monodromy. The dimension obstruction uses the coefficient field on the isotypic component.",
+          "inspection_scope": "Checked Hui §§2 and 4, including the argument via minuscule weights, Faltings and algebraic Chebotarev.",
+          "novelty_limit": "Hui supplies the characteristic-zero coprimality input. Residual tensor divisibility is a separate elementary observation.",
+          "remaining_obligation": "Control the witness prime and modular levels uniformly in the threefold.",
+          "references": [
+            {
+              "paper_id": "REF-SERRE-HUI-RADICAL",
+              "locator": "Theorem 4.1",
+              "statement": "Non-isogenous simple varieties with connected joint monodromy have coprime Frobenius polynomials on a density-one set."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+              "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+              "locator": "From polynomial divisibility to a geometric factor"
             }
           ]
         }
@@ -1306151,7 +1307096,7 @@
         },
         {
           "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md",
-          "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
+          "sha256": "c8f16ff76c2e2d7be51a1aa158e908a4022055aab16a1149d7a8625c9594312a",
           "role": "proof",
           "claims": [
             "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
@@ -1306184,7 +1307129,7 @@
             {
               "locator": "Proposition (Inertia on a tensor factor).",
               "kind": "proposition",
-              "line": 54,
+              "line": 60,
               "title": "Proposition (Inertia on a tensor factor).",
               "nodes": [
                 "ARITH-SERRE-TENSOR-INERTIA"
@@ -1306194,7 +1307139,7 @@
             {
               "locator": "Lemma (Six-dimensional alternatives).",
               "kind": "lemma",
-              "line": 238,
+              "line": 244,
               "title": "Lemma (Six-dimensional alternatives).",
               "nodes": [
                 "ARITH-SERRE-SIX-ALTERNATIVES"
@@ -1306455,6 +1307400,142 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md",
+          "sha256": "bdbb824f8cdce9209f99188f67ce5104ac6a8b858938a73e883a91e0eafbb903",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+            "ARITH-SERRE-TORIC-RANK",
+            "ARITH-SERRE-MODULAR-FACTOR",
+            "ARITH-SERRE-FIXED-WITNESS",
+            "ARITH-SERRE-INERTIA-TYPES",
+            "ARITH-SERRE-TAME-DESCENT",
+            "ARITH-SERRE-FIXED-ODD",
+            "ARITH-SERRE-SPLIT-TAME"
+          ],
+          "dependencies": [
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-RESIDUAL-SPLITTING",
+            "EXT-ARITH-SERRE-PGL2",
+            "EXT-ARITH-SERRE-SEMISTABILITY",
+            "EXT-ARITH-SERRE-COMPONENTS",
+            "EXT-ARITH-SERRE-FINITE-MONODROMY",
+            "EXT-ARITH-SERRE-SMALL-RAMIFICATION",
+            "EXT-ARITH-SERRE-WEIGHT-LIFTS",
+            "EXT-HECKE-SAITO-COMPATIBILITY",
+            "EXT-ARITH-SERRE-MODULAR-WITNESSES",
+            "EXT-ARITH-SERRE-DIEUDONNE",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-ARITH-SERRE-WEIGHT-ONE",
+            "EXT-ARITH-SERRE-REAL-DISCRIMINANT",
+            "EXT-ARITH-SERRE-TAME-PGL2",
+            "EXT-ARITH-SERRE-ENDO-POLYNOMIAL"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-ONE-ADDITIVE",
+            "VERIFY-ARITH-SERRE-TENSOR-TESTS",
+            "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
+          ],
+          "explanation": "Toric ranks, modularity, inertia spectra, fixed-support parity, discriminants and labelled Frobenius at one additive prime.",
+          "statements": [
+            {
+              "locator": "Theorem (One small additive prime).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (One small additive prime).",
+              "nodes": [
+                "ARITH-SERRE-ONE-SMALL-ADDITIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ranks including the residual place).",
+              "kind": "proposition",
+              "line": 52,
+              "title": "Proposition (Ranks including the residual place).",
+              "nodes": [
+                "ARITH-SERRE-TORIC-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Weight two and conductor).",
+              "kind": "proposition",
+              "line": 123,
+              "title": "Proposition (Weight two and conductor).",
+              "nodes": [
+                "ARITH-SERRE-MODULAR-FACTOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Fixed modular witnesses).",
+              "kind": "proposition",
+              "line": 234,
+              "title": "Proposition (Fixed modular witnesses).",
+              "nodes": [
+                "ARITH-SERRE-FIXED-WITNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Element and group restrictions away from \\(p\\)).",
+              "kind": "proposition",
+              "line": 339,
+              "title": "Proposition (Element and group restrictions away from \\(p\\)).",
+              "nodes": [
+                "ARITH-SERRE-INERTIA-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Tame descent at the residual prime).",
+              "kind": "proposition",
+              "line": 454,
+              "title": "Proposition (Tame descent at the residual prime).",
+              "nodes": [
+                "ARITH-SERRE-TAME-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Fixed set and weight one).",
+              "kind": "lemma",
+              "line": 555,
+              "title": "Lemma (Fixed set and weight one).",
+              "nodes": [
+                "ARITH-SERRE-FIXED-ODD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Split orders seven, eight and twelve).",
+              "kind": "lemma",
+              "line": 714,
+              "title": "Lemma (Split orders seven, eight and twelve).",
+              "nodes": [
+                "ARITH-SERRE-SPLIT-TAME"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_threefold_tensor.py",
+          "sha256": "b9500411f6de4f9ab7d599fe10480ec147ef82116d712ae67c8bd5a03c8d2fa8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-SERRE-ONE-SMALL-ADDITIVE",
+            "ARITH-SERRE-INERTIA-TYPES",
+            "ARITH-SERRE-SPLIT-TAME"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-SERRE-TENSOR-TESTS"
+          ],
+          "explanation": "Finite cross-check of rational spectra, label permutations, reduction cases and the prime inequalities through 127.",
+          "statements": []
         }
       ]
     },

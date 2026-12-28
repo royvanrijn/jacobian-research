@@ -3320,8 +3320,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Polynomial total degree for all bounded-degree K3 Hodge jumps | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 | An effective exceptional parameter count for K3 pencils | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 | An effective bound for the quartic Hodge group exceptions in the Zheng pencil | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
+| Exact toric exclusion at semistable places including those above p | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
+| A weight-two modular form for the normalized tensor factor | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
+| The same orthogonal inertia orders at the residual prime | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
+| Uniform residual images with one additive prime below 127 | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_TESTS.md) |
 
-**Computed obligations:** 285 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 287 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3566,7 +3570,7 @@ Scope limits:
 - CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.
 - At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.
 - For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.
-- Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.
+- Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
@@ -3783,5 +3787,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 - **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
 - **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
+- **mathematical / open:** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](ABELIAN_THREEFOLD_TENSOR_TESTS.md) — GAP-ARITH-SERRE-ONE-ADDITIVE
+- **verification / open:** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](ABELIAN_THREEFOLD_TENSOR_TESTS.md) — VERIFY-ARITH-SERRE-TENSOR-TESTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
