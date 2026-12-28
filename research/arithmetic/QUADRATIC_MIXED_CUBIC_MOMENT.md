@@ -9,13 +9,18 @@ counts cubic fields of the indicated fundamental discriminant
 The [biquadratic decomposition](QUADRATIC_TORSION_FIELD_COUNTS.md#biquadratic-3-torsion-summed-by-field-discriminant)
 gives \(h(D)h(8D)\) for the size of the three-torsion over
 \(\mathbf Q(\sqrt2,\sqrt D)\), since \(\mathbf Q(\sqrt2)\) has class
-number one. Thus the proposed mixed bound
+number one. Thus the mixed bound
 \[
               \limsup_X\mathbf E_X AB<1/6                         \tag{1}
 \]
 is equivalent to a limsup below \(7/3\) for this biquadratic mean.
-It remains open here. We give a reduction of (1) to a count over
-\(\mathbf Q(\sqrt2)\) and an exact finite test.
+The [unitary average](QUADRATIC_UNITARY_AVERAGE.md) gives the
+stronger upper bound \(1/36\) for the mixed limsup, using the
+preprint inputs below. Thus the biquadratic limsup is at most
+\(16/9\), and the discrepancy criterion below gives lower density
+at least \(25/252\) in each direction \(A>0,B=0\) and \(B>0,A=0\).
+These are internal written results. Equality and the all-plane
+comparison remain open here.
 
 ## What the two margins imply
 
@@ -77,7 +82,7 @@ all-\(k\) assertion follows from the margins.
 
 The next reduction allows the cubic field and the marked class to
 belong to different discriminants. We use Theorem 4 of
-[Bhargava, `2–4](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=8)
+[Bhargava, §§2–4](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=8)
 as an imported short-vector estimate. The matrix count in his
 Theorem 6 is **not** assumed for the new space.
 
@@ -170,8 +175,10 @@ of admissible residue pairs \(x,y\bmod c^2\) is \(O(c^2)\), as follows.
   \(e=1\) and \(p^2\mid y\). This adds at most \(p\) pairs, keeping
   the bound \(p^{2e}\).
 * For even \(c\), ramification at 2 and primitivity give \(v_2(x)\le1\).
-  Valuation one would make the right side of (3) have valuation five,
-  impossible. Each odd \(x\) allows at most eight residues of \(y\)
+  If \(v_2(x)=1\) and \(e\ge2\), the right side of (3) has
+  valuation five, impossible. At \(e=1\) cancellation is possible
+  and all 16 residue pairs modulo four cost a bounded factor.
+  Each odd \(x\) allows at most eight residues of \(y\)
   modulo \(2^{2e}\), by dividing by four and counting odd square roots.
 
 Put \(V=(cY^2)^{2/3}\). For \(|x|\ll V\), \(|y|\ll cY^2\).
@@ -261,16 +268,70 @@ Scalar rescaling by Hilbert 90 makes \(H\) Hermitian. The same trivial
 stabilizer gives a single rational orbit. The inverse from (3) recovers
 the mark and proves the assertion. \(\square\)
 
-The distinction from the untwisted case is the sign on the commutator
-determinant. Over \(\mathbf Q\) the ordinary matrix invariants give
-\(Dc^2\), and changing \(c\) by a rational factor cannot introduce
-the factor 8. The argument above gives rational representatives but
-does not transfer the integral lattice family, its local masses, or the
-uniform cusp estimates for the orthogonal average in Bhargava's Theorem 6.
-A sufficient next step is a weighted upper count strictly below \(4/3\)
-in the iterated limit of (4), with these multiplicities. Replacing
-rational orbits by all integral representatives without controlling
-multiplicity would not give this count.
+## One projective unitary group
+
+**Proposition (Similarity and the trace form).**
+
+One can require self-adjointness for the fixed antidiagonal matrix
+\(J\) with entries 1 and replace projective linear conjugacy in the
+preceding proposition by \(H(\mathbf Q)\), where
+\[
+  H=\mathrm{PGU}(J),\qquad
+  H(\mathbf Q)=\{g\in\mathrm{GL}_3(L_0):g^*Jg\in\mathbf Q^\times J\}
+                    /L_0^\times .
+\]
+This is the quasi-split group, with the flag of the first line
+inside its perpendicular. Its real group is \(\mathrm{PGL}_3(\mathbf R)\).
+
+*Proof.* The odd-dimensional local observation in
+[Harris, §1](https://webusers.imj-prg.fr/~michael.harris/SatoTate/notes/unitarygroups.pdf)
+applies. His global discussion assumes a totally imaginary extension.
+Use [Gross, §3 and Theorem 3.1](https://abel.math.harvard.edu/~gross/preprints/incoherent.pdf#page=6)
+for general quadratic extensions of number fields. For a Hermitian
+matrix \(H_1\) set \(a=\det J/\det H_1\). The determinant ratio
+of \(aH_1\) to \(J\) is \(a^2=N(a)\). At finite nonsplit places
+rank and determinant modulo norms classify, including at two.
+At every split place, including infinity, there is just one class.
+Global uniqueness gives the required isometry. Equivalently, the
+six-variable rational form \(H_1(v,v)\) has signature \((3,3)\),
+so Meyer's isotropy theorem splits off a Hermitian hyperbolic plane,
+and rescaling normalizes the remaining line.
+
+For a pair in the torsor any two compatible Hermitian forms differ
+by a rational scalar, since their ratio centralizes the pair and is
+therefore scalar by Lemma 9 (the ordinary simultaneous centralizer
+consists of scalars). Thus every conjugator between fixed-form pairs
+is a similitude. The displayed projective quotient on rational points
+uses Hilbert 90 for the restriction of scalars of the multiplicative
+group. The action is free.
+
+In the coordinates \(a,b,r,s\in\mathbf Q\), \(z,w\in L_0\),
+\[
+ Z=\begin{pmatrix}
+ a+b\lambda & z & r\\
+ w & -2a &\bar z\\
+ s &\bar w & a-b\lambda
+ \end{pmatrix},\qquad
+ q(Z)=-3a^2-2b^2-rs-\mathrm{Tr}_{L_0/\mathbf Q}(zw).
+\]
+The cross terms give three hyperbolic planes over \(\mathbf Q\).
+Thus the exact Witt decomposition is
+\(\mathbb H^3\perp\langle-3,-2\rangle\), of index three,
+signature \((3,5)\) and determinant square class \(-6\).
+The binary summand is negative definite. In the displayed integral
+coordinates the polar determinant is \(-1536\), since the trace
+pairing has determinant 8. This differs from the split matrix
+determinant class \(-3\). \(\square\)
+
+The [weighted lattice calculation](QUADRATIC_UNITARY_AVERAGE.md#the-local-lattices-and-their-weights)
+uses finitely many local types after an iterated cutoff on the level.
+An inert prime dividing the moving squarefree part contributes
+\(p^3+1\) in graph weight, compared with \(p^3-1\) for a split prime.
+The [cusp estimates](QUADRATIC_UNITARY_AVERAGE.md#short-vectors)
+and [mass calculation](QUADRATIC_UNITARY_AVERAGE.md#the-constant)
+give \(\limsup_X T_R(X)\le1/2\) for each fixed \(R\).
+The upper bound uses positivity when dropping the large-prime
+fundamentality conditions.
 
 ## Exact finite test
 
@@ -356,6 +417,5 @@ g++ -std=c++17 -O3 research/arithmetic/hecke-slice-profiles/replay/three_selmer_
 
 The count is an internal integer replay. The imported December preprint
 results above are used at their stated scopes, without independent
-verification of their proofs. No estimate for the new weighted count
-or conclusion about [unbounded doubling gaps](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md#the-single-pair-and-the-split-case-of-mazur-rubin)
+verification of their proofs. No conclusion about [unbounded doubling gaps](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md#the-single-pair-and-the-split-case-of-mazur-rubin)
 is claimed.

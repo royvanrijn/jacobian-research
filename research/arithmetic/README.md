@@ -3474,7 +3474,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact full three-Selmer dimensions for twists by three-adic units | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
 | A three-Selmer dimension gap of seventeen from the Gu–Li field | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
 | Generic three-ranks two and zero on Li’s sextic and its double | Internal result | proved | [Source](HECKE_THREE_SELMER_DOUBLING.md) |
-| A marked Hermitian orbit reduction for the mixed cubic moment | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
+| The marked mixed cubic moment on a single projective unitary group | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
+| A unitary upper bound for the mixed cubic moment at D and 8D | Internal result | proved | [Source](QUADRATIC_UNITARY_AVERAGE.md) |
 | Exact cubic multiplicities at D and 8D through one hundred million | Internal result | proved | [Source](QUADRATIC_MIXED_CUBIC_MOMENT.md) |
 | Least elliptic degree and the geometric endomorphism discriminant | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
 | Counting elliptic covers on a pencil of binary sextics | Internal result | proved | [Source](UNIFORM_SPLIT_SPECIALIZATION.md) |
@@ -3493,7 +3494,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The Gu–Li twist has Sha[9] of order 3²⁰ and pairing rank sixteen | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 | Ranks zero and one and the three-primary groups of the Gu–Li twists | Internal result | proved | [Source](HECKE_GU_LI_TWISTS.md) |
 
-**Computed obligations:** 325 unresolved; 104 resolved within their exact scope.
+**Computed obligations:** 326 unresolved; 105 resolved within their exact scope.
 
 
 Scope limits:
@@ -3761,7 +3762,7 @@ Scope limits:
 - For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.
 - Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 - With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
-- The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
+- The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging gives a mixed cubic limsup at most 1/36 at odd D and 8D using the cited preprint inputs. Equality, unbounded gaps and independent review remain open.
 - For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 - Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 - For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
@@ -4009,7 +4010,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](MIXED_HODGE_FLAGS.md) — VERIFY-ARITH-MIXED-HODGE-FLAGS
 - **mathematical / open:** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — GAP-ARITH-SERRE-MARKED-CUBIC
 - **verification / open:** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md) — VERIFY-ARITH-SERRE-MARKED
-- **mathematical / open:** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH
 - **mathematical / open:** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](QUADRATIC_MIXED_CUBIC_MOMENT.md) — GOAL-ARITH-MIXED-CUBIC-ALL-PLANES
 - **verification / open:** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](HECKE_THREE_SELMER_DOUBLING.md) — VERIFY-ARITH-THREE-SELMER-DOUBLING
 - **verification / open:** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](HECKE_THREE_SELMER_AVERAGES.md) — VERIFY-ARITH-THREE-SELMER-AVERAGES
@@ -4017,5 +4017,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](COMPLEX_BRANCH_SPECIALIZATION.md) — VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER
 - **mathematical / open:** [For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](HECKE_GU_LI_TWISTS.md) — GOAL-ARITH-GU-LI-THREE-EXPONENT
 - **verification / open:** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
+- **verification / open:** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](QUADRATIC_UNITARY_AVERAGE.md) — VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE
+- **mathematical / open:** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](QUADRATIC_UNITARY_AVERAGE.md) — GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

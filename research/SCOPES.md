@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 323 open; 102 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 324 open; 103 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69130,7 +69130,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.
 
-**Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. The mixed cubic moment at odd D and 8D reduces to a marked Hermitian orbit bound. The strict limiting inequality and unbounded gaps remain open.
+**Authored scope assessment:** The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging gives a mixed cubic limsup at most 1/36 at odd D and 8D using the cited preprint inputs. Equality, unbounded gaps and independent review remain open.
 
 **Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.
 
@@ -117780,9 +117780,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-QUADRATIC-MIXED-CUBIC-MARKS
 
-[A marked Hermitian orbit reduction for the mixed cubic moment](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
+[The marked mixed cubic moment on a single projective unitary group](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 
-**Exact scope:** For positive odd fundamental D>1 and partner 8D, the mixed limsup below 1/6 is equivalent to the weighted marked rational orbit limit below 4/3. Removal of marks has iterated error O_W(R^(−2/3)). The second moments give a sufficient (1,1) upper density below 7/54. The strict bounds remain open.
+**Exact scope:** For positive odd fundamental D>1 and partner 8D, the mixed limsup below 1/6 is equivalent to the weighted marked rational orbit limit below 4/3. Removal of marks has iterated error O_W(R^(−2/3)). The second moments give a sufficient (1,1) upper density below 7/54. One quasi-split PGU₃ over Q for Q(√2) suffices. The quadratic space has three hyperbolic planes and anisotropic part ⟨−3,−2⟩.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117790,7 +117790,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses stated preprint inputs for the separate fields and the split local and geometric problem. No mixed integral lattice mass or equidistribution estimate is asserted.
+**Verification limits:** Uses the stated separate-field preprint inputs and Hermitian classification. The dyadic short-vector estimate includes cancellation when both valuations are one.
+
+### ARITH-QUADRATIC-UNITARY-UPPER-BOUND
+
+[A unitary upper bound for the mixed cubic moment at D and 8D](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
+
+**Exact scope:** For squarefree 1<D≤X with D≡1 mod 4, the limsup mean of M(D)M(8D) is at most 1/36. The biquadratic three-torsion mean has limsup at most 16/9. Each direction of positive rank versus rank zero has lower density at least 25/252. No equality, higher-plane estimate or unbounded rank gap follows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using Bhargava 2612.02815v1 in the split problem. Independent review of the local counting, unitary cusp transfer and normalization is open.
 
 ### ARITH-QUADRATIC-MIXED-CUBIC-CENSUS
 
@@ -121484,7 +121498,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS** (verification; open): Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.
 - **GAP-ARITH-SERRE-MARKED-CUBIC** (mathematical; open): Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.
 - **VERIFY-ARITH-SERRE-MARKED** (verification; open): Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.
-- **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; open): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
+- **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH** (mathematical; proved / discharged): Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES** (mathematical; open): For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING** (verification; open): Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES** (verification; open): Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.
@@ -121492,6 +121506,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER** (verification; open): Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.
 - **GOAL-ARITH-GU-LI-THREE-EXPONENT** (mathematical; open): For the Gu–Li twist A, determine e≥2 in Sha(A)[3^∞]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?
 - **VERIFY-ARITH-GU-LI-TWISTS** (verification; open): Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.
+- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.
+- **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; open): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
 
 Tracked obligations from the catalogue:
 
@@ -121735,7 +121751,6 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS — verification; open.** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](arithmetic/MIXED_HODGE_FLAGS.md)
 - **GAP-ARITH-SERRE-MARKED-CUBIC — mathematical; open.** [Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7. Exclude an occurring exceptional tensor uniformly for unrestricted R, including p in the support.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
 - **VERIFY-ARITH-SERRE-MARKED — verification; open.** [Independently check the local quadratic twist at p, cubic descent, fixed space, specialization of effective divisors, four completion types, real-place obstruction, symplectic quotient maps, stable models, both quintic constructions, congruence arguments and full Mumford–Tate tests.](arithmetic/ABELIAN_THREEFOLD_MARKED_WEIERSTRASS.md)
-- **GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH — mathematical; open.** [Prove limsup of the mean of M(D)M(8D) below 1/6 for odd positive fundamental discriminants D>1.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **GOAL-ARITH-MIXED-CUBIC-ALL-PLANES — mathematical; open.** [For every k≥1 prove positive liminf of the mean number of k-planes on the D side times 1−M(8D) on the same odd real family.](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md)
 - **VERIFY-ARITH-THREE-SELMER-DOUBLING — verification; open.** [Independently replay the signed harmonic certificate, reduced forms, local cubic tests and cubic census. Review the tangent projections, sextic specialization, short-vector transfer and rational torsor descent.](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
 - **VERIFY-ARITH-THREE-SELMER-AVERAGES — verification; open.** [Independently audit the two discriminant bijections, the rank and Sha inputs, the ramified graph, the factor 1/36 in the marked integral and removal of the primitive residue condition.](arithmetic/HECKE_THREE_SELMER_AVERAGES.md)
@@ -121743,6 +121758,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER — verification; open.** [Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1.](arithmetic/COMPLEX_BRANCH_SPECIALIZATION.md)
 - **GOAL-ARITH-GU-LI-THREE-EXPONENT — mathematical; open.** [For the Gu–Li twist A, determine e≥2 in Sha(A)\[3^∞\]=C₃^16 ⊕ (Z/3^e)². Does any nonzero radical class lift to 27-Selmer?](arithmetic/HECKE_GU_LI_TWISTS.md)
 - **VERIFY-ARITH-GU-LI-TWISTS — verification; open.** [Independently audit the two-descent signs, stable-line averaging, wild correction and norm cochains, and replay the nine certificates and radical.](arithmetic/HECKE_GU_LI_TWISTS.md)
+- **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
+- **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC — mathematical; open.** [Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 
 ## Combinatorics
 
