@@ -3432,8 +3432,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Disjoint even quartics require two quotients without rational elliptic involutions to reach six | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Root number −1 on the entire octic of Long’s curve | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Degree restrictions on the four genus-two characters of Long’s twist | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
+| Extended periods algebraic over projective comparison coordinates | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
+| No transcendental extended periods algebraic over Zheng top-line ratios | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
+| The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption | Internal result | conditional | [Source](PROJECTIVE_PERIOD_RATIOS.md) |
 
-**Computed obligations:** 310 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 311 unresolved; 103 resolved within their exact scope.
 
 
 Scope limits:
@@ -3696,6 +3699,7 @@ Scope limits:
 - At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 - Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.
 - For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.
+- Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).
 
 Tracked obligations (computed states):
 
@@ -3932,5 +3936,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](HECKE_KUMMER_ESCAPE.md) — VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE
 - **verification / open:** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
+- **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

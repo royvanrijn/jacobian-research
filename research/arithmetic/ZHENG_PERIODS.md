@@ -1,6 +1,10 @@
 # Independent periods and hypergeometric values in the two Zheng pencils
 
 The residue lines give **39 explicit independent period ratios per pair**.
+With (O) for arbitrary finite mixed enlargements,
+[projective descent](PROJECTIVE_PERIOD_RATIOS.md#the-zheng-fields)
+shows that the algebraic closure of their field contains no
+transcendental extended period.
 Keeping derivatives gives 441 independent coordinates per pair. There is
 also a version involving only ordinary hypergeometric series with rational
 parameters. These 441 values per pair stay independent over all

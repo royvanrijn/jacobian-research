@@ -4645,7 +4645,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 310 unresolved; 103 resolved within their exact scope.
+**Computed obligations:** 311 unresolved; 103 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8073,6 +8073,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Disjoint even quartics require two quotients without rational elliptic involutions to reach six](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For Long’s E and squarefree quadratic g in Q[u] prime to ud, D(t)=d(t²) and G(t)=g(t²), the generic rank over Q(C_G) is 3+m₂+m₃. Here m₂,m₃ are the E-multiplicities for dg,udg. With a real parameter m₂≤1 and m₃≤2. Rank six then requires 1+2 and neither quotient has a rational elliptic involution. |
 | [Root number −1 on the entire octic of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For every nonzero rational h, the global sign of E^(h) is determined by the sign and local classes of −2h at 3 and 5 as in LT5. Every rational binary value of D gives sign −1, also after any rational base change. On an infinite four-sextic parameter curve one unbranched positive lift yields infinitely many positive twist classes. No five-section positive family is asserted. |
 | [Degree restrictions on the four genus-two characters of Long’s twist](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | proved | For four genus-two characters as in LT1 with contributions 2,1,1,1 at most one single contribution admits a rational map of degree at most four to any elliptic curve Q-isogenous to E. With infinitely many rational parameters and one full contribution, at most one other character admits such a map, regardless of the other multiplicities. |
+| [Extended periods algebraic over projective comparison coordinates](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) | proved | conditional | Assume (O) for every finite mixed enlargement. For algebraic de Rham subspaces of a compatible system whose joint comparison orbit is closed and defined over k = Qbar in the product of Grassmannians, the Plücker ratio field L is the orbit function field by evaluation. Its algebraic closure meets the extended period ring in k and the fraction field of periods in exactly the fractions already in L. Directed unions with cofinal finite instances are allowed. |
+| [No transcendental extended periods algebraic over Zheng top-line ratios](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) | proved | conditional | Under (O) with arbitrary finite auxiliary periods let R be generated over Qbar by the 39r normalized G-coordinate ratios of distinct ZM2 pairs. Its algebraic closure in C meets P[1/(2πi)] exactly in Qbar and Frac(P) exactly in R. The integral-cycle list has the same algebraic closure. All admissible primes together give both equalities in countably infinite transcendence degree. |
+| [The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) | proved | conditional | Assuming (M) for algebraic pairs over Qbar, the field D generated over Qbar by all within-step Plücker ratios of Hodge filtrations of smooth projective varieties over Qbar satisfies acl(D) ∩ P[1/(2πi)] = Qbar and acl(D) ∩ Frac(P) = D. Any collection of whole steps works. An abstract polarized rational Hodge structure alone need not satisfy the exclusion. |
 
 Tracked obligations (computed states):
 
@@ -8309,6 +8312,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](arithmetic/HECKE_KUMMER_ESCAPE.md) — VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE
 - **verification / open:** [Independently review the fixed-twist density argument, the auxiliary function on the two elliptic quotients including invariant divisors in characteristic p, the coset and short-order counts, and the two inductions on full disks with opposite orientations.](arithmetic/HECKE_KUMMER_BOUNDARY.md) — VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY
 - **verification / open:** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) — VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER
+- **verification / open:** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md) — VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS
 
 ## Combinatorics
 

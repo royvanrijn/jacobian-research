@@ -171367,7 +171367,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
               "locator": "ZP1 and The joint comparison"
             }
           ]
@@ -171391,7 +171391,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
               "locator": "ZP2, From the residue to the scalar equation and Fixing the constants at the node"
             }
           ]
@@ -171415,7 +171415,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
               "locator": "ZP3, Projection to independent coordinates and Ordinary series without Gamma factors"
             }
           ]
@@ -171439,7 +171439,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
               "locator": "ZP4, The enlarged coefficient field and Passing to all coefficients"
             }
           ]
@@ -171463,7 +171463,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_PERIODS.md",
-              "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+              "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
               "locator": "ZP5, Attaining both cutoffs and the final Fermat argument in Passing to all coefficients"
             }
           ]
@@ -172198,6 +172198,78 @@
           "dependency_coverage": "partial",
           "graph_scope_note": "For four genus-two characters as in LT1 with contributions 2,1,1,1 at most one single contribution admits a rational map of degree at most four to any elliptic curve Q-isogenous to E. With infinitely many rational parameters and one full contribution, at most one other character admits such a map, regardless of the other multiplicities.",
           "verification_note": "Internal written argument and local SageMath 10.9 replay, including the LT1–LT3 inputs. Standard curve, height and reduction facts are not individually expanded. No independent review or formal verification."
+        },
+        {
+          "id": "ARITH-PROJECTIVE-PERIOD-RATIOS",
+          "title": "Extended periods algebraic over projective comparison coordinates",
+          "state": "proved",
+          "scope": "Assume (O) for every finite mixed enlargement. For algebraic de Rham subspaces of a compatible system whose joint comparison orbit is closed and defined over k = Qbar in the product of Grassmannians, the Plücker ratio field L is the orbit function field by evaluation. Its algebraic closure meets the extended period ring in k and the fraction field of periods in exactly the fractions already in L. Directed unions with cofinal finite instances are allowed.",
+          "canonical_source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written argument. Arbitrary auxiliary periods use normal crossings comparisons. Neither the underlying orbit estimates nor the descent argument have received independent verification.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+              "locator": "PR2, Simultaneous comparisons"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PERIOD-EXCLUSION",
+          "title": "No transcendental extended periods algebraic over Zheng top-line ratios",
+          "state": "proved",
+          "scope": "Under (O) with arbitrary finite auxiliary periods let R be generated over Qbar by the 39r normalized G-coordinate ratios of distinct ZM2 pairs. Its algebraic closure in C meets P[1/(2πi)] exactly in Qbar and Frac(P) exactly in R. The integral-cycle list has the same algebraic closure. All admissible primes together give both equalities in countably infinite transcendence degree.",
+          "canonical_source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written proof. Internal reruns of the ZP2 parameter and ZM2 Frobenius checks test only those finite inputs. Independent review of the omitted-coordinate recovery and the period argument is open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+              "locator": "PR3, The Zheng fields and (1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS",
+          "title": "The field of smooth projective Hodge flags under a Mumford–Tate orbit assumption",
+          "state": "proved",
+          "scope": "Assuming (M) for algebraic pairs over Qbar, the field D generated over Qbar by all within-step Plücker ratios of Hodge filtrations of smooth projective varieties over Qbar satisfies acl(D) ∩ P[1/(2πi)] = Qbar and acl(D) ∩ Frac(P) = D. Any collection of whole steps works. An abstract polarized rational Hodge structure alone need not satisfy the exclusion.",
+          "canonical_source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Separate conditional implication under Goel 2612.01785v1, Theorem 5.2(4). The comparison torsor claim and its underlying estimates remain assumed. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+              "locator": "PR5 and (3), Hodge filtrations beyond the two pencils"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -173598,6 +173670,12 @@
           "kind": "verification",
           "question": "Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.",
           "source": "arithmetic/HECKE_ODD_ISOGENY_SELMER.md"
+        },
+        {
+          "node": "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
+          "kind": "verification",
+          "question": "Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.",
+          "source": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md"
         }
       ],
       "scope_notes": [
@@ -173858,7 +173936,8 @@
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.",
         "At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.",
         "Under the OpenAI period-orbit bound, r distinct ZM2 pairs have 39r independent top-line ratios and full period transcendence degree 441r+1, rising to 441r+4 with the conductor-431 curve. The residue coordinates and their Gamma normalization are geometric. Under the same bound on finite enlargements the 441r ordinary values stay independent over all rational Gamma values at positive arguments, all convergent multiple zeta values and all abelian periods through dimension 511. The quartic and cubic blocks enter the enlarged fields at 512 and 1024 respectively.",
-        "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open."
+        "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. In the four-sextic 2,1,1,1 pattern at least two single contributions require degree at least five. Infinitude at rank six remains open.",
+        "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M)."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -174273,7 +174352,8 @@
         "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
         "VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE",
         "VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY",
-        "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER"
+        "VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER",
+        "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -529915,7 +529995,7 @@
       {
         "id": "EXT-ZHENG-PERIOD-ORBIT",
         "title": "Period-orbit bound for compatible presentations at a number field point",
-        "scope": "Assumed OpenAI, Monodromy and algebraic relations among periods, December 11 edition, §§5.3, 8.1 and Theorem 7.3. The connected dyadic closure descends in Betti coordinates and algebraic-coefficient polynomial relations at the inverse comparison persist on its orbit. Includes the sums with Tate lines, primitive summands, elliptic and Fermat curves, finitely many abelian H¹ blocks and the finite mixed Tate presentations of ZP6 used here.",
+        "scope": "Assumed OpenAI, Monodromy and algebraic relations among periods, December 11 edition, §§5.3, 8.1 and Theorem 7.3. The connected dyadic closure descends in Betti coordinates and algebraic-coefficient polynomial relations at the inverse comparison persist on its orbit. Includes the sums with Tate lines, primitive summands, elliptic and Fermat curves, finitely many abelian H¹ blocks and the finite mixed Tate presentations of ZP6 used here. PR2–PR4 use the same theorem for every required finite sum with arbitrary auxiliary relative periods presented by normal crossings suspension.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "unverified",
@@ -529924,8 +530004,13 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "Input (O), The joint comparison, Ordinary series without Gamma factors and Passing to all coefficients"
+          },
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "Opening assumption (O) and Simultaneous comparisons"
           }
         ]
       },
@@ -529941,7 +530026,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "ZP6, cell and form in relative cohomology"
           }
         ],
@@ -529959,7 +530044,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "ZP7, place above two and twisted grading"
           }
         ],
@@ -529977,7 +530062,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "Attaining both cutoffs, Rational spin modules"
           },
           {
@@ -530000,7 +530085,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "Attaining both cutoffs, From the factor to periods"
           }
         ],
@@ -530018,7 +530103,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "ZP6, Presenting multiple zeta values, including (8)"
           }
         ],
@@ -530036,7 +530121,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "ZP7, Separating the abelian periods"
           }
         ],
@@ -530054,7 +530139,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "From the residue to the scalar equation"
           }
         ],
@@ -530072,7 +530157,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_PERIODS.md",
-            "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+            "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
             "locator": "Exact checks and scope"
           }
         ],
@@ -530687,6 +530772,133 @@
             "locator": "Imported sextics, projectivities, quartic invariants and point counts"
           }
         ]
+      },
+      {
+        "id": "EXT-PERIOD-PARABOLIC-QUOTIENT",
+        "title": "Complete orbits and connected parabolic stabilizers",
+        "scope": "Milne, Algebraic Groups (2022), 3.23, 7.4, 7.11–12, 17.10, 17.15–16, 17.49, 25.1. In characteristic zero a connected linear group has a faithfully flat orbit map with connected stabilizer on a complete orbit. For a connected reductive group the limit subgroup of a cocharacter is parabolic, and maximal tori are conjugate over an algebraically closed field.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR1 and the cocharacter argument of PR4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PERIOD-SNC-PRESENTATIONS",
+        "title": "Effective periods in compatible relative comparisons",
+        "scope": "Goel, Non-periods 2612.01765v2, Lemma 3.1 and Proposition 2.1 with Appendix A. Effective periods are algebraic linear combinations of inverse comparison entries on smooth quasi-projective pairs over number fields with strict normal crossings boundary. Suspension makes these compatible summands of twisted absolute cohomology in all three realizations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR2, Simultaneous comparisons, the two presentation steps"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES",
+        "title": "Cohomological periods of smooth projective varieties are effective",
+        "scope": "Goel, Non-periods 2612.01765v2, Lemma 4.2 and Appendix B. For smooth projective varieties over the algebraic numbers the de Rham to Betti entries are effective periods, including algebraic changes of basis and compatible summands. Only the semialgebraic integral assertion is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR3, smooth projective comparison entries"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+        "title": "Exact Mumford–Tate comparison orbit of algebraic pairs",
+        "scope": "Assumed Goel 2612.01785v1, Theorem 5.2(4), pp. 20–21. For an algebraic pair over the algebraic numbers, the algebraic locus of full Betti to de Rham comparison with Q(1) adjoined becomes the right Mumford–Tate orbit in the isomorphism scheme. Used for finite disjoint unions including the relative pairs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "unverified",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR5, alternative hypothesis (M)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-PROJECTIVE-ORBIT-DESCENT",
+        "title": "Descent along a transitive action on a projective variety",
+        "scope": "For a connected complex linear algebraic group J acting transitively on the complexification of a projective integral variety X over k = Qbar, the orbit pullback of k(X) is relatively algebraically closed in C(J) and meets C[J] only in k.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR1, Projective descent"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-HODGE-FLAG-ORBIT",
+        "title": "A sufficient group condition for joint Hodge flags",
+        "scope": "For compatibly presented polarized pure systems under (O), the two intersections of PR2 hold for Hodge steps when the connected dyadic group is reductive and contains the joint Hodge cocharacter over C. This includes equality with the joint Mumford–Tate group.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR4, Hodge filtrations beyond the two pencils"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS",
+        "title": "Review period intersections for projective coordinates",
+        "scope": "Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+            "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+            "locator": "PR1–PR5 and Relation to the sources and scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the normal crossings and Tate presentations and the two field descents in PR1. Review the orbit inputs (O) and (M) separately."
       }
     ],
     "implications": [
@@ -821933,7 +822145,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP1, compatible primitive projectors, dyadic product, determinant and cup torsors"
         },
         "assumptions": [
@@ -821951,7 +822163,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP2, Euler and box equations, reflection, normalized vanishing sphere and Vandermonde inversion"
         }
       },
@@ -821966,7 +822178,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP3, isotropic projections, differential of the triangular projection and enlarged Fermat comparison"
         },
         "assumptions": [
@@ -821983,7 +822195,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP6, Tate stratification and iterated injection (8) in all three realizations"
         }
       },
@@ -822000,7 +822212,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP7, joint cocharacter, weight spread, polarization and derived series"
         }
       },
@@ -822018,7 +822230,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP5, Hodge grading calculation of ZP7, Attaining both cutoffs and the last paragraph of Passing to all coefficients"
         }
       },
@@ -822035,7 +822247,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "locator": "ZP4, fixed auxiliary matrices, dominance, finite support of coefficients and (7)"
         },
         "assumptions": [
@@ -822775,6 +822987,90 @@
           "sha256": "56e7d50a4dbae14995812e35c86c422e19726b33c50fc852d2e8554a5e9bb594",
           "locator": "LT6, completing five fixed branches and excluding the resulting parameter curves"
         }
+      },
+      {
+        "id": "RULE-ARITH-PROJECTIVE-ORBIT-DESCENT",
+        "premises": [
+          "EXT-PERIOD-PARABOLIC-QUOTIENT"
+        ],
+        "conclusion": "ARITH-PROJECTIVE-ORBIT-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "locator": "PR1, parabolic fibres, specialization and faithful flatness at each point"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PROJECTIVE-PERIOD-RATIOS",
+        "premises": [
+          "ARITH-PROJECTIVE-ORBIT-DESCENT",
+          "EXT-PERIOD-SNC-PRESENTATIONS"
+        ],
+        "conclusion": "ARITH-PROJECTIVE-PERIOD-RATIOS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "locator": "PR2, joint projection, genericity, clearing denominators and regularity of the Tate inverse"
+        },
+        "assumptions": [
+          "EXT-ZHENG-PERIOD-ORBIT"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PERIOD-EXCLUSION",
+        "premises": [
+          "ARITH-PROJECTIVE-PERIOD-RATIOS",
+          "ARITH-ZHENG-MIXED-GROUPS",
+          "ARITH-ZHENG-PERIOD-COORDINATES",
+          "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES"
+        ],
+        "conclusion": "ARITH-ZHENG-PERIOD-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "locator": "PR3, product of isotropic quadrics, inverse eigencharacters, full field recovery and finite support"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-FLAG-ORBIT",
+        "premises": [
+          "ARITH-PROJECTIVE-PERIOD-RATIOS",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT"
+        ],
+        "conclusion": "ARITH-HODGE-FLAG-ORBIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "locator": "PR4, conjugate the joint cocharacter into a split torus and use its parabolic"
+        }
+      },
+      {
+        "id": "RULE-ARITH-PROJECTIVE-HODGE-FLAG-PERIODS",
+        "premises": [
+          "ARITH-PROJECTIVE-ORBIT-DESCENT",
+          "EXT-PERIOD-PARABOLIC-QUOTIENT",
+          "EXT-PERIOD-SNC-PRESENTATIONS",
+          "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES"
+        ],
+        "conclusion": "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "locator": "PR5, joint Mumford–Tate orbits of disjoint unions, the cocharacter argument of PR4 and the descent argument of PR2 without the dyadic assumption"
+        },
+        "assumptions": [
+          "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -928129,6 +928425,17 @@
               "nodes": [
                 "ARITH-ZHENG-PERIOD-MZV"
               ]
+            },
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "PR2–PR4, Theorem 7.3 and §§5.3, 8.1 for each sum with the auxiliary relative and Tate blocks",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-PERIOD-ORBIT",
+                "ARITH-PROJECTIVE-PERIOD-RATIOS",
+                "ARITH-ZHENG-PERIOD-EXCLUSION",
+                "ARITH-HODGE-FLAG-ORBIT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960280,6 +960587,113 @@
           "verification": "source_read",
           "verification_basis": "Inspected §3, Theorems 1 and 2, comparison with the odd fibre counts derived directly in LT6.",
           "local_sources": []
+        },
+        {
+          "id": "REF-PERIOD-MILNE-GROUPS-2022",
+          "title": "Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field",
+          "citation": "J. S. Milne, Cambridge University Press, corrected 2022 edition.",
+          "urls": [
+            "https://www.jmilne.org/math/Books/iAG2022.pdf"
+          ],
+          "resource_type": "book",
+          "verification": "source_read",
+          "verification_basis": "Inspected the orbit quotient, Borel fixed point and normalizer arguments, conjugacy and the parabolic associated to a cocharacter. PDF SHA-256 f2ddd8fa4d263085f173934664b246007a2c0bd539739b7c82de39bfb5d21f40.",
+          "uses": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "PR1, 3.23, 7.4, 7.11–12, 17.15–16 and 17.49 on complete orbits. PR4–PR5, 17.10 and 25.1 for the Hodge cocharacter.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PERIOD-PARABOLIC-QUOTIENT",
+                "ARITH-PROJECTIVE-ORBIT-DESCENT",
+                "ARITH-HODGE-FLAG-ORBIT",
+                "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PERIOD-GOEL-NON-PERIODS",
+          "title": "Non-periods",
+          "citation": "D. Goel, Hexagon 2612.01765v2, December 13, 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01765v2",
+            "https://hexagonmath.org/pdf/2612.01765v2#page=10",
+            "https://hexagonmath.org/pdf/2612.01765v2#page=11",
+            "https://hexagonmath.org/pdf/2612.01765v2#page=31",
+            "https://hexagonmath.org/pdf/2612.01765v2#page=32"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the semialgebraic resolution, compatible line bundle suspension, smooth projective comparison proof and modular orbit descent. No volume or modular classification is used as input. PDF SHA-256 61872aba2c938437380d67425e59eea694b008e32ca8edae2d9849453fdaca2c.",
+          "uses": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "Proposition 2.1, Lemma 3.1 and Appendix A, relative presentation and suspension in PR2. Lemma 4.2 and Appendix B, projective entries in PR3 and PR5.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PERIOD-SNC-PRESENTATIONS",
+                "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES",
+                "ARITH-PROJECTIVE-PERIOD-RATIOS",
+                "ARITH-ZHENG-PERIOD-EXCLUSION",
+                "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "Lemmas 3.2–3.3 and Theorem 4.3, comparison with descent for full modular matrices",
+              "role": "context",
+              "nodes": [
+                "ARITH-PROJECTIVE-ORBIT-DESCENT",
+                "ARITH-PROJECTIVE-PERIOD-RATIOS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PERIOD-GOEL-PAIR-TORSOR",
+          "title": "Kontsevich and Zagier’s (2001) Problem 1 solved: all algebraic relations among periods are decidable",
+          "citation": "D. Goel, Hexagon 2612.01785v1, December 13, 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01785v1",
+            "https://hexagonmath.org/pdf/2612.01785v1#page=20"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 5.2 and its proof, especially the transfer in (4) and the extra Tate line. The torsor statement is a separate assumption without verification of the underlying estimates. PDF SHA-256 1702dc3c4d8cd2e57703b2b722e7ebedbdc251f5afaf698798d0095abbde5aff.",
+          "uses": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "PR5, Theorem 5.2(4), pp. 20–21 for full cohomology of algebraic pairs and the Tate line",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-GOEL-PAIR-COMPARISON-TORSOR",
+                "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PERIOD-HE-JIAN-LEADING",
+          "title": "Effective Periods and Exact Volume Degrees of Artin-Twisted Leading Coefficients",
+          "citation": "K. He and W. Jian, December 27, 2026, revision 5d79038850cf86f8ba0401e4b2d0baef22526057.",
+          "urls": [
+            "https://github.com/yyxxddjj/math-preprints/blob/5d79038850cf86f8ba0401e4b2d0baef22526057/2026-12-artin-leading-periods/2026-12-artin-leading-periods-en.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected (1.2), the monomial intersection hypotheses, the joint comparison argument and the polynomial motion criterion. PDF SHA-256 13e50f4351d6c9997107ff618eed210cb5c1b7867220006bf1cc8851e525391f.",
+          "uses": [
+            {
+              "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+              "locator": "Theorem 1.4, (1.2) and Lemmas 3.3, 6.1 for comparison with quotients of leading coefficients",
+              "role": "context",
+              "nodes": [
+                "ARITH-PROJECTIVE-PERIOD-RATIOS",
+                "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1322407,7 +1322821,7 @@
         },
         {
           "path": "arithmetic/ZHENG_PERIODS.md",
-          "sha256": "6c91e2863c6f4367eb3199f4e6d0d5be91ba06c09d1bda8785955947ddc87a36",
+          "sha256": "4dc6c8feb9e53a49259ac13c5f7e5406aeb1c115dc4c67033f9d7cf62a44d66d",
           "role": "proof",
           "claims": [
             "ARITH-ZHENG-PERIOD-FIELDS",
@@ -1322441,7 +1322855,7 @@
             {
               "locator": "Theorem ZP1 (full fields, conditional on O).",
               "kind": "theorem",
-              "line": 43,
+              "line": 47,
               "title": "Theorem ZP1 (full fields, conditional on O).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-FIELDS"
@@ -1322451,7 +1322865,7 @@
             {
               "locator": "Proposition ZP2 (period coordinates).",
               "kind": "proposition",
-              "line": 100,
+              "line": 104,
               "title": "Proposition ZP2 (period coordinates).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-COORDINATES"
@@ -1322461,7 +1322875,7 @@
             {
               "locator": "Theorem ZP3 (explicit independence, conditional on O).",
               "kind": "theorem",
-              "line": 112,
+              "line": 116,
               "title": "Theorem ZP3 (explicit independence, conditional on O).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-VALUES"
@@ -1322471,7 +1322885,7 @@
             {
               "locator": "Theorem ZP4 (coefficient fields, conditional on O).",
               "kind": "theorem",
-              "line": 161,
+              "line": 165,
               "title": "Theorem ZP4 (coefficient fields, conditional on O).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-THRESHOLDS"
@@ -1322481,7 +1322895,7 @@
             {
               "locator": "Proposition ZP5 (containment at the cutoffs).",
               "kind": "proposition",
-              "line": 177,
+              "line": 181,
               "title": "Proposition ZP5 (containment at the cutoffs).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-CONTAINMENT"
@@ -1322491,7 +1322905,7 @@
             {
               "locator": "Lemma ZP6 (normal crossings and multiple zeta values).",
               "kind": "lemma",
-              "line": 532,
+              "line": 536,
               "title": "Lemma ZP6 (normal crossings and multiple zeta values).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-MZV"
@@ -1322501,7 +1322915,7 @@
             {
               "locator": "Proposition ZP7 (dyadic separation).",
               "kind": "proposition",
-              "line": 627,
+              "line": 631,
               "title": "Proposition ZP7 (dyadic separation).",
               "nodes": [
                 "ARITH-ZHENG-PERIOD-SEPARATION"
@@ -1323098,6 +1323512,83 @@
           "gaps": [],
           "statements": [],
           "explanation": "Root number identities and semistable representations in LT5."
+        },
+        {
+          "path": "arithmetic/PROJECTIVE_PERIOD_RATIOS.md",
+          "sha256": "ee4d7065b2c38d3050bab2f8523e1fb72337272d2e5f0d69a9a7ca9b7331d049",
+          "role": "proof",
+          "claims": [
+            "ARITH-PROJECTIVE-ORBIT-DESCENT",
+            "ARITH-PROJECTIVE-PERIOD-RATIOS",
+            "ARITH-ZHENG-PERIOD-EXCLUSION",
+            "ARITH-HODGE-FLAG-ORBIT",
+            "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+          ],
+          "dependencies": [
+            "EXT-PERIOD-PARABOLIC-QUOTIENT",
+            "EXT-PERIOD-SNC-PRESENTATIONS",
+            "EXT-SMOOTH-PROJECTIVE-PERIOD-ENTRIES",
+            "EXT-ZHENG-PERIOD-ORBIT",
+            "ARITH-ZHENG-MIXED-GROUPS",
+            "ARITH-ZHENG-PERIOD-COORDINATES",
+            "EXT-GOEL-PAIR-COMPARISON-TORSOR"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS"
+          ],
+          "explanation": "Projective descent for algebraic functions of period ratios. PR2–PR4 use the dyadic orbit assumption, while PR5 uses a separate comparison torsor assumption.",
+          "statements": [
+            {
+              "locator": "Lemma PR1 (a complete orbit).",
+              "kind": "lemma",
+              "line": 31,
+              "title": "Lemma PR1 (a complete orbit).",
+              "nodes": [
+                "ARITH-PROJECTIVE-ORBIT-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem PR2 (projective period coordinates, conditional on O).",
+              "kind": "theorem",
+              "line": 90,
+              "title": "Theorem PR2 (projective period coordinates, conditional on O).",
+              "nodes": [
+                "ARITH-PROJECTIVE-PERIOD-RATIOS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem PR3 (Zheng ratios, conditional on O).",
+              "kind": "theorem",
+              "line": 165,
+              "title": "Theorem PR3 (Zheng ratios, conditional on O).",
+              "nodes": [
+                "ARITH-ZHENG-PERIOD-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary PR4 (Hodge flags).",
+              "kind": "corollary",
+              "line": 235,
+              "title": "Corollary PR4 (Hodge flags).",
+              "nodes": [
+                "ARITH-HODGE-FLAG-ORBIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem PR5 (smooth projective flags, conditional on M).",
+              "kind": "theorem",
+              "line": 258,
+              "title": "Theorem PR5 (smooth projective flags, conditional on M).",
+              "nodes": [
+                "ARITH-PROJECTIVE-HODGE-FLAG-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },
