@@ -68602,7 +68602,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 321 open; 101 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 322 open; 101 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69033,6 +69033,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.
 
 **Authored scope assessment:** For geometrically nonisogenous elliptic curves, the product Kummer surface pulls back to twice the product group on Br/Br₁. Over number fields, without image restrictions, the residual determinant is the intrinsic quadratic form on geometric Brauer two-torsion. Value one on 2^(h−1)T(X)[2^h] detects 2^h-Selmer near-companionship and bounded log-size difference on all common twists. Two rational examples have T(X) of order two and opposite answers. For conductors 431 and 228442499 the generator detects failure of weak approximation at 61 and 8689.
+
+**Authored scope assessment:** For a product Kummer surface with geometrically nonisogenous elliptic factors over a number field, Q_n on geometric Brauer 2-power torsion is minus the Weil determinant. Value one on invariants detects optimal genus-two gluing. The 431 and 228442499 pair is direct at four. Its sign character detects an optimal (4,4)-splitting after twisting one factor by −431, with an explicit sextic and both maps over Q.
 
 **Authored scope assessment:** By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.
 
@@ -114706,6 +114708,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof via inertia at 5 and stable cyclic subgroups of order eight. Explicit square lists at 13 and 17 and a supplementary internal PARI/GP 2.15.4 check of point counts and doubling are in the note. Independent review is open.
 
+### ARITH-HECKE-KUMMER-SIGNED-DETERMINANT
+
+[The intrinsic Kummer half-norm gives the negative Weil determinant at every two-power level](arithmetic/HECKE_KUMMER_GLUING.md)
+
+**Exact scope:** For X=Kum(E×A) over a number field with geometrically nonisogenous elliptic factors, n=2^h and h≥1, use half the cup pairing b on the 2-adic transcendental lattice to write a geometric Brauer class killed by n as b(v,−) mod n. Then Q_n=(v,v)_X/4 mod n is split, nonsingular, intrinsic and equals minus the Weil multiplier of the corresponding torsion homomorphism, including singular maps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent review remains outstanding.
+
+### ARITH-HECKE-KUMMER-OPTIMAL-GLUING
+
+[Geometric Brauer invariants detect optimal genus-two gluings](arithmetic/HECKE_KUMMER_GLUING.md)
+
+**Exact scope:** For geometrically nonisogenous elliptic curves over a number field and n=2^h with h≥1, value one on the Galois invariants of geometric Kummer Brauer n-torsion is equivalent to an equivariant anti-isometry and to an optimal polarized (n,n)-splitting of a genus-two Jacobian over the field. Its least geometric elliptic degree is n. Value one modulo gcd(n,8) on a full-level invariant suffices by rescaling.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent review remains outstanding.
+
+### ARITH-HECKE-KUMMER-FOUR-CHARACTERS
+
+[Two quadratic characters give opposite gluing signs at four](arithmetic/HECKE_KUMMER_GLUING.md)
+
+**Exact scope:** For the same product Kummer setting, the χ-eigenspace detects the gluing after twisting one factor by χ. With full residual S3 and equivariantly isomorphic four-torsion, only the trivial and residual sign characters give odd Q₄. Each gives two opposite generators, with the same double across the two lines and opposite values between them.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Independent review remains outstanding.
+
+### ARITH-HECKE-KUMMER-431-GLUING
+
+[The pair at 431 is direct at four and the discriminant twist reverses the sign](arithmetic/HECKE_KUMMER_GLUING.md)
+
+**Exact scope:** Over Q the nonisogenous curves of conductors 431 and 228442499 in the product computation have Q₄=3 on both invariant generators and only level 2 admits an optimal gluing among integers n>1. Twisting the second factor by −431 gives Q₄=1 on both generators and precisely levels 2 and 4 among powers of two. Q(√−431) is the unique quadratic field admitting the original four-gluing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact PARI/GP 2.15.4 replay of the finite inputs and maps. Written proof. Independent review remains outstanding.
+
+### ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS
+
+[Explicit genus-two curves realize the original pair at two and its twist at four](arithmetic/HECKE_KUMMER_GLUING.md)
+
+**Exact scope:** The stated rational sextics admit optimal elliptic maps to the 431 curve and respectively the 228442499 curve in degree two and its −431 twist in degree four. Their Jacobians have the corresponding optimal polarized splittings over Q. Two exact degree-four identities certify the twist sign.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact PARI/GP 2.15.4 replay of the finite inputs and maps. Written proof. Independent review remains outstanding.
+
 ### ARITH-HECKE-GRAPH-DISCRIMINANT
 
 [The intersection exponent divides the index of the graph quotient endomorphism ring](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
@@ -121218,6 +121290,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; proved / discharged): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For a completely split added prime p, after any subset of the other new cuts, the annihilator of the inertia ideal equals (U_p^2−1) modulo every positive power of two. This follows by supplying the minimal parameter presentation. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH** (verification; open): Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.
+- **VERIFY-ARITH-HECKE-KUMMER-GLUING** (verification; open): Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.
 - **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION** (verification; open): Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.
 - **VERIFY-ARITH-GREENBERG-DECOMPOSITION** (verification; open): Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.
@@ -121469,6 +121542,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS — verification; open.** [Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.](arithmetic/HECKE_FREY_MAZUR_TWISTS.md)
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH — verification; open.** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
+- **VERIFY-ARITH-HECKE-KUMMER-GLUING — verification; open.** [Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.](arithmetic/HECKE_KUMMER_GLUING.md)
 - **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../unpublished/greenberg-complex-cubics/README.md)
 - **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION — verification; open.** [Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.](arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
 - **VERIFY-ARITH-GREENBERG-DECOMPOSITION — verification; open.** [Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.](arithmetic/GREENBERG_DECOMPOSITION.md)

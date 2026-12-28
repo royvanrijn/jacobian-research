@@ -166994,6 +166994,130 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT",
+          "title": "The intrinsic Kummer half-norm gives the negative Weil determinant at every two-power level",
+          "state": "proved",
+          "scope": "For X=Kum(E×A) over a number field with geometrically nonisogenous elliptic factors, n=2^h and h≥1, use half the cup pairing b on the 2-adic transcendental lattice to write a geometric Brauer class killed by n as b(v,−) mod n. Then Q_n=(v,v)_X/4 mod n is split, nonsingular, intrinsic and equals minus the Weil multiplier of the corresponding torsion homomorphism, including singular maps.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent review remains outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+              "locator": "Theorem (The signed determinant at every height)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-OPTIMAL-GLUING",
+          "title": "Geometric Brauer invariants detect optimal genus-two gluings",
+          "state": "proved",
+          "scope": "For geometrically nonisogenous elliptic curves over a number field and n=2^h with h≥1, value one on the Galois invariants of geometric Kummer Brauer n-torsion is equivalent to an equivariant anti-isometry and to an optimal polarized (n,n)-splitting of a genus-two Jacobian over the field. Its least geometric elliptic degree is n. Value one modulo gcd(n,8) on a full-level invariant suffices by rescaling.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent review remains outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+              "locator": "Corollary (Intrinsic detection of optimal gluings)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-FOUR-CHARACTERS",
+          "title": "Two quadratic characters give opposite gluing signs at four",
+          "state": "proved",
+          "scope": "For the same product Kummer setting, the χ-eigenspace detects the gluing after twisting one factor by χ. With full residual S3 and equivariantly isomorphic four-torsion, only the trivial and residual sign characters give odd Q₄. Each gives two opposite generators, with the same double across the two lines and opposite values between them.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Independent review remains outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+              "locator": "Proposition (Two characters at four)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-GLUING",
+          "title": "The pair at 431 is direct at four and the discriminant twist reverses the sign",
+          "state": "proved",
+          "scope": "Over Q the nonisogenous curves of conductors 431 and 228442499 in the product computation have Q₄=3 on both invariant generators and only level 2 admits an optimal gluing among integers n>1. Twisting the second factor by −431 gives Q₄=1 on both generators and precisely levels 2 and 4 among powers of two. Q(√−431) is the unique quadratic field admitting the original four-gluing.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_gluing_431.gp",
+          "artifact_hash": "sha256:5bad92b9f31c75a32e084c0693ffa9053f0f2bf8ff2135283e3d938b2d10ea0d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_gluing_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact PARI/GP 2.15.4 replay of the finite inputs and maps. Written proof. Independent review remains outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+              "locator": "Proposition (The rational and quadratic gluings at 431)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+          "title": "Explicit genus-two curves realize the original pair at two and its twist at four",
+          "state": "proved",
+          "scope": "The stated rational sextics admit optimal elliptic maps to the 431 curve and respectively the 228442499 curve in degree two and its −431 twist in degree four. Their Jacobians have the corresponding optimal polarized splittings over Q. Two exact degree-four identities certify the twist sign.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_gluing_431.gp",
+          "artifact_hash": "sha256:5bad92b9f31c75a32e084c0693ffa9053f0f2bf8ff2135283e3d938b2d10ea0d",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_gluing_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact PARI/GP 2.15.4 replay of the finite inputs and maps. Written proof. Independent review remains outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+              "locator": "Proposition (Equations and optimal maps)."
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GRAPH-DISCRIMINANT",
           "title": "The intersection exponent divides the index of the graph quotient endomorphism ring",
           "state": "proved",
@@ -174717,6 +174841,12 @@
           "source": "arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-GLUING",
+          "kind": "verification",
+          "question": "Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.",
+          "source": "arithmetic/HECKE_KUMMER_GLUING.md"
+        },
+        {
           "node": "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
           "kind": "verification",
           "question": "Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.",
@@ -175347,6 +175477,7 @@
         "For the ordinary comparison family, L=log log X. If j→∞ with j≤δ_E L for some δ_E>0, the full two-primary group is (Z/2^j)² with probability asymptotic to (2c/3)2^(−j) among all twists and twice this on nonvanishing twists. Here c=∏(1−2^(1−2i)) over i≥1. On nonvanishing twists the largest elementary divisor 2^j has mass asymptotic to (7/12)2^(−j). Exact central λ and its stated translates allow the same laws. Exact central V introduces a Gaussian shift by 2j. The range j≤C log L for every fixed C has a separate proof on the earlier boxes.",
         "With full S3 at two, one bounded log-size difference on common twists detects the next division level over number fields. For geometrically isogenous rational curves in this range 32-Selmer forces rational isogeny, with exactly two exceptional twist pairs at 16 up to common twist and exchange.",
         "For geometrically nonisogenous elliptic curves, the product Kummer surface pulls back to twice the product group on Br/Br₁. Over number fields, without image restrictions, the residual determinant is the intrinsic quadratic form on geometric Brauer two-torsion. Value one on 2^(h−1)T(X)[2^h] detects 2^h-Selmer near-companionship and bounded log-size difference on all common twists. Two rational examples have T(X) of order two and opposite answers. For conductors 431 and 228442499 the generator detects failure of weak approximation at 61 and 8689.",
+        "For a product Kummer surface with geometrically nonisogenous elliptic factors over a number field, Q_n on geometric Brauer 2-power torsion is minus the Weil determinant. Value one on invariants detects optimal genus-two gluing. The 431 and 228442499 pair is direct at four. Its sign character detects an optimal (4,4)-splitting after twisting one factor by −431, with an explicit sextic and both maps over Q.",
         "By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.",
         "Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.",
         "Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.",
@@ -175755,6 +175886,7 @@
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
         "GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR",
         "VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH",
+        "VERIFY-ARITH-HECKE-KUMMER-GLUING",
         "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
         "VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION",
         "VERIFY-ARITH-GREENBERG-DECOMPOSITION",
@@ -524537,6 +524669,107 @@
         "next_action": "Check the completion and two changes of Weil pairing level in (3), the Sylow restriction in (5), the squareclass transport at two and at ramified primes, and independently replay both local rows. Verify (Q) on the integral lattice, compare the two invariant levels and audit the cyclic kernel argument at eight."
       },
       {
+        "id": "EXT-HECKE-KUMMER-WEIL-ORIENTATION",
+        "title": "The complex period orientation of the Weil pairing",
+        "scope": "Milne, Abelian Varieties v2.0, I Example 13.3, pp. 58–59. Over C the Tate pairing of a polarization is its integral Riemann form in compatible root-of-unity coordinates up to the common sign convention. Used at 2 on both elliptic factors.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+            "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+            "locator": "The signed form, comparison of period bases"
+          },
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "I Example 13.3, pp. 58–59"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-POLARIZED-QUOTIENT",
+        "title": "Polarization of the quotient by an isotropic graph",
+        "scope": "Bruin–Doerksen, arXiv:0902.3480v3, Lemma 2.4 and Definition 2.7. For a principally polarized abelian surface in characteristic zero, a quotient by an isotropic subgroup of order n² in n-torsion inherits a principal polarization pulling back to n times the initial one. The converse gives isotropy.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+            "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+            "locator": "The gluing test, period lattice and graph"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-GENUS-TWO-DESCENT",
+        "title": "Genus-two descent for an indecomposable principal polarization",
+        "scope": "González–Guàrdia–Rotger, arXiv:math/0409352v1, Theorem 3.1, pp. 8–9. A geometrically indecomposable principally polarized abelian surface over a number field is a polarized Jacobian of a smooth genus-two curve over that field.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+            "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+            "locator": "The gluing test, exclusion of geometric products and translation descent"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-GLUING",
+        "title": "Two exact genus-two models and the rational functions for 431",
+        "scope": "PARI/GP 2.15.4 in Q(t) and the cubic field of x³−139x−634 verifies the two sextics, the degrees and map identities, the norm reconstruction with its sign and the discriminant character at 19.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+            "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+            "locator": "Evidence and scope"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_gluing_431.gp",
+            "sha256": "5bad92b9f31c75a32e084c0693ffa9053f0f2bf8ff2135283e3d938b2d10ea0d",
+            "locator": "C2, C4 and reconstruction from the intermediate norm"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-GLUING",
+        "title": "Review signed Kummer gluing and the two genus-two models",
+        "scope": "Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+            "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+            "locator": "Evidence and scope"
+          }
+        ]
+      },
+      {
         "id": "EXT-GREENBERG-CUBIC-RECIPROCITY",
         "title": "Class field theory and the unit rank for the dyadic tower",
         "scope": "Milne CFT 4.03 and ANT 3.08. Local reciprocity identifies norm kernels and sends units to inertia. Ray class reciprocity and the unit exact sequence give the maximal abelian pro-2 group outside two up to finite groups. Unit rank is r1+r2−1. Use Shapiro for the permutation module on finite quotients.",
@@ -820278,6 +820511,89 @@
         }
       },
       {
+        "id": "RULE-HECKE-KUMMER-SIGNED-DETERMINANT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+          "EXT-HECKE-KUMMER-SZ-OPEN",
+          "EXT-HECKE-KUMMER-BR-PAIR",
+          "EXT-HECKE-KUMMER-WEIL-ORIENTATION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "locator": "Theorem (The signed determinant at every height)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-OPTIMAL-GLUING",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT",
+          "EXT-HECKE-KUMMER-POLARIZED-QUOTIENT",
+          "EXT-HECKE-KUMMER-GENUS-TWO-DESCENT",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+          "EXT-K3-ABELIAN-REALIZATION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-OPTIMAL-GLUING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "locator": "Corollary (Intrinsic detection of optimal gluings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-FOUR-CHARACTERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-OPTIMAL-GLUING"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-FOUR-CHARACTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "locator": "Proposition (Two characters at four)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-GLUING",
+        "premises": [
+          "ARITH-HECKE-KUMMER-FOUR-CHARACTERS",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+          "ARITH-HECKE-KUMMER-EXACT-IMAGE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-GLUING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "locator": "Proposition (The rational and quadratic gluings at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+          "EXT-HECKE-KUMMER-POLARIZED-QUOTIENT",
+          "SRC-HECKE-KUMMER-431-GLUING"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "locator": "Proposition (Equations and optimal maps)."
+        }
+      },
+      {
         "id": "RULE-ARITH-GREENBERG-CUBIC-STRICT",
         "premises": [
           "EXT-GREENBERG-CUBIC-RECIPROCITY"
@@ -888765,6 +889081,15 @@
                 "ARITH-SPLIT-PENCIL-INTERSECTIONS",
                 "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The signed form, I Example 13.3, comparison with polarized periods",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-WEIL-ORIENTATION",
+                "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT"
+              ]
             }
           ],
           "resource_type": "book",
@@ -955400,6 +955725,14 @@
                 "ARITH-HECKE-KUMMER-ISOGENY-CLASS",
                 "ARITH-HECKE-KUMMER-SINGLE-RESIDUE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The signed form, Propositions 1.3, 3.3 and (17)–(18)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -955893,6 +956226,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-PRODUCT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The sign for 431 and 228442499, comparison with Lemma 6.1 at t=0",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GLUING"
               ]
             }
           ]
@@ -965137,11 +965478,12 @@
           "title": "Curves of genus 2 covering elliptic curves",
           "citation": "Gerhard Frey and Ernst Kani, §1, pp. 2–3 of the author scan.",
           "urls": [
-            "https://www.queensu.ca/academia/kani/sites/acadkaniwww/files/uploaded_files/Papers/FreyKani1989.pdf#page=2"
+            "https://www.queensu.ca/academia/kani/sites/acadkaniwww/files/uploaded_files/Papers/FreyKani1989.pdf#page=2",
+            "https://www.queensu.ca/academia/kani/sites/acadkaniwww/files/uploaded_files/Papers/FreyKani1989.pdf"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Checked maximality, intersection and isotropic graph in the forward construction, before the odd-degree converse.",
+          "verification_basis": "Checked maximality, intersection and isotropic graph in the forward construction, before the odd-degree converse. Read pp. 3–6 including Propositions 1.1–1.4 for comparison with the even-level polarization argument.",
           "uses": [
             {
               "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
@@ -965149,6 +965491,84 @@
               "role": "context",
               "nodes": [
                 "ARITH-LONG-SEXTIC-NEIGHBOURS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The gluing test, §1, oddness used in Proposition 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OPTIMAL-GLUING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-BRUIN-DOERKSEN-SPLITTINGS",
+          "title": "The arithmetic of genus two curves with (4,4)-split Jacobians",
+          "citation": "Nils Bruin and Kevin Doerksen, arXiv:0902.3480v3, §§2–5, 7–8.",
+          "identifiers": {
+            "arxiv": "0902.3480"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0902.3480#page=5",
+            "https://arxiv.org/pdf/0902.3480#page=6",
+            "https://arxiv.org/pdf/0902.3480#page=7",
+            "https://arxiv.org/pdf/0902.3480#page=10",
+            "https://arxiv.org/pdf/0902.3480#page=19",
+            "https://arxiv.org/pdf/0902.3480#page=20"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read Lemma 2.4 and Definition 2.7, Theorem 3.2 and its proof, the quadratic factors and twist in §4, the factorization in §5, Proposition 7.2, the matrix proof of Corollary 7.4 and the partition argument in §8. The maps certify the sextic sign directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The gluing test, Lemma 2.4 and Definition 2.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-POLARIZED-QUOTIENT",
+                "ARITH-HECKE-KUMMER-OPTIMAL-GLUING",
+                "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "Two characters at four and the two examples, Theorem 3.2, §§4 and 8, Proposition 7.2 and Corollary 7.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-FOUR-CHARACTERS",
+                "ARITH-HECKE-KUMMER-431-GLUING",
+                "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-GGR-GENUS-TWO-DESCENT",
+          "title": "Abelian surfaces of GL2-type as Jacobians of curves",
+          "citation": "Josep González, Jordi Guàrdia and Victor Rotger, arXiv:math/0409352v1, Theorem 3.1.",
+          "identifiers": {
+            "arxiv": "math/0409352"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0409352#page=8"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the trichotomy and descent discussion on pp. 8–9. The base is a number field and both geometric product cases are excluded. The local argument makes the translation cocycle explicit.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+              "locator": "The gluing test, Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-GENUS-TWO-DESCENT",
+                "ARITH-HECKE-KUMMER-OPTIMAL-GLUING"
               ]
             }
           ]
@@ -1323206,6 +1323626,88 @@
           ],
           "explanation": "Recomputes the rational model identities, traces, root matches and local witnesses without a division-field search.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_GLUING.md",
+          "sha256": "cfe56bcc576ef7e6e03574289c97a85557beb0fb6fd4c65d9366ae2fb377b30c",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT",
+            "ARITH-HECKE-KUMMER-OPTIMAL-GLUING",
+            "ARITH-HECKE-KUMMER-FOUR-CHARACTERS",
+            "ARITH-HECKE-KUMMER-431-GLUING",
+            "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT",
+            "EXT-HECKE-KUMMER-SZ-OPEN",
+            "EXT-HECKE-KUMMER-BR-PAIR",
+            "EXT-HECKE-KUMMER-WEIL-ORIENTATION",
+            "EXT-HECKE-KUMMER-POLARIZED-QUOTIENT",
+            "EXT-HECKE-KUMMER-GENUS-TWO-DESCENT",
+            "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+            "EXT-K3-ABELIAN-REALIZATION",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-EXACT-IMAGE",
+            "SRC-HECKE-KUMMER-431-GLUING",
+            "ARITH-HECKE-KUMMER-INTRINSIC-SELMER"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-GLUING"
+          ],
+          "explanation": "Signed determinant, invariant and character tests, classification at 431 and proof of optimality of the two models.",
+          "statements": [
+            {
+              "locator": "Theorem (The signed determinant at every height).",
+              "kind": "theorem",
+              "line": 21,
+              "title": "Theorem (The signed determinant at every height).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-DETERMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Intrinsic detection of optimal gluings).",
+              "kind": "corollary",
+              "line": 86,
+              "title": "Corollary (Intrinsic detection of optimal gluings).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OPTIMAL-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two characters at four).",
+              "kind": "proposition",
+              "line": 179,
+              "title": "Proposition (Two characters at four).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-FOUR-CHARACTERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The rational and quadratic gluings at 431).",
+              "kind": "proposition",
+              "line": 212,
+              "title": "Proposition (The rational and quadratic gluings at 431).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Equations and optimal maps).",
+              "kind": "proposition",
+              "line": 278,
+              "title": "Proposition (Equations and optimal maps).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
