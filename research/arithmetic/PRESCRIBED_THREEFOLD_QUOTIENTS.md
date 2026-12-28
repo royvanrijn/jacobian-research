@@ -396,6 +396,13 @@ larger here. Also, the restriction of an isogeny to \(A\) can have a
 kernel. TQ2 supplies transversality locally and (L) controls this
 restriction at the level of integral frames.
 
+In [genus six](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) retaining the full
+matrix also prescribes an analytic open for the principally polarized
+complement. The joint transverse count has a product limit. For simple
+\(A\) it gives \(\gg n^{21}\) distinct curves for every sufficiently
+large integer, with a separate elementary prime proof when
+\(\operatorname{End}(A)=\mathbb Z\).
+
 ## What survives a quotient
 
 Use rational Hodge structures. For an abelian variety \(B\) put

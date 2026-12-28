@@ -176106,7 +176106,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
             }
           ],
@@ -176130,7 +176130,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ2a, Hecke points, (L), image lattices, bounded cofactor and fixed congruence level"
             }
           ],
@@ -176173,7 +176173,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ2b, (Q), Hodge realization, unitary frame packing and the fixed-multiplier locus"
             }
           ],
@@ -176209,7 +176209,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ5, (5)–(7) and the marked calculation"
             }
           ],
@@ -176233,7 +176233,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ5, (5)–(7) and descent of the exceptional set"
             }
           ],
@@ -176257,7 +176257,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
             }
           ],
@@ -176281,7 +176281,7 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ7, cup products, fixed homology class and Chow components"
             }
           ],
@@ -176305,11 +176305,232 @@
           "sources": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-              "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+              "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
               "locator": "TQ8, product of opens avoiding the exceptional set and diagonals before fixing n"
             }
           ],
           "verification_note": "Conditional on the same unmarked point estimate as TQ5. The threshold can depend on m and the opens. No rank growth rate."
+        },
+        {
+          "id": "ARITH-G6-COMPLEMENTS",
+          "title": "Simultaneous prescription of complementary Prym–Tyurin threefolds",
+          "state": "proved",
+          "scope": "Fix a principally polarized complex threefold A and nonempty analytic opens U in M₆ and V in A₃. For every sufficiently large integer n some C in U admits complementary embeddings of A and a B in V, both of multiplier n. Both fixed-map derivatives are invertible and both curve maps are unramified and birational onto their images after every isogeny.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.1–G6.2, integral complement, (2)–(3) and full open in TQ2a"
+            }
+          ],
+          "verification_note": "Existence for all large integers by the full matrix construction. The variable complement is prescribed only up to the open V."
+        },
+        {
+          "id": "ARITH-G6-PRIMITIVE-GLUINGS",
+          "title": "Equidistribution of primitive gluings at all integer multipliers",
+          "state": "proved",
+          "scope": "For positive n the integral symplectic similitudes of multiplier n in rank 12 with primitive first three pairs have D_n=|Sp₆(Z/n)| left integral symplectic cosets. After division by √n their counting measures divided by D_n converge locally to Haar measure of lattice covolume one.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.3, (1), (4), graph lattices, the block stabilizer and covolume obstruction"
+            }
+          ],
+          "verification_note": "Uniform on arbitrary finite block orbits as n tends to infinity. No rate of convergence.",
+          "bounds": [
+            {
+              "quantity": "primitive gluing cosets",
+              "domain": "integer n≥1, genus six, integral symplectic left quotient",
+              "sense": "exact",
+              "expression": "n^21 ∏_{ℓ prime dividing n} ∏_{i=1}^3 (1−ℓ^(−2i))",
+              "units": "left cosets"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-G6-JOINT-LIMIT",
+          "title": "Product distribution of genus-six curves and complementary threefolds",
+          "state": "proved",
+          "scope": "For fixed principally polarized complex A of dimension three, count transverse connected quotients onto A at multiplier n by maps. On M₆ × A₃ the joint counting measures divided by D_n converge against compactly supported continuous tests to the product of (6) and invariant Siegel volume with stabilizers. Requiring both good nets gives the same limit.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.4, (5)–(6), local transfer, automorphism weights and packing"
+            }
+          ],
+          "verification_note": "Local limit with both signs counted. No claim about total mass at the cusps or positive-dimensional intersections.",
+          "bounds": [
+            {
+              "quantity": "distinct genus-six curves with a transverse connected quotient and prescribed open for its complement",
+              "domain": "principally polarized complex threefold A, fixed nonempty analytic opens U in M₆ and V in A₃, all sufficiently large integers n",
+              "sense": "lower",
+              "expression": "c(A,U,V) n^(15/2)",
+              "units": "isomorphism classes",
+              "parameters": {
+                "c(A,U,V)": "positive constant depending on the polarized target and both opens"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ARITH-G6-PRIME-CURVES",
+          "title": "Full prime exponent by a binary Hom form for End(A)=Z",
+          "state": "proved",
+          "scope": "For fixed principally polarized complex A of dimension three with End(A)=Z and nonempty analytic opens U in M₆ and V in A₃, every sufficiently large prime p gives ≫ p^21 nonisomorphic curves in U with the complementary embeddings of G6.1 and B in V.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.5–G6.5a, division of the prime frame count by four"
+            }
+          ],
+          "verification_note": "Separate elementary multiplicity argument using TQ2a. Does not require the composite distribution or André–Pink–Zannier.",
+          "bounds": [
+            {
+              "quantity": "maps q with qq†=[p] on a single smooth genus-six curve",
+              "domain": "principally polarized complex threefold A with End(A)=Z, odd prime p, counting signs and allowing disconnected kernels",
+              "sense": "upper",
+              "expression": "4",
+              "value": 4,
+              "units": "homomorphisms"
+            },
+            {
+              "quantity": "distinct genus-six curves with a transverse connected quotient and prescribed open for its complement",
+              "domain": "principally polarized complex threefold A, fixed nonempty analytic opens U in M₆ and V in A₃, all sufficiently large primes p with End(A)=Z",
+              "sense": "lower",
+              "expression": "c(A,U,V) p^21",
+              "units": "isomorphism classes",
+              "parameters": {
+                "c(A,U,V)": "positive constant depending on the polarized target and both opens"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ARITH-G6-DISTINCT-CURVES",
+          "title": "Distinct-curve asymptotics for every simple target in genus six",
+          "state": "proved",
+          "scope": "For a fixed simple principally polarized complex threefold A, outside a proper algebraic set the complement has no map to A and the quotient multiplicity equals |Aut(A,λ_A)|. The transverse pair limit is (5) divided by this order. In relatively compact open products with null boundaries (7) holds for distinct curves as n→∞ through all integers.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.6, generalised orbit of A², Hodge generic Torelli closure, factorization and (7)"
+            }
+          ],
+          "verification_note": "No restriction on End(A) for simple A. The lower bound holds in arbitrary open products by shrinking.",
+          "bounds": [
+            {
+              "quantity": "distinct genus-six curves with a transverse connected quotient and prescribed open for its complement",
+              "domain": "simple principally polarized complex threefold A, fixed nonempty analytic opens U in M₆ and V in A₃, all sufficiently large integers n",
+              "sense": "lower",
+              "expression": "c(A,U,V) n^21",
+              "units": "isomorphism classes",
+              "parameters": {
+                "c(A,U,V)": "positive constant depending on the polarized target and both opens"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ARITH-G6-CERESA",
+          "title": "Density-one Ceresa independence in prescribed windows under mixed finiteness",
+          "state": "proved",
+          "scope": "Assume (F) for genus six and a fixed m. Independent uniform draws by transverse maps from m fixed relatively compact open products in M₆ × A₃ with null boundaries and common multiplier n give distinct curves satisfying TQ5 with probability tending to one. For simple A this holds for sampling by distinct curves.",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.7, product probabilities, TQ5 and the diagonals"
+            }
+          ],
+          "verification_note": "Conditional on the unmarked point estimate for this m. No claim of a growth rate for the rank or a measure on the Griffiths group."
+        },
+        {
+          "id": "ARITH-G6-NONSIMPLE",
+          "title": "Distinct-curve asymptotics for nonsimple targets under mixed finiteness",
+          "state": "proved",
+          "scope": "For a nonsimple principally polarized complex threefold A, (F) at genus six for the second power implies the distinct-pair limit and distinct-curve asymptotic (7).",
+          "canonical_source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+              "locator": "G6.8, shared factors, pure flag upper bound 10 and TQ4"
+            }
+          ],
+          "verification_note": "Conditional extension using the pair of exceptional curves. The simple case has an unconditional proof."
         },
         {
           "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
@@ -178546,6 +178767,12 @@
           "source": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md"
         },
         {
+          "node": "VERIFY-ARITH-G6-COMPLEMENTS",
+          "kind": "verification",
+          "question": "Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.",
+          "source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md"
+        },
+        {
           "node": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
           "kind": "mathematical",
           "question": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
@@ -178891,6 +179118,7 @@
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.",
         "For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.",
         "For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.",
+        "In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).",
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
         "The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81."
       ],
@@ -179332,6 +179560,7 @@
         "VERIFY-ARITH-LONG-TWO-BRANCHES",
         "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
         "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
+        "VERIFY-ARITH-G6-COMPLEMENTS",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
@@ -538347,7 +538576,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ1, trigonal evaluation bundle and pair incidence"
           }
         ]
@@ -538365,7 +538594,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ2a, Hecke points, Eskin–Oh arXiv:math/0409507v1, Theorem 1.2"
           }
         ]
@@ -538383,7 +538612,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ2b, first paragraph of proof, integral duality, Smith normal form and reduction"
           }
         ]
@@ -538401,7 +538630,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ7, Elizondo–Lima-Filho arXiv:math/9804012v2, Proposition 3.4(4)"
           }
         ]
@@ -538419,7 +538648,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ3, (2)–(3), functoriality and determinant line"
           }
         ]
@@ -538437,7 +538666,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ4, Hain arXiv:alg-geom/9207001v1, Theorem 5.1 and Proposition 6.3"
           }
         ]
@@ -538455,7 +538684,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "The mixed input and the generic dimension, Kerr–Tayou v2, introduction and §4.1"
           }
         ]
@@ -538472,7 +538701,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
           }
         ]
@@ -538490,7 +538719,7 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "(F), Goel Hexagon 2612.09311v1, §8.1 (3) and Theorem 5.2, also He–Jian 2612.05830v1, Theorem 1.1(1) on the geometric cover"
           }
         ],
@@ -538513,11 +538742,121 @@
         "sources": [
           {
             "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-            "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+            "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
             "locator": "Scope and review"
           }
         ],
         "next_action": "Audit TQ1–TQ8, including TQ2a–b at genus six and repeated prime factors, separately from the comparison arguments in the preprints invoked for (F)."
+      },
+      {
+        "id": "SRC-ARITH-G6-COMPLEMENT",
+        "title": "Unimodularity of the divided complement",
+        "scope": "A primitive six-column block of pairing nJ₃ in a unimodular rank-12 symplectic lattice has orthogonal lattice of pairing type (n,n,n). Integral completions of multiplier n form one free Sp₆(Z)-orbit.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "G6.2, both discriminant groups and the basis comparison"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-G6-BENOIST-QUINT",
+        "title": "Compactness and eventual containment for homogeneous measures",
+        "scope": "For a closed compactly generated acting subgroup with semisimple adjoint Zariski closure without compact factors and discrete centralizer on a real Lie group modulo a lattice, invariant ergodic finite-volume homogeneous subspaces form a compact space for weak convergence of their probabilities, with eventual inclusion in the limit.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "G6.3, Benoist–Quint III, Theorems 1.4 and 1.7(a,b) for the integral block action"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-G6-DEFINABLE-FIBRES",
+        "title": "Uniform bounds on local analytic fibres",
+        "scope": "A continuous definable map in the restricted analytic o-minimal structure admits a finite definable partition of the target over which it is definably trivial. On closed coordinate boxes inside real analytic charts the number of isolated preimages is uniformly bounded.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "G6.4, Tayou–Tholozan v2, §3.1 Theorem 3.2 and its corollary on components"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-G6-RICHARD-YAFAEV",
+        "title": "Generalised André–Pink–Zannier for Siegel moduli",
+        "scope": "In a Shimura variety of abelian type a subvariety meeting one generalised Hecke orbit Zariski densely is a finite union of weakly special subvarieties, with the orbit defined by rational morphisms from the Mumford–Tate group and varying finite adelic component.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "G6.6, Richard–Yafaev, Theorem 1.3 and Height functions, Definitions 2.1–2.2"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-G6-PRIME-FORM",
+        "title": "Prime representations in the genus-six Hom lattice",
+        "scope": "For End(A)=Z and a smooth complex genus-six curve there are at most four maps J(C)→A with qq†=[p] at any odd prime p including signs and disconnected kernels. At two there are at most six.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "G6.5, rank, Gram determinant, projective zeros and the zero form"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-G6-COMPLEMENTS",
+        "title": "Independent review of complementary genus-six threefolds",
+        "scope": "Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+            "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+            "locator": "Scope and review"
+          }
+        ],
+        "next_action": "Check G6.2–G6.6 for arbitrary n and nontrivial automorphisms, and review the exceptional loci in G6.7–G6.8 separately under (F)."
       },
       {
         "id": "ARITH-QUADRATIC-INERT-CONDUCTOR",
@@ -834331,7 +834670,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ2, fixed graph equations, approximation, tangent directions and descent"
         }
       },
@@ -834345,7 +834684,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ2a, Hecke points, (L), image lattices, bounded cofactor and fixed congruence level"
         }
       },
@@ -834361,7 +834700,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ2b, (Q), Hodge realization, unitary frame packing and the fixed-multiplier locus"
         }
       },
@@ -834376,7 +834715,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ4, (4), real splittings and the generic group normalized by monodromy"
         }
       },
@@ -834391,7 +834730,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ5, (5)–(7) and the marked calculation"
         }
       },
@@ -834406,7 +834745,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ5, (5)–(7) and descent of the exceptional set"
         }
       },
@@ -834421,7 +834760,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ6, Cartesian powers of the locus landing in a finite-dimensional span"
         }
       },
@@ -834436,7 +834775,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ7, cup products, fixed homology class and Chow components"
         }
       },
@@ -834451,8 +834790,118 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "locator": "TQ8, product of opens avoiding the exceptional set and diagonals before fixing n"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-COMPLEMENTS",
+        "premises": [
+          "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+          "SRC-ARITH-G6-COMPLEMENT",
+          "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES"
+        ],
+        "conclusion": "ARITH-G6-COMPLEMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.1–G6.2, integral complement, (2)–(3) and full open in TQ2a"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-PRIMITIVE-GLUINGS",
+        "premises": [
+          "SRC-ARITH-G6-COMPLEMENT",
+          "EXT-ARITH-G6-BENOIST-QUINT"
+        ],
+        "conclusion": "ARITH-G6-PRIMITIVE-GLUINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.3, (1), (4), graph lattices, the block stabilizer and covolume obstruction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-JOINT-LIMIT",
+        "premises": [
+          "ARITH-G6-COMPLEMENTS",
+          "ARITH-G6-PRIMITIVE-GLUINGS",
+          "EXT-ARITH-G6-DEFINABLE-FIBRES"
+        ],
+        "conclusion": "ARITH-G6-JOINT-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.4, (5)–(6), local transfer, automorphism weights and packing"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-PRIME-CURVES",
+        "premises": [
+          "ARITH-G6-COMPLEMENTS",
+          "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+          "SRC-ARITH-G6-PRIME-FORM"
+        ],
+        "conclusion": "ARITH-G6-PRIME-CURVES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.5–G6.5a, division of the prime frame count by four"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-DISTINCT-CURVES",
+        "premises": [
+          "ARITH-G6-JOINT-LIMIT",
+          "EXT-ARITH-G6-RICHARD-YAFAEV"
+        ],
+        "conclusion": "ARITH-G6-DISTINCT-CURVES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.6, generalised orbit of A², Hodge generic Torelli closure, factorization and (7)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-CERESA",
+        "premises": [
+          "ARITH-G6-JOINT-LIMIT",
+          "ARITH-G6-DISTINCT-CURVES",
+          "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
+        ],
+        "conclusion": "ARITH-G6-CERESA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.7, product probabilities, TQ5 and the diagonals"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-NONSIMPLE",
+        "premises": [
+          "ARITH-G6-JOINT-LIMIT",
+          "ARITH-CERESA-FLAG-DIMENSIONS",
+          "EXT-ARITH-CERESA-POINT-EXCEPTION"
+        ],
+        "conclusion": "ARITH-G6-NONSIMPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "locator": "G6.8, shared factors, pure flag upper bound 10 and TQ4"
         }
       },
       {
@@ -975997,13 +976446,14 @@
         {
           "id": "REF-ARITH-THREEFOLD-HECKE-INTERSECTIONS",
           "title": "Equidistribution of Hodge loci II",
-          "citation": "S. Tayou and N. Tholozan, arXiv:2103.15717v2, Theorem 1.22 and §6.3.",
+          "citation": "S. Tayou and N. Tholozan, arXiv:2103.15717v2, Theorems 1.22, 3.2 and 3.6, §§3.1–3.3 and 6.3.",
           "urls": [
-            "https://arxiv.org/pdf/2103.15717#page=7"
+            "https://arxiv.org/pdf/2103.15717#page=7",
+            "https://arxiv.org/pdf/2103.15717#page=16"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Checked the dimension restriction in Theorem 1.22 and its use in Lemma 6.20. The complementary loci here both have dimension greater than two and the restriction to A must be primitive.",
+          "verification_basis": "Checked the dimension restriction in Theorem 1.22 and its use in Lemma 6.20. The complementary loci here both have dimension greater than two and the restriction to A must be primitive. Read the local transfer proof of Theorem 3.6 and the definable trivialization statement of Theorem 3.2. G6.4 uses the latter for a uniform bound on isolated points and derives the product density directly.",
           "uses": [
             {
               "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
@@ -976011,6 +976461,81 @@
               "role": "context",
               "nodes": [
                 "ARITH-THREEFOLD-CONNECTED-QUOTIENTS"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "locator": "G6.4, definable trivialization and adaptation of the local transverse intersection argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G6-DEFINABLE-FIBRES",
+                "ARITH-G6-JOINT-LIMIT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G6-BENOIST-QUINT",
+          "title": "Stationary measures and invariant subsets of homogeneous spaces (III)",
+          "citation": "Y. Benoist and J.-F. Quint, Annals of Mathematics 178 (2013), 1017–1059, Theorems 1.4 and 1.7(a,b).",
+          "urls": [
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n3-p05-p.pdf#page=5"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the hypotheses, homogeneous probability convention, Lemma 4.2 and the compactness and containment proof in §§4.2–4.3. G6.3 checks the discrete centralizer for the block subgroup and rules out proper limits.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "locator": "G6.3, the block action and finite orbit containment",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G6-BENOIST-QUINT",
+                "ARITH-G6-PRIMITIVE-GLUINGS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G6-RICHARD-YAFAEV",
+          "title": "Generalised André-Pink-Zannier conjecture for Shimura varieties of abelian type",
+          "citation": "R. Richard and A. Yafaev, Theorem 1.3, DOI 10.1007/s10240-025-00154-4.",
+          "urls": [
+            "https://doi.org/10.1007/s10240-025-00154-4"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read Theorem 1.3, the reduction in §3 and the role of the abelian-type hypothesis. No extra genericity or polarization-preserving identification is assumed for the initial point.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "locator": "G6.6, the isogeny class of A² in Siegel moduli",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G6-RICHARD-YAFAEV",
+                "ARITH-G6-DISTINCT-CURVES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G6-GENERALISED-ORBIT",
+          "title": "Height functions on Hecke orbits and the generalised André-Pink-Zannier conjecture",
+          "citation": "R. Richard and A. Yafaev, arXiv:2109.13718v3, Definitions 2.1 and 2.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2109.13718#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the definition via rational morphisms from the Mumford–Tate group and the finite adelic component. G6.6 gives the morphism from a rational Hodge identification.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+              "locator": "G6.6, generalised orbit definition",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G6-RICHARD-YAFAEV",
+                "ARITH-G6-DISTINCT-CURVES"
               ]
             }
           ]
@@ -1343376,7 +1343901,7 @@
         },
         {
           "path": "arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md",
-          "sha256": "9a75e50ed33e355bdb7a4871f1af3a1d3038aaf0aae101fe8e842c1a9b9f3306",
+          "sha256": "8bd70512aeb0013f769f08b18d05a10c76fd2a80b81af26f613832198dae2cae",
           "role": "proof",
           "claims": [
             "ARITH-PRESCRIBED-THREEFOLD-DENSITY",
@@ -1343446,7 +1343971,7 @@
             {
               "locator": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
               "kind": "lemma",
-              "line": 436,
+              "line": 443,
               "title": "Lemma TQ3 (Projection and dimension).** Each quotient \\(q:J(C)\\to A\\)",
               "nodes": [
                 "SRC-ARITH-CERESA-THREEFOLD-PROJECTION"
@@ -1343456,7 +1343981,7 @@
             {
               "locator": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
               "kind": "lemma",
-              "line": 535,
+              "line": 542,
               "title": "Lemma TQ4 (Mixed flag dimensions).** At a point let \\(s\\) be the",
               "nodes": [
                 "ARITH-CERESA-FLAG-DIMENSIONS"
@@ -1343466,7 +1343991,7 @@
             {
               "locator": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
               "kind": "theorem",
-              "line": 595,
+              "line": 602,
               "title": "Theorem TQ5 (Uniform exception, assuming (F)).** There is a proper",
               "nodes": [
                 "ARITH-CERESA-QUOTIENT-INDEPENDENCE"
@@ -1343476,7 +1344001,7 @@
             {
               "locator": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
               "kind": "corollary",
-              "line": 666,
+              "line": 673,
               "title": "Corollary TQ6 (Dense independent sequences, assuming (F) for all powers).",
               "nodes": [
                 "ARITH-CERESA-QUOTIENT-SEQUENCES"
@@ -1343486,7 +1344011,7 @@
             {
               "locator": "Proposition TQ7 (Finiteness at a fixed multiplier).** Fix a principally",
               "kind": "proposition",
-              "line": 704,
+              "line": 711,
               "title": "Proposition TQ7 (Finiteness at a fixed multiplier).** Fix a principally",
               "nodes": [
                 "ARITH-CERESA-FIXED-MULTIPLIER"
@@ -1343496,7 +1344021,7 @@
             {
               "locator": "Corollary TQ8 (Independent classes at a common multiplier).",
               "kind": "corollary",
-              "line": 726,
+              "line": 733,
               "title": "Corollary TQ8 (Independent classes at a common multiplier).",
               "nodes": [
                 "ARITH-CERESA-COMMON-MULTIPLIER"
@@ -1343505,6 +1344030,130 @@
             }
           ],
           "explanation": "Fixed-map deformation, primitive Hecke approximation and connected quotients at all large multipliers. Fixed-multiplier finiteness is unconditional. Independence uses the mixed point estimate (F)."
+        },
+        {
+          "path": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md",
+          "sha256": "7b3552d0cd79c3f51051a3f2ec182ae6226081e023d1063f98ad02c7ba2d8148",
+          "role": "proof",
+          "claims": [
+            "ARITH-G6-COMPLEMENTS",
+            "ARITH-G6-PRIMITIVE-GLUINGS",
+            "ARITH-G6-JOINT-LIMIT",
+            "ARITH-G6-PRIME-CURVES",
+            "ARITH-G6-DISTINCT-CURVES",
+            "ARITH-G6-CERESA",
+            "ARITH-G6-NONSIMPLE"
+          ],
+          "dependencies": [
+            "SRC-ARITH-G6-COMPLEMENT",
+            "EXT-ARITH-G6-BENOIST-QUINT",
+            "EXT-ARITH-G6-DEFINABLE-FIBRES",
+            "EXT-ARITH-G6-RICHARD-YAFAEV",
+            "SRC-ARITH-G6-PRIME-FORM",
+            "ARITH-THREEFOLD-CONNECTED-QUOTIENTS",
+            "ARITH-PRIMITIVE-SYMPLECTIC-FRAMES",
+            "ARITH-CERESA-QUOTIENT-INDEPENDENCE",
+            "ARITH-CERESA-FLAG-DIMENSIONS",
+            "EXT-ARITH-CERESA-POINT-EXCEPTION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-G6-COMPLEMENTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem G6.1 (Simultaneous prescription).** Fix nonempty analytic opens",
+              "kind": "theorem",
+              "line": 6,
+              "title": "Theorem G6.1 (Simultaneous prescription).** Fix nonempty analytic opens",
+              "nodes": [
+                "ARITH-G6-COMPLEMENTS",
+                "ARITH-G6-JOINT-LIMIT",
+                "ARITH-G6-DISTINCT-CURVES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma G6.2 (Integral complement).** If \\(X:E\\to\\Lambda\\) is primitive",
+              "kind": "lemma",
+              "line": 54,
+              "title": "Lemma G6.2 (Integral complement).** If \\(X:E\\to\\Lambda\\) is primitive",
+              "nodes": [
+                "SRC-ARITH-G6-COMPLEMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma G6.3 (Primitive distribution).** For \\(n\\to\\infty\\) through all",
+              "kind": "lemma",
+              "line": 140,
+              "title": "Lemma G6.3 (Primitive distribution).** For \\(n\\to\\infty\\) through all",
+              "nodes": [
+                "ARITH-G6-PRIMITIVE-GLUINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem G6.4 (Product limit).** There is a smooth nonnegative density",
+              "kind": "theorem",
+              "line": 249,
+              "title": "Theorem G6.4 (Product limit).** There is a smooth nonnegative density",
+              "nodes": [
+                "ARITH-G6-JOINT-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition G6.5 (Prime bound).** Suppose \\(\\operatorname{End}(A)=\\mathbb Z\\).",
+              "kind": "proposition",
+              "line": 388,
+              "title": "Proposition G6.5 (Prime bound).** Suppose \\(\\operatorname{End}(A)=\\mathbb Z\\).",
+              "nodes": [
+                "SRC-ARITH-G6-PRIME-FORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary G6.5a (Elementary multiplicity route).** For \\(\\operatorname{End}(A)=\\mathbb Z\\)",
+              "kind": "corollary",
+              "line": 432,
+              "title": "Corollary G6.5a (Elementary multiplicity route).** For \\(\\operatorname{End}(A)=\\mathbb Z\\)",
+              "nodes": [
+                "ARITH-G6-PRIME-CURVES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem G6.6 (Distinct curves for a simple target).** Let \\(A\\)",
+              "kind": "theorem",
+              "line": 445,
+              "title": "Theorem G6.6 (Distinct curves for a simple target).** Let \\(A\\)",
+              "nodes": [
+                "ARITH-G6-DISTINCT-CURVES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary G6.7 (Independence in fixed windows, conditional).",
+              "kind": "corollary",
+              "line": 513,
+              "title": "Corollary G6.7 (Independence in fixed windows, conditional).",
+              "nodes": [
+                "ARITH-G6-CERESA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary G6.8 (Nonsimple targets under (F)).** The distinct-curve limit extends",
+              "kind": "corollary",
+              "line": 534,
+              "title": "Corollary G6.8 (Nonsimple targets under (F)).** The distinct-curve limit extends",
+              "nodes": [
+                "ARITH-G6-NONSIMPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two primitive blocks, distribution over all n, local joint law and multiplicities. Only G6.7–G6.8 require the mixed point exception."
         },
         {
           "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",

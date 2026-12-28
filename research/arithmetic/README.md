@@ -3563,6 +3563,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Dense independent sequences of pushed Ceresa classes under mixed finiteness | Internal result | conditional | [Source](PRESCRIBED_THREEFOLD_QUOTIENTS.md) |
 | Finitely many pushed Ceresa classes at a fixed multiplier | Internal result | proved | [Source](PRESCRIBED_THREEFOLD_QUOTIENTS.md) |
 | Independent Ceresa classes from connected quotients with a common multiplier under mixed finiteness | Internal result | conditional | [Source](PRESCRIBED_THREEFOLD_QUOTIENTS.md) |
+| Simultaneous prescription of complementary Prym–Tyurin threefolds | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Equidistribution of primitive gluings at all integer multipliers | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Product distribution of genus-six curves and complementary threefolds | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Full prime exponent by a binary Hom form for End(A)=Z | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Distinct-curve asymptotics for every simple target in genus six | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Density-one Ceresa independence in prescribed windows under mixed finiteness | Internal result | conditional | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Distinct-curve asymptotics for nonsimple targets under mixed finiteness | Internal result | conditional | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
 | The mixed Cassels–Tate block for every negative twist in the inert progression | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Order-nine elements of the real quadratic tame kernel detect the mixed radical | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | An exact special-value test for rank zero and three-primary Sha of order nine | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
@@ -3591,7 +3598,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Split Watkins bound via Allen for systems ramified at two, conditional | Internal result | conditional | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 | Polarization type (4,104) and unequal augmented lengths at level 318 | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_SURFACES.md) |
 
-**Computed obligations:** 342 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 343 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3874,6 +3881,7 @@ Scope limits:
 - For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.
 - For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 - For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+- In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).
 - For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 - The signed conductor-27 comparison holds on the projected Cohen series including its square factors. A weight-75/2 form gives the next digit. The exact Sha test uses three-rank one, and the Hecke defect alone does not determine the Selmer image at 81.
 
@@ -4133,6 +4141,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **verification / open:** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](PRESCRIBED_THREEFOLD_QUOTIENTS.md) — VERIFY-ARITH-THREEFOLD-QUOTIENTS
+- **verification / open:** [Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) — VERIFY-ARITH-G6-COMPLEMENTS
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 - **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS

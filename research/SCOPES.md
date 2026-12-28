@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 340 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 341 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69215,6 +69215,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
 **Authored scope assessment:** For principally polarized threefolds in genus g≥6, fix the analytic open before taking the multiplier large. Connected quotients exist for every sufficiently large integer. Under (F) fix the finite number of independent Ceresa classes before taking their common multiplier large. Each fixed multiplier gives finite rank.
+
+**Authored scope assessment:** In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).
 
 **Authored scope assessment:** For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.
 
@@ -119128,6 +119130,108 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional on the same unmarked point estimate as TQ5. The threshold can depend on m and the opens. No rank growth rate.
 
+### ARITH-G6-COMPLEMENTS
+
+[Simultaneous prescription of complementary Prym–Tyurin threefolds](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** Fix a principally polarized complex threefold A and nonempty analytic opens U in M₆ and V in A₃. For every sufficiently large integer n some C in U admits complementary embeddings of A and a B in V, both of multiplier n. Both fixed-map derivatives are invertible and both curve maps are unramified and birational onto their images after every isogeny.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Existence for all large integers by the full matrix construction. The variable complement is prescribed only up to the open V.
+
+### ARITH-G6-PRIMITIVE-GLUINGS
+
+[Equidistribution of primitive gluings at all integer multipliers](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** For positive n the integral symplectic similitudes of multiplier n in rank 12 with primitive first three pairs have D_n=|Sp₆(Z/n)| left integral symplectic cosets. After division by √n their counting measures divided by D_n converge locally to Haar measure of lattice covolume one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uniform on arbitrary finite block orbits as n tends to infinity. No rate of convergence.
+
+### ARITH-G6-JOINT-LIMIT
+
+[Product distribution of genus-six curves and complementary threefolds](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** For fixed principally polarized complex A of dimension three, count transverse connected quotients onto A at multiplier n by maps. On M₆ × A₃ the joint counting measures divided by D_n converge against compactly supported continuous tests to the product of (6) and invariant Siegel volume with stabilizers. Requiring both good nets gives the same limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local limit with both signs counted. No claim about total mass at the cusps or positive-dimensional intersections.
+
+### ARITH-G6-PRIME-CURVES
+
+[Full prime exponent by a binary Hom form for End(A)=Z](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** For fixed principally polarized complex A of dimension three with End(A)=Z and nonempty analytic opens U in M₆ and V in A₃, every sufficiently large prime p gives ≫ p^21 nonisomorphic curves in U with the complementary embeddings of G6.1 and B in V.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate elementary multiplicity argument using TQ2a. Does not require the composite distribution or André–Pink–Zannier.
+
+### ARITH-G6-DISTINCT-CURVES
+
+[Distinct-curve asymptotics for every simple target in genus six](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** For a fixed simple principally polarized complex threefold A, outside a proper algebraic set the complement has no map to A and the quotient multiplicity equals |Aut(A,λ_A)|. The transverse pair limit is (5) divided by this order. In relatively compact open products with null boundaries (7) holds for distinct curves as n→∞ through all integers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** No restriction on End(A) for simple A. The lower bound holds in arbitrary open products by shrinking.
+
+### ARITH-G6-CERESA
+
+[Density-one Ceresa independence in prescribed windows under mixed finiteness](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** Assume (F) for genus six and a fixed m. Independent uniform draws by transverse maps from m fixed relatively compact open products in M₆ × A₃ with null boundaries and common multiplier n give distinct curves satisfying TQ5 with probability tending to one. For simple A this holds for sampling by distinct curves.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open).
+
+**Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
+
+**Verification limits:** Conditional on the unmarked point estimate for this m. No claim of a growth rate for the rank or a measure on the Griffiths group.
+
+### ARITH-G6-NONSIMPLE
+
+[Distinct-curve asymptotics for nonsimple targets under mixed finiteness](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
+
+**Exact scope:** For a nonsimple principally polarized complex threefold A, (F) at genus six for the second power implies the distinct-pair limit and distinct-curve asymptotic (7).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension (open).
+
+**Conditional assumptions:** Mixed Hodge point exception (F) on the unmarked Ceresa systems, including zero period dimension.
+
+**Verification limits:** Conditional extension using the pair of exceptional curves. The simple case has an unconditional proof.
+
 ### ARITH-HECKE-THREE-PRIMARY-MIXED
 
 [The mixed Cassels–Tate block for every negative twist in the inert progression](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
@@ -123002,6 +123106,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).
+- **VERIFY-ARITH-G6-COMPLEMENTS** (verification; open): Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
 - **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
@@ -123270,6 +123375,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
+- **VERIFY-ARITH-G6-COMPLEMENTS — verification; open.** [Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.](arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md)
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
 - **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
