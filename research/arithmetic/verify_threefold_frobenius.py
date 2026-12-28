@@ -4,7 +4,9 @@ from dataclasses import dataclass
 from fractions import Fraction as Q
 from functools import cache
 from itertools import product
-from math import isqrt, prod
+from math import gcd, isqrt, prod
+
+from verify_threefold_tensor import rational, spectrum
 
 
 @dataclass(frozen=True)
@@ -214,9 +216,9 @@ def check_square_classes():
     print("square-class failures for p = 1 mod 24 through 3000:", missed)
 
 
-def survivors(threshold, erh, include_ramified=True):
+def survivors(threshold, erh, include_ramified=True, *, bound=599):
     kept = []
-    for q in primes(127, 599):
+    for q in primes(127, bound):
         for n in (2, 3, 4, 5, 6, 7, 8, 12):
             if q % n not in (1, n-1) or (n >= 7 and q % n == 1):
                 continue
@@ -228,6 +230,81 @@ def survivors(threshold, erh, include_ramified=True):
             if gap.positive():
                 kept.append((q, n))
     return kept
+
+
+def curve_test(h, roots):
+    # Recover fixed points by subgroup Riemann-Hurwitz, then the numbers
+    # of orbits with each exact stabilizer. A cyclic cover cannot branch once.
+    fixed, orbits = {}, {}
+    for d in range(2, h + 1):
+        if h % d:
+            continue
+        twice_genus = sum(c for z, c in roots.items() if z % d == 0)
+        assert twice_genus % 2 == 0
+        ram = 4 - d * (twice_genus - 2)
+        phi = sum(gcd(j, d) == 1 for j in range(1, d))
+        ram -= sum(fixed[d // gcd(j, d)] for j in range(1, d) if gcd(j, d) > 1)
+        assert ram % phi == 0
+        fixed[d] = ram // phi
+    if h == 12 and len(roots) == 6 and all(gcd(z, h) > 1 for z in roots):
+        assert (fixed[2], fixed[3], fixed[4]) == (0, 2, 2)
+    for d in reversed(fixed):
+        points = fixed[d] - sum(c * (h // e) for e, c in orbits.items() if e % d == 0)
+        if points < 0 or points % (h // d):
+            return False
+        orbits[d] = points // (h // d)
+    if sum(orbits.values()) == 1:
+        assert h == 6 and orbits == {6: 0, 3: 1, 2: 0}
+        return False
+    return True
+
+
+def check_geometry():
+    shapes, smooth = {}, set()
+    for h in range(1, 31):
+        for x, y in product(range(h), repeat=2):
+            m, n = h // gcd(h, x), h // gcd(h, y)
+            if n < 6 or gcd(h, x, y) != 1:
+                continue
+            roots = spectrum(h, x, y)
+            if not rational(h, roots):
+                continue
+            orders = tuple(sorted(h // gcd(h, z) for z in roots.elements()))
+            assert shapes.setdefault((m, n), orders) == orders
+            if curve_test(h, roots):
+                smooth.add((m, n))
+            if n >= 7 or m == 4:
+                assert len(roots) == 6 and all((-z) % h in roots and 2*z % h for z in roots)
+                # Odd inverse action modulo n (modulo 12 for n=6) inverts
+                # every label modulo the full inertia order, including h=14.
+                modulus = 12 if n == 6 else n
+                for a in range(1, 2*h, 2):
+                    if (a+1) % modulus == 0:
+                        assert (a+1) % h == 0
+    assert shapes == {
+        (1, 6): (1, 1, 6, 6, 6, 6), (2, 6): (2, 2, 3, 3, 3, 3),
+        (3, 6): (2, 2, 3, 3, 6, 6), (4, 6): (4, 4, 12, 12, 12, 12),
+        (6, 6): (1, 1, 3, 3, 6, 6), (7, 7): (7,)*6, (14, 7): (14,)*6,
+        (4, 8): (4, 4, 8, 8, 8, 8), (4, 12): (3, 3, 4, 4, 6, 6)}
+    assert smooth == {(4, 6), (7, 7), (14, 7), (4, 8)}
+    print("order pairs with n >= 6 passing the curve tests:", sorted(smooth))
+
+
+def check_geometric_ranges(base):
+    pairs = survivors(ERH, True, False, bound=661)
+    assert pairs == base + [(601, 7), (607, 8), (643, 7), (647, 6),
+                            (647, 12), (659, 6), (661, 6)]
+    assert survivors(UNCONDITIONAL, False, False, bound=157) == [(127, 8), (139, 7), (157, 6)]
+    sixth = ERH.scale(Q(6, 5))
+    assert (sixth - log(Q("630.56"))).positive() and (log(Q("630.57")) - sixth).positive()
+    assert primes(631, 646) == [631, 641, 643]
+    margin = log(647).scale(Q(5, 6)) - ERH - weight(647, 2).scale(Q(1, 6))
+    margin.between("0.01809", "0.01810")
+    assert all((q+1) % n == 0 for q, n in pairs if n >= 7)
+    assert [(q, n) for q, n in pairs if n != 12][0] == (479, 8)
+    assert [(q, n) for q, n in pairs if n < 7] == [(647, 6), (659, 6), (661, 6)]
+    assert [q % 12 for q in (647, 659, 661)] == [11, 11, 1]
+    print("first ERH pairs for smooth, no superspecial fibre, both: (479,8), (647,6), (661,6)")
 
 
 def check_ranges():
@@ -259,6 +336,7 @@ def check_ranges():
     assert 901**5 < 290**6
     for q in [17, 53]:
         assert all(q % n != n-1 for n in (7, 8, 12))
+    check_geometric_ranges(base)
     print("ERH real term through 599:", base)
     print("first pairs with non-even spectra through 5 and 23:",
           survivors(three, True)[0], survivors(nine, True)[0])
@@ -271,4 +349,5 @@ if __name__ == "__main__":
     check_boundary()
     check_simultaneous_example()
     check_square_classes()
+    check_geometry()
     check_ranges()

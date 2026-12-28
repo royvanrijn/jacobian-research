@@ -16,6 +16,14 @@ data. Under ERH, non-even spectra at 2, 3 and 5 give uniformity for
 one additive prime below 503, and non-even spectra through 23 give it
 below 599. The weighted test also applies to several fixed primes.
 
+At the additive prime, a genus-three curve acquiring smooth reduction
+rules out order twelve. For the surviving orders 7, 8 and 12 on the
+orthogonal factor of a general threefold, Frobenius forces superspecial
+reduction. Under ERH this gives uniformity below 479
+for Jacobians of curves acquiring smooth reduction, below 647 in
+the absence of superspecial potential good reduction, and below 661
+with both restrictions. See [the geometric ranges](#uniformity-from-the-special-fibre).
+
 We work in the [threefold alternative](ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 for [Goel, Conjecture 8.1](https://hexagonmath.org/pdf/2612.04096v3#page=19).
 The [normalization and fixed-support arguments](ABELIAN_THREEFOLD_TENSOR_TESTS.md)
@@ -490,30 +498,267 @@ Euler product derivative. In particular this contribution is bounded.
 To exploit much larger supports one needs smaller orders at enough
 primes, tighter ramification bounds, or a further global argument.
 
+## Geometry at the additive prime
+
+Work locally at \(q>7\), \(q\ne p\), in the tensor case. Let \(s\)
+generate the tame inertia image modulo the subgroup acting unipotently.
+As in the [inertia table](ABELIAN_THREEFOLD_TENSOR_TESTS.md#additive-reduction-and-inertia-orders),
+let \(m,n\) be the semisimple orders on \(U,W\), respectively.
+The full semistability quotient has order \(h=\operatorname{lcm}(m,n)\).
+We use the table on the **rational** Tate module \(V_p A\).
+Indeed the prime-to-\(p\) roots of unity of order dividing \(h\) reduce
+injectively, so the residual tensor labels determine all multiplicities
+in the rational inertia polynomial. No characteristic-zero tensor
+decomposition is assumed.
+
+### Smooth curve quotients
+
+**Proposition (Smooth genus-three reduction).**
+
+If \(A_{\mathbb Q_q}\) is the Jacobian of a genus-three curve
+acquiring smooth proper reduction, then \(n=12\) is impossible.
+If \(n=6\), one necessarily has \(m=4\), \(h=12\), and the inertia
+polynomial is \(\Phi_4\Phi_{12}\).
+
+Take a finite Galois extension giving smooth reduction. Write \(X\)
+for the smooth geometric special fibre. By
+[Dokchitser–Dokchitser–Morgan, Theorem 1.5, (1.2) and Remark 4.9](https://arxiv.org/pdf/1809.10208v2#page=2),
+the model carries the semilinear action, and the geometric inertia
+action on \(V_p A\) is that on \(V_p J(X)\). Indeed the smooth model
+is minimal regular, its dual graph is a point, and inertia acts
+trivially on the residue field. Thus the action comes from actual
+automorphisms of \(X\).
+
+For a finite subgroup \(H\) of these automorphisms, the invariant
+dimension is \(2g(X/H)\). On Jacobians the quotient map \(\pi\)
+satisfies \(\pi_*\pi^*=[|H|]\) and
+\(\pi^*\pi_*=\sum_{\sigma\in H}\sigma\), by pulling and pushing
+divisors with stabilizer multiplicities. Apply this on rational Tate
+modules. In particular the finite action is faithful there. Any
+nontrivial kernel would give a quotient of genus three and degree
+greater than one, impossible by
+[Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1B)
+even with wild ramification. Since inertia acts through a finite
+group, its unipotent subgroup now acts trivially. Hence \(s\) acts
+on \(X\) with order exactly \(h\), prime to \(q\).
+
+Write \(H_d\) for the subgroup of order \(d\mid h\) and \(f_d\)
+for the number of geometric points fixed by it when \(d>1\).
+Its invariants count exactly the characters of order dividing \(h/d\),
+with multiplicity, since \(H_d=\langle s^{h/d}\rangle\).
+The tame formula for \(H_d\) is
+\[
+ 4=d(2g(X/H_d)-2)+\sum_{e\mid d,\, e>1}\varphi(e)f_e.              \tag{5}
+\]
+Indeed a point contributes once per nonidentity element of its
+stabilizer. This is the short-orbit method used in the classification
+of large cyclic actions by
+[Dionigi–Giulietti–Timpanella, Theorem 1(I) and §2](https://arxiv.org/pdf/2410.13590v1#page=3).
+That classification treats \(h\ge 2g+1\) in odd characteristic,
+including tame order twelve. We test the specific representation
+directly, also for order six.
+
+For \(n=12\) one has \(m=4\), \(h=12\), with polynomial
+\(\Phi_3\Phi_4\Phi_6\). The involution \(s^6\) fixes **both** the
+order-three and order-six summands. Thus its quotient has genus two
+and \(f_2=0\). The order-three subgroup fixes only the order-four
+summand, giving quotient genus one and \(f_3=2\). But \(s^3\)
+permutes those two points, so its square \(s^6\) fixes both.
+This contradiction rules out the representation. Equivalently,
+\(H_4\) would act freely with quotient genus one, contradicting (5).
+
+For \(n=6\) the possible \(m\)'s are \(1,2,3,4,6\). For \(m\ne4\)
+one has \(h=6\). Reading the six eigenvalue orders from the tensor
+labels gives the following table. Exponents denote multiplicities.
+
+| \(m\) | Orders | \(g(X/H_6)\) | \(f_2\) | \(f_3\) | \(f_6\) required by (5) |
+|---|---|---|---|---|---|
+| 1 | \(1^2,6^4\) | 1 | 4 | 2 | \(-2\) |
+| 2 | \(2^2,3^4\) | 0 | 0 | 2 | 6 |
+| 3 | \(2^2,3^2,6^2\) | 0 | 4 | 2 | 4 |
+| 6 | \(1^2,3^2,6^2\) | 1 | 0 | 2 | 0 |
+
+Only the last row satisfies \(0\le f_6\le\min(f_2,f_3)\).
+There the only ramification consists of the two points fixed by
+\(H_3\), forming one orbit of length two. This gives just one branch
+point on \(X/H_6\), impossible for a tame cyclic cover. Indeed over
+the algebraically closed constants the function field extension has
+the form \(z^6=b\). To see this, diagonalize a generator on the
+extension over the base field of functions. Its eigencharacters form
+a subgroup by multiplication and inversion and must separate the
+group, so a primitive eigenvector generates. At a point of the base
+the completed local units have sixth roots by Hensel's lemma.
+Ramification thus occurs exactly when the valuation of \(b\) is
+nonzero modulo six, which cannot hold at just one point since
+\(\operatorname{div}(b)\) has degree zero. Finally \(m=4\) gives
+orders \(4,4,12,12,12,12\), proving the claim.
+
+The smoothness hypothesis matters. Over \(\overline{\mathbb F}_q\)
+take the elliptic curves \(E:y^2=x^3+1\) and \(D:y^2=x^3-x\).
+On \(E,D,E\) take respectively
+\((x,y)\mapsto(\zeta_3 x,y),(-x,iy),(\zeta_3 x,-y)\) with \(\zeta_3\)
+primitive. These origin-preserving automorphisms have orders \(3,4,6\)
+also on the Tate modules, since a nonzero elliptic endomorphism has
+finite kernel. Each has determinant one by the Weil pairing, so the
+product has the excluded polynomial. Conversely smoothness alone
+does allow the order-eight spectrum. On \(y^2=x^8-1\) the rotation
+\(x\mapsto\zeta_8 x\) fixes \(y\). Its quotient is rational, as is
+the quotient by its square, while the involution gives the genus-one
+curve \(y^2=t^4-1\), \(t=x^2\). The invariant dimensions and
+rationality give \(\Phi_4\Phi_8\). These are geometric examples only.
+
+### Frobenius on inverse characters
+
+**Proposition (Superspecial reduction).**
+
+Suppose \(n\in\{7,8,12\}\) and \(q\equiv-1\bmod n\). Then \(A\)
+acquires good reduction over \(L=\mathbb Q_q(q^{1/h})\). Every
+arithmetic Frobenius lift \(P\) at \(q\) satisfies
+\[
+               P^2=-q\,\mathrm{id}\quad\text{on }V_p A.          \tag{6}
+\]
+The good fibre of \(A_L\) over \(\mathbb F_q\) has polynomial
+\((X^2+q)^3\) and is superspecial, hence supersingular. The same conclusions
+hold if \(m=4,\ n=6\) and \(q\equiv-1\bmod12\).
+
+Here are the full data, including the possible doubling of order seven.
+
+| \(n\) | \(m\) | \(h\) | Inertia polynomial |
+|---|---|---|---|
+| 7 | 7 or 14 | \(m\) | \(\Phi_m\) |
+| 8 | 4 | 8 | \(\Phi_4\Phi_8\) |
+| 12 | 4 | 12 | \(\Phi_3\Phi_4\Phi_6\) |
+| 6 | 4 | 12 | \(\Phi_4\Phi_{12}\) |
+
+In each row the eigencharacters are distinct and none is self-inverse.
+By the [toric square in the inertia polynomial](ABELIAN_THREEFOLD_TENSOR_TESTS.md#additive-reduction-and-inertia-orders),
+the potential toric rank is zero. Over a field of semistability the
+fibre is therefore good. The semistability subgroup acts trivially
+on \(V_p A\) by the inertia filtration, whose only nonzero piece
+is the abelian part. By Eisenstein, \(L\) is totally and tamely
+ramified of degree \(h\). Its inertia has index \(h\) in the original
+inertia and contains wild inertia, hence equals that subgroup by
+procyclicity of tame inertia. Good reduction over \(L\)
+follows from [Serre–Tate, Theorem 1](sources/serre-tate-good-reduction-1968.pdf).
+This does not require \(L/\mathbb Q_q\) to be Galois.
+
+In every row \(q\equiv-1\bmod h\), including \(h=14\) since \(q\)
+is odd. Thus \(PsP^{-1}=s^q=s^{-1}\) on \(V_p A\). Over
+\(\overline{\mathbb Q}_p\) each eigenline pairs perfectly with its
+inverse line and is orthogonal to the others, by the alternating
+pairing of a polarization over \(\mathbb Q_q\). The multiplier on
+inertia is one and that of \(P\) is \(q\). If \(v,w\) span an
+inverse pair, write \(Pv=aw,\ Pw=bv\). Then
+\[
+       q\langle v,w\rangle=\langle aw,bv\rangle
+                       =-ab\langle v,w\rangle.
+\]
+Thus \(ab=-q\), giving (6) and polynomial \(X^2+q\) on each pair.
+The sign uses the alternating form. This calculation takes place in
+characteristic zero.
+
+Choose \(P\) in \(G_L\), possible since the residue degree is one.
+By equivariant specialization of prime-to-\(q\) torsion
+(Serre–Tate, §1, Lemma 2, p. 495), it acts as the \(q\)-power
+Frobenius of the good fibre. This identifies the polynomial over
+\(\mathbb F_q\) without descending the inertia automorphisms to
+that field. Each root has valuation \(1/2\) for \(v_q(q)=1\),
+so all six Newton slopes are \(1/2\). More strongly,
+[Yu, Lemma 2.2 and its proof](https://arxiv.org/pdf/1004.0120v2#page=4)
+applies over this **prime** field. Frobenius squares to multiplication
+by \(-q\), so Frobenius and Verschiebung have the same image on the
+Dieudonné module and the \(a\)-number is three. The geometric fibre
+is isomorphic, as an unpolarized variety, to a product of supersingular
+elliptic curves. Any other field of good reduction gives the same
+geometric fibre, by base change to a common extension and uniqueness
+of the good model.
+
+### Uniformity from the special fibre
+
+**Theorem (Geometric ranges at one additive prime).**
+
+Let \(A/\mathbb Q\) be an abelian threefold with
+\(\operatorname{MT}(A)=\operatorname{GSp}_6\), semistable outside
+at most one prime \(q\). In each row below there is an absolute
+\(B\) such that the image on \(A[p]\) equals
+\(\operatorname{GSp}_6(\mathbb F_p)\) for every \(p>B\).
+Impose the indicated condition only if there is an additive prime.
+The bounds on \(q\) are strict. No auxiliary good primes are required.
+
+| Condition at \(q\) | Without ERH | With Dedekind ERH |
+|---|---|---|
+| Jacobian over \(\mathbb Q_q\) of a curve acquiring smooth reduction | \(q<127\) | \(q<479\) |
+| No superspecial potential good reduction | \(q<157\) | \(q<647\) |
+| Both conditions | \(q<157\) | \(q<661\) |
+
+The second condition includes nonsupersingular potential good
+reduction, supersingular but nonsuperspecial potential good reduction,
+and positive potential toric rank. In the first row the smoothness
+condition refers to the **curve**. Potential good reduction of its
+Jacobian alone does not ensure this.
+
+Use the same global inputs and subsequence argument as in
+[Larger fixed supports](#larger-fixed-supports). Everywhere semistable
+reduction and \(q<127\) are covered already. In an unbounded sequence
+of exceptions we can fix \(q,n\) with \(127\le q\le661\), hence
+eventually \(p\ne q\). Use only the real term in (3) and the displayed
+congruence, parity and split tests there. Under ERH the list through
+599 gains exactly
+\[
+  (601,7),(607,8),(643,7),(647,6),(647,12),(659,6),(661,6)
+\]
+through 661. In particular order six requires \(q\ge631\), since
+\(\exp(6C/5)\in(630.56,630.57)\). The primes 631, 641 and 643 all
+fail \(q\equiv\pm1\bmod12\). At 647 for order six the logarithmic excess
+\((5/6)\log q-C-w(q,2)/6\) is still greater than \(0.01809\).
+Without ERH the list through 157 is exactly
+\((127,8),(139,7),(157,6)\).
+
+The smooth case deletes every order twelve, leaving \((479,8)\)
+as the first ERH pair. Orders seven, eight and twelve all have
+inverse Frobenius action after the split test, so (6) deletes them
+under the second condition. With both conditions, the order-six
+possibilities at 647 and 659 have \(m=4\) and \(q\equiv-1\bmod12\),
+and (6) deletes them too. At 661 the sign is positive and the
+[split lemma](ABELIAN_THREEFOLD_TENSOR_TESTS.md#frobenius-when-the-tame-action-splits)
+does not treat \(n=6\).
+This proves the ranges. The first pairs left by these tests are
+numerical boundaries, with no assertion of global realization or
+optimality. In particular at 359 all 648 good and 1320 total formal
+triples are excluded under **either** geometric restriction at the
+additive place, regardless of the spectra at 2, 3 and 5.
+
 ## Evidence and open step
 
 Run `python3 research/arithmetic/verify_threefold_frobenius.py` from the
 repository root with assertions enabled. The checker uses only the
-standard library. It checks the quadratic table by arithmetic modulo
-the four quadratics, the even cases, the example at 16921, the order lists and triple counts,
+standard library and the spectrum routines in
+[the inertia checker](verify_threefold_tensor.py). It checks the quadratic table
+by arithmetic modulo the four quadratics, the even cases, the example
+at 16921, the order lists and triple counts,
 the prime-field test on small primes, and the discriminant comparisons
 by rational intervals. Only the finite range comparisons require
-numerical certification. The square-class examples are checks on a
-proof valid outside a finite set.
+numerical certification. For the geometric ranges it re-enumerates
+the rational tensor labels up to inertia order 30, checks the inverse
+pairs and compares the quotient genera with all possible short-orbit
+counts. It rejects the single branch point at order six. The
+square-class examples check a proof valid outside a finite set.
 
 The internal CPython 3.12.3 run gave 648 good triples and 1320
 including the formal rank-two options. It found 1129 as the only
 simultaneous failure among primes congruent to 1 modulo 24 through
-3000 and reproduced the ranges through 599. The checker uses the
-atanh series for logarithms and Machin's formula for pi. It encloses
-Euler's constant by subtracting the trapezoidal correction from
+3000 and reproduced the ranges through 661, including the first
+remaining orders 8, 6 and 6 in the three geometric ERH rows.
+The checker uses the atanh series for logarithms and Machin's formula for pi.
+It encloses Euler's constant by subtracting the trapezoidal correction from
 the harmonic sum at 100000, with the remaining error below
 \(100000^{-2}\) by summing the second-derivative error on each
 unit interval. No independent review, formal verification or proof
 of the imported results is claimed.
 
-The remaining 359 problem is to rule out the joint local patterns
-globally, or get more weight elsewhere. The
+At 359 the remaining problem concerns superspecial potential reduction
+outside the smooth curve case. One still needs to rule out the joint
+local patterns globally or get more weight elsewhere. The
 [weight-two witness](ABELIAN_THREEFOLD_TENSOR_TESTS.md#the-modular-factor-over-the-rationals)
 has \(a_2,a_3,a_5\) all zero modulo the same place over \(p\).
 Indeed the toric test gives \(r_\ell(p)=0\) in the surviving ranks

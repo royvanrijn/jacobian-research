@@ -68949,7 +68949,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
-**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH.
+**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
@@ -115989,6 +115989,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal CPython 3.12.3 interval checks through 599. The ERH rows use the imported Dedekind statement without independent replay. No effective cutoff on p.
 
+### ARITH-SERRE-SMOOTH-CURVE
+
+[Smooth genus-three fibres exclude order twelve and restrict order six](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** In the threefold tensor case at q>7 different from p, suppose A over Q_q is the Jacobian of a curve acquiring smooth reduction. For inertia orders m on U (semisimple part) and n on W, n=12 is impossible and n=6 requires m=4 with polynomial Φ₄Φ₁₂.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written equivariant specialization, quotient and cyclic cover argument. Internal CPython 3.12.3 checks of invariant dimensions, fixed points and orbit counts.
+
+### ARITH-SERRE-SUPERSPECIAL
+
+[Inverse Frobenius action forces superspecial potential reduction](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** In the threefold tensor case at q>7 different from p with n=7,8,12 and q=−1 mod n, or m=4, n=6 and q=−1 mod 12, every arithmetic Frobenius lift squares to −q on V_p A. Over Q_q(q^(1/lcm(m,n))) reduction is good with polynomial (X²+q)³ over F_q and superspecial geometric fibre.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written rational Tate module and descent argument with Yu Lemma 2.2. Internal CPython 3.12.3 checks of orders and inverse pairs only.
+
+### ARITH-SERRE-NO-SUPERSPECIAL-157
+
+[Uniform threefold images below 157 without superspecial reduction](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** For full Mumford–Tate abelian threefolds over Q semistable outside at most one additive prime q<157, excluding superspecial potential good reduction there, the image on A[p] is GSp₆(F_p) uniformly for sufficiently large p. No ERH required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 interval check through 157 with the unconditional real term. Uses the existing uniform threefold alternative and fixed-support inputs.
+
+### ARITH-SERRE-GEOMETRIC-RANGES
+
+[Threefold uniformity from reduction geometry under ERH](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+
+**Exact scope:** Assume Dedekind ERH. For full Mumford–Tate abelian threefolds over Q semistable outside at most one additive prime q, the image on A[p] is GSp₆(F_p) uniformly for sufficiently large p if q<479 and A over Q_q is a Jacobian of a curve acquiring smooth reduction, if q<647 and superspecial potential good reduction at q is excluded, or if q<661 and both conditions hold. Includes nonsupersingular potential good reduction in the second row.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 interval checks through 661. The global inputs and the ERH hypothesis are retained. The bound on p is ineffective.
+
 ### ARITH-ZHENG-MIXED-INDIVIDUAL
 
 [Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65](arithmetic/ZHENG_MIXED.md)
@@ -119571,7 +119627,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
-- **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.
+- **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments and the descent to superspecial reduction.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.
@@ -119800,7 +119856,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.](arithmetic/ABELIAN_TORSION_GROWTH.md)
-- **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density and both discriminant normalizations.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+- **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments and the descent to superspecial reduction.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
 - **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the use of Theorem 7.3 on the joint systems, the left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat coefficient extension. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
