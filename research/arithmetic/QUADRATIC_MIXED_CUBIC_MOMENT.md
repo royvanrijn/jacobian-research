@@ -14,13 +14,14 @@ number one. Thus the mixed bound
               \limsup_X\mathbf E_X AB<1/6                         \tag{1}
 \]
 is equivalent to a limsup below \(7/3\) for this biquadratic mean.
-The [unitary average](QUADRATIC_UNITARY_AVERAGE.md) gives the
-stronger upper bound \(1/36\) for the mixed limsup, using the
-preprint inputs below. Thus the biquadratic limsup is at most
-\(16/9\), and the discrepancy criterion below gives lower density
-at least \(25/252\) in each direction \(A>0,B=0\) and \(B>0,A=0\).
-These are internal written results. Equality and the all-plane
-comparison remain open here.
+The [unitary average](QUADRATIC_UNITARY_AVERAGE.md#the-matching-lower-bound)
+gives the exact mixed limit \(1/36\) and biquadratic mean \(16/9\)
+using the preprint inputs below. The discrepancy criterion then gives
+lower density at least \(25/252\) in each direction \(A>0,B=0\)
+and \(B>0,A=0\). The [fixed multiplier extension](QUADRATIC_UNITARY_AVERAGE.md#fixed-positive-multipliers)
+uses the fundamental discriminant of the partner field.
+These are internal written arguments. Independent review and the
+all-plane comparison remain open.
 
 ## What the two margins imply
 
@@ -126,7 +127,7 @@ of cubes bound both variables on this region. Write
 \]
 In particular (1) is equivalent to
 \(\lim_{R\to\infty}\limsup_{X\to\infty} T_R(X)<4/3\).
-Independence would predict \(1/2\) for this last limit.
+The unitary argument gives \(T_R(X)\to1/2\) for each fixed \(R\).
 
 *Proof.* The identity lattice contributes zero for fixed \(R\) and
 large \(\Delta\), since a nonrational integer has embeddings separated
@@ -330,8 +331,9 @@ An inert prime dividing the moving squarefree part contributes
 The [cusp estimates](QUADRATIC_UNITARY_AVERAGE.md#short-vectors)
 and [mass calculation](QUADRATIC_UNITARY_AVERAGE.md#the-constant)
 give \(\limsup_X T_R(X)\le1/2\) for each fixed \(R\).
-The upper bound uses positivity when dropping the large-prime
-fundamentality conditions.
+The [conductor sieve](QUADRATIC_UNITARY_AVERAGE.md#removing-large-conductor-primes)
+recovers the matching lower bound after imposing auxiliary splitting
+conditions on the compact average.
 
 ## Exact finite test
 

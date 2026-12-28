@@ -1467,6 +1467,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-SERRE-MARKED-CUBIC-RANGES | proved | sufficient inclusive ceiling for the product of additive primes | Full Mumford–Tate hyperelliptic genus-three Jacobians over Q with a rational Weierstrass point, nonzero rational three-torsion and potential smooth curve reduction at all additive primes q, all q>7.; {"hypotheses": "Dedekind ERH"} | upper: 3159 |  |
 | ARITH-HECKE-UNIFORM-ODD-ISOGENY | proved | least sufficient two-power Selmer height for odd-degree isogeny detection | [K:Q]≤d, all elliptic curves, all common quadratic twists, no image restriction; {"a": "ack(6,11)", "d": "positive degree bound"} | upper: floor(log_4((ad)^a)) |  |
 | ARITH-QUADRATIC-UNITARY-UPPER-BOUND | proved | limsup mean M(D)M(8D) | squarefree 1<D≤X, D≡1 mod 4, X→∞ | upper: 1/36 |  |
+| ARITH-QUADRATIC-MIXED-CUBIC-LIMIT | proved | limiting mean M(D)M(8D) | squarefree 1<D≤X, D≡1 mod 4, X→∞ | exact: 1/36 |  |
+| ARITH-QUADRATIC-MIXED-CUBIC-LIMIT | proved | limiting mean biquadratic class group three-torsion size | squarefree 1<D≤X, D≡1 mod 4, X→∞ | exact: 16/9 |  |
+| ARITH-QUADRATIC-FIXED-MULTIPLIER | proved | limiting mean M(D)M(Δ) | positive fundamental D≤X in fixed positive-density congruence classes, D≠disc E, E=Q(√m) fixed real quadratic, Δ=disc Q(√mD), X→∞ | exact: 1/36 |  |
+| ARITH-QUADRATIC-FIXED-MULTIPLIER | proved | limiting mean biquadratic class group three-torsion size | positive fundamental D≤X in fixed positive-density congruence classes, D≠disc E, E=Q(√m) fixed real quadratic, Δ=disc Q(√mD), X→∞ | exact: (16/9)\|Cl(E)[3]\| |  |
 | ARITH-HECKE-THREE-SELMER-PROGRESSION | proved | Mean full three-Selmer size at t | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | exact: 6 |  |
 | ARITH-HECKE-THREE-SELMER-PROGRESSION | proved | Mean full three-Selmer size at 2t | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | exact: 22/3 |  |
 | ARITH-HECKE-THREE-SELMER-PROGRESSION | proved | Lower density of Selmer dimensions (2,1) | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | lower: 1/4 |  |

@@ -1,4 +1,13 @@
-# An upper bound for the mixed cubic moment by unitary averaging
+# Exact mixed cubic moments by unitary averaging
+
+For odd positive fundamental \(D>1\), the mean of \(M(D)M(8D)\)
+tends to \(1/36\). The [inert conductor count](#the-inert-conductor-count)
+and [lower bound](#the-matching-lower-bound) complete the upper
+estimate below. The [fixed multiplier theorem](#fixed-positive-multipliers)
+uses the fundamental discriminant of the partner field and allows
+a nontrivial auxiliary class group. These are internal written
+arguments using the indicated preprint results. Independent review
+of the transfer and the analytic estimates remains open.
 
 Use the notation and the preprint inputs of the
 [mixed moment reduction](QUADRATIC_MIXED_CUBIC_MOMENT.md). The group will be
@@ -14,8 +23,6 @@ discriminants \(1<D\le X\),
 \[
  \limsup_{X\to\infty}\mathbf E_X M(D)M(8D)\le 1/36 .
 \]
-This is an internal written argument using the cited v1 preprint.
-There is no matching lower bound here.
 
 Hereafter [B](sources/bhargava-ternary-cubic-2612.02815v1.pdf) means
 Bhargava, *Ternary cubic forms and the second moment of 3-torsion in
@@ -25,7 +32,7 @@ does not count the Hermitian pencils. The strategy is to remove high
 prime powers of the **mark** with the untwisted estimates before doing
 orthogonal averaging. We can then treat a fixed finite set of places by
 local sections, do the moving inert calculation at exponent one, and
-omit the large-prime discriminant sieve by positivity.
+omit the large-prime discriminant sieve by positivity for this upper bound.
 
 ## Cutting the level
 
@@ -1070,6 +1077,592 @@ is negligible). The family density is \(1/(3\zeta(2))\) by the
 squarefree sieve in \(1\bmod4\). Thus \(\limsup_X T_R(X)\le1/2\)
 for every fixed \(R\). Apply (4) of the reduction and let \(R\)
 increase to obtain \(1/3+6\limsup_X\mathbf E_X AB\le1/2\).
-This proves the upper bound. The discarded positive terms would
-need separate control for equality. In particular no asymptotic
-for the mixed moment or higher-plane comparison follows here.
+This proves the upper bound. We next recover the lower bound by a
+sieve on the invariant discriminant. Higher-plane comparisons remain
+separate.
+
+## The inert conductor count
+
+We give the missing estimate before doing the lower bound. In this
+section \(D=df^2\) can be nonfundamental, with \(d>1\) fundamental.
+At \(p>P\) dividing \(f\) put \(e=v_p(f), k=v_p(\mathrm{cont}\,F)\)
+and \(t=v_p(c)\in\{0,1\}\). Then \(2k\le e\). Fix the ordered pair
+in its rational orbit. Its local multiplicity is the orbital integral
+of the weighted lattice indicator divided by \(\mathrm{vol}(K_p)\).
+We may drop saturation for an upper bound.
+
+For comparison, subtract \(2e-2\) from
+\[
+ 2\lceil4k/3\rceil+\lfloor e/3\rfloor+\lfloor(e-2k)/3\rfloor .
+\]
+This excess is nonincreasing in \(e\) for fixed \(k\). For \(k=0\)
+it starts at zero at \(e=1\). At \(e=2k\) it is at most
+\((10-2k)/3\) and for \(k=1,2,3,4\) equals \(2,1,0,0\).
+For \(k=1\) the next two excesses are \(1,-1\), and for \(k=2\)
+the next is \(-1\). This verifies exactly the three exceptions
+to the provisional inequality. The next estimate bypasses that
+transfer altogether.
+
+**Proposition (Inert conductor multiplicity).**
+
+At an inert prime this multiplicity is
+\(\ll (1+e)^3 p^{b_t(k)}\), with an absolute constant, where
+\(a(l)=l-\mathbf1_{3\nmid l}\) for \(l\ge0\), and
+\[
+ b_0(k)=2a(k),\qquad
+ b_1(k)=\begin{cases}
+ 0&k=0,\\
+ 2&k=1,2,\\
+ 2a(k-1)+3&k\ge3 .
+ \end{cases}                                                     \tag{23}
+\]
+In particular the exponents for the proposed exceptions are
+
+| \((e,k)\) | \(t=0\) | \(t=1\) | permitted |
+|---|---:|---:|---:|
+| \((2,1)\) | 0 | 2 | 2 |
+| \((3,1)\) | 0 | 2 | 3 |
+| \((4,2)\) | 2 | 2 | 5 |
+
+*Proof.* Write \(O\) for the unramified quadratic integers and
+\(h\) for the Hermitian form. For \(t=0\) count self-dual column
+lattices \(T\). For \(t=1\) count vertices \(T\) of Gram exponents
+\((0,1,1)\) with graphs (9). The row kernel modulo \(p\) is
+\(pT^\#/pT\), so there is no further row choice. Indeed in unfolding
+one first chooses a self-dual lattice, then the line and graph
+there. Conversely, for a given \(T\) and graph, **all** self-dual
+overlattices give incidences. They correspond to null lines in
+\(T^\#/T\) with form \(p h\), so number \(p+1\). In each case
+\(T\) is the inverse image of the perpendicular to the corresponding
+null line in the overlattice modulo \(p\) (use \(pT^\#\) modulo
+\(p\) times the overlattice). The adapted bases give the same graph
+family by (9). Thus the \(p+1\) weights \(1/(p+1)\) give one per
+graph, even when \(p^2\mid D\). This argument uses no uniqueness
+for nonfundamental invariants. A nonintegral member at \(T\)
+determines the parameter since its lower numerator and upper row
+are both nonzero modulo \(p\). If the pair is integral we allow
+all \(p+1\) parameters.
+
+As in B, Proposition 27, choose the same \(\mathrm{SL}_2(\mathbf Z_p)\)
+basis \(X,Y\) for all lattices so that
+\[
+ \det(sX+wY)=m_0s^3+A sw^2+B_0 w^3,\qquad v_p(m_0)=k-t=l.
+\]
+A nonzero cubic modulo \(p>3\) has a nonzero value, and the shear
+eliminating the second coefficient is integral after removing
+content. We have \(X^3=m_0\). In (9) all products of two denominator
+parts vanish. Thus \(pX,pY,pX^2\) preserve \(T\). If \(l=-1\),
+\(X^{-1}=X^2/m_0\) preserves \(T\) and generates the maximal order
+of an Eisenstein cubic over the quadratic field. There are at most
+three fractional ideals up to homothety, and the Gram determinant
+fixes the scale. The matrix \(X\) is nonintegral by its determinant,
+giving the first case of \(b_1\).
+
+For \(l\ge0\) put \(R=O[X]\) and let \(S_X\) be the maximal order
+of its fraction algebra. This algebra is étale of degree three,
+acting in its regular representation. The length of \(S_X/R\)
+is \(a(l)\). Indeed the power discriminant has valuation \(2l\).
+For \(3\mid l\) the scaled unit root has separable polynomial modulo
+\(p\). Otherwise the cubic is totally tamely ramified of discriminant
+exponent two (put \(z=p^{-\lfloor l/3\rfloor}X\) and use
+\(z\) or \(z^2/p\) as uniformizer according as \(l\) is 1 or 2
+modulo three).
+
+Put \(I=RT\). At \(t=0\), \(I=T\). At \(t=1\) we claim
+\[
+ pI\subset T\subset I,\qquad h(I,I)\subset O,\qquad
+ I=T\ \text{or}\ \bigl(I=I^\#,\ \mathrm{length}_O(I/T)=1\bigr).
+                                                                    \tag{24}
+\]
+The first assertion follows from the power basis. Since \(R\) is
+closed under adjoints,
+\(h(I,pI)\subset h(T,pI)O\subset O\), where we take spans of
+pairing values. Thus \(pI\) is totally isotropic modulo \(p\)
+in \(T/pT\). The latter form has rank one, so every null vector
+is in its radical. Consequently \(h(T,pI)\subset pO\), and moving
+the order across the pairing again gives integrality on \(I\).
+The Gram determinant valuation there is
+\(2-2\,\mathrm{length}_O(I/T)\), proving (24).
+
+We include the count of \(I\), since a split estimate over
+\(\mathbf Q_p\) alone would not give it. Write \(J_X=S_X I\),
+\(a=a(l)\). We have \(p^a J_X\subset I\) and \(p^2YI\subset I\),
+so \(p^{a+2}YJ_X\subset J_X\). There are \(O((1+e)^2)\) possible
+\(J_X\) up to homothety. This is immediate in the totally ramified
+case. Otherwise use an unramified splitting ring, where the three
+coordinate ideals have exponents \(u_i\), determining the original
+ideal by descent. In this eigenbasis of \(X\), with eigenvalues
+\(\rho_i\), \(Y\) has zero diagonal by the vanishing of the traces
+of \(Y,XY,X^2Y\). Each
+\(v_p(Y_{ij})+u_j-u_i\ge-a-2\). If \(v_p(B_0)\le2e+2\), one of
+the two directed three-cycle products in \(\det Y\) has valuation
+at most \(2e+2\). Thus each of the three left sides on that cycle
+is also bounded above by \(2e+2+2(a+2)\). Otherwise
+\[
+ D/c^4=-4m_0 A^3-27m_0^2 B_0^2
+\]
+forces \(v_p(A)\le2e+1\). The three products \(P_i=Y_{jk}Y_{kj}\)
+for complementary indices sum to zero and
+\(A=-\sum\rho_iP_i\). At least two have valuation at most \(2e+1\).
+The opposite inequalities on these edges again confine two independent
+differences of the \(u_i\) to intervals of length \(O(1+e)\).
+This proves the claim uniformly in the mark.
+
+For fixed \(J_X\) the argument of B, Lemma 18 gives
+\(O((1+a)Q^a)\) possibilities for \(I\), with **\(Q=p^2\)**.
+Scale \(J_X\) to \(S_X\). In a lattice of colength \(j\) a fraction
+at least \(1-3/Q\) consists of units of \(S_X\), since each projection
+contains a unit. For such \(\xi\in I\), \(\xi^{-1}I/R\) is a
+submodule of length \(a-j\) in \(S_X/R\), which has at most two
+cyclic factors since \(1\) is primitive. Project to one factor.
+For projection length \(r\) the kernel is fixed by length, and
+there are at most \(Q^r\) lifts as graphs into the other factor
+modulo the kernel. Sum over \(r\), then integrate over \(\xi\)
+with \(S_X\) of volume one. Each \(I\) contributes
+\(\gg Q^{-j}\), proving the estimate after summing \(0\le j\le a\).
+Counting up to simultaneous homothety suffices since the allowed
+Gram determinant valuations of \(I\) are 0 or 2 and scaling by
+\(p\) changes that valuation by 6. This proves the bound for \(b_0\).
+
+For \(t=1,\ I=T\) there is only the possible parameter cost
+\(p+1\). If \(I\ne T\), \(X\) is nonintegral on \(T\), so the
+parameter is forced. In the self-dual \(I\) the lattice \(T\) is
+specified by a null line \(v\) modulo \(p\). In a basis
+\(e_1,e_2,e_3\) as in (9) with \(e_2\) lifting \(v\), the lower
+block of \(X\) on \(e_1,e_2,p e_3\) is integral. Hence
+\[
+                         h(v,Xv)=0\pmod p.                       \tag{25}
+\]
+If \(l=0,1\), \(X\) is nonscalar modulo \(p\) on \(I\), by trace
+zero and \(v_p(\det X)<3\). The polynomial count in (16) gives
+\(O(p^2)\) such lines. Explicitly the affine chart has three
+ground-field parameters, and (25) has degree at most four there.
+After splitting the Hermitian form, identically zero would imply
+\(wXv=0\) on the dense chart of \(wv=0\), hence on the entire
+incidence variety, forcing \(X\) scalar. The missing chart adds
+one line. For \(l\ge2\) allow all \(p^3+1\) lines. This proves
+(23). \(\square\)
+
+## Removing large conductor primes
+
+Keep the small-place tests and (8), but now require only that \(F\)
+be irreducible of nonsquare discriminant, with no fundamentality test
+above \(P\). On the support of the real test the **total weighted
+contribution with \(f>1\)** is
+\[
+                          \ll_{R,W,\Phi} Y^4/P .                 \tag{26}
+\]
+Here and below the weight for a fixed rational orbit includes all
+finite incidences. The constant in (26) is independent of \(P,b\).
+Indeed \(F\) is integral everywhere and \(D\) is odd and positive,
+so \(D=df^2\) with \(d>1\) odd fundamental and all primes of \(f\)
+above \(P\). At those primes \(c\) times each matrix product is
+integral in graph coordinates, after unramified extension if necessary.
+This makes \(x,y\) integral by the trace and commutator formulas.
+At \(p\nmid f\) the small tests or Proposition 10 and (9) give the
+primitive cube ideal condition in the field of discriminant \(8d\),
+and local multiplicity one on admissible fibres. Indeed off \(f\)
+the generator is \((y+cf\sqrt{8d})/2\), and unramified extension
+detects integrality, divisibility of ideal valuations by three and
+primitivity. The normalized orbital integrals at the small places
+are one even when the sections are averaged.
+
+For fixed \(d,f\) and content exponents, B, (62) counts the possible
+\(\mathrm{SL}_2(\mathbf Z)\)-classes of \(F\). Use B, Proposition 28
+**with fundamental discriminant \(8d\) and the same \(f\)** to count
+the marks. Its size bounds (56) hold with \(8D\) and a fixed enlarged
+constant. For each such choice there is at most one rational orbit
+by the torsor, whether or not a point exists. Its real integral
+is bounded, and the finite integral factors by unfolding. At split
+conductor primes use B, Proposition 27 directly. Thus after summing
+over content, the cost is at most
+\[
+ C h(d)h(8d)\prod_{p^e\Vert f} C_1(1+e)^{C_2}p^{L(e)},\qquad
+ L(e)=\begin{cases}
+ 0&e=1,\\
+ 2&e=2,\\
+ e&e=3,4,\\
+ \lfloor 4e/3+1\rfloor&e\ge5 .
+ \end{cases}
+\]
+In fact the two additional exponents from B, (62) and (63) are
+\(\lfloor(e-2k)/3\rfloor+\lfloor e/3\rfloor\le(2e-2k)/3\).
+For \(k=0\) the lattice exponent vanishes, and
+for \(k=1,2\) it is at most 2 and 3 respectively, including the
+split bound. For \(k\ge3\) it is at most \(2k+1\), giving a total
+at most \(4e/3+1\) since \(2k\le e\).
+For \(1\le e\le4\) the resulting maxima, using the
+actual floors for \(0\le k\le\lfloor e/2\rfloor\), are \(0,2,3,4\).
+For \(e\ge5\) we have \(4e/3+1\le 2e-2\).
+
+Cauchy–Schwarz and B, Theorem 4 give
+\(\sum_{d\le Z}h(d)h(8d)\ll Z\) on the odd fundamental family,
+using the two separate ranges \(Z,8Z\). Use \(Z\ll Y^4/f^2\).
+The sum of the local costs divided by \(p^{2e}\) over \(e\ge1\)
+is \(O(p^{-2})\) uniformly, since the excess saving grows linearly.
+The Euler product over \(p>P\) minus one is \(O(1/P)\). This proves
+(26) without using a mixed asymptotic.
+
+## The matching lower bound
+
+**Theorem (Exact mixed moment).**
+
+On the odd positive fundamental family,
+\[
+ \lim_{X\to\infty}\mathbf E_X M(D)M(8D)=1/36,\qquad
+ \lim_{X\to\infty}\mathbf E_X h(D)h(8D)=16/9 .                    \tag{27}
+\]
+The second expression averages the size of the class group three-torsion of
+\(\mathbf Q(\sqrt2,\sqrt D)\) in this parametrization.
+
+*Proof.* Keep (8) and the finite tests, including saturation at
+every moving prime. Take two disjoint finite sets of good odd
+primes below \(P\), of sizes \(n_3,n_{12}\). Require type (3) at
+some prime of the first set and separable type (1,2) at some prime
+of the second. Use the same nonnegative wedge test, with **no**
+further global tests on the plane. An irreducible reduction rules
+out a rational linear factor by primitive reduction. Type (1,2)
+forces the discriminant to be a nonsquare by the Frobenius action
+on the Vandermonde. Thus we can unfold this entire sum, say
+\(S_{\rm aux}(Y)\), without any reducible or cyclic stabilizers.
+For \(f=1\) the local ideal criterion and the orbital weights
+identify the sum with a subsum of \(S(Y)\), including the factor
+\(1/2\) for the two orientations. By (26)
+\[
+                     S(Y)\ge S_{\rm aux}(Y)-O(Y^4/P).            \tag{28}
+\]
+The auxiliary tests are clopen and invariant under local basis
+change. They can be imposed as a union of disjoint local patterns.
+
+We need only a lower estimate for \(S_{\rm aux}\). Insert the
+smooth height cutoff of the compact part with values in \([0,1]\).
+All remaining restrictions now belong to the theta function, so
+(10)–(11) and compact equidistribution give its Haar main term
+up to \(o_{P,b}(Y^4)\). We can restore the full **Haar** integral
+in this estimate. Indeed after transport to the fixed congruence
+quotient, the finite tests range over a finite list for fixed
+\(P,b\), and the real family is bounded by a common smooth
+annulus majorant. Its plane sum with the bounded local indices is
+integrable by the ordered-pair unfolding in [the mass calculation](#the-constant). Dominated
+convergence as \(c^\eta\to\infty\) is therefore uniform, and the
+sum of graph weights is \(O(Y^4)\). No estimate of the closed-orbit
+cusp for nonfundamental \(D\) is needed.
+
+Over \(p>P\) the product of the normalized factors lies between
+\(1-O(1/P)\) and \(1+O(1/P)\) on allowed levels. In the lower
+estimate retain the condition \(p^2\nmid c\) for all these primes.
+Within each fixed small-place residue class the allowed levels have relative density
+\(\prod_{p>P}(1-p^{-2})=1+O(1/P)\) by CRT through a fixed
+\(Q>P\), since at most \(CY\sum_{p>Q}p^{-2}\) levels up to \(CY\)
+are lost to larger primes. For this last limit the fixed periodic
+weight is bounded and \(P,b\) stay fixed. The same proof applies to
+the continuous real Riemann weight. Thus no uniform bound on the
+small-place functions as \(P,b\) vary is necessary.
+
+Now let \(b\to\infty\) at fixed \(P\). The normalized small-place
+integrals increase on the invariant side to the exact masses (22)
+with the stated splitting restrictions, by monotone convergence
+and the unit orbital integrals. The factor \(1-p^{-2}\) from the
+mark is independent of \(F\). By B, Lemma 11 and §11.3 the two
+success probabilities at a test prime are
+\[
+             \frac{p}{3(p+1)},\qquad \frac{p}{2(p+1)}
+\]
+respectively. Hence the fraction lost in the product is at most
+\((3/4)^{n_3}+(5/8)^{n_{12}}\) for \(p\ge3\).
+Let \(P\to\infty\) with both sizes tending to infinity. The product
+of the unrestricted small masses tends to \(2/(3\zeta(2)^3)\).
+Using exactly the real integral in [the mass calculation](#the-constant), (28) now gives
+\[
+ \liminf_Y S(Y)/Y^4\ge
+          \frac{1}{6\zeta(2)}\int\Phi(d)\,dd .
+\]
+This holds for every fixed \(R\). Smooth minorants of
+\([\epsilon,1]\) at \(Y=X^{1/4}\), followed by
+\(\epsilon\downarrow0\), give \(\liminf_X T_R(X)\ge1/2\).
+Together with the upper estimate this proves \(T_R(X)\to1/2\).
+By (4) of the reduction, letting \(R\to\infty\) gives
+\(\mathbf E_X(2A+6AB)\to1/2\). Since \(\mathbf E_X A\to1/6\)
+this gives the first limit. Expand \((1+2A)(1+2B)\) and use the two
+means \(1/6\) for the second assertion. \(\square\)
+
+## Fixed positive multipliers
+
+**Theorem (Fixed positive quadratic twist).**
+
+Fix a positive nonsquare rational multiplier, represented modulo
+squares by the squarefree integer \(m>1\). For positive fundamental
+\(D>1\) set
+\[
+ E=\mathbf Q(\sqrt m),\qquad \Delta=\mathrm{disc}\,\mathbf Q(\sqrt{mD}).
+\]
+Omit the possible \(D=\mathrm{disc}\,E\). In the family \(D\le X\),
+also with any fixed positive-density congruence restrictions on \(D\),
+\[
+ \mathbf E_X M(D)M(\Delta)\longrightarrow 1/36,\qquad
+ \mathbf E_X|\mathrm{Cl}(E(\sqrt D))[3]|
+       \longrightarrow \tfrac{16}{9}|\mathrm{Cl}(E)[3]| .          \tag{29}
+\]
+Here \(D\) is the sampling parameter. In particular there is no
+requirement that \(mD\) already be fundamental. For a square
+multiplier the two variables coincide and the mixed mean is \(7/36\)
+by B, Corollary 29(i) and the first moment.
+
+*Proof.* We detail the changes to the preceding argument. All fixed
+constants can now depend on the multiplier and the local family.
+
+### The two discriminants and the mark
+
+Partition the family by sufficiently fine residue classes at primes
+dividing \(2m\) and the given modulus. On each cell of positive
+density write
+\[
+ \Delta=rD,\qquad r=m a^2,\qquad a\in\mathbf Q_{>0},\qquad
+ \lambda=\sqrt m,\qquad c'=(a/m)c .
+\]
+Indeed at odd primes remove squares from the radicand and at two
+multiply its squarefree part by 4 unless it is \(1\bmod4\). These
+choices involve only bounded valuations and finitely many unit
+digits. Away from the prescribed primes \(r\) is a unit. The map
+to \(\Delta\) is injective and its image, with the rescaled cutoff,
+is another fixed local family, by applying the same twist twice.
+Thus both first moments are \(1/6\) for \(M\), by the congruence
+Davenport–Heilbronn input in the reduction (see also the proof
+of B, Corollary 29). The separate second-moment bounds still apply.
+
+Use (3)–(6) of the reduction with \(\Delta\) throughout the marked
+side, so the two real arguments of \(W\) now use \(r\) in place
+of 8. The only residue count to recheck is at 2. If \(2^i\Vert c\)
+with \(i\ge1\) then \(\beta\) is scalar modulo 2 in a maximal
+integral basis. Even norm forces \(\beta\in2\mathcal O_K\), so
+primitivity of the cube root ideal forces ramification and
+\(v_2(x)=1\). For \(i\ge2\) this gives \(v_2(4x^3)=5\) and
+\(v_2(\Delta c^2)\ge6\), impossible for \(y^2\). At \(i=1\)
+use the bounded count, and for odd \(x\) divide by four as before.
+Thus the short-mark argument and the cost of (8) hold on the cell,
+using B at \(\Delta\) and still cutting the **integer** \(c\).
+
+In the torsor use
+\[
+ F=c'\det(sU+wV'),\qquad x=m x_0,\qquad y=\lambda^3 y_0,
+\]
+where \(x_0,y_0\) use \(c'\) in B, Lemma 9. Then
+\(\lambda^3 c'=c\sqrt r\) and
+\((y_0+c'\sqrt D)/2=\beta/\lambda^3\). At a split finite place
+of \(E\), \(m\) is a unit and \(D,\Delta\) have the same local
+quadratic algebra and fundamental discriminant valuation. Hence
+\(a\) is a unit there too. Proposition 10 supplies the split local
+points exactly as before. At nonsplit places the anti-invariant
+Brauer class vanishes, and the same Hermitian classification gives
+one group \(H=\mathrm{PGU}(J)\). The real place splits. The displayed
+coordinates of the reduction now give
+\(\mathbb H^3\perp\langle-3,-m\rangle\), still of rational Witt
+index three. At the fixed primes use local sections on the cell
+with the maximal basis for \(\Delta\), allowing the fixed rational
+denominators of \(c'\). At good moving primes (9), (23) and the
+fundamental calculation are unchanged, with splitting determined
+by \(E\). In (10) the factor is \(|c'|^{-3}\) and we define \(dh\)
+using \(dx/y\) as there. This is again a rational normalization,
+a unit change at all good primes.
+
+### Summing the arithmetic quotients
+
+Use \(S=\mathcal O_E^3\) and \(L\) as before. It is important to
+sum over the finite double cosets
+\[
+ H(\mathbf A_f)=\coprod_i K g_i H(\mathbf Q),\qquad
+ K=\prod K_p,\qquad
+ \Gamma_i=H(\mathbf Q)\cap g_i^{-1}K g_i .
+\]
+Here is a finiteness argument. Lift to the isometry group as in
+the local construction. Its determinant maps onto the norm-one
+torus, split by acting on the middle coordinate. Norm-one finite
+ideles modulo integral units map to fractional ideals with opposite
+exponents at split places and zero exponents elsewhere. Each is
+\(\mathfrak a/\bar{\mathfrak a}\), and changing \(\mathfrak a\)
+by a principal ideal changes this ratio by an element of
+the rational norm-one torus. Thus finitely many determinants suffice,
+since the integral section preserves \(S_p\). For each remaining
+determinant representative, strong approximation for \(\mathrm{SU}\)
+absorbs the special unitary factor into a conjugate compact open
+subgroup and rational points. Projection gives the asserted
+finiteness. Take representatives trivial outside a fixed finite set
+and include that set below \(P\).
+
+Use the finite tests pulled back by \(g_i\) on the \(i\)-th real
+quotient, and integrate with \(dh_\infty\), summing the integrals.
+For a rational orbit, the cosets enumerated this way are precisely
+\(K\backslash H(\mathbf A_f)\), once each, since
+\(K g_i\gamma_1=K g_i\gamma_2\) exactly when
+\(\gamma_1\gamma_2^{-1}\in\Gamma_i\). The finite orbital integral
+is therefore still divided by \(\mathrm{vol}(K)\). For the main
+term the replacement for (11) is
+\[
+        \sum_i\mathrm{vol}_{dh_\infty}(H(\mathbf R)/\Gamma_i)
+                      \prod_p\mathrm{vol}_{dh_p}(K_p)=1.         \tag{30}
+\]
+Indeed the dual center still has the nontrivial inversion action.
+The pulled-back local integrals on the orthogonal side are identical
+by invariance. The embedding of \(H\) lifts over \(\mathbf Q\)
+to Spin by the odd central kernel, so the additional finite changes
+can themselves be used in the spin translations. Equivalently
+one can use a fixed enlarged base lattice and deeper fixed level
+at these finitely many places for all \(i\). For each \(i\) the
+volume argument after (11) applies since the special unitary
+subgroup with the prescribed compact conditions at the fixed
+places still realizes all moving line choices by strong approximation.
+The reverse indices there are unchanged and the other indices
+are bounded. Thus compact equidistribution, the Haar unfolding and
+the argument of (28) have exactly the normalization (30).
+
+### Uniformity of the upper cusp estimate for fixed \(E\)
+
+We give the arithmetic details for (12), which is needed on the
+upper side only. For estimates by nonnegative majorants one may
+pass from each \(\Gamma_i\) to its intersection with the projective
+image of the integral isometries of \(S\), at bounded index in both.
+Indeed the compact subgroups are commensurable. For the standard
+compact, a rational isometric lift sends \(S\) to \(\mathfrak b S\)
+for a norm-one ideal \(\mathfrak b\). Its class modulo principal
+ideals generated by norm-one elements has finitely many possibilities
+as in the determinant argument. The kernel consists of projectively
+integral isometries. Enlarge the fixed local supports by a common
+integer denominator, so (15), (19) can be estimated with the standard
+\(L\) at the fixed places. In detail the resulting lattice and the
+original are between fixed integer multiples of each other, uniformly
+in the moving choices. Lengths of primitive generators on any rational
+line or exterior line differ by bounded factors by intersection with
+that line. Membership counts for vectors are bounded by scaling
+into the enlargement. For primitive three-vectors take the primitive
+generator on the same line in the enlargement. There is at most one
+per orientation and regularity is unchanged. The polynomial truncation
+uses \(hS\) for the standard \(S\), with enlarged fixed denominators
+in the endomorphism test. The resulting majorants summed over moving
+choices are invariant under the standard integral isometries.
+For the truncation one may use their actual isometric lifts as
+representatives, or drop it after the content bounds as in (18).
+
+* In (13) use the same proof at all unramified places. At the
+  finitely many ramified places allow the fixed losses used at two.
+  The determinant of the tensor basis bounds the index of
+  \(S_C\mathcal O_{E,p}\) in \(S_B\) by a constant depending on
+  \(E,p\), since cubic maximal discriminant valuations are bounded
+  for fixed \(p\). This follows also by splitting into fields and
+  using the different of the totally ramified part, generated by
+  the derivative of an Eisenstein polynomial of degree at most
+  three (its nonzero derivative terms have distinct valuations
+  modulo the ramification degree). Each projection avoids
+  \(p^2\) times its maximal order simultaneously on a fraction
+  at least \(1-3/p^2\). On these bounded valuation strata the unit
+  norm image contains squares, of bounded index by lifting, so the
+  density estimate and the cyclic norm counts in (14) hold up to
+  fixed factors with \(\rho=2\). In the latter counts the unit
+  quotient has size \(O(p^{2s/\rho})\) and the norm image size
+  \(\gg p^{s/\rho}\) modulo the indicated powers. All changes to
+  \(j\) and Gram determinant valuations are bounded. The proof of
+  (17) thus uses a fixed multiplier at every ramified place.
+  Its ideal comparison takes place in \(C\) and \(CE\), using
+  the norm class and the ratio of regulators. It never requires
+  principality of ideals of \(E\). The central unit period is fixed
+  and \(|\mathrm{disc}(CE)|\ll_E|\mathrm{disc}(C)|^2\).
+* For (18) there are finitely many rational null-line orbits under
+  the integral group. To see this, let \(P_0\) stabilize the standard
+  line in \(H\). Witt extension identifies the rational lines with
+  \(H(\mathbf Q)/P_0(\mathbf Q)\). Their orbits for the standard
+  projective compact intersected with rational points inject into
+  \(K\backslash H(\mathbf A_f)/P_0(\mathbf Q)\). Locally the flag
+  variety is compact and the compact-open orbits are open. At good
+  primes there is one orbit by adapted bases (ordinary flags at
+  split primes). Thus only finitely many cosets occur with
+  \(P_0(\mathbf A_f)\) on the right. Replacing it by \(P_0(\mathbf Q)\)
+  still gives finitely many, since the Levi in projective coordinates
+  is \(z\mapsto\mathrm{diag}(z,1,\bar z^{-1})\) for \(z\in E^\times\),
+  with finite ideal class group and finite extra residue choices at
+  fixed level. The upper unipotent has dense rational points at the
+  finite adeles by additive approximation in the two coordinates
+  of \(w\) and the trace-zero coordinate of the corner. After fixing
+  a Levi representative this absorbs its unipotent factor modulo
+  any compact open subgroup.
+  Move each of these finitely many flags rationally to the standard
+  one. The matrix conditions in (18) then have bounded denominators,
+  cleared by one fixed integer. Primitivity bounds the content after
+  clearing by a constant, so the rank-one corner has boundedly many
+  values. In rank two the norm of the cleared simple entry is still
+  divisible by \(d_1\) outside the fixed places, and polynomially
+  bounded. The stabilizer contains a congruence subgroup of the
+  standard integral flag group by commensurability. Take a sufficiently
+  divisible period lattice in \(\mathcal O_E\), a central trace-zero
+  period and a totally positive norm-one unit power in this subgroup.
+  The corner shift for a nonzero simple entry is a nonzero linear
+  functional integral on the period lattice in cleared coordinates.
+  Its uniform average and the finite-index unit orbit count therefore
+  give exactly (18) with changed constants.
+* In (19) replace \(\sqrt2\) by \(\sqrt m\) in the scalar spacings.
+  The ray character count gains at most the fixed factor
+  \(|\mathrm{Cl}(E)[3]|\) by restriction to the local unit images.
+  Primes of ramification of \(E\) are fixed exceptions in the descent
+  and interpolation estimates of (21), just as above. Counting
+  integral translates by local homotheties costs at most the fixed
+  index of the integral image in the projective arithmetic group.
+  The exceptional three-space argument applies because a fundamental
+  \(D\) on the upper side is nonsquare over \(E\) after the stated
+  omission. Also \(\omega\notin E\) and the rational Witt index
+  remains three. Thus (20), the prime exponents following (21)
+  and the final minima argument are unchanged.
+
+This proves (12) in the required finite sum. No uniformity as
+\(m\) varies is asserted.
+
+### Sieve and normalization on a cell
+
+In (28) choose the primes for type (1,2) split in \(E\), outside
+the prescribed places. Infinitely many exist already by taking
+prime divisors of \(mN^2-1\) with \(N\) divisible by any list of
+excluded primes. Thus a surviving \(D=df^2\) has square class
+neither 1 nor \(m\). Since \(f\) is prime to the prescribed places,
+\(d'=rd\) is fundamental, by the same local discriminant tests,
+and \(d'>1\). The mark in the sieve uses \(d',f,c\). Formula (26)
+now uses \(h(d)h(d')\), bounded in sum by Cauchy–Schwarz on the
+two ranges \(Z,rZ\). In the local cubic count when \(D\) is even
+use (62) as stated for either parity. For odd \(p>P\) the unit
+factor \(c'/c\) has no effect on (23) or the split bound.
+
+Let \(\delta\) be the relative density of the cell within **all**
+positive fundamental discriminants. B, Lemma 11 and the calculation
+in the proof of Corollary 29 give local binary mass
+\((1-p^{-2})^2\) times the additive fraction within locally
+fundamental discriminants, including at two. Indeed the action
+by unit determinants distributes within unit square classes,
+the two unramified classes have equal mass, and the ramified
+classes at two have discriminants \(8,12\bmod16\) with equal
+masses, together one third of the local total. The mark mass
+is \(1-p^{-2}\) in a maximal basis at every prime, since the
+coefficient of \(\sqrt\Delta\) in \(\beta\) is \(c/2\) and the
+residue calculation in (22) uses \(dc\). Hence the limiting
+finite factor is \(\delta/\zeta(2)^3\). This includes the odd
+family by taking its relative density \(2/3\).
+
+For the real integral put \(t'=c'/Y=(a/m)t\). Extracting the
+finite factors \(|c'|_p^{-3}\) gives \((c')^3\) by the product
+formula. The real invariants for pencil scale one are now
+\(d/(t')^4,u/(t')^2\) in the real variables of [the mass calculation](#the-constant).
+The differential \(dD_*\,dx_*/|y_*|\) contributes
+\((t')^{-3}\,dd\,du/\sqrt{4u^3+rdt^2}\), cancelling the
+whole \((t')^3\). The level sum still uses \(dt\). Substituting
+\(u=R^2\sqrt{rd}\,x'\), \(t=R^3(rd)^{1/4}c_1\) cancels \(r\)
+in the normalized mark integral. Consequently the smoothed
+coefficient on the cell is
+\[
+ \frac{\zeta(2)}6\frac{\delta}{\zeta(2)^3}
+ \frac{3\zeta(2)}2=\frac{\delta}{4\zeta(2)}.
+\]
+The cell has density \(\delta/(2\zeta(2))\) among integers, by
+the squarefree sieve (the full factor at two is \(3/8\)).
+Thus the same upper and lower arguments give marked mean \(1/2\).
+Removing the mark proves the first assertion of (29) on every
+cell and hence on the union. For the second, the three nontrivial
+characters of the biquadratic group split the three-torsion into
+the three quadratic contributions, by extension and norm as in
+the [biquadratic decomposition](QUADRATIC_TORSION_FIELD_COUNTS.md#biquadratic-3-torsion-summed-by-field-discriminant).
+The fixed field contributes its full factor and
+the other two give \(1+2/6+2/6+4/36=16/9\). \(\square\)

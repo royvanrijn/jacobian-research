@@ -173785,7 +173785,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-              "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
               "locator": "A discrepancy criterion, Mixed removal of a primitive mark, A Hermitian realization and Similarity and the trace form"
             }
           ]
@@ -173794,7 +173794,7 @@
           "id": "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
           "title": "A unitary upper bound for the mixed cubic moment at D and 8D",
           "state": "proved",
-          "scope": "For squarefree 1<D≤X with D≡1 mod 4, the limsup mean of M(D)M(8D) is at most 1/36. The biquadratic three-torsion mean has limsup at most 16/9. Each direction of positive rank versus rank zero has lower density at least 25/252. No equality, higher-plane estimate or unbounded rank gap follows.",
+          "scope": "For squarefree 1<D≤X with D≡1 mod 4, the limsup mean of M(D)M(8D) is at most 1/36. The biquadratic three-torsion mean has limsup at most 16/9. Each direction of positive rank versus rank zero has lower density at least 25/252.",
           "canonical_source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
           "checker": null,
           "artifact_hash": null,
@@ -173809,12 +173809,12 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
+              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
               "locator": "Unitary upper bound, equations (8)–(22) and final integral"
             },
             {
               "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-              "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
               "locator": "Equation (4), fixed group and discrepancy criterion"
             }
           ],
@@ -173824,6 +173824,102 @@
               "quantity": "limsup mean M(D)M(8D)",
               "domain": "squarefree 1<D≤X, D≡1 mod 4, X→∞",
               "expression": "1/36"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
+          "title": "Exact mixed cubic moment at D and 8D",
+          "state": "proved",
+          "scope": "For odd positive fundamental 1<D≤X, the mean of M(D)M(8D) tends to 1/36. The class group three-torsion of Q(√2,√D) has mean size tending to 16/9 with D as sampling parameter.",
+          "canonical_source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using Bhargava v1. The lower bound uses compact equidistribution, the uniform conductor sieve and the marked reduction. No joint distribution or higher-plane formula.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+              "locator": "The inert conductor count through The matching lower bound, (23)–(28)"
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
+              "locator": "Mixed removal of a primitive mark, the torsor and the two margins"
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "2f8dfb9e9a94894591512c8146f460dc5adc2ab37764c3b2f34531c2c9904d04",
+              "locator": "Biquadratic 3-torsion summed by field discriminant, extension and norm decomposition"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "exact",
+              "quantity": "limiting mean M(D)M(8D)",
+              "domain": "squarefree 1<D≤X, D≡1 mod 4, X→∞",
+              "expression": "1/36"
+            },
+            {
+              "sense": "exact",
+              "quantity": "limiting mean biquadratic class group three-torsion size",
+              "domain": "squarefree 1<D≤X, D≡1 mod 4, X→∞",
+              "expression": "16/9"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+          "title": "Decorrelation for a fixed positive nonsquare quadratic multiplier",
+          "state": "proved",
+          "scope": "For fixed squarefree m>1, E=Q(√m), Δ=disc Q(√mD), the mean of M(D)M(Δ) tends to 1/36 over positive fundamental D>1 up to X excluding disc E, also in fixed positive-density congruence families. The mean three-torsion size of E(√D) tends to (16/9)|Cl(E)[3]|.",
+          "canonical_source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument with the v1 inputs. Finite adelic quotients are summed by volume. No uniformity in m or assertion of independence of ranks.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+              "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+              "locator": "Fixed positive multipliers, (29)–(30), applying (8)–(28) on each cell"
+            },
+            {
+              "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
+              "locator": "Mixed removal of a primitive mark, the torsor and the two margins"
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "2f8dfb9e9a94894591512c8146f460dc5adc2ab37764c3b2f34531c2c9904d04",
+              "locator": "Biquadratic 3-torsion summed by field discriminant, extension and norm decomposition"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "exact",
+              "quantity": "limiting mean M(D)M(Δ)",
+              "domain": "positive fundamental D≤X in fixed positive-density congruence classes, D≠disc E, E=Q(√m) fixed real quadratic, Δ=disc Q(√mD), X→∞",
+              "expression": "1/36"
+            },
+            {
+              "sense": "exact",
+              "quantity": "limiting mean biquadratic class group three-torsion size",
+              "domain": "positive fundamental D≤X in fixed positive-density congruence classes, D≠disc E, E=Q(√m) fixed real quadratic, Δ=disc Q(√mD), X→∞",
+              "expression": "(16/9)|Cl(E)[3]|"
             }
           ]
         },
@@ -173848,7 +173944,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-              "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+              "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
               "locator": "Exact finite test"
             }
           ]
@@ -176153,13 +176249,7 @@
         {
           "node": "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
           "kind": "verification",
-          "question": "Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.",
-          "source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md"
-        },
-        {
-          "node": "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
-          "kind": "mathematical",
-          "question": "Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.",
+          "question": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.",
           "source": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md"
         },
         {
@@ -176445,7 +176535,7 @@
         "For Long’s E the entire octic has negative sign. A disjoint even quartic needs multiplicities 1+2 without rational elliptic involutions to reach six with rational parameters. No disjoint rational quartic allows a cubic map to the class. In the four-sextic case the generic rank with a rational parameter is at most four, even allowing arbitrary gluing degrees. Infinitude at rank six remains open.",
         "Under (O) on arbitrary finite mixed sums, the algebraic closure of the Zheng ratio field contains no transcendental extended period, even for all admissible primes at once. Its intersection with the period fraction field is the normalized ratio field itself. The projective orbit criterion also covers Hodge flags. The result for all smooth projective varieties over the algebraic numbers assumes the separate input (M).",
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
-        "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging gives a mixed cubic limsup at most 1/36 at odd D and 8D using the cited preprint inputs. Equality, unbounded gaps and independent review remain open.",
+        "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. Lower proportion 1/4 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
@@ -534343,7 +534433,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-            "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+            "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
             "locator": "Exact finite test"
           }
         ],
@@ -534361,12 +534451,12 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-            "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+            "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
             "locator": "Equations (1) and (4)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "The unitary bound gives the strict inequality. Audit its proof and treat equality separately."
+        "next_action": "Audit the upper estimate and the matching sieve separately."
       },
       {
         "id": "GOAL-ARITH-MIXED-CUBIC-ALL-PLANES",
@@ -534380,7 +534470,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-            "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+            "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
             "locator": "Equation (2)"
           }
         ],
@@ -534404,7 +534494,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-            "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+            "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
             "locator": "Mixed removal, Hermitian realization and exact finite test"
           }
         ],
@@ -534961,7 +535051,7 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-            "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+            "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
             "locator": "Similarity and the trace form, link to Gross §3"
           }
         ],
@@ -534989,7 +535079,7 @@
           },
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
+            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
             "locator": "Linked theorem statements in Unfolding and the compact part and Short vectors"
           }
         ],
@@ -534997,8 +535087,8 @@
       },
       {
         "id": "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
-        "title": "Review the mixed unitary upper bound",
-        "scope": "Independently audit graph descent and incidence weights at inert primes, the self-dual cubic lattice bound, the spinor and cusp estimates, imported v1 results and Tamagawa normalization.",
+        "title": "Review unitary averaging and the mixed cubic sieve",
+        "scope": "Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -535007,12 +535097,12 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
-            "locator": "Unitary upper bound and The constant"
+            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "locator": "Equations (8)–(30), including Fixed positive multipliers"
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Reconstruct (9), (13), (15), (19) and (22) and the unfolding independently."
+        "next_action": "Reconstruct (9), (13), (15), (19), (22)–(26) and (28)–(30), checking ramified places and the quotient weights separately."
       },
       {
         "id": "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
@@ -535026,12 +535116,12 @@
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-            "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
-            "locator": "Unitary upper bound and The constant"
+            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "locator": "The matching lower bound, (26)–(28)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Control nonfundamental discriminants in the large-prime tail of the twisted plane count or give a direct lower bound."
+        "next_action": "Audit the large-conductor estimate (26) and the compact lower bound (28)."
       },
       {
         "id": "SRC-ARITH-LONG-FLAT-FORMS",
@@ -535189,6 +535279,42 @@
           }
         ],
         "next_action": "Check PQ1–PQ5 including the B6 transfer for 2g+1 tuples. Compare priority separately from theorem validity."
+      },
+      {
+        "id": "ARITH-QUADRATIC-INERT-CONDUCTOR",
+        "title": "Weighted inert graph count at the conductor",
+        "scope": "For any unramified quadratic extension at p>3, a self-adjoint isotropic pencil with nonzero discriminant of valuation 2e or 2e+1, e≥1, content exponent k and level exponent t=0,1 has normalized multiplicity at most C(1+e)^3 p^b with b as in (23). At (e,k)=(2,1),(3,1),(4,2) the exponent pairs for t=0,1 are (0,2),(0,2),(2,2).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+            "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+            "locator": "The local lattices and their weights, (9), and The inert conductor count, (23)–(25)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
+        "title": "Cubic orders, split conductor multiplicity and primitive quadratic marks",
+        "scope": "Bhargava 2612.02815v1 §15. For primes p>3 of f and level valuation at most one there, Proposition 27 bounds the split lattice count. Equation (62) counts irreducible cubic form classes of fixed content for nonsquare df², and Proposition 28 counts marks satisfying (56), (11) and primitivity away from f. The discriminant supplied to the mark bound may differ from that supplied to (62).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
+            "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
+            "locator": "§§15.2–15.3, Proposition 27, (62), Proposition 28, pp. 51–54"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -828503,7 +828629,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-          "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+          "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
           "locator": "Equations (1)–(7), Brauer descent, similarity and the trace form"
         }
       },
@@ -828518,7 +828644,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-          "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+          "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
           "locator": "Exact finite test, Hessian reduction and boundary weights"
         }
       },
@@ -828532,7 +828658,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-          "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+          "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
           "locator": "Equation (2), a positive weighted difference forces a rank gap of at least k"
         }
       },
@@ -828547,7 +828673,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-          "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+          "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
           "locator": "Equation (2) at k=1 and the first margin"
         }
       },
@@ -828852,7 +828978,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
           "locator": "Unitary upper bound, (8)–(22) and final integral"
         }
       },
@@ -828866,8 +828992,59 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
           "locator": "The final bound 1/36 is strictly below 1/6"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNITARY-LOWER",
+        "premises": [
+          "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
+          "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
+          "ARITH-QUADRATIC-INERT-CONDUCTOR",
+          "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS"
+        ],
+        "conclusion": "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "locator": "Compact part and The constant with (23)–(28), then mark removal (4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNITARY-LIMIT",
+        "premises": [
+          "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+          "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
+          "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
+        ],
+        "conclusion": "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "locator": "Exact mixed moment (27), last paragraph of the proof"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNITARY-FIXED-MULTIPLIER",
+        "premises": [
+          "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
+          "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
+          "ARITH-QUADRATIC-INERT-CONDUCTOR"
+        ],
+        "conclusion": "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
+          "locator": "Fixed positive multipliers, all four subsections including (29)–(30)"
         }
       },
       {
@@ -862751,7 +862928,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ]
             }
           ],
@@ -967830,7 +968008,7 @@
             {
               "path": "arithmetic/sources/bhargava-ternary-cubic-2612.02815v1.pdf",
               "sha256": "411d24daf04a204b492be69c804b6542adc352f7d99a187825093bf75ca72979",
-              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i), Theorem 6, Corollary 7, Proposition 8, Lemma 11, Theorem 26 and Corollary 29(ii)"
+              "locator": "Theorem 4, proof of Theorem 5, Lemma 9, Proposition 10, Corollary 29(i), Theorem 6, Corollary 7, Proposition 8, Lemma 11, Theorem 26 and Corollary 29(ii), §§11.3, 15.2–15.3, (62) and Propositions 27–28"
             }
           ],
           "uses": [
@@ -967864,11 +968042,16 @@
             },
             {
               "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-              "locator": "Cutting the level, geometric and split local inputs of §§4–11",
+              "locator": "Cutting the level, geometric and split local inputs of §§4–11, Theorem 4, §11.3, §§15.2–15.3 including (62) and Propositions 27–28, proof of Corollary 29(i)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER",
+                "ARITH-QUADRATIC-INERT-CONDUCTOR",
+                "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
+                "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
+                "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT"
               ]
             }
           ]
@@ -968413,7 +968596,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ]
             }
           ]
@@ -968435,7 +968619,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ]
             }
           ]
@@ -968457,7 +968642,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ]
             }
           ]
@@ -968479,7 +968665,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
-                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+                "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ]
             }
           ]
@@ -1332680,7 +1332867,7 @@
         },
         {
           "path": "arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md",
-          "sha256": "0e60492d7582a3faf54465a477fc4a0f6e4cfff32ab6b021827e406f4439addc",
+          "sha256": "c0c51e1658aa543c9c629b136bd05f0036168fbafd4ce5ed91fdda71f72c33dc",
           "role": "proof",
           "claims": [
             "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
@@ -1332703,7 +1332890,7 @@
             {
               "locator": "Proposition (A discrepancy criterion).",
               "kind": "proposition",
-              "line": 48,
+              "line": 49,
               "title": "Proposition (A discrepancy criterion).",
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
@@ -1332713,7 +1332900,7 @@
             {
               "locator": "Theorem (Mixed removal of a primitive mark).",
               "kind": "theorem",
-              "line": 119,
+              "line": 120,
               "title": "Theorem (Mixed removal of a primitive mark).",
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
@@ -1332723,7 +1332910,7 @@
             {
               "locator": "Proposition (A Hermitian realization).",
               "kind": "proposition",
-              "line": 208,
+              "line": 209,
               "title": "Proposition (A Hermitian realization).",
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
@@ -1332733,7 +1332920,7 @@
             {
               "locator": "Proposition (Similarity and the trace form).",
               "kind": "proposition",
-              "line": 272,
+              "line": 273,
               "title": "Proposition (Similarity and the trace form).",
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-MARKS"
@@ -1332792,11 +1332979,12 @@
             "EXT-ARITH-BHARGAVA-TERNARY-CUBIC-INPUTS",
             "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
             "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
-            "EXT-ARITH-UNITARY-AVERAGE-INPUTS"
+            "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
+            "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Short lifts, untwisted matrices and individual second moments and the marked count and both local moments for the complete twist mean.",
+          "explanation": "Short lifts, split matrix counts, quadratic moments in local families, cubic orders and primitive marks at the conductor.",
           "statements": []
         },
         {
@@ -1333180,29 +1333368,64 @@
         },
         {
           "path": "arithmetic/QUADRATIC_UNITARY_AVERAGE.md",
-          "sha256": "0a5afb61294eb3ab99237bafa19ba4fe6ce9dc8424e234fa1dc0b24e0d884113",
+          "sha256": "c3ab505b0e3eb2fd7264ca8666940d8bd34abec322a64b6ab6068ae3fbae1bc9",
           "role": "proof",
           "claims": [
             "ARITH-QUADRATIC-UNITARY-UPPER-BOUND",
-            "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH"
+            "GOAL-ARITH-MIXED-CUBIC-ONE-SIXTH",
+            "ARITH-QUADRATIC-INERT-CONDUCTOR",
+            "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC",
+            "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT",
+            "ARITH-QUADRATIC-FIXED-MULTIPLIER"
           ],
           "dependencies": [
             "ARITH-QUADRATIC-MIXED-CUBIC-MARKS",
-            "EXT-ARITH-UNITARY-AVERAGE-INPUTS"
+            "EXT-ARITH-UNITARY-AVERAGE-INPUTS",
+            "EXT-ARITH-BHARGAVA-CONDUCTOR-COUNTS",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS"
           ],
           "gaps": [
-            "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE",
-            "GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC"
+            "VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE"
           ],
-          "explanation": "Weighted local lattice families, self-dual ideal count, cusp estimates and the mixed upper bound.",
+          "explanation": "Weighted unitary lattices, cusp bounds, inert conductor estimate and a compact lower bound giving exact mixed moments for positive nonsquare twists.",
           "statements": [
             {
               "locator": "Theorem (Unitary upper bound).",
               "kind": "theorem",
-              "line": 9,
+              "line": 18,
               "title": "Theorem (Unitary upper bound).",
               "nodes": [
                 "ARITH-QUADRATIC-UNITARY-UPPER-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Inert conductor multiplicity).",
+              "kind": "proposition",
+              "line": 1105,
+              "title": "Proposition (Inert conductor multiplicity).",
+              "nodes": [
+                "ARITH-QUADRATIC-INERT-CONDUCTOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact mixed moment).",
+              "kind": "theorem",
+              "line": 1307,
+              "title": "Theorem (Exact mixed moment).",
+              "nodes": [
+                "ARITH-QUADRATIC-MIXED-CUBIC-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Fixed positive quadratic twist).",
+              "kind": "theorem",
+              "line": 1390,
+              "title": "Theorem (Fixed positive quadratic twist).",
+              "nodes": [
+                "ARITH-QUADRATIC-FIXED-MULTIPLIER"
               ],
               "mapping_kind": "exact-statement"
             }
