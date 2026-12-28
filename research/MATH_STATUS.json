@@ -157532,7 +157532,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Comparison on rational traces)."
             },
             {
@@ -157565,7 +157565,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Proposition (Trace kernel and annihilator)."
             },
             {
@@ -157598,7 +157598,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Normalised special fibre)."
             },
             {
@@ -157631,7 +157631,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Keeping the linear nonscalar directions)."
             },
             {
@@ -157664,7 +157664,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Proposition (Trace criterion for a marked quotient)."
             },
             {
@@ -157697,7 +157697,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (The missing relation at minus thirty-one)."
             },
             {
@@ -157730,7 +157730,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Proposition (Small or large integral kernel)."
             },
             {
@@ -162858,7 +162858,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Full Bianchi image)."
             },
             {
@@ -162892,7 +162892,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Corollary (Three local tests)."
             },
             {
@@ -162926,7 +162926,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Marked binary comparison)."
             },
             {
@@ -162978,7 +162978,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Two mixed characteristic directions)."
             },
             {
@@ -163008,28 +163008,19 @@
           ],
           "id": "ARITH-HECKE-BIANCHI-LAYERS",
           "title": "A length-25 marked comparison and the first two Bianchi torsion layers at −31",
-          "scope": "At level 431 over the field of discriminant −31 the successive kernels on 2L have dimensions 2, 6, 4, 2, 2. All local tests pass through the first and one direction of the second, retaining every prescribed spherical trace, both signs and both ordered marks. The marked rings agree modulo (4,2ax,2ay,2a(b+β₁−1)), of length 25. The integral obstruction has length at most 13 and may be zero.",
+          "scope": "At level 431 over the field of discriminant −31 the successive kernels on 2L have dimensions 2, 6, 4, 2, 2. All local tests pass through the first and one direction of the second, retaining every prescribed spherical trace, both signs and both ordered marks. The marked rings agree modulo (4,2ax,2ay,2a(b+β₁−1)), of length 25. Two cubic corrections sharpen this comparison.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilt the level symbols and checked the third coefficient map, all products, the fourteen detectors and 31, the sign and unit projections, local residues and the exact ideal lattices. The proof gives the finite flat value on the generator above 5 and the intersection argument. No independent replay, formal verification or external review.",
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (A mixed product in the second layer)."
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
               "sha256": "63a38d6bfc3ea9afd9693d6d091e6788bc1a87b5832f8cfae3b10a035e3d93a1",
               "locator": "layers, mixed_field and mixed"
-            }
-          ],
-          "bounds": [
-            {
-              "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
-              "sense": "upper",
-              "value": 13,
-              "units": "Z₂-length",
-              "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
             }
           ]
         },
@@ -163060,7 +163051,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Proposition (From fourteen trace changes to thirteen local changes)."
             },
             {
@@ -163097,13 +163088,59 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+              "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
               "locator": "Theorem (Separating the remaining layers)."
             },
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
               "sha256": "d1d32a58ad294140ba25beffa0941455c0292ee5691f32d810a4327668007565",
               "locator": "pairings and short_quotients"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+          "artifact_hash": "sha256:a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-CUBIC",
+          "title": "A single possible discrepancy modulo four in the level-431 Bianchi comparison at −31",
+          "scope": "Over the field of discriminant −31 the level-431 marked comparison agrees on all good traces modulo (4,2x²), of length 27. The integral obstruction has length at most 11. Its image modulo four is zero or the line of 2x² = 2ab + 2ax + 2ay + 2a(β₁−1). Exactly two isomorphisms modulo four lift this comparison preserving the data at 2, 31 and 431. Fixing the trace at 101₃₈ selects one. Agreement at the other thirteen detectors is open.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilt the symbols and checked products, field identities, minors at both dyadic places on three length-12 quotients, absolute tests on two and lower traces on the third. The thirteen absolute local defects for the Hecke traces on the last line remain unresolved. No independent replay, formal verification or external review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+              "sha256": "a87af6798f58a88224646d11bf7d949c35926257f8dfe101d60a1f3278b75f7a",
+              "locator": "Theorem (Comparison through length 27 and local isomorphisms through 28)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+              "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+              "locator": "isometry, tr, dyadic_radicals, field and compare"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
+              "sense": "upper",
+              "value": 11,
+              "units": "Z₂-length",
+              "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
             }
           ]
         },
@@ -177034,7 +177071,7 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "At level 431 does the marked comparison lift through the remaining torsion at −31 and from the dimension-24 binary quotient at −7? At −31 length 25 of 28 is matched modulo four. Six integral test quotients of length at most 30 suffice. The integral obstruction lengths are at most 13 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+          "question": "At level 431 over the field of discriminant −31 does one of the two locally marked lifts modulo four match all good traces? The length-27 comparison leaves only the line of 2x². Can one lift integrally at −31 and beyond the dimension-24 binary quotient at −7? The obstruction lengths are at most 11 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
           "source": "arithmetic/HECKE_BIANCHI_MARKS.md"
         },
         {
@@ -501668,7 +501705,7 @@
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "title": "A marked quotient after the Bianchi obstruction",
-        "scope": "At level 431 does the marked comparison lift through the remaining torsion at −31 and from the dimension-24 binary quotient at −7? At −31 length 25 of 28 is matched modulo four. Six integral test quotients of length at most 30 suffice. The integral obstruction lengths are at most 13 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+        "scope": "At level 431 over the field of discriminant −31 does one of the two locally marked lifts modulo four match all good traces? The length-27 comparison leaves only the line of 2x². Can one lift integrally at −31 and beyond the dimension-24 binary quotient at −7? The obstruction lengths are at most 11 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -501684,12 +501721,12 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "A finite precision test and its limits"
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "The full image and the local tests"
           },
           {
@@ -501699,31 +501736,36 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "Theorem (Marked binary comparison)."
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "Theorem (Two mixed characteristic directions)."
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "Theorem (A mixed product in the second layer)."
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "Proposition (From fourteen trace changes to thirteen local changes)."
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+            "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
             "locator": "Theorem (Separating the remaining layers)."
+          },
+          {
+            "path": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+            "sha256": "a87af6798f58a88224646d11bf7d949c35926257f8dfe101d60a1f3278b75f7a",
+            "locator": "Theorem (Comparison through length 27 and local isomorphisms through 28)."
           }
         ],
-        "next_action": "At −31 the five remaining tests on J₁/J₂ use pairing quotients A₁,₃, A₂,₂, A₃,₃, A₅,₂ and A₆,₂. Check the dyadic minors on lower entries and obtain the absolute reference defects including the generator over 5, then apply the rank-13 correction matrix. Continue through J₅=0. At −7 solve the discarded eight binary directions and the integral tests through 128. The derived action is separate."
+        "next_action": "At −31 compute the thirteen absolute local defects for the good-trace class on D_* where the square x² has order four. The dyadic minors already vanish. Complete the other two second-layer tests A₁,₃ and A₃,₃ and continue through J₅=0. At −7 solve the discarded eight binary directions and the integral tests through 128. The derived action is separate."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -506453,6 +506495,54 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
             "sha256": "d1d32a58ad294140ba25beffa0941455c0292ee5691f32d810a4327668007565",
             "locator": "corrections, pairings and short_quotients"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "sha256": "59cd7c3444b78f66cfc4e3e0bfa6ecceab00e9855811647df4fc866c3016d16e",
+            "locator": "Entire Sage and GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
+            "locator": "Projected symbol columns and edge action"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Integral projected operator algorithm"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "sha256": "29ec9efb99fc66075509cd7e7f7df0fa35528fd87cad99906e15c52d719ced4a",
+            "locator": "Smith multiplication closure and original binary local tests"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json",
+            "sha256": "9b4b1c68fde5341db41df7b5c7b206329b5a22368afc9ac694f6e5a08b23af4c",
+            "locator": "Finite presentation and ideal coordinates"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-CUBIC",
+        "title": "Three cubic coefficient maps and local calculations at discriminant −31",
+        "scope": "Reconstructs the level-431 symbols at −31. Checks three length-12 coefficient maps, radical identities and dyadic minors on all three. Checks the fourteen traces, signs, ordinary units and local formulas on two and the lower traces on the third. The cocycle and lifting arguments require the written proof.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+            "locator": "isometry, tr, dyadic_radicals, field and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "sha256": "63a38d6bfc3ea9afd9693d6d091e6788bc1a87b5832f8cfae3b10a035e3d93a1",
+            "locator": "field, derivative, symbols, layers, mixed_field, mixed and compare"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
@@ -801770,7 +801860,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Comparison on rational traces)."
         }
       },
@@ -801785,7 +801875,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Proposition (Trace kernel and annihilator)."
         }
       },
@@ -801804,7 +801894,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Normalised special fibre)."
         }
       },
@@ -801825,7 +801915,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Keeping the linear nonscalar directions)."
         }
       },
@@ -801843,7 +801933,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Proposition (Trace criterion for a marked quotient)."
         }
       },
@@ -801861,7 +801951,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (The missing relation at minus thirty-one)."
         }
       },
@@ -801879,7 +801969,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Proposition (Small or large integral kernel)."
         }
       },
@@ -807302,7 +807392,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Marked binary comparison)."
         }
       },
@@ -807326,7 +807416,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Two mixed characteristic directions)."
         }
       },
@@ -807345,7 +807435,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (A mixed product in the second layer)."
         }
       },
@@ -807365,7 +807455,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Proposition (From fourteen trace changes to thirteen local changes)."
         }
       },
@@ -807382,8 +807472,34 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "locator": "Theorem (Separating the remaining layers)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-CUBIC",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-FOUR-COMPARISON",
+          "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+          "ARITH-HECKE-BIANCHI-LAYERS",
+          "ARITH-HECKE-BIANCHI-CORRECTIONS",
+          "ARITH-HECKE-BIANCHI-PAIRINGS",
+          "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MS-TAME-MARK",
+          "SRC-HECKE-BIANCHI-CUBIC",
+          "SRC-HECKE-BIANCHI-FOUR",
+          "SRC-HECKE-BIANCHI-LAYERS",
+          "SRC-HECKE-BIANCHI-MARKS",
+          "SRC-HECKE-BIANCHI-FULL"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-CUBIC",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+          "sha256": "a87af6798f58a88224646d11bf7d949c35926257f8dfe101d60a1f3278b75f7a",
+          "locator": "Theorem (Comparison through length 27 and local isomorphisms through 28)."
         }
       },
       {
@@ -962085,6 +962201,27 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FOUR-COMPARISON"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-MINAC-TAN",
+          "title": "Triple Massey products and Galois theory",
+          "citation": "Ján Mináč and Nguyễn Duy Tân, arXiv:1307.6624.",
+          "urls": [
+            "https://arxiv.org/pdf/1307.6624#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the characteristic exclusion and the defined triple product of quadratic characters in Theorem 1.2. No inference to this adjoint problem with local constraints.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+              "locator": "Theorem 1.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-CUBIC"
               ]
             }
           ]
@@ -1302947,7 +1303084,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "b16c7b9f94e983b429aae3f0e751e0020f2005bff9f2f913adfe4ee2e8c25a7b",
+          "sha256": "74391b18bb0a9d815633c4050f5f32cdb9e264c7107cf64ae7745a0d9d5284fa",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-MARKS",
@@ -1302996,7 +1303133,7 @@
             {
               "locator": "Theorem (Comparison on rational traces).",
               "kind": "theorem",
-              "line": 67,
+              "line": 70,
               "title": "Theorem (Comparison on rational traces).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-MARKS"
@@ -1303006,7 +1303143,7 @@
             {
               "locator": "Proposition (Trace kernel and annihilator).",
               "kind": "proposition",
-              "line": 287,
+              "line": 290,
               "title": "Proposition (Trace kernel and annihilator).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-TRACE-KERNEL"
@@ -1303016,7 +1303153,7 @@
             {
               "locator": "Theorem (Normalised special fibre).",
               "kind": "theorem",
-              "line": 341,
+              "line": 344,
               "title": "Theorem (Normalised special fibre).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FIBRE-31"
@@ -1303026,7 +1303163,7 @@
             {
               "locator": "Theorem (Keeping the linear nonscalar directions).",
               "kind": "theorem",
-              "line": 470,
+              "line": 473,
               "title": "Theorem (Keeping the linear nonscalar directions).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-ALL-READINGS"
@@ -1303036,7 +1303173,7 @@
             {
               "locator": "Proposition (Trace criterion for a marked quotient).",
               "kind": "proposition",
-              "line": 595,
+              "line": 598,
               "title": "Proposition (Trace criterion for a marked quotient).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-TRACE-CRITERION"
@@ -1303046,7 +1303183,7 @@
             {
               "locator": "Theorem (The missing relation at minus thirty-one).",
               "kind": "theorem",
-              "line": 656,
+              "line": 659,
               "title": "Theorem (The missing relation at minus thirty-one).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-KERNEL-31"
@@ -1303056,7 +1303193,7 @@
             {
               "locator": "Proposition (Small or large integral kernel).",
               "kind": "proposition",
-              "line": 755,
+              "line": 758,
               "title": "Proposition (Small or large integral kernel).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-KERNEL-7"
@@ -1303066,7 +1303203,7 @@
             {
               "locator": "Theorem (Full Bianchi image).",
               "kind": "theorem",
-              "line": 868,
+              "line": 871,
               "title": "Theorem (Full Bianchi image).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FULL"
@@ -1303076,7 +1303213,7 @@
             {
               "locator": "Corollary (Three local tests).",
               "kind": "corollary",
-              "line": 876,
+              "line": 879,
               "title": "Corollary (Three local tests).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
@@ -1303086,7 +1303223,7 @@
             {
               "locator": "Theorem (Marked binary comparison).",
               "kind": "theorem",
-              "line": 911,
+              "line": 914,
               "title": "Theorem (Marked binary comparison).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-BINARY-COMPARISON"
@@ -1303096,7 +1303233,7 @@
             {
               "locator": "Theorem (Two mixed characteristic directions).",
               "kind": "theorem",
-              "line": 1254,
+              "line": 1257,
               "title": "Theorem (Two mixed characteristic directions).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FOUR-COMPARISON"
@@ -1303106,7 +1303243,7 @@
             {
               "locator": "Theorem (A mixed product in the second layer).",
               "kind": "theorem",
-              "line": 1704,
+              "line": 1707,
               "title": "Theorem (A mixed product in the second layer).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-LAYERS"
@@ -1303116,7 +1303253,7 @@
             {
               "locator": "Proposition (From fourteen trace changes to thirteen local changes).",
               "kind": "proposition",
-              "line": 1925,
+              "line": 1929,
               "title": "Proposition (From fourteen trace changes to thirteen local changes).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-CORRECTIONS"
@@ -1303126,10 +1303263,49 @@
             {
               "locator": "Theorem (Separating the remaining layers).",
               "kind": "theorem",
-              "line": 2043,
+              "line": 2047,
               "title": "Theorem (Separating the remaining layers).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_CUBIC.md",
+          "sha256": "a87af6798f58a88224646d11bf7d949c35926257f8dfe101d60a1f3278b75f7a",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-CUBIC"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-FOUR-COMPARISON",
+            "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+            "ARITH-HECKE-BIANCHI-LAYERS",
+            "ARITH-HECKE-BIANCHI-CORRECTIONS",
+            "ARITH-HECKE-BIANCHI-PAIRINGS",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+            "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+            "ARITH-HECKE-MS-TAME-MARK",
+            "SRC-HECKE-BIANCHI-CUBIC",
+            "SRC-HECKE-BIANCHI-FOUR",
+            "SRC-HECKE-BIANCHI-LAYERS",
+            "SRC-HECKE-BIANCHI-MARKS",
+            "SRC-HECKE-BIANCHI-FULL"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
+          ],
+          "explanation": "Cubic corrections give a length-27 marked comparison, a single possible discrepancy modulo four and exactly two lifts preserving the local data. The absolute trace test on the last line remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Comparison through length 27 and local isomorphisms through 28).",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Comparison through length 27 and local isomorphisms through 28).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-CUBIC"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1316978,6 +1317154,18 @@
           ],
           "gaps": [],
           "explanation": "Reconstructs the level-431 symbols at −31 and checks the Smith products, torsion filtration, three coefficient maps, field identities, local residues, detector traces and trace at 31. The cocycle and local implications require the written proof.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+          "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-CUBIC"
+          ],
+          "gaps": [],
+          "explanation": "Reconstructs the level-431 symbols at −31. Checks three length-12 coefficient maps, radical identities and dyadic minors on all three. Checks the fourteen traces, signs, ordinary units and local formulas on two and the lower traces on the third. The cocycle and lifting arguments require the written proof.",
           "statements": []
         },
         {

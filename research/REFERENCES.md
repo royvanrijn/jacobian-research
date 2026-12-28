@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3017 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3018 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-319 scoped comparisons name 869 DAG nodes, including 380 of 8373 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+319 scoped comparisons name 869 DAG nodes, including 380 of 8374 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -3217,6 +3217,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Transversals and matroid partition](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p147_A1b.pdf#page=5) | paper | source_read | [arithmetic/sources/abc-edmonds-fulkerson-matroid-partition-1965.pdf](arithmetic/sources/abc-edmonds-fulkerson-matroid-partition-1965.pdf) :: Theorem 2c | 2 uses; ARITH-ABC-FREY-SIGNED-CONGRUENCE-TANGENT-PARTITIONS, ARITH-ABC-VALUATION-MATROID-FRACTIONAL-SEPARATING-SET-PACKING, EXT-ABC-EDMONDS-FULKERSON-MATROID-BASE-PACKING |
 | [Trees](https://doi.org/10.1007/978-3-642-61856-7) | book | application_pending | not retained; citation/application boundary recorded | 6 uses;  |
 | [Triangulation of semi-analytic sets](https://www.numdam.org/item/ASNSP_1964_3_18_4_449_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SEMIALGEBRAIC-GRAPH-AND-PUISEUX-ENDS, PIS-THREE-CELL-CONNECTED-ALGEBRAIC-END-RIGIDITY |
+| [Triple Massey products and Galois theory](https://arxiv.org/pdf/1307.6624#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-CUBIC |
 | [Triples of Consecutive Powerful Numbers: Pell Addresses, a Height Inequality, and Witnesses](https://doi.org/10.5281/zenodo.23127702) | preprint | source_read | not retained; citation/application boundary recorded | 1 uses; ERDOS-364-PELL-MINIMAL-REPAIR |
 | [Tropical Linear Spaces](https://arxiv.org/pdf/math/0410455) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION, FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST |
 | [Twin primes and the parity problem](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE |

@@ -11,8 +11,11 @@ and a quotient of dimension 24 at minus seven. At minus thirty-one
 [the comparison modulo four](#a-marked-comparison-modulo-four)
 lifts through the whole first torsion layer. A
 [mixed product](#the-first-two-torsion-layers-at-minus-thirty-one)
-in the second layer gives length 25 out of 28, leaving an integral
-obstruction of length at most 13. The
+in the second layer gives length 25. The
+[cubic corrections](HECKE_BIANCHI_CUBIC.md) give length 27 out of 28
+with all traces and length 28 with all exceptional data but possible
+changes to the good traces. The integral obstruction has length
+at most 11. The
 [linear correction matrix](#linear-corrections-for-every-small-step)
 tests further lifts given a reference with known local values.
 [Six explicit quotient rings](#six-small-quotients-for-the-integral-test)
@@ -1914,9 +1917,10 @@ gives the claimed lift retaining the free part. \(\square\)
 
 In particular the image of the obstruction modulo four lies in
 the three-dimensional space with basis
-\(2ax,2ay,2a(b+u_1)\). Equivalently one can now finish modulo
-four by testing three further independent functionals on the
-socle, for instance the individual coefficients of \(2ax,2ay,2ab\).
+\(2ax,2ay,2a(b+u_1)\). The
+[cubic calculation](HECKE_BIANCHI_CUBIC.md#the-one-remaining-line)
+cuts this space down to the line of \(2x^2\) and checks the
+dyadic minors even on that line.
 Completing the second layer also requires the two directions of
 \(4L/J_2\). Neither the dimensions of the subsequent kernels nor
 the equality of mod-four lengths settles their local tests.
