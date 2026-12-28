@@ -146,13 +146,34 @@ most \(g+3|T|\) equations suffice, including when \(k=0\).
 For clarity about the FM input, assume a positive-dimensional special
 fibre, and take a normalized curve over a finite residue extension.
 Its trace varies by the [matrix-basis and monic mark argument](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
-Use the allowed odd set \(P\cup A\cup U\) in FM §§6–7. The seed can
-be the modular form of \(F\), even if it has CM. Only a **cuspidal
-seed** is used in the first paragraph of FM §7.4. Its base change
-stays cuspidal over the chosen totally real fields by regularity
-(FM Lemma 4.6), also because a CM inducing field is imaginary.
-We do not apply the family assertion of Theorem 7.1 to a vertical
-component or to a CM target.
+Begin with \(P\cup A\cup U\) in FM §§6–7. The modular form of
+\(F\) gives the **cuspidal seed** of FM §7.4 even with CM. Its
+base change stays cuspidal by regularity (FM Lemma 4.6). There
+is also a **target** in FM Theorem 5.1, used in Lemmas 7.4–5.
+After Lemma 2.2 that target is assumed not virtually solvable.
+The following choice works for either transitive residual image.
+
+Write \(F:y^2=z^3+az+b\) integrally with roots \(r_i\). Take
+\(F_*:y^2=\prod_i(z-r_i-tr_i^2)\). The new differences are
+\((r_i-r_j)(1-tr_k)\). Thus the permutation of the three
+nonzero two-torsion points gives the same binary representation.
+Take \(t\) a sufficiently large multiple of six, the discriminant
+and all the initially allowed primes. Any prime dividing
+\(1+at^2+bt^3\) is new and greater than three. Such a prime
+exists since \(b\ne0\). There exactly one old root equals \(1/t\),
+so the new cubic has exactly one double root and \(c_4\) is a unit.
+This gives multiplicative reduction. The Tate module is irreducible
+by its reduction and has infinite unipotent inertia with a unique
+fixed line defined over \(\mathbb Q_2\). Hence it is absolutely
+irreducible. A solvable connected monodromy group would stabilize
+that line by triangularization, making it globally invariant by
+normality. Thus \(V_2(F_*)\) is an admissible regular de Rham
+target of cyclotomic determinant. Enlarge the allowed odd set by
+the bad primes of \(F_*\) before choosing the fields. This only
+inflates the original family in the support argument. It does
+not change any equation count or the final Hecke level. See also
+[Lemma 11.1 of the standalone paper](../../unpublished/watkins/main.tex).
+We use no family assertion of Theorem 7.1 for a vertical component.
 
 Specifically, choose the fields in Proposition 6.1 and §7.2 with
 (39). The residue stays absolutely irreducible, with no auxiliary

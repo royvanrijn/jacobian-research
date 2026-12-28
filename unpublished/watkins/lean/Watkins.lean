@@ -1,5 +1,10 @@
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.LinearAlgebra.Matrix.Notation
+import Mathlib.LinearAlgebra.Matrix.Trace
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
 
 /-! Algebraic steps in "Modular degree and two-Selmer groups".
 The geometric and deformation-theoretic premises are not formalized. -/
@@ -122,6 +127,58 @@ theorem cyclicCount (s loss d r u depths c g h nullity base target : ℤ)
     s ≤ target ∧ s + u - 1 + (depths-r) ≤ target := by
   omega
 
+section Quaternionic
+open Matrix
+variable {A : Type*} [CommRing A]
+
+/-- A lift of a unipotent upper triangular matrix modulo two. -/
+def dyadicLift (b : A) (H : Matrix (Fin 2) (Fin 2) A) :=
+  !![1 + 2 * H 0 0, b + 2 * H 0 1; 2 * H 1 0, 1 + 2 * H 1 1]
+
+/-- The central subgroup in the modulo-four calculation. -/
+def dyadicCentre (a d : A) := !![1 + 2*a, 2*d; 0, 1 + 2*a]
+
+/-- Every square has the required two-parameter form. -/
+theorem squareModFour (four : (4 : A) = 0) (b : A) (H : Matrix (Fin 2) (Fin 2) A) :
+    dyadicLift b H * dyadicLift b H =
+      dyadicCentre (b * H 1 0) (b * (1 + H 0 0 + H 1 1)) := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [dyadicLift, dyadicCentre, Matrix.mul_apply, Fin.sum_univ_two]
+  · linear_combination (H 0 0 + H 0 0 ^ 2 + H 0 1 * H 1 0) * four
+  · linear_combination (H 0 1 + H 0 0 * H 0 1 + H 0 1 * H 1 1) * four
+  · linear_combination (H 1 0 + H 1 0 * H 0 0 + H 1 1 * H 1 0) * four
+  · linear_combination (H 1 1 + H 1 1 ^ 2 + H 0 1 * H 1 0) * four
+
+/-- This subgroup commutes with every lift. -/
+theorem centralModFour (four : (4 : A) = 0) (b a d : A) (H : Matrix (Fin 2) (Fin 2) A) :
+    dyadicLift b H * dyadicCentre a d = dyadicCentre a d * dyadicLift b H := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [dyadicLift, dyadicCentre, Matrix.mul_apply, Fin.sum_univ_two]
+  · linear_combination -(d * H 1 0) * four
+  · linear_combination (d * (H 0 0 - H 1 1)) * four
+  · ring
+  · linear_combination d * H 1 0 * four
+
+/-- If F commutes with C and the top right entry of C is a unit, the
+two inertia trace equations imply the Frobenius trace equation. -/
+theorem frobeniusTrace (B C F : Matrix (Fin 2) (Fin 2) A)
+    (unit : IsUnit (C 0 1)) (h : F * C = C * F)
+    (hb : B.trace = 0) (hbc : (B * C).trace = 0) :
+    (B * F).trace = 0 := by
+  have h₀ := congrArg (fun M => M 0 0) h
+  have h₁ := congrArg (fun M => M 0 1) h
+  apply unit.mul_right_cancel
+  simp [Matrix.trace, Matrix.mul_apply, Fin.sum_univ_two] at h₀ h₁ hb hbc ⊢
+  linear_combination (F 0 0 * C 0 1 - F 0 1 * C 0 0) * hb + F 0 1 * hbc -
+    B 0 1 * h₀ - B 1 1 * h₁
+
+end Quaternionic
+
+#print axioms squareModFour
+#print axioms centralModFour
+#print axioms frobeniusTrace
 #print axioms detOfRank
 #print axioms maximalMinor
 #print axioms inverseBranches

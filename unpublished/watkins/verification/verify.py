@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import subprocess
+import time
 from concurrent.futures import ThreadPoolExecutor
 from functools import cache
 from math import gcd, isqrt
@@ -101,7 +102,11 @@ def compute(rows, cache, jobs):
                     print("GP", len(out), flush=True)
         path.write_text(json.dumps(out))
     data = json.loads(path.read_text())
-    require(len(rows) == len(data), "cache")
+    return attach(rows, data)
+
+
+def attach(rows, data):
+    require(len(rows) == len(data), "GP rows")
     for x, (N, t, G, al, n, g, e, lo, hi, s, w, b, vodd) in zip(rows, data):
         require((N, t) == (x["conductor"], x["torsion"]) and lo <= x["rank"] <= hi, x)
         v = (x["degree"] & -x["degree"]).bit_length() - 1
@@ -131,26 +136,55 @@ def grouping(x):
     return {0: "Good at two", 1: "Other multiplicative at two"}.get(x["n"], "Additive at two")
 
 
-def snapshot(samples, online):
+def label(x):
+    return x["lmfdb_label"]
+
+
+def sample_records(online):
+    """Check all six inputs before sending the integer coefficients to GP."""
     fields = "lmfdb_label,ainvs,rank,degree,torsion,conductor"
-    names = sorted({x["lmfdb_label"] for x in samples})
-    params = {"lmfdb_label": "py" + str({"$in": names}), "_fields": fields, "_format": "json"}
-    url = "https://www.lmfdb.org/api/ec_curvedata/?" + urlencode(params)
-    expected = [{f: x[f] for f in fields.split(",")} for x in samples]
-
-    def key(x):
-        return x["lmfdb_label"]
-
-    if online:
-        with urlopen(url, timeout=60) as response:
-            raw = json.load(response)
-        data = [{f: x[f] for f in fields.split(",")} for x in raw["data"]]
-        require(sorted(data, key=key) == sorted(expected, key=key), "live LMFDB discrepancy")
-        print("LMFDB live fields agree:", len(data), raw["timestamp"])
-    frozen = json.loads((HERE / "selected.json").read_text())
-    require(
-        frozen["data"] == sorted(expected, key=key) and frozen["url"] == url, "snapshot discrepancy"
-    )
+    selected = json.loads((HERE / "selected.json").read_text())
+    batches = json.loads((HERE / "extrapolation.json").read_text())
+    rows, boundary, queried = {}, set(), set()
+    for i, batch in enumerate([selected, *batches]):
+        data = batch["data"]
+        names = sorted({label(x) for x in data})
+        require(len(names) == len(data) == (76 if i else 39), "LMFDB batch size")
+        params = {
+            "lmfdb_label": "py" + str({"$in": names}),
+            "_fields": fields,
+            "_format": "json",
+        }
+        url = "https://www.lmfdb.org/api/ec_curvedata/?" + urlencode(params)
+        require(batch["url"] == url, "LMFDB query")
+        if i:
+            origin = "LMFDB ec_curvedata" if batch["timestamp"] else "JohnCremona/ecdata " + REV
+            require(batch["source"] == origin, "sample provenance")
+        if online:
+            if i:
+                time.sleep(15)
+            with urlopen(url, timeout=60) as response:
+                try:
+                    raw = json.load(response)
+                except json.JSONDecodeError as error:
+                    raise ValueError("LMFDB returned a non-JSON page. Retry later or omit --live.") from error
+            live = [{f: x[f] for f in fields.split(",")} for x in raw["data"]]
+            require(sorted(live, key=label) == data, "live LMFDB discrepancy")
+            print("LMFDB live fields agree:", len(data), raw["timestamp"], flush=True)
+        for x in data:
+            name = label(x)
+            require(set(x) == set(fields.split(",")), name)
+            require(re.fullmatch(r"\d+\.[a-z]+\d+", name), name)
+            require(len(x["ainvs"]) == 5 and all(type(a) is int for a in x["ainvs"]), name)
+            require(int(name.split(".")[0]) == x["conductor"] and x["degree"] > 0, name)
+            require(rows.setdefault(name, x) == x, "conflicting LMFDB row")
+            if batch["timestamp"]:
+                queried.add(name)
+            if i:
+                boundary.add(name)
+    require(len(rows) == 492 and len(boundary) == 456, "sample union")
+    print("Frozen sample", len(rows), "direct LMFDB records", len(queried))
+    return rows, {label(x) for x in selected["data"]}, boundary
 
 
 def odd_discriminant_depth(a):
@@ -254,7 +288,8 @@ def degree_checks(rows):
     print("PARI degree quotients agree", len(rows))
 
 
-def tables(rows, out, online):
+def tables(rows, out, database, small):
+    direct, examples, boundary = database
     witnesses = []
 
     def best(xs, bound):
@@ -271,8 +306,8 @@ def tables(rows, out, online):
     def emit_tex(name, cells):
         (out / name).write_text("".join(" & ".join(map(str, row)) + r" \\" + "\n" for row in cells))
 
-    def witness(x):
-        if x not in witnesses:
+    def witness(x, *, selected=True):
+        if selected and x not in witnesses:
             witnesses.append(x)
         label = x["lmfdb_label"]
         match = re.fullmatch(r"(\d+)\.([a-z]+)(\d+)", label)
@@ -286,6 +321,30 @@ def tables(rows, out, online):
             require(x["G"] == 6 and x["bound"] == allen(x), x)
     transitive = [x for x in rows if x["G"]]
     failures = [x for x in transitive if x["v"] < allen(x)]
+    require({label(x) for x in failures} == boundary, "extrapolation sample")
+    failures.sort(key=lambda x: (x["conductor"], label(x)))
+    counts = []
+    strata = sorted({(x["G"], x["rank"], x["s"]) for x in failures}, key=lambda t: (-t[0], t[1:]))
+    for G, r, s in strata:
+        xs = [x for x in failures if (x["G"], x["rank"], x["s"]) == (G, r, s)]
+        unram = sum(x["g"] == 2 for x in xs)
+        cubic = sum(x["g"] == 3 for x in xs)
+        require(unram + cubic == len(xs), "dyadic image")
+        ex = xs[0]
+        counts.append(
+            [
+                r"\(S_3\)" if G == 6 else r"\(C_3\)",
+                r, s, len(xs), unram, cubic,
+                sum(x["bound"] == x["v"] for x in xs),
+                witness(ex, selected=False), ex["degree"], ex["v"],
+            ]
+        )
+    emit_tex("boundary.tex", counts)
+    print(
+        "Rank extrapolation failures within the Selmer failures",
+        sum(x["v"] < x["rank"] + x["w"] - 1 for x in failures),
+        "of", len(failures), "refined equalities", sum(x["v"] == x["bound"] for x in failures),
+    )
     outside = [x for x in transitive if not x["allen"]]
     stronger = [x for x in outside if x["bound"] > x["s"]]
     require(
@@ -294,14 +353,6 @@ def tables(rows, out, online):
     )
     print(
         "Allen extrapolation failures", len(failures), "all at conductor exponent two, short by one"
-    )
-    print(
-        "Outside Allen",
-        len(outside),
-        "improved over Selmer",
-        len(stronger),
-        "of which attained",
-        sum(x["bound"] == x["v"] for x in stronger),
     )
     with (out / "extrapolation.csv").open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
@@ -339,6 +390,17 @@ def tables(rows, out, online):
                 ]
                 + [allen(x)]
             )
+    if small:
+        degree_checks(rows)
+        return
+    print(
+        "Outside Allen",
+        len(outside),
+        "improved over Selmer",
+        len(stronger),
+        "of which attained",
+        sum(x["bound"] == x["v"] for x in stronger),
+    )
     print("Refined equality", sum(x["bound"] == x["v"] for x in rows if x["G"]))
     summary = []
     for group in [
@@ -404,8 +466,12 @@ def tables(rows, out, online):
     ]:
         witness(next(x for x in rows if x["lmfdb_label"] == name))
     witness(best([x for x in rows if x["s"] > x["rank"]], basic))
-    snapshot(witnesses, online)
-    degree_checks(witnesses)
+    require({label(x) for x in witnesses} == examples, "LMFDB selected examples")
+    checked = [x for x in rows if label(x) in direct]
+    require(len(checked) == len(direct), "sample population join")
+    for x in checked:
+        require(all(x[k] == v for k, v in direct[label(x)].items()), label(x))
+    degree_checks(checked)
     with (out / "examples.csv").open("w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
@@ -430,7 +496,11 @@ def tables(rows, out, online):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache", type=Path, help="directory for pinned input files and GP output")
-    parser.add_argument("--live", action="store_true", help="also query LMFDB for all examples")
+    parser.add_argument("--live", action="store_true", help="recheck all seven LMFDB queries")
+    parser.add_argument(
+        "--sample", action="store_true",
+        help="recompute the extrapolation table from 492 frozen records without bulk downloads",
+    )
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument(
         "--out", type=Path, help="write regenerated tables here, otherwise compare to frozen files"
@@ -438,17 +508,25 @@ if __name__ == "__main__":
     parser.add_argument("--rows", type=Path, help="optional CSV of all curve records")
     args = parser.parse_args()
     args.cache.mkdir(exist_ok=True, parents=True)
-    rows = compute(records(args.cache), args.cache, args.jobs)
+    database = sample_records(args.live)
+    if args.sample:
+        rows = [dict(x) for x in database[0].values()]
+        rows = attach(rows, gp(rows))
+    else:
+        rows = compute(records(args.cache), args.cache, args.jobs)
     out = args.out or args.cache / "tables"
     out.mkdir(exist_ok=True, parents=True)
     require(out.resolve() != HERE, "use a separate output directory")
-    tables(rows, out, args.live)
+    tables(rows, out, database, args.sample)
     if args.rows:
         with args.rows.open("w", newline="") as stream:
             writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
     if not args.out:
-        for name in ["families.tex", "wild.tex", "examples.csv", "extrapolation.csv"]:
+        targets = ["boundary.tex", "extrapolation.csv"]
+        if not args.sample:
+            targets.extend(["families.tex", "wild.tex", "examples.csv"])
+        for name in targets:
             require((out / name).read_bytes() == (HERE / name).read_bytes(), name)
-        print("All frozen tables match.")
+        print("Frozen files match:", ", ".join(targets))

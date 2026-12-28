@@ -287,58 +287,67 @@ integral basis containing 1 descends the identity. This proves (4).
 
 ### A trace congruence at the scalar component
 
-Work first at a distinct generic vertical point of \(P\).
-For \(G=B,BC,C\) the trace divided by \(x^{\epsilon(G)}\)
-reduces to zero, so is divisible by 2. Hence
+We need two inertia traces and one Frobenius trace. Take \(G=B\)
+or \(BC\). At the distinct generic vertical point of \(P\),
+\(\operatorname{tr}(G)/x\) reduces to zero by unipotence. Thus
+\((\operatorname{tr}G)^2\) belongs to \(4O[[S]]\) by (4).
+Indeed the map on residual series is injective there since \(S\)
+varies. At the elliptic point \(G=I+2D\) and
+\(\det G\equiv-1\bmod4\), so \(\operatorname{tr}D\) is odd and
+\(\operatorname{tr}G\) is divisible by four. Consequently
+\((\operatorname{tr}G)^2/4\) vanishes at \(2=S=0\). At the scalar
+vertical DVR we have \(S=0\) in the residue field and \(x^2\)
+is a unit. The valuation of \((\operatorname{tr}G/x)^2\) is
+therefore at least three, hence at least four. We have proved
 \[
-       (\operatorname{tr} B)^2,\quad(\operatorname{tr} BC)^2
-            \in 4 O[[S]],\qquad \operatorname{tr} C\in 2 O[[S]]
+             \operatorname{tr}(B)/x,\quad
+             \operatorname{tr}(BC)/x \in (4).                    \tag{5}
 \]
-by (4). Divisibility is detected here since \(S\) varies modulo
-2. At the elliptic section the first two traces are multiples
-of four and the third is 2 modulo four: expand the determinant
-of \(I+2D\). Specializing the divided series at \(2=S=0\)
-therefore gives \(0,0,1\), respectively. At the scalar vertical
-DVR it follows that
+The remaining assertion at this DVR is
 \[
-       \operatorname{tr}(B/x),\ \operatorname{tr}(BC/x)
-               \in(4),\qquad \operatorname{tr} C\equiv2\bmod4 . \tag{5}
+            \operatorname{tr}(BF)/x^{\epsilon(BF)}\in(4).         \tag{6}
 \]
-For the squares use the fact that \(x^2\) is a unit.
 
-We claim also
+Here is the useful feature of working modulo four. Write \(A\)
+for the scalar vertical DVR modulo four and \(N=E_{12}\).
+Let \(D_0\subset\mathrm{GL}_2(A)\) consist of matrices reducing
+to \(I+bN\) modulo two. All their squares lie in the central
+elementary abelian subgroup
 \[
-                  \operatorname{tr}(BF)/x^{\epsilon(BF)}
-                                      \in(4)                    \tag{6}
+              U_0=\{I+2(aI+dN):a,d\in A\}.
 \]
-at this DVR. Align the residual nilpotent with \(E_{12}\)
-by a lifted basis change. In this calculation replace \(x\) by
-the new upper left entry \(x'\) of \(B\), differing by a unit
-of \(P\) localized here. Put \(B'=B/x'\) and
-\(F'=F/(x')^{\epsilon(F)}\). These matrices and \(C\) reduce to
-\(I+bE_{12},I+fE_{12},I+cE_{12}\), with \(c\ne0\).
-For \(C\), the determinant modulo four and (5) imply \(C_{21}=0\)
-modulo four: the diagonal product is 1 and the upper entry a unit.
-Then (5) for \(B'C\) gives \(B'_{21}=0\bmod4\) by the same
-calculation, since the two diagonal entries of \(C\) agree modulo
-four and \(B'\) has trace zero there. Thus \(B'\) has diagonal
-\(1,-1\bmod4\), so \((x')^2=1\bmod4\).
+Indeed for \(M=I+bN+2H\) we have
+\[
+ M^2=I+2b\big(H_{21}I+(1+\operatorname{tr}H)N\big),
+\]
+and centrality follows by reduction. The quotient has exponent
+two, so all commutators also belong to \(U_0\).
 
-Modulo four the squares and commutators of the actual three
-matrices are central of exponent dividing two in their generated
-group. Indeed for the normalized matrices the squares have the
-form \(I+2(aI+dE_{12})\) by Cayley–Hamilton modulo four, and
-so do squares of products. This gives the commutators too, and
-the matrices commute with these expressions by reduction. The
-scalar multipliers have square 1 here. These identities pass
-from words to the pro-2 image: contraction of the zero ideal
-of the localized quotient modulo four is a closed ideal in the
-original complete local ring and the finitely generated group
-with these identities is finite. Thus (2) applies. Since
-\(B^2=1\bmod4\) by (5), \(F'\) commutes with \(C\) modulo four.
-The centralizer of \(C\) is spanned by \(I,C\) over this quotient
-because \(C_{12}\) is a unit. Now (5) gives (6) by linearity,
-undoing the unit normalization.
+Pass to the free extension \(A\otimes_P R\). The residue fields
+agree by (3) and the argument following it. Choose a unit \(u\)
+of \(A\) lifting the residue of \(x\). Then \(y=x/u\) satisfies
+\(y^2\in1+2A\), even though \(y\) need not lie in \(A\).
+Align the common residual nilpotent with \(N\) by lifting a
+change of basis over the residue field. For \(G=B,C,F\) the
+matrix \(G/y^{\epsilon(G)}\) belongs to \(D_0\), by invariance
+before reduction and the common nilpotent description.
+Thus the actual matrices belong to \(\langle D_0,yI\rangle\).
+Adjoining this scalar preserves both assertions about \(U_0\)
+since \(y^2 I\in U_0\).
+
+The subgroup on the three matrices is finite. Reorder any word
+into three binary powers followed by the three central squares
+and three central commutators, each with exponent zero or one.
+It is also the full pro-2 image, since the kernel of reduction
+to this localized ring is closed by contraction to the original
+complete Noetherian ring. Hence (2) holds. By (5) and
+\(\det B=-1\), Cayley--Hamilton gives \(B^2=I\). It follows
+that \(F\) commutes with \(C\). As \(C_{12}\) is a unit at
+the generic point of the common nilpotent cone, \(e_2,Ce_2\)
+are a basis. A commuting matrix is therefore in the span of
+\(I,C\), determined by its value on \(e_2\). Both are killed
+by \(\operatorname{tr}(B\,\cdot)\) by (5), proving (6) by
+faithful flatness.
 
 ## The fourth direction and a weight-zero form
 

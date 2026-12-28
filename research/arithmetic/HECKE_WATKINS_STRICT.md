@@ -136,8 +136,11 @@ below have an unramified semisimple pair specializing to \(1,1\),
 or in the local \(S_3\) case have the supersingular crystalline
 support of the [exceptional chart](HECKE_WATKINS_WILD_TWO.md#the-two-blocks-with-a-three-cycle).
 Thus the [unmarked FM propagation](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
-with the modular seed of \(E\) and the same odd support proves
-finiteness over \(O\). More explicitly, on a nonconstant vertical
+with the modular seed of \(E\) proves finiteness over \(O\).
+For FM Theorem 5.1 use the auxiliary target of that argument,
+enlarging the allowed set only for propagation before choosing
+the fields. Its residual module is identical, and it has infinite
+unipotent inertia even when \(E\) has CM. More explicitly, on a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
 matrix basis argument. FM Proposition 6.1(2), §7.4 and Lemmas
 7.4–5 give support on completed forms after solvable totally real

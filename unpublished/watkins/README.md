@@ -16,9 +16,27 @@ On Allen's family \(b=\omega(N)-1\) and \(\delta_2=1\). The exponent agrees exac
 
 Section 3 constructs one integral functional by taking a cocycle in the expected degree of a dual complex. The argument permits further terms in the resolution. It avoids a global complete intersection comparison, an exact top Tor calculation and a general Cohen–Macaulay assumption on the dyadic deformation ring. Specific cones and charts still use depth arguments. Sections 7–10 establish the proposed local estimates. Sections 11–14 explain the passage to the Hecke algebra, an integral differential and the specified curve.
 
+Two details are worth checking in the proof. In Section 10 the two inertia trace equations and a central subgroup modulo four force the Frobenius trace equation. In Section 11 the cuspidal seed and the target required by the propagation argument play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) gives the same two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument.
+
 ## Reproduce the tables
 
-Run from this directory. The tested versions are Python 3.12.3 with the standard library and PARI/GP 2.15.4 with `gp` on PATH. The first run downloads nine pinned text files from [Cremona's ecdata](https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01), the source of the bulk curve data. Use a fresh cache to repeat the descents.
+Run from this directory. The tested versions are Python 3.12.3 with the standard library and PARI/GP 2.15.4 with `gp` on PATH. The short replay is offline. It recomputes the [extrapolation table](verification/boundary.tex) and [list of 456 curves](verification/extrapolation.csv) from the six stored input fields, including new descents and numerical degree checks.
+
+~~~sh
+python3 verification/verify.py "$(mktemp -d)" --sample
+~~~
+
+Of the 456 curves, 428 still fail the extrapolation if the rank replaces the Selmer dimension. The other 28 have rank zero and Selmer dimension two. Every rank-one example in this table attains the proposed refined bound.
+
+| Global image | Rank | Selmer dimension | Curves | Refined equalities | Example |
+|---|---:|---:|---:|---:|---|
+| \(S_3\) | 0 | 2 | 28 | 23 | [4396.c1](https://www.lmfdb.org/EllipticCurve/Q/4396/c/1) |
+| \(S_3\) | 1 | 1 | 288 | 288 | [92.a1](https://www.lmfdb.org/EllipticCurve/Q/92/a/1) |
+| \(S_3\) | 2 | 2 | 124 | 98 | [916.a1](https://www.lmfdb.org/EllipticCurve/Q/916/a/1) |
+| \(S_3\) | 3 | 3 | 1 | 1 | [26284.a1](https://www.lmfdb.org/EllipticCurve/Q/26284/a/1) |
+| \(C_3\) | 1 | 1 | 15 | 15 | [196.a1](https://www.lmfdb.org/EllipticCurve/Q/196/a/1) |
+
+To check completeness and reproduce the whole comparison, run the population test. The first run downloads nine pinned text files from [Cremona's ecdata](https://github.com/JohnCremona/ecdata/tree/6fedd3ab463a70e52061ebc0b04832ad19fd2e01), the source of the bulk curve data. Use a fresh cache to repeat the descents.
 
 ```sh
 cache=$(mktemp -d)
@@ -37,13 +55,14 @@ The first three blocks contain 199,530 curves with \(N<30{,}000\), counting all 
 
 Among those 83,210 curves the refined bound exceeds \(s\) on 72,608 and is attained on 2,787 of those. In this sample all 456 failures of the unrestricted extrapolation of Allen's exponent have \(v_2(N)=2\), defect three and shortfall one. The cases divide into 441 with global \(S_3\) and 15 with cyclic cubic image.
 
-- [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the exact inputs to the two printed tables.
-- [Examples](verification/examples.csv) gives the 39 selected records including all table examples. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
+- [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third printed tables.
+- [Examples](verification/examples.csv) gives the 39 selected records including all examples in the family and wild tables. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
 - [Extrapolation failures](verification/extrapolation.csv) gives all 456 labels, the recorded degree and both predicted exponents. Every entry lies outside Allen's hypotheses.
-- [LMFDB extract](verification/selected.json) contains the live query URL, timestamp and the six fields checked for the 39 examples. Run `python3 verification/verify.py "$cache" --live` to repeat this comparison with the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Ordinary runs use the frozen extract. Only the examples are queried directly.
-- The [GP worker](verification/curve.gp) computes local data and descents. As a separate diagnostic for the 39 examples [PARI's ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) returned the recorded degree in each case. This numerical routine returns a quotient by the square of the Manin constant. The population test takes the degrees and ranks from the data files.
+- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. For 417 curves the six fields came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). The last batch of 76, one of which also appears in the selected extract, uses the pinned Cremona source and has a null API timestamp. The server requested a browser challenge on that batch. The full run checks the union against the pinned source.
+- Add `--live` to either command to compare the seven stored queries with the live database. These checks pause between calls and depend on API availability. The frozen replay needs no access to the API.
+- The [GP worker](verification/curve.gp) computes local data and descents. As a separate diagnostic for the 492 curves [PARI's ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) returned the recorded degree in each case. This numerical routine returns a quotient by the square of the Manin constant. The population test takes the degrees and ranks from the data files.
 
-The generator compares all four generated files byte for byte with this bundle. The SHA-256 of the full row list serialized by `json.dumps(rows, sort_keys=True)` is `bed622a7efc73f93f4e34685aecad63938d2c18788383dff57ff61c05a7ad745`. The finite checks supply no premise of the general argument.
+The population run compares all five generated files byte for byte with this bundle. The SHA-256 of the full row list serialized by `json.dumps(rows, sort_keys=True)` is `bed622a7efc73f93f4e34685aecad63938d2c18788383dff57ff61c05a7ad745`. The finite checks supply no premise of the general argument.
 
 ### CSV fields
 
@@ -70,7 +89,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [six Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent and the two final counts given their numerical premises. They use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
+The [nine Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, nilpotence for two inverse branches in characteristic two, the cone exponent, three matrix calculations for (Q5) and the two final counts given their numerical premises. For (Q5) they prove the square and centrality formulas modulo four and the trace implication when the matrices commute. The Galois relation giving commutation remains a written proof. They use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
 ```sh
 pkgs=../../research/arithmetic/formal/square-full/.lake/packages

@@ -108,7 +108,9 @@ at their points of use.
 The dependence on the Fontaine--Mazur preprint at 2
 \cite{r2846} (FM) includes a use of the component argument
 in its proof. We deduce the needed support statement from its Lemmas 7.4
-and 7.5 using the elliptic form as a seed.
+and 7.5. We give an auxiliary elliptic curve with the same
+two-division and multiplicative reduction to meet the hypothesis
+on the target in FM \S2.2, including when our curve has CM.
 This distinction matters even for modular elliptic curves. The
 auxiliary representations whose finiteness we need live in
 characteristic two. Modularity of the elliptic curve itself says
@@ -3589,57 +3591,67 @@ integral basis containing 1 descends the identity. This proves (Q3).
 
 \subsection{A trace congruence at the scalar component}
 
-Work first at a distinct generic vertical point of \(P\).
-For \(G=B,BC,C\) the trace divided by \(x^{\epsilon(G)}\)
-reduces to zero, so is divisible by 2. Hence
+We need two inertia traces and one Frobenius trace. Take \(G=B\)
+or \(BC\). At the distinct generic vertical point of \(P\),
+\(\operatorname{tr}(G)/x\) reduces to zero by unipotence. Thus
+\((\operatorname{tr}G)^2\) belongs to \(4O[[S]]\) by (Q3).
+Indeed the map on residual series is injective there since \(S\)
+varies. At the elliptic point \(G=I+2D\) and
+\(\det G\equiv-1\bmod4\), so \(\operatorname{tr}D\) is odd and
+\(\operatorname{tr}G\) is divisible by four. Consequently
+\((\operatorname{tr}G)^2/4\) vanishes at \(2=S=0\). At the scalar
+vertical DVR we have \(S=0\) in the residue field and \(x^2\)
+is a unit. The valuation of \((\operatorname{tr}G/x)^2\) is
+therefore at least three, hence at least four. We have proved
 \[
-       (\operatorname{tr} B)^2,\quad(\operatorname{tr} BC)^2
-            \in 4 O[[S]],\qquad \operatorname{tr} C\in 2 O[[S]]
+             \operatorname{tr}(B)/x,\quad
+             \operatorname{tr}(BC)/x \in (4).                    \tag{Q4}
 \]
-by (Q3). Divisibility is detected here since \(S\) varies modulo 2. At the elliptic section the first two traces are multiples
-of four and the third is 2 modulo four by expansion of the determinant
-of \(I+2D\). Specializing the divided series at \(2=S=0\)
-therefore gives \(0,0,1\), respectively. At the scalar vertical
-DVR it follows that
+The remaining assertion at this DVR is
 \[
-       \operatorname{tr}(B/x),\ \operatorname{tr}(BC/x)
-               \in(4),\qquad \operatorname{tr} C\equiv2\bmod4 . \tag{Q4}
+            \operatorname{tr}(BF)/x^{\epsilon(BF)}\in(4).         \tag{Q5}
 \]
-For the squares use the fact that \(x^2\) is a unit.
 
-We claim also
+Here is the useful feature of working modulo four. Write \(A\)
+for the scalar vertical DVR modulo four and \(N=E_{12}\).
+Let \(D_0\subset\mathrm{GL}_2(A)\) consist of matrices reducing
+to \(I+bN\) modulo two. All their squares lie in the central
+elementary abelian subgroup
 \[
-                  \operatorname{tr}(BF)/x^{\epsilon(BF)}
-                                      \in(4)                    \tag{Q5}
+              U_0=\{I+2(aI+dN):a,d\in A\}.
 \]
-at this DVR. Align the residual nilpotent with \(E_{12}\)
-by a lifted basis change. In this calculation replace \(x\) by
-the new upper left entry \(x'\) of \(B\), differing by a unit
-of \(P\) localized here. Put \(B'=B/x'\) and
-\(F'=F/(x')^{\epsilon(F)}\). These matrices and \(C\) reduce to
-\(I+bE_{12},I+fE_{12},I+cE_{12}\), with \(c\ne0\).
-For \(C\), the determinant modulo four and (Q4) imply \(C_{21}=0\)
-modulo four since the diagonal product is 1 and the upper entry a unit.
-Then (Q4) for \(B'C\) gives \(B'_{21}=0\bmod4\) by the same
-calculation, since the two diagonal entries of \(C\) agree modulo
-four and \(B'\) has trace zero there. Thus \(B'\) has diagonal
-\(1,-1\bmod4\), so \((x')^2=1\bmod4\).
+Indeed for \(M=I+bN+2H\) we have
+\[
+ M^2=I+2b\big(H_{21}I+(1+\operatorname{tr}H)N\big),
+\]
+and centrality follows by reduction. The quotient has exponent
+two, so all commutators also belong to \(U_0\).
 
-Modulo four the squares and commutators of the actual three
-matrices are central of exponent dividing two in their generated
-group. Indeed for the normalized matrices the squares have the
-form \(I+2(aI+dE_{12})\) by Cayley--Hamilton modulo four, and
-so do squares of products. This gives the commutators too, and
-the matrices commute with these expressions by reduction. The
-scalar multipliers have square 1 here. These identities pass
-from words to the pro-2 image since contraction of the zero ideal
-of the localized quotient modulo four is a closed ideal in the
-original complete local ring and the finitely generated group
-with these identities is finite. Thus (Rel) applies. Since
-\(B^2=1\bmod4\) by (Q4), \(F'\) commutes with \(C\) modulo four.
-The centralizer of \(C\) is spanned by \(I,C\) over this quotient
-because \(C_{12}\) is a unit. Now (Q4) gives (Q5) by linearity,
-undoing the unit normalization.
+Pass to the free extension \(A\otimes_P R\). The residue fields
+agree by (Q2) and the argument following it. Choose a unit \(u\)
+of \(A\) lifting the residue of \(x\). Then \(y=x/u\) satisfies
+\(y^2\in1+2A\), even though \(y\) need not lie in \(A\).
+Align the common residual nilpotent with \(N\) by lifting a
+change of basis over the residue field. For \(G=B,C,F\) the
+matrix \(G/y^{\epsilon(G)}\) belongs to \(D_0\), by invariance
+before reduction and the common nilpotent description.
+Thus the actual matrices belong to \(\langle D_0,yI\rangle\).
+Adjoining this scalar preserves both assertions about \(U_0\)
+since \(y^2 I\in U_0\).
+
+The subgroup on the three matrices is finite. Reorder any word
+into three binary powers followed by the three central squares
+and three central commutators, each with exponent zero or one.
+It is also the full pro-2 image, since the kernel of reduction
+to this localized ring is closed by contraction to the original
+complete Noetherian ring. Hence (Rel) holds. By (Q4) and
+\(\det B=-1\), Cayley--Hamilton gives \(B^2=I\). It follows
+that \(F\) commutes with \(C\). As \(C_{12}\) is a unit at
+the generic point of the common nilpotent cone, \(e_2,Ce_2\)
+are a basis. A commuting matrix is therefore in the span of
+\(I,C\), determined by its value on \(e_2\). Both are killed
+by \(\operatorname{tr}(B\,\cdot)\) by (Q4), proving (Q5) by
+faithful flatness.
 
 \subsection{The fourth direction and a weight-zero form}
 
@@ -3806,13 +3818,11 @@ adjunction gives the claimed valuation \(-3\).
 
 \section{Why the invariant ring is finite}\label{finite}
 \subsection{The component argument}
-Return to the curve \(F\) being deformed. We use modularity of
-\(F\), and the results in FM \cite{r2846} with the numbering of
-the version of 6 October 2026. A direct application of the family
-assertion of FM Theorem 7.1 would require a characteristic-zero
-point of the kind specified there. We will apply Lemmas 7.4
-and 7.5 in the special fibre itself. We need the following
-consequence.
+Return to the curve \(F\) being deformed. The obstruction to
+finiteness would be a curve in characteristic two. It might have
+no characteristic-zero point of the kind required by the family
+assertion in Theorem 7.1 of FM~\cite{r2846} (6 October 2026).
+We enter the argument one step earlier.
 
 \begin{lemma}\label{vertical}
 For a characteristic-two curve in our problem with varying trace,
@@ -3860,78 +3870,110 @@ residue the nilpotent locus has constant pseudo. At a cubic
 residue the unramified roots are distinct already on reduction.
 Quadratic twists do not change these assertions.
 
-Fix the odd set \(\Sigma=P\cup Q\cup R\cup U\). The elliptic
-newform of \(F\) is a cuspidal seed with this same set even in
-the CM case. Write \(\Q\subset A\subset B\) for the fields
-called \(\Q\subset A\subset F\) in FM Proposition 6.1.
-They are totally real abelian two-extensions split at two.
-Put \(d_A=[A:\Q]\), \(d_B=[B:\Q]\), and write \(u_A,u_B\)
-for the numbers of allowed finite nondyadic places, bounded
-independently of the degrees. The only marked case is cyclic
-cubic image with trivial restriction at two. There mark all
+\paragraph{An auxiliary target.}
+There are two different requirements. FM \S7.2 needs a cuspidal
+lift of the residue. The newform of \(F\) serves even with CM.
+But Theorem 5.1 uses the determinant of a target as in FM \S2,
+where after Lemma 2.2 the target is assumed not virtually solvable.
+Here is a uniform way to meet both requirements.
+
+Write \(F:y^2=f(z)=z^3+az+b\) with integral coefficients and
+roots \(r_i\) of \(f\). The cubic is irreducible. Put
+\[
+ F_*:\quad y^2=\prod_i(z-r_i-t r_i^2),\qquad
+ D(t)=1+at^2+bt^3 .
+\]
+The differences of the new roots are
+\((r_i-r_j)(1-t r_k)\) for complementary \(k\). Hence the
+discriminant is multiplied by \(D(t)^2\), and the bijection on
+roots identifies the two binary Galois modules since every
+permutation of the three nonzero vectors is linear.
+
+Take \(t\) a large multiple of \(6\operatorname{disc}(f)\) and
+all the primes in \(P\cup Q\cup R\cup U\). As \(b\ne0\), some
+prime \(q\) divides \(D(t)\), and \(q\nmid t\). Modulo \(q\)
+exactly one old root equals \(1/t\), so the new cubic has one
+double and one simple root. Thus \(c_4\) is a unit and reduction
+is multiplicative. For example from the CM curve \(y^2=z^3+2\)
+one can simply take \(t=-2\). This gives \(y^2=z^3-12z+34\)
+with \(c_4=576\) and discriminant \(-388800\), of valuation two
+at \(5\).
+
+Take \(r=V_2(F_*)\). It has cyclotomic determinant, is odd,
+finitely ramified and de Rham of weights \(0,1\). A rational
+invariant line would reduce to one in the binary module by
+saturation. At \(q\) the Tate parameter has positive valuation,
+so inertia contains an infinite unipotent subgroup, with unique
+fixed line defined over \(\Q_2\). This also excludes an invariant
+line over the algebraic closure. The connected monodromy group
+contains the unipotent one-parameter group. If solvable it would
+fix that unique line by triangularization, and normality would
+make the line globally invariant. This verifies the target
+hypothesis. Enlarge the allowed odd set by the bad primes of
+\(F_*\) before choosing any fields. This merely inflates our
+curve of representations to a larger Galois group. The enlargement
+is confined to this support argument and changes neither the
+deformation equations nor the level used to measure \(m_E\).
+
+\paragraph{The support supplied by FM.}
+Use the fields \(\Q\subset A\subset B\) of FM Proposition 6.1
+(\(B\) is called \(F\) there). They are totally real abelian
+two-extensions split at two. Only in the cyclic cubic case with
+trivial restriction at two do we mark places. Then mark the
 \(m=[B:A]\) places above the distinguished dyadic place \(v_0\)
-of \(A\). Else set \(m=0\). Choose degrees as in FM (39),
+of \(A\). Otherwise put \(m=0\). For \(L=A,B\) let \(d_L\)
+be its degree and \(u_L\) the number of allowed finite nondyadic
+places. The latter are uniformly bounded. Choose both degrees
+as large as needed in FM \S7.4, in particular satisfying (39),
 \[
  d_B>u_B+4,\qquad 2d_B-2m-4-u_B>d_B,
  \qquad m>u_B+4\quad\text{if marked}.
 \]
-This is possible since \(d_A,[B:A]\) are arbitrarily large.
+In the scheme \(Y\) of FM \S7.3 one frames the representations
+in characteristic two and adds an invariant local line at each
+mark. A residual point is transverse if no marked line is globally
+invariant, even geometrically.
 
-Here is the starting component. Apply the seed paragraph of
-FM \S7.4 to the elliptic form. Solvable base change remains
-cuspidal by FM Lemma 4.6 and regularity. Transfer and FM
-Propositions 4.1 and 4.4 give a component in the fixed-determinant
-pseudo-base over \(A\), supported on completed forms, of dimension
-at least \(1+2d_A\). The central character is adjusted as there
-by reduction at deep tame level. Impose characteristic two and
-one residual Frobenius trace per allowed odd place. If marked,
-also impose the constant residual pseudo at \(v_0\). Its cost
-is bounded by the generator number of one fixed local pseudo-ring.
-Taking \(d_A\) large leaves dimension greater than \(d_A\).
-FM Lemmas 3.8--3.9 and the curve selection of \S7.4 now give
-a non-virtually-solvable curve with finite images at the allowed
-odd places. Restrict to \(B\). Both properties persist and the
-curve is potentially pro-modular by FM Lemma 4.6.
+We use the conclusion reached on p.~58 of FM \S7.4 just before
+the return to the characteristic-zero locus. Every component
+through a transverse residual point has potentially pro-modular
+trace image. To recall why, the seed over \(A\) supplies a
+supported component of dimension at least \(1+2d_A\) by FM
+Propositions 4.1 and 4.4 and Lemma 4.6. Prescribe characteristic
+two, one residual Frobenius trace per allowed odd place and,
+if marked, the constant residual pseudo at \(v_0\). The cost is
+bounded independently of \(d_A\), leaving dimension greater than
+\(d_A\). The selection in FM \S7.4 using Lemma 3.8 gives a
+non-virtually-solvable curve with finite images at the allowed
+odd places. Restricted to \(B\) it enters a transverse chart.
+Theorem 5.1 starts propagation there, Lemma 7.4 covers that chart
+and Lemma 7.5 reaches every transverse chart. The hypotheses on
+the selected curve are used to \emph{start} this argument.
 
-We must put this curve and our given curve in the scheme \(Y\)
-of FM \S7.3. It parametrizes framed representations over the
-characteristic-two pseudo-base with an invariant local line at
-each mark. At a transverse residual point none of those lines
-is globally invariant. Without marks any stable lattice works.
-With marks we give the details, as the pseudo on our chosen
-curve need not be constant at \(v_0\).
-
-Over \(A\) our generic representation is still absolutely
-irreducible. A unique invariant line would descend, and three
-invariant lines would force scalar restriction despite the two
+\paragraph{Putting our curve in a chart.}
+Without marks take a stable lattice. With marks we must check
+transversality because our local pseudo need not be constant.
+Over \(A\) our generic representation stays absolutely irreducible.
+Indeed a unique invariant line would descend by normality, and
+three such lines would give scalar restriction despite the two
 distinct residual cubic characters. A pair of lines permuted
 transitively would force trace zero on a quadratic coset containing
 elements of nonzero residual trace, by disjointness from the cubic
-field. The seed representation is absolutely irreducible over
-\(A\) by non-virtual-solvability. Both have a local invariant line
-at \(v_0\) after finite coefficient extension. For the seed this
-follows from its constant scalar pseudo and for our curve from
-the unramified pair, including equal roots as in
-Section~\ref{quadratic}. In each case generate a lattice by the
-global \(G_A\)-orbit of a nonzero vector on the line. It is
-bounded by compactness, full by irreducibility, and that vector
-is primitive by Nakayama. Its residual line cannot be globally
-invariant, since the orbit spans the reduction. Restriction to
-\(B\) preserves the two distinct residual characters and all
-nonsplit extension classes by FM Proposition 6.1(3),(5). It
-therefore introduces no new global invariant line. Transporting
-to the other places over \(v_0\) preserves transversality by
-normality.
+field.
 
-Apply FM Lemma 7.4 at the seed point. Its hypothesis concerns
-the seed curve alone. The conclusion holds on every component
-through that point. FM Lemma 7.5 then gives it at every transverse
-closed residual point of \(Y\), hence on a component containing
-our curve. Its trace factors through that component's trace image.
-This proves the lemma after taking a common solvable totally real
-Galois extension split at two as in FM Lemma 4.6. No step
-propagating back from a curve to a characteristic-zero component
-over \(A\) is required.
+The unramified pair gives a local invariant line at \(v_0\)
+after finite coefficient extension, including when the roots
+coincide. A nonzero vector on this line generates a lattice
+under \(G_A\) by compactness and irreducibility. Its reduction
+is nonzero and belongs to no globally invariant line, since its
+orbit spans the reduction. Restriction to \(B\) preserves the
+distinct characters and all nonsplit residual extensions by
+FM Proposition 6.1(3),(5). It thus introduces no new global
+invariant line. By normality every transported line above
+\(v_0\) is transverse. The trace of our curve therefore lies in
+one of the supported images just obtained. Take a common solvable
+totally real Galois extension split at two and a common tame level
+as in FM Lemma 4.6.
 \end{proof}
 
 Restriction keeps a varying trace nonconstant since the trace
@@ -4640,32 +4682,76 @@ to least degree.
 \subsection{The cost of twisting}
 For the nontrivial twists write \(h=v_2(D)=2,3\) for the
 twisting discriminant \(D\), locally in this paragraph.
-Integrating the squared minimal differential gives \(m/c^2\)
-proportional to the squared Petersson norm divided by the area
-of the minimal period lattice \cite[Lemma 2.1]{r2675}.
-The area ratio contributes
-\(A=(v_2(\Delta_E)-v_2(\Delta_F))/6\) to the valuation,
-by the weights of the discriminant and the differential.
-For clarity we include the exact norm factor, as in
-\cite[Proposition 5.4]{r2852}. Unfold the weight-zero Eisenstein
-series at infinity against \(y^2|f(z)|^2\,dx\,dy/y^2\).
-The residue is the inverse hyperbolic area times the norm,
-and the unfolded integral is a common gamma factor times
-\(\sum |a_n|^2 n^{-s-1}\) at \(s=1\). All odd Euler factors
+For the period lattice \(\Lambda_E\) of a minimal differential,
+integrate \(\tfrac i2\omega_E\wedge\overline{\omega_E}\) under
+the modular parametrization. The pullback \(2\pi i c_E f_E\,dz\)
+gives
+\[
+  \frac{m_E}{c_E^2}=\frac{4\pi^2\|f_E\|^2_{N_E}}{\operatorname{area}(\Lambda_E)}
+\]
+as in \cite[Lemma 2.1]{r2675}. The lattices are homothetic over
+\(\mathbf C\). If \(\Lambda_E=u\Lambda_F\), the discriminants
+satisfy \(\Delta_E=u^{-12}\Delta_F\). Their valuations agree
+at odd primes by unramified twisting. Hence
+\(\operatorname{area}(\Lambda_F)/\operatorname{area}(\Lambda_E)
+=2^A\) with \(A=(v_2(\Delta_E)-v_2(\Delta_F))/6\).
+We give the norm calculation directly. Compare the odd-prime
+calculation in Tang \cite[Proposition 5.4]{r2852}, whose statement
+assumes rational two-torsion.
+
+For a normalized weight-two newform \(f\) of level \(M\), put
+\(I_M=M\prod_{p\mid M}(1+p^{-1})\) and let \(\|f\|_M^2\) be
+the integral of \(y^2|f|^2\) against hyperbolic measure.
+For real \(w>1\) unfold at infinity to get
+\[
+ \int_{\Gamma_0(M)\backslash\mathfrak H}
+ \left(\frac12\sum_{\substack{(c,d)=1\\M\mid c}}
+                 \frac{y^w}{|cz+d|^{2w}}\right)
+ y^2|f(z)|^2\,\frac{dx\,dy}{y^2}
+ =\frac{\Gamma(w+1)}{(4\pi)^{w+1}}\sum_{n\ge1}\frac{|a_n|^2}{n^{w+1}}.
+\]
+Indeed the primitive rows modulo sign parametrize translates of
+a fundamental domain tiling the strip of width one. Integrating
+in \(x\) leaves the squared coefficients.
+
+Only a limit from the right is needed. The ellipse
+\(|cz+d|^2/y\le T\) has area \(\pi T\). The density of primitive
+pairs with \(M\mid c\) is
+\[
+  \frac1M\prod_{p\mid M}(1-p^{-1})\prod_{p\nmid M}(1-p^{-2})
+  =\frac{1}{I_M\zeta(2)}.
+\]
+For fixed \(z\) this follows by counting residue classes for
+finitely many primes and bounding the tail of common divisors
+\(j>J\) by \(O_z(T\sum_{j>J}j^{-2})\) for nonzero pairs.
+By partial summation the parenthesis times \(w-1\) thus tends
+to \(3/(\pi I_M)\). To integrate the limit, majorize by the
+level-one sum on each translate of its fundamental domain.
+There for \(1<w\le3/2\) the scaled sum is \(O(1+y^{3/2})\).
+Indeed the \(c=0\) term before scaling is \(y^w\), and summing
+over \(d\) for each \(c\ne0\) by integral comparison gives
+\(O(y^{1-w}|c|^{1-2w})\). Cusp decay gives domination on the
+finitely many translates.
+
+The ratio of squared norms is therefore \(I_{N_E}/I_{N_F}\)
+times the ratio of the two residues. Take the quotient of
+series \emph{before} passing to the limit. The odd Euler factors
 cancel since the twist is unramified there. The new dyadic
-factor is one. At good reduction the old series in \(X=2^{-2}\)
+factor is one. At good reduction the old series in \(X=2^{-w-1}\)
 is \((1+2X)/((1-2X)((1+2X)^2-a_2^2 X))\) by the Hecke
 recurrence. At multiplicative reduction it is \((1-X)^{-1}\).
-At cubic inertia it is one. Multiplying the reciprocal by the
-level index ratio gives
+At cubic inertia it is one. Substituting \(X=1/4\) only in this
+local factor gives
 \[
- v(m_E)-v(m_F)\ \ge\ A+
+ \frac{\|f_E\|^2_{N_E}}{\|f_F\|^2_{N_F}}=
  \begin{cases}
- 2h-3+v(9-a_2^2)&F\text{ good},\\
- 2h-3&F\text{ multiplicative},\\
- v_2(N_E)-2&e(F)=3 .
+  2^{2h-3}(9-a_2^2)& F\text{ good},\\
+  3\cdot2^{2h-3}& F\text{ multiplicative},\\
+  2^{v_2(N_E)-2}& e(F)=3 .
  \end{cases}
 \]
+Consequently \(v(m_E)-v(m_F)\) is at least \(A\) plus the
+valuation of the displayed ratio.
 Here \(c_F\) is odd and \(c_E\) integral. For good reduction
 \(A\) is positive and congruent to \(h\) modulo two. For
 multiplicative reduction \(A\) is half the new \(c_4\)-valuation
@@ -4692,8 +4778,10 @@ all curves in each isogeny class, with labels in the LMFDB convention
 \cite{data}. We join minimal equations, ranks, torsion orders,
 labels and modular degrees, checking equality of the keys and
 repeated equations. The source files are the data supplied for
-the LMFDB. We separately compare all six fields for 39 examples
-with the live database. For each curve we recompute conductor and
+the LMFDB. We also use a sample of 492 distinct curves,
+the union of 39 selected examples with the 456 exceptions to the
+extrapolation below. For 417 of the 492 we compared all six fields
+directly with the LMFDB. For each curve we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
 two-descent. If \(\mathtt{ellrank}\) returns \((r_1,r_2,z,L)\),
 then \(s=r_2+z\) in this case \cite{pari}. We check
@@ -4720,13 +4808,28 @@ All 199,530 pass the rank test, with equality 487 times. All
 attained on 2,787 of them.
 
 All 456 failures of the extrapolation have \(v_2(N)=2\),
-defect three and a shortfall of exactly one. For example
-\curve{92}{a}{1} and \curve{196}{a}{2} both have degree six
-and rank one, with global images \(S_3\) and \(C_3\)
-respectively. The difference between testing
-rank and testing Selmer dimension is visible on \(26743.\mathrm b1\).
-Here the rank is one, \(s=3\), \(b=2\), and
-\(m=13584=2^4\cdot849\), exactly attaining the refined bound.
+defect three and a shortfall of exactly one. None satisfies
+Allen's hypotheses. To see the role of the Selmer group, group
+them by global image, rank \(r\) and dimension \(s\). The columns
+\(U,C_3\) count unramified quadratic and cyclic cubic local images
+at two. The equality column refers to Theorem~\ref{main}. The
+final columns give the modular degree and its valuation for the
+first example in each row, ordered by conductor and label.
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrlrr}\toprule
+Image & \(r\) & \(s\) & Total & \(U\) & \(C_3\) & Eq. & Example & \(m\) & \(v\)\\\midrule
+\input verification/boundary.tex
+\bottomrule\end{tabular}
+\end{center}
+For 428 curves, even replacing \(s\) by the rank would leave the
+extrapolation false. Every rank-one example in this table
+attains the refined bound. The other 28 have rank zero and
+\(s=2\). For instance \curve{4396}{c}{1} has \(b=2\) and
+\(m=2328\), giving \(v(m)=3=s+b-1\). The rank bound alone
+asks nothing of this curve. For a positive-rank example with
+\(s>r\), outside this table, take \curve{26743}{b}{1}.
+Here \(r=1,\ s=3,\ b=2\) and
+\(m=13584=2^4\cdot849\), again attaining the refined bound.
 
 For the next table restrict to global \(S_3\). Group by \(e,n\)
 and then by the local image on two-torsion. Write \(U,R\) for the
@@ -4788,8 +4891,11 @@ involutions act freely and the orbit size is four. Thus twice the
 ramification index at two of a quartic root field gives the defect.
 
 The supplementary files give the input hashes, the descent
-and classification code, the two tables, the list of failures
-of the extrapolation and the database extract for the examples. As a numerical check on these 39 records,
+and classification code, the three tables and the complete list
+of extrapolation failures. A short replay starts from six stored
+fields for each of the 492 curves, repeats the local tests and
+descents and recovers the middle table. Only the full population
+run tests completeness in the indicated range. On all 492 curves
 PARI's \texttt{ellmoddegree} gives the recorded integer in every
 case. It computes the quotient by the square of the Manin constant
 and this agreement is used only as a diagnostic.
@@ -4798,10 +4904,11 @@ These tests do not certify those degrees or supply any premise of the proof.
 \paragraph{Scope of formal checking.}
 The accompanying Lean proofs verify the divisibility of maximal
 minors from residual nullity in Section~\ref{functional}, the
-nilpotence identity for inverse branches, the arithmetic of a
-cone contribution and the two final inequalities from their
-numerical hypotheses. The
-formal checking stops at these statements. The deformation,
+nilpotence identity for inverse branches, the cone contribution
+and both final counts from their numerical hypotheses. For (Q5)
+they verify the square formula, centrality and the trace implication
+from commutation with \(C\). The passage from (Rel) to commutation
+is a separate mathematical argument. The deformation,
 comparison and modularity arguments require separate verification.
 
 \paragraph{AI assistance and review.}
