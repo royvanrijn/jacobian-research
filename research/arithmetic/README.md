@@ -3313,8 +3313,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | An explicit infinite sequence of pairwise Hodge-unrelated quartics | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | Conditional Hodge and Tate conjectures for products of the certified quartics | Internal result | conditional | [Source](ZHENG_QUARTIC.md) |
+| Polynomial discriminant bounds for integral K3 Hodge endomorphism orders | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
+| A finite tensor list for rank-one K3 real multiplication | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
+| Polynomial total degree for all bounded-degree K3 Hodge jumps | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
+| An effective exceptional parameter count for K3 pencils | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
+| An effective bound for the quartic Hodge group exceptions in the Zheng pencil | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 
-**Computed obligations:** 283 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 284 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3561,6 +3566,7 @@ Scope limits:
 - Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
+- The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
 Tracked obligations (computed states):
 
@@ -3772,5 +3778,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 - **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
+- **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

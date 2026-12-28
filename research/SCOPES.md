@@ -68347,7 +68347,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 281 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 282 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68832,6 +68832,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
+
+**Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -115187,6 +115189,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Zheng v1 theorem scopes and the uses of fullness were inspected. No independent verification of the determinant construction or the Chow lifting argument.
 
+### ARITH-K3-HODGE-ORDERS
+
+[Polynomial discriminant bounds for integral K3 Hodge endomorphism orders](arithmetic/K3_HODGE_LOCI.md)
+
+**Exact scope:** For every projective K3 admitting a model of absolute degree ≤D, the saturated order E ∩ End_Z(T) has absolute discriminant at most (m! W)^(2f) for totally real E and (2B(2W)^2)^f for CM E, including m>1. Uses the full Clifford lift with no polarization restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
+
+### ARITH-K3-RM-TENSOR-LIST
+
+[A finite tensor list for rank-one K3 real multiplication](arithmetic/K3_HODGE_LOCI.md)
+
+**Exact scope:** For primitive square H and order discriminant ≤K^(2f), a single integral generator per action detects each degree-3 or degree-7 field at rank one by (7). The list (6) is up to the stable group, with polynomial matrix bounds in adapted bases. No complexity bound on change to a fixed marking.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
+
+### ARITH-K3-HODGE-LOCUS-DEGREE
+
+[Polynomial total degree for all bounded-degree K3 Hodge jumps](arithmetic/K3_HODGE_LOCI.md)
+
+**Exact scope:** At primitive square H the compact real multiplication loci of dimensions 5 and 1 have total degree ≤(10). Together with Noether–Lefschetz divisors they cover every failure of full primitive SO at model degree ≤D, with total degree ≤C(H,D) on the level-three period space. Coarse and other weights as in (11).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
+
+### ARITH-K3-HODGE-PENCIL-COUNT
+
+[An effective exceptional parameter count for K3 pencils](arithmetic/K3_HODGE_LOCI.md)
+
+**Exact scope:** For a primitively polarized family over a smooth curve over k with very general primitive group SO₂₁, (12) bounds all exceptional geometric parameters of relative degree ≤b. The bound is linear in positive logarithmic base degree and polynomial in H and [k:Q]b. It counts parameters without bounding heights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
+
+### ARITH-K3-ZHENG-HODGE-COUNT
+
+[An effective bound for the quartic Hodge group exceptions in the Zheng pencil](arithmetic/K3_HODGE_LOCI.md)
+
+**Exact scope:** On Zheng (1.1), at most w C(4,b) smooth geometric parameters of absolute degree ≤b fail rank one with full SO. Uses the fibre at −3 in ZQ1 for genericity. No cycle assumption, height cutoff or joint cubic assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -116135,6 +116207,7 @@ Tracked obligations from the catalogue:
 | ARITH-GAUSSIAN-UNIFORM-RAMANUJAN-TAIL | claim | proved / partial | For everyB>0 and all sufficientlylargeX, uniformly1<=N<=2X, sum_(d>(logX)^B,d squarefree inert-supported)\|c_d(N)\|/phi(d)^2<=C exp(-B)J4(N), withC and threshold independentB. For eachfixedB inert-primorial targetsN2mod4 give a positive limiting relative tail. The correct removal is X first, thenB. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleH.1 GaussianRamanujanTail, H.1-H.2 and inert-primorial counterexample |
 | ARITH-MAXIMAL-ORDER-EXACT-ONE-SIEVE | claim | proved / partial | For odd inert restrictions and any finite marked split-prime family forbidding exact valuation one, CRT givesq-1 forbidden classes moduloq^2 at marked primes and2-1_(q\|N) moduloq at inert primes. Exact Selberg minimization and Markov truncationy=z^(1/16) give uniform endpointO(z^(4+epsilon)) and X J_K/logy times productmarked(1-(q-1)/q^2). For any fixed split family with harmonic densityd>0 and a fixed exact-one deficiency cap, random marking gives savingtd for each fixed0<t<1; the class-error application suppliesd=(ell-1)/(2ell), not a new analytic input. | [arithmetic/PRIMITIVE_NORM_MAXIMAL_ORDERS.md](arithmetic/PRIMITIVE_NORM_MAXIMAL_ORDERS.md): MixedPrimeSquareSieve M.11-M.17; arbitrary finite mark sets and exact root/endpoint normalization; [arithmetic/primitive_norm_maximal_order_source_ledger.json](arithmetic/primitive_norm_maximal_order_source_ledger.json): Exact primary editions, canonical proof inputs, finite evidence and limits |
 | ARITH-POLYNOMIAL-PRIMITIVE-GROUP-REDUCTION | claim | proved / partial | For at least three finite critical values, the only proper primitive polynomial monodromy groups besides Sn,An are the three exceptional PSL3(2),PSL3(3),PSL4(2) cases in degrees7,13,15 and the exact involution passports of Jones–Zvonkin Theorem1.3. This is an imported group reduction, not a general component theorem. | [arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md](arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md): Proposition H9. The primitive group reduction |
+| ARITH-K3-PERIOD-AREA | claim | proved / partial | On the neat level-three K3 compactification (9) gives a very ample weight w and an explicit upper bound on the top weight-one intersection. Maps of smooth curves to the open quotient have pullback degree ≤w max(0,2p−2+s), including punctures. | [arithmetic/K3_HODGE_LOCI.md](arithmetic/K3_HODGE_LOCI.md): Lemma (Period embedding and area). |
 | ARITH-NL-TOTAL-HEEGNER-DEGREE | claim | proved / partial | On the full K3 or cubic period quotient, the reduced union through index L>0 has degree bounded by (5) in a fixed Baily–Borel embedding. Includes imprimitive classes and branch divisors. | [arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md](arithmetic/UNIFORM_NOETHER_LEFSCHETZ.md): Proposition (Total Heegner degree). |
 | ARITH-ALL-ORDER-GENUS-KERNEL | claim | proved / partial | Theta_p([I])=n(I)/N(i_p)modN(O_punits) iswell-definedandhasjointkernel2Pic forproperinvertibleidealsatallprimes. | [arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md](arithmetic/PRIMITIVE_NORM_ALL_ORDERS.md): OrderGenusKernel,O.4-O.5 |
 | ARITH-ADJACENT-NEWTON-EDGE-ROOT | claim | proved / partial | For a polynomial over Qp, a maximal lower Newton edge with consecutive coefficient indices gives a simple Qp root by integral rescaling and simple residue-root lifting. Its simplicity survives derivative localization. | [arithmetic/FIXED_MAP_INTEGRAL_LOCAL_OBSTRUCTIONS.md](arithmetic/FIXED_MAP_INTEGRAL_LOCAL_OBSTRUCTIONS.md): Lemma ILO1 |
@@ -118551,6 +118624,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-TENSOR** (verification; open): Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY** (mathematical; open): Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.
 - **VERIFY-ARITH-ZHENG-QUARTIC** (verification; open): Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.
+- **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 
 Tracked obligations from the catalogue:
 
@@ -118762,6 +118836,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-TENSOR — verification; open.** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY — mathematical; open.** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 - **VERIFY-ARITH-ZHENG-QUARTIC — verification; open.** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md)
+- **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
 
 ## Combinatorics
 

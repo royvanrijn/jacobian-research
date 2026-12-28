@@ -4631,7 +4631,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 283 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 284 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7940,6 +7940,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil](arithmetic/ZHENG_QUARTIC.md) | proved | proved | For every rational t integral at 5 and 7 with t ≡ −3 modulo 35, S(t) has geometric Picard rank one, End_Hdg(T) = Q and Hodge group SO(T) in dimension 21. Includes t = −3 and t = 1 − m² for m² ≡ 4 modulo 35. No cycle assumption. |
 | [An explicit infinite sequence of pairwise Hodge-unrelated quartics](arithmetic/ZHENG_QUARTIC.md) | proved | proved | On m² ≡ 4 modulo 35 in the subfamily t = 1 − m², distinct residues up to sign among 2 through 18 modulo 37 separate the rational transcendental Hodge structures. The successive-prime construction beginning at 109 gives infinitely many members with pairwise zero Hodge Hom and no exceptional indices. |
 | [Conditional Hodge and Tate conjectures for products of the certified quartics](arithmetic/ZHENG_QUARTIC.md) | proved | conditional | Assuming the specified quartic inputs of Zheng v1, all finite products of the t ≡ −3 mod 35 family satisfy rational Hodge, Tate in all codimensions at every prime and semisimplicity over number fields. For t = 1 − m² in the family there is a simultaneous compatible Chow section over Q. On the separated sequence hyperplanes, same-member diagonals and determinants suffice. |
+| [Polynomial discriminant bounds for integral K3 Hodge endomorphism orders](arithmetic/K3_HODGE_LOCI.md) | proved | proved | For every projective K3 admitting a model of absolute degree ≤D, the saturated order E ∩ End_Z(T) has absolute discriminant at most (m! W)^(2f) for totally real E and (2B(2W)^2)^f for CM E, including m>1. Uses the full Clifford lift with no polarization restriction. |
+| [A finite tensor list for rank-one K3 real multiplication](arithmetic/K3_HODGE_LOCI.md) | proved | proved | For primitive square H and order discriminant ≤K^(2f), a single integral generator per action detects each degree-3 or degree-7 field at rank one by (7). The list (6) is up to the stable group, with polynomial matrix bounds in adapted bases. No complexity bound on change to a fixed marking. |
+| [Polynomial total degree for all bounded-degree K3 Hodge jumps](arithmetic/K3_HODGE_LOCI.md) | proved | proved | At primitive square H the compact real multiplication loci of dimensions 5 and 1 have total degree ≤(10). Together with Noether–Lefschetz divisors they cover every failure of full primitive SO at model degree ≤D, with total degree ≤C(H,D) on the level-three period space. Coarse and other weights as in (11). |
+| [An effective exceptional parameter count for K3 pencils](arithmetic/K3_HODGE_LOCI.md) | proved | proved | For a primitively polarized family over a smooth curve over k with very general primitive group SO₂₁, (12) bounds all exceptional geometric parameters of relative degree ≤b. The bound is linear in positive logarithmic base degree and polynomial in H and [k:Q]b. It counts parameters without bounding heights. |
+| [An effective bound for the quartic Hodge group exceptions in the Zheng pencil](arithmetic/K3_HODGE_LOCI.md) | proved | proved | On Zheng (1.1), at most w C(4,b) smooth geometric parameters of absolute degree ≤b fail rank one with full SO. Uses the fibre at −3 in ZQ1 for genericity. No cycle assumption, height cutoff or joint cubic assertion. |
 
 Tracked obligations (computed states):
 
@@ -8151,6 +8156,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 - **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
+- **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
 
 ## Combinatorics
 
