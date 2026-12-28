@@ -537,7 +537,7 @@ the first numerator in (2) by one, adding four to Smith coordinate
 five at \(5_2\) or to coordinate four at \(7_3\), and adding one to
 coordinate one at \(101_{38}\) each failed a corresponding check.
 The cocycle laws, local interpretations and obstruction argument are
-written proofs. The scalar discrepancy of (5) must still be integrated
-and evaluated at inertia above 31, one level Frobenius and one dyadic
-generator above 5. The higher integral layers and the derived action
-remain open.
+written proofs. The [length-six comparison](HECKE_BIANCHI_SIX.md)
+integrates the scalar discrepancy of (5) and proves that all
+three remaining readings vanish. The higher integral layers and
+the derived action remain open.

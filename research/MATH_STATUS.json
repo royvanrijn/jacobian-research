@@ -163215,13 +163215,13 @@
           ],
           "id": "ARITH-HECKE-BIANCHI-EIGHT",
           "title": "One more marked Bianchi direction and three remaining scalar readings at discriminant −31",
-          "scope": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The three scalar bits remain undetermined.",
+          "scope": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The projective calculation leaves three scalar readings.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments. No independent replay, formal verification or external review.",
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
-              "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+              "sha256": "dc4b4fb268155bf275b64581679a8b7bea7f46b160f984c09b33291feeffe63e",
               "locator": "Theorem (One more direction and a scalar test)."
             },
             {
@@ -163240,6 +163240,64 @@
               "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
               "sense": "upper",
               "value": 9,
+              "units": "Z₂-length",
+              "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+          "artifact_hash": "sha256:b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_SIX.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-SIX",
+          "title": "The second marked Bianchi layer at discriminant −31",
+          "scope": "At level 431 over the field of discriminant −31 all three remaining scalar readings on the length-six dual numbers A₁,₃ vanish. The good traces match both quotient signs and both ordered ordinary roots. The marked comparison holds on T/J₂, and the obstruction lies in J₂ = 2𝔪²L with length at most 8.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilds twelve Hecke traces from symbols. Checks the two norms, phase identity, support and octic class group, adjoint identity, quadratic character readings, local signs at 31 and 431 and dyadic scalar tests. The signed cocycles, transition between the two transpositions and local interpretation are written arguments. No independent replay, formal verification or external review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_SIX.md",
+              "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+              "locator": "Theorem (The length-six comparison)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+              "sha256": "b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
+              "locator": "symbols, certificates, adjoint, rotations, dy and level"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+              "sha256": "97583ea237e8e67330c37f26f82b4723f9ea64920f55062b588718121453296e",
+              "locator": "Two norm pairs, thirteen octic units and four coefficients of the phase"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
+              "sense": "upper",
+              "value": 8,
               "units": "Z₂-length",
               "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
             }
@@ -178700,8 +178758,8 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "At level 431 and discriminant −31, do the three scalar readings on the length-six dual numbers vanish, completing the second layer? Does the marked comparison lift integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 9 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
-          "source": "arithmetic/HECKE_BIANCHI_EIGHT.md"
+          "question": "At level 431 and discriminant −31, does the marked comparison lift from T/J₂ through the four separating tests of lengths 9, 18, 16, 18 and then integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+          "source": "arithmetic/HECKE_BIANCHI_SIX.md"
         },
         {
           "node": "GAP-ARITH-HECKE-MANIN-EIGHT",
@@ -503461,7 +503519,7 @@
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "title": "A marked quotient after the Bianchi obstruction",
-        "scope": "At level 431 and discriminant −31, do the three scalar readings on the length-six dual numbers vanish, completing the second layer? Does the marked comparison lift integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 9 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+        "scope": "At level 431 and discriminant −31, does the marked comparison lift from T/J₂ through the four separating tests of lengths 9, 18, 16, 18 and then integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -503527,11 +503585,16 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
-            "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+            "sha256": "dc4b4fb268155bf275b64581679a8b7bea7f46b160f984c09b33291feeffe63e",
             "locator": "Theorem (One more direction and a scalar test)."
+          },
+          {
+            "path": "arithmetic/HECKE_BIANCHI_SIX.md",
+            "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+            "locator": "Theorem (The length-six comparison)."
           }
         ],
-        "next_action": "Determine the scalar difference of (5) at inertia above 31, one level Frobenius and one dyadic generator above 5. If all vanish, test the next separating row for J₂/J₃. The −7 comparison and the derived action remain separate."
+        "next_action": "Test A₁,₄ of length nine first, then A₂,₃, A₃,₄ and A₄,₃ to separate J₂/J₃. The −7 comparison and the derived action remain separate."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -508473,6 +508536,107 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-SIX",
+        "title": "Octic norm and trace certificate for the length-six Bianchi quotient",
+        "scope": "Rebuilds twelve Hecke traces from symbols. Checks the two norms, phase identity, support and octic class group, adjoint identity, quadratic character readings, local signs at 31 and 431 and dyadic scalar tests. The signed cocycles, transition between the two transpositions and local interpretation are written arguments.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+            "sha256": "b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
+            "locator": "symbols, certificates, adjoint, rotations, dy and level"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+            "sha256": "97583ea237e8e67330c37f26f82b4723f9ea64920f55062b588718121453296e",
+            "locator": "Two norm pairs, thirteen octic units and four coefficients of the phase"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "sha256": "920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+            "locator": "symbols, compare, norms, finite, level, dyadic_radicals and swap8"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "sha256": "1214b8685b564e82fd627c73f8082d0f13547013653e95e8d7754c0ef6ed893c",
+            "locator": "Three norm pairs and the two sextic radicands"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "sha256": "7bd7efa8ab4fd3a6bd85566009ab4cddc73351abbb127880cc780c8d123ff1b7",
+            "locator": "symbols, certificates, projective, scalar, level and dy"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "sha256": "06a7cf4d3e52bb79b0279d6bd849dc2b54cbb03fb13f57e19c38781a6c415570",
+            "locator": "Norm factors and fifteen octic S-units"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "sha256": "d1d32a58ad294140ba25beffa0941455c0292ee5691f32d810a4327668007565",
+            "locator": "corrections, pairings and short_quotients"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+            "locator": "isometry, tr, dyadic_radicals, field and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "sha256": "63a38d6bfc3ea9afd9693d6d091e6788bc1a87b5832f8cfae3b10a035e3d93a1",
+            "locator": "field, derivative, symbols, layers, mixed_field, mixed and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "sha256": "59cd7c3444b78f66cfc4e3e0bfa6ecceab00e9855811647df4fc866c3016d16e",
+            "locator": "Entire Sage and GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
+            "locator": "Projected symbol columns and edge action"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Integral projected operator algorithm"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "sha256": "29ec9efb99fc66075509cd7e7f7df0fa35528fd87cad99906e15c52d719ced4a",
+            "locator": "Smith multiplication closure and original binary local tests"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json",
+            "sha256": "9b4b1c68fde5341db41df7b5c7b206329b5a22368afc9ac694f6e5a08b23af4c",
+            "locator": "Finite presentation and ideal coordinates"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-BIANCHI-LOCAL-ARTIN",
+        "title": "Local reciprocity for the dyadic generator",
+        "scope": "The local Artin map sends units into inertia. For a finite abelian extension of local fields its kernel on projection to the extension is the norm group. Used for the fourth root and three quadratic tests over the dyadic field of degree eight.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "Chapter III, Theorem 3.4, printed p. 108, PDF p. 117. Local Artin map and the norm subgroup for a finite abelian extension."
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "ARITH-HECKE-MS-ORDINARY-LATTICE",
@@ -810998,8 +811162,30 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
-          "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+          "sha256": "dc4b4fb268155bf275b64581679a8b7bea7f46b160f984c09b33291feeffe63e",
           "locator": "Theorem (One more direction and a scalar test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-SIX",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-EIGHT",
+          "ARITH-HECKE-BIANCHI-PAIRINGS",
+          "ARITH-HECKE-BIANCHI-CORRECTIONS",
+          "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+          "ARITH-HECKE-BIANCHI-LAYERS",
+          "SRC-HECKE-BIANCHI-EIGHT",
+          "SRC-HECKE-BIANCHI-RECIPROCITY",
+          "SRC-HECKE-BIANCHI-SIX",
+          "EXT-HECKE-BIANCHI-LOCAL-ARTIN"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-SIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_SIX.md",
+          "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+          "locator": "Theorem (The length-six comparison)."
         }
       },
       {
@@ -870577,7 +870763,8 @@
           "urls": [
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=250",
-            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=167"
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=167",
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=117"
           ],
           "local_sources": [
             {
@@ -870594,6 +870781,11 @@
               "path": "arithmetic/sources/milne-cft403.pdf",
               "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
               "locator": "I 1.1, V 1.7–8, 3.5–6, 3.9, 3.18 and pp. 162–163, 5.2–3. Local reciprocity, ray and class fields, transfer, principal idèles."
+            },
+            {
+              "path": "arithmetic/sources/milne-cft403.pdf",
+              "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+              "locator": "Chapter III, Theorem 3.4, printed p. 108, PDF p. 117. Local Artin map and the norm subgroup for a finite abelian extension."
             }
           ],
           "uses": [
@@ -871342,6 +871534,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_BIANCHI_SIX.md",
+              "locator": "The dyadic generator, Milne III Theorem 3.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-LOCAL-ARTIN",
+                "ARITH-HECKE-BIANCHI-SIX"
               ]
             }
           ],
@@ -1310360,6 +1310561,18 @@
           "statements": []
         },
         {
+          "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+          "sha256": "97583ea237e8e67330c37f26f82b4723f9ea64920f55062b588718121453296e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-SIX"
+          ],
+          "gaps": [],
+          "explanation": "Rebuilds twelve Hecke traces from symbols. Checks the two norms, phase identity, support and octic class group, adjoint identity, quadratic character readings, local signs at 31 and 431 and dyadic scalar tests. The signed cocycles, transition between the two transpositions and local interpretation are written arguments.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
           "sha256": "8eac40341eacf346e636be4622f88ae3adca5df0f19d3f0ea7adf18b94a9a357",
           "role": "evidence",
@@ -1310625,7 +1310838,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_EIGHT.md",
-          "sha256": "67fbff3c9911979b53513366da15edf96f6fb4ef58b54aa3689e4ee2a8ff03cd",
+          "sha256": "dc4b4fb268155bf275b64581679a8b7bea7f46b160f984c09b33291feeffe63e",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-EIGHT"
@@ -1310648,7 +1310861,7 @@
           "gaps": [
             "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
           ],
-          "explanation": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The three scalar bits remain undetermined.",
+          "explanation": "At level 431 over the field of discriminant −31, the length-eight quotient A₃,₃ matches every spherical trace, both signs and both ordered units. The obstruction lies in J₂ + ⟨4e₄⟩ and has length at most 9. On A₁,₃ of length six both sets of minors vanish and the defect vector has form ii0 | 0s | 0s | ddd | ddd. The projective calculation leaves three scalar readings.",
           "statements": [
             {
               "locator": "Theorem (One more direction and a scalar test).",
@@ -1310657,6 +1310870,41 @@
               "title": "Theorem (One more direction and a scalar test).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-EIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_SIX.md",
+          "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-SIX"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-EIGHT",
+            "ARITH-HECKE-BIANCHI-PAIRINGS",
+            "ARITH-HECKE-BIANCHI-CORRECTIONS",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+            "ARITH-HECKE-BIANCHI-LAYERS",
+            "SRC-HECKE-BIANCHI-EIGHT",
+            "SRC-HECKE-BIANCHI-RECIPROCITY",
+            "SRC-HECKE-BIANCHI-SIX",
+            "EXT-HECKE-BIANCHI-LOCAL-ARTIN"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
+          ],
+          "explanation": "At level 431 over the field of discriminant −31 all three remaining scalar readings on the length-six dual numbers A₁,₃ vanish. The good traces match both quotient signs and both ordered ordinary roots. The marked comparison holds on T/J₂, and the obstruction lies in J₂ = 2𝔪²L with length at most 8.",
+          "statements": [
+            {
+              "locator": "Theorem (The length-six comparison).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (The length-six comparison).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-SIX"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1324541,6 +1324789,18 @@
           ],
           "gaps": [],
           "explanation": "Rebuilds the discriminant −31 symbol action including the conjugate detector at 71, checks the two pairing quotients, three norm identities and support, the length-eight comparison readings and the length-six projective readings. The group laws, frame choices and local interpretation are written arguments.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+          "sha256": "b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-SIX"
+          ],
+          "gaps": [],
+          "explanation": "Rebuilds twelve Hecke traces from symbols. Checks the two norms, phase identity, support and octic class group, adjoint identity, quadratic character readings, local signs at 31 and 431 and dyadic scalar tests. The signed cocycles, transition between the two transpositions and local interpretation are written arguments.",
           "statements": []
         },
         {
