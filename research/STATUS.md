@@ -4624,7 +4624,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 279 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 280 unresolved; 102 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7918,6 +7918,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Adelic index for all abelian surfaces with extra geometric endomorphisms](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md) | proved | proved | For [K:Q]≤d and End_geom(A)≠Z, the intersection with the integral Mumford–Tate group on the actual lattice equals the image over the endomorphism field and has index bounded in terms of d. Full containment holds precisely when all endomorphisms are defined over K. |
 | [Trivial inertia on the orthogonal tensor factor at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) | proved | proved | For semistable abelian threefolds over finite extensions of Q_p of absolute ramification e, p>max(11,3e+1), inertia acts trivially on the projective three-space factor of any stable 2 by 3 tensor structure over F_p. Principal Sym⁵ normalization is excluded even over the algebraic closure. |
 | [Uniform residual images for semistable threefolds over Q and an unramified alternative](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) | proved | proved | For full Mumford–Tate threefolds over [K:Q]≤d, a sufficiently large exceptional prime p forces a 2 by 3 tensor with projective orthogonal image PSL₂(F_p) or PGL₂(F_p), unramified wherever semistable. This persists over extensions of any fixed bounded degree with adjusted cutoff. In particular the image contains Sp₆ uniformly for everywhere semistable threefolds over Q. |
+| [Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil](arithmetic/ZHENG_QUARTIC.md) | proved | proved | For every rational t integral at 5 and 7 with t ≡ −3 modulo 35, S(t) has geometric Picard rank one, End_Hdg(T) = Q and Hodge group SO(T) in dimension 21. Includes t = −3 and t = 1 − m² for m² ≡ 4 modulo 35. No cycle assumption. |
+| [An explicit infinite sequence of pairwise Hodge-unrelated quartics](arithmetic/ZHENG_QUARTIC.md) | proved | proved | On m² ≡ 4 modulo 35 in the subfamily t = 1 − m², distinct residues up to sign among 2 through 18 modulo 37 separate the rational transcendental Hodge structures. The successive-prime construction beginning at 109 gives infinitely many members with pairwise zero Hodge Hom and no exceptional indices. |
+| [Conditional Hodge and Tate conjectures for products of the certified quartics](arithmetic/ZHENG_QUARTIC.md) | proved | conditional | Assuming the specified quartic inputs of Zheng v1, all finite products of the t ≡ −3 mod 35 family satisfy rational Hodge, Tate in all codimensions at every prime and semisimplicity over number fields. For t = 1 − m² in the family there is a simultaneous compatible Chow section over Q. On the separated sequence hyperplanes, same-member diagonals and determinants suffice. |
 
 Tracked obligations (computed states):
 
@@ -8125,6 +8128,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](arithmetic/ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
+- **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
 
 ## Combinatorics
 

@@ -167813,6 +167813,80 @@
               "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
             }
           ]
+        },
+        {
+          "id": "ARITH-ZHENG-RANK-ONE",
+          "title": "Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil",
+          "state": "proved",
+          "scope": "For every rational t integral at 5 and 7 with t ≡ −3 modulo 35, S(t) has geometric Picard rank one, End_Hdg(T) = Q and Hodge group SO(T) in dimension 21. Includes t = −3 and t = 1 − m² for m² ≡ 4 modulo 35. No cycle assumption.",
+          "canonical_source": "arithmetic/ZHENG_QUARTIC.md",
+          "checker": "arithmetic/verify_zheng_quartic.py",
+          "artifact_hash": "sha256:46213ec91312b760be1cc7ae53f2fe37f7d58600d5ab849fab4c21e387c29908",
+          "evidence": [],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal CPython 3.12.3 replay. Direct counts through degree three at 5 and 7, all 17 square-subfamily traces at 37 and the first four terms of the separated sequence. Independent replay and review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+              "locator": "ZQ1, Two reductions through Rank and Hodge group"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-SEPARATION",
+          "title": "An explicit infinite sequence of pairwise Hodge-unrelated quartics",
+          "state": "proved",
+          "scope": "On m² ≡ 4 modulo 35 in the subfamily t = 1 − m², distinct residues up to sign among 2 through 18 modulo 37 separate the rational transcendental Hodge structures. The successive-prime construction beginning at 109 gives infinitely many members with pairwise zero Hodge Hom and no exceptional indices.",
+          "canonical_source": "arithmetic/ZHENG_QUARTIC.md",
+          "checker": "arithmetic/verify_zheng_quartic.py",
+          "artifact_hash": "sha256:46213ec91312b760be1cc7ae53f2fe37f7d58600d5ab849fab4c21e387c29908",
+          "evidence": [
+            "arithmetic/K3_FREY_MAZUR.md"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal CPython 3.12.3 replay. Direct counts through degree three at 5 and 7, all 17 square-subfamily traces at 37 and the first four terms of the separated sequence. Independent replay and review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+              "locator": "ZQ2, Separating the transcendental Hodge structures and An infinite sequence using good primes only"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-PRODUCTS",
+          "title": "Conditional Hodge and Tate conjectures for products of the certified quartics",
+          "state": "proved",
+          "scope": "Assuming the specified quartic inputs of Zheng v1, all finite products of the t ≡ −3 mod 35 family satisfy rational Hodge, Tate in all codimensions at every prime and semisimplicity over number fields. For t = 1 − m² in the family there is a simultaneous compatible Chow section over Q. On the separated sequence hyperplanes, same-member diagonals and determinants suffice.",
+          "canonical_source": "arithmetic/ZHENG_QUARTIC.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional implication only. Zheng v1 theorem scopes and the uses of fullness were inspected. No independent verification of the determinant construction or the Chow lifting argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+              "locator": "ZQ3 and Products and compatible cycles"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -169039,6 +169113,12 @@
           "kind": "mathematical",
           "question": "Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.",
           "source": "arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md"
+        },
+        {
+          "node": "VERIFY-ARITH-ZHENG-QUARTIC",
+          "kind": "verification",
+          "question": "Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.",
+          "source": "arithmetic/ZHENG_QUARTIC.md"
         }
       ],
       "scope_notes": [
@@ -169279,7 +169359,8 @@
         "CM K3 surfaces and each of the four fixed higher-dimensional types have polynomial geometric counts across all polarization degrees. The covering lists bound heights for chosen geometric equations recursively. They can include extra classes and need not give a model over the starting field.",
         "At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.",
         "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
-        "Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image."
+        "Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.",
+        "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -169662,7 +169743,8 @@
         "VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY",
         "VERIFY-ARITH-SERRE-ADELIC",
         "VERIFY-ARITH-SERRE-TENSOR",
-        "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
+        "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
+        "VERIFY-ARITH-ZHENG-QUARTIC"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -521565,6 +521647,124 @@
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
         "next_action": "Use compatibility with the two-dimensional factor to obstruct the large projective orthogonal quotient unramified over K(A[12]). Its root discriminant is not bounded here."
+      },
+      {
+        "id": "ARITH-ZHENG-FROBENIUS",
+        "title": "Frobenius polynomials of S(−3) at 5 and 7",
+        "scope": "The normalized degree-22 polynomial at each prime is (1−U)² Q_p(U)/p with Q_p exactly as in the table, no cyclotomic factor and values (81,1) and (72,4) at (1,−1).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Two reductions, Computing the traces and Checks and limits"
+          },
+          {
+            "path": "arithmetic/verify_zheng_quartic.py",
+            "sha256": "46213ec91312b760be1cc7ae53f2fe37f7d58600d5ab849fab4c21e387c29908",
+            "locator": "Full standalone verification with CPython 3.12.3, both reductions and separation checks"
+          }
+        ],
+        "evidence_type": "hybrid"
+      },
+      {
+        "id": "EXT-K3-FINITE-TATE-5",
+        "title": "Tate for divisors on K3 surfaces in finite characteristic at least five",
+        "scope": "Charles 1206.4002v2 Corollary 2 and Madapusi Pera 1301.6326v3 Theorem 1. Over a finite field of characteristic p ≥ 5 divisor classes span the fixed part of H²(1) at every ℓ ≠ p.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Two reductions, use of divisor Tate at 5 and 7"
+          },
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "Theorem 1, finite-field case in §5.12"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-K3-CHARLES-JUMP",
+        "title": "Charles’s odd-dimensional specialization inequality",
+        "scope": "Charles 1111.4117v1 Theorem 1(2). For a K3 surface over a number field with totally real Hodge endomorphism field E and odd dimension of T over E, every good reduction satisfying the Tate conjecture has geometric rank at least ρ + [E:Q].",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Rank and Hodge group, application with dim T = 21"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ZHENG-QUARTIC-CYCLES",
+        "title": "Quartic determinant and compatible product inputs of Zheng v1",
+        "scope": "Assumed for ZQ3. Zheng 2612.07734v1 Theorem B and Remark 3.2 on all smooth quartics, (4.1), Lemma 4.2, Proposition 4.3 and §4.3 for products with full individual groups, Theorem 7.1, Corollary 7.4 and §7.4 with split determinants.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "unverified",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Products and compatible cycles"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ZHENG-RESIDUAL",
+        "title": "Residual consequence for separated quartics",
+        "scope": "Any separated pair in ZQ2 has nonisomorphic full residual Galois modules over any number field K at every prime above the K3 recognition cutoff C([K:Q]).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Separating the transcendental Hodge structures, uniform lifting consequence"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-ZHENG-QUARTIC",
+        "title": "Review the quartic progression and cycle inputs",
+        "scope": "Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ZHENG_QUARTIC.md",
+            "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+            "locator": "Checks and limits, Products and compatible cycles"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Compare the degree-11 traces by a second method. Check the first-return precision and the Hom-line action. Trace Theorem B back through Zheng’s Dwork determinant input."
       }
     ],
     "implications": [
@@ -809874,6 +810074,71 @@
           "sha256": "9bb7e682fb3fb9e8b324ccbde97b177af204b56bd4e2dff79b705d328b5242a0",
           "locator": "Theorem (Threefold uniformity with an unramified alternative), global deduction and root discriminant test."
         }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-RANK-ONE",
+        "premises": [
+          "ARITH-ZHENG-FROBENIUS",
+          "EXT-K3-FINITE-TATE-5",
+          "EXT-K3-CHARLES-JUMP",
+          "EXT-K3-SCALAR-HODGE-GROUP"
+        ],
+        "conclusion": "ARITH-ZHENG-RANK-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_QUARTIC.md",
+          "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+          "locator": "ZQ1, smooth reduction, alternating determinant comparison, specialization and Charles’s inequality"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-SEPARATION",
+        "premises": [
+          "ARITH-ZHENG-RANK-ONE",
+          "EXT-K3-ABSOLUTE-HODGE"
+        ],
+        "conclusion": "ARITH-ZHENG-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_QUARTIC.md",
+          "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+          "locator": "ZQ2, squared traces, coefficient formula and prime-by-prime construction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-RESIDUAL",
+        "premises": [
+          "ARITH-ZHENG-SEPARATION",
+          "ARITH-K3-FREY-MAZUR"
+        ],
+        "conclusion": "ARITH-ZHENG-RESIDUAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_QUARTIC.md",
+          "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+          "locator": "Separating the transcendental Hodge structures, last consequence of uniform lifting"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-PRODUCTS",
+        "premises": [
+          "ARITH-ZHENG-RANK-ONE",
+          "ARITH-ZHENG-SEPARATION"
+        ],
+        "conclusion": "ARITH-ZHENG-PRODUCTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_QUARTIC.md",
+          "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+          "locator": "ZQ3, Products and compatible cycles"
+        },
+        "assumptions": [
+          "EXT-ZHENG-QUARTIC-CYCLES"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -919612,7 +919877,8 @@
           "citation": "F. Charles, arXiv:1111.4117.",
           "urls": [
             "https://arxiv.org/pdf/1111.4117",
-            "https://arxiv.org/pdf/1111.4117v1#page=7"
+            "https://arxiv.org/pdf/1111.4117v1#page=7",
+            "https://arxiv.org/pdf/1111.4117#page=3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -919633,6 +919899,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "Theorem 1(2), §2.2 and proof of the odd-dimensional lower bound",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-CHARLES-JUMP",
+                "ARITH-ZHENG-RANK-ONE"
               ]
             }
           ]
@@ -940943,6 +941218,16 @@
                 "EXT-K3-ABSOLUTE-HODGE",
                 "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "Theorem 1, §5.12 and characteristic-zero Proposition 4.6(3) with §§1.1–1.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FINITE-TATE-5",
+                "EXT-K3-ABSOLUTE-HODGE",
+                "ARITH-ZHENG-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -941459,7 +941744,8 @@
           "citation": "B. van Geemen, arXiv:math/0609839v1, §§4.1–4.3, 4.7 and 5.1.",
           "urls": [
             "https://arxiv.org/pdf/math/0609839#page=13",
-            "https://arxiv.org/pdf/math/0609839#page=23"
+            "https://arxiv.org/pdf/math/0609839#page=23",
+            "https://arxiv.org/pdf/math/0609839#page=8"
           ],
           "resource_type": "paper",
           "uses": [
@@ -941477,6 +941763,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "Theorem 2.8 restating Zarhin 2.2.1, E = Q",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-SCALAR-HODGE-GROUP",
+                "ARITH-ZHENG-RANK-ONE"
               ]
             }
           ],
@@ -942213,6 +942508,14 @@
               "nodes": [
                 "EXT-K3-VAN-LUIJK-QUARTIC",
                 "ARITH-K3-FREY-MAZUR-SHARPNESS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "Theorem 3.1 proof and Remarks 2–3, specialization method",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ZHENG-RANK-ONE"
               ]
             }
           ],
@@ -943318,6 +943621,79 @@
           ],
           "verification_basis": "Checked the Grothendieck and Raynaud criteria, residue characteristic exclusions and SGA 7 references. Inspected PDF SHA-256 fc62ba1c9d1315a0c441a3dd7de46a254f379289e630c407a3336c0230d91052.",
           "local_sources": []
+        },
+        {
+          "id": "REF-ZHENG-QUARTIC",
+          "title": "The Hodge and Tate conjectures for a quartic K3 pencil",
+          "citation": "D. Zheng, Hexagon 2612.07734v1, 25 December 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.07734v1"
+          ],
+          "resource_type": "paper",
+          "verification": "application_pending",
+          "verification_basis": "Inspected (1.1), Lemma 4.1, determinant and product arguments and the full-group hypotheses for Theorem 7.1. The underlying cycle results remain assumed. PDF SHA-256 73363d7e2890f2ab273d159ed32a928785711ab577d9613157a2a4cc51a6b07c.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "(1.1), Theorem B, §§4, 6–7 and proof of Theorem D",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-QUARTIC-CYCLES",
+                "ARITH-ZHENG-PRODUCTS"
+              ]
+            },
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "(1.1), Theorem A and the ineffective exceptional set",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-RANK-ONE",
+                "ARITH-ZHENG-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-CHARLES-FINITE-K3-TATE",
+          "title": "The Tate conjecture for K3 surfaces over finite fields",
+          "citation": "F. Charles, arXiv:1206.4002v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1206.4002"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Corollary 2 and the reduction to Theorem 1 and finite height. PDF SHA-256 511ef4c7a52a5454f44eae1f199498df6daab67580f3e98af376f0936faec1c5.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "Corollary 2 in characteristic at least five",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-FINITE-TATE-5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-CHEN-HASSE-EXPONENTIAL",
+          "title": "Hasse polynomials of L-functions of certain exponential sums",
+          "citation": "C. Chen, arXiv:2003.12868.",
+          "urls": [
+            "https://arxiv.org/pdf/2003.12868"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected §2.4 on Artin–Hasse splitting and the matrix of Laurent coefficients. The projective formula and precision are derived in the note.",
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_QUARTIC.md",
+              "locator": "§2.4, Dwork trace method",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-FROBENIUS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1301791,6 +1302167,76 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ZHENG_QUARTIC.md",
+          "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
+          "role": "proof",
+          "claims": [
+            "ARITH-ZHENG-RANK-ONE",
+            "ARITH-ZHENG-SEPARATION",
+            "ARITH-ZHENG-PRODUCTS",
+            "ARITH-ZHENG-RESIDUAL",
+            "ARITH-ZHENG-FROBENIUS"
+          ],
+          "dependencies": [
+            "EXT-K3-FINITE-TATE-5",
+            "EXT-K3-CHARLES-JUMP",
+            "EXT-K3-SCALAR-HODGE-GROUP",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "ARITH-K3-FREY-MAZUR",
+            "EXT-ZHENG-QUARTIC-CYCLES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ZHENG-QUARTIC"
+          ],
+          "explanation": "The progression, Frobenius certificate and trace separation. ZQ3 uses the quartic cycle results of Zheng conditionally.",
+          "statements": [
+            {
+              "locator": "Theorem ZQ1 (two good fibres).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem ZQ1 (two good fibres).",
+              "nodes": [
+                "ARITH-ZHENG-RANK-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem ZQ2 (trace separation).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem ZQ2 (trace separation).",
+              "nodes": [
+                "ARITH-ZHENG-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary ZQ3 (conditional cycles).",
+              "kind": "corollary",
+              "line": 31,
+              "title": "Corollary ZQ3 (conditional cycles).",
+              "nodes": [
+                "ARITH-ZHENG-PRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_zheng_quartic.py",
+          "sha256": "46213ec91312b760be1cc7ae53f2fe37f7d58600d5ab849fab4c21e387c29908",
+          "role": "evidence",
+          "claims": [
+            "ARITH-ZHENG-FROBENIUS",
+            "ARITH-ZHENG-SEPARATION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-ZHENG-QUARTIC"
+          ],
+          "explanation": "Exact Artin–Hasse walk sums, small-field counts, Newton and cyclotomic checks, separation at 37 and the first four sequence terms.",
+          "statements": []
         }
       ]
     },

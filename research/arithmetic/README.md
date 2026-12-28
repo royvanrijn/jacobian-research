@@ -3298,8 +3298,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Adelic index for all abelian surfaces with extra geometric endomorphisms | Internal result | proved | [Source](ABELIAN_SURFACE_ADELIC_IMAGE.md) |
 | Trivial inertia on the orthogonal tensor factor at the residual prime | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) |
 | Uniform residual images for semistable threefolds over Q and an unramified alternative | Internal result | proved | [Source](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) |
+| Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
+| An explicit infinite sequence of pairwise Hodge-unrelated quartics | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
+| Conditional Hodge and Tate conjectures for products of the certified quartics | Internal result | conditional | [Source](ZHENG_QUARTIC.md) |
 
-**Computed obligations:** 279 unresolved; 102 resolved within their exact scope.
+**Computed obligations:** 280 unresolved; 102 resolved within their exact scope.
 
 
 Scope limits:
@@ -3542,6 +3545,7 @@ Scope limits:
 - At 431 one quotient kills the whole two-primary group in arbitrary rank using the December finiteness input. The primes depend on the twist. The explicit two-pair certificate at 9517 additionally assumes the strong elliptic leading term.
 - For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.
 - Threefold uniformity holds here for everywhere semistable models over Q. For arbitrary bounded-degree fields the rank-three factor is unramified at semistable places and may still have large image.
+- In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 
 Tracked obligations (computed states):
 
@@ -3749,5 +3753,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem.](ABELIAN_SURFACE_ADELIC_IMAGE.md) — VERIFY-ARITH-SERRE-ADELIC
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
+- **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
