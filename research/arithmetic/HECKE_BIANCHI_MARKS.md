@@ -5,14 +5,17 @@ rules out integral equality at both split examples. Two questions remain
 distinct. Can the two ordinary units be adjoined independently over
 the same Hecke traces? The [full image argument](#the-full-image-and-the-local-tests)
 constructs the underlying global representation with the good
-traces. Matching the exceptional local data remains open. We also obtain
+traces. The [binary comparison](#all-spherical-traces-on-the-binary-quotients)
+matches all local data on the whole special fibre at minus thirty-one
+and a quotient of dimension 24 at minus seven. Matching them over
+the full integral image remains open. We also obtain
 an integral comparison with torsion on the locus of rational underlying
 representations, and a full special-fibre presentation of the Galois
 ring at discriminant \(-31\).
 
-[Every operator in the original lists](#matching-all-the-computed-operators)
-matches on explicit binary quotients of dimensions 24 and 17.
-At minus thirty-one this last check loses only one line.
+The [first comparison](#matching-all-the-computed-operators) uses
+only the original lists and leaves one binary line at minus
+thirty-one. A simultaneous quaternion lift recovers that line.
 
 The [conditional kernel theorem](#one-missing-binary-class-conditional-on-existence)
 is sharper there. Any marked surjection to the full image would
@@ -353,8 +356,8 @@ Then
                  \ (i=1,2)\right).}                          \tag{8}
 \]
 Both lengths are 18. The isomorphism matches the four traces
-and two marks. It is not asserted here to match all Frobenius
-traces, even in characteristic two.
+and two marks. The [full binary comparison](#all-spherical-traces-on-the-binary-quotients)
+below establishes agreement on all the Frobenius traces.
 
 **Proof.** Work first on the Galois side. We use only the initial
 bound and the replacement by the tame square in
@@ -891,8 +894,352 @@ The two certified squareclass reading matrices have rank 14.
 At precision \(2^{s+1}\) the old odd list, the fourteen new traces
 and their union with both signs give lengths \(71,71,71\) for
 \(d=7\) and \(53,53,53\) for \(d=31\). Including the dyadic
-operators gives unchanged full lengths \(86,58\). The replay does
-not evaluate the remaining local tests.
+operators gives unchanged full lengths \(86,58\). The additional
+binary comparison below uses the operators themselves. The
+integral tests over \(V_s\) remain open.
+
+## All spherical traces on the binary quotients
+
+**Theorem (Marked binary comparison).**
+Use the operators and coordinates above. Put
+\[
+        D_7=(T/2T)/(x,y,c)^2,\qquad D_{31}=T/2T
+\]
+in their respective fields. The good-trace representation on each
+\(D_d\) passes **all three local tests**, with both prescribed signs
+and both ordinary units. The isomorphisms
+\[
+       (R/2R)/(x,y,c)^2 \simeq D_7,\qquad
+                   R/2R \simeq D_{31}
+\]
+of binary dimensions 24 and 18 match every spherical trace away
+from \(2,431\), including the prime of discriminant \(d\).
+In particular the length-18 comparison retains \(x^2=y^2\ne0\).
+
+Write \(L=T_{\rm tors}\) and \(I_d=\ker(T\to D_d)\). The full
+marked problem has a solution on
+\[
+      T/(L\cap I_d) = B\times_{B/2B}D_d,\qquad
+      \mathfrak o\subseteq L\cap I_d,\qquad
+      \ell(L\cap I_d)=
+      \begin{cases}34&d=7,\\16&d=31.\end{cases}
+\]
+In particular \(\mathfrak o\subseteq 2L\) at minus thirty-one.
+These are upper bounds for the obstruction. The integral question
+and the higher action remain open.
+
+### Which traces suffice
+
+We use the [fourteen traces](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex)
+for the **relaxed** problem. The original short list detects only
+tangents already subject to local conditions. Comparing on the
+fourteen lets us transport those conditions to the good-trace
+class without first assuming them there.
+
+For context, [Liu, Theorems 2.1, 4.3, 7.4 and 8.2](https://jihaoliu.org/abs/2612.0205v1/)
+concern global function fields. Preserving all good places in one
+transfer is relevant here, but the stated transfer gives no
+comparison of our integral Bianchi operators.
+[Caraiani–Newton, Theorem 4.2.15](https://arxiv.org/pdf/2301.10509#page=73)
+requires distinct places above \(p\) of the totally real subfield
+and allows a nilpotent quotient. Here \(F^+=\mathbb Q\) and even
+a single lost nilpotent direction matters. We retain the derived
+image input of [the full image theorem](#the-full-image-and-the-local-tests).
+Neither comparison theorem just mentioned is a premise.
+
+**Proof.** At minus seven use the representation of
+[the linear nonscalar calculation](#matching-all-the-computed-operators).
+The same trace formula works on the fourteen. For an orbit of
+length three or two, take the three nonscalar bits of the Kummer
+reading on that orbit and pair them with \((x,y,c)\). Add one
+for length three and multiply by the two scalar twists as before.
+
+Here are the additional signs. At the two primes over 431 choose
+Frobenius with trivial residual image. On the simple and ramified
+primes respectively the nonscalar bits are
+\[
+ \begin{array}{c|cc}
+ o\bmod431 &\text{simple}&\text{ramified}\\ \hline
+ 42 &(1,0,0)&(0,1,0)\\
+ 390&(1,0,0)&(0,0,0)
+ \end{array}
+\]
+using \(-431\) for the square of a uniformiser. With residual
+inertia \(I+E_{12}\), the two exchanged elements
+of the trace-zero permutation basis sum to \(I+E_{12}\). Thus the first
+nonscalar Frobenius difference is \(yI+(x+y)E_{12}\), the second
+\(xE_{12}\). Modulo \((x,y,c)\) the coinvariant rows are
+\((b,1),(0,1)\). Their corrections contribute nothing to these
+differences. The signs in order are
+\[
+       (1+a)(1+b)(1+y+b(x+y)),\qquad 1+a .
+\]
+The replay checks both and the fourteen traces in \(D_7\).
+The discriminant and dyadic conditions were already checked for
+this construction. This proves the first comparison by uniqueness
+and the length-24 isomorphism.
+
+### A simultaneous lift for the two cubic classes
+
+Work now at minus thirty-one. Put \(s=x^2=y^2\), so
+\(xy=0,\ \mathfrak m s=0,\ s\ne0\) by (8)–(9). For the two
+nonscalar classes we need a second-order correction. We give
+the construction explicitly. The use of a trace-form isometry
+to find a double cover is related to
+[Crespo, §1.1, pp. 67–69](https://diposit.ub.edu/server/api/core/bitstreams/2850cef2-3d2e-4d23-9d18-5992ec388bf0/content#page=5).
+Here we compare two forms with the same permutation action and
+verify the cocycle directly.
+
+In the rational cubic \(r^3-r-8=0\) take
+\[
+       u=13-6r,\qquad v=69r^2+149r+255 .
+\]
+Their norms are \(1,31^2\). Over \(K=F(r)\) they give exactly
+the two fundamental-unit squareclasses in the field calculation.
+The replay verifies the first equality and finds the two roots
+of the quadratic for the second ratio. Use the row
+\(D=(1,r,(r+r^2)/2)\), and let \(X_u=\operatorname{Tr}(uD^tD)\)
+and \(X_v=\operatorname{Tr}(vD^tD)\) over \(\mathbb Q\). The matrix
+\[
+ P_0=\frac1{31}
+ \begin{pmatrix}
+ -3955&25041&-6686\\3420&-22168&6067\\-1116&7409&-2077
+ \end{pmatrix}
+\]
+has determinant \(1/31\) and \(P_0^tX_vP_0=X_u\).
+
+Label the three roots by \(i\). Take square roots \(U_i,V_i\)
+of \(u_i,v_i\) with products 1 and 31. Let \(A_u,A_v\) have rows
+\(U_iD_i,V_iD_i\). Then \(\Omega=A_vP_0 A_u^{-1}\in{\rm SO}_3\).
+For \(g\) with root permutation \(\sigma\), write
+\(g(U_i)=(-1)^{e_u(g)_{\sigma i}}U_{\sigma i}\), and likewise
+for \(v\). The sign triples have even parity, with diagonal
+matrices \(E_u,E_v\). Writing \(\Pi_\sigma e_i=e_{\sigma i}\)
+on the coordinate axes gives
+\[
+ g(\Omega)=\Pi_\sigma^{-1} E_v(g)\Omega E_u(g)\Pi_\sigma .
+\]
+
+Use Hamilton quaternions over \(\overline{\mathbb Q}\), with
+\(i_1i_2=i_3\) cyclically and \(i_j^2=-1\). Conjugation by a
+unit quaternion acts on the three pure coordinates. Choose a
+lift \(q\) of \(\Omega\) of norm one. Explicitly its scalar part is
+\(\sqrt\gamma/2\), and its first pure coordinate is
+\((\Omega_{32}-\Omega_{23})/(2\sqrt\gamma)\), with cyclic analogues, where
+\[
+ \gamma=1+\operatorname{tr}\Omega=1+\sum_i h_i U_i V_i,\qquad
+ h=DP_0X_u^{-1}D^t=(453r^2+619r+838)/31 .
+\]
+The trace formula uses \(A_u^{-1}=X_u^{-1}A_u^t\).
+The quaternion formulas follow by multiplying out conjugation
+using \(\Omega^t\Omega=I,\det \Omega=1\). Nonvanishing follows already from
+the reduction at 3 with cyclically chosen roots below. Changing
+sign choices subsequently just changes the two frames.
+Only \(\pm1\) act trivially since a quaternion commuting with
+all pure coordinates is scalar.
+
+Let \(\sigma_*\) act on quaternions by the signed permutation
+\(i_j\mapsto\operatorname{sgn}(\sigma)i_{\sigma j}\). This
+preserves the multiplication table. For each \(g\) take lifts
+\(B_u,B_v\in Q_8=\{\pm1,\pm i_j\}\) of the two diagonal sign
+matrices such that
+\[
+           \sigma_*g(q)=B_v(g)^{-1}qB_u(g).
+\]
+Indeed the projections agree and changing one sign resolves
+the ambiguity. The pair is unique modulo simultaneous negation.
+Applying the formula successively gives
+\(B(gg')=B(g)\sigma_*B(g')\) in
+\((Q_8\times Q_8)/\langle(-1,-1)\rangle\).
+Changing the square roots by two even sign patterns changes
+\(q\) by the corresponding left and right quaternion factors,
+up to sign, so changes this cocycle by a change of frame.
+
+Identify the root permutation group with \({\rm GL}_2(k)\)
+by \(\bar\rho\). Write \(m_j\) for the transposition fixing
+\(j\), and \(C_0=m_1m_2=m_2m_3=m_3m_1\).
+For \(t=x+s\) on the first factor and \(t=y\) on the second use
+\[
+     \phi_t(-1)=(1+s)I,\qquad
+     \phi_t(i_j)=I+t m_j+s C_0 .
+\]
+These are equivariant homomorphisms into \({\rm SL}_2(D_{31})\).
+Indeed \(t^2=s,\ m_1+m_2+m_3=0,\ C_0+C_0^{-1}=I\).
+The squares are \((1+s)I\), the cyclic products are the third
+matrix and reversing order multiplies by \(1+s\).
+The determinant is one since \(\operatorname{tr}C_0=1\),
+\(\operatorname{tr}m_j=0,\det m_j=1\). Odd permutations
+invert \(C_0\), accounting for the sign in \(\sigma_*\).
+The two images commute since \((x+s)y=0\), and simultaneous
+negation acts trivially.
+
+Consequently
+\(\rho_0(g)=\phi_{x+s}(B_u(g))\phi_y(B_v(g))\bar\rho(g)\)
+is a continuous representation of \(G_{\mathbb Q}\) into
+\({\rm SL}_2(D_{31})\). Restrict it to \(G_F\), put \(\delta=2o-1\)
+and use the representation
+\[
+ \rho(g)=(1+a)^{\chi_{-1}(g)}(1+b)^{\chi_\pi(g)}
+ (1+x+y)^{\chi_{-1}(g)}(1+s)^{\chi_{-\delta}(g)}\rho_0(g).
+ \tag{13}
+\]
+All four scalar bases square to one. Modulo \(s\) this is (10)
+up to strict conjugation. Indeed a sign change on the two
+coordinates other than \(j\) gives \(m_j\), the sum of the two
+corresponding trace-zero permutation basis elements. The third
+scalar factor supplies precisely the \(-1\) adjustment for
+both units. The change \(x\mapsto x+s\) fixes the normalization
+at the prime over 31 as verified below.
+
+### Ramification and the two marks at two
+
+Away from \(2,31,431\) all roots and their square roots are
+unramified and \(A_u,A_v\) are integral invertible, since
+\(\det X_u=-431\) and \(\det X_v=-431\cdot31^2\).
+Thus \(\Omega\) is integral. Even if \(\gamma\) reduces to zero,
+one of the four squared quaternion coordinates
+\((1+\operatorname{tr}\Omega)/4\) and
+\((1+2\Omega_{jj}-\operatorname{tr}\Omega)/4\) is a unit since they
+sum to one. Its square root is unramified. The other coordinates
+follow from their pairwise products, obtained from the symmetric
+and antisymmetric off-diagonal entries of \(\Omega\) by division by
+four. Thus \(q\) and the representation are unramified there.
+
+At 31 the cubic is unramified, and \(v\) has valuation one on
+the degree-two prime and zero on the simple prime. A generator
+of rational tame inertia has trivial permutation, trivial
+\(u\)-signs and a nonzero even \(v\)-pattern. Its square acts
+under \(\rho_0\) by \((1+s)I\). Wild inertia acts trivially
+since the kernel over the permutation group is a two-group.
+Inertia over \(F\) has index two, and \(-\delta\) is a local
+uniformiser. Thus the last twist in (13) kills exactly this
+inertia. The other twists are unramified here.
+
+At either dyadic place the three roots are \(0,5,3\bmod 8\),
+in the order used above. The corresponding triples are
+\[
+ u\equiv(5,7,3),\quad v\equiv(7,5,3)\pmod8,\qquad
+ h\equiv(2,2,0)\pmod4.
+\]
+For \(t_i=U_iV_i\) the first two have ratio a unit in \(\mathbb Z_2\), since the ratio of their squares is \(1\bmod8\).
+Hence \(\gamma\equiv1\bmod4\) over the field of the square
+roots. We need the stronger assertion that its square root
+is already in the compositum of quadratic **unit** extensions
+of \(\mathbb Q_2\). The first two \(t_i\) lie in
+\(\mathbb Q_2(\sqrt3)\), the last in \(\mathbb Q_2\). Over the
+former field the polynomial
+\(Z^2+Z+(1-\gamma)/4\) is integral with separable reduction.
+Its roots are obtained by at most an unramified quadratic
+extension, supplied by adjoining \(\sqrt5\), since
+\(\mathbb Q_2(\sqrt3)\) is ramified. This gives
+\(\sqrt\gamma=1+2Z\). All original square roots and all twists
+are also from units.
+
+Consequently even the third reciprocity generator above 5
+acts trivially. The inertia image is cyclic of order at most
+two, so all inertia differences have zero pairwise products.
+The [binary flat test](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+applies. For the ordered identities, reduction modulo \(s\)
+is the already checked length-17 solution. Lift the local
+change of frame. Each matrix difference in the two-factor
+identity has entries in the radical, which kills \(s\).
+Thus its product is unchanged by any \(s\)-correction and
+vanishes. For the trace, the actual local image has exponent
+dividing two. Cayley–Hamilton and determinant one give trace
+zero for each element. The prescribed unit also squares to one,
+since the last two columns in (8) give \(z_i^2=xy=0\), while
+\(b^2=(x+y)^2=0\). Thus the prescribed trace is zero as well.
+This verifies the actual ordered restrictions.
+
+### The two signs and the fourteen traces
+
+At 431 order the cubic roots with the simple root first. The residual inertia is a transposition
+\(m_1=I+E_{12}\). The residues of the simple and double
+root are \(24,-12\). Both \(u,v\) are squares on the first
+and nonsquares on the other two. Arrange square roots on the
+exchanged pair by inertia, with the two product constraints.
+Choose \(t_2,t_3\) reducing to 150, so \(t_1\) reduces to
+\(31/150^2\). Then \(\gamma\equiv392\) is a nonzero square.
+Inertia preserves the scalar quaternion coordinate, as does a
+Frobenius lift \(\Phi\) fixing the residual splitting field.
+The two sign patterns of inertia are zero, so both
+quaternion lifts can be taken equal to 1.
+On \(\Phi\) both sign matrices are the half-turn about axis
+one. The lifts must have the same sign, since conjugating
+\(q\) by \(i_1\) preserves the nonzero scalar coordinate.
+In particular
+\[
+        \rho_0(\tau)=m_1,\qquad
+        \rho_0(\Phi)=I+(x+s+y)m_1
+\]
+for a tame generator \(\tau\). This verifies trace zero on
+inertia after twisting as well.
+
+At \(o=206,226\bmod431\) let \(e=1,0\) respectively.
+The bits of \(-1,\pi,-\delta\) on \(\Phi\) are \(1,e,1-e\).
+For \(\pi\) remove powers of \(-431\) as above. The inertia
+matrix after twisting is \((1+eb)m_1\), with coinvariant row
+\((eb,1)\). On this row \(E_{12}\) acts by \(eb\).
+The resulting two signs are
+\[
+     (1+a)(1+b)(1+b(x+y))+s,\qquad 1+a .                  \tag{14}
+\]
+In particular dropping the central correction gives the wrong
+first sign.
+
+For a prime with residual transposition, write \(l_u,l_v\) for
+the two Kummer bits on the exchanged orbit, using the original
+units also at 31. Let \(S_0\) be the product of the first three
+scalar factors in (13). The predicted trace is
+\[
+                 S_0\big((x+s)l_u+y l_v\big).
+\]
+Indeed the identity and the order-three matrix \(C_0\) both give
+trace zero after multiplication by a transposition. A nontrivial
+axis contributes one precisely when it differs from the fixed
+axis, the sum of the two exchanged bits. The central twist
+therefore has no effect. At \(31_{16}\) the bits are \(1,0\)
+and the factor \(1+x+y\) cancels the added \(s\), giving
+\((1+a)x=X\).
+
+For residual three-cycles choose both triples of square roots
+cyclically under Frobenius, possible by the two square norms.
+Then both \(E\)'s are trivial. The relative quaternion sign is
+the action on \(\sqrt\gamma\). If \(t^2=uv\) on the cubic residue extension, take the root with
+norm 31. Thus \(\gamma\bmod\mathfrak q=1+\operatorname{Tr}(ht)\).
+The detector primes have rational characteristics \(3,5,19\)
+with respective values \(1,3,11\). At the inert prime above 3
+one can compute over the rational cubic residue field since
+squaring Frobenius still cycles the roots. The trace is
+\[
+           S_0+s\chi_{-\delta\gamma}(\mathfrak q),
+\]
+where the bit means the quadratic residue test at that prime.
+The only extra \(s\) among the five rotations occurs at
+\(19_6\), with none at \(19_{14}\).
+
+The [checker](hecke-slice-profiles/replay/check_bianchi_full.py)
+reconstructs the level operators, converts their multiplication
+to the regular representation of the algebra modulo two and
+tests these formulas, (14), and the discriminant trace. This
+uses the reduction of the integral Smith basis, retaining
+classes that could disappear on binary cohomology. For minus
+seven it also checks stability of the eight-dimensional
+discarded subspace under the generators. All comparisons give
+zero difference in the stated rings. The relaxed uniqueness
+argument now identifies (13) with the good-trace class. The
+four normalized traces and the two marks are those of (8),
+so the resulting isomorphism is the specified one.
+
+Finally \(D_d\to B/2B\) exists since the free block has
+square-zero radical modulo two. Hence \(L+I_d=L+2T\), proving
+the pullback formula by the two-ideal exact sequence. The
+obstruction dies on both factors. The torsion lengths of \(T\)
+are \(86-4\cdot8=54\) and \(58-4\cdot7=30\). The images of
+\(L\) in the two binary quotients have dimensions \(24-4=20\)
+and \(18-4=14\). Subtracting gives the asserted bounds.
+At minus thirty-one \(L\cap2T=2L\) since \(B\) is torsion-free.
+\(\square\)
 
 ## Presentations and replay
 

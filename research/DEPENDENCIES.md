@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23122 claim/source nodes, 18478 implication rules and 153 documented equivalence components. conditional: 254; falsified: 50; open: 857; proved: 21961.
+The graph contains 23123 claim/source nodes, 18479 implication rules and 153 documented equivalence components. conditional: 254; falsified: 50; open: 857; proved: 21962.
 
 The complete endpoint inventory contains 1060 records. Curated topic obligation lists omit 146 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12533,6 +12533,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SQUAREFREE-THETA-TEST](arithmetic/HECKE_PRIME_SPIN.md) | conditional | partial | OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open) |
 | [ARITH-HECKE-BIANCHI-FULL](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-BIANCHI-LOCAL-TESTS](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-BINARY-COMPARISON](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SLICE-TIGHT-IDEALS-3431](arithmetic/HECKE_TIGHT_IDEALS_3431.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-COTANGENT-OPEN-ROW-QUARTIC-LIFT](arithmetic/HECKE_COTANGENT_OPEN_ROW.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-COTANGENT-OPEN-ROW-NO-DATABASE-EXAMPLE](arithmetic/HECKE_COTANGENT_OPEN_ROW.md) | proved | complete | none in declared routes |
@@ -13050,7 +13051,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | mathematical | open | partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT | mathematical | open | partial | Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | mathematical | open | partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES (open) |
-| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action? | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
+| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At level 431 do the marked comparisons lift from the entire special fibre at −31 and the dimension-24 quotient at −7 to the full effective images? The local obstruction lengths are at most 16 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action? | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
 | GAP-ARITH-HECKE-COTANGENT-OPEN-ROW | mathematical | open | partial | At negative prime cubic discriminant with 2 split completely, cyclic 2-class group (h=1), 4 dividing the cubic class number and dyadic column b=gamma(a)=000, decide whether e(A)=4, as Conjecture I.1.1 predicts, or e(A)=3. By the sign test this is whether tV^dim W lies in n^2. The twice-odd exclusion fails because an unramified quartic lift of chi_a exists (ARITH-HECKE-COTANGENT-OPEN-ROW-QUARTIC-LIFT), and no database level lies in the row (ARITH-HECKE-COTANGENT-OPEN-ROW-NO-DATABASE-EXAMPLE). Below 200000 the row contains exactly two fields under GRH, at levels 51343 and 72871, with deeper columns b'=011 and 110 (ARITH-HECKE-COTANGENT-OPEN-ROW-CENSUS); b' always has even weight (ARITH-HECKE-COTANGENT-OPEN-ROW-DEEPER-COLUMN-PARITY). A proposed second-order setup reads V at second order in the dyadic matrices through the quartic lift, with coefficient the invariant class of ARITH-HECKE-COTANGENT-SECOND-ORDER-READING, nonzero at both known fields. | GAP-ARITH-HECKE-COTANGENT-OPEN-ROW (open) |
 | GAP-ARITH-HECKE-DERIVATIVE-TAIL | mathematical | open | partial | For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)? | GAP-ARITH-HECKE-DERIVATIVE-TAIL (open) |
 | GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT | mathematical | open | partial | Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n? | GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT (open) |
@@ -13951,7 +13952,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8299 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8300 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

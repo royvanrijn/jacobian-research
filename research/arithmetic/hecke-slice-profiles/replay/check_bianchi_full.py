@@ -1,4 +1,4 @@
-"""Trace generators for the full effective Bianchi image at level (431).
+"""Trace generators and marked binary quotients of the Bianchi image at (431).
 
 Run OPENBLAS_NUM_THREADS=3 sage -python check_bianchi_full.py. Rebuilds the
 two integral symbol modules. No table of Hecke values or marked map assumed.
@@ -8,10 +8,10 @@ from ast import literal_eval
 from subprocess import run
 
 import numpy as np
-from sage.all import GF, matrix
+from sage.all import GF, matrix, vector
 import check_bianchi_431 as seven
 import check_bianchi_31 as b
-from check_bianchi_marks import Ring
+from check_bianchi_marks import Ring, compare_lists, ext
 
 
 DETECT = {
@@ -70,6 +70,7 @@ def check(d, original, m, traces, signs):
     sizes = [length(x) for x in (odd, add, np.vstack([odd, add, signs]), U.el,
                                 np.vstack([U.el, add, signs]))]
     print(d, "lengths", sizes, flush=True)
+    marked(d, original, m, traces, signs)
     return sizes
 
 
@@ -146,7 +147,147 @@ def check7():
     return check(7, A, m, traces, signs)
 
 
+# Compare the actual fourteen operators in T/2, keeping all Smith columns.
+# At -31 the two quaternion factors share their central involution.
+SPIN = r"""
+spin()={
+  my(f=x^3-x-8,r=Mod(x,f),u=13-6*r,v=69*r^2+149*r+255);
+  my(D=[1,r,(r+r^2)/2],X=matrix(3,3,i,j,trace(u*D[i]*D[j])),
+     Y=matrix(3,3,i,j,trace(v*D[i]*D[j])));
+  my(P=[-3955,25041,-6686;3420,-22168,6067;-1116,7409,-2077]/31);
+  if(norm(u)!=1||norm(v)!=961||matdet(X)!=-431||P~*Y*P!=X||matdet(P)!=1/31,error("isometry"));
+  my(h=D*P*X^-1*D~);
+  if(h!=(453*r^2+619*r+838)/31,error("trace"));
+  my(F=polcompositum(f,x^2-x+8)[1],B=bnfinit(F,1),R=Mod(nfisincl(f,F)[1],F));
+  my(q=subst(lift(v),x,R)/B.fu[2]);
+  if(subst(lift(u),x,R)!=B.fu[1]||#nfroots(subst(F,x,y),x^2-subst(lift(q),x,y))!=2,error("classes"));
+  my(C=nfinit(f),T=idealprimedec(C,31));
+  if(vecsort(apply(t->[t.f,idealval(C,v,t)],T))!=[[1,0],[2,1]],error("31"));
+  for(i=1,3,
+    my(p=[3,5,19][i],z=ffgen(Mod(1,p)*f,'z),t=sqrt(subst(lift(u*v),x,z)));
+    if(t^(1+p+p^2)!=31,t=-t);
+    if(t^(1+p+p^2)!=31,error("orientation"));
+    my(s=subst(lift(h),x,z)*t,G=1+s+s^p+s^(p^2));
+    if(G!=[1,3,11][i],error("three-cycle"));
+  );
+  for(i=1,3,
+    my(l=[8,5,3][i]);
+    if(subst(f,x,l)%16,error("dyadic root"));
+    print([subst(lift(u),x,l)%8,subst(lift(v),x,l)%8,subst(lift(h*31),x,l)*31%4]);
+  );
+  my(p=431,l=Mod(24,p),m=Mod(-12,p),t=Mod(150,p));
+  if((x-l)*(x-m)^2!=Mod(1,p)*f||subst(lift(u*v),x,m)!=t^2,error("431 roots"));
+  if(subst(lift(u*v),x,l)!=(31/t^2)^2,error("431 product"));
+  if(1+subst(lift(h),x,l)*31/t^2+2*subst(lift(h),x,m)*t!=392,error("431 spin"));
+  print([kronecker(392,p),kronecker(lift(13-6*l),p),kronecker(lift(13-6*m),p)]);
+};
+spin()
+"""
+
+KUMMER = r"""
+readings(d,Z)={
+  my(f=x^3-x-8,g=x^2-x+(1+d)/4,P=polcompositum(f,g)[1],B=bnfinit(P,1));
+  my(w=nfisincl(g,P)[1],U=concat([-1,if(d==7,11+10*w,19+2*w)],lift(B.fu)));
+  if(d==7,U=concat(U,[lift(nfbasistoalg(B,bnfisprincipal(B,idealpow(B,B.gen[1],2))[2]))]));
+  for(i=1,#Z,
+    my(p=Z[i][1],a=Z[i][2]);
+    my(V=select(t->a==-1||idealval(B,w-a,t)>0,idealprimedec(B,p)));
+    my(T=V[1]); if(#V==2&&V[2].f>T.f,T=V[2]);
+    if(T.f!=if(a==-1,2,1)*if(#V==1,3,2),error("wrong residue orbit"));
+    print([#V==1,apply(u->if(idealval(B,u,T),error("nonunit"));if(nfmodpr(B,u,T)^((p^T.f-1)/2)==1,0,1),U)]);
+  );
+  for(i=1,4,
+    my(T=idealprimedec(B,431)[i]);
+    print([nfmodpr(B,w,T),T.e,apply(u->if(nfmodpr(B,u/(-431)^(idealval(B,u,T)/T.e),T)^215==1,0,1),U)]);
+  );
+};
+"""
+
+
+def gp_rows(code):
+    result = run(["gp", "-fqs", "256M"], input=code, text=True, capture_output=True, check=True)
+    assert not result.stderr, result.stderr
+    return list(map(literal_eval, result.stdout.splitlines()))
+
+
+def marked(d, original, m, traces, signs):
+    U = Ring(np.array(original), m, 8 if d == 7 else 7, [])
+    # Original operators are shifted, additional operators and signs unshifted.
+    ops = np.vstack([U.el, traces, signs])
+    _, M, orders, _ = ext(U, U.close(U.el)[0], ops)
+    assert len(orders) == (32 if d == 7 else 18)
+    V = list(map(seven.gf, M))
+    I = matrix.identity(GF(2), len(orders))
+    b = V[0]
+    cases = DETECT[d][:]
+    actual = V[-16:-2]
+    base = M[:len(original)]
+    if d == 7:
+        x = (I + b) * V[11]
+        a = (I + V[4]) * (I + x) + I
+        y, c = x + V[12], (I + a) * V[6]
+        ns = [x, y, c]
+        expected = [(I + a) * (I + b) * (I + y + b * (x + y)), I + a]
+    else:
+        # check31 passes the two level signs separately.
+        base = np.concatenate([base, M[-2:] - np.eye(len(orders), dtype=np.int64)])
+        f, X, Y = V[8:11]
+        a = (I + f) * (I + Y) * (I + (I + f) * X)**(-1) + I
+        x, y = (I + a) * X, Y
+        z = x*x
+        assert z and y*y == z and not x*y and not a*a and not b*b
+        assert all(not z*w for w in V[:len(original)])
+        assert gp_rows(SPIN) == [[5, 7, 2], [7, 5, 2], [3, 3, 0], [1, 1, -1]]
+        ns = [x, y]
+        cases.append((31, 16))
+        actual.append(X)
+        expected = [(I + a) * (I + b) * (I + b * (x + y)) + z, I + a]
+        assert pow(1 - 2*206, 215, 431) == 1 and pow(1 - 2*226, 215, 431) == 430
+    compare_lists(U, base)
+    products = [r*s for r in ns for s in ns]
+    J = matrix(GF(2), [w.list() for g in products for w in [g] + [v*g for v in V[:len(original)]]]).row_space()
+    assert J.dimension() == (8 if d == 7 else 1)
+    for row in J.basis():
+        g = matrix(GF(2), len(orders), row.list())
+        assert all(vector(GF(2), (v*g).list()) in J for v in V[:len(original)])
+
+    def matches(diff):
+        return vector(GF(2), diff.list()) in J if d == 7 else diff.is_zero()
+
+    rows = gp_rows(KUMMER + "readings(%d,%s)\n" % (d, [[p, -1 if j is None else j] for p, j in cases]))
+    assert sorted(rows[-4:]) == ([
+        [42, 1, [1, 1, 1, 0, 0]], [42, 2, [1, 1, 0, 1, 0]],
+        [390, 1, [1, 0, 1, 0, 0]], [390, 2, [1, 0, 0, 0, 0]],
+    ] if d == 7 else [
+        [j, e, [1, int(j == 206), e - 1, e - 1]] for j in [206, 226] for e in [1, 2]
+    ])
+    for (p, j), (rotation, bits), op in zip(cases, rows[:-4], actual, strict=True):
+        def bit(value):
+            assert value % p
+            return int(pow(value, (p-1)//2, p) != 1)
+
+        minus, pi = (1, 431) if j is None else (-1, 11 + 10*j if d == 7 else 19 + 2*j)
+        scalar = (I + bit(minus)*a) * (I + bit(pi)*b)
+        linear = sum((s for q, s in zip(bits[2:], ns, strict=True) if q), 0*I)
+        if d == 7:
+            prediction = scalar * (rotation*I + linear)
+        else:
+            scalar *= I + bit(minus)*(x + y)
+            if rotation:
+                gamma = {3: 1, 5: 3, 19: 11}[p]
+                twist = 31 if j is None else 1 - 2*j
+                prediction = scalar + bit(gamma*twist)*z
+            else:
+                prediction = scalar * (linear + bits[2]*z)
+        assert matches(prediction + op), (d, p, j)
+    assert all(matches(op + e) for op, e in zip(V[-2:], expected, strict=True))
+    print("All 14 traces, discriminant, both signs and dyadic marks:", d,
+          "binary length", len(orders) - (J.dimension() if d == 7 else 0), flush=True)
+
+
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Assertions required")
     for d in (7, 31):
         field(d)
     assert check7() == [71, 71, 71, 86, 86]
