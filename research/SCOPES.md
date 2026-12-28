@@ -44360,7 +44360,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 84 open; 53 proved / discharged.
+**Computed obligation progress:** 2 falsified; 85 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -44639,6 +44639,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
+
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. The general upper window depends on n, D and the number of distinct coefficient values.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -60374,6 +60376,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact computation under CPython 3.12.3, python-flint 0.9.0, NumPy 1.26.4 and g++ 13.3.0. All 21884 boxes, 669 modular cases and the first ten shifted resultants passed. The low-degree checker was rerun. The n=1 case uses the ordinary univariate theorem. No independent replay or outside review.
 
+### FACTORIAL-FLAT-TOP-RANK-ONE-INTERPOLATION
+
+[A rank-one Laguerre update for the Hermite interpolation remainder and generic line separation](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For integer n>=1, D>=2, m>=1, fixing all but the first coefficient of S^D+S^(D-2) sum a_i x_i gives Q R_m as the characteristic polynomial after a first-row update of rank at most one supported on the final n-1 columns. Every correction of degree at most n-2 occurs at one order. Outside a countable union of proper algebraic subsets, complex directions a=c b admit no adjacent zeros at any start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The explicit representation is algebraic. Generic separation uses the internal computer-assisted single-coordinate theorem via specialization. No general rank-one interlacing is assumed.
+
+### FACTORIAL-FLAT-TOP-GROUP-FIBRES
+
+[Prescribing consecutive factorial moments on independently weighted coordinate groups](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For r>=1 disjoint groups of fixed positive sizes with sum at most n, coefficients constant on each group and zero elsewhere, every complex target at m,...,m+r-1 for S^D+S^(D-2) sum a_i x_i has fibre length m...(m+r-1) counting multiplicity. For fixed m>=1, integer D>=2 and group sizes, only finitely many n permit r+1 consecutive zeros at that start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by the differential recurrence and projective Bézout. The large-dimension conclusion fixes the starting order and all group sizes.
+
+### FACTORIAL-FLAT-TOP-TWO-GROUP-INITIAL
+
+[The first two factorial moments can vanish on two groups and the first three cannot](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For all integer n>=2 and D>=2, two disjoint nonempty groups with independently chosen complex coefficients in S^D+S^(D-2) sum a_i x_i, all other coefficients zero, have maximum initial zero run exactly two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The second and third centered sums have incompatible signs for two values. No claim for unrestricted starts.
+
+### FACTORIAL-FLAT-TOP-BINARY-QUADRATIC-TRIPLES
+
+[A sharp three-moment window for (x+y)^2+a x+b y](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For every positive starting order, among all complex a,b the maximum consecutive zero run of the ordinary factorial moments of (x+y)^2+a x+b y is exactly two. The exclusion of triples holds over every characteristic-zero field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the cited irreducibility and prime interval theorems. Their statements and the applicable arguments were inspected, without an independent replay of their proofs.
+
+### FACTORIAL-FLAT-TOP-BINARY-COMPACT-PAIRS
+
+[Compact limits of adjacent binary zeros and exclusion of bounded triples](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For every fixed integer D>=2 and two free complex coefficients Dh,Dk, all finite limiting pairs as m tends to infinity are (c+pi i l,c-pi i l), c=1-1/(D-1), 0!=l in Z. Each is attained asymptotically by a unique nearby pair for every sufficiently large start. Escaping pairs exist. For D>2, triples eventually leave every fixed compact set.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The first two divided differences in reciprocal order use a locally uniform expansion through fourth order. The D=2 triple exclusion is a separate result.
+
+### FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW
+
+[Explicit all-start factorial windows for a flat top with arbitrary linear form](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
+
+**Exact scope:** For S^D+S^(D-2) sum a_i x_i in n>=1 variables over any characteristic-zero field, with s distinct coefficients including zero if present, every positive window of length n+s at D=2 or n+s+(D-1)s^2 at integer D>=3 contains a nonzero moment. This implies support-size Strong Factorial whenever the support is at least this large, in particular for n>=10 and D>=3, and the quadratic support-size conclusion holds in every dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument by counting orders of Euler Wronskian minors at the two branch values and infinity. No assumption of independence of the full list of branches. General optimality is open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -63052,6 +63138,7 @@ Tracked obligations from the catalogue:
 - **GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST** (mathematical; open): Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture.
 - **GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER** (mathematical; open): In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)).
 - **GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY** (mathematical; proved / discharged): Exclude simultaneous vanishing of the ordinary factorial moments of S^D+c x_1 S^(D-2) at m and m+1 for all integer D>=6, n>=3 and m>=1 in characteristic zero.
+- **GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW** (mathematical; open): For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights?
 
 Tracked obligations from the catalogue:
 
@@ -63104,6 +63191,7 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT — mathematical; open.** [Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?](factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md)
 - **GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION — mathematical; open.** [In the same disjoint allocation at every sufficiently large actual boundary, obtain coarse coverage modulo 41^(D+r-h) or its good-class variant, and cover the high group of order 41^h, h=ceil(log_41(16W)). Supply compatible covers at smaller depths.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
 - **GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS — mathematical; open.** [At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
+- **GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW — mathematical; open.** [For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights?](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
 
 ## Dixmier and Weyl algebras
 

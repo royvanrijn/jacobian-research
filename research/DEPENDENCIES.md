@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 22550 claim/source nodes, 18141 implication rules and 152 documented equivalence components. conditional: 209; falsified: 50; open: 793; proved: 21498.
+The graph contains 22561 claim/source nodes, 18148 implication rules and 152 documented equivalence components. conditional: 209; falsified: 50; open: 794; proved: 21508.
 
-The complete endpoint inventory contains 996 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 997 records. Curated topic obligation lists omit 145 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -34,13 +34,13 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Moments and vanishing | 147 | 40 | 20 | 87 | 22 | 72 |
 | Jacobian and Keller maps | 65 | 18 | 0 | 47 | 16 | 20 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
-| Factorial moments and rigidity | 204 | 84 | 2 | 118 | 34 | 31 |
+| Factorial moments and rigidity | 205 | 84 | 2 | 119 | 34 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 484 | 142 | 2 | 340 | 57 | 174 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 996 | 301 | 29 | 666 | 145 | 335 |
+| **Distinct endpoints** | 997 | 301 | 29 | 667 | 145 | 336 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -5102,7 +5102,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 84 open; 53 proved / discharged.
+**Computed obligation progress:** 2 falsified; 85 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -5381,6 +5381,8 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 **Authored scope assessment:** The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.
 
 **Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
+
+**Authored scope assessment:** With an arbitrary linear form below S^D, r disjoint independently weighted groups realize any r consecutive moment values. The maximum run at a fixed start is r for all sufficiently large n with fixed D and group sizes. For (x+y)^2+a x+b y the maximum is two at every start. The general upper window depends on n, D and the number of distinct coefficient values.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -6643,6 +6645,12 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-ORDER-BOUND](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-GLOBAL-FINITE-REDUCTION](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS](factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-RANK-ONE-INTERPOLATION](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-GROUP-FIBRES](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-TWO-GROUP-INITIAL](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-BINARY-QUADRATIC-TRIPLES](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-BINARY-COMPACT-PAIRS](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-FORM-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -6681,6 +6689,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-CUSP-ACTIVE-CYCLE-AND-GLOBAL-ERRORS | mathematical | open | partial | Determine original-cycle saddle coefficients on cut cells, bound complete packets near active ties and branch values, and prove actual-zero exhaustion. The distinguished radial graph alone does not prove activation or finite-order SFC. | GAP-FACTORIAL-CUSP-ACTIVE-CYCLE-AND-GLOBAL-ERRORS (open) |
 | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER | mathematical | open | partial | Exhibit one actual chain in the cusp active-cycle/global-error problem as a bounded-complexity semialgebraic torus-chain family, with the required form, dimension, bounded Laurent phase and stable Newton-polytope interiority, so that the DvK sublevel, logarithmic-integrability and endpoint-primitive estimates can be applied. Smooth ODE transport alone does not give such representatives. The source gives neither numerical constants nor a first-nonzero-moment bound and cannot supply an explicit SFC cutoff as is. | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER (open) |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION | mathematical | open | partial | For every rational prime p>=5 and every residue-field specialization with integral t=1/(3xi), multiplication by ell^p is an invertible linear operation on the two-dimensional elliptic twisted quotient in characteristic p. Consequently reduction of the remainder at k=ap+j vanishes exactly when reduction at j does, for 0<=j<p. | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION (open) |
+| GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW | mathematical | open | partial | For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights? | GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW (open) |
 | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN | mathematical | open | partial | For every common integer profile r,u ≥ 0 and every n ≥ 1, the monic Euclidean chain of the actual J_(n+1), J_n has consecutive degrees down to zero and every required multiplier is nonzero. This is a sufficient condition for coprimality. The first four remainders are proved in all eligible orders, and the full chains are proved through starting order 9. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open) |
 | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING | mathematical | open | partial | For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. Starts n=1,...,5 are proved, as are the first four positive Euclidean pivots at every start. The integer slot shifts must be retained. This limit comparison alone would not prove unrestricted ordinary linked-array coprimality, full dimension-two SFC, or support-three SFC. | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING (open) |
 | GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-ABSOLUTE-PRIVATE | goal | open | partial | For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^3>=2400Y. For P=1 with Y<=1 retain only N-1<10^51. For P=1 with unequal total degrees exclude Y<=1+1/(5 (N-1)^(1/3)). For P=1 with N-1>=10^51 exclude Y<=1+1/(5 (N-1)^(1/3)) for all degrees. Also exclude profiles passing either radius test (3) of the supercritical root radius theorem. For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum \|b_i-a_i\| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists with equal total degrees, i.e. sum_shared (b-a)=1. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles are unbounded. Work over any characteristic-zero field. | GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-ABSOLUTE-PRIVATE (open) |
@@ -7305,7 +7314,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4265 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4276 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
