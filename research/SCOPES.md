@@ -68361,7 +68361,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 288 open; 100 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 289 open; 100 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -68803,7 +68803,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.
 
-**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive infinite set of full local factors beginning with 19 and 9491. The construction permits noncyclic groups and forces relative prime density zero. Positive-density and density-one sets remain open. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.
+**Authored scope assessment:** For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. Full zero-diagonal, positive-density and adelic results remain open.
 
 **Authored scope assessment:** The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.
 
@@ -115473,6 +115473,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Neither existence of the chart and comparison nor the numerical target is asserted in the remaining types.
 
+### ARITH-HECKE-KUMMER-431-ZERO-REGIONS
+
+[Full precision on unit and ramified regions of the zero Brauer diagonal](arithmetic/HECKE_KUMMER_ZERO.md)
+
+**Exact scope:** For the 431 pair, density on Z61 × Z8689 × X(R) with infinitely many twists of positive rank on both sides. Both unit classes outside valuation one are unrestricted. At valuation one allow first two-torsion reductions, finite at 8689. At 61 all ramified targets work. At 8689 allow finite–finite, both origins and first origin with simple second root, or all ramified targets with square twist at 61.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument and Python 3.12.3 replay. Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689. The checker does not verify the local-to-global argument.
+
+### ARITH-HECKE-KUMMER-431-ZERO-MARKS
+
+[Retaining ramified binary data during arbitrary precision on zero regions](arithmetic/HECKE_KUMMER_ZERO.md)
+
+**Exact scope:** For the square twist at 61 and Z8689, retain arbitrary real approximation and infinitely many twists with any finite additional list of ramified twists at primes above 9000 and both binary marks, at least one nonzero per prime. Uses the marked rank-one theorem only for entry.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument and Python 3.12.3 replay. Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689. The checker does not verify the local-to-global argument.
+
+### ARITH-HECKE-KUMMER-431-PERMUTATIONS
+
+[Independent alternating actions on five Kummer sign quotients](arithmetic/HECKE_KUMMER_PERMUTATIONS.md)
+
+**Exact scope:** At 19, 53, 59, 227 and 503, unit multipliers and the matched-root translation and inverse give independent alternating groups on the quotients of the cores by the remaining sign. The kernel contains independent even sign flips. This excludes the one-origin curves and axis directions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.
+
+### ARITH-HECKE-KUMMER-431-SHARED-ORDERS
+
+[Five simultaneous full factors with shared orders on the nonzero diagonal](arithmetic/HECKE_KUMMER_PERMUTATIONS.md)
+
+**Exact scope:** At 61 and 8689 with invariant one half, infinity and 19, 53, 59, 227, 503, 9491, with infinitely many further factors by a new continuation of the prime sieve, rational chart points on infinitely many distinct positive-rank common twists meet every basic open. The set still has density zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.
+
+### ARITH-HECKE-KUMMER-431-ZERO-THREE
+
+[The zero regions with full factors at 53, 227 and 503](arithmetic/HECKE_KUMMER_PERMUTATIONS.md)
+
+**Exact scope:** On the simultaneous zero regions, including the additional ramified cases with square twist at 61, also approximate at 53, 227 and 503 with full precision and at infinity on infinitely many distinct common twists of positive rank on both sides. Does not include extra binary prescriptions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -118823,7 +118893,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-BRAUER-GROWTH** (verification; open): Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.
 - **VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER** (verification; open): Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; falsified): The ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three for the integral tower.
-- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.
+- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL** (verification; open): Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.
 - **VERIFY-ARITH-HECKE-KUMMER-431-19** (verification; open): Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.
 - **VERIFY-ARITH-HECKE-KUMMER-431-INFINITE** (verification; open): Independently verify the three connected kernels, the two uses of translation, the fixed-coordinate double covers and subgroup counts, and the shifted-prime sieve. Replay the direction tables and prime witnesses.
@@ -118858,6 +118928,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO** (mathematical; open): Treat potentially good dyadic inertia of orders 3, 4, 6, 8 and 24 beyond the quadratic untwisting argument.
 - **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE** (mathematical; open): Cyclic cubic two-division fields outside the class bounds (7) and (7a), including possible even class number with one odd additive prime.
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, integral and infinitesimal comparison, twisted tangent, degree formula, cyclic descent and conditional dyadic test.
+- **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 
 Tracked obligations from the catalogue:
 
@@ -119042,7 +119113,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER — verification; open.** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md)
 - **VERIFY-ARITH-K3-BRAUER-GROWTH — verification; open.** [Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.](arithmetic/K3_BRAUER_GROWTH.md)
 - **VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER — verification; open.** [Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md)
-- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.](arithmetic/HECKE_KUMMER_INFINITE.md)
+- **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?](arithmetic/HECKE_KUMMER_PERMUTATIONS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-19 — verification; open.** [Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.](arithmetic/HECKE_KUMMER_19.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-INFINITE — verification; open.** [Independently verify the three connected kernels, the two uses of translation, the fixed-coordinate double covers and subgroup counts, and the shifted-prime sieve. Replay the direction tables and prime witnesses.](arithmetic/HECKE_KUMMER_INFINITE.md)
@@ -119076,6 +119147,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO — mathematical; open.** [Can the dyadic test be met for all remaining S3 curves?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE — mathematical; open.** [How can the remaining cyclic cubic class directions be controlled?](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the Watkins extensions and exact scope of their inputs.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 
 ## Combinatorics
 

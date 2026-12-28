@@ -169068,6 +169068,136 @@
               "locator": "Proposition (Conditional dyadic test)."
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "title": "Full precision on unit and ramified regions of the zero Brauer diagonal",
+          "state": "proved",
+          "scope": "For the 431 pair, density on Z61 × Z8689 × X(R) with infinitely many twists of positive rank on both sides. Both unit classes outside valuation one are unrestricted. At valuation one allow first two-torsion reductions, finite at 8689. At 61 all ramified targets work. At 8689 allow finite–finite, both origins and first origin with simple second root, or all ramified targets with square twist at 61.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ZERO.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py",
+          "artifact_hash": "sha256:cc6ae02a58b80ada6f37ec66b2498d3a89a965ab3692d29d4f59bc40e294d5ce",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument and Python 3.12.3 replay. Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689. The checker does not verify the local-to-global argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+              "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+              "locator": "Theorem (Simultaneous zero regions)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-ZERO-MARKS",
+          "title": "Retaining ramified binary data during arbitrary precision on zero regions",
+          "state": "proved",
+          "scope": "For the square twist at 61 and Z8689, retain arbitrary real approximation and infinitely many twists with any finite additional list of ramified twists at primes above 9000 and both binary marks, at least one nonzero per prime. Uses the marked rank-one theorem only for entry.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ZERO.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py",
+          "artifact_hash": "sha256:cc6ae02a58b80ada6f37ec66b2498d3a89a965ab3692d29d4f59bc40e294d5ce",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument and Python 3.12.3 replay. Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689. The checker does not verify the local-to-global argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+              "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+              "locator": "Corollary (Retaining additional binary conditions)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+          "title": "Independent alternating actions on five Kummer sign quotients",
+          "state": "proved",
+          "scope": "At 19, 53, 59, 227 and 503, unit multipliers and the matched-root translation and inverse give independent alternating groups on the quotients of the cores by the remaining sign. The kernel contains independent even sign flips. This excludes the one-origin curves and axis directions.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py",
+          "artifact_hash": "sha256:7748d14d57acb4aa8f8bf0c008d363ddb486df34a42a0dcc5b3b40ceebc35f2b",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+              "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+              "locator": "Theorem (Independent permutations)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SHARED-ORDERS",
+          "title": "Five simultaneous full factors with shared orders on the nonzero diagonal",
+          "state": "proved",
+          "scope": "At 61 and 8689 with invariant one half, infinity and 19, 53, 59, 227, 503, 9491, with infinitely many further factors by a new continuation of the prime sieve, rational chart points on infinitely many distinct positive-rank common twists meet every basic open. The set still has density zero.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py",
+          "artifact_hash": "sha256:7748d14d57acb4aa8f8bf0c008d363ddb486df34a42a0dcc5b3b40ceebc35f2b",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+              "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+              "locator": "Theorem (Shared orders on the nonzero diagonal)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-ZERO-THREE",
+          "title": "The zero regions with full factors at 53, 227 and 503",
+          "state": "proved",
+          "scope": "On the simultaneous zero regions, including the additional ramified cases with square twist at 61, also approximate at 53, 227 and 503 with full precision and at infinity on infinitely many distinct common twists of positive rank on both sides. Does not include extra binary prescriptions.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py",
+          "artifact_hash": "sha256:7748d14d57acb4aa8f8bf0c008d363ddb486df34a42a0dcc5b3b40ceebc35f2b",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+              "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+              "locator": "Corollary (Three extra factors on the zero regions)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -170160,8 +170290,8 @@
         {
           "node": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
           "kind": "mathematical",
-          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
-          "source": "arithmetic/HECKE_KUMMER_INFINITE.md"
+          "question": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?",
+          "source": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -170360,6 +170490,12 @@
           "kind": "verification",
           "question": "Independently review the Watkins extensions and exact scope of their inputs.",
           "source": "arithmetic/HECKE_WATKINS_ADDITIVE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
+          "kind": "verification",
+          "question": "Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.",
+          "source": "arithmetic/HECKE_KUMMER_ZERO.md"
         }
       ],
       "scope_notes": [
@@ -170583,7 +170719,7 @@
         "A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.",
         "The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.",
         "For every n≥2 the two-block towers of exponent four agree as marked diagrams through n yet differ by signed restrictions in dimension n+1. The classification with actions uses the scalar modulo the (n−1)st augmentation power. The divisible-top refinement at arbitrary depth remains open here.",
-        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive infinite set of full local factors beginning with 19 and 9491. The construction permits noncyclic groups and forces relative prime density zero. Positive-density and density-one sets remain open. At 19 the rational maps act transitively above 400 reductions at every depth and reach the other 40 via local lifts. All 3600 binary patterns on the zero diagonal occur on infinitely many twists with real approximation. Odd-odd Selmer parity allows additional finite binary data at positive density. Opposite parities require a different construction. Full zero-diagonal and adelic density remain open.",
+        "For conductors 431 and 228442499 the nonzero Brauer diagonal admits simultaneous approximation at 61, 8689, infinity and a recursive set starting with 19, 53, 59, 227, 503 and 9491. One translation and scalars give independent alternating actions on the five finite sign quotients. The recursion still forces relative prime density zero. On the zero diagonal all 3600 binary patterns occur. Full precision now holds on both unit twists outside valuation one, on specified torsion and ramified regions, and simultaneously with 53, 227, 503 and infinity there. A separate odd-multiplier argument retains additional ramified Selmer marks. Full zero-diagonal, positive-density and adelic results remain open.",
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
@@ -171001,7 +171137,8 @@
         "VERIFY-ARITH-SERRE-TENSOR-TESTS",
         "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
         "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
-        "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+        "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
+        "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -520978,7 +521115,7 @@
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
         "title": "Adelic density for the 431 and 228442499 Kummer surface",
-        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. The nonzero diagonal now admits full precision at 61, 8689, infinity and an infinite set starting with 19 and 9491. Can the extra places have positive density or density one? Cover the rest of the zero diagonal and arbitrary additional finite opens on either diagonal.",
+        "scope": "For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Cover the remaining valuation-one and mixed ramified products at 61 and 8689. Can the simultaneous full factors on either diagonal have positive density or density one?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -521006,9 +521143,19 @@
             "path": "arithmetic/HECKE_KUMMER_INFINITE.md",
             "sha256": "b5d3b31788d05947ecae6c33131d2473c1b8d0037db729fce2cb6b83c7a9a6c6",
             "locator": "Density limitation"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "locator": "Remaining scope"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+            "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+            "locator": "Evidence and limits"
           }
         ],
-        "next_action": "Handle recurring prime divisors of the scalar return orders. For density one also handle rational two-torsion. Cover the zero-diagonal disks outside the known images at 61 and 8689."
+        "next_action": "At valuation one treat first reductions such as 2G+T, and handle opposite mixed ramified targets. Seek a uniform connectivity argument on the sign quotient with control of boundary conflicts and rational two-torsion."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL",
@@ -524417,6 +524564,77 @@
           }
         ],
         "next_action": "Check the FM seed and propagation, the tangent counts in each chart, real fibre stabilizers and common cusp factors independently."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
+        "title": "Review the shared-order and zero-region proofs",
+        "scope": "Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "locator": "Exact check"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+            "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+            "locator": "Evidence and limits"
+          }
+        ],
+        "next_action": "Verify the normal closure and disk lifts separately from residue calculations. Audit the cubic family near torsion and the extra binary conditions."
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-ZERO",
+        "title": "Cubic residue disks and elliptic coverage on the zero diagonal",
+        "scope": "Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+            "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+            "locator": "Exact check"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py",
+            "sha256": "cc6ae02a58b80ada6f37ec66b2498d3a89a965ab3692d29d4f59bc40e294d5ce",
+            "locator": "Finite checks and exact input tables"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+        "title": "Independent sign quotient actions and simultaneous approximation with shared elliptic divisors",
+        "scope": "Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+            "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+            "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py",
+            "sha256": "7748d14d57acb4aa8f8bf0c008d363ddb486df34a42a0dcc5b3b40ceebc35f2b",
+            "locator": "Finite checks and exact input tables"
+          }
+        ],
+        "evidence_type": "written+exact_certificate"
       }
     ],
     "implications": [
@@ -813827,6 +814045,88 @@
           "sha256": "e54fbe43fb03e279865c0c7e2f8c39940129ca02fef2d28f64191eb4374a9090",
           "locator": "Proposition (Conditional dyadic test)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-ZERO-REGIONS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-WITNESSES",
+          "SRC-HECKE-KUMMER-431-ZERO",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "locator": "Theorem (Simultaneous zero regions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-ZERO-MARKS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ZERO-MARKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "locator": "Corollary (Retaining additional binary conditions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-PERMUTATIONS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-INFINITE",
+          "ARITH-HECKE-KUMMER-431-PRODUCT"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+          "locator": "Theorem (Independent permutations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-SHARED-ORDERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "SRC-HECKE-KUMMER-431-DIAGONAL",
+          "ARITH-HECKE-KUMMER-431-INFINITE-DENSITY",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SHARED-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+          "locator": "Theorem (Shared orders on the nonzero diagonal)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-431-ZERO-THREE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ZERO-THREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+          "locator": "Corollary (Three extra factors on the zero regions)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -945173,6 +945473,15 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-19-TRANSITIVITY",
                 "ARITH-HECKE-KUMMER-431-19-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+              "locator": "Main theorem and §§8–9, supported actions and separation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+                "ARITH-HECKE-KUMMER-431-SHARED-ORDERS"
               ]
             }
           ]
@@ -1308394,6 +1308703,140 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_ZERO.md",
+          "sha256": "2e41d0c8b368827f3143660f91cd0d2cff66a3032565c13414f6ec5891686dd0",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "ARITH-HECKE-KUMMER-431-ZERO-MARKS",
+            "SRC-HECKE-KUMMER-431-ZERO"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-WEAK-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-WITNESSES",
+            "EXT-FALTINGS-SATZ7",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
+          ],
+          "explanation": "Cubic residue disks and elliptic coverage on the zero diagonal",
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous zero regions).",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (Simultaneous zero regions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ZERO-REGIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Retaining additional binary conditions).",
+              "kind": "corollary",
+              "line": 40,
+              "title": "Corollary (Retaining additional binary conditions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ZERO-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_zero_431.py",
+          "sha256": "cc6ae02a58b80ada6f37ec66b2498d3a89a965ab3692d29d4f59bc40e294d5ce",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-ZERO",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "ARITH-HECKE-KUMMER-431-ZERO-MARKS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
+          ],
+          "explanation": "Eight projective cubic orbits, tangent derivatives, both elliptic reduction tables and divisor and bit coverage at 61 and 8689.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_PERMUTATIONS.md",
+          "sha256": "b27e240a29d227d0608d568e7a8ac6a5f0ee2000e1642b92d7dd506b8c5ae6d6",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+            "ARITH-HECKE-KUMMER-431-SHARED-ORDERS",
+            "ARITH-HECKE-KUMMER-431-ZERO-THREE",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "SRC-HECKE-KUMMER-431-DIAGONAL",
+            "ARITH-HECKE-KUMMER-431-INFINITE-DENSITY",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY",
+            "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
+          ],
+          "explanation": "Independent sign quotient actions and simultaneous approximation with shared elliptic divisors",
+          "statements": [
+            {
+              "locator": "Theorem (Independent permutations).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Independent permutations).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-PERMUTATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Shared orders on the nonzero diagonal).",
+              "kind": "theorem",
+              "line": 27,
+              "title": "Theorem (Shared orders on the nonzero diagonal).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SHARED-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Three extra factors on the zero regions).",
+              "kind": "corollary",
+              "line": 41,
+              "title": "Corollary (Three extra factors on the zero regions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ZERO-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_permutations_431.py",
+          "sha256": "7748d14d57acb4aa8f8bf0c008d363ddb486df34a42a0dcc5b3b40ceebc35f2b",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "ARITH-HECKE-KUMMER-431-PERMUTATIONS",
+            "ARITH-HECKE-KUMMER-431-SHARED-ORDERS",
+            "ARITH-HECKE-KUMMER-431-ZERO-THREE"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-DIAGONAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SHARED"
+          ],
+          "explanation": "Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic.",
+          "statements": []
         }
       ]
     },
