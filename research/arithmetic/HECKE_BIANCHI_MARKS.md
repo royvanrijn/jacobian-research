@@ -7,7 +7,10 @@ the same Hecke traces? The [full image argument](#the-full-image-and-the-local-t
 constructs the underlying global representation with the good
 traces. The [binary comparison](#all-spherical-traces-on-the-binary-quotients)
 matches all local data on the whole special fibre at minus thirty-one
-and a quotient of dimension 24 at minus seven. Matching them over
+and a quotient of dimension 24 at minus seven. At minus thirty-one
+[the comparison modulo four](#a-marked-comparison-modulo-four)
+retains two more torsion directions and gives length 24 out of 28.
+Matching the local data over
 the full integral image remains open. We also obtain
 an integral comparison with torsion on the locus of rational underlying
 representations, and a full special-fibre presentation of the Galois
@@ -1241,6 +1244,466 @@ and \(18-4=14\). Subtracting gives the asserted bounds.
 At minus thirty-one \(L\cap2T=2L\) since \(B\) is torsion-free.
 \(\square\)
 
+## A marked comparison modulo four
+
+**Theorem (Two mixed characteristic directions).**
+At \(d=31\), write \(\mathfrak m_D\) for the maximal ideal of a
+local ring \(D\). There is an isomorphism
+\[
+  \boxed{\quad R/(4,2\mathfrak m_R^2)
+          \ \simeq\ T/(4,2\mathfrak m_T^2) .\quad}              \tag{15}
+\]
+It matches all spherical traces away from \(2,431\), both
+normalised signs and both ordered ordinary units. Both rings
+have length 24. Even before assuming a map at the next stage,
+\(R/4R\) and \(T/4T\) both have length 28. In the latter the four remaining
+directions are the image of \(2\mathfrak m_T^2\). In particular
+\[
+  \mathfrak o\ \subseteq\ L\cap(4T+2\mathfrak m_T^2),
+  \qquad \ell(\mathfrak o)\le14.
+\]
+We have not proved that the image of \(\mathfrak o\) in those
+four directions vanishes.
+
+**Proof.** The binary comparison and rational base change already
+give the marked solution on \(T/(4T+2L)\), of length \(18+4=22\).
+We separate two further directions by using the coefficient rings
+\[
+ D_c=(\mathbb Z/4)[t]/(t^2-ct),\qquad c=2,0.
+\]
+In each \(2t\) spans a socle line. In the zero-based Smith
+coordinates of (11) use the additive columns below, padded with
+zeros to length 18. The two maps are \(d_0+t s\) and \(d_0+t y_0\),
+respectively.
+\[
+ \begin{array}{c|rrrrrrr}
+          &0&1&2&3&4&5&6\\ \hline
+ d_0 &1&0&2&2&0&0&0\\
+ s   &0&3&2&3&0&1&1\\
+ y_0 &0&1&0&1&1&0&0
+ \end{array}
+\]
+The [replay](hecke-slice-profiles/replay/check_bianchi_four.py)
+checks the unit and all basis products. On \(2L/4L\) these maps read
+the sum of bits 5 and 6 and the bit 4. Their common kernel has
+dimension four. It equals the image of \(2\mathfrak m_T^2\).
+Indeed the radical square of \(B/2B\) vanishes, and multiplying
+pairs of residue-centred basis elements and retaining the first
+ten bits gives rank four, killed by both readings.
+
+More explicitly take any lifts of \(a,b,x,y\) from (8) and let
+\(u=\beta_1-1\). A basis of this remaining ideal modulo four is
+\[
+                        2ab,\quad 2ax,\quad 2ay,\quad 2au.
+\]
+Indeed the products before doubling have zero first four bits,
+then \(000100,000011,000010,011001\) on indices 4 through 9,
+by the Smith table. These values are independent. In particular
+the ideal lies in the socle. Multiplying it by the radical lands
+in \(a(2\mathfrak m_T^2)\) modulo four, which vanishes by this
+basis and \(a^2=0\bmod2\). Thus the four quotients obtained by
+killing three of the displayed elements each have length 25.
+A full marked comparison modulo four exists if and only if all
+four pass the local tests, since the four kernels intersect in
+zero in \(T/4T\).
+
+For (15) it suffices to solve the marked problem over the two \(D_c\). We can then
+intersect the kernels by the [local tests](#the-full-image-and-the-local-tests).
+The first four coordinates are free in \(T\), so \(4T\cap L=4L\).
+The resulting integral bound is \(16-2=14\).
+
+### The lifts and their determinant
+
+Use \(E=[1,0,0,0,-1]\) and its representation \(M\) on \(E[4]\).
+After completing the square the cubic has roots \(a_i=(r_i^2-1)/4\).
+Put \(d_i=3a_i^2+a_i/2\), the derivative at the root. The
+description of the division field by square roots of root
+differences in [Yelton, Theorem 1(a)](https://arxiv.org/pdf/1704.06190#page=1)
+applies to this separable cubic in characteristic zero. We need
+the action with signs, which we compute using actual halves.
+In coordinates centred on \(a_i\), take
+\((uv,uv(u+v))\) for square roots \(u,v\) of the two differences.
+The tangent formula doubles this point to \((0,0)\).
+
+Choose an ordered basis \(P,Q\) of \(E[4]\) halving the first two
+points of order two. Write \(P_i=P,Q,P+Q\) in order,
+\(D_i=x(P_i)-a_i\), so \(D_i^2=d_i\), and put
+\[
+   \zeta=e_4(P,Q),\qquad J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},
+   \qquad N_i=P_iP_i^tJ
+\]
+using coordinate columns. Their reductions \(\bar N_i\) are the
+permutation basis \(E_{12},E_{21},I+E_{12}+E_{21}\).
+For \(h\in K^\times\), let
+\(\theta_h(g)=\sum_i e_{h,i}(g)\bar N_i\), where \(e_{h,i}\)
+is the sign bit on the square roots of the three conjugates,
+indexed by **destination** as in (13). This is an adjoint
+cocycle. Use the two elements
+\[
+ \begin{aligned}
+ z&=166+96r+44r^2+o(11+7r+3r^2),\\
+ w&=-182144295+97425486r-6122862r^2\\
+   &\hspace{22mm}+o(-42619712-24236305r+20282807r^2).
+ \end{aligned}
+\]
+Their absolute norms are \(8\cdot431^2\) and \(431\cdot31^2\).
+With the binary character of \(\pi=19+2o\) the first lift is
+\[
+     \rho_2(g)=(1+t)^{\chi_\pi(g)}
+                   (I+2t\theta_z(g))M(g).                     \tag{16}
+\]
+The scalar squares to one and \(2t\) kills the radical, so this
+is a representation with cyclotomic determinant.
+
+For the other lift use the following identity in the rational cubic,
+with \(d=3a^2+a/2\) here denoting the derivative.
+\[
+  B_*=-69r^2-149r-255,\quad A=9r^2+4r-19,\quad C=2r^2+11r-8,
+  \qquad A^2-B_*=C^2d .
+\]
+Choose \(W_i^4=B_{*,i}\) and \(H_i^2=A_i+W_i^2\). For \(g\)
+sending index \(i\) to \(j\), define \(k_j(g)\bmod4\) and
+\(f_j(g)\bmod2\) by
+\[
+ gW_i=\zeta^{k_j(g)}W_j,\qquad
+ gH_i=(-1)^{f_j(g)}
+ \begin{cases}
+ H_j& k_j(g)\text{ even},\\
+ C_jD_j/H_j& k_j(g)\text{ odd}.
+ \end{cases}
+\]
+The identity ensures that both square roots are correct. Put
+\[
+ Z(g)=\sum_j \big(k_j(g)N_j+2 f_j(g) I\big),\qquad
+ \rho_0'(g)=(I+t(Z(g)+2\theta_w(g))) M(g) .                 \tag{17}
+\]
+Here \(t^2=0\). To check the cocycle let \(c_j(g)\) be the
+sign bit on \(D_i\). Then
+\[
+ M(g)N_iM(g)^{-1}
+       =\det(M(g))^{-1}(N_j+2c_j(g)I).
+\]
+Indeed \(gP_i=P_j+2V\). The extra matrix is
+\(2(VP_j^t+P_jV^t)J\), scalar with bit given by independence
+modulo two. This is precisely when \(gP_i\ne\pm P_j\), or
+equivalently when the offset \(D_j\) changes sign. For a product
+\(gh\) with \(h\) landing at \(i\), the exponent at \(j\) is
+\(k_j(g)+\det(M(g))k_i(h)\) by the Weil pairing. The bit
+\(f_j(gh)\) is \(f_j(g)+f_i(h)+c_j(g) k_i(h)\), by substitution
+in the two cases. As the determinant is its own inverse modulo
+four, the extra scalar terms agree. This proves the cocycle
+identity. All summands are traceless modulo four, giving the
+determinant assertion.
+
+The construction permits local choices of these roots. In detail
+replace \(W_i\) by \(\zeta^{l_i} W_i\) and interchange \(H_i\)
+with \(C_iD_i/H_i\) when \(l_i\) is odd. The change in \(Z\)
+is the coboundary \(gV-V\) for \(V=\sum l_i N_i\) under
+conjugation. Extra signs on the \(H_i\) cancel in their sum.
+Changing a half by \(2V_i\) with the underlying two-torsion fixed
+changes \(N_i\) by \(2I\) precisely when \(D_i\) changes sign.
+This cancels the change in \(2f_i I\). Under a basis change the
+determinant scales the alternating form and the exponent coordinate
+by inverse factors, which cancel modulo four. Thus we may reorder
+and choose bases locally, always using the corresponding Weil
+pairing. The analogous choices for the binary cocycles change
+only the frame.
+
+Outside \(2,31,431\) all these extensions are unramified.
+For (17) the norms of \(B_*,d\) in the cubic are \(-961,431/16\).
+Even at a prime dividing \(C\), the factors \(A_i\pm W_i^2\)
+cannot both have positive valuation and their product is \(C_i^2d_i\).
+Thus the valuation of either is even. This also covers primes
+where the displayed formula for \(gH_i\) has a nonunit denominator.
+
+### Frobenius traces including 31
+
+At 31 use a Frobenius fixing a fourth root of \(-31\), possible
+since the polynomial is Eisenstein over the maximal unramified
+extension. This fixes \(F\) locally. On the degree-two orbit
+\(B_*\) has valuation one over \(\mathbb Q_{31}\) and \(A\)
+is a unit. Over \(F\) the tame inertia generator gives \(k_i=2\)
+at both exchanged indices, with no \(f_i\) since \(A_i+W_i^2\)
+is a unit there. At the simple index \(B_*\) is a unit and the
+same even-valuation argument for the two factors applies. The
+valuations of \(w\) on the simple and degree-two primes over \(F\)
+are \(0,1\), so \(2\theta_w\) cancels the inertia exactly.
+Equation (16) is unramified already. On Frobenius use the residue
+of \(B_*/(-31)\) on that orbit, namely \(-220r-1305\) by the
+factor \(r^2+101r+590\bmod31^2\), and use \(w/(2o-1)\) there.
+
+For the fourteen detectors and this last prime let \(a_{\mathfrak q}\)
+be the elliptic trace. Write \([h]\) for the nonsquare bit on the
+degree-three or degree-two orbit used by the detector, with the
+preceding adjustment for \(w\). Then the constant coordinate is
+\(a_{\mathfrak q}\) and the two linear coefficients are
+\[
+ a_{\mathfrak q}\chi_\pi(\mathfrak q)+2[z],\qquad
+      \operatorname{tr}(Z(\Phi)M(\Phi))+2[w].
+\]
+The binary contributions follow by multiplying the permutation
+basis by a cycle or transposition. To compute the middle trace
+use the halves over finite fields, the \(q\)-power on their
+coordinates and on the chosen radicals. For transpositions
+\(2I\) contributes zero to the trace. In order of rational
+characteristics \(3,5,7,19,47,67,71,101,31\) the values are
+\[
+                      2,\ 2,\ 2,\ 3,\ 0,\ 2,\ 0,\ 3,\ 0.
+\]
+At 3 one uses \(q=9\). The replay checks the three coordinates
+against the actual operators at all fifteen places. By the
+fourteen-trace argument both lifts therefore agree strictly up
+to conjugacy with the prescribed good-trace class.
+
+### Coinvariants at 431
+
+Order the indices as the simple root \(24\) followed by the two
+reducing to \(-12\). Take the Tate basis on \(E[4]\), with \(P\)
+on the cyclotomic line. Here \(\Delta=-431\), the reduction is
+nonsplit multiplicative and the Tate parameter has valuation one.
+Thus a tame generator has matrix \(I+E_{12}\) after a choice of
+generator. We may choose arithmetic Frobenius with
+\(M(\Phi)=\operatorname{diag}(-431,-1)\), by changing the lift
+by tame inertia. In particular it fixes all three roots.
+The offset \(D_1\) reduces to \(108\), since \(a_1=36\bmod431\)
+and the other choice gives the node at \(-72\), whereas the
+cyclotomic-line half has smooth reduction. Also \(D_2\) is fixed
+by \(\Phi\) since \(Q\mapsto-Q\). In the ramified quadratic
+field \(d_2/(r_2+12)\) reduces to \(1296\), a square, by
+differentiating \(3a^2+a/2\) at \(-12\) modulo 431 (the value at
+\(-12\) is divisible by 431). Thus \(\Phi\) fixes a square root
+of \(r_2+12\). It negates a square root of \(r_3+12\), since
+the ratio reduces to \(-1\).
+
+Write \(e=1,0\) at \(o=206,226\) respectively. In (16) the
+scalar inertia bit and Frobenius bit are both \(e\), using
+\(\pi/(-431)^e\) for the residue. The inertia derivative of the
+trace for \(\theta_z\) reads the bit on the square of inertia,
+namely the valuation \(e\) on the ramified orbit. Hence the
+inertia trace is \(2+2te+2te=2\). The values of
+\(z/(r+12)^e\) on that orbit have nonsquare bit \(1-e\).
+Thus the third bit on \(\Phi\) is \(1-e+e=1\) modulo two,
+giving the lower right entry of \(\theta_z(\Phi)\). The
+coinvariant row reduces to \((0,1)\) over the residue field and
+has second entry normalised to one. The upper right entry of
+\(\rho_2(\Phi)\) is a multiple of \(2t\), so the lower right
+entry gives the sign exactly. The signs are \(-1+t,-1+2t\).
+
+In (17) take compatible unramified roots for \(B_*\) on the
+exchanged pair, with \(W_i^2\) reducing to \(A_i=367\).
+Then \(H_i^2\) reduces to \(2A_i\). All three exponents and
+bits on inertia vanish by choosing the exchanged roots compatibly.
+The simple-index radicals are unramified. The valuation of \(w\)
+on the ramified prime is zero, so the tame trace is again two.
+On \(\Phi\) the exchanged exponents are both 2 since 367 is a
+nonsquare. The two \(f\)-bits agree. At index one \(B_*=387\)
+is a nonsquare. As \(D_1\) is fixed, the sign there is read
+on \(H_1+C_1D_1/H_1\), whose square reduces to
+\(2(89+115\cdot108)\), a nonzero square. Thus \(f_1=0\).
+The lower right entry of \(Z(\Phi)\) is 2. At both ramified
+primes \(w\) is a nonsquare unit, so the lower right correction
+cancels it. Again the off-diagonal entry cannot contribute since
+the coinvariant row is \((0,1)\bmod t\) and \(t^2=0\).
+The signs are \(-1,-1\). These four answers match the negatives
+of the raw level involutions, the coinvariant normalisation
+already determined on the elliptic point.
+
+### Finite flatness and both ordered units
+
+At either dyadic place label the roots \(0,5,3\bmod8\).
+Work in the split basis for \(M=\operatorname{diag}(\chi,1)\)
+modulo four, where \(\chi\) denotes the cyclotomic character.
+Indeed the halves at indices one and two use respectively two
+imaginary and two rational square roots of root differences,
+as in the [division calculation](HECKE_BIANCHI_POINTS.md#the-global-obstruction-at-minus-seven).
+The first half changes sign under the nontrivial automorphism
+of \(\mathbb Q_2(i)\), the second is fixed. Throughout we use
+the [framed local problem of P10.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex).
+Consequently we can add any trace-zero matrix of binary unit
+characters times \(2t\) and change a mark by \(2t\). This is
+the local tangent calculation applied to the socle line.
+Over \(D_0\) we can also add first-order variations over the
+same mod-four point, since the ideal \((t)\) is square zero.
+These assertions follow by expanding the representing equations,
+including the finite flat condition.
+
+For (16) at even and odd \(o\) the residues of \(\pi\) are
+\(3,5\bmod8\). The three valuations of \(z\) are all one in
+the first case and all zero in the second. Since
+\(\sum\bar N_i=I\), modulo \(2t\) times unit characters the
+additional matrix factor is \(I+2t\chi_2 I\) in the first
+case and the identity in the second. Here \(\chi_2\) is the
+binary character of the square root of 2. To see the required
+ordered lift use the integral ring
+\[
+  \mathbb Z_2[T_0]/(T_0^2+2T_0)
+     \simeq \mathbb Z_2\times_{\mathbb F_2}\mathbb Z_2,
+  \qquad T_0\mapsto(0,-2).
+\]
+Use the split characters \((\chi,1)\) on the first factor.
+On the second use \((1,\chi)\) at even \(o\), and \((\chi,1)\)
+at odd \(o\), in both cases twisted by the unramified quadratic
+character. Both factors are marked with units \(1,-1\)
+respectively, so the pair is a point by representability.
+Map \(T_0\) to \(t\). Since \(\chi\bmod8\) is the sign of
+\(-1\) times \(1+4\chi_2\), taking the half-difference of
+the entries gives exactly the preceding \(2t\)-correction
+and the scalar \((1+t)^{\chi_\pi}\). The mark \(1+t\) differs
+from each prescribed \(1+3t\) by a socle increment.
+
+For (17) the dyadic residues of \(B_*\) are \(9,3,13\bmod16\).
+The upper and lower entries of \(Z\) are \(k_1+k_3\) and
+\(-k_2-k_3\), respectively. The former is a fourth-root Kummer
+cocycle of a unit. Such an upper variation of the split point
+is ordered with mark 1 and finite flat. For example the
+extension of \(\mathbb Z/4\) by \(\mu_4\) for a unit \(u\)
+has components \(X^4=u^j\), \(0\le j<4\), with multiplication
+dividing by \(u\) on a carry. Its generic fibre gives exactly
+this cocycle. The action with coefficient \(t\) just pairs one
+quotient copy with one submodule copy and leaves the other
+two summands split. The triangular matrices satisfy both
+ordered identities directly.
+
+For the lower entry \(B_{*,2}B_{*,3}\equiv7\bmod16\) is
+\(-1\) times a square of a unit. Its Kummer class therefore
+differs from \((\chi-1)/2\) by twice a unit character, up to
+a coboundary. Use compatible eighth roots for the fourth root
+of \(-1\). Either sign of the half-difference is allowed.
+The lower cocycle for conjugating matrices uses the inverse
+character, equal to \(\chi\bmod4\). Conjugating the split
+point by \(I\pm(t/2)E_{21}\) over \(\mathbb Q_2[t]/t^2\)
+gives integral matrices with the required lower entry in
+the **cocycle** up to sign. Indeed \((1-\chi^{-1})/2\)
+agrees with \((\chi-1)/2\) up to sign modulo four for odd
+\(\chi\) (use \(\chi^2=1\bmod8\)). Both ordered equations
+hold by conjugation and torsion-freeness. The lattice is
+sandwiched between two powers of two times the split lattice.
+Its finite reductions are subquotients of finite split reductions,
+so are finite flat by the closure argument in the local problem.
+
+It remains to check the diagonal, including the generator above
+5. The lower diagonal of \(Z\) is the additive character
+\(k_3+2\sum f_i\). Its parity is the unramified quadratic
+character of \(B_{*,3}\). Subtract any odd unramified lift
+to \(\mathbb Z/4\) and divide by two. The resulting binary
+character is a unit class. Indeed \(D_1,D_2\) are rational
+locally, so the first two bits are read on
+\(2(A_i+C_iD_i)\) by the same sum of roots as at 431.
+Both valuations are one. For the first, \(A_1\) is odd and
+\(v_2(C_1D_1)=3\). For the second, \(A_2\) is even and
+\(C_2D_2\) is a unit. Their product has even valuation. Over
+the unramified quadratic extension containing \(W_3^2\), on
+inertia the remaining bit \(k_3/2+f_3\) is read on
+\(W_3^2(A_3+W_3^2)\), a unit since \(A_3\) is even. This
+suffices because unramified extension preserves valuation
+parity and characters trivial on inertia are unit classes.
+All valuations of \(w\) at two are zero as well.
+
+The odd unramified lift and its negative on the diagonal give
+an ordered split variation with inverse unramified twists,
+and hence a finite flat point. The prescribed units \(1+t,1+3t\)
+have the correct parity of shift. The remaining matrix and mark
+increments are the allowed socle tangents. This proves both
+local conditions without discarding the action above 5.
+
+### Equality on the quotient
+
+We have obtained the surjection in (15) by generation.
+For the opposite length bound present \(R\) on six variables
+over \(\mathbb Z_2\) as in (8). The twelve independent binary
+quadrics generate the initial ideal there, so twelve relations
+with those initial forms generate the defining ideal modulo
+two. The extra absolute quadratic from the
+[trace criterion](#where-an-integral-comparison-could-still-fail)
+is the sum of the two adjugate trace relations. Its reduction
+modulo two has order at least three. Express that reduction
+in the twelve generators. Every coefficient lies in the radical
+by independence in degree two. Lift and subtract this combination
+upstairs. It changes no absolute quadratic and leaves a relation
+\(2h\), with the linear part of \(h\bmod2\) containing the sum
+of the two mark variables with coefficient one. Multiplication
+by two therefore maps \(R/(2,\mathfrak m_R^2)\), of dimension
+seven, onto the ideal of two in the left hand side of (15)
+with a nonzero kernel. The length is at most \(18+6=24\),
+as required.
+
+### The full lengths already agree
+
+In fact both **full** reductions modulo four have length 28,
+without assuming a comparison there. We give the argument
+because equality of lengths alone cannot finish the local tests.
+
+Write \(D=R/2R=T/2T\), with radical \(\mathfrak n\), and set
+\[
+ K_S=\ker(D\xrightarrow{\,2\,}2S/4S),\qquad S=R,T
+\]
+where the map doubles any lift. We claim
+\[
+      K_R\cap\mathfrak n^2=K_T\cap\mathfrak n^2,
+      \qquad \dim K_R=\dim K_T=8.                              \tag{18}
+\]
+First \(K_T\) is spanned by Smith elements \(e_{10},\ldots,e_{17}\).
+In \(\mathfrak n/\mathfrak n^2\) it gives just the line of
+\(e_{10}=\beta_1-\beta_2\bmod2\). Indeed the square is spanned
+by \(e_5+e_6,e_7,e_8,e_9,e_{11},\ldots,e_{17}\) from the
+product table. By (15) the images of both kernels on this
+cotangent space are contained in this same line, since doubling
+into the length-24 quotient only adds \(\mathfrak n^2\) to the
+kernel. The element \(h\bmod2\) constructed above belongs to
+\(K_R\) and has nonzero linear part. Hence it equals \(e_{10}\)
+up to a term of degree at least two.
+
+Multiplication by this element on \(\mathfrak n\) has rank at
+least seven. For clarity, multiplication by \(e_{10}\) on
+\(e_1,\ldots,e_5,e_8,e_9\) has the following supports in order
+in the binary table.
+\[
+ \{13,14,16\},\quad\{11,13,16\},\quad\{11,13,14\},\quad
+ \{12\},\quad\{14\},\quad\{15,17\},\quad\{17\}.
+\]
+The last two form a basis of \(\mathfrak n^3\) by (9) and the
+binary length, and the first five are independent modulo that
+cube. An error in \(\mathfrak n^2\) cannot change either rank,
+as \(\mathfrak n^4=0\). This gives the lower bound seven for
+\(K_R\cap\mathfrak n^2\).
+
+For the reverse inclusion choose the same six generators in
+the regular ambient \(\Lambda\) for the two rings, matching
+under (15), and write \(\mathfrak l\) for its maximal ideal.
+The integral Galois ideal \(I_R\) is generated by the twelve
+lifts and \(2h\). Indeed these have independent absolute
+quadrics and [the integral relation bound](HECKE_BIANCHI_31.md#a-test-by-counting-integral-relations)
+is \(6+7=13\). Hence \(I_R\cap\mathfrak l^3=\mathfrak l I_R\).
+The image of \(I_R\) in \(T/4T\) lies in the four-dimensional
+socle subspace found above, so \(\mathfrak l I_R\) maps to zero.
+
+Now lift \(u\in K_R\cap\mathfrak n^2\) to \(U\in\mathfrak l^2\).
+We have \(2U=F+4V\) with \(F\in I_R\). The constant of \(V\)
+is even if we centre the generators at the rational elliptic
+point of \(R\), since \(U\) then evaluates into \(4\mathbb Z_2\).
+Equivalently evaluate at that point without recentering, as
+all generators specialise into \(2\mathbb Z_2\).
+Thus \(F\in\mathfrak l^3\) and \(2U\) vanishes in \(T/4T\).
+This gives the inclusion in \(K_T\cap\mathfrak n^2\), of
+dimension seven, proving (18).
+
+It follows that \(\ell(R/4R)=18+(18-8)=28\). The assignment
+doubling lifts of the same binary products canonically identifies
+the two remaining four-dimensional ideals by (18). It also
+shows that any marked surjection modulo four will be an
+isomorphism. It does not identify the two ring extensions of
+(15). \(\square\)
+
+Run the full calculation in the replay directory with
+
+    OPENBLAS_NUM_THREADS=3 sage -python check_bianchi_four.py
+
+It reconstructs the projected symbol module, checks its Smith
+products against the integral presentation, and evaluates the
+two maps, field identities, local residues and Frobenius formulas.
+The cocycle, finite flatness, sign and length arguments above
+are mathematical parts of the proof.
+
 ## Presentations and replay
 
 The files [minus seven](hecke-slice-profiles/data/bianchi-marks/minus7.json)
@@ -1250,7 +1713,8 @@ the entries under `exponents` are \(s_i\), and row \(i,j\) of
 `products` is the vector \(c_{ijr}\) in increasing \(r\).
 The unit and unshifted operators are given in that basis in
 the order of the respective symbol calculations, with the two
-signs appended at minus thirty-one. The last four free rows and
+raw level involutions appended at minus thirty-one. Their negatives
+are the normalised signs on coinvariants. The last four free rows and
 columns give `free_action` on each basis element, which specifies
 the finite projection in (5). Rows of `trace_kernel` and
 `annihilator` give additive generators in (7). The latter must

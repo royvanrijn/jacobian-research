@@ -112610,6 +112610,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilt both symbol actions and checked the fourteen traces, discriminant, signs and dyadic equations in lengths 24 and 18. The general cocycle and flatness arguments are mathematical inputs. No integral comparison, independent replay, formal verification or external review.
 
+### ARITH-HECKE-BIANCHI-FOUR-COMPARISON
+
+[A length-24 marked Bianchi comparison modulo four at discriminant −31](arithmetic/HECKE_BIANCHI_MARKS.md)
+
+**Exact scope:** Over the field of discriminant −31 at level 431 the marked rings modulo (4,2𝔪²) are isomorphic of length 24, matching every spherical trace, both normalised signs and both ordered dyadic units. Both full reductions modulo four have length 28 independently of compatibility. The obstruction ideal has length at most 14. Its image modulo 4 lies in a four-dimensional ideal. Vanishing there and integral compatibility remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilt the symbol action and checked the two lifts on the fourteen detectors and 31, the sign and unit projections and the remaining product space. The proof supplies the local conditions and the Galois length bound. No independent replay, formal verification or external review.
+
 ### ARITH-HECKE-SLICE-TIGHT-IDEALS-3431
 
 [Tight ideals of the mod 2 Hecke table at level 3431 over every extension](arithmetic/HECKE_TIGHT_IDEALS_3431.md)
@@ -122119,7 +122133,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure?
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; proved / discharged): Can the strict real contribution in P3.4 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?
-- **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At level 431 do the marked comparisons lift from the entire special fibre at −31 and the dimension-24 quotient at −7 to the full effective images? The local obstruction lengths are at most 16 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At level 431 does the marked comparison lift from length 24 modulo (4,2𝔪²) to length 28 modulo 4 at −31, and from the dimension-24 binary quotient at −7? The integral local obstruction lengths are at most 14 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
 - **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
@@ -122393,7 +122407,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VALUATION-UPPER-BRANCH — mathematical; open.** [For E=\[1,−1,1,−9,−8\], positive odd fundamental D≤X prime to 431, L=log log X, with λ unrestricted or fixed in (3). For fixed x with θ_c x−Λ(θ_c)≥0.128, decide the local rate (2) and the supercritical normal law of the Tamagawa sum given V=v, v even and v/L→x. Here θ_c=(log 2)/2.](arithmetic/HECKE_VALUATION_TRANSITION.md)
 - **GAP-ARITH-HECKE-DERIVATIVE-TAIL — mathematical; open.** [For E=\[1,−1,1,−9,−8\], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)?](arithmetic/HECKE_DERIVATIVE_TRANSITION.md)
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
-- **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At level 431 do the marked comparisons lift from the entire special fibre at −31 and the dimension-24 quotient at −7 to the full effective images? The local obstruction lengths are at most 16 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?](arithmetic/HECKE_BIANCHI_MARKS.md)
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At level 431 does the marked comparison lift from length 24 modulo (4,2𝔪²) to length 28 modulo 4 at −31, and from the dimension-24 binary quotient at −7? The integral local obstruction lengths are at most 14 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?](arithmetic/HECKE_BIANCHI_MARKS.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3011 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3012 cited resources; 1119 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-319 scoped comparisons name 869 DAG nodes, including 380 of 8352 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+319 scoped comparisons name 869 DAG nodes, including 380 of 8353 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -446,6 +446,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A non-hypergeometric E-function](https://doi.org/10.4007/annals.2021.194.3.7) | paper | citation_only | not retained; citation/application boundary recorded | 6 uses;  |
 | [A nonlocal approximation of the Gaussian perimeter: Gamma convergence and Isoperimetric properties](https://arxiv.org/pdf/2011.07544) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [A note on 5-cycle double covers](https://arxiv.org/pdf/1209.0096#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-CDC-AFFINE |
+| [A note on 8-division fields of elliptic curves](https://arxiv.org/pdf/1704.06190#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-FOUR-COMPARISON |
 | [A note on a theorem of Ax](https://www.math.uni.wroc.pl/~pkowa/mojeprace/ax0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-TWO-COUNT-GROUP-RATIONAL-BIAS-NONLIFTING |
 | [A note on Berge–Fulkerson coloring](https://math.wvu.edu/~cqzhang/Publication-files/my-paper/DM-2009-Fulkerson.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-BF-COUNTS, COMB-BF-SPLIT |
 | [A note on gamma random variables and Dirichlet series](https://doi.org/10.1016/S0167-7152(00)00071-7) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-WEAK-ASYMMETRIC-COMMON-SYMBOL-ANGLE-SEPARATION |
