@@ -27,9 +27,28 @@ python3 verification/projector.py
 
 Section 3 constructs the integral functional in two steps. Put a canonical differential on the product of the local spaces. On each matrix cone this takes one slope coordinate. Then cut by the remaining equations. Lemma 3.1 applies even with positive Koszul homology or further terms in the local resolution. The article gives an example with first Koszul homology of order eight. This removes the need to resolve the cones by maximal minors, to compare global complete intersections or to assume Cohen–Macaulayness of every dyadic ring. Specific local depth calculations remain. Sections 7–10 establish the proposed local estimates. Sections 11–14 explain the passage to the Hecke algebra, an integral differential and the specified curve.
 
-Section 5 uses [Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0) for finite coefficient algebras and formal smoothness of the entire framed potentially crystalline generic fibre. A single Frobenius trace on his period module distinguishes the signs. Traces on the two inertial lines give the parameters in Section 13. This removes the use of Tung's Theorem 5.1.1. The proof still uses his geometric Breuil–Mézard result.
+Section 5 uses [Kisin, Corollary 2.7.7 and Theorem 3.3.8](https://doi.org/10.1090/S0894-0347-07-00576-0) for finite coefficient algebras and formal smoothness of the entire framed potentially crystalline generic fibre. A single Frobenius trace on his period module distinguishes the signs. Traces on the two inertial lines give the parameters in Section 13. This removes the use of Tung's Theorem 5.1.1.
 
-Two details are worth checking in the proof. In Section 10 the two inertia trace equations and a central subgroup modulo four force the Frobenius trace equation. In Section 11 the cuspidal seed and the target required by the propagation argument play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) gives the same two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Lemma 11.1 derives the characteristic-two support statement from numbered results of the Fontaine–Mazur preprint. The family assertion of its Theorem 7.1 requires a characteristic-zero point which the curve in question need not contain.
+## Checking the changes of convention
+
+The argument uses the covariant Tate module \(V\) with determinant \(\chi\) cyclotomic. Arithmetic reciprocity sends 2 to arithmetic Frobenius in the ordinary chart. In the smooth correspondence 2 maps to geometric Frobenius. The period module in Section 5 is contravariant.
+
+| Passage | What to check in the proof |
+|---|---|
+| Section 6, compact types | [Paškūnas–Tung §§4.4 and 6.2](https://arxiv.org/pdf/2104.08948v2) and [Colmez–Dospinescu–Paškūnas, Corollary 1.2 and Theorem 1.3](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=2) agree by the determinant pairing. The type lattice pairs with the compact dual by evaluation. The points \(\lambda=0,2\) show that the spherical coordinate change has unit linear term. |
+| Lemma 9.1, determinant | [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218) use weights \((1,0)\) for \(V\otimes\chi^{-1}\). The five-cycle formula still uses [Tung](https://arxiv.org/abs/1908.06174v3) for the numerical cases. On the finite free cover the determinant equation becomes \(z^2\) modulo the uniformizer. Its regularity justifies cutting the original cycle. |
+| Section 10, (Q2)–(Q5) | At the two generic points check equality of the residue fields before halving the lengths. In (Q3) first take Iwahori coinvariants, reduce modulo the splitting ring’s uniformizer, lift a free group-ring basis, then impose \(w=1\). This gives rank four without dividing by the order of the involution. |
+| Section 11, support | The completed forms have continuous central character \(\chi^2\). The compact dual gets the inverse of the twist on functions. Proposition 6.6 of Paškūnas–Tung compares the trace action on the chosen summand after reduction. The right fibre over the local base surjects onto the Hecke fibre. The full idempotent and the local simple quotients give a nonzero balanced pairing. |
+
+The seed and target in Lemma 11.1 play different roles. Replacing the three roots \(r_i\) by \(r_i+t r_i^2\) preserves two-division and allows a new prime of multiplicative reduction even for a CM curve. The extra primes enter only the support argument. Theorem 7.1 of the Fontaine–Mazur preprint needs a characteristic-zero point. The proof uses the propagation statements in Lemmas 7.4 and 7.5 directly on the characteristic-two curve.
+
+The principal series in Section 9 uses two elementary Hom counts. Run the finite check with
+
+~~~sh
+python3 verification/types.py
+~~~
+
+It computes signs on projective lines by the generator action, for both primitive quadratic characters modulo 8 and \(3\le j\le12\). The two counts are \(j-2\) and \(\max(0,j-4)\). This tests the diagonal convention at finite levels. The proof for all levels is the double-coset argument in the article.
 
 ## Reproduce the tables
 

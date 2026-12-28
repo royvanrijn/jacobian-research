@@ -345,16 +345,10 @@ strictly conjugate to that lattice.
 [PT, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.7,
 §6.2 (20), Corollary 6.10 and Proposition 6.11](https://arxiv.org/pdf/2104.08948v2#page=26),
 and [Colmez–Dospinescu–Paškūnas, Theorems 1.1 and 1.3](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf).
-As in the tame argument, every lift of this Weil extension gives
-a nonzero pairing on \(C_\eta\) at its central point by the smooth
-vectors of its completion. Indeed the indicated \(H\)-line
-generates the smooth compact induction. Some map from \(P'\) to
-the dual lattice pairs nontrivially with it. For the Steinberg
-corner, if all maps missed it their images would
-annihilate the dense span of that line by equivariance, hence
-would be zero. The omitted character factors alone
-are trivial on \({\rm SL}_2\) by PT Lemma 4.7 and cannot yield
-this completion.
+Apply the [compact pairing](HECKE_WATKINS_TAME_TWO.md#the-two-compact-types) to the \(H\)-line with character
+\(\xi_\eta\). The diagonal \(H\)-coinvariants are exactly
+\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift of this
+extension gives a nonzero central fibre.
 
 Conversely, a nonzero central fibre of \(C_\eta[1/2]\) gives
 a nonzero continuous linear form on the specialization of \(P'\)

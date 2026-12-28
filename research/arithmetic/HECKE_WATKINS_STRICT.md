@@ -535,11 +535,80 @@ Together with \(h=1\) this suffices at the smooth point too.
 
 ## Multiplicities at five, seven and eight
 
-Use [Tung v3, Conjecture 5.1.3 and Corollary 8.0.2](sources/tung-1908.06174v3.pdf)
-at the **given** binary representation, with auxiliary determinant
-1 and weight two. Denote the cycles for trivial and two-dimensional
-simple compact weights by \(Z_0,Z_1\). Work in the common ambient framed special fibre. The exponent-three
-compact type has class \(\mathbf 1+\mathrm{St}\), so
+We need only relations among cycles. We first obtain them with
+varying determinant, then intersect them all with the same divisor.
+This order matters at 2.
+
+Write \(\chi\) for the cyclotomic character. Fix the actual binary matrices, including their extension class.
+Use [Emerton–Gee, §§1.12, 8.2, (8.3.2) and 8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218). The last section affirms Conjecture 8.2.2 for
+\(\mathrm{GL}_2(\mathbf Q_p)\), including \(p=2\), using
+[Tung v3](sources/tung-1908.06174v3.pdf) for the final numerical cases. In their convention
+\(\chi\) has weight \(-1\). Apply their formula to
+\(\rho\otimes\chi^{-1}\), of Hodge type \((1,0)\), so the algebraic
+highest weight is \((0,0)\). This crystalline twist preserves
+inertial type and induces the identity on the entire framed
+special fibre since \(\chi\bmod2=1\). Thus the five-dimensional
+cycles for our unrestricted determinants satisfy every integral
+linear relation among the reductions of the compact types.
+
+For the types here the same relations hold for the four-dimensional
+cycles with determinant \(\chi\), before choosing a sign.
+
+Work over a common splitting DVR \(O'\) with uniformizer \(\pi\).
+Write \(A_\tau,D_\tau\) for the framed potentially crystalline
+rings with varying and fixed determinant. Write \(F\) for a
+Frobenius lift. In the common ambient ring take
+\(d=(\det\rho/\chi)(F)-1\). By [the determinant calculation](HECKE_WATKINS_TAME_TWO.md#local-models-and-the-weil-extension) the
+determinant ratio is unramified on \(A_\tau\). There is an
+integral isomorphism
+\[
+ A_\tau[[z]]/\big((1+z)^2-1-d\big)
+                   \simeq D_\tau[[z]].                         \tag{Det}
+\]
+Indeed the left side is free quadratic over \(A_\tau\), étale
+after inverting 2, hence flat over \(O'\) and reduced. The right
+side is also flat and reduced. On the left untwist by the
+unramified character sending \(F\) to \(1+z\). On the right
+twist by it. These operations preserve the type at every
+coefficient point, so factor through the indicated quotients by
+density. They fix \(z\) and are inverse on framed matrices.
+
+Setting \(z=0\) gives \(A_\tau/(d)=D_\tau\) scheme-theoretically.
+Modulo \(\pi\) the faithfully flat extension sends \(d\) to \(z^2\),
+a non-zero-divisor. Hence \(d\) is regular on \(A_\tau/\pi\).
+To see explicitly why the cut is linear on cycles, localize
+at a prime containing \(d\) whose closure in the ambient
+special fibre has dimension four. On modules supported here in local dimension
+at most one with finite length modulo \(d\), the difference
+\[
+               \ell(M/dM)-\ell(M[d])
+\]
+is additive by the kernel-cokernel sequence. In a prime filtration
+the finite-length terms contribute zero. Each one-dimensional
+factor contributes the length of its cut, counted with the
+multiplicity of its prime in the five-cycle. For \(M\) the
+localized \(A_\tau/\pi\) the second length vanishes. Thus the
+four-cycle depends linearly on the five-cycle, even with embedded
+primes. Finally the flat reduced closures commute with finite
+coefficient extension by the same point criterion and separability
+in characteristic zero. Reduction modulo \(\pi\) extends the
+residue field of the original unramified ring. Such an extension
+is faithfully flat and separable, so equality of cycles descends.
+
+For the supercuspidal types use [Gee–Geraghty, Theorem 3.2 and Proposition 3.7](https://www.ma.imperial.ac.uk/~tsg/Index_files/BMquaternion.pdf#page=7). Here fixed inertia determines
+an unramified twist class. For irreducible inertia this is
+Schur's lemma. For two lines exchanged by Frobenius, rescale one
+line after matching the two Frobenius squares by an unramified twist.
+We check the principal series separately below.
+
+Let \(Z_0\) be the fixed-determinant cycle for cubic inertia
+(the sign representation reduces to the trivial weight), and
+let \(Z_1\) be the cycle for the full exponent-three type minus
+\(Z_0\). Its compact class before subtraction is
+\(\mathbf1+\mathrm{St}\). Thus a type of class
+\(a\mathbf1+b\mathrm{St}\) has cycle \(aZ_0+bZ_1\). This only
+uses relations, with no assertion of positivity for the difference.
+In particular
 \[
                       Z_0+Z_1=2 Z(D_3/2),                         \tag{5}
 \]
@@ -613,35 +682,51 @@ by 2. Thus no such lift exists, and (5) gives \(Z_1=2[D_{\rm nil}]\).
 
 For the principal series the two inverse characters \(\mu,\mu^{-1}\)
 on units have order four and conductor 16, with \(\mu^2\)
-of conductor 8. The compact type after untwisting by one of
-them is induced from \(K_0(8)\) with lower-right character
-\(\mu^2\). Indeed the character is primitive there, so Mackey's
-test gives irreducibility. The nonidentity double cosets have
-representatives \(w=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\)
-and \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
-\(i=1,2\), by reducing the first column modulo 8 up to scaling
-and upper triangular action. Conjugate \(\operatorname{diag}(5,1)\)
-by \(w\), and the upper unipotent of entry \(2^{2-i}\) by \(g_i\).
-In the second test the lower-left entry becomes \(-2^{i+2}\).
-Thus in each test both elements lie in \(K_0(8)\) and the
-lower-right entry changes from 1 to 5 modulo 8. By
-[Casselman, Theorem 1](sources/casselman-atkin-lehner-1973.pdf)
-and [CNS, §3.1](sources/cesnavicius-neururer-saha-manin-degree.pdf)
-occurrence is equivalent to conductor exponent at most three
-with the prescribed central character on units, hence exactly
-three, and the line has dimension one. The two diagonal-entry
-conventions are interchanged by the level-eight Fricke matrix.
-Using conductor compatibility for local Langlands, equality
-with the central conductor forces a
-principal series with one unramified character (for an irreducible
-Weil representation the determinant break is at most the single
-break, and special type cannot give equality here). Conversely
-the indicated principal series has that conductor and character.
-This identifies the type with multiplicity one by the characterization
-in [Kisin, Theorem 2.1.1](https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf#page=8).
-Reduction gives four copies of
-the permutation class by induction through the index-four
-subgroup of the Iwahori. The cycle is \(8[D_{\rm nil}]\).
+of conductor 8. Untwist by \(\mu\) on the determinant, which
+has no effect on reduction, and put \(\psi=\mu^2\).
+We compute the reduction of *any* compact type detecting
+the pair \(\{1,\psi\}\). This avoids a uniqueness assumption at 2.
+
+In characteristic zero the restriction of the principal series
+to \(K\) is the union, by local constancy, of
+\[
+ V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d),\qquad j\ge3,
+\]
+where \(d\) is the lower-right entry. Compare this with the
+restriction of the principal series of unit characters
+\(\theta,\theta\psi\), for \(\theta\) primitive modulo 4.
+Both principal series are irreducible since the ratio is ramified.
+We claim that the dimensions of Hom from \(V_j\) into these two
+restrictions are respectively \(j-2\) and \(\max(0,j-4)\).
+
+Indeed use the upper triangular subgroup of \(K\) on the left
+and \(K_0(2^j)\) on the right. The orbits of the first column
+up to scaling have representatives \(1\), the swap, and
+\(g_i^{-1}\) for \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
+\(1\le i<j\), according to the valuation of the lower entry.
+The identity contributes only in the first test. The swap fails
+both tests on \(\operatorname{diag}(5,1)\). For
+\(M=\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)\)
+the condition \(g_i M g_i^{-1}\in K_0(2^j)\) reads
+\[
+                a-d\equiv2^i b\pmod{2^{j-i}},
+\]
+and the new lower-right entry is \(d+2^i b\). For \(i=1,2\)
+use \((a,b,d)=(5,2^{2-i},1)\), which fails both tests since
+\(\psi(5)=-1\) and \(\theta(5)=1\). For \(i\ge3\) the
+\(\psi\)-value is unchanged. The additional factor \(\theta(ad)\)
+is always one exactly when \(j-i\ge2\) (otherwise take
+\(a=3,d=1,b=0\)). This gives the two counts.
+
+The first count equals \(\dim\operatorname{End}_K V_j\), since
+the principal congruence invariants at level \(2^j\) are \(V_j\).
+Semisimplicity therefore makes \(V_3\) and each successive layer
+irreducible and pairwise distinct. Every layer from \(j=5\)
+on occurs also in the second series by the second count, so cannot
+detect the original pair. Finally \(V_j\) reduces in the
+Grothendieck group to \(2^{j-1}(\mathbf1+\mathrm{St})\) by
+induction through the pro-two Iwahori. Thus both \(V_3\) and
+\(V_4/V_3\) give four copies, proving the cycle is \(8[D_{\rm nil}]\).
 
 For the supercuspidal case the minimal type has dimension four
 by the same Gee–Geraghty and Loeffler–Weinstein theorems, now
@@ -758,7 +843,11 @@ also avoid the finitely many vanishing conditions defining the
 excluded closed set by the same test. The resulting valuation
 can be made arbitrarily small. This proves the assertion.
 
-Use [CNS, §§3.3–5, 3.16, Type 5, pp. 606–608, and Lemma 4.5](sources/cesnavicius-neururer-saha-manin-degree.pdf).
+Use [CNS, §§3.1–5, 3.16, Type 5, pp. 606–608, and Lemma 4.5](sources/cesnavicius-neururer-saha-manin-degree.pdf).
+The normalized Whittaker function comes from the unique
+conductor line by CNS §3.1. The central character is trivial,
+so adjoining scalar units to their subgroup gives the full
+\(K_0(256)\) without changing the fixed space.
 We check **independence** of the whole factor away from the
 middle cusp, including the root of unity. Use the basic identity
 after (3.5.1) for denominator exponent \(i\) and unit character

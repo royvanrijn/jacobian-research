@@ -44,9 +44,11 @@ lift here is absolutely irreducible, since a stable line would give a
 WD line. With trivial central character the conductor new line
 transports to the invariants of \(K(1)\), the kernel of reduction of
 \(K=\mathrm{GL}_2(\mathbf Z_2)\). Indeed conjugating \(K_0(4)\) by
-\(\operatorname{diag}(2,1)\) gives precisely \(K(1)\). By the
-newvector theorem this space is one dimensional with no Iwahori
-invariants, hence is the sign.
+\(\operatorname{diag}(2,1)\) gives precisely \(K(1)\). By [CNS §3.1](sources/cesnavicius-neururer-saha-manin-degree.pdf)
+the space is one-dimensional, with no Iwahori invariants by
+minimality. Indeed scalar units enlarge their \(K_1\) to \(K_0\)
+and act trivially. This gives the sign of
+\(\mathrm{GL}_2(\mathbf F_2)\simeq S_3\).
 
 Here is a short way to classify the residual possibilities. Put
 \(\pi^3=2\). The curve has good reduction over \(\mathbf Q_2(\pi)\)
@@ -108,36 +110,63 @@ basic projective generator \(P'\). Let
  C_\sigma=(P'\otimes_O\sigma)_K,\qquad \sigma=1,\ \mathrm{sgn},
 \]
 with closed coinvariants. We use [Paškūnas–Tung (PT), §§4.1–2,
-5.2, Propositions 4.18, 6.6, 6.11, Theorem 6.3 and Corollary 6.10](https://arxiv.org/pdf/2104.08948v2).
+4.4, 5.2, Propositions 4.18, 6.6, 6.9, 6.11, Theorem 6.3 and (20)](https://arxiv.org/pdf/2104.08948v2).
 In particular these modules are \(O\)-torsion free by compact
 projectivity on restriction to \(K\) with central character (PT
 §5.2, following (17), or lift maps to the discrete dual through
 multiplication by 2). They agree modulo 2 as modules for the
 endomorphism ring, including the central pseudodeformation action.
-Outside the supersingular block the opposite endomorphism algebra
-of \(P'\) receives the fixed-determinant Cayley–Hamilton algebra.
-Use transposes for a left Galois action on the linear dual of a
-free coefficient module. The displayed trace action is unchanged.
 
-At every characteristic-zero point of our type the fibre of
-\(C_{\mathrm{sgn}}\) over the central pseudo is nonzero. Indeed PT
-Proposition 6.11 and [Colmez–Dospinescu–Paškūnas, Theorems 1.1,
-1.3](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf) give the
-absolutely irreducible Banach completion containing the indicated
-smooth type (weights 0,1). Scale a type vector into a stable lattice
-and pair it with the compact dual lattice. Images from the full
-projective generator topologically generate, giving a nonzero
-pairing. In the scalar block the Steinberg corner alone suffices.
-Indeed on an absolutely irreducible central fibre the corner
-idempotent is full. The quotient by the corner ideal acts on
-objects with only character constituents. Such objects factor
-through determinant by PT §4.2, and with fixed trivial central
-character through the finite square-class group. In characteristic
-zero they split into characters, whose central parameters are
-reducible by PT Corollary 6.10. Equivalently a simple quotient
-missing the corner would correspond by PT §6.2 to such a character.
-The same argument for the spherical type applies to the
-supersingular crystalline disk of [Khare–Wintenberger II,
+Here are the actions and duals used in the pairing. Set
+\(E'=\operatorname{End}(P')\), acting on the left on \(C_\sigma\).
+For a stable Banach lattice \(\Theta\) its compact dual
+\(\Theta^d\) has contragredient group action, and
+\(\operatorname{Hom}(P',\Theta^d)\) is a right \(E'\)-module
+by precomposition. The fixed-determinant Cayley–Hamilton
+algebra maps onto \((E')^{\rm op}\)
+outside the supersingular case. Thus on a free coefficient dual
+of \(C_\sigma\) the left Galois matrices are transposes, without
+inverting the group elements. This preserves traces.
+
+For an absolutely irreducible lift \(V\) in question,
+PT Propositions 6.9 and 6.11 and
+[Colmez–Dospinescu–Paškūnas (CDP), Theorems 1.1 and 1.3 and Corollary 1.2](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=2) give the nonordinary completion
+\(\Pi\) at its central trace. Both correspondences send a
+uniformizer to geometric Frobenius under reciprocity.
+Indeed PT §4.4 dualizes the Galois representation of CDP and
+twists by \(\zeta\chi\) for central character \(\zeta\).
+This gives back the representation by the determinant pairing
+since its determinant is \(\zeta\chi\). Here \(\zeta=1\),
+and CDP's filtration jumps \(0,-1\) give \(a=0,k=1\), hence
+trivial algebraic factor. In comparing with the period calculation above
+one dualizes the period module there. This commutes with the
+unramified sign twist. We label signs by the smooth induction
+for this convention.
+
+There is a nonzero equivariant map \(f:P'\to\Theta^d\) for a
+lattice in \(\Pi\). Over a finite coefficient extension extend
+\(P'\) by scalars and take the dual over the new DVR.
+Projectivity and the Hom formula persist by adjunction,
+with the extended envelope detected on its simple cosocle. Indeed
+the full generator detects it by PT (20). If the Steinberg
+summand alone missed it in the scalar block, exactness and
+projectivity would leave only character factors in every
+finite-length quotient of the compact lattice. Their modified
+Colmez functor vanishes by PT §4.4, contradicting
+\(\check{\mathbf V}(\Pi)=V\). For any compact type lattice
+\(L\) in the smooth representation, scale its embedding
+\(i:L\to\Theta\) and use
+\[
+                       p\otimes l\longmapsto f(p)(i(l)).
+\]
+This pairing descends to diagonal coinvariants, kills the
+central character relations by precomposition, and is nonzero
+since the annihilator of the image of \(f\) in \(\Pi\) is a
+proper closed invariant subspace. In particular use \(L\)
+itself here, including when it has dimension two. This proves
+nonvanishing for the sign of the permutation action at cubic
+inertia and for the spherical line on the supersingular
+crystalline disk of [Khare–Wintenberger II,
 §3.2.3](sources/khare-wintenberger-serre-ii.pdf) (KW).
 
 ### Spherical calculation
@@ -167,15 +196,32 @@ after splitting, so \(C_1/2\) is free of rank one over each relevant
 
 For supersingular residue this lifts to \(C_1=O[[T]]\) as module
 by compact Nakayama and torsion freeness. The central action is by
-scalars in this ring. At each point of the KW disk the eigenvalue
-of the spherical sum is the crystalline trace \(\lambda\), by the
-weight-two unramified Hecke polynomial \(X^2-\lambda X+2\).
-The nonzero pairings above identify this central map on the whole
-disk by density (already \(\lambda\in2O\) suffices). It is surjective
-since traces generate the unframed ring for absolutely irreducible
-residue. Thus \(C_{\mathrm{sgn}}/2\) is cyclic over the central ring
-with exactly the KW special fibre as annihilator locus, including
-scheme structure.
+scalars in this ring. We show that its image is the KW disk,
+without needing a normalization for the spherical eigenvalue.
+Each KW point with \(\lambda\in2O\) gives a nonzero pairing
+which is an eigenfunctional for \(T\), say of eigenvalue
+\(t_\lambda\), since the smooth spherical line has dimension
+one. In fact \(t_\lambda\in2O\). It is small since a polynomial
+over \(O\) with unit constant term is invertible on \(O[[T]]\)
+(use the minimal polynomial, scaled to be integral, if
+\(|t_\lambda|\ge1\)). It belongs to \(\operatorname{Frac}O\)
+because after finite Galois extension every conjugate completion has
+the same parameter \(V\) by PT Proposition 6.11. By CDP
+Theorem 1.3(i) the smooth spherical representation giving that
+completion is determined by the period module via classical
+local Langlands. Thus all conjugate eigenvalues agree.
+
+Lift \(\lambda\) to the central pseudo ring by trace generation
+at absolutely irreducible residue, and let \(f(T)\) be its
+action. The continuous eigenfunctional evaluates power series
+at \(t_\lambda\), so \(f(t_\lambda)=\lambda\). Already \(\lambda=0,2\)
+force the linear coefficient to be a unit, since otherwise the
+two values would agree modulo four. Thus \(f\) is an integral
+parameter by formal inversion. In this parameter every central
+element agrees with its KW image on \(2O\), hence identically.
+Consequently \(C_{\mathrm{sgn}}/2\) is cyclic over the central
+ring with exactly the KW special fibre as annihilator locus,
+including scheme structure.
 
 For the other two blocks we give details of the Galois action
 modulo 2. Write \(t=a+X\) for the varying unit eigenvalue of the
@@ -191,8 +237,13 @@ The central pseudo is the unramified pair throughout. Explicitly
 lift the pair to inverse unramified characters over \(O[[X]]\)
 using the Teichmüller lift of \(a\). As in that calculation the
 compact picture and exactness commute with coefficient quotients.
-PT Corollary 6.10 at a dense set of characteristic-zero specializations
-gives the pair with the cyclotomic correction on one character.
+For a characteristic-zero specialization let the ordered
+unramified lifts be \(u,u^{-1}\). The continuous induction
+has PT Proposition 6.9(1) parameters
+\(\psi_1=u,\ \psi_2=\chi u^{-1}\), since its second entry is
+\(\psi_2\chi^{-1}\). At a dense set with distinct inducing
+characters this gives central trace \(u+\chi u^{-1}\), hence
+the identity holds over the power series ring.
 Reduction removes this correction. The corner action therefore
 gives an unramified character on the rank-one module, since over
 the fraction field the two roots are distinct and the
@@ -224,7 +275,13 @@ Modulo two, \(S=t+t^{-1}-\bar s_0'\). The scalar branch is free
 quadratic over \(k_0[[S]]\) by \(S=X^2/(1+X)\), and Frobenius
 acts cyclically by multiplication by \(t\) or its inverse.
 The two distinct branches are each free of rank one over
-\(k_0[[S]]\). It follows that \(C_{\mathrm{sgn}}\) is free of rank
+\(k_0[[S]]\), since \(1-a^{-2}\ne0\). Their Frobenius
+characters are different already at the closed point. Indeed
+the two orders of induction give the two different simples.
+In PT §4.4 their compact duals go to the two different
+characters, and the proof of PT Proposition 4.18 identifies
+this action by tensoring the right simple with the free
+rank-one modified Colmez module of the generator. It follows that \(C_{\mathrm{sgn}}\) is free of rank
 two over \(B=O[[S]]\), again by compact lifting and torsion freeness.
 The action of inertia reduces to the identity over the **entire**
 \(B/2\).

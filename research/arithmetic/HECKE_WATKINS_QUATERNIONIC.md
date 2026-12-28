@@ -74,13 +74,12 @@ inverting 2.
 
 ### Cycle comparison
 
-Use [Tung v3, Conjecture 5.1.3 and Corollary 8.0.2](sources/tung-1908.06174v3.pdf)
-for the trivial two-dimensional representation of \(G_{\mathbf Q_2}\),
-trivial auxiliary determinant character and weight two. The
-four-dimensional cycle of the framed special fibre for the entire
-inertial type is linear in the Jordan–Hölder multiplicities of its
-compact type. Here these multiplicities are twice those at exponent
-three.
+Apply the [fixed-determinant cycle calculation](HECKE_WATKINS_STRICT.md#multiplicities-at-five-seven-and-eight)
+at the trivial representation. It uses [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218)
+with [Tung v3](sources/tung-1908.06174v3.pdf) for the last numerical
+cases. The regular determinant cut preserves all linear relations
+among compact classes. Here the multiplicities at exponent five
+are twice those at exponent three.
 
 Indeed both exponents are twist minimal by the nonintegral single
 upper break \(n/2-1\), since a character has integral break.
@@ -228,6 +227,11 @@ is a Frobenius eigenline, hence separable over the lower field
 nontrivial inertia, so descends. Knowing the line recovers
 \(x\) since \(B\) acts by 1 there. Consequently (1) and freeness
 in (3) give length **one** at every generic point of \(P/2\).
+Indeed over each lower prime the quadratic equation is purely
+inseparable, so there is just one upper prime. Localizing gives
+a free rank-two extension of Artin rings. With identical residue
+fields the upper length is twice the lower length, and the
+upper length is two by the cycle comparison.
 The vertical height-one rings of \(P\) are DVRs with uniformizer 2.
 
 ### Invariant trace functions
@@ -239,29 +243,44 @@ statement on the whole framed ring:
     \text{every twist-invariant polynomial in traces lies in }
                          O[[S]] .                               \tag{4}
 \]
-Here is a rank argument for it. In the compact calculation of
-[(E)](HECKE_WATKINS_WILD_TWO.md#a-signed-compact-calculation-at-conductor-eight)
-replace the character of \(H\) by a lattice in the two-dimensional
-inducing representation above, extending coefficients to \(O'\)
-if necessary. The \(H\)-coinvariants with the Steinberg projective
-are free of rank four over \(O'[[S]]\). Indeed first take \(I\)
-coinvariants, torsion free by compact projectivity. Modulo the
-uniformizer the inducing lattice has a two-step trivial filtration
-for \(H/Z\), a pro-2 group. Exactness for \(I\) gives two graded
-pieces, each free of rank two over \(k'[[S]][w]/(w^2-1)\) by the
-edge calculation, with \(w\) exchanging the ends. This includes
-the central action and works for any Frobenius lift. Split the
-filtration over this group ring by freeness, lift a basis and
-use torsion freeness as in (E). Taking \(w=1\) gives the claim.
+One can take \(A=F\) if \(\eta(F)=1\) and \(A=BF\) otherwise, keeping
+the original \(F\) in the group relation. In the compact
+calculation [(E)](HECKE_WATKINS_WILD_TWO.md#a-signed-compact-calculation-at-conductor-eight) take \(H=ZI\langle w\rangle\) and a stable
+lattice \(L\) in the two-dimensional inducing representation
+for the chosen extension. Its central character is trivial,
+so \(w^2=2I_2\) acts as one. Work over a splitting DVR \(O'\)
+with uniformizer \(\pi\) and residue field \(k'\). Set
+\[
+ U=(P'_{O'}\otimes_{O'} L)_I,\qquad
+ U/(w-1)U=(P'_{O'}\otimes_{O'} L)_H .
+\]
+Here \(P'_{O'}=O'\otimes_O P'\) for the Steinberg projective
+and \(w\) acts diagonally. Restriction to \(I\) preserves
+compact projectivity by finite index in \(K\), and coefficient
+extension by adjunction. Thus \(U\) is torsion free and the
+coinvariant construction modulo \(\pi\) is exact in \(L/\pi\)
+(dualize to Hom from the reduced projective with fixed centre).
+Use \(\pi\) even if \(2\) is a higher power up to a unit.
+
+Since \(H/Z\) is pro-two, the two composition factors of
+\(L/\pi\) are trivial. Each resulting graded piece of \(U/\pi\)
+is free of rank two over \(k'[[S]][w]/(w^2-1)\) by (E),
+which uses any Frobenius lift modulo two. The sequence splits
+as modules over this ring. Lifting a basis gives
+\[
+            U\simeq\big(O'[[S]][w]/(w^2-1)\big)^4 .
+\]
+Indeed compact Nakayama gives surjectivity and torsion freeness
+allows repeated division of any relation by \(\pi\).
+Consequently the \(H\)-coinvariants are free of rank four over
+\(O'[[S]]\), without averaging over the two ends of the edge.
 
 Every coefficient lift of our sign pairs nontrivially with this
-module, by the [compact pairing proof](HECKE_WATKINS_WILD_TWO.md#what-the-centre-detects):
-the inducing space generates the irreducible smooth induction and
-has dense span under the group in its completion. At its central
+module by the [compact pairing](HECKE_WATKINS_TAME_TWO.md#the-two-compact-types) applied to \(L\). At its central
 character the quotient has dimension at least two by the
 Cayley–Hamilton action and absolute irreducibility. Distinct
-characters at the same \(S\) give disjoint quotients in the sense
-that the map to their direct sum is onto. Hence at most two
+characters at the same \(S\) give disjoint quotients by the
+Chinese remainder theorem for their central ideals. Hence at most two
 traces occur there. Outside the zero set of the trace of an
 \(\eta\)-odd Frobenius lift these are exactly a twist pair whenever
 there is one lift. There are infinitely many such \(S\), since

@@ -102,7 +102,9 @@ The transitive case uses neither Tang's rank theorem nor Allen's
 complete intersection theorem. For local calculations at two we
 use the crystalline rings of Khare--Wintenberger and Kisin,
 the block and compatibility results of Pašk\=unas--Tung and
-Colmez--Dospinescu--Pašk\=unas, and Tung's cycle theorem. For passage to modular forms we use
+Colmez--Dospinescu--Pašk\=unas, and the cycle formula of Emerton--Gee
+using Tung at 2. We prove the passage to fixed determinant in
+Section~\ref{cycles}. For passage to modular forms we use
 Fontaine--Mazur modularity, Saito's local compatibility and
 adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
@@ -1034,7 +1036,10 @@ the framed charts and the binary tangent calculations needed here.
 
 \subsection{Good ordinary reduction with scalar residue}
 Take inertia \(\tau\) over \(-1\) and arithmetic Frobenius \(F\)
-over \(2\) by reciprocity. Thus \(\chi(\tau)=-1,\chi(F)=1\).
+over \(2\) by arithmetic reciprocity. This is the inverse of
+the geometric reciprocity used for smooth representations in
+Sections~\ref{compact} and~\ref{diff}. Thus
+\(\chi(\tau)=-1,\chi(F)=1\).
 Mark the unramified quotient value \(\alpha=1+t\) at \(F\).
 Take the closure of marked crystalline points over all finite
 extensions. Put \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
@@ -1668,9 +1673,11 @@ lift here is absolutely irreducible, since a stable line would give a
 WD line. With trivial central character the conductor new line
 transports to the invariants of \(K(1)\), the kernel of reduction of
 \(K=\mathrm{GL}_2(\mathbf Z_2)\). Indeed conjugating \(K_0(4)\) by
-\(\operatorname{diag}(2,1)\) gives precisely \(K(1)\). By the
-newvector theorem this space is one dimensional with no Iwahori
-invariants, hence is the sign.
+\(\operatorname{diag}(2,1)\) gives precisely \(K(1)\). By CNS \S3.1~\cite{r1757}
+the space is one-dimensional, with no Iwahori invariants by
+minimality. Indeed scalar units enlarge their \(K_1\) to \(K_0\)
+and act trivially. This gives the sign of
+\(\mathrm{GL}_2(\mathbf F_2)\simeq S_3\).
 
 Here is a short way to classify the residual possibilities. Put
 \(\pi^3=2\). The curve has good reduction over \(\mathbf Q_2(\pi)\)
@@ -1818,36 +1825,64 @@ basic projective generator \(P'\). Let
  C_\sigma=(P'\otimes_O\sigma)_K,\qquad \sigma=1,\ \mathrm{sgn},
 \]
 with closed coinvariants. We use Pašk\=unas--Tung (PT), \S\S4.1--2,
-5.2, Propositions 4.18, 6.6, 6.11, Theorem 6.3 and Corollary 6.10~\cite{r2847}.
+4.4, 5.2, Propositions 4.18, 6.6, 6.9, 6.11, Theorem 6.3 and (20)~\cite{r2847}.
 In particular these modules are \(O\)-torsion free by compact
 projectivity on restriction to \(K\) with central character (PT
 \S5.2, following (17), or lift maps to the discrete dual through
 multiplication by 2). They agree modulo 2 as modules for the
 endomorphism ring, including the central pseudodeformation action.
-Outside the supersingular block the opposite endomorphism algebra
-of \(P'\) receives the fixed-determinant Cayley--Hamilton algebra.
-Use transposes for a left Galois action on the linear dual of a
-free coefficient module. The displayed trace action is unchanged.
 
-At every characteristic-zero point of our type the fibre of
-\(C_{\mathrm{sgn}}\) over the central pseudo is nonzero. Indeed PT
-Proposition 6.11 and Colmez--Dospinescu--Pašk\=unas, Theorems 1.1,
-1.3~\cite{r2851} give the
-absolutely irreducible Banach completion containing the indicated
-smooth type (weights 0,1). Scale a type vector into a stable lattice
-and pair it with the compact dual lattice. Images from the full
-projective generator topologically generate, giving a nonzero
-pairing. In the scalar block the Steinberg corner alone suffices.
-Indeed on an absolutely irreducible central fibre the corner
-idempotent is full. The quotient by the corner ideal acts on
-objects with only character constituents. Such objects factor
-through determinant by PT \S4.2, and with fixed trivial central
-character through the finite square-class group. In characteristic
-zero they split into characters, whose central parameters are
-reducible by PT Corollary 6.10. Equivalently a simple quotient
-missing the corner would correspond by PT \S6.2 to such a character.
-The same argument for the spherical type applies to the
-supersingular crystalline disk of Khare--Wintenberger II,
+Here are the actions and duals used in the pairing. Set
+\(E'=\operatorname{End}(P')\), acting on the left on \(C_\sigma\).
+For a stable Banach lattice \(\Theta\) its compact dual
+\(\Theta^d\) has contragredient group action, and
+\(\operatorname{Hom}(P',\Theta^d)\) is a right \(E'\)-module
+by precomposition. The fixed-determinant Cayley--Hamilton
+algebra maps onto \((E')^{\rm op}\)
+outside the supersingular case. Thus on a free coefficient dual
+of \(C_\sigma\) the left Galois matrices are transposes, without
+inverting the group elements. This preserves traces.
+
+For an absolutely irreducible lift \(V\) in question,
+PT Propositions 6.9 and 6.11 and
+Colmez--Dospinescu--Pašk\=unas (CDP), Theorems 1.1 and 1.3
+and Corollary 1.2~\cite{r2851} give the nonordinary completion
+\(\Pi\) at its central trace. Both correspondences send a
+uniformizer to geometric Frobenius under reciprocity.
+Indeed PT \S4.4 dualizes the Galois representation of CDP and
+twists by \(\zeta\chi\) for central character \(\zeta\).
+This gives back the representation by the determinant pairing
+since its determinant is \(\zeta\chi\). Here \(\zeta=1\),
+and CDP's filtration jumps \(0,-1\) give \(a=0,k=1\), hence
+trivial algebraic factor. In comparing with Section~\ref{weiltraces}
+one dualizes the period module there. This commutes with the
+unramified sign twist. We label signs by the smooth induction
+for this convention.
+
+There is a nonzero equivariant map \(f:P'\to\Theta^d\) for a
+lattice in \(\Pi\). Over a finite coefficient extension extend
+\(P'\) by scalars and take the dual over the new DVR.
+Projectivity and the Hom formula persist by adjunction,
+with the extended envelope detected on its simple cosocle. Indeed
+the full generator detects it by PT (20). If the Steinberg
+summand alone missed it in the scalar block, exactness and
+projectivity would leave only character factors in every
+finite-length quotient of the compact lattice. Their modified
+Colmez functor vanishes by PT \S4.4, contradicting
+\(\check{\mathbf V}(\Pi)=V\). For any compact type lattice
+\(L\) in the smooth representation, scale its embedding
+\(i:L\to\Theta\) and use
+\[
+                       p\otimes l\longmapsto f(p)(i(l)).
+\]
+This pairing descends to diagonal coinvariants, kills the
+central character relations by precomposition, and is nonzero
+since the annihilator of the image of \(f\) in \(\Pi\) is a
+proper closed invariant subspace. In particular use \(L\)
+itself here, including when it has dimension two. This proves
+nonvanishing for the sign of the permutation action at cubic
+inertia and for the spherical line on the supersingular
+crystalline disk of Khare--Wintenberger II,
 \S3.2.3~\cite{r2418} (KW).
 
 \subsection{Spherical calculation}
@@ -1877,15 +1912,32 @@ after splitting, so \(C_1/2\) is free of rank one over each relevant
 
 For supersingular residue this lifts to \(C_1=O[[T]]\) as module
 by compact Nakayama and torsion freeness. The central action is by
-scalars in this ring. At each point of the KW disk the eigenvalue
-of the spherical sum is the crystalline trace \(\lambda\), by the
-weight-two unramified Hecke polynomial \(X^2-\lambda X+2\).
-The nonzero pairings above identify this central map on the whole
-disk by density (already \(\lambda\in2O\) suffices). It is surjective
-since traces generate the unframed ring for absolutely irreducible
-residue. Thus \(C_{\mathrm{sgn}}/2\) is cyclic over the central ring
-with exactly the KW special fibre as annihilator locus, including
-scheme structure.
+scalars in this ring. We show that its image is the KW disk,
+without needing a normalization for the spherical eigenvalue.
+Each KW point with \(\lambda\in2O\) gives a nonzero pairing
+which is an eigenfunctional for \(T\), say of eigenvalue
+\(t_\lambda\), since the smooth spherical line has dimension
+one. In fact \(t_\lambda\in2O\). It is small since a polynomial
+over \(O\) with unit constant term is invertible on \(O[[T]]\)
+(use the minimal polynomial, scaled to be integral, if
+\(|t_\lambda|\ge1\)). It belongs to \(\operatorname{Frac}O\)
+because after finite Galois extension every conjugate completion has
+the same parameter \(V\) by PT Proposition 6.11. By CDP
+Theorem 1.3(i) the smooth spherical representation giving that
+completion is determined by the period module via classical
+local Langlands. Thus all conjugate eigenvalues agree.
+
+Lift \(\lambda\) to the central pseudo ring by trace generation
+at absolutely irreducible residue, and let \(f(T)\) be its
+action. The continuous eigenfunctional evaluates power series
+at \(t_\lambda\), so \(f(t_\lambda)=\lambda\). Already \(\lambda=0,2\)
+force the linear coefficient to be a unit, since otherwise the
+two values would agree modulo four. Thus \(f\) is an integral
+parameter by formal inversion. In this parameter every central
+element agrees with its KW image on \(2O\), hence identically.
+Consequently \(C_{\mathrm{sgn}}/2\) is cyclic over the central
+ring with exactly the KW special fibre as annihilator locus,
+including scheme structure.
 
 For the other two blocks we give details of the Galois action
 modulo 2. Write \(t=a+X\) for the varying unit eigenvalue of the
@@ -1907,8 +1959,13 @@ The central pseudo is the unramified pair throughout. Explicitly
 lift the pair to inverse unramified characters over \(O[[X]]\)
 using the Teichmüller lift of \(a\). As in that calculation the
 compact picture and exactness commute with coefficient quotients.
-PT Corollary 6.10 at a dense set of characteristic-zero specializations
-gives the pair with the cyclotomic correction on one character.
+For a characteristic-zero specialization let the ordered
+unramified lifts be \(u,u^{-1}\). The continuous induction
+has PT Proposition 6.9(1) parameters
+\(\psi_1=u,\ \psi_2=\chi u^{-1}\), since its second entry is
+\(\psi_2\chi^{-1}\). At a dense set with distinct inducing
+characters this gives central trace \(u+\chi u^{-1}\), hence
+the identity holds over the power series ring.
 Reduction removes this correction. The corner action therefore
 gives an unramified character on the rank-one module, since over
 the fraction field the two roots are distinct and the
@@ -1940,7 +1997,13 @@ Modulo two, \(S=t+t^{-1}-\bar s_0'\). The scalar branch is free
 quadratic over \(k_0[[S]]\) by \(S=X^2/(1+X)\), and Frobenius
 acts cyclically by multiplication by \(t\) or its inverse.
 The two distinct branches are each free of rank one over
-\(k_0[[S]]\). It follows that \(C_{\mathrm{sgn}}\) is free of rank
+\(k_0[[S]]\), since \(1-a^{-2}\ne0\). Their Frobenius
+characters are different already at the closed point. Indeed
+the two orders of induction give the two different simples.
+In PT \S4.4 their compact duals go to the two different
+characters, and the proof of PT Proposition 4.18 identifies
+this action by tensoring the right simple with the free
+rank-one modified Colmez module of the generator. It follows that \(C_{\mathrm{sgn}}\) is free of rank
 two over \(B=O[[S]]\), again by compact lifting and torsion freeness.
 The action of inertia reduces to the identity over the \emph{entire}
 \(B/2\).
@@ -2290,16 +2353,10 @@ strictly conjugate to that lattice.
 PT, Proposition 4.18, Theorem 6.3, Corollaries 6.4 and 6.7,
 \S6.2 (20), Corollary 6.10 and Proposition 6.11~\cite{r2847},
 and Colmez--Dospinescu--Pašk\=unas, Theorems 1.1 and 1.3~\cite{r2851}.
-As in the tame argument, every lift of this Weil extension gives
-a nonzero pairing on \(C_\eta\) at its central point by the smooth
-vectors of its completion. Indeed the indicated \(H\)-line
-generates the smooth compact induction. Some map from \(P'\) to
-the dual lattice pairs nontrivially with it. For the Steinberg
-corner, if all maps missed it their images would
-annihilate the dense span of that line by equivariance, hence
-would be zero. The omitted character factors alone
-are trivial on \({\rm SL}_2\) by PT Lemma 4.7 and cannot yield
-this completion.
+Apply the pairing above to the \(H\)-line with character
+\(\xi_\eta\). The diagonal \(H\)-coinvariants are exactly
+\(C_\eta\), since \(\eta=\eta^{-1}\). Thus every lift of this
+extension gives a nonzero central fibre.
 
 Conversely, a nonzero central fibre of \(C_\eta[1/2]\) gives
 a nonzero continuous linear form on the specialization of \(P'\)
@@ -3079,7 +3136,7 @@ We also need the choice of generators for the pro-two quotient.
 In the following argument \(\eta\) is either of the characters
 of \(\Q_2(i)\) and \(\Q_2(\sqrt{-5})\), for later use.
 
-Choose \(B,C,F\) over \(-1,5,2\) in local reciprocity, also
+Choose \(B,C,F\) over \(-1,5,2\) in arithmetic reciprocity, also
 writing the same letters for their matrices. Thus \(B,C\) are
 in inertia and
 \[
@@ -3427,13 +3484,85 @@ points. In what follows \(D_3\) denotes the exponent-three
 
 \subsection{Multiplicities at five, seven and eight}
 
-Use the cycle identity stated in Conjecture 5.1.3 and proved
-for all residual representations in Corollary 8.0.2 of
-Tung~\cite{r2419}
-at the \emph{given} binary representation, with auxiliary determinant
-1 and weight two. Denote the cycles for trivial and two-dimensional
-simple compact weights by \(Z_0,Z_1\). Work in the common ambient framed special fibre. The exponent-three
-compact type has class \(\mathbf 1+\mathrm{St}\), so
+We need only relations among cycles. We first obtain them with
+varying determinant, then intersect them all with the same divisor.
+This order matters at 2.
+
+Fix the actual binary matrices, including their extension class.
+Use Emerton--Gee~\cite{EG}, \S1.12, Theorem 8.2.1, (8.3.2)
+and \S8.5. The last section affirms Conjecture 8.2.2 for
+\(\mathrm{GL}_2(\mathbf Q_p)\), including \(p=2\), using
+Tung~\cite{r2419} for the final numerical cases. In their convention
+\(\chi\) has weight \(-1\). Apply their formula to
+\(\rho\otimes\chi^{-1}\), of Hodge type \((1,0)\), so the algebraic
+highest weight is \((0,0)\). This crystalline twist preserves
+inertial type and induces the identity on the entire framed
+special fibre since \(\chi\bmod2=1\). Thus the five-dimensional
+cycles for our unrestricted determinants satisfy every integral
+linear relation among the reductions of the compact types.
+
+\begin{lemma}\label{detcut}
+For the types here the same relations hold for the four-dimensional
+cycles with determinant \(\chi\), before choosing a sign.
+\end{lemma}
+\begin{proof}
+Work over a common splitting DVR \(O'\) with uniformizer \(\pi\).
+Write \(A_\tau,D_\tau\) for the framed potentially crystalline
+rings with varying and fixed determinant. Write \(F\) for a
+Frobenius lift. In the common ambient ring take
+\(d=(\det\rho/\chi)(F)-1\). By Section~\ref{weiltraces} the
+determinant ratio is unramified on \(A_\tau\). There is an
+integral isomorphism
+\[
+ A_\tau[[z]]/\big((1+z)^2-1-d\big)
+                   \simeq D_\tau[[z]].                         \tag{Det}
+\]
+Indeed the left side is free quadratic over \(A_\tau\), étale
+after inverting 2, hence flat over \(O'\) and reduced. The right
+side is also flat and reduced. On the left untwist by the
+unramified character sending \(F\) to \(1+z\). On the right
+twist by it. These operations preserve the type at every
+coefficient point, so factor through the indicated quotients by
+density. They fix \(z\) and are inverse on framed matrices.
+
+Setting \(z=0\) gives \(A_\tau/(d)=D_\tau\) scheme-theoretically.
+Modulo \(\pi\) the faithfully flat extension sends \(d\) to \(z^2\),
+a non-zero-divisor. Hence \(d\) is regular on \(A_\tau/\pi\).
+To see explicitly why the cut is linear on cycles, localize
+at a prime containing \(d\) whose closure in the ambient
+special fibre has dimension four. On modules supported here in local dimension
+at most one with finite length modulo \(d\), the difference
+\[
+               \ell(M/dM)-\ell(M[d])
+\]
+is additive by the kernel-cokernel sequence. In a prime filtration
+the finite-length terms contribute zero. Each one-dimensional
+factor contributes the length of its cut, counted with the
+multiplicity of its prime in the five-cycle. For \(M\) the
+localized \(A_\tau/\pi\) the second length vanishes. Thus the
+four-cycle depends linearly on the five-cycle, even with embedded
+primes. Finally the flat reduced closures commute with finite
+coefficient extension by the same point criterion and separability
+in characteristic zero. Reduction modulo \(\pi\) extends the
+residue field of the original unramified ring. Such an extension
+is faithfully flat and separable, so equality of cycles descends.
+\end{proof}
+
+For the supercuspidal types use Gee--Geraghty~\cite{r3017},
+Theorem 3.2 and Proposition 3.7. Here fixed inertia determines
+an unramified twist class. For irreducible inertia this is
+Schur's lemma. For two lines exchanged by Frobenius, rescale one
+line after matching the two Frobenius squares by an unramified twist.
+We check the principal series separately below.
+
+Let \(Z_0\) be the fixed-determinant cycle for cubic inertia
+(the sign representation reduces to the trivial weight), and
+let \(Z_1\) be the cycle for the full exponent-three type minus
+\(Z_0\). Its compact class before subtraction is
+\(\mathbf1+\mathrm{St}\). Thus a type of class
+\(a\mathbf1+b\mathrm{St}\) has cycle \(aZ_0+bZ_1\). This only
+uses relations, with no assertion of positivity for the difference.
+In particular
 \[
                       Z_0+Z_1=2 Z(D_3/2),                         \tag{Cycle}
 \]
@@ -3507,35 +3636,62 @@ by 2. Thus no such lift exists, and (Cycle) gives \(Z_1=2[D_{\rm nil}]\).
 
 For the principal series the two inverse characters \(\mu,\mu^{-1}\)
 on units have order four and conductor 16, with \(\mu^2\)
-of conductor 8. The compact type after untwisting by one of
-them is induced from \(K_0(8)\) with lower-right character
-\(\mu^2\). Indeed the character is primitive there, so Mackey's
-test gives irreducibility. The nonidentity double cosets have
-representatives \(w=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\)
-and \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
-\(i=1,2\), by reducing the first column modulo 8 up to scaling
-and upper triangular action. Conjugate \(\operatorname{diag}(5,1)\)
-by \(w\), and the upper unipotent of entry \(2^{2-i}\) by \(g_i\).
-In the second test the lower-left entry becomes \(-2^{i+2}\).
-Thus in each test both elements lie in \(K_0(8)\) and the
-lower-right entry changes from 1 to 5 modulo 8. By
-Casselman~\cite{Cas}, Theorem 1
-and CNS, \S3.1~\cite{r1757}
-occurrence is equivalent to conductor exponent at most three
-with the prescribed central character on units, hence exactly
-three, and the line has dimension one. The two diagonal-entry
-conventions are interchanged by the level-eight Fricke matrix.
-Using conductor compatibility for local Langlands, equality
-with the central conductor forces a
-principal series with one unramified character (for an irreducible
-Weil representation the determinant break is at most the single
-break, and special type cannot give equality here). Conversely
-the indicated principal series has that conductor and character.
-This identifies the type with multiplicity one by the characterization
-in Kisin, Theorem 2.1.1~\cite{r2849}.
-Reduction gives four copies of
-the permutation class by induction through the index-four
-subgroup of the Iwahori. The cycle is \(8[D_{\rm nil}]\).
+of conductor 8. Untwist by \(\mu\) on the determinant, which
+has no effect on reduction, and put \(\psi=\mu^2\).
+We compute the reduction of \emph{any} compact type detecting
+the pair \(\{1,\psi\}\). This avoids a uniqueness assumption at 2.
+
+In characteristic zero the restriction of the principal series
+to \(K\) is the union, by local constancy, of
+\[
+ V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d),\qquad j\ge3,
+\]
+where \(d\) is the lower-right entry. Compare this with the
+restriction of the principal series of unit characters
+\(\theta,\theta\psi\), for \(\theta\) primitive modulo 4.
+Both principal series are irreducible since the ratio is ramified.
+We claim that the dimensions of Hom from \(V_j\) into these two
+restrictions are respectively \(j-2\) and \(\max(0,j-4)\).
+
+Indeed use the upper triangular subgroup of \(K\) on the left
+and \(K_0(2^j)\) on the right. The orbits of the first column
+up to scaling have representatives \(1\), the swap, and
+\(g_i^{-1}\) for \(g_i=\left(\begin{smallmatrix}1&0\\2^i&1\end{smallmatrix}\right)\),
+\(1\le i<j\), according to the valuation of the lower entry.
+The identity contributes only in the first test. The swap fails
+both tests on \(\operatorname{diag}(5,1)\). For
+\(M=\left(\begin{smallmatrix}a&b\\0&d\end{smallmatrix}\right)\)
+the condition \(g_i M g_i^{-1}\in K_0(2^j)\) reads
+\[
+                a-d\equiv2^i b\pmod{2^{j-i}},
+\]
+and the new lower-right entry is \(d+2^i b\). For \(i=1,2\)
+use \((a,b,d)=(5,2^{2-i},1)\), which fails both tests since
+\(\psi(5)=-1\) and \(\theta(5)=1\). For \(i\ge3\) the
+\(\psi\)-value is unchanged. The additional factor \(\theta(ad)\)
+is always one exactly when \(j-i\ge2\) (otherwise take
+\(a=3,d=1,b=0\)). This gives the two counts.
+
+The first count equals \(\dim\operatorname{End}_K V_j\), since
+the principal congruence invariants at level \(2^j\) are \(V_j\).
+Semisimplicity therefore makes \(V_3\) and each successive layer
+irreducible and pairwise distinct. Every layer from \(j=5\)
+on occurs also in the second series by the second count, so cannot
+detect the original pair. Finally \(V_j\) reduces in the
+Grothendieck group to \(2^{j-1}(\mathbf1+\mathrm{St})\) by
+induction through the pro-two Iwahori. Thus both \(V_3\) and
+\(V_4/V_3\) give four copies, proving the cycle is \(8[D_{\rm nil}]\).
+
+There is a finite check of the two Hom counts. Use the
+\(3\cdot2^{j-1}\) lines over \(\mathbf Z/2^j\) as cosets.
+In determinant-one frames an upper triangular matrix carrying
+one chosen column to \(u\) times the next one has lower-right
+correction \(ad/u\). Propagate values with sign
+\(\psi(ad/u)\psi(d)\), including \(\theta(ad)\) for the second
+test. Each orbit with consistent values contributes one.
+The supplementary program \texttt{verification/types.py} uses
+the translation by one and diagonal generators \(-1,5\) in
+each position. It gives the stated counts for \(3\le j\le12\).
 
 For the supercuspidal case the minimal type has dimension four
 by the same Gee--Geraghty and Loeffler--Weinstein theorems, now
@@ -3647,6 +3803,11 @@ is a Frobenius eigenline, hence separable over the lower field
 nontrivial inertia, so descends. Knowing the line recovers
 \(x\) since \(B\) acts by 1 there. Consequently (Q1) and freeness
 in (Q2) give length \emph{one} at every generic point of \(P/2\).
+Indeed over each lower prime the quadratic equation is purely
+inseparable, so there is just one upper prime. Localizing gives
+a free rank-two extension of Artin rings. With identical residue
+fields the upper length is twice the lower length, and the
+upper length is two by the cycle comparison.
 The vertical height-one rings of \(P\) are DVRs with uniformizer 2.
 
 \subsection{Invariant trace functions}
@@ -3657,29 +3818,44 @@ For any \(A\) lifting Frobenius with \(\eta(A)=1\) put
     \text{every twist-invariant polynomial in traces lies in }
                          O[[S]] .                               \tag{Q3}
 \]
-Here is a rank argument for it. In the compact calculation of
-(E)
-replace the character of \(H\) by a lattice in the two-dimensional
-inducing representation above, extending coefficients to \(O'\)
-if necessary. The \(H\)-coinvariants with the Steinberg projective
-are free of rank four over \(O'[[S]]\). Indeed first take \(I\)
-coinvariants, torsion free by compact projectivity. Modulo the
-uniformizer the inducing lattice has a two-step trivial filtration
-for \(H/Z\), a pro-2 group. Exactness for \(I\) gives two graded
-pieces, each free of rank two over \(k'[[S]][w]/(w^2-1)\) by the
-edge calculation, with \(w\) exchanging the ends. This includes
-the central action and works for any Frobenius lift. Split the
-filtration over this group ring by freeness, lift a basis and
-use torsion freeness as in (E). Taking \(w=1\) gives the claim.
+One can take \(A=F\) if \(\eta(F)=1\) and \(A=BF\) otherwise, keeping
+the original \(F\) in the group relation. In the compact
+calculation (E) take \(H=ZI\langle w\rangle\) and a stable
+lattice \(L\) in the two-dimensional inducing representation
+for the chosen extension. Its central character is trivial,
+so \(w^2=2I_2\) acts as one. Work over a splitting DVR \(O'\)
+with uniformizer \(\pi\) and residue field \(k'\). Set
+\[
+ U=(P'_{O'}\otimes_{O'} L)_I,\qquad
+ U/(w-1)U=(P'_{O'}\otimes_{O'} L)_H .
+\]
+Here \(P'_{O'}=O'\otimes_O P'\) for the Steinberg projective
+and \(w\) acts diagonally. Restriction to \(I\) preserves
+compact projectivity by finite index in \(K\), and coefficient
+extension by adjunction. Thus \(U\) is torsion free and the
+coinvariant construction modulo \(\pi\) is exact in \(L/\pi\)
+(dualize to Hom from the reduced projective with fixed centre).
+Use \(\pi\) even if \(2\) is a higher power up to a unit.
+
+Since \(H/Z\) is pro-two, the two composition factors of
+\(L/\pi\) are trivial. Each resulting graded piece of \(U/\pi\)
+is free of rank two over \(k'[[S]][w]/(w^2-1)\) by (E),
+which uses any Frobenius lift modulo two. The sequence splits
+as modules over this ring. Lifting a basis gives
+\[
+            U\simeq\big(O'[[S]][w]/(w^2-1)\big)^4 .
+\]
+Indeed compact Nakayama gives surjectivity and torsion freeness
+allows repeated division of any relation by \(\pi\).
+Consequently the \(H\)-coinvariants are free of rank four over
+\(O'[[S]]\), without averaging over the two ends of the edge.
 
 Every coefficient lift of our sign pairs nontrivially with this
-module by the compact pairing proof, since
-the inducing space generates the irreducible smooth induction and
-has dense span under the group in its completion. At its central
+module by the compact pairing applied to \(L\). At its central
 character the quotient has dimension at least two by the
 Cayley--Hamilton action and absolute irreducibility. Distinct
-characters at the same \(S\) give disjoint quotients in the sense
-that the map to their direct sum is onto. Hence at most two
+characters at the same \(S\) give disjoint quotients by the
+Chinese remainder theorem for their central ideals. Hence at most two
 traces occur there. Outside the zero set of the trace of an
 \(\eta\)-odd Frobenius lift these are exactly a twist pair whenever
 there is one lift. There are infinitely many such \(S\), since
@@ -3943,9 +4119,8 @@ that basis. Two lifts with these traces are strictly conjugate
 by lifting matrix units. The marks are monic over the traces.
 For the cyclic case use the following argument.
 
-We need finiteness of \emph{invariants} over \(O\). If a special-fibre
-curve exists, normalize after finite extension. Its traces vary
-since the marks are roots of monic polynomials over the trace
+For a curve on the invariant ring the traces again vary,
+since traces and marks generate by Section~\ref{global} and the marks are roots of monic polynomials over the trace
 ring (at ordinary 2 use the local Frobenius trace and determinant).
 It lifts after ramification to a matrix curve. Indeed factor a
 nonzero rank-one matrix \(u\) over the DVR using an entry of least
@@ -3954,7 +4129,7 @@ both vectors vanish residually. If \(u=0\) use zero vectors. All
 homogeneous relations hold, since one can multiply a relation
 by opposite monomials to reach weight zero, or set both vectors
 zero when \(u=0\). The same argument applies to coefficient points.
-The varying trace must be absolutely irreducible generically.
+The varying cyclic trace must be absolutely irreducible generically.
 Otherwise both characters have trivial inertia at 2 by the local
 charts, and bounded inertia at the finitely many odd primes by
 local class field theory (the wild parts have odd order and the
@@ -4078,6 +4253,12 @@ closed point. The remaining dimension is at least
 by our free choice of \(d_A\). Since \(A\) is abelian, FM
 Lemma 3.8 bounds the reducible locus by one and the dihedral
 locus by \(d_A\). Finite projective image gives constant trace.
+These tests exhaust virtually solvable images. Indeed over the
+algebraic closure the solvable identity component fixes a line
+by triangularization. If it fixes just one, the full group
+preserves it by normality. If just two, the group permutes
+them, giving the dihedral case when irreducible. If at least
+three, the identity component is scalar.
 Choose a curve outside these exceptional loci at its generic
 point. For clarity, take a component of dimension greater than
 \(d_A\) and a finite Noether normalization over a power
@@ -4140,34 +4321,78 @@ local central bases) now gives a contradiction. It remains
 to exclude a varying dyadic pseudo.
 
 \subsection{A single compact-open test}
-At \(v\mid2\) write \(R_v\) for the central pseudo-base,
-\(P_v\) for the full compact projective generator and
-\(E_v=\operatorname{End}(P_v)\). Take completed products \(R\)
-and \(E_{\rm loc}\) over the coefficient ring. In the block
-equivalence of FM write \(M\) for the compact completed module
-and \(L\) for its projective-generator module, a right module
-finite over \(R\), faithful over the Hecke summand in question.
-Let \(K_v=\mathrm{GL}_2(\Z_2)\). With the normalization twist
-removed, set \(C_v=(P_v)_{K_v}\), with closed coinvariants.
-We will use
+Here is the change of convention in FM Proposition 4.2.
+Our global determinant is \(\chi\), the cyclotomic character.
+The completed forms have continuous central character
+\(\chi^2\), and the local Galois parameter is \(V\otimes\chi\)
+of determinant \(\chi^3\). Twist the lattice of functions by
+\(\chi^{-1}\circ\det\), thus its compact dual by
+\(\chi\circ\det\). This is a continuous twist, smooth modulo
+each power of the uniformizer. The resulting exact equivalence
+carries the full projectives to the trivial-central-character
+projectives. On local bases remove the Galois twist as in FM.
+On reduction both twists are the identity, even on extensions.
+We take compact coinvariants only after this identification.
+
+We check the central action where it will be used. Keep the
+FM action on the full generator. On the summand \(P'\) of
+Section~\ref{compact}, PT Proposition 6.6 characterizes the
+action of a trace \(T(g)\) after the modified Colmez functor
+by \(g+\det(g)g^{-1}\). Modulo the uniformizer this is
+\(g+g^{-1}\) in both conventions. The functor itself agrees
+on reduced objects by its definition in PT \S4.4, first on
+finite-length quotients and then by passage to the limit.
+This comparison detects endomorphisms of the summand. Indeed
+by the proof of PT Proposition 4.18 its modified Colmez module
+is free over \(\operatorname{End}(P')\), of rank two for the
+supersingular block and one otherwise. It stays faithful over
+the algebra modulo the uniformizer by freeness and exactness.
+Here endomorphisms reduce onto the endomorphisms of the
+reduced projective by projectivity, with kernel the uniformizer
+times the endomorphism ring by torsion freeness.
+Thus the traces agree on this summand even before passing to
+simple factors. This is all the compatibility of centres needed.
+
+At \(v\mid2\) write \(R_v\) for the local pseudo-base and
+\(E_v=\operatorname{End}(P_v)\) for the endomorphism algebra
+of the full compact generator. Use completed products \(R\)
+and \(E_{\rm loc}\) over the coefficient ring. Write \(\mathbb T\)
+for the residual Hecke summand, \(M\) for the compact forms
+in it and \(L=\operatorname{Hom}(P,M)\) for the right module
+of FM, with \(P=\widehat\bigotimes_v P_v\).
+Support gives a map \(\mathbb T\to k'[[u]]\) on the normalized
+curve by FM Proposition 4.1(4), since the global pseudo ring
+surjects onto \(\mathbb T\). Put \(D=k'((u))\). By FM
+Proposition 4.2, \(L\) is finite and faithful over \(\mathbb T\)
+and finite over \(R\). Thus
 \[
-     M_{\prod K_v}=L\otimes_{E_{\rm loc}}
-                            \widehat\bigotimes_v C_v .
+                 L\otimes_R D\twoheadrightarrow
+                 L\otimes_{\mathbb T}D\ne0 .
 \]
-This follows from the completed tensor description with the \(P_v\)
-by right exactness using a finite presentation of \(L\).
-The \(C_v\) are finite over \(R_v\). Indeed reduction of the
-projective generator modulo its endomorphism radical gives the
-finite sum of compact duals of admissible simples. Use compact
-Nakayama and finiteness of \(E_v\) over \(R_v\) by PT Corollary 6.4.
-It suffices throughout to use the formula modulo two, where
-the twist is trivial. The left side modulo two is finite-dimensional
-by FM Proposition 4.1. On the right \(L\) has nonzero fibre at
-the curve point by finite support and Nakayama. We check that
-tensoring cannot kill it.
+Indeed localize at the kernel of the curve map, apply Nakayama
+and extend its residue field. We use the larger fibre on the left.
+
+Set \(K_v=\mathrm{GL}_2(\Z_2)\), \(C_v=(P_v)_{K_v}\), with
+closed coinvariants. A bar denotes reduction modulo the coefficient
+uniformizer. The block equivalence gives
+\[
+    (\bar M)_{\prod K_v}=
+       \bar L\otimes_{\bar E_{\rm loc}}\widehat\bigotimes_v\bar C_v .
+\]
+Indeed use \(M=L\widehat\otimes_{E_{\rm loc}}P\) and a finite
+presentation of \(L\), taking quotients by right exactness.
+Here \(E_v\) is finite over \(R_v\) by PT Corollary 6.4 and
+so is \(C_v\) by compact Nakayama, since modulo the endomorphism
+radical the generator is the sum of compact duals of admissible
+simples. Thus after base change to \(D\) the completed products
+on the right become ordinary tensor products of the local
+fibres over \(D\), by finite presentations over the local bases.
+The left side is finite-dimensional over the residue field by
+FM Proposition 4.1(1). We show that the right side survives
+at this varying point.
 
 For supersingular residue the spherical computation identifies
-\(C_v/2\) on the KW disk. Its fibre there is nonzero, and it
+\(\bar C_v\) on the KW disk. Its fibre there is nonzero, and it
 suffices to prove that \(R_v\to E_v\) is surjective. The
 residual block is supersingular (PT \S4.1, case (i)), with a single
 absolutely split simple after residue extension. The ring \(E_v\)
@@ -4182,7 +4407,9 @@ For an element \(x\) of this last kernel and any \(y\), choose
 group algebra lifts. Write \(*\) for the linear anti-involution
 \(g\mapsto\det(g)g^{-1}\) on lifts. The image of \(w+w^*\)
 is scalar, equal to the matrix trace of the final reduction
-of \(w\), by the group element formula and linearity. Thus
+of \(w\), by the group element formula and linearity.
+In particular a lift of zero has adjoint mapping to zero, so
+the anti-involution descends to the first reduction. Thus
 \(x^*=-x\) and \(yx+(yx)^*=0\) in the first reduction.
 So \(yx=x y^*\). Comparing \((yz)x\) with \(y(zx)\)
 gives \(x[z^*,y^*]=0\), where brackets are additive commutators.
@@ -4230,7 +4457,7 @@ square-zero ideal and the diagonal quotient is a quotient of
 since the finite algebra is spanned by them, by compact Nakayama
 before base change. They hold for the opposite algebra as well.
 
-The module \(e_v C_v/2\) on this family is the spherical
+The module \(e_v\bar C_v\) on this family is the spherical
 module calculated in Section~\ref{compact}. Frobenius acts by
 multiplication by \(1+X\) or its inverse on the quadratic
 extension of \(k[[S]]\). Thus after splitting the generic fibre
@@ -4243,13 +4470,21 @@ inducing characters and PT Proposition 4.18, so again both
 simple modules occur as quotients. The preceding matrix argument
 applies with the two roots in their respective residue disks.
 
-After a common field extension the product of the full corners
-is full and every simple left module is a tensor of the indicated
-simples, since the ideals with one radical factor generate a
-nilpotent ideal with split semisimple quotient. Take a simple
-quotient of the nonzero right fibre. Its dual is a quotient of
-the left fibre by the preceding calculation. Their tensor is
-nonzero, so the displayed coinvariants have nonzero fibre.
+After a common field extension write \(A\) for the product
+algebra (tensor over the field), \(N\) for the nonzero right
+fibre and \(C\) for the left fibre. Take \(e=\bigotimes_v e_v\)
+with \(e_v=1\) outside the scalar case. It is full by tensoring
+expressions for 1, so \(Ne\ne0\) and
+\[
+                 N\otimes_A C\simeq Ne\otimes_{eAe} eC .
+\]
+Indeed if \(1=\sum a_i e b_i\), the inverse inserts this sum
+between the factors. Every simple left corner module is a tensor
+of local simples, since the ideals with one radical factor
+generate a nilpotent ideal with split semisimple quotient.
+Take a simple quotient of \(Ne\). Its field dual is a quotient
+of \(eC\) by the local calculations. Evaluation gives a nonzero
+balanced pairing. Thus the coinvariants have nonzero fibre.
 This contradicts finite dimensionality, since a parameter in
 the maximal ideal acting on a finite-dimensional quotient
 acts nilpotently there and is inverted at the curve point.
@@ -4416,7 +4651,8 @@ whose diagonal matrix also fixes the vector. Thus the product of
 odd factors is the one at infinity for \(m\). The normalized dyadic
 Whittaker function at the odd unit \(m\) there is 1. This argument
 applies to arbitrary odd old vectors by linearity in the tensor
-factor away from 2. At 2 there is just the conductor new line.
+factor away from 2. At 2 there is just the conductor new line
+by CNS \S3.1, since the central character is trivial.
 The ratio of the weight factors is \(2^j/w_i\), exactly as in
 the proof of CNS Lemma 4.5. This proves the formula on each
 summand and hence on the combination, even with denominators.
@@ -4463,8 +4699,9 @@ conjugation since the elliptic packet is rational. Write
 
 For the coefficient of index \(2^j m\) in the width parameter, the
 dyadic argument is \(\operatorname{diag}(2^j m/w_i,1)\gamma_i^{-1}\).
-Its determinant has valuation \(j-h_i\). The normalized Whittaker
-newvector of the twist equals \(\chi(\det g)W_\pi(g)\) by
+Its determinant has valuation \(j-h_i\). Write
+\(\omega_{\rm ur}(x)=(-1)^{v_2(x)}\). The normalized Whittaker
+newvector of the twist equals \(\omega_{\rm ur}(\det g)W_\pi(g)\) by
 \v Cesnavičius--Neururer--Saha (CNS), (3.2.1)~\cite{r1757}.
 Indeed this function has the required equivariance, new level and
 value one at the identity. The phases and weight factors are common.
@@ -4539,9 +4776,9 @@ Use CNS, \S\S3.3--5, 3.16, Type 5, pp. 606--608, and Lemma 4.5~\cite{r1757}.
 We check \emph{independence} of the whole factor away from the
 middle cusp, including the root of unity. Use the basic identity
 after (3.5.1) for denominator exponent \(i\) and unit character
-\(\chi\) of conductor exponent at most \(i\). Only \(r=0\) on
+\(\kappa\) of conductor exponent at most \(i\). Only \(r=0\) on
 the right contributes by the diagonal values in the proof of
-Proposition 3.4. Thus \(G(2^{-i},\chi^{-1})=0\) forces the
+Proposition 3.4. Thus \(G(2^{-i},\kappa^{-1})=0\) forces the
 entire coefficient series to vanish. Here one can cancel a
 nonzero Laurent polynomial since the series has a lower bound
 in \(t\). Indeed for the finitely many right factors
@@ -4549,8 +4786,8 @@ in \(t\). Indeed for the finitely many right factors
 by a common open subgroup of the upper unipotents, so the
 Whittaker character forces vanishing for sufficiently negative \(t\).
 
-At \(i<4\) both \(a(\chi\mu),a(\chi\mu^{-1})\) equal four.
-At \(i>4\) a nonzero Gauss sum requires \(a(\chi)=i\) by
+At \(i<4\) both \(a(\kappa\mu),a(\kappa\mu^{-1})\) equal four.
+At \(i>4\) a nonzero Gauss sum requires \(a(\kappa)=i\) by
 (2.1.1), so both exponents equal \(i\). In either case both
 local \(L\)-factors in the identity are 1 and the powers of
 \(2^\sigma\) in the two character epsilon factors cancel by
@@ -4572,7 +4809,7 @@ characters here have valuation zero by CNS Corollary 2.7(ii).
 \begin{center}\small\setlength{\tabcolsep}{4pt}\begin{tabular}{llll}\toprule
 Character & Nonzero range & \(d\) & Constant valuation including \(2^j\) \\
 \midrule
-\(\chi\ne\mu^{\pm1}\), primitive modulo 16 & \(t=-5\) & 1 & \(3-1-1/2=3/2\) \\
+\(\kappa\ne\mu^{\pm1}\), primitive modulo 16 & \(t=-5\) & 1 & \(3-1-1/2=3/2\) \\
 \(\mu^{\pm1}\) & \(t=-4\) & 2 & \(4-3/2-1=3/2\) \\
 \(\mu^{\pm1}\) & \(t\ge-3\) & \(t+6\) & \(t+8-(t+7)/2-(t+6)/2=3/2\) \\
 \bottomrule\end{tabular}\end{center}
@@ -5454,6 +5691,8 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \href{https://ems.press/content/serial-article-files/42577}{\emph{The Manin constant and the modular degree}}.
 \bibitem{r2418} Chandrashekhar Khare and Jean-Pierre Wintenberger,
 \href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}}.
+\bibitem{EG} Matthew Emerton and Toby Gee,
+\href{https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf}{\emph{Moduli stacks of étale \((\varphi,\Gamma)\)-modules and the existence of crystalline lifts}}.
 \bibitem{r2419} Shen-Ning Tung, arXiv 1908.06174v3,
 \href{https://arxiv.org/abs/1908.06174v3}{\emph{On the modularity of 2-adic potentially semi-stable deformation rings}}.
 \bibitem{r2420} Takeshi Saito,
@@ -5471,8 +5710,6 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \bibitem{Kis08} M. Kisin,
 \href{https://doi.org/10.1090/S0894-0347-07-00576-0}{\emph{Potentially semi-stable deformation rings}},
 J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
-\bibitem{r2849} Mark Kisin, ICM Hyderabad (2010),
-\href{https://people.math.harvard.edu/~kisin/dvifiles/licm.pdf}{\emph{The structure of potentially semi-stable deformation rings}}.
 \bibitem{r2850} Pierre Colmez, Astérisque 330 (2010),
 \href{https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf}{\emph{Représentations de \(\mathrm{GL}_2(\Q_p)\) et (\(\varphi\), \(\Gamma\))-modules}}.
 \bibitem{r2851} Pierre Colmez, Gabriel Dospinescu and Vytautas Pašk\=unas, Cambridge J. Math. 2 (2014),
@@ -5492,8 +5729,6 @@ J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 
 \bibitem{Kn} A. Knightly, \href{https://arxiv.org/abs/2310.17047}{\emph{Counting locally supercuspidal newforms}}.
 \bibitem{Du} A. Dujella, \emph{Number Theory}, Zagreb, 2021.
-\bibitem{Cas} W. Casselman, \emph{On some results of Atkin and Lehner},
-Math. Ann. 201 (1973), 301--314.
 \bibitem{Ser} J.-P. Serre,
 \href{https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf}{\emph{Propriétés galoisiennes des points d'ordre fini des courbes elliptiques}},
 Invent. Math. 15 (1972), 259--331.
