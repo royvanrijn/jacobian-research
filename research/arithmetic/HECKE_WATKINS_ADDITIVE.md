@@ -681,7 +681,7 @@ at 3. No new inequality per odd type is needed for \(S_3\).
 | \(e=3,6\) | 2, 4, 6 | [\(\tau_{\rm sc,2}(5,1,3)\) and its quadratic twists](HECKE_WATKINS_TAME_TWO.md) |
 | \(e=4\) | 8 | \(\tau_{\rm ps,2}(1,4,4)\) or \(\tau_{\rm sc,2}(5,4,4)\), each with or without \(\varepsilon_{-4}\) |
 | \(e=8\) | 5, 6 | \(\tau_{\rm sc,2}(d,3,4)\), \(d=-4,-20\), with \(\varepsilon_8\) at 6 |
-| \(e=8\) | 8 | \(\tau_{\rm sc,2}(-4,6,4)\) with or without \(\varepsilon_{-4}\) |
+| \(e=8\) | 8 | \(\tau_{\rm sc,2}(-4,6,4)\) with or without \(\varepsilon_8\) by [DFV Proposition 6.5.1(c)](HECKE_WATKINS_WILD_TWO.md#ramified-two-division-and-realization) |
 | \(e=24\) | 3, 4, 6 | \(\tau_{\rm ex,2,1}\) and its quadratic twists |
 | \(e=24\) | 7 | \(\tau_{\rm ex,2,2}\) and its quadratic twists |
 
@@ -860,20 +860,20 @@ are obtained.
 
 ## Remaining obligations
 
-* For \(S_3\) the remaining dyadic inertia orders are 4, 8 and
-  24. Prove the chart, special-fibre finiteness, generic comparison
-  and numerical inequality in (9) for these rows. Varying local
-  parameters require integral control of the corresponding cusp
-  factors. Check the CM alternative of Newton–Thorne 5.4 per type.
-* For cyclic image outside these dyadic results, (7a) remains a
-  sufficient test. The [invariant argument](HECKE_WATKINS_CYCLIC.md)
-  uses an ordinary or signed cone or the order-three chart. Further
-  extension requires an
-  integral top functional and a tangent estimate for the actual
-  dyadic chart, with a compatible modular-degree comparison.
+* The [exact local triples and exceptional bounds](HECKE_WATKINS_WILD_TWO.md)
+  leave orders 4 and 8 for global \(S_3\), and order 24 at exponent
+  7 or with scalar residual semisimplification. For local \(S_3\)
+  at exponent 3 also treat the first line of (K) when \(\beta=1\).
+  The fixed-extension test fails already at conductor 88. Varying
+  local parameters require integral control at the cusps.
+* For cyclic image the [invariant argument](HECKE_WATKINS_CYCLIC.md)
+  and its [inert extension](HECKE_WATKINS_WILD_TWO.md#global-consequences-and-remaining-rows)
+  leave only split 2 at \((8,5),(8,6),(24,3),(24,4),(24,6)\)
+  beyond (7a). An integral top functional, a tangent estimate for
+  the framed chart and a compatible degree comparison are needed.
 * Independent review is needed for the preprint imports, the integral
   cut and Hecke direction, the twisted Selmer tests, the fixed-point
-  argument and the cusp calculation. For the two extensions also
-  audit the compact sign module, lattice variation, saturated lines,
+  argument and the cusp calculation. For the extensions also
+  audit the sign and edge modules, lattice variation, saturated lines,
   marked propagation and integral residue on the elliptic projector.
   No formal verification or independent replay is claimed.
