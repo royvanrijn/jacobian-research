@@ -45,9 +45,11 @@ constrains the two-isogeny equations directly.
 
 ## Inputs and reduction
 
-Use [§§14.4–14.6 of the draft](../../unpublished/watkins/main.tex),
-in particular Theorems 14.2 and 14.3 and the intermediate arguments
-(Cpt), (Des), (H), (S), (Man) and (N). Here are the precise uses.
+The [paper](../../unpublished/watkins/watkins.pdf#page=109) now gives
+the whole proof of Theorem 14.3 in §§14.5–14.7. For the argument
+below use only Theorem 14.2, the part under (AtZero), and the
+independently proved estimates (Cpt), (Des), (H), (Tr), (S), (Man)
+and the local norm calculation before (N). Here are the precise uses.
 Normalize a minimal map \(\phi\) by \(\phi(\infty)=O\). For the
 Atkin–Lehner group, enlarged by \(s:z\mapsto z+1/2\) when \(f=v(N)\ge3\),
 write
@@ -78,8 +80,10 @@ at most two by Tate uniformization over an unramified splitting field.
 
 Let \(a,m\) count odd additive and odd multiplicative primes respectively.
 For \(f=0,1,2,\ge3\) set \(j=0,1,0,2\), respectively. We may assume
-\(L(E,1)\ne0\) by Theorem 14.3, so \(\epsilon(w_N)=-1\) by the functional
-equation. The group sizes in (H) and the upper bound in (Des) give
+\(t(w_N)\ne O\) and \(a\le1\) by the proof under (AtZero).
+Then \(L(E,1)\ne0\) since central vanishing would kill the translation.
+Hence \(\epsilon(w_N)=-1\) by the functional equation. The group
+sizes in (H) and the upper bound in (Des) give
 \[
  B_0=a+m+j-1,\qquad
  \log_2|H|= B_0+\mathbf1_{f\ge2},\qquad
@@ -396,7 +400,8 @@ reduction there is only one possible connected kernel, and for
 multiplicative reduction only the squaring Tate map is nonunit.
 After a unit step its dual is that unique nonunit step and cyclicity
 forbids backtracking. The odd part has unit multiplier at two.
-Since \(c_{F_0}\) is odd ([Tang, Proposition 2.6](https://hexagonmath.org/pdf/2611.00285v1#page=10)),
+Since \(c_{F_0}\) is odd by the semistable comparison in §14.1
+(compare [Tang, Proposition 2.6](https://hexagonmath.org/pdf/2611.00285v1#page=10)),
 \[
                      V(F)=v(m_{F_0})+k-2b\ge n-2-b.              \tag{9}
 \]

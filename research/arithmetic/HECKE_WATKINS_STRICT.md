@@ -539,7 +539,7 @@ Together with \(h=1\) this suffices at the smooth point too.
 
 ### Lengths needed for the rank bound
 
-For five and seven use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=122)
+For five and seven use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=126)
 at the actual framed point. The whole fixed-determinant cycles are
 twice and four times the exponent-three cycle respectively. The two
 signs have equal reductions at each exponent. Cancel two and transport
@@ -1357,14 +1357,12 @@ The bound in the former case gives at least \(s\) since
 nonsplit multiplicative reduction at two with even depth
 requires an odd bad prime. For cyclic cubic use the
 [cyclic theorem](HECKE_WATKINS_QUATERNIONIC.md), with at least
-one ramified prime. Kummer theory gives the rank inequality.
-For rational two-torsion the [squarefree two-isogeny
-bound](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion) gives
-the Selmer dimension less the rational two-torsion dimension
-at squarefree conductor. At nonsquarefree conductor the
-[separate descent and twist calculation](HECKE_WATKINS_ADDITIVE.md#rational-two-torsion-at-arbitrary-level)
-gives the rank bound and the same Selmer bound when \(L(E,1)=0\)
-or there are at least two odd additive primes.
+one ramified prime. For rational two-torsion the
+[separate descent, twist and translation calculation](HECKE_WATKINS_UNIVERSAL_SELMER.md)
+gives \(v_2(m_E)\ge s(E)-\dim_{\mathbb F_2}E(\mathbb Q)[2]\)
+at every conductor. Together these give the adjusted bound of
+[Corollary 1.2](../../unpublished/watkins/watkins.pdf#page=2).
+The rank inequality follows by Kummer theory.
 \(\square\)
 
 Independent verification should test the trace normalization

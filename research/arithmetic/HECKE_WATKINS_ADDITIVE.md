@@ -35,7 +35,7 @@ additive primes. The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
 gives this last bound also at split defect eight. Together these
 results give \(s(E)+\ell-1\) for every cyclic cubic image with
 the stated inputs, using the fixed-determinant comparison in
-[Appendix A](../../unpublished/watkins/watkins.pdf#page=122).
+[Appendix A](../../unpublished/watkins/watkins.pdf#page=126).
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
@@ -2456,8 +2456,9 @@ squarefree, \(L(E,1)=0\), or at least two odd primes are additive, then
  v_2(m_E)\ge \dim\operatorname{Sel}_2(E) - \dim E(\mathbb Q)[2].
 \]
 
-The [proof in §§14.4–14.6](../../unpublished/watkins/main.tex)
-adapts [Tang §§2–8](https://hexagonmath.org/pdf/2611.00285v1).
+This follows from the [all-conductor Selmer bound](HECKE_WATKINS_UNIVERSAL_SELMER.md)
+of [Theorem 14.3](../../unpublished/watkins/watkins.pdf#page=109).
+The argument in §§14.4–14.6 adapts [Tang §§2–8](https://hexagonmath.org/pdf/2611.00285v1).
 For [squarefree level](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion)
 use four-torsion for the last parity test. Otherwise the real sign
 in the two descents restricts the discriminants to be positive.
@@ -2471,9 +2472,9 @@ tests on the nodal quotient and relative duality. At additive two
 first lift the sum of maps using §14.1. The lifted map can require
 doubling before descent. The extra power in (H) pays for it.
 If twisting can remove every odd additive prime, use (N) instead
-with the least-degree Manin constants compared in (Man). The proof
-uses Kato Corollary 14.3(2) for central vanishing in positive
-rank. The sign calculation uses Rohrlich §1 and Proposition 8(ii).
+with the least-degree Manin constants compared in (Man). Section 14.7
+handles a surviving Fricke translation with at most one odd additive
+prime. The sign calculation uses Rohrlich §1 and Proposition 8(ii).
 The model comparison uses Agashe–Ribet–Stein §5.2 and Raynaud’s
 identification of the connected Picard scheme. Neither transitive-image
 argument enters the proof.
@@ -2481,6 +2482,6 @@ argument enters the proof.
 The [nonsquarefree test](../../unpublished/watkins/verification/nonsquarefree.py)
 checks a relaxation of (Des) on 71,310 pinned models, taking all
 odd additive primes in the twist space. It finds no violation of
-the stronger inequality, including in the rank-zero cases outside
-the sufficient conductor conditions. The finite check neither
-tests central vanishing nor supplies the missing general implication.
+the adjusted inequality, including in the rank-zero cases with
+fewer than two odd additive primes. The finite check tests neither
+central vanishing nor the cusp translations.

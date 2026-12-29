@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23406 claim/source nodes, 18639 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 892; proved: 22190.
+The graph contains 23408 claim/source nodes, 18641 implication rules and 154 documented equivalence components. conditional: 276; falsified: 50; open: 892; proved: 22190.
 
 The complete endpoint inventory contains 1093 records. Curated topic obligation lists omit 153 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12979,9 +12979,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-WILD-S3](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-TWISTS](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-RANK](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-TORSION-SELMER](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-HECKE-WATKINS-TRANSITIVE-SELMER](../unpublished/watkins/main.tex) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-HECKE-WATKINS-RANK](arithmetic/HECKE_WATKINS_STRICT.md) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-HECKE-WATKINS-TORSION-QUOTIENT](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-TORSION-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../unpublished/watkins/main.tex) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
 | [ARITH-HECKE-KUMMER-431-SHARED-PARTS](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SMALL-TORSION](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-UNIT-ESCAPE](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
@@ -14145,7 +14147,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8583 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8585 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

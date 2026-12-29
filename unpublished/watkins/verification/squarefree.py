@@ -140,6 +140,7 @@ def main():
     require(csv_text == (HERE / "squarefree.csv").read_text(), "witness mismatch")
     print("Extremal witnesses SHA256", hashlib.sha256(csv_text.encode()).hexdigest())
     if args.ecdata:
+        print("Equalities u = v(m)", sum(x["u"] == x["v"] for x in rows))
         tex = table(rows)
         print(tex, end="")
         require(tex == (HERE / "squarefree.tex").read_text(), "table mismatch")

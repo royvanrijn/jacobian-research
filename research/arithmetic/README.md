@@ -3519,9 +3519,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Hecke action on the quotient of differential lattices at two | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Conditional Watkins bound for global S3 at all wild dyadic defects | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Two-isogeny descent and positive quadratic twists | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
-| Conditional Watkins rank divisibility for all elliptic curves over Q | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
-| The adjusted two-Selmer bound with rational two-torsion at all conductors | Internal result | proved | [Source](HECKE_WATKINS_UNIVERSAL_SELMER.md) |
-| Universal two-Selmer bound for the modular degree, conditional | Internal result | conditional | [Source](HECKE_WATKINS_UNIVERSAL_SELMER.md) |
+| Conditional Selmer estimate for transitive two-division | Unpublished; independent review pending | conditional | [Source](../../unpublished/watkins/README.md) |
+| Conditional Watkins rank divisibility for all elliptic curves over Q | Internal result | conditional | [Source](HECKE_WATKINS_STRICT.md) |
+| Two-isogeny descent and integral twist estimates before the Fricke case split | Unpublished; independent review pending | proved | [Source](../../unpublished/watkins/README.md) |
+| The adjusted two-Selmer bound with rational two-torsion at all conductors | Unpublished; independent review pending | proved | [Source](../../unpublished/watkins/README.md) |
+| Universal two-Selmer bound for the modular degree, conditional | Unpublished; independent review pending | conditional | [Source](../../unpublished/watkins/README.md) |
 | Full Kummer factors with a positive density of next primes after each fixed admissible list | Internal result | proved | [Source](HECKE_KUMMER_ESCAPE.md) |
 | One translation after independent scalings escapes the small Kummer torsion range | Internal result | proved | [Source](HECKE_KUMMER_ESCAPE.md) |
 | Core transitivity in two presentations under a small invariant factor bound | Internal result | proved | [Source](HECKE_KUMMER_ESCAPE.md) |

@@ -1,5 +1,8 @@
 \documentclass[11pt,a4paper]{article}
 \input{style}
+\DeclareFontFamily{U}{wncy}{}
+\DeclareFontShape{U}{wncy}{m}{n}{<->wncyr10}{}
+\newcommand{\Sha}{\mathord{\text{\usefont{U}{wncy}{m}{n}\char88}}}
 \hypersetup{pdftitle={Modular degree and two-Selmer groups}}
 \title{Modular degree and two-Selmer groups}
 \subtitle{An integral functional for Watkins's conjecture}
@@ -30,18 +33,16 @@ from the single Hecke operator \(T_3\).
 
 \medskip
 \begin{abstract}
-Let \(m\) be the least modular degree of an elliptic curve over the
-rationals. We give a conditional proof that, in the absence of
-rational two-torsion, the valuation of \(m\) at two is at least the
-dimension of the two-Selmer group. The argument uses a canonical
-differential on a local deformation space to construct an integral
-functional on the full Hecke algebra. It includes cyclic cubic
-two-division and wild reduction at two. We specify the modularity,
-support and local compatibility inputs. For rational two-torsion we adapt Tang's
-argument to prove rank divisibility and obtain the Selmer
-bound after subtracting the rational two-torsion dimension
-at squarefree conductor or when the central value vanishes.
-Together these give Watkins's divisibility under the stated inputs.
+For an elliptic curve over the rationals, we give a conditional
+proof that the valuation of its least modular degree at two is
+at least its rank plus the dimension of the two-torsion in its
+Tate--Shafarevich group. This implies Watkins's divisibility.
+For transitive two-division an integral functional on the Hecke
+algebra gives a sharper bound. We specify the support, base change,
+local and adjoint inputs for this argument. With rational two-torsion
+we prove the bound separately by two-isogeny descent and quadratic
+twists. When the Fricke cusp has nonzero image, a marked line
+controls real fixed points and a quadratic trace controls translations.
 Tables below conductor thirty thousand compare with Allen's theorem.
 \end{abstract}
 \tableofcontents
@@ -83,22 +84,42 @@ discriminant valuation. Otherwise \(\delta_2=0\). For cyclic
 cubic image \(b=u+\sum_{p\in R}(a(p)-1)\), where \(u\) counts
 the odd additive primes and \(R\) the odd multiplicative primes.
 \end{theorem}
-\begin{corollary}\label{rank}
-Under these hypotheses, if \(N\) is squarefree,
-\(L(E,1)=0\), or at least two odd primes are additive, then
+On Allen's family multiplicative inertia at two contains a
+transvection, so the global image is \(S_3\). We have
+\(b=\omega(N)-1\) and \(\delta_2=1\), recovering his exponent.
+
+Write \(\Sha(E/\Q)\) for the Tate--Shafarevich group and put
 \[
-           v(m_E)\ge s(E)-\dim_{\F_2}E(\Q)[2].
+             u(E)=s(E)-\dim_{\F_2}E(\Q)[2].
 \]
-For every \(E/\Q\) we have
-\(2^{\operatorname{rank}E(\Q)}\mid m_E\).
+The subtraction matters for the specified target. An isogeny
+of even degree can change \(u(E)\).
+
+\begin{corollary}\label{rank}
+Under the hypotheses of Theorem~\ref{main} on the transitive
+case, every elliptic curve \(E/\Q\) satisfies
+\[
+ \boxed{\displaystyle
+ v_2(m_E)\ \ge\ u(E)
+   =\operatorname{rank}E(\Q)+\dim_{\F_2}\Sha(E/\Q)[2].}
+\]
+In particular \(2^{\operatorname{rank}E(\Q)}\mid m_E\).
 \end{corollary}
 \begin{proof}
-Without a rational point of order two the three nonzero points
-form a transitive set, giving the two groups of Theorem~\ref{main}.
-Kummer theory gives the rank inequality. With a rational point
-of order two use Theorems~\ref{squarefree} and~\ref{torsionall},
-adapting Tang \cite{r2852}.
+The Kummer sequence identifies the quotient of \(\Sel_2(E/\Q)\)
+by \(E(\Q)/2E(\Q)\) with \(\Sha(E/\Q)[2]\). This gives the
+equality without a finiteness assumption on \(\Sha\).
+If \(E(\Q)[2]=0\), the nonzero points of \(E[2]\) form one
+orbit, so Theorem~\ref{main} gives \(v(m_E)\ge s(E)=u(E)\).
+Otherwise apply Theorem~\ref{torsionall}.
 \end{proof}
+
+Tang's Theorem 1.1 \cite{r2852} gives rank divisibility with
+rational two-torsion. Positive rank kills the translation by
+the image of the cusp \(0\) in his argument. The Selmer bound
+must also account for rank zero. In Section~\ref{fricke}
+we keep this translation and ask which involutions can detect it.
+This branch uses none of the transitive hypotheses.
 
 When a twist at two changes additive reduction to semistable
 reduction or to defect three, Corollary~\ref{gain} gives at
@@ -8088,12 +8109,8 @@ strict improvement in each case.
 
 There is a second way to see the last factor of two. It works
 when the three nonzero points no longer form one orbit.
-Put
-\[
-  u(E)=s(E)-\dim_{\F_2}E(\Q)[2],\qquad n=\omega(N).
-\]
-Thus \(u(E)\) is the rank plus the dimension of the
-two-torsion in the Tate--Shafarevich group.
+Recall \(u(E)=s(E)-\dim_{\F_2}E(\Q)[2]\) and put
+\(n=\omega(N)\).
 
 \begin{theorem}\label{squarefree}
 If \(N\) is squarefree and \(E(\Q)[2]\ne0\), then
@@ -8339,24 +8356,25 @@ descent calculation and separates the original form from every
 other form in the sum.
 
 \begin{theorem}\label{torsionall}
-Suppose \(E(\Q)[2]\ne0\). Then \(v(m_E)\ge\operatorname{rank}E(\Q)\).
-In fact \(v(m_E)\ge u(E)\) if \(L(E,1)=0\) or if at least
-two odd primes are additive.
+For every elliptic curve \(E/\Q\) with \(E(\Q)[2]\ne0\),
+\[
+                v_2(m_E)\ge u(E)
+                   =\dim_{\F_2}\Sel_2(E/\Q)-\dim_{\F_2}E(\Q)[2].
+\]
 \end{theorem}
 
-We give the argument, including the integral steps, so the use
-of Tang's method does not require his theorem as an input.
-It remains to treat nonsquarefree level. We may suppose
+By Theorem~\ref{squarefree} it remains to treat nonsquarefree \(N\).
+Keep the least map \(\phi:X_0(N)\to E\) to the given target,
+normalized by \(\phi(\infty)=O\). Let \(a\) count the odd additive
+primes. We first prove the bound when
 \[
-             \phi(0)=0\qquad\text{or}\qquad a\ge2,                 \tag{AtZero}
+               \phi(0)=O\qquad\text{or}\qquad a\ge2.             \tag{AtZero}
 \]
-where \(\phi\) is a least-degree map normalized at infinity
-and \(a\) counts odd additive primes. Indeed positive rank implies
-\(L(E,1)=0\) by Kato \cite[Corollary 14.3(2)]{r2468}, with the
-trivial character and the quotient of \(J_1(N)\) through \(J_0(N)\).
-Integration down the imaginary axis gives the first equality
-when the central value vanishes. We prove the assertion for \(u\)
-under (AtZero), directly on the given target.
+Integration down the imaginary axis gives \(\phi(0)=O\) if
+\(L(E,1)=0\). We use only this direction. The descent and
+sign counts below apply to every target in the theorem.
+We indicate exactly where (AtZero) gives a factorization.
+Section~\ref{fricke} treats its complement.
 
 \paragraph{Counting twice.}
 Write \(m\) for the number of odd multiplicative primes and
@@ -8438,19 +8456,35 @@ Let \(H\) be the kernel of the sign on the differential and
 \[
  \log_2|H|\ \ge\ a+m+j-1+\mathbf1_{f\ge2},                       \tag{H}
 \]
-with equality for \(f\ge3\). As before write \(t(g)=\phi(g\infty)\).
+with equality whenever the sign is nontrivial, in particular
+for \(f\ge3\). Write \(W_q=w_{q^{v_q(N)}}\) where \(v_q(N)\)
+denotes the conductor exponent. As before
+\[
+ \phi g=\epsilon(g)\phi+t(g),\qquad
+ t(g)=\phi(g\infty),\qquad t(gg')=t(g)+\epsilon(g)t(g').
+\]
+Thus \(t|_H\) is a homomorphism, even in the dihedral case.
+Factoring by its kernel gives the general estimate
+\[
+                  v(m_E)\ge\log_2|H|-\log_2|t(H)|.             \tag{Tr}
+\]
 The Atkin--Lehner values are torsion since a good \(T_l\)
 takes each exact-divisor cusp to \(l+1\) copies of itself,
 and \(l+1-a_l\ne0\). At an odd additive \(p\), the identity
 component has no two-primary torsion by reduction to the additive
 group. Thus \(t(w_d)\) has odd order if \(p\nmid d\) by (Cpt).
-For \(a>0\) this covers every prime-power generator except possibly
-one when \(a=1\). Then \(t(w_N)=0\) by (AtZero), so the remaining
-translation also has odd order by the signed composition law.
-As \(t(s)=0\), the homomorphism on the two-group \(H\) is zero.
-Write \(\phi=\psi\pi\) for the resulting factorization through \(Y\).
 
-For \(a=0\) we must have \(f\ge2\). If \(f=2\) all rational
+\emph{Where (AtZero) enters.}
+For \(a\ge2\) every prime-power generator misses some odd
+additive prime. For \(a=1\) only the generator at that prime
+could give a translation of even order. Under (AtZero),
+\(t(w_N)=\phi(0)=O\), so its translation also has odd order
+by the composition law. In both cases \(t(s)=O\) when present,
+so \(t(H)=0\) since \(H\) is a two-group. Whenever \(t(H)=0\)
+write \(\phi=\psi\pi\) for the resulting factorization through
+\(\pi:X_0(N)\to Y\).
+
+For \(a=0\) under (AtZero) we must have \(f\ge2\). If \(f=2\) all rational
 two-torsion lies in \(E^0(\Q_2)\). For any additive reduction at
 two this group has at most two points of two-power order by the
 formal logarithm and reduction to \(\F_2^+\). If \(f\ge3\),
@@ -8461,7 +8495,8 @@ through a subgroup of index at most two in \(H\), enough by
 (Des) and (H) since \(h=0\).
 
 \paragraph{A sum with a prescribed denominator.}
-Assume \(a>0\). At odd primes wild inertia acts trivially on
+Assume \(a>0\). The following sign and sum calculations are
+independent of (AtZero). At odd primes wild inertia acts trivially on
 \(T_2 E\), since the mod-two stabilizer of a nonzero vector
 and the kernel of reduction are pro-two. Odd additive primes
 therefore have exponent two. Potentially multiplicative ones
@@ -8535,7 +8570,8 @@ hence by an integer, a contradiction.
 
 \subsection{Putting the sum on the quotient}\label{torsionintegral}
 
-We finish Theorem~\ref{torsionall}. For \(f\le1\) we need
+Suppose \(a>0\) and \(t(H)=0\). This includes the remaining
+cases of (AtZero). By (Des) and (H), for \(f\le1\) we need
 \(h\) more powers of two in \(\deg\psi\). For \(f\ge2\) we
 need only \(h-1\). This one unit of slack lets us divide a
 map first and descend it afterwards.
@@ -8605,7 +8641,8 @@ Suppose \(f\ge2\). We may assume \(h\ge2\), hence \(a\ge2\).
 First note two consequences of the lifting argument of
 Section~\ref{liftmap}. For any elliptic curve \(A/\Q\) additive
 at two let \(c_A\) be its least-degree Manin constant,
-\(A_0\) its optimal curve and \(b=v(c_A)\). Then
+\(A_0\) its optimal curve and \(b=v(c_A)\). Independently of
+the translations of the Atkin--Lehner group, we have
 \[
  b=0\quad\text{if \(A\) is optimal or has an odd additive prime},
  \qquad v(m_A/c_A^2)\ge v(m_{A_0})-1.                            \tag{Man}
@@ -8707,7 +8744,365 @@ order specialize injectively at each good \(p\). Hence
 summand is then at least five. Subtracting the upper bound
 \(m+2a+1\) in (Des) from (N) leaves at least \(g+2t-\ell\)
 if \(\ell\le1\), and \(3g+2t-\ell\) otherwise. Both are
-nonnegative since \(a\ge2\). This finishes the proof.
+nonnegative since \(a\ge2\). This proves the bound under
+(AtZero). The local norm factors in (N) apply also to a
+single drop, before the use of (Man) or the count of primes.
+
+\subsection{When the Fricke translation survives}\label{fricke}
+
+It remains to prove Theorem~\ref{torsionall} for nonsquarefree
+\(N\) when \(a\le1\) and \(t(w_N)=\phi(0)\ne O\). Thus
+\(L(E,1)\ne0\) and \(\epsilon(w_N)=-1\), the latter also by
+reversing the path from infinity to zero. Write \(u=u(E)\) and
+\[
+ B_0=a+m+j-1,\qquad
+ \log_2|H|=B_0+\mathbf1_{f\ge2},\qquad u\le B_0+h
+\]
+by (H) and (Des). We have \(h=0\) when \(a=0\). When \(a=1\)
+write \(p\) for the odd additive prime. Then \(h\le1\), and
+\(h=1\) precisely when \(p\in R\) and
+\begin{equation}\label{onesymbol}
+ p\equiv1\bmod4,\qquad
+ (p/q)=1\quad(q\text{ odd multiplicative}),\qquad
+ p\equiv1\bmod8\quad\text{if }j>0 .
+\end{equation}
+Indeed the only possible nontrivial discriminant in \(U\)
+is then \(p^*=p\). We keep \(E\) as target throughout.
+Our first task is to recover the powers lost to \(t(H)\) in
+(Tr). Only after that will we need the extra dimension \(h\).
+
+\paragraph{Parity of the adjusted Selmer dimension.}
+We will use parity only to pass from \(u\le1\) to \(u=0\).
+By Dokchitser--Dokchitser \cite[Theorem 4.19]{DDpar} the
+two-primary Selmer corank is even since \(L(E,1)\ne0\).
+By Kummer theory this corank is the rank plus the corank of
+the divisible part \(D\) of \(\Sha(E/\Q)[2^\infty]\).
+The quotient by \(D\) is finite by cofiniteness. Its subgroup
+killed by two has square order by Poonen--Stoll
+\cite[\S1 and Theorem 8]{PSpar}, since the polarization comes
+from the rational divisor \([O]\). Every such class lifts to
+one killed by two, by subtracting a half in \(D\) of twice
+any lift. Thus \(\dim_{\F_2}\Sha(E/\Q)[2]\) has the parity
+of \(\dim_{\F_2}D[2]\), the corank of \(D\). Adding the rank
+gives \(u\) by the Kummer sequence, so \(u\) is even.
+
+\paragraph{Dyadic translations and the order-eight exception.}
+Assume \(a=0\), so \(f\ge2\). For \(f=2\) all rational
+two-torsion lies in the dyadic identity component by the cubic
+norm in the proof of (Des). Thus \(|t(H)|\le2\) and (Tr)
+gives \(m-1=B_0\).
+
+For \(f\ge3\) the odd exact-divisor translations are killed
+by two by commutation with \(s\). By (Cpt) they generate a
+group \(C\subset E^0(\Q_2)\) of order at most two. Put
+\(P=t(W_2)\). For positive sign \(2P=O\), and for negative
+sign \(\phi sW_2=\phi-P\), so \(4P=O\) since
+\((sW_2)^4=1\). The composition law gives
+\(t(H)\subset C+\langle P\rangle\), even for noncommuting
+words. Thus the loss in (Tr) is at most three powers.
+For image of order at most two we obtain \(m+1=B_0\).
+These bounds on the images use no Fricke hypothesis.
+
+For larger images we can save a descent coordinate.
+Complete the square in a global minimal equation, possible
+integrally since \(a_1,a_3\) are even at additive two.
+Move a chosen rational point of order two to \((0,0)\).
+It is integral since at odd primes the formal kernel is pro-odd
+and at two it is torsion-free. As in Section~\ref{split} we obtain
+\begin{equation}\label{dyadicpair}
+ E:y^2=x(x^2+Ax+B),\quad E':y^2=x(x^2-2Ax+D),\quad D=A^2-4B .
+\end{equation}
+The two Kummer maps use \(x\) modulo squares with values
+\(B,D\) at the respective points \((0,0)\). If \(B\) or \(D\) is odd,
+every Kummer value on that side has even valuation at two.
+Indeed at negative valuation the cubic term dominates, and
+at positive valuation the linear term dominates. Hence \(u\le m\).
+
+If \(C\ne0\), choose its generator in \eqref{dyadicpair}.
+It is nonsingular at two, so \(B\) is odd. This settles image
+order four by (Tr). Order eight requires \(P\) of order four
+and \(2P\notin C\). At every odd bad \(q\), \(2P\) lies in
+the identity component by (Cpt). Its subgroup killed by two
+has order at most two, by Tate uniformization over an unramified
+splitting field. Thus the generator of \(C\) lies outside
+that component at every such \(q\). Some odd prime-power
+generator \(W_r\) gives this translation by the composition
+law, yet (Cpt) puts it inside at every other odd bad prime.
+Hence \(m\le1\), and parity finishes the case.
+
+The loss of three powers occurs on \(X_0(24)\) itself.
+The genus formula gives index 48, eight cusps, no elliptic
+points and genus one. All proper divisor levels have genus
+zero, so with its rational cusp this is an elliptic curve
+of conductor 24. Its degree is one although \(m=1\).
+The eight positive automorphisms act faithfully by rational
+translations since they preserve the differential. In
+particular the curve has rational two-torsion.
+
+There remains \(C=0\) with \(P\) of order four. Choose \(2P\)
+in \eqref{dyadicpair}. Duplication gives
+\(B=b^2\), \(b=x(P)\), and \(A+2b=(y(P)/b)^2=c^2\ne0\).
+Both \(b,c\) are integers since their squares are integral.
+No odd prime divides \(B\), since \(2P\) would be singular
+there, contrary to (Cpt). We may assume \(B,D\) even.
+Then \(b,A,c\) are even and \(4\mid A\). If \(4\mid b\),
+the substitution \(x=4X,\ y=8Y\) contradicts minimality.
+Hence \(b=\pm2,\ B=4,\ A=4k\) with \(k\ge0\).
+For \(k=0\) there is no odd bad prime, so \(u\le1\).
+The case \(k=1\) is singular.
+
+For \(k\ge2\) the quadratic factor on \(E'\) is positive
+for negative \(x\), and \(D>0\). Thus only the \(E\) side
+can carry the free real sign. But the class \(-1\) there
+would require, for primitive \(r,s_0\) over \(\Z_2\),
+\[
+                w^2=-r^4+4kr^2s_0^2-4s_0^4
+\]
+by setting \(x=-(r/s_0)^2\). For odd \(r\) the right side
+is \(3\bmod4\). Otherwise \(s_0\) is odd and division by
+four gives the same contradiction. Neither exceptional
+value \(1,B\) represents \(-1\). Thus the vector consisting
+of the free sign alone is absent. The joint descent space
+is proper in the coordinate space counted in (Des), so
+\(u\le m\), exactly what (Tr) supplies.
+
+\paragraph{Real fixed points with a marked \(p\)-line.}
+Now \(a=1\). All prime-power generators outside \(p\) have
+translations of odd order by (Cpt) at \(p\). Since \(t(s)=O\)
+when present, the same holds for all words avoiding \(W_p\).
+On \(H\) such translations vanish by two-power order. Thus
+\(|t(H)|\le2\), with kernel exactly the subgroup avoiding
+\(p\) if the image is nonzero. For \(f\ge2\), (Tr) already
+gives \(v(m_E)\ge B_0\).
+
+Suppose \(f\le1\) and \(t(H)\ne0\). Put \(J=\ker(t|_H)\),
+of index two in \(H\). Multiplying \(w_N\) by a positive
+element using \(p\) gives a negative involution \(w\)
+avoiding \(p\). The induced map from \(X_0(N)/J\) to \(E\)
+is equivariant for \(w\) and \(R\mapsto t(w)-R\).
+The target involution has a rational fixed point since
+\(t(w)\) has odd order.
+
+We claim that \(w\) has no real fixed point on the quotient.
+Otherwise lift one to a complex point. Some \(w_d\in wJ\)
+fixes the lift and complex conjugation takes it to a translate
+by some \(w_e\in J\). Here \(d>1\) is squarefree and
+\(p\nmid de\). The lift cannot be a cusp since \(w_d\)
+toggles the denominator at every prime of \(d\).
+On the elliptic curve \(A\) of the lift the degree-\(d\)
+isogeny followed by the identifying isomorphism gives an
+endomorphism \(\alpha\) sending \(A[d]\) onto its own cyclic
+kernel and preserving the line of order \(p\) in the cyclic
+level subgroup. Cayley--Hamilton gives \(d\mid b=\tr\alpha\).
+As \(d\) is squarefree, \(\alpha\) is nonscalar, so
+\(|b|<2\sqrt d\). For \(d\ge5\) this gives \(b=0\).
+For \(d=2,3\) the extra traces \(\pm d\) give discriminants
+\(-4,-3\) respectively. In all cases \(p\nmid b^2-4d\).
+
+The degree-\(e\) isogeny followed by its identification gives
+\(\beta:A\to\overline A\) taking the marked line isomorphically
+to its conjugate. As actual morphisms,
+\[
+                 \overline\alpha\,\beta=\beta([b]-\alpha).
+\]
+Indeed the conjugate of the complex scalar of \(\alpha\)
+is \(b\) minus that scalar, and differentiation is injective
+on homomorphisms in characteristic zero. This argument allows
+any choices of the isomorphisms, including at elliptic points.
+If \(\alpha\) acts by \(\lambda\) on the line, its conjugate
+acts by the same integer modulo \(p\) on the conjugate line.
+Thus \(2\lambda=b\) and \(\lambda^2-b\lambda+d=0\) modulo
+\(p\), contradicting the discriminant test.
+
+Pull back the rational fixed point of the target. Nonfixed
+geometric points come in pairs and fixed ones in conjugate
+pairs, preserving multiplicities. Thus \(m_E/|J|\) is even.
+Together with (Tr) when \(t(H)=0\), this proves
+\(v(m_E)\ge B_0=m+f\) for \(f\le1\).
+
+\paragraph{The quadratic trace.}
+Only \(u=B_0+1\) remains, forcing \eqref{onesymbol}.
+First suppose the twist by \(p\) still has conductor exponent
+two at \(p\). Put \(\chi=(\cdot/p)\) and \(K=\Q(\sqrt p)\),
+with nonidentity automorphism \(\sigma\). Sum in the elliptic
+group law over the nonzero squares modulo \(p\),
+\begin{equation}\label{squaresum}
+                   Q(z)=\sum_{\chi(b)=1}\phi(z+b/p).
+\end{equation}
+We obtain a map on \(X_0(N)_K\) taking infinity to zero, with
+\begin{equation}\label{quadtrace}
+                            Q+Q^\sigma=-\phi .
+\end{equation}
+
+Indeed write \(\tau_b z=z+b/p\). For
+\(\gamma=\left(\begin{smallmatrix}A&B\\ C&D\end{smallmatrix}\right)
+\in\Gamma_0(N)\) take \(b'\equiv bD/A\bmod p\). Then
+\[
+ \tau_b\gamma\tau_{b'}^{-1}
+ =\begin{pmatrix}
+ A+bC/p & B+(bD-Ab')/p-bb'C/p^2\\
+ C & D-Cb'/p
+ \end{pmatrix}\in\Gamma_0(N)
+\]
+since \(p^2\mid C\). The multiplier \(D/A\equiv D^2\bmod p\)
+preserves squares. Individual summands extend over the cusps
+on a common cover, for instance principal level \(Np^2\).
+Their invariant sum thus descends as an algebraic map.
+At infinity they substitute \(\zeta_p^b q\) into the rational
+formal expansion of \(\phi\). The square subgroup preserves
+the sum and a nonsquare exchanges it with the complementary
+sum. This proves field descent and identifies the conjugate,
+since the expansion at a rational smooth point determines the
+map. Summing over all residues including zero gives a map
+with zero differential since \(a_{pn}(E)=0\) for all \(n\).
+It vanishes at infinity, proving \eqref{quadtrace}.
+
+For \(p\nmid n\) the multiplier on the \(n\)-th differential
+coefficient in \eqref{squaresum} is
+\((-1+\chi(n)G)/2\), with \(G=\sum_b\chi(b)\zeta_p^b\).
+The twist also has zero coefficients at multiples of \(p\).
+Thus the differential is a linear combination of the two
+newform differentials. Their signs agree by
+Section~\ref{torsiontwists}. Indeed \eqref{onesymbol} controls
+the unramified twists, the surviving inertia at \(p\) has
+order four with \(\chi(-1)=1\), and \(s\) acts negatively
+on both forms when present. For any involution \(g\in H\)
+we obtain \(Qg=Q+U_g\) with \(U_g=Q(g\infty)\in E(K)[2]\).
+By \eqref{quadtrace},
+\begin{equation}\label{tracetrans}
+                        -t(g)=U_g+U_g^\sigma .
+\end{equation}
+
+If \(g=w_d\) avoids a multiplicative prime, apply (Cpt)
+to the two maps \(Q,Q^\sigma\) at the \emph{same} place
+above it. Both terms belong to the same identity component,
+whose subgroup killed by two has order at most two.
+They are both zero or both nonzero, hence equal, even if
+\(\sigma\) exchanges the places. Thus \(t(g)=0\). This
+also works at additive two if two splits in \(K\), and for
+\(g=sw_d\) avoiding two since \(Qs=-Q\).
+
+Suppose \(t(H)\ne0\). Every positive element using \(p\)
+has nonzero translation. In each of the following cases
+we find an involution contradicting \eqref{tracetrans}.
+\begin{itemize}
+\item For \(f\le1\) the negative element avoiding \(p\)
+gives a negative prime-power generator \(W_q\) outside \(p\).
+Take \(g=w_N W_q\), avoiding the multiplicative prime \(q\).
+\item For \(f\ge3\) take the positive one of \(W_p,sW_p\).
+They are involutions since \(s\) commutes with \(W_p\),
+and two splits by \eqref{onesymbol}.
+\item For \(f=2,\ m>0\) choose an odd multiplicative \(q\).
+If \(W_q\) is negative take \(w_N W_q\). Otherwise remove
+\(q\) from a positive element using \(p\) by multiplying
+by \(W_q\) if necessary.
+\end{itemize}
+For \(f=2,\ m=0\) parity already gives \(u=0\).
+Thus we may take \(t(H)=0\). For \(f\ge2\) use (Tr).
+For \(f\le1\) use the first part of Section~\ref{torsionintegral}
+with \(h=1\). Indeed \(\phi\) factors through \(Y\), and
+the half-sum of the forms is integral by (S) and descends
+to the Néron cotangent lattice there. Orthogonality gives
+\((m_E/(2|H|c_E))\omega_E\) on pullback. Hence
+\(v(m_E)\ge B_0+1\). Only the factorization was needed.
+
+\paragraph{Conductor-lowering twists and the integral order-four equation.}
+Now \(F=E^{(p)}\) has exponent \(t=0,1\) at \(p\), with
+\(m+t\) odd multiplicative primes, no odd additive ones and
+the same exponent \(f\) at two. Write \(F_0\) for its optimal
+curve and \(V(F)=v(m_F/c_F^2)\). The calculation giving (N),
+before applying (Man), yields
+\begin{equation}\label{singledrop}
+ v(m_E)\ge V(E)=V(F)+G_p,\qquad
+ G_p=\begin{cases}
+ v\big((p-1)(p+1-a_p(F))(p+1+a_p(F))\big)&t=0,\\
+ v(p^2-1)&t=1 .
+ \end{cases}
+\end{equation}
+Here \(p\) is a positive fundamental discriminant, the twist
+is unramified at two, and \(F\) still has rational two-torsion.
+These are also the hypotheses of Tang \cite[Proposition 5.4]{r2852}.
+In good reduction \(a_p(F)\) is even. By \eqref{onesymbol},
+\(G_p\ge4-t\), improving to \(5-t\) for \(p\equiv1\bmod8\).
+
+For \(f\ge2\), (Man) gives \(V(F)\ge v(m_{F_0})-1\).
+The image bounds at the start of the dyadic argument give
+\(v(m_{F_0})\ge m+t-1\) without any central value condition
+on \(F_0\). Indeed the sign kernel has size at least
+\(2^{m+t}\) for \(f=2\) and \(2^{m+t+2}\) for \(f\ge3\),
+losing at most one and three powers respectively.
+Thus \eqref{singledrop} gives at least \(m+2\) for \(f=2\)
+and \(m+3\) for \(f\ge3\), sufficient in both cases.
+
+For \(f\le1\) put \(n=m+f+t=\omega(N_F)\).
+Theorem~\ref{squarefree} gives \(v(m_{F_0})\ge n-2\).
+We need the differential multiplier to the actual twist \(F\).
+As in Tang \cite[Lemma 1.2 and proof of Proposition 3.7]{r2852},
+take the cyclic minimal isogeny \(F_0\to F\) with the two-primary
+part first, in \(k\) steps of degree two. Each minimal differential
+multiplier is \(1\) or \(2\) up to sign since the two dual
+multipliers are integral with product two. In good ordinary
+reduction there is only one possible connected kernel, and for
+multiplicative reduction only the squaring Tate map is nonunit.
+Good supersingular reduction is excluded as in
+Section~\ref{torsion}. After a unit step its dual is therefore
+the only nonunit direction and cyclicity forbids backtracking.
+The nonunit steps form an initial segment of length \(b\).
+The odd part has unit multiplier at two, as does the optimal
+parametrization by Section~\ref{liftmap}. Thus
+\begin{equation}\label{runloss}
+                V(F)=v(m_{F_0})+k-2b\ge n-2-b .
+\end{equation}
+
+Apply the incoming-isogeny argument to the \emph{dual composite}
+\(\nu:A\to F_0\) of those first \(b\) steps. Its differential
+multiplier is a unit at every prime. Its whole cyclic kernel
+of order \(2^b\) consists of rational points in every bad
+identity component of \(A\), as in Tang \cite[Proposition 2.5]{r2852}.
+Indeed formal inversion lifts the optimal map as in
+Section~\ref{liftmap}. Its diamond translations fill the geometric
+kernel since the optimal map surjects on integral homology,
+and the diamond argument of (Cpt) puts them in those components.
+Formal inversion also makes reduction of this kernel injective
+at two. For \(f=1\) the special torus has odd order, forcing
+\(b=0\). For \(f=0\) the group over \(\F_2\) has at most five
+points, so \(b\le2\).
+
+For \(b\le1\), \eqref{singledrop} and \eqref{runloss} give
+\(v(m_E)\ge m+f+1\), as required. For \(b=2,\ t=0\) the
+kernel injects at the good odd prime \(p\), so \(4\) divides
+\(p+1-a_p(A)=p+1-a_p(F)\) and also \(p+1+a_p(F)\).
+Thus \(G_p\ge6\), again sufficient.
+
+Only \(f=0,\ b=2,\ t=1\) remains. A generator \(P\) of
+\(\ker\nu\) has \emph{exact order four on the smooth reduction
+at every prime}. At two we proved injectivity above. At odd
+\(\ell\) the point belongs to the identity component even at
+bad primes and the formal kernel is pro-\(\ell\).
+
+On a global minimal model \(P\) is therefore integral everywhere.
+Translate to \(P=(0,0)\), so \(a_6=0\) and \(-P=(0,-a_3)\).
+Their reductions are distinct at every prime, hence \(a_3=\pm1\).
+The shear of slope \(a_4/a_3\) is integral and makes the tangent
+\(y=0\). In the resulting equation
+\[
+                 y^2+a_1xy+a_3y=x^3+a_2x^2
+\]
+the third tangent intersection \((-a_2,0)\) is \(2P=-2P\).
+Negation gives \(a_3=a_1a_2\), so both factors are units.
+Reversing \(y\) if necessary gives
+\begin{equation}\label{integralfour}
+ y^2+xy+dy=x^3+dx^2,\quad d=\pm1,\quad
+             \Delta=1-16d,\quad c_4=17-16d .
+\end{equation}
+Compare the field-valued normal form in Barrios
+\cite[Lemma 2.6 and Table 1]{BarTNF}. Here the unit calculation
+keeps every change integral. The discriminants are squarefree,
+so \(N_F=N_A\) is 15 or 17. Since \(t=1\), \(p\mid N_F\).
+At level 15, \(p=3\) fails the sign condition in
+\eqref{onesymbol}, and \(p=5\) fails \((5/3)=1\).
+At level 17 we have \(p=17\), \(m=f=0\), so \(u\le1\)
+and parity gives \(u=0\). This finishes Theorem~\ref{torsionall}.
 \hfill\(\square\)
 
 \section{How far the estimates go}\label{data}
@@ -9051,11 +9446,19 @@ breaking ties by conductor and label.
 \input verification/nonsquarefree.tex
 \bottomrule\end{tabular}
 \end{center}
-We find \(u\le v(m_E)\) throughout. This includes 30,288
-curves of rank zero with \(a<2\), for which these two data
-alone do not give the central vanishing or ramification
-hypothesis of Theorem~\ref{torsionall}. We have not tested
-central vanishing here.
+All 71,310 pass the test \(u\le v(m_E)\), including the 30,288
+of recorded rank zero with \(a<2\). Rank zero alone does not
+identify the curves of Section~\ref{fricke}. We did not test
+central vanishing or cusp translations. Together the three
+populations give the comparison in Corollary~\ref{rank} on
+all 199,530 curves. There are 490 equalities, comprising 384
+with transitive image, 81 with rational two-torsion at squarefree
+level and 25 with rational two-torsion at nonsquarefree level.
+In the 22,810 models with \(f\ge3,\ a=0\),
+the stronger test \(v(m_E)\ge m\), with \(m\) the number of
+odd multiplicative primes, fails just for \(\curve{24}{a}{4}\).
+The genus calculation in Section~\ref{fricke} explains this loss
+independently of the table.
 
 
 \paragraph{When both fixed lines matter.}
@@ -9847,6 +10250,15 @@ J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 \href{https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf}{\emph{The p-adic local Langlands correspondence for \(\mathrm{GL}_2(\Q_p)\)}}.
 \bibitem{Rohr} D. Rohrlich, Compositio Math. 100 (1996), 311--349,
 \href{https://www.numdam.org/item/CM_1996__100_3_311_0/}{\emph{Galois theory, elliptic curves, and root numbers}}.
+\bibitem{DDpar} Tim and Vladimir Dokchitser,
+\href{https://arxiv.org/pdf/math/0610290v3}{\emph{On the Birch--Swinnerton-Dyer quotients modulo squares}},
+Theorem 4.19.
+\bibitem{PSpar} Bjorn Poonen and Michael Stoll,
+\href{https://arxiv.org/pdf/math/9911267}{\emph{The Cassels--Tate pairing on polarized abelian varieties}},
+Ann. of Math. 150 (1999), 1109--1149.
+\bibitem{BarTNF} Alexander J. Barrios,
+\href{https://arxiv.org/pdf/2001.01016v3#page=7}{\emph{Minimal models of rational elliptic curves with non-trivial torsion}},
+Lemma 2.6 and Table 1.
 \bibitem{r2852} Qiyue Tang, preprint 2611.00285v1,
 \href{https://hexagonmath.org/pdf/2611.00285v1}{\emph{Watkins's conjecture for elliptic curves with rational two-torsion}}.
 \bibitem{r2853} Olivier Brinon and Brian Conrad,

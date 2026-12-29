@@ -118504,7 +118504,23 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal argument adapting Tang §§2–8. The positive twist space excludes self-twists. Review the quotient at two, the diamond translations after base change and the use of (Man) in (N). The separate all-conductor Selmer argument is recorded in ARITH-HECKE-WATKINS-TORSION-SELMER.
+**Verification limits:** The earlier rank and restricted Selmer conclusion follows from Theorem 14.3 by Kummer. The separate intermediate result through §14.6 is ARITH-HECKE-WATKINS-TORSION-QUOTIENT.
+
+### ARITH-HECKE-WATKINS-TRANSITIVE-SELMER
+
+[Conditional Selmer estimate for transitive two-division](../unpublished/watkins/main.tex)
+
+**Exact scope:** For E/Q with E(Q)[2]=0, under the inputs of Theorem 1.1, v₂(m_E) ≥ s(E) and v₂(m_E) ≥ s(E)+b−1+δ₂ with b and δ₂ as defined there. On the family of Allen Theorem 1.2 this gives s(E)+ω(N)−1.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open).
+
+**Conditional assumptions:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion.
+
+**Verification limits:** Internal conditional deduction for S₃ or cyclic cubic image. The transitive hypotheses and proofs require independent review. This estimate uses no rational two-torsion conclusion.
 
 ### ARITH-HECKE-WATKINS-RANK
 
@@ -118512,17 +118528,33 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** With the stated inputs, including the local and global comparisons, the fixed-determinant comparison in Appendix A and §9 and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open).
+
+**Conditional assumptions:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion.
+
+**Verification limits:** Deduction from Corollary 1.2 by nonnegativity of dim Ш[2]. The conditional transitive estimate and the rational two-torsion argument require independent review.
+
+### ARITH-HECKE-WATKINS-TORSION-QUOTIENT
+
+[Two-isogeny descent and integral twist estimates before the Fricke case split](../unpublished/watkins/main.tex)
+
+**Exact scope:** For the specified rational two-torsion target at nonsquarefree level, the component, descent, sign, twist sum, Manin and norm estimates of §§14.4–14.6 hold independently of (AtZero). At good or multiplicative two the integral half-sum uses t(H)=0. Under (AtZero) these arguments give v₂(m_E) ≥ u(E).
+
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases and Theorems 14.2–14.3. The weight-two modularity assertion is derived in §12.2. The imported results and internal proofs still require independent review.
+**Verification limits:** Check the sign kernel, quotient and diamond translations, with the hypotheses of each division by two. This is the intermediate argument through §14.6 and does not use Theorem 14.3.
 
 ### ARITH-HECKE-WATKINS-TORSION-SELMER
 
-[The adjusted two-Selmer bound with rational two-torsion at all conductors](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md)
+[The adjusted two-Selmer bound with rational two-torsion at all conductors](../unpublished/watkins/main.tex)
 
 **Exact scope:** For each E/Q with E(Q)[2] nonzero, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2], with m_E the least modular degree to this target. Includes nonsquarefree level, L(E,1) nonzero and at most one odd additive prime.
 
@@ -118536,7 +118568,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-UNIVERSAL-SELMER
 
-[Universal two-Selmer bound for the modular degree, conditional](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md)
+[Universal two-Selmer bound for the modular degree, conditional](../unpublished/watkins/main.tex)
 
 **Exact scope:** For every elliptic curve over Q, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2] under the transitive inputs of Theorem 1.1. The right side equals rank plus dim Ш(E/Q)[2].
 

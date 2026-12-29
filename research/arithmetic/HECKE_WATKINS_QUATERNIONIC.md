@@ -166,7 +166,7 @@ inverting 2.
 
 ### Cycle comparison
 
-Use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=122).
+Use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=126).
 The whole exponent-five cycle is twice the whole exponent-three
 cycle. At each exponent the two signs specialize identically
 by unramified twisting. Cancelling two gives length two on

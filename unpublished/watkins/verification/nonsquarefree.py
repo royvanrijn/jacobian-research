@@ -44,9 +44,7 @@ def test(rows, jobs):
                     require(t == 1 and not points[0][0] and 2 not in points[0][1], label(x))
                 u, degree = hi + z, x["degree"]
                 v = (degree & -degree).bit_length() - 1
-                require(u <= upper and x["rank"] <= v, (label(x), upper, u, v))
-                if a >= 2 or x["rank"]:
-                    require(u <= v, label(x))
+                require(x["rank"] <= u <= min(upper, v), (label(x), upper, u, v))
                 x.update(u=u, f=f, a=a, h=h, v=v, upper=upper)
 
 
@@ -92,8 +90,15 @@ def main():
     test(rows, args.jobs)
     tex = "\n".join(table(rows)) + "\n"
     print(tex, end="")
-    print("Outside rank-positive or a >= 2", sum(not x["rank"] and x["a"] < 2 for x in rows))
+    print("Rank zero and a < 2", sum(not x["rank"] and x["a"] < 2 for x in rows))
+    print("Equalities u = v(m)", sum(x["u"] == x["v"] for x in rows))
     print("Observed u > v(m)", sum(x["u"] > x["v"] for x in rows))
+    # The stronger comparison to m alone loses one at level 24 (§14.7).
+    dyadic = [x for x in rows if x["f"] == 3 and x["a"] == 0]
+    failures = [label(x) for x in dyadic
+                if x["v"] < sum(p != 2 and e == 1 for p, e in prime_powers(x["conductor"]))]
+    require(len(dyadic) == 22810 and failures == ["24.a4"], "level-24 control")
+    print("Dyadic comparison to m", len(dyadic), "failures", failures)
     require(tex == reference, "table mismatch")
 
 
