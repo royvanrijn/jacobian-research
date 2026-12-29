@@ -4720,7 +4720,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 361 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 363 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8411,6 +8411,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Two quartic parameters on the 431 gluing curve agree up to sign](arithmetic/HECKE_KUMMER_QUARTIC.md) | proved | proved | For s,t in Q(z) with deg s = deg t = 4, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. Hence no such pair surjects onto JD². Unequal degrees starting with four are outside this result. |
 | [A compact period detecting the elliptic product in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | proved | On the complex stack A₈ a real compactly supported class of degree 58 kills all degree-14 Hodge polynomials and pairs to 5/13 with the ordered product A₁ × A₇. Hence the difference from its tautological projection is nonzero in ordinary rational cohomology. |
 | [Elliptic Noether–Lefschetz modularity in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | proved | For the level-one homomorphism cycles in ordinary rational cohomology of A₈, Θ = (λ₇/24) E₁₆ + ([A₁ × A₇] − (680/3617)λ₇) E₄Δ and dim NL₈ = 2, giving García–Greer–Iribar López Conjecture 2 in genus eight. |
+| [Genus-three quotient invariants on A₆ by image dimension](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | proved | In rational Chow over C the tautological projection of Oberdieck’s genus-three quotient series on A₆ lies on the line λ₅λ₄λ₃. All degrees reduce to divisor and Humbert sums and excess-weighted top Hodge integrals of positive integral symmetric endomorphisms of principally polarized threefolds. |
+| [Two Fourier tests for the weight-36 prediction on A₆](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | proved | For Oberdieck’s tautologically projected genus-three quotient series on complex A₆, including degree zero, the weight-36 candidate fixed by degrees 0–3 agrees through degree 5. The coefficients at degrees 4 and 5 along λ₅λ₄λ₃ are 27369023773/66336 and 955054325303/11056. |
 
 Tracked obligations (computed states):
 
@@ -8698,6 +8700,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — VERIFY-ARITH-SERRE-SIEGEL
 - **mathematical / open:** [Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) — GAP-ARITH-G8-TORELLI
 - **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
+- **mathematical / open:** [Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.](arithmetic/OBERDIECK_GENUS_THREE.md) — GOAL-ARITH-OBERDIECK-WEIGHT-36
+- **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](arithmetic/OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
 
 ## Combinatorics
 

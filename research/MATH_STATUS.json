@@ -182201,6 +182201,76 @@
             }
           ],
           "verification_note": "Uses the preprint cohomological modularity theorem. No assertion of Chow modularity, a nonzero compact-type Torelli pullback or generation of the Gorenstein kernels."
+        },
+        {
+          "id": "ARITH-OBERDIECK-RANKS",
+          "title": "Genus-three quotient invariants on A₆ by image dimension",
+          "state": "proved",
+          "scope": "In rational Chow over C the tautological projection of Oberdieck’s genus-three quotient series on A₆ lies on the line λ₅λ₄λ₃. All degrees reduce to divisor and Humbert sums and excess-weighted top Hodge integrals of positive integral symmetric endomorphisms of principally polarized threefolds.",
+          "canonical_source": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+              "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
+            }
+          ],
+          "verification_note": "Written reduction with partial dependency coverage. The rank-three integrals retain non-scalar endomorphisms and all isotropic kernels. No multiplicativity theorem or conjectural anomaly equation enters."
+        },
+        {
+          "id": "ARITH-OBERDIECK-FOURIER",
+          "title": "Two Fourier tests for the weight-36 prediction on A₆",
+          "state": "proved",
+          "scope": "For Oberdieck’s tautologically projected genus-three quotient series on complex A₆, including degree zero, the weight-36 candidate fixed by degrees 0–3 agrees through degree 5. The coefficients at degrees 4 and 5 along λ₅λ₄λ₃ are 27369023773/66336 and 955054325303/11056.",
+          "canonical_source": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "checker": "arithmetic/check_oberdieck_genus_three.py",
+          "artifact_hash": "sha256:e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+          "evidence": [
+            "arithmetic/check_oberdieck_genus_three.py",
+            "arithmetic/check_hodge_pairing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+              "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
+            },
+            {
+              "path": "arithmetic/check_oberdieck_genus_three.py",
+              "sha256": "e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+              "locator": "Exact arithmetic and prefix interpolation in main"
+            },
+            {
+              "path": "arithmetic/check_hodge_pairing.py",
+              "sha256": "18cc2443b2f333cd1fe0008295bab435e43c18453f9df5940582866bc06141bd",
+              "locator": "gamma, socle and prime_degrees imported by the coefficient test"
+            }
+          ],
+          "verification_note": "Internal CPython 3.12.3 arithmetic replay of the bounded spectra and weights. Geometry is a written argument. Modularity in all degrees and independent review remain open.",
+          "bounds": [
+            {
+              "quantity": "coefficient of q^4 in the projected genus-three quotient series",
+              "domain": "complex A₆, quotient (3.1) with degree zero, coefficient along λ₅λ₄λ₃",
+              "sense": "exact",
+              "expression": "27369023773/66336",
+              "units": "rational scalar"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -183907,6 +183977,18 @@
           "kind": "verification",
           "question": "Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.",
           "source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md"
+        },
+        {
+          "node": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+          "kind": "mathematical",
+          "question": "Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.",
+          "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-OBERDIECK",
+          "kind": "verification",
+          "question": "Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.",
+          "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
         }
       ],
       "scope_notes": [
@@ -184200,7 +184282,8 @@
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
-        "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open."
+        "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.",
+        "On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184669,7 +184752,9 @@
         "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
         "VERIFY-ARITH-SERRE-SIEGEL",
         "GAP-ARITH-G8-TORELLI",
-        "VERIFY-ARITH-G8-ELLIPTIC-PERIOD"
+        "VERIFY-ARITH-G8-ELLIPTIC-PERIOD",
+        "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "VERIFY-ARITH-OBERDIECK"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -548651,6 +548736,170 @@
           }
         ],
         "next_action": "Check U3–U5 against the actual coefficient systems and the compactification, then review (10)–(11) and the precise product convention."
+      },
+      {
+        "id": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "title": "Oberdieck’s projected weight-36 prediction",
+        "scope": "Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW3, (10) and the all-degree obligation"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Separate the integral lattices in (8) at nonmaximal orders and primes dividing resultants, then seek a trace summation identity with (3) and (5)."
+      },
+      {
+        "id": "VERIFY-ARITH-OBERDIECK",
+        "title": "Independent review of the genus-three quotient calculation",
+        "scope": "Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "Replay and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct the relative obstruction-line comparison and source degrees before separately replaying the checker."
+      },
+      {
+        "id": "EXT-ARITH-GW-O",
+        "title": "Gromov-Witten theory of abelian varieties in families and modular forms",
+        "scope": "Use the one-mark translation quotient, the Euler class in Proposition 5.5, Siebert formula (A.1) and the labelled surface divisor degrees with Theorem B.2. Example 4.9 is conditional. The surface correction is explicit on p. 42.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, rank splitting, (3)–(8) and virtual class comparison. GW2, Humbert coefficients. GW3 compares Example 4.9. — G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-ELLIPTIC",
+        "title": "Quantum cohomology of the Hilbert scheme of points on an elliptic surface",
+        "scope": "For an elliptic target and one point in genus three the cycle multiplied by μ₂ equals −μ₃μ₂E₆. Only the numerical pairing with μ₁ψ₁ is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, elliptic term (3) — G. Oberdieck and A. Pixton, arXiv:2312.13188v1, Proposition 6.8 and Example 6.9."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BOPY",
+        "title": "Curve counting on abelian surfaces and threefolds",
+        "scope": "Primitive positive-square surface classes have fixed-system μ₁ integral s²σ₃(s)/12 and the two-point integral is 2/s times this. The quotient argument of Lemmas 17–18 is adapted explicitly.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, translation and primitive surface calculation (4) — J. Bryan, G. Oberdieck, R. Pandharipande and Q. Yin, arXiv:1506.00841v3, Theorem 1(i), Proposition 2, (19), Lemmas 14 and 17–18."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-MC",
+        "title": "The multiple cover formula for K3 and abelian surfaces",
+        "scope": "The proven two-point Hodge case has multiple-cover exponent seven for g=3, m=2 on abelian surfaces. After division by twice the half-square the power is five.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, (4) for imprimitive classes — G. Oberdieck and R. Pandharipande, arXiv:2605.30008v1, Theorem 3, §§2.2, 3.4 and 7.3."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-KT",
+        "title": "Reduced classes and curve counting on surfaces I: theory",
+        "scope": "The Hodge equation holds on Artin tests. Surjective cup product with a positive-square class gives the reduced stable map obstruction theory. The relative application uses the splitting over an affine base.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, Why the surface family has the Humbert weight — M. Kool and R. Thomas, arXiv:1112.3069v4, Proposition 2.2, Theorem 2.4, Lemma 2.5 and Remark 3.1."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BF",
+        "title": "The intrinsic normal cone",
+        "scope": "Relative virtual classes pull back under regular base immersions with the indicated resolutions. The smooth diagonal construction realizes refined intersection by the normal cone.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW1, transverse slice and the diagonal theory in (7)–(8) — K. Behrend and B. Fantechi, arXiv:alg-geom/9601010v1, Proposition 7.2 and Example 7.6."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BG",
+        "title": "On Hilbert modular threefolds of discriminant 49",
+        "scope": "The real cubic order is maximal and principal, the prime level has index 336 in SL₂, and the parallel weight-one line has cube 12 on the smooth toroidal model. The eigenline comparison and stack normalization are local arguments.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "locator": "GW2, The cubic of discriminant 49 — L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4."
+          }
+        ]
       }
     ],
     "implications": [
@@ -847865,6 +848114,43 @@
           "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
           "locator": "U2 (2), test square (3) and graph comparison (10)"
         }
+      },
+      {
+        "id": "RULE-ARITH-OBERDIECK-RANKS",
+        "premises": [
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR",
+          "EXT-ARITH-HODGE-TORELLI",
+          "EXT-ARITH-GW-O",
+          "EXT-ARITH-GW-ELLIPTIC",
+          "EXT-ARITH-GW-BOPY",
+          "EXT-ARITH-GW-MC",
+          "EXT-ARITH-GW-KT",
+          "EXT-ARITH-GW-BF"
+        ],
+        "conclusion": "ARITH-OBERDIECK-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-OBERDIECK-FOURIER",
+        "premises": [
+          "ARITH-OBERDIECK-RANKS",
+          "EXT-ARITH-GW-BG"
+        ],
+        "conclusion": "ARITH-OBERDIECK-FOURIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -992109,6 +992395,15 @@
                 "ARITH-UNIVERSAL-HODGE-RADICAL",
                 "ARITH-ABEL-JACOBI-P1"
               ]
+            },
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1 tests and γ values, GW2 comparison with Appendix A.2.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-OBERDIECK-RANKS"
+              ]
             }
           ]
         },
@@ -992142,6 +992437,15 @@
               "nodes": [
                 "EXT-ARITH-HODGE-IRIBAR",
                 "ARITH-UNIVERSAL-HODGE-RADICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, Theorem 1, Remark 11, §§2.3–3.1 and Propositions 26–27 on level and complement factors",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-IRIBAR",
+                "ARITH-OBERDIECK-RANKS"
               ]
             }
           ]
@@ -992193,6 +992497,15 @@
                 "EXT-ARITH-UNIVERSAL-AJ",
                 "ARITH-ABEL-JACOBI-P1",
                 "ARITH-ABEL-JACOBI-HODGE-VANISHING"
+              ]
+            },
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, genus-three pushforward of degree two on p. 5 and the λ₃ pairing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-TORELLI",
+                "ARITH-OBERDIECK-RANKS"
               ]
             }
           ]
@@ -992426,6 +992739,182 @@
               "nodes": [
                 "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
                 "ARITH-UNIVERSAL-HARMONIC-LIFTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-O",
+          "title": "Gromov-Witten theory of abelian varieties in families and modular forms",
+          "citation": "G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams).",
+          "urls": [
+            "https://arxiv.org/pdf/2608.16737",
+            "https://arxiv.org/pdf/2608.16737#page=42"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Use the one-mark translation quotient, the Euler class in Proposition 5.5, Siebert formula (A.1) and the labelled surface divisor degrees with Theorem B.2. Example 4.9 is conditional. The surface correction is explicit on p. 42.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, rank splitting, (3)–(8) and virtual class comparison. GW2, Humbert coefficients. GW3 compares Example 4.9.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-O",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-ELLIPTIC",
+          "title": "Quantum cohomology of the Hilbert scheme of points on an elliptic surface",
+          "citation": "G. Oberdieck and A. Pixton, arXiv:2312.13188v1, Proposition 6.8 and Example 6.9.",
+          "urls": [
+            "https://arxiv.org/pdf/2312.13188#page=18"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For an elliptic target and one point in genus three the cycle multiplied by μ₂ equals −μ₃μ₂E₆. Only the numerical pairing with μ₁ψ₁ is used.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, elliptic term (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-ELLIPTIC",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-BOPY",
+          "title": "Curve counting on abelian surfaces and threefolds",
+          "citation": "J. Bryan, G. Oberdieck, R. Pandharipande and Q. Yin, arXiv:1506.00841v3, Theorem 1(i), Proposition 2, (19), Lemmas 14 and 17–18.",
+          "urls": [
+            "https://arxiv.org/pdf/1506.00841#page=79"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Primitive positive-square surface classes have fixed-system μ₁ integral s²σ₃(s)/12 and the two-point integral is 2/s times this. The quotient argument of Lemmas 17–18 is adapted explicitly.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, translation and primitive surface calculation (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-BOPY",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-MC",
+          "title": "The multiple cover formula for K3 and abelian surfaces",
+          "citation": "G. Oberdieck and R. Pandharipande, arXiv:2605.30008v1, Theorem 3, §§2.2, 3.4 and 7.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2605.30008"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The proven two-point Hodge case has multiple-cover exponent seven for g=3, m=2 on abelian surfaces. After division by twice the half-square the power is five.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, (4) for imprimitive classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-MC",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-KT",
+          "title": "Reduced classes and curve counting on surfaces I: theory",
+          "citation": "M. Kool and R. Thomas, arXiv:1112.3069v4, Proposition 2.2, Theorem 2.4, Lemma 2.5 and Remark 3.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1112.3069#page=9"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The Hodge equation holds on Artin tests. Surjective cup product with a positive-square class gives the reduced stable map obstruction theory. The relative application uses the splitting over an affine base.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, Why the surface family has the Humbert weight",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-KT",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-BF",
+          "title": "The intrinsic normal cone",
+          "citation": "K. Behrend and B. Fantechi, arXiv:alg-geom/9601010v1, Proposition 7.2 and Example 7.6.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9601010"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Relative virtual classes pull back under regular base immersions with the indicated resolutions. The smooth diagonal construction realizes refined intersection by the normal cone.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, transverse slice and the diagonal theory in (7)–(8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-BF",
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-GL",
+          "title": "d-elliptic loci and the Torelli map",
+          "citation": "F. Greer and C. Lian, arXiv:2404.10826v3, Proposition 3.12.",
+          "urls": [
+            "https://arxiv.org/pdf/2404.10826#page=12"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The Cartesian description is for an elliptic target. The argument for threefolds and the obstruction comparison are supplied separately.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, pointed Abel map comparison before (7)",
+              "role": "context",
+              "nodes": [
+                "ARITH-OBERDIECK-RANKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-BG",
+          "title": "On Hilbert modular threefolds of discriminant 49",
+          "citation": "L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1108.1820"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The real cubic order is maximal and principal, the prime level has index 336 in SL₂, and the parallel weight-one line has cube 12 on the smooth toroidal model. The eigenline comparison and stack normalization are local arguments.",
+          "uses": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW2, The cubic of discriminant 49",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GW-BG",
+                "ARITH-OBERDIECK-FOURIER"
               ]
             }
           ]
@@ -1364486,6 +1364975,82 @@
           ],
           "statements": [],
           "explanation": "Internal arithmetic check of (3) using exterior products in symplectic blocks, rational pairing ranks and 45 monomial tests."
+        },
+        {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "role": "proof",
+          "claims": [
+            "ARITH-OBERDIECK-RANKS",
+            "ARITH-OBERDIECK-FOURIER"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-HODGE-IRIBAR",
+            "EXT-ARITH-HODGE-TORELLI",
+            "EXT-ARITH-GW-O",
+            "EXT-ARITH-GW-ELLIPTIC",
+            "EXT-ARITH-GW-BOPY",
+            "EXT-ARITH-GW-MC",
+            "EXT-ARITH-GW-KT",
+            "EXT-ARITH-GW-BF",
+            "EXT-ARITH-GW-BG",
+            "ARITH-G6-PRIME-HECKE-BRANCHES",
+            "ARITH-G6-NL-PAIRING"
+          ],
+          "gaps": [
+            "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+            "VERIFY-ARITH-OBERDIECK"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem GW1 (Reduction to polarized endomorphisms).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem GW1 (Reduction to polarized endomorphisms).",
+              "nodes": [
+                "ARITH-OBERDIECK-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem GW2 (Two coefficients beyond the dimension bound).",
+              "kind": "theorem",
+              "line": 31,
+              "title": "Theorem GW2 (Two coefficients beyond the dimension bound).",
+              "nodes": [
+                "ARITH-OBERDIECK-FOURIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question GW3 (Weight 36).",
+              "kind": "open question",
+              "line": 661,
+              "title": "Open question GW3 (Weight 36).",
+              "nodes": [
+                "GOAL-ARITH-OBERDIECK-WEIGHT-36"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "GW1 reduces the projected invariants. GW2 evaluates the prefix. H2 and H7 are comparisons, with a direct kernel count in (6). GW3 is separate."
+        },
+        {
+          "path": "arithmetic/check_oberdieck_genus_three.py",
+          "sha256": "e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+          "role": "evidence",
+          "claims": [
+            "ARITH-OBERDIECK-FOURIER"
+          ],
+          "dependencies": [
+            "ARITH-OBERDIECK-RANKS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-OBERDIECK"
+          ],
+          "statements": [],
+          "explanation": "Exact arithmetic over Q through degree five with geometric inputs from the proof. Only degrees zero through three fix the candidate."
         }
       ]
     },
