@@ -82,6 +82,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Component ranks of the zero-surgery link in the zero Euler case | Internal result | proved | [Source](../jones-unknot/GEOMETRIC_SPLITTING.md) |
 | Necessary component knots for the longer Watson cancellation models | Internal result | proved | [Source](../jones-unknot/GEOMETRIC_SPLITTING.md) |
 | A formal splitting deformation for every longer model | Internal result | proved | [Source](../jones-unknot/GEOMETRIC_SPLITTING.md) |
+| Zero Watson Euler polynomial requires stable rank at least twelve | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| Forced shifts when one special supplies half the stable rank | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| Component unknot and determinant restrictions for small Watson rank | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| Alexander alternatives for the remaining branch component | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

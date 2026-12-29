@@ -69886,6 +69886,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal path calculation. This does not realize the split grading distribution by knots or give a tangle diagram.
 
+### JONES-WATSON-RANK-TWELVE
+
+[Zero Watson Euler polynomial requires stable rank at least twelve](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** For a preferred strong inversion quotient with nonzero Watson invariant over F₂ and zero integer graded Euler polynomial, the stable rank is at least twelve at any grading span. At rank twelve only the special half-length multisets (2,2,1,1), (2,1,1,1,1) and (1,1,1,1,1,1) remain possible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal endpoint matching and scalar rank obstruction without a special length conjecture. Realization at rank twelve is open.
+
+### JONES-WATSON-HALF-RANK
+
+[Forced shifts when one special supplies half the stable rank](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** In the nonzero stable space with zero Euler polynomial, a special contributing half the rank forces the shifts in equation (4) up to reversal and translation. At most one other special has length two, with the interior prefix constraint (6). Three specials require stable rank at least sixteen.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using the missing homological degree and signed balance of progression starts.
+
+### JONES-WATSON-SMALL-COMPONENTS
+
+[Component unknot and determinant restrictions for small Watson rank](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** For a preferred quotient with S=0 and positive stable rank, the zero-surgery branch component rank product is at most 1+4⌊R/8⌋ for stable rank R. Through rank 28 at least one component is unknotted and the other has determinant one and a₂=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using parity-wise scalar ranks, the second Jones derivative, unknot and trefoil detection and the reduced rank bound. Both components may be unknotted.
+
+### JONES-WATSON-COMPONENT-ALEXANDER
+
+[Alexander alternatives for the remaining branch component](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** In the positive-rank zero Euler case through rank twenty, or for the specific complexes Yₙ with n≥2, the other component has Alexander polynomial 1 or is fibered of genus at least five with one of the three forms in the table. At stable rank twelve both Alexander polynomials are 1. The sparse polynomial test holds for any knot of reduced mod-two rank at most nine with a₂=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal consequence of Alexander coefficient bounds, symmetry and instanton genus, fiberedness and next-to-top nonvanishing. The forms are necessary only.
+
 ### JONES-EKT-BAND-EXCLUSION
 
 [Homology obstruction to unknot bands in the EKT families](jones-unknot/EKT_BAND_HOMOLOGY.md)
@@ -70380,7 +70436,7 @@ Tracked obligations from the catalogue:
 | MRC-UNIFORM-THREADED-CURL-DIAGRAM-TRANSFER | claim | proved / partial | For everyb>=5, exactsourceRII contracts produce the indexedladder, twofinitecells performq²RIIIandqRI forq=b-5, andaninductivefourportendpointbinding gives orientedlinkisotopy closure(Qprime_b P_b)=closure(R sigma4^(2q)). All56Uports andK/Cidentitiesarefixed. Thisisawrittenallb induction, notinferencefromboundedcontrols. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Uniform diagram lemma and Sections2-4; [../results/prime-knot-augmentation-gaps/geometry.tex](../results/prime-knot-augmentation-gaps/geometry.tex): lem:isotopy; [../results/prime-knot-augmentation-gaps/diagram-isotopy.tex](../results/prime-knot-augmentation-gaps/diagram-isotopy.tex): The ladder slides, cap and marked insertion-band induction |
 | GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
 | GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
-| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Does a strong inversion have positive Watson rank over F₂ but identically zero integer graded Euler polynomial? This is equivalent to the full unknotting-number-one Jones counterexample problem. Abstract tangle complexes alone do not realize it. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question |
+| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Does a strong inversion have positive Watson rank over F₂ but identically zero integer graded Euler polynomial? This is equivalent to the full unknotting-number-one Jones counterexample problem. Abstract tangle complexes alone do not realize it. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem |
 | MRC-T4522-EVEN-CONE-MERIDIONAL-GENERATING-NUMBER-FOUR | claim | proved / partial | For K=T(4,5;2,2) and every even n≥2, the least number of meridians generating Gamma_n is exactly four. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, consequences of (T7) for Gamma_2 and all even n |
 | MRC-T4522-TRIVIAL-TANGLE-DECK-SPLITTING-GENUS-THREE | claim | proved / partial | For K=T(4,5;2,2), among Heegaard splittings of the double branched cover preserved on both sides by the actual deck involution and descending to trivial tangles, the minimum genus is three. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, genus-three lift of the four-bridge sphere and exclusion of smaller genus |
 | MRC-RANK-TWO-AFFINE-EQUIVALENCE-THM-EQUIVALENCE | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex: For the fixed onto $S_3$ colouring and $k\ge2$, the original rank-two-form transitive affine certificate in dimension $k$ exists if and only if $h\ge k-1$. Every such transitive image is the full affine group with linear parts fixing $R$ pointwise and inducing $S_3$ on $V/R$; its order is \[ 24\,8^{k-2}. \] For maximal dimension $k=h+1$, the original bound is $h+2=\ell$. | [meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex](meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex): thm:equivalence;line228 |
