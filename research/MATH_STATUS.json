@@ -99328,7 +99328,7 @@
       "id": "arithmetic",
       "title": "Arithmetic fibres, discriminants and restricted-prime sums",
       "summary": "Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.",
-      "status": "Nonzero weighted square-full lines have uniform subpower counts in bounded boxes. Quadratic norm spacing closes the three-factor tail for square-full triples. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. Either two marked lines or sharp four-term abc gives a subpower count at unit radical budget. Truncated Vojta on blowups gives the Mazur counting exponent for 1<lambda<=3. With only two marked lines the square-full asymptotic still needs a saving near W=sqrt(X). Practical finite cutoffs remain open. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets. The signed linear 3-torsion second moment lowers the h3 h5^2 exponent to 3/2. With Pagano’s additional imaginary 5-torsion input, the negative-resolvent dihedral counts in degrees 5 and 10 have orders Y^(1/2) and Y^(1/5), including relative ramification.",
+      "status": "Nonzero weighted square-full lines have uniform subpower counts in bounded boxes. Quadratic norm spacing closes the three-factor tail for square-full triples. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. Either two marked lines or sharp four-term abc gives a subpower count at unit radical budget. Truncated Vojta on blowups gives the Mazur counting exponent for 1<lambda<=3. With only two marked lines the square-full asymptotic still needs a saving near W=sqrt(X). Practical finite cutoffs remain open. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets. The signed linear 3-torsion second moment lowers the h3 h5^2 exponent to 3/2. With Pagano’s additional imaginary 5-torsion input, the negative-resolvent dihedral counts in degrees 5 and 10 have orders Y^(1/2) and Y^(1/5), including relative ramification. The normalized sixth zeta moment has lower limit exceeding 41.8019420743949853186 by a degree-19 certificate using Wang’s criterion. A one-sided marked correlation would give an additional contribution from a new test.",
       "readme": "arithmetic/README.md",
       "results": [
         {
@@ -104547,6 +104547,37 @@
           "verification_note": "Internal written reduction and separate source/application review only. The averaged remainder and the sixth-moment asymptotic remain OPEN. Exact polynomial and rational swap checks establish finite main-term identities, not an infinite error estimate. No external human review, formal verification or novel solution claim.",
           "dependency_coverage": "partial",
           "graph_scope_note": "Ng v3 AFE and explicit-main calculation imply the sixth-zeta-moment leading term from one signed, exact-kernel, full-main averaged d3 remainder SM.15. New unknown arithmetic input uses d3 at zero complex shifts only, with cancellation over additive shifts and dyadic scales. This is a proved conditional implication/classical application; the residual and moment remain unproved. Exact total/diagonal/offdiagonal coefficients are42,19683/256,-8931/256 times a3/9!."
+        },
+        {
+          "id": "ARITH-ZETA-SIXTH-LOWER-BOUND",
+          "title": "Sixth zeta moment lower bound from a degree-19 certificate",
+          "state": "proved",
+          "scope": "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open.",
+          "canonical_source": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+          "checker": "arithmetic/verify_sixth_zeta_lower_bound.py",
+          "artifact_hash": "sha256:3f84584ad479edb47b29f199f74e597910f480e991d0f422686423d0b78d826d",
+          "evidence": [
+            "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+            "arithmetic/verify_sixth_zeta_lower_bound.py",
+            "arithmetic/sixth_zeta_gram.json.xz",
+            "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf"
+          ],
+          "proof_type": "written with exact rational certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open.",
+          "bounds": [
+            {
+              "quantity": "normalized-sixth-zeta-moment-liminf",
+              "domain": "Riemann zeta on the critical line, integral from 0 to T divided by a3 T (log T)^9 / 9!, T tending to infinity",
+              "sense": "lower",
+              "expression": "418019420743949853186/10000000000000000000"
+            }
+          ]
         },
         {
           "id": "ARITH-PRIME-THREE-MOD-FOUR-SUMS",
@@ -188737,6 +188768,12 @@
           "source": "arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md"
         },
         {
+          "node": "GAP-ZETA-SIXTH-MARKED-DIRECTION",
+          "kind": "mathematical",
+          "question": "On one compact fifth-cell patch with AD just above sqrt(T), prove the one-sided estimate (10) at zero spectral shifts for one nonnegative profile. The full shifted estimate (7) would give the whole patch and its reflection.",
+          "source": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md"
+        },
+        {
           "node": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
           "kind": "mathematical",
           "question": "Prove the prescribed-shift-one squared-Delta asymptotic. The constant, unconditional signed-divisor truncation and exact large-divisor remainder reduction are written; the combined signed remainder remains open. The weighted marked comparison only handles bounded invariant self-case factors under G and ideal inputs. The rough mean is established. The individual prime estimate is conditional on the GLn pieces statement. Weighted tails and full comparison remain open.",
@@ -190936,7 +190973,8 @@
         "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
-        "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
+        "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
+        "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -191019,6 +191057,7 @@
         "GAP-BINARY-GENERAL-SEMIGROUP-LEADING",
         "GAP-C12-POINTWISE-LEADING",
         "GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER",
+        "GAP-ZETA-SIXTH-MARKED-DIRECTION",
         "GAP-HECKE-WEIGHTED-FULL-COMPARISON",
         "ARITH-SQUARED-HECKE-FIXED-SHIFT",
         "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
@@ -564294,6 +564333,135 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "external",
+        "kind": "claim",
+        "status": "proved",
+        "evidence_type": "external_proof_module",
+        "id": "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+        "title": "Wang’s polynomial criterion on the trace hyperplane",
+        "scope": "For any finite real polynomial lists satisfying Wang v2 (8) on sum Xi=0, (9) gives the normalized sixth-moment liminf bound using E star. Includes the selected-scale positivity and profile formula used in the application. No restriction to degree 17.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
+            "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
+            "locator": "Proposition 7.1, equations (8) and (9), Sections 2-6 including Proposition 6.1 and Appendices A.1-A.7 and B.3"
+          }
+        ],
+        "citation": "Qihang Wang, A sharper lower bound for the sixth moment of the Riemann zeta function, arXiv:2612.15262v2, 28 December 2026.",
+        "assessment": "Inspected theorem, normalization, support and proof interfaces. Imported analytic theorem with partial dependency coverage."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "external",
+        "kind": "claim",
+        "status": "proved",
+        "evidence_type": "external_proof_module",
+        "id": "EXT-OKAF-SIXTH-MARKED-INPUTS",
+        "title": "Marked-test identities and pre-spectral portions of the sixth-moment pairing",
+        "scope": "OKAF divisor factorization, four-edge limit, Ramanujan Gram bound with r-1<k<r/2, marked cubic synthesis, arcs, full polar residues and four-shift character decomposition. Only the support-independent proof steps described in Sections 2-4 are imported. Theorem 39 requires positive spread margin and does not apply on the new box.",
+        "sources": [
+          {
+            "path": "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
+            "sha256": "ae5eeae55bbb1f9fa1abaac76c63e1e7baa9871537f15441f5bb608266639c5d",
+            "locator": "Definition 24, Lemmas 27-29, Propositions 30 and 32, Lemmas 34-37, Theorem 39 and Section 5.5.7, equations (15) and (44), proofs of Propositions 68, 80 and 81"
+          }
+        ],
+        "citation": "Charles O’Neill, Max Kirkby, Astra and Fable, An improved lower bound for the sixth moment of the Riemann zeta function, 24 November 2026.",
+        "assessment": "Internal proof-interface review. Selected-scale norm bounds come from Wang. No extension of the spectral theorem is assumed."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-ZETA-SIXTH-GRAM-19",
+        "title": "Exact degree-19 sixth-moment Gram certificate",
+        "scope": "The four specified rational matrices are positive definite, obey the permutation identity modulo trace through degree 38 and give certificate value strictly between 41.8019420743949853186 and 41.8019420743949853187 under the explicit profile and region formulas. The box and reflection cost lies between 4.0981751759e-9 and 4.0981751760e-9.",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+            "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+            "locator": "Section 1, Lemma SixthMomentGramCertificate, normalization and finite verification"
+          },
+          {
+            "path": "arithmetic/verify_sixth_zeta_lower_bound.py",
+            "sha256": "3f84584ad479edb47b29f199f74e597910f480e991d0f422686423d0b78d826d",
+            "locator": "Entire exact verifier including the trace, two fans and separate box calculation"
+          },
+          {
+            "path": "arithmetic/sixth_zeta_gram.json.xz",
+            "sha256": "eefd2bbf9636bd65a9a3cf719f24f95bc08a44fd32d2e6eb561e3d58784a933d",
+            "locator": "Complete XZ-compressed JSON integer denominator and four lower triangles"
+          },
+          {
+            "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
+            "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
+            "locator": "Proposition 6.1, Appendices A.7 and B, especially equation (10)"
+          }
+        ],
+        "assessment": "Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-ZETA-SIXTH-MARKED-CRITERIA",
+        "title": "A marked pairing criterion and a single real direction for a further gain",
+        "scope": "On box (3), the signed sum (7) for each fixed profile and distinct imaginary triple suffices for the Lemma 2.1 enlargement with reflection. Already (10) on one nonnegative profile yields at least (11) beyond the exact certificate. Both are implications with open arithmetic hypotheses.",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+            "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+            "locator": "Sections 2-5, Propositions MarkedPairingCriterion and OneMarkedDirection"
+          }
+        ],
+        "assessment": "Internal analytic implication only. No signed sum bound is inferred from November SM.15."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "id": "GAP-ZETA-SIXTH-MARKED-DIRECTION",
+        "origin": "internal",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "title": "One signed marked correlation just past the spread face",
+        "scope": "Prove (10) for some nonzero smooth nonnegative profile compact in box (3) and fixed 0<=c<1 on all indicated selected scales and windows, with full coalesced polar subtraction in (6). The same profile and constant must work throughout.",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+            "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+            "locator": "Sections 2-4, equations (3)-(8) and (10)"
+          }
+        ],
+        "next_action": "Retain the sign over coprime numerators, marked moduli and scales in the real part at u=0. The regular cuspidal majorant in (4) loses T^delta even for the first Mobius label."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "id": "GOAL-ZETA-SIXTH-MARKED-GAIN",
+        "origin": "internal",
+        "kind": "goal",
+        "status": "open",
+        "evidence_type": "mathematical_goal",
+        "title": "Positive mixed pairing on one new fifth-cell direction",
+        "scope": "For some fixed nonzero smooth nonnegative profile in (3), show that the real normalized pairing of zeta cubed with its marked test has lower limit at least a fixed positive multiple of J_psi on every selected scale and window. This suffices for (11) using the stated matrices.",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+            "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+            "locator": "Sections 1 and 4, extra gain (11)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -869483,6 +869651,55 @@
           "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
           "locator": "Proposition (Nonrigid replacements)."
         }
+      },
+      {
+        "id": "ZETA-SIXTH-LOWER-FROM-GRAM-19",
+        "premises": [
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+          "ARITH-ZETA-SIXTH-GRAM-19"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-LOWER-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+          "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+          "locator": "Section 1, Theorem SixthMomentLowerBound and factorization applying Wang (8)-(9)"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Wang’s criterion and the finite rational certificate suffice unconditionally. No new arithmetic estimate used."
+      },
+      {
+        "id": "ZETA-SIXTH-MARKED-REDUCTIONS",
+        "premises": [
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+          "EXT-OKAF-SIXTH-MARKED-INPUTS",
+          "ARITH-ZETA-SIXTH-GRAM-19"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-MARKED-CRITERIA",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+          "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+          "locator": "Sections 2-4, support checks, polar limit, row extension and one-direction positivity"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "The implications use the checked profile, positivity and local norm hypotheses. Their new arithmetic estimates remain open."
+      },
+      {
+        "id": "ZETA-SIXTH-GAIN-FROM-ONE-DIRECTION",
+        "premises": [
+          "ARITH-ZETA-SIXTH-MARKED-CRITERIA",
+          "GAP-ZETA-SIXTH-MARKED-DIRECTION"
+        ],
+        "conclusion": "GOAL-ZETA-SIXTH-MARKED-GAIN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+          "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+          "locator": "Section 4, equations (10)-(11)"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "Only conditional on the open one-sided estimate. No implication to the full asymptotic."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -981206,6 +981423,22 @@
                 "GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC",
                 "GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER"
               ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+              "locator": "Sections 2-4, marked identities and the support analysis of the signed theorem",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-OKAF-SIXTH-MARKED-INPUTS",
+                "ARITH-ZETA-SIXTH-MARKED-CRITERIA"
+              ]
+            }
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
+              "sha256": "ae5eeae55bbb1f9fa1abaac76c63e1e7baa9871537f15441f5bb608266639c5d",
+              "locator": "Definition 24, Lemmas 27-29, Propositions 30 and 32, Lemmas 34-37, Theorem 39 and Section 5.5.7, equations (15) and (44), proofs of Propositions 68, 80 and 81"
             }
           ]
         },
@@ -1020085,6 +1020318,72 @@
           ],
           "verification": "source_read",
           "verification_basis": "Compared the two canonical graph6 records by explicit permutations. Tested all ten nonempty files, pinned by SHA-256 in the driver."
+        },
+        {
+          "id": "REF-WANG-SIXTH-V2",
+          "title": "A sharper lower bound for the sixth moment of the Riemann zeta function",
+          "citation": "Qihang Wang, A sharper lower bound for the sixth moment of the Riemann zeta function, arXiv:2612.15262v2, 28 December 2026.",
+          "identifiers": {
+            "arxiv": "2612.15262v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.15262v2",
+            "https://arxiv.org/src/2612.15262v2"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
+              "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
+              "locator": "Proposition 7.1, equations (8) and (9), Sections 2-6 including Proposition 6.1 and Appendices A.1-A.7 and B.3"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+              "locator": "Sections 1-4, polynomial identity, weighted chamber cost, projection and selected scales",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+                "ARITH-ZETA-SIXTH-GRAM-19",
+                "ARITH-ZETA-SIXTH-LOWER-BOUND",
+                "ARITH-ZETA-SIXTH-MARKED-CRITERIA"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 7.1 and proof, Sections 2-6, 8 and Apps. A and B including exact profile transformation. The degree-19 input is checked separately."
+        },
+        {
+          "id": "REF-GEWU-SIXTH-24867587",
+          "title": "A lower bound for the sixth moment of the Riemann zeta function",
+          "citation": "GeWu SciLab, Zenodo 24867587, 2026.",
+          "identifiers": {
+            "doi": "10.5281/zenodo.24867587"
+          },
+          "urls": [
+            "https://zenodo.org/records/24867587/files/zeta-sixth-moment.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/gewu-sixth-moment-24867587.pdf",
+              "sha256": "b071881541dfa59369e008f91287e61f17bd14b7cde97ee8f5be2d5337e8deca",
+              "locator": "Proposition 4.1 and Section 4.2, pages 43-45, direct marked caps"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+              "locator": "Section 2, comparison with the later affine caps",
+              "role": "context",
+              "nodes": [
+                "GAP-ZETA-SIXTH-MARKED-DIRECTION"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected Proposition 4.1, Section 4.2 and support margins. Used only for comparison."
         }
       ],
       "internal_citations": [
@@ -1032451,6 +1032750,44 @@
           "inspection_scope": "Checked the full-order convention, erratum, finite quotient statement, period action and determinant normalization.",
           "novelty_limit": "The period method and use of cohomological congruences are classical. These comparisons do not establish priority for (1)–(2).",
           "remaining_obligation": "Independent review of the congruence transfer and a wider priority check remain open."
+        },
+        {
+          "id": "REVIEW-WANG-SIXTH-GRAM-19",
+          "title": "Wang’s general polynomial criterion and fifth-cell loss",
+          "nodes": [
+            "ARITH-ZETA-SIXTH-LOWER-BOUND",
+            "ARITH-ZETA-SIXTH-GRAM-19",
+            "ARITH-ZETA-SIXTH-MARKED-CRITERIA"
+          ],
+          "relation": "classical_method",
+          "application": "Use higher-degree matrices with the same trace identity and arithmetic region. Section 4 also isolates a single sufficient one-sided estimate.",
+          "novelty_limit": "The analytic criterion, cells and profile transform are Wang’s. The exact witness improves his v2 value. No priority claim.",
+          "remaining_obligation": "The spectral estimate on the new patch and the full moment asymptotic remain open.",
+          "inspection_scope": "Wang v2 Proposition 7.1 and proof, Lemma 7.2, Section 8, Appendices A-B and OKAF marked and spectral interfaces.",
+          "references": [
+            {
+              "paper_id": "REF-WANG-SIXTH-V2",
+              "locator": "Proposition 7.1, equations (8) and (9), Sections 2-6 including Proposition 6.1 and Appendices A.1-A.7 and B.3",
+              "statement": "Any finite polynomial certificate satisfying (8) gives the lower bound (9)."
+            },
+            {
+              "paper_id": "REF-DAG-ZETA-PROJECTION",
+              "locator": "Definition 24, Lemmas 27-29, Propositions 30 and 32, Lemmas 34-37, Theorem 39 and Section 5.5.7, equations (15) and (44), proofs of Propositions 68, 80 and 81",
+              "statement": "The signed theorem saves a power for p_sp>0 on compact exponent sets. The opposite sign occurs in box (3)."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
+              "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
+              "locator": "Proposition 7.1, equations (8) and (9), Sections 2-6 including Proposition 6.1 and Appendices A.1-A.7 and B.3"
+            },
+            {
+              "path": "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
+              "sha256": "ae5eeae55bbb1f9fa1abaac76c63e1e7baa9871537f15441f5bb608266639c5d",
+              "locator": "Definition 24, Lemmas 27-29, Propositions 30 and 32, Lemmas 34-37, Theorem 39 and Section 5.5.7, equations (15) and (44), proofs of Propositions 68, 80 and 81"
+            }
+          ]
         }
       ]
     },
@@ -1399467,6 +1399804,125 @@
           "gaps": [],
           "explanation": "Edition hashes, verification scope and remaining specialist review.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md",
+          "sha256": "237c3838a403ac534d8d8ae99b3c81d545f6da8c1ebfc145bfab845b5d72bc89",
+          "claims": [
+            "ARITH-ZETA-SIXTH-LOWER-BOUND",
+            "ARITH-ZETA-SIXTH-GRAM-19",
+            "ARITH-ZETA-SIXTH-MARKED-CRITERIA",
+            "GOAL-ZETA-SIXTH-MARKED-GAIN"
+          ],
+          "dependencies": [
+            "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+            "EXT-OKAF-SIXTH-MARKED-INPUTS"
+          ],
+          "gaps": [
+            "GAP-ZETA-SIXTH-MARKED-DIRECTION"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem SixthMomentLowerBound.** Using Wang's unconditional",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem SixthMomentLowerBound.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-LOWER-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma SixthMomentGramCertificate.** All four \\(A_{ce}\\) are",
+              "kind": "lemma",
+              "line": 43,
+              "title": "Lemma SixthMomentGramCertificate.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-GRAM-19"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition MarkedPairingCriterion.** A sufficient missing estimate",
+              "kind": "proposition",
+              "line": 359,
+              "title": "Proposition MarkedPairingCriterion.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-MARKED-CRITERIA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition OneMarkedDirection.** Fix just one nonzero nonnegative",
+              "kind": "proposition",
+              "line": 461,
+              "title": "Proposition OneMarkedDirection.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-MARKED-CRITERIA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Exact lower bound and separate sufficient estimates for further improvement in the fifth cell."
+        },
+        {
+          "path": "arithmetic/verify_sixth_zeta_lower_bound.py",
+          "sha256": "3f84584ad479edb47b29f199f74e597910f480e991d0f422686423d0b78d826d",
+          "claims": [
+            "ARITH-ZETA-SIXTH-GRAM-19"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Integer and rational verification of positivity, trace identity, all costs and the reflected patch."
+        },
+        {
+          "path": "arithmetic/sixth_zeta_gram.json.xz",
+          "sha256": "eefd2bbf9636bd65a9a3cf719f24f95bc08a44fd32d2e6eb561e3d58784a933d",
+          "claims": [
+            "ARITH-ZETA-SIXTH-GRAM-19"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact rational degree-19 Gram matrices, including their common denominator."
+        },
+        {
+          "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
+          "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
+          "claims": [
+            "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Pinned v2 analytic criterion, profile transform and cell geometry."
+        },
+        {
+          "path": "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
+          "sha256": "ae5eeae55bbb1f9fa1abaac76c63e1e7baa9871537f15441f5bb608266639c5d",
+          "claims": [
+            "EXT-OKAF-SIXTH-MARKED-INPUTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Marked weights, norm, arc and polar calculations and comparison at the spectral boundary."
+        },
+        {
+          "path": "arithmetic/sources/gewu-sixth-moment-24867587.pdf",
+          "sha256": "b071881541dfa59369e008f91287e61f17bd14b7cde97ee8f5be2d5337e8deca",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Direct envelope comparison with the surviving fifth cell."
         }
       ]
     },

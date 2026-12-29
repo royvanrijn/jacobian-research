@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24191 claim/source nodes, 19116 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22899.
+The graph contains 24198 claim/source nodes, 19119 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 977; proved: 22904.
 
-The complete endpoint inventory contains 1181 records. Curated topic obligation lists omit 156 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1183 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 22 | 3 | 3 | 16 | 4 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 651 | 151 | 3 | 497 | 67 | 309 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 653 | 151 | 3 | 499 | 68 | 309 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1181 | 314 | 30 | 837 | 156 | 476 |
+| **Distinct endpoints** | 1183 | 314 | 30 | 839 | 157 | 476 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9063,7 +9063,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 428 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 429 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9731,6 +9731,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 
+**Authored scope assessment:** For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -9942,6 +9944,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-REFLECTED-PRIME-GAUSSIAN-NORM-MAJOR-ARCS](arithmetic/PRIME_PLUS_GAUSSIAN_NORM.md) | proved | partial | none in declared routes |
 | [ARITH-REFLECTED-PRIME-GAUSSIAN-NORM-EVERY-TARGET](arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-AVERAGED-REDUCTION](arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md) | proved | partial | none in declared routes |
+| [ARITH-ZETA-SIXTH-LOWER-BOUND](arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-FOUR-SUMS](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-TEN-SUMS](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md) | proved | partial | none in declared routes |
 | [ARITH-SPARSE-ARITHMETIC-MODEL-COMPARISON](arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md) | proved | partial | none in declared routes |
@@ -13766,6 +13769,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-PRIME-AP-BINARY-EVERY-TARGET | mathematical | open | partial | For every fixed even L>=4, is every sufficiently large N congruent to 2 modulo L a sum of two actual primes congruent to 1 modulo L? Equivalently, is the asymptotic basis order of these primes with zero padding L+1? | GAP-PRIME-AP-BINARY-EVERY-TARGET (open) |
 | GAP-PRIMITIVE-NORM-EXACT-56 | mathematical | open | partial | Proveorrefute globalcompleteness ofthe118admissibleexceptionsinCN4Finite. Everytarget2..2^24 isclassified, largestexception8876, andeventualN J_-56(N)/logN countsareproved; nonumericalcutoff provesabsenceoffurtherexceptionsabove2^24. Individualmillion-indexaudits donotclose thisbinarygap. | GAP-PRIMITIVE-NORM-EXACT-56 (open) |
 | GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY | mathematical | open | partial | Prove C.2 for the original unrestricted actual centered-model coefficients on Z<\|t\|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate. | GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY (open) |
+| GAP-ZETA-SIXTH-MARKED-DIRECTION | mathematical | open | partial | Prove (10) for some nonzero smooth nonnegative profile compact in box (3) and fixed 0<=c<1 on all indicated selected scales and windows, with full coalesced polar subtraction in (6). The same profile and constant must work throughout. | GAP-ZETA-SIXTH-MARKED-DIRECTION (open) |
 | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER | mathematical | open | partial | For every fixed smooth positive-time test phi, prove SM.15: 2 sum_(M,N in B_T) T/sqrt(MN) sum_(r!=0)[A_r[F_MN]-M_r[F_MN]]=o(Tlog^9T), with exact gamma/time kernel SM.6, full unshifted double-residue main SM.13 and signed summation over all shifts/scales. No absolute values inside. This estimate is OPEN. | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER (open) |
 | GOAL-ARITH-CONTI-GRAF-LOCAL-V1 | goal | falsified | partial | All admissible Qp parameters with v(L+L′)≥−C give opposite-sign trace congruence through 1−v(L) in the standard semistable normalization. CG-L contradicts this already at (5,4). | none in declared routes |
 | GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND | goal | open | partial | Is there one bound independent of genus for the number of nonsimple smooth specializations of y²=f(x)(x−t) for all complex squarefree f of degree at least six? | GOAL-ARITH-EEHK-ABSOLUTE-COMPLEX-BOUND (open) |
@@ -13980,6 +13984,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION | mathematical | proved / discharged | partial | The explicit smooth degree-seven curve y^2=-2582630848*x^7+208927682544*x^6-824713407924*x^5+834992995021*x^4-1233258180*x^3+3062100*x^2+8000*x has a geometrically simple Jacobian over Q with EXACT full rational torsion (Z/6)^2. Two ramified marked cubic norm identities give independent three-torsion and rational branch points 0,2,infinity give two-rank two. Good-prime orders 1584,7128,84996 at11,19,43 have gcd36. Irreducible P11 and a complete root-of-unity-ratio exclusion certify absolute simplicity. The Mordell-Weil rank and entire Sha are not determined. This realizes the [6,6] exception in the inspected MR2023 statement; historical priority and external review are separate. HG17 also proves infinitely many geometric curve classes. | none in declared routes |
 | GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC | goal | open | partial | Integral_0^T \|zeta(1/2+it)\|^6 dt ~42*a3*T*(logT)^9/9!, a3=product_p(1-1/p)^4(1+4/p+1/p^2). No proof is supplied; one sufficient exact averaged remainder is SM.15. | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER (open) |
 | GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC | goal | proved | partial | Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family. | none in declared routes |
+| GOAL-ZETA-SIXTH-MARKED-GAIN | goal | open | partial | For some fixed nonzero smooth nonnegative profile in (3), show that the real normalized pairing of zeta cubed with its marked test has lower limit at least a fixed positive multiple of J_psi on every selected scale and window. This suffices for (11) using the stated matrices. | GAP-ZETA-SIXTH-MARKED-DIRECTION (open) |
 | GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE | mathematical | open | partial | Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000. Separate conditional exclusions use the An manuscript, the An Lean development or the strict binomial test. | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open); ERDOS137-WIDTH-THREE-AND-ERDOS366-SQUARE-SUCCESSOR (open) |
 | GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL | mathematical | open | partial | Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<2^456 (and n+1<2^172 for n cube-full), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well. | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open); ERDOS137-WIDTH-THREE-AND-ERDOS366-SQUARE-SUCCESSOR (open) |
 | GAP-C12-POINTWISE-LEADING | mathematical | proved / discharged | partial | B.12 holds for all sufficiently largeN2mod12, with explicitconstant12*c12^2*C_E*J_E(N) and scaleN/log^(3/2)N; other residueclasses have zero count. Supplied through the generic splitting theorem and inspected imported inputs. | none in declared routes |
@@ -14662,7 +14667,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9117 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9124 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
