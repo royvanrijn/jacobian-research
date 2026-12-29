@@ -186420,6 +186420,85 @@
           "verification_note": "Internal proof via Chenevier at the finite stages and uniform convergence. No semistability or crystallinity assertion for the limit."
         },
         {
+          "id": "ARITH-MAZUR-CRYSTALLINE-TWO-TRACES",
+          "title": "Exact conductor tests at 3 and 5 for dyadic newforms",
+          "state": "proved",
+          "scope": "MC2. In every weight k≥2 with trivial character and primitive level 2ⁿ, the depths v₂(aℓ−1−ℓ^(k−1)) at 3,5 are ≥7 for n=0,1 and exactly 5,7 for n=3. At n=4 the depth at 3 is 3. For n≥5 the depth is 2^(4−ceil(n/2)) at 3 for odd n or 5 for even n. Every n≥3 fails the twisted level-one trace and determinant test modulo 128.",
+          "canonical_source": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "checker": "arithmetic/check_mazur_two.py",
+          "artifact_hash": "sha256:ecd68ee77b5f32e604d0f241521a06be79c8cde24a78938b8f671ca833a6d5a0",
+          "evidence": [
+            "arithmetic/check_mazur_two.py",
+            "arithmetic/check_mazur_two.gp"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+              "locator": "MC2, (1)–(11), small levels, signed periods and the two boundary reductions"
+            }
+          ],
+          "verification_note": "Internal exact calculations and written proof across weights and conductors. The GP comparison on 63 spaces is a separate control. No level-four depth formula.",
+          "bounds": [
+            {
+              "quantity": "depth at 3",
+              "domain": "primitive level eight, all dyadic embeddings and even weights at least two, trivial character, a₃−1−3^(k−1)",
+              "sense": "exact",
+              "value": 5
+            },
+            {
+              "quantity": "depth at 5",
+              "domain": "primitive level eight, all dyadic embeddings and even weights at least two, trivial character, a₅−1−5^(k−1)",
+              "sense": "exact",
+              "value": 7
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_mazur_two.gp",
+              "sha256": "814be01d94e5d2e0c79d2aeb15e788302c90fe5cc79cdc721227d9a825654de2"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAZUR-CRYSTALLINE-TWO",
+          "title": "Mazur’s crystalline closure conjecture for N=1 and p=2",
+          "state": "proved",
+          "scope": "MC2.1. At N=1 and p=2 every classical cuspidal point in the dyadic closure of the crystalline locus has trivial nebentype and primitive level dividing four, hence is tamely potentially semistable. No weight or coefficient ramification bound. Agreement of traces and determinants at 3 and 5 modulo 128 with one odd crystalline point suffices.",
+          "canonical_source": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+              "locator": "MC2.1, From the trace test to crystalline closure, and the level-eight sharpness example"
+            }
+          ],
+          "verification_note": "Internal proof using the October 2026 Fontaine–Mazur preprint for arbitrary irreducible crystalline approximants. MC2 for modular approximants is independent of it. No converse, other prime or other tame level asserted.",
+          "bounds": [
+            {
+              "quantity": "least uniform modulus among powers of two",
+              "domain": "traces and determinants at 3 and 5 against odd crystalline representations unramified outside two, testing classical cuspidal points at N=1 and p=2 for tame potential semistability",
+              "sense": "exact",
+              "value": 128
+            }
+          ]
+        },
+        {
           "id": "ARITH-GOUVEA-MAZUR-TWO",
           "title": "Exact Gouvêa–Mazur stability threshold at two",
           "state": "proved",
@@ -189988,6 +190067,12 @@
           "source": "arithmetic/THREE_FAMILY_LIMIT.md"
         },
         {
+          "node": "VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO",
+          "kind": "verification",
+          "question": "Independently audit MC2 and MC2.1. Check both character spaces, period action, weighted reordering, boundary reductions at 16 and 32, the four-value sharpness example and the modularity and conductor inputs. Replay both checks.",
+          "source": "arithmetic/MAZUR_CRYSTALLINE_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
           "kind": "verification",
           "question": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
@@ -190584,6 +190669,7 @@
         "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
         "For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.",
         "CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.",
+        "MC2 separates every primitive dyadic level exponent ≥3 from twisted level one by two traces and determinant modulo 128. MC2.1 gives Mazur’s tame conclusion at N=1, p=2 using the October 2026 modularity preprint for the full crystalline locus. The modulus is sharp for the four specified values. Independent review remains open.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
@@ -191099,6 +191185,7 @@
         "VERIFY-ARITH-KRW-TWO-LIMIT",
         "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY",
         "VERIFY-ARITH-THREE-FAMILY-LIMIT",
+        "VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
@@ -558064,6 +558151,185 @@
         "next_action": "Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail."
       },
       {
+        "id": "ARITH-MAZUR-CRYSTALLINE-TWO-SMALL",
+        "title": "Centered Hecke entries at levels two and eight",
+        "scope": "On the two spaces (2) at every weight, both centered operators vanish modulo 128 at level two. At level eight they act by 32 modulo 64 and 128 modulo 256 respectively. The weight-four level-eight form and the fourth Tate twist of Δ match the four values modulo 64.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "The small levels by Fourier expansion, (2)–(3) and the example"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-MAZUR-CRYSTALLINE-TWO-PERIOD",
+        "title": "Hecke action on a nonzero signed period",
+        "scope": "For n≥4 and trivial character a primitive level-2ⁿ eigenvalue at 3 or 5 occurs in the integral period operator (6) on a signed permutation module tensored with a symmetric power.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "Two translations on periods, (4)–(6)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-MAZUR-CRYSTALLINE-TWO-LATTICE",
+        "title": "The two translation differences on the signed lattice",
+        "scope": "For n≥5 the lattice (7) gives invertible reductions of the two differences scaled to costs 1/m and 1/M₀, including the symmetric power. Diagonal corrections satisfy (8)–(9).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "The lattice for growing conductor, (7)–(9)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-MAZUR-CRYSTALLINE-TWO-PACKETS",
+        "title": "Twisted signatures at precision nine",
+        "scope": "KR3 gives 128 level-one triples modulo 512. Varying the cyclotomic exponent gives 3072 distinct triples with the nine indicated depth pairs, counted relative to their shifted weights.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "Filtering the 128 systems, table before (1)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-MODULARITY",
+        "title": "Odd regular dyadic modularity over the rationals",
+        "scope": "OpenAI preprint of 6 October 2026, revision 4eaee875, Theorem 1.1 and §2.1. Continuous irreducible odd dyadic representations of G_Q, finitely ramified and de Rham with distinct Hodge–Tate weights, are modular up to integral Tate twist. Includes scalar residual semisimplification.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "From the trace test to crystalline closure, input 2 and the odd approximant"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR",
+        "title": "Primitive level and Weil–Deligne conductors",
+        "scope": "For classical cuspidal newforms over Q of weight ≥2 the dyadic representation is potentially semistable at two, with Weil–Deligne conductor exponents at every finite prime equal to the primitive level exponents. Use Emerton Theorem 2.3.1, §2.1.2 and §2.5 (5) with Diamond–Im Theorem 12.5.14 at an auxiliary prime.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "From the trace test to crystalline closure, input 1 including monodromy and descent"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CHARACTERS",
+        "title": "Crystalline subquotients and characters over Q₂",
+        "scope": "Berger, IHP 2010, Propositions 31.1–2 and 31.5. Full faithfulness for filtered modules, subquotients, tensor operations and admissibility on the underlying rational representation. The application to rank one over finite coefficient extensions uses the explicit invariant basis in MC2.1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "From the trace test to crystalline closure, weight zero and the Witt vector lift"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO",
+        "title": "Fourier entries and signed path coefficients",
+        "scope": "Exact 32 diagonal and 24 upper Fourier entries for (3), valuations through degree four in (10), and the finite enumeration of shifted triples from the formula (13) of KR3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "The two finite tables, (3), (10) and Evidence and limits"
+          },
+          {
+            "path": "arithmetic/check_mazur_two.py",
+            "sha256": "ecd68ee77b5f32e604d0f241521a06be79c8cde24a78938b8f671ca833a6d5a0",
+            "locator": "packets, small_levels, paths and expansion"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO",
+        "title": "Review the dyadic crystalline closure obstruction",
+        "scope": "Independently audit MC2 and MC2.1. Check both character spaces, period action, weighted reordering, boundary reductions at 16 and 32, the four-value sharpness example and the modularity and conductor inputs. Replay both checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+            "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+            "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/check_mazur_two.py",
+            "sha256": "ecd68ee77b5f32e604d0f241521a06be79c8cde24a78938b8f671ca833a6d5a0",
+            "locator": "Finite identities and rejection controls"
+          },
+          {
+            "path": "arithmetic/check_mazur_two.gp",
+            "sha256": "814be01d94e5d2e0c79d2aeb15e788302c90fe5cc79cdc721227d9a825654de2",
+            "locator": "test and control on the bounded newspaces"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (5)–(11) including the signed cosets and inverse bounds, then check conductor descent and the preprint application separately."
+      },
+      {
         "id": "VERIFY-ARITH-KRW-TWO-LIMIT",
         "title": "Review the eigenform limit, the trace dichotomy and the Galois applications",
         "scope": "Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
@@ -865128,6 +865394,70 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAZUR-CRYSTALLINE-TWO-SMALL",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO"
+        ],
+        "conclusion": "ARITH-MAZUR-CRYSTALLINE-TWO-SMALL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+          "locator": "The small levels by Fourier expansion, (2)–(3) and the example"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAZUR-CRYSTALLINE-TWO-PACKETS",
+        "premises": [
+          "ARITH-KRW-TWO-512",
+          "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO"
+        ],
+        "conclusion": "ARITH-MAZUR-CRYSTALLINE-TWO-PACKETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+          "locator": "Filtering the 128 systems, table before (1)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAZUR-CRYSTALLINE-TWO-TRACES",
+        "premises": [
+          "ARITH-MAZUR-CRYSTALLINE-TWO-SMALL",
+          "ARITH-MAZUR-CRYSTALLINE-TWO-PERIOD",
+          "ARITH-MAZUR-CRYSTALLINE-TWO-LATTICE",
+          "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO"
+        ],
+        "conclusion": "ARITH-MAZUR-CRYSTALLINE-TWO-TRACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+          "locator": "MC2, (1)–(11), small levels, signed periods and the two boundary reductions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAZUR-CRYSTALLINE-TWO",
+        "premises": [
+          "ARITH-MAZUR-CRYSTALLINE-TWO-TRACES",
+          "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-MODULARITY",
+          "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR",
+          "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CHARACTERS"
+        ],
+        "conclusion": "ARITH-MAZUR-CRYSTALLINE-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+          "locator": "MC2.1, From the trace test to crystalline closure, and the level-eight sharpness example"
+        }
+      },
+      {
         "id": "RULE-ARITH-GOUVEA-MAZUR-TWO",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -1006285,10 +1006615,18 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-WEIGHT-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "MC2.1, Theorem 1.1, §2.1 and §8.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-MODULARITY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected Theorems 1.1, 5.1 and 7.1, Lemma 2.2, Table 1, §§2–4 and 6–7, in the pinned PDF (SHA-256 3c8797c7d468cdcccbfedf719c9a758a083954ba3c3005975736eb911d26a636). Rechecked Proposition 3.1, Lemma 3.2 and the proof of Proposition 3.6, Lemmas 3.8–9, Propositions 4.1–2, 4.4 and Lemma 4.6. Compared §6 with Lemma 11.2. The manuscript adapts the method and proves the needed specialization of (26) at the conjugate cubic characters. Lemma 11.1 uses the special-fibre case of Theorem 5.1 at successive closed trace images and proves the component argument directly. Theorem 7.1 alone does not treat vertical curves. The finite auxiliary levels, seed inputs and modularity results remain external. Verified the separate determinant and residual data in Theorem 5.1 on p. 32. Lemma 11.1 now proves the necessary specialization of Lemmas 3.8–9 using the lifts of three-cycles, the dyadic logarithms of units in abelian two-extensions and the tame inertia relation. The tree proof replaces direct use of Proposition 4.4 for these blocks. Compared its inputs with Propositions 4.1 and 4.2 and the dimension used in (17) on p. 37. Theorem 5.1 is still external. Checked parameters and central degrees in Proposition 4.1 and pp. 27–28 of the proof of Proposition 4.2. The article now derives (Act) and (Prod) using only the classical comparison there and the one-place compact equivalences. The density and unitary completion claims are inputs. Compared Proposition 3.1 and Lemma 3.2 on pp. 10–12 with the determinant-one trace equations and the formal dimension estimate in the two transitive cases. Lemma 11.1 now proves these steps directly in characteristic two. Compared the proof of Theorem 5.1 with the finite quotients in Lemmas 5.2–3 and equations (13)–(18), especially the old composite in (13), the actual action in (16), and type congruence in (17). Lemma 11.4 now deduces the vertical case from these finite stages without the patched modules. Its length estimate repeats the fixed-quotient argument of (19) uniformly for sums. This is not an independent verification of the finite-level inputs or of Theorem 1.1. Rechecked the matching generic points in (9)–(10), the common reductions and compatible variable-determinant maps, and Lemma 4.5(3) with the sign actions on p. 38. The mixed-characteristic proof uses the incidence locally on a reduced horizontal component. It does not infer that the raw special fibre is reduced. Compared the exact claims in Lemma 4.5(1)–(2) and (15)–(18) with the direct diamond and edge calculation for trivial centre. This uses Proposition 4.1 and graph completion in Lemma 3.4 with the initial coefficient ring already containing i. The separate argument for general determinants retains the claims of §5.2. Rechecked (6) on p. 18 and Proposition 3.10(1) on p. 19. For the direct support step the real and dyadic calculation uses the two primary normality inputs before enhancement. The subsequent argument on raw tame factors proves the type-i assertion already on the full ring. The general propagation argument retains its separate hypotheses on the type-one components. Rechecked Lemmas 5.2–3 on pp. 33–36. The proof in Lemma 11.4 now uses the first-order trace on the tower kernel. Two scalar classes survive, the generator count is exact, and an extra cyclotomic level gives the entire exponent n for the twisting quotient. The supplementary argument also fixes both old composites with the same reductions. Checked Lemmas 3.4, 3.9 and 4.6 on pp. 13–14, 17–18 and 32. The direct proof supplies the graph completion at a curve and the local extensions and uniform inertia control. At trivial centre (Eight) and (Gram) give the density and level transfer used directly in the paper. Lemma 4.6 remains assumed in the separate full germ statement. The one-place comparison on pp. 27–28 is derived at (Order) from Berger, CDP and PT. The alternative appeal to Theorem 1.1 retains its proof dependencies. Compared §§5 and 7–8 with the direct argument at trivial centre in the article. At direct sums the article applies the bounded trace operator to a truncated curve. For (Line) compare the disk calculation in §8.2.",
+          "verification_basis": "Inspected Theorems 1.1, 5.1 and 7.1, Lemma 2.2, Table 1, §§2–4 and 6–7, in the pinned PDF (SHA-256 3c8797c7d468cdcccbfedf719c9a758a083954ba3c3005975736eb911d26a636). Rechecked Proposition 3.1, Lemma 3.2 and the proof of Proposition 3.6, Lemmas 3.8–9, Propositions 4.1–2, 4.4 and Lemma 4.6. Compared §6 with Lemma 11.2. The manuscript adapts the method and proves the needed specialization of (26) at the conjugate cubic characters. Lemma 11.1 uses the special-fibre case of Theorem 5.1 at successive closed trace images and proves the component argument directly. Theorem 7.1 alone does not treat vertical curves. The finite auxiliary levels, seed inputs and modularity results remain external. Verified the separate determinant and residual data in Theorem 5.1 on p. 32. Lemma 11.1 now proves the necessary specialization of Lemmas 3.8–9 using the lifts of three-cycles, the dyadic logarithms of units in abelian two-extensions and the tame inertia relation. The tree proof replaces direct use of Proposition 4.4 for these blocks. Compared its inputs with Propositions 4.1 and 4.2 and the dimension used in (17) on p. 37. Theorem 5.1 is still external. Checked parameters and central degrees in Proposition 4.1 and pp. 27–28 of the proof of Proposition 4.2. The article now derives (Act) and (Prod) using only the classical comparison there and the one-place compact equivalences. The density and unitary completion claims are inputs. Compared Proposition 3.1 and Lemma 3.2 on pp. 10–12 with the determinant-one trace equations and the formal dimension estimate in the two transitive cases. Lemma 11.1 now proves these steps directly in characteristic two. Compared the proof of Theorem 5.1 with the finite quotients in Lemmas 5.2–3 and equations (13)–(18), especially the old composite in (13), the actual action in (16), and type congruence in (17). Lemma 11.4 now deduces the vertical case from these finite stages without the patched modules. Its length estimate repeats the fixed-quotient argument of (19) uniformly for sums. This is not an independent verification of the finite-level inputs or of Theorem 1.1. Rechecked the matching generic points in (9)–(10), the common reductions and compatible variable-determinant maps, and Lemma 4.5(3) with the sign actions on p. 38. The mixed-characteristic proof uses the incidence locally on a reduced horizontal component. It does not infer that the raw special fibre is reduced. Compared the exact claims in Lemma 4.5(1)–(2) and (15)–(18) with the direct diamond and edge calculation for trivial centre. This uses Proposition 4.1 and graph completion in Lemma 3.4 with the initial coefficient ring already containing i. The separate argument for general determinants retains the claims of §5.2. Rechecked (6) on p. 18 and Proposition 3.10(1) on p. 19. For the direct support step the real and dyadic calculation uses the two primary normality inputs before enhancement. The subsequent argument on raw tame factors proves the type-i assertion already on the full ring. The general propagation argument retains its separate hypotheses on the type-one components. Rechecked Lemmas 5.2–3 on pp. 33–36. The proof in Lemma 11.4 now uses the first-order trace on the tower kernel. Two scalar classes survive, the generator count is exact, and an extra cyclotomic level gives the entire exponent n for the twisting quotient. The supplementary argument also fixes both old composites with the same reductions. Checked Lemmas 3.4, 3.9 and 4.6 on pp. 13–14, 17–18 and 32. The direct proof supplies the graph completion at a curve and the local extensions and uniform inertia control. At trivial centre (Eight) and (Gram) give the density and level transfer used directly in the paper. Lemma 4.6 remains assumed in the separate full germ statement. The one-place comparison on pp. 27–28 is derived at (Order) from Berger, CDP and PT. The alternative appeal to Theorem 1.1 retains its proof dependencies. Compared §§5 and 7–8 with the direct argument at trivial centre in the article. At direct sums the article applies the bounded trace operator to a truncated curve. For (Line) compare the disk calculation in §8.2. For MC2.1 checked the full residual scope of Theorem 1.1, the arithmetic normalization and the final modularity argument. Used as a preprint input.",
           "local_sources": []
         },
         {
@@ -1013089,6 +1013427,14 @@
                 "EXT-HECKE-WATKINS-CLASSICAL-PARAMETERS",
                 "ARITH-HECKE-WATKINS-CLASSICAL-MONODROMY"
               ]
+            },
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "MC2.1, §§2.1.2–2.3, Theorem 2.3.1 and §2.5 (5) with the attribution to Carayol and Saito",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1016066,14 +1016412,15 @@
         {
           "id": "REF-MAEDA-CALEGARI-EMERTON",
           "title": "The Hecke Algebra Tₖ has Large Index",
-          "citation": "F. Calegari and M. Emerton, arXiv:math/0311367v1, Theorem 2.1.",
+          "citation": "F. Calegari and M. Emerton, arXiv:math/0311367v1, Theorem 2.1. For MC2.1 use the 8 March 2004 author version, Conjecture 1.2, Theorem 2.3 and Lemma 4.1.",
           "urls": [
             "https://arxiv.org/pdf/math/0311367",
-            "https://www.math.uchicago.edu/~emerton/pdffiles/index.pdf#page=2"
+            "https://www.math.uchicago.edu/~emerton/pdffiles/index.pdf#page=2",
+            "https://www.math.uchicago.edu/~emerton/pdffiles/index.pdf"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Read the definition for the normalization of the new Hecke algebra and Theorem 2.1. The fixed-prime lower bound for index growth does not yield an upper bound on the exponent of the global quotient. For HI1 checked §2 and the proof strategy in §3 of the authors’ March 2004 PDF, with the separate 2011 correction.",
+          "verification_basis": "Read the definition for the normalization of the new Hecke algebra and Theorem 2.1. The fixed-prime lower bound for index growth does not yield an upper bound on the exponent of the global quotient. For HI1 checked §2 and the proof strategy in §3 of the authors’ March 2004 PDF, with the separate 2011 correction. Checked the crystalline locus and topology, the weight and coefficient restrictions at two, and the descent argument for inertia in Lemma 4.1.",
           "uses": [
             {
               "path": "arithmetic/MAEDA_PROJECTORS.md",
@@ -1016089,6 +1016436,66 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-NORMALIZATION-INDEX"
+              ]
+            },
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "Introduction, Conjecture 1.2, Theorem 2.3 and the discussion after Lemma 3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAZUR-CRYSTALLINE-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "MC2.1, descent as in Lemma 4.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR",
+          "title": "Modular forms and modular curves",
+          "citation": "F. Diamond and J. Im, Canadian Mathematical Society Conference Proceedings 17 (1995), 39–133, Theorem 12.5.14, p. 124.",
+          "resource_type": "paper",
+          "urls": [
+            "https://wstein.org/msri06/stein/Diamond-Im-Modular_forms_and_modular_curves.pdf#page=86"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the statement for an auxiliary prime away from the local prime and the explanation via conductor preservation. Use the same automorphic factor at two via Emerton Theorem 2.3.1.",
+          "uses": [
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "MC2.1, conductor comparison with auxiliary coefficient prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAZUR-CRYSTALLINE-TWO-BERGER",
+          "title": "Galois representations and (φ, Γ)-modules",
+          "citation": "L. Berger, IHP course (2010), Propositions 31.1–2 and 31.5, pp. 71–72.",
+          "resource_type": "paper",
+          "urls": [
+            "https://perso.ens-lyon.fr/laurent.berger/autrestextes/CoursIHP2010.pdf#page=71"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the filtered comparison, stability and admissibility. Theorem 31.4 treats rational characters. MC2.1 gives the coefficient extension argument separately.",
+          "uses": [
+            {
+              "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+              "locator": "MC2.1, crystalline characters and subquotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CHARACTERS"
               ]
             }
           ]
@@ -1393062,6 +1393469,53 @@
           "explanation": "The stabilized oldform picks the reciprocal signed label. Uniform Laurent estimates, exact errors, trace and matrix convergence and the inertia image follow. The derivative tail supports a separate finite check."
         },
         {
+          "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
+          "sha256": "16c215c6cdd06d7402ae93104f7419d290da14becd2e2b897e02afc7da2565a6",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAZUR-CRYSTALLINE-TWO-TRACES",
+            "ARITH-MAZUR-CRYSTALLINE-TWO",
+            "ARITH-MAZUR-CRYSTALLINE-TWO-SMALL",
+            "ARITH-MAZUR-CRYSTALLINE-TWO-PERIOD",
+            "ARITH-MAZUR-CRYSTALLINE-TWO-LATTICE",
+            "ARITH-MAZUR-CRYSTALLINE-TWO-PACKETS",
+            "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO"
+          ],
+          "dependencies": [
+            "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-MODULARITY",
+            "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR",
+            "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CHARACTERS",
+            "ARITH-KRW-TWO-512",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem MC2 (Two traces).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem MC2 (Two traces).",
+              "nodes": [
+                "ARITH-MAZUR-CRYSTALLINE-TWO-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MC2.1 (Crystalline closure at tame level one).",
+              "kind": "corollary",
+              "line": 25,
+              "title": "Corollary MC2.1 (Crystalline closure at tame level one).",
+              "nodes": [
+                "ARITH-MAZUR-CRYSTALLINE-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Finite Fourier identities handle small levels. The translation filtration and period calculation give the depth table at every larger level. The twisted packets are counted separately from the weaker congruences needed for closure."
+        },
+        {
           "path": "arithmetic/check_three_family_limit.py",
           "sha256": "905c406a9b5f994842954807f0ca42065b4d6f50228f5d036d7d3a215d507a92",
           "role": "evidence",
@@ -1393080,6 +1393534,20 @@
           ],
           "statements": [],
           "explanation": "Exact signed U₂ eigenspaces and the projected derivative at two weights, compared to the KR4 classical adjugate values modulo 2^20."
+        },
+        {
+          "path": "arithmetic/check_mazur_two.py",
+          "sha256": "ecd68ee77b5f32e604d0f241521a06be79c8cde24a78938b8f671ca833a6d5a0",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAZUR-CRYSTALLINE-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO"
+          ],
+          "statements": [],
+          "explanation": "Finite calculations for MC2 using exact Fourier coefficients, rational binomials and signature enumeration."
         },
         {
           "path": "arithmetic/GOUVEA_MAZUR.md",
