@@ -64186,6 +64186,108 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COMPANION-HALF-BOUND",
+          "title": "The minimum partial degree bounds the coordinate rank strictly below half the total degree",
+          "scope": "For a noncoordinate complex plane P with a polynomial Jacobian companion, a source change alone gives a rectangle with corner (b,a), b>a>0. The minima over polynomial frames of partial and total degree are a and a+b. Hence the minimum coordinate rank ρ(P) is at most a, strictly below half the original degree. A coordinate has rank one.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COORDINATE-POLE-BOUND",
+          "title": "Bounding coordinate rank using only the poles of one coordinate",
+          "scope": "For P with J(P,B)=1 and a polynomial frame u,v with positive v-degree of P, the minimum rank ρ(P) is at most 2g+h_u, where g is the genus of the completed geometric generic curve and h_u counts distinct poles of u. In the noncoordinate rectangle the two pole sets partition the punctures.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-BOUND-GROWTH",
+          "title": "Both rank estimates have linear size on high shears of a counterexample",
+          "scope": "For a hypothetical complex plane Keller counterexample F=(A,B) with B of minimal rectangular widths b>a, every shear P=A−f(B) of sufficiently large degree k in B has minimum partial and total degrees ka and k(a+b). The genus of a general level grows linearly in k. These are sizes of the two upper bounds, without a lower bound on ρ(P) for every such f.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+          "title": "A sharp degree bound for primitives independent of the source weight degrees",
+          "scope": "For J(A,B)=1 on the complex plane with geometric degree greater than one there is an ordering of rectangle axes u,v for B, m=deg_v B, such that for every sufficiently high degree k shear P=A−f(B), a solution J(P,H)=h(P,u) of level degree at most L permits deg_v H≤kmL+m after subtraction of a polynomial in P. This is sharp.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-CRITICAL-RANK",
+          "title": "The critical curve excludes low rank polynomial multiples",
+          "scope": "In the fixed axis of PlaneShearPrimitiveWidth, k≥3 and km>deg_v A, for a very general degree k shear no nonzero polynomial g(T,U) of ordinary coefficient matrix rank below k satisfies P_v dividing g(P,u) over ℂ(u). The rank includes the constant column.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+          "title": "A finite test for fixed spaces of level coefficients on very general shears",
+          "scope": "For the selected axis on sufficiently high very general degree k shears, fix a space W of level polynomials of dimension r<k and degree at most L. Admissible h∈W⊗ℂ[U] with h(P,u) in J(P,ℂ[x,y]) inject into their U-jets through order L on a general line. Modulo W their dimension is at most rL and a finite linear test is given. This does not guarantee a nonconstant solution or fix W in the minimum rank problem.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -64381,7 +64483,8 @@
         "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.",
         "A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.",
         "For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.",
-        "A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open."
+        "A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.",
+        "A noncoordinate Jacobian companion pencil of degree n has minimum coordinate rank below n/2 and at most 2g+h for a projection with h poles. Both estimates have linear size on high shears. A finite test on a selected source axis handles fixed small spaces of level coefficients. The uniform sublinear estimate remains open."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -566509,7 +566612,7 @@
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Use the companion equation to seek a sublinear bound on the coefficient rank of a nonzero relation in a single coordinate algebra. The rectangle count alone gives only a linear bound."
+        "next_action": "Seek a nonconstant solution of J(P,H)=h(P,u) whose level coefficients span a sublinear-dimensional space. On high shears the half-degree and pole estimates are both linear. In the axis of PlaneShearCoefficientJets test the finite jet equations for a space W varying with P. The upper bound on the solution space gives no existence."
       },
       {
         "id": "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
@@ -566646,6 +566749,120 @@
             "sha256": "c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae",
             "locator": "Seed, run and check24 including the final coset test"
           }
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMPANION-HALF-BOUND",
+        "title": "Evidence for the minimum partial degree bounds the coordinate rank strictly below half the total degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a noncoordinate complex plane P with a polynomial Jacobian companion, a source change alone gives a rectangle with corner (b,a), b>a>0. The minima over polynomial frames of partial and total degree are a and a+b. Hence the minimum coordinate rank ρ(P) is at most a, strictly below half the original degree. A coordinate has rank one.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Theorem PlaneCompanionHalfBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COORDINATE-POLE-BOUND",
+        "title": "Evidence for bounding coordinate rank using only the poles of one coordinate",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For P with J(P,B)=1 and a polynomial frame u,v with positive v-degree of P, the minimum rank ρ(P) is at most 2g+h_u, where g is the genus of the completed geometric generic curve and h_u counts distinct poles of u. In the noncoordinate rectangle the two pole sets partition the punctures.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Proposition PlaneCoordinatePoleBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-BOUND-GROWTH",
+        "title": "Evidence for both rank estimates have linear size on high shears of a counterexample",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical complex plane Keller counterexample F=(A,B) with B of minimal rectangular widths b>a, every shear P=A−f(B) of sufficiently large degree k in B has minimum partial and total degrees ka and k(a+b). The genus of a general level grows linearly in k. These are sizes of the two upper bounds, without a lower bound on ρ(P) for every such f.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Corollary PlaneShearBoundGrowth."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+        "title": "Evidence for a sharp degree bound for primitives independent of the source weight degrees",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For J(A,B)=1 on the complex plane with geometric degree greater than one there is an ordering of rectangle axes u,v for B, m=deg_v B, such that for every sufficiently high degree k shear P=A−f(B), a solution J(P,H)=h(P,u) of level degree at most L permits deg_v H≤kmL+m after subtraction of a polynomial in P. This is sharp.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Theorem PlaneShearPrimitiveWidth."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-CRITICAL-RANK",
+        "title": "Evidence for the critical curve excludes low rank polynomial multiples",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the fixed axis of PlaneShearPrimitiveWidth, k≥3 and km>deg_v A, for a very general degree k shear no nonzero polynomial g(T,U) of ordinary coefficient matrix rank below k satisfies P_v dividing g(P,u) over ℂ(u). The rank includes the constant column.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Lemma PlaneShearCriticalRank."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+        "title": "Evidence for a finite test for fixed spaces of level coefficients on very general shears",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the selected axis on sufficiently high very general degree k shears, fix a space W of level polynomials of dimension r<k and degree at most L. Admissible h∈W⊗ℂ[U] with h(P,u) in J(P,ℂ[x,y]) inject into their U-jets through order L on a general line. Modulo W their dimension is at most rL and a finite linear test is given. This does not guarantee a nonconstant solution or fix W in the minimum rank problem.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+            "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+            "locator": "Theorem PlaneShearCoefficientJets."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
         ]
       }
     ],
@@ -872929,6 +873146,105 @@
           "locator": "Section 4, nested family by conditional expectations and Section 5, reproduction"
         },
         "assessment": "Use the verified dimension-eleven extension, then choose new primes with a conditional expectation below one. The uniform graph law ensures termination of each prime scan."
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMPANION-HALF-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMPANION-HALF-BOUND",
+          "JAC-PLANE-COORDINATE-RANK-UPPER",
+          "DIX-PLANE-WEIGHTED-HAMILTONIAN-SLICE-POSITIVE-EDGE-COMPATIBILITY"
+        ],
+        "conclusion": "JAC-PLANE-COMPANION-HALF-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Theorem PlaneCompanionHalfBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COORDINATE-POLE-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COORDINATE-POLE-BOUND",
+          "JAC-PLANE-COMPANION-HALF-BOUND",
+          "JAC-PLANE-PERIOD-OPERATOR",
+          "JAC-PLANE-TARGET-DEGREE-FLOOR"
+        ],
+        "conclusion": "JAC-PLANE-COORDINATE-POLE-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Proposition PlaneCoordinatePoleBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-BOUND-GROWTH",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-BOUND-GROWTH",
+          "JAC-PLANE-COMPANION-HALF-BOUND",
+          "JAC-PLANE-COORDINATE-POLE-BOUND",
+          "JAC-PLANE-SHEAR-KERNEL",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-BOUND-GROWTH",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Corollary PlaneShearBoundGrowth."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+          "JAC-PLANE-COMPANION-HALF-BOUND",
+          "JAC-PLANE-TARGET-DEGREE-FLOOR"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Theorem PlaneShearPrimitiveWidth."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-CRITICAL-RANK",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-CRITICAL-RANK",
+          "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-CRITICAL-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Lemma PlaneShearCriticalRank."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+          "JAC-PLANE-SHEAR-CRITICAL-RANK",
+          "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+          "JAC-PLANE-NORMALIZED-COORDINATE-RANK"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "locator": "Theorem PlaneShearCoefficientJets."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -973813,6 +974129,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "DIX-PLANE-WEIGHTED-HAMILTONIAN-SLICE-POSITIVE-EDGE-COMPATIBILITY"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+              "locator": "Theorems 3.2 and 4.1 on outside faces and positive weights",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-COMPANION-HALF-BOUND"
               ]
             }
           ],
@@ -1405159,6 +1405483,78 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Recheck the binary witnesses, grow the prime pools and compare adjacency bits against direct ternary counts."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md",
+          "sha256": "c736a378ae3c1b058842ca0caa810177f691fb9091c947fff67fddbf9fbafdf6",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-COMPANION-HALF-BOUND",
+            "JAC-PLANE-COORDINATE-POLE-BOUND",
+            "JAC-PLANE-SHEAR-BOUND-GROWTH",
+            "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+            "JAC-PLANE-SHEAR-CRITICAL-RANK",
+            "JAC-PLANE-SHEAR-COEFFICIENT-JETS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-COMPANION-HALF-BOUND",
+            "JAC-PLANE-COORDINATE-RANK-UPPER",
+            "DIX-PLANE-WEIGHTED-HAMILTONIAN-SLICE-POSITIVE-EDGE-COMPATIBILITY",
+            "EVIDENCE-JAC-PLANE-COORDINATE-POLE-BOUND",
+            "JAC-PLANE-COMPANION-HALF-BOUND",
+            "JAC-PLANE-PERIOD-OPERATOR",
+            "JAC-PLANE-TARGET-DEGREE-FLOOR",
+            "EVIDENCE-JAC-PLANE-SHEAR-BOUND-GROWTH",
+            "JAC-PLANE-COORDINATE-POLE-BOUND",
+            "JAC-PLANE-SHEAR-KERNEL",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "EVIDENCE-JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+            "EVIDENCE-JAC-PLANE-SHEAR-CRITICAL-RANK",
+            "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH",
+            "EVIDENCE-JAC-PLANE-SHEAR-COEFFICIENT-JETS",
+            "JAC-PLANE-SHEAR-CRITICAL-RANK",
+            "JAC-PLANE-NORMALIZED-COORDINATE-RANK"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneCompanionHalfBound.",
+              "nodes": [
+                "JAC-PLANE-COMPANION-HALF-BOUND"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneCoordinatePoleBound.",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-POLE-BOUND"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneShearBoundGrowth.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-BOUND-GROWTH"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShearPrimitiveWidth.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-PRIMITIVE-WIDTH"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneShearCriticalRank.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-CRITICAL-RANK"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShearCoefficientJets.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-COEFFICIENT-JETS"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "The companion yields a rectangular leading term, a pole estimate, and a sharp partial degree bound for primitives. The critical curve and finite jets reduce a fixed coefficient space to linear equations. The uniform bound is still tracked by PlaneSublinearCoordinateRank."
         }
       ]
     },

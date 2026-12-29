@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24289 claim/source nodes, 19186 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 22992.
+The graph contains 24301 claim/source nodes, 19192 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23004.
 
 The complete endpoint inventory contains 1186 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3353,6 +3353,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.
 
+**Authored scope assessment:** A noncoordinate Jacobian companion pencil of degree n has minimum coordinate rank below n/2 and at most 2g+h for a projection with h poles. Both estimates have linear size on high shears. A finite test on a selected source axis handles fixed small spaces of level coefficients. The uniform sublinear estimate remains open.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [JACOBIAN-MONODROMY](jacobian/monodromy-theory/THEORY.md) | proved | partial | none in declared routes |
@@ -4007,6 +4009,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-NORMALIZED-COORDINATE-RANK](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-COORDINATE-RANK-UPPER](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SUBLINEAR-RANK-REDUCTION](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-COMPANION-HALF-BOUND](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-COORDINATE-POLE-BOUND](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SHEAR-BOUND-GROWTH](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SHEAR-PRIMITIVE-WIDTH](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SHEAR-CRITICAL-RANK](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SHEAR-COEFFICIENT-JETS](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4554,7 +4562,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1788 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1800 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

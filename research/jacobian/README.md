@@ -660,6 +660,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Arbitrarily high minimum rank on one normalized shear for each prescribed threshold | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
 | A rectangle bound for the number of weights in a relation | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
 | Plane inversion is equivalent to a uniform sublinear bound on the minimum rank | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| The minimum partial degree bounds the coordinate rank strictly below half the total degree | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
+| Bounding coordinate rank using only the poles of one coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
+| Both rank estimates have linear size on high shears of a counterexample | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
+| A sharp degree bound for primitives independent of the source weight degrees | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
+| The critical curve excludes low rank polynomial multiples | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
+| A finite test for fixed spaces of level coefficients on very general shears | Internal result | proved | [Source](monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md) |
 
 **Computed obligations:** 38 unresolved; 19 resolved within their exact scope.
 
@@ -713,6 +719,7 @@ Scope limits:
 - A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
 - For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.
 - A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.
+- A noncoordinate Jacobian companion pencil of degree n has minimum coordinate rank below n/2 and at most 2g+h for a projection with h poles. Both estimates have linear size on high shears. A finite test on a selected source axis handles fixed small spaces of level coefficients. The uniform sublinear estimate remains open.
 
 Tracked obligations (computed states):
 

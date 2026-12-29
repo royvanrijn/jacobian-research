@@ -34387,6 +34387,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.
 
+**Authored scope assessment:** A noncoordinate Jacobian companion pencil of degree n has minimum coordinate rank below n/2 and at most 2g+h for a projection with h poles. Both estimates have linear size on high shears. A finite test on a selected source axis handles fixed small spaces of level coefficients. The uniform sublinear estimate remains open.
+
 ### JACOBIAN-MONODROMY
 
 [Generic monodromy and affine inertia](jacobian/monodromy-theory/THEORY.md)
@@ -43506,6 +43508,90 @@ Tracked obligations from the catalogue:
 [Plane inversion is equivalent to a uniform sublinear bound on the minimum rank](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
 
 **Exact scope:** The complex plane Jacobian Conjecture is equivalent to PlaneSublinearCoordinateRank, also with the restrictions of no nonzero finite affine cohomology orbits and no geometric generic puncture relations. Only the linear upper bound is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COMPANION-HALF-BOUND
+
+[The minimum partial degree bounds the coordinate rank strictly below half the total degree](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** For a noncoordinate complex plane P with a polynomial Jacobian companion, a source change alone gives a rectangle with corner (b,a), b>a>0. The minima over polynomial frames of partial and total degree are a and a+b. Hence the minimum coordinate rank ρ(P) is at most a, strictly below half the original degree. A coordinate has rank one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COORDINATE-POLE-BOUND
+
+[Bounding coordinate rank using only the poles of one coordinate](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** For P with J(P,B)=1 and a polynomial frame u,v with positive v-degree of P, the minimum rank ρ(P) is at most 2g+h_u, where g is the genus of the completed geometric generic curve and h_u counts distinct poles of u. In the noncoordinate rectangle the two pole sets partition the punctures.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-BOUND-GROWTH
+
+[Both rank estimates have linear size on high shears of a counterexample](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** For a hypothetical complex plane Keller counterexample F=(A,B) with B of minimal rectangular widths b>a, every shear P=A−f(B) of sufficiently large degree k in B has minimum partial and total degrees ka and k(a+b). The genus of a general level grows linearly in k. These are sizes of the two upper bounds, without a lower bound on ρ(P) for every such f.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-PRIMITIVE-WIDTH
+
+[A sharp degree bound for primitives independent of the source weight degrees](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** For J(A,B)=1 on the complex plane with geometric degree greater than one there is an ordering of rectangle axes u,v for B, m=deg_v B, such that for every sufficiently high degree k shear P=A−f(B), a solution J(P,H)=h(P,u) of level degree at most L permits deg_v H≤kmL+m after subtraction of a polynomial in P. This is sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-CRITICAL-RANK
+
+[The critical curve excludes low rank polynomial multiples](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** In the fixed axis of PlaneShearPrimitiveWidth, k≥3 and km>deg_v A, for a very general degree k shear no nonzero polynomial g(T,U) of ordinary coefficient matrix rank below k satisfies P_v dividing g(P,u) over ℂ(u). The rank includes the constant column.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-COEFFICIENT-JETS
+
+[A finite test for fixed spaces of level coefficients on very general shears](jacobian/monodromy-theory/PLANE_COMPANION_RANK_BOUNDS.md)
+
+**Exact scope:** For the selected axis on sufficiently high very general degree k shears, fix a space W of level polynomials of dimension r<k and degree at most L. Admissible h∈W⊗ℂ[U] with h(P,u) in J(P,ℂ[x,y]) inject into their U-jets through order L on a general line. Modulo W their dimension is at most rL and a finite linear test is given. This does not guarantee a nonconstant solution or fix W in the minimum rank problem.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
