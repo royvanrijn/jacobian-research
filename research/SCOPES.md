@@ -70120,7 +70120,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal endpoint matching and scalar rank obstruction without a special length conjecture. Realization at rank twelve is open.
+**Verification limits:** The endpoint matching and scalar test in isolation leaves three lists at rank twelve. The band Floer bound now eliminates all three.
 
 ### JONES-WATSON-HALF-RANK
 
@@ -70218,7 +70218,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof. Two unknotted components need not be split. Realization at rank twelve remains open.
+**Verification limits:** The rank-product test still applies at arbitrary rank. Rank twelve itself is excluded by the one-crossing fillings.
 
 ### JONES-SPLIT-FIRST-DIFFERENTIAL
 
@@ -70275,6 +70275,104 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython 3.12.3 replay with exact Burau matrices, 36 interpolation samples, 64 sign choices and controls. The valuation argument covers unbounded powers.
+
+### JONES-BAND-FLOER-RANK
+
+[Knot Floer rank after one band or rational replacement](jones-unknot/BAND_FLOER.md)
+
+**Exact scope:** For a nontrivial knot in S³ of determinant one with a₂=0 taken to the unknot by one unoriented band or one rational replacement, the F₂ hat knot Floer rank is at least 15 and is ±1 modulo 8. This applies to any unknotting-number-one knot with Jones polynomial 1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof from linear torsion, reflected adjacent pairs, the Alexander moment and the trivial-polynomial bound. Gong–Marengon suffices for the band case. The extension uses Eftekhary.
+
+### JONES-WATSON-RANK-SIXTEEN
+
+[One-crossing fillings exclude Watson rank twelve](jones-unknot/BAND_FLOER.md)
+
+**Exact scope:** For positive Watson rank R over F₂ and vanishing integer stable Euler polynomial, R≥16+4B where B is the sum of successive paired gaps between diagonals having odd elementary block count. At R=16 both neighboring knot Floer ranks lie in {15,17}. More generally a nontrivial lift with through coefficient one has R plus absolute rational slope at least 16.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the reduced mod-two spectral sequence, including the relative parity in Nahm v1. No divisibility conjecture on special lengths.
+
+### JONES-FLOER-FILLING-RANKS
+
+[Knot and link Floer ranks of all rational knot fillings and the straight link](jones-unknot/FILLING_TRIANGLES.md)
+
+**Exact scope:** For positive Watson rank R with zero Euler polynomial, the F₂ knot filling ranks and straight link rank satisfy (1) with 16≤N≤R, 8 dividing N, and rational Floer slope λ divisible by four of magnitude at most N/2. For R=16 or 20 the straight link has rank 32 or 34. Equations (2) and (3) give grading restrictions in two orientations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal curve count and oriented skein argument. The Floer slope and the Khovanov slope are distinct invariants.
+
+### JONES-ENCIRCLING-RANK
+
+[Reduced Khovanov rank after encircling the meridional arcs](jones-unknot/WRAPPING_TWO.md)
+
+**Exact scope:** For a preferred strong inversion quotient U of rank R′ and rational slope k′, the reduced mod-two rank after circling the two meridional closing segments is 4R′+f(k′), where f(0)=2 and f(k)=4|k| otherwise.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by rational probes and a source filtration for every special length.
+
+### JONES-WRAPPING-DESCENT
+
+[A twice-punctured spanning disk gives a smaller zero Euler quotient](jones-unknot/WRAPPING_TWO.md)
+
+**Exact scope:** In the positive-rank zero Euler case with both straight components unknotted, a spanning disk meeting the other component transversely twice yields a positive-rank zero Euler quotient at rank R/4. Thus 16 divides R and R≥64. A least-rank such example with both components unknotted cannot have this disk if it is minimal among all positive-rank zero Euler examples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. No twice-punctured disk for the new link is assumed.
+
+### JONES-CLASP-RANK
+
+[Khovanov rank of an EKT Hopf clasp with unknotted numerators](jones-unknot/WRAPPING_TWO.md)
+
+**Exact scope:** A nonsplit EKT Hopf clasp with both numerator closures unknotted and unlink Jones has reduced mod-two Khovanov rank at least 66, or at least 258 with two nonrational inputs. If the clasp is the straight closure of a zero Euler quotient, its Watson rank is at least 64 or 256 respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The rank lower bound for the clasp does not require a band on the clasp.
+
+### JONES-RANK-SIXTEEN-SPECIALS
+
+[Watson rank sixteen requires at least two length-two specials](jones-unknot/RANK_SIXTEEN.md)
+
+**Exact scope:** At R=16 with zero integer Watson Euler polynomial, only lengths two and four occur, including at least two of length two. Five pairs of partitions by homological parity remain, with component ranks as in the table. If all special lengths are divisible by four, then positive rank requires R≥24.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 and z3-solver 5.5.0.0 replay. Includes positive controls and unbounded integer degrees. Relies on Z3 decisions without an independently checked certificate.
 
 ### JONES-EKT-BAND-EXCLUSION
 
@@ -70770,7 +70868,7 @@ Tracked obligations from the catalogue:
 | MRC-UNIFORM-THREADED-CURL-DIAGRAM-TRANSFER | claim | proved / partial | For everyb>=5, exactsourceRII contracts produce the indexedladder, twofinitecells performq²RIIIandqRI forq=b-5, andaninductivefourportendpointbinding gives orientedlinkisotopy closure(Qprime_b P_b)=closure(R sigma4^(2q)). All56Uports andK/Cidentitiesarefixed. Thisisawrittenallb induction, notinferencefromboundedcontrols. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Uniform diagram lemma and Sections2-4; [../results/prime-knot-augmentation-gaps/geometry.tex](../results/prime-knot-augmentation-gaps/geometry.tex): lem:isotopy; [../results/prime-knot-augmentation-gaps/diagram-isotopy.tex](../results/prime-knot-augmentation-gaps/diagram-isotopy.tex): The ladder slides, cap and marked insertion-band induction |
 | GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
 | GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
-| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. At rank twelve the two components must be unknotted. The full formal complexes Yₙ are excluded, but other balanced complexes remain open. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem; [jones-unknot/GRADED_WATSON.md](jones-unknot/GRADED_WATSON.md): Scope of the exclusion; [jones-unknot/Y2_TANGLES.md](jones-unknot/Y2_TANGLES.md): Replay and scope |
+| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. Rank is at least sixteen. At equality only five pairs of partitions remain, each requiring length-two specials. If all lengths are divisible by four the rank is at least 24. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem; [jones-unknot/GRADED_WATSON.md](jones-unknot/GRADED_WATSON.md): Scope of the exclusion; [jones-unknot/Y2_TANGLES.md](jones-unknot/Y2_TANGLES.md): Replay and scope; [jones-unknot/BAND_FLOER.md](jones-unknot/BAND_FLOER.md): Cancellations by diagonal; [jones-unknot/FILLING_TRIANGLES.md](jones-unknot/FILLING_TRIANGLES.md): Bounds and divisibility; [jones-unknot/WRAPPING_TWO.md](jones-unknot/WRAPPING_TWO.md): Descent; [jones-unknot/RANK_SIXTEEN.md](jones-unknot/RANK_SIXTEEN.md): Mixed lengths and opening table |
 | MRC-T4522-EVEN-CONE-MERIDIONAL-GENERATING-NUMBER-FOUR | claim | proved / partial | For K=T(4,5;2,2) and every even n≥2, the least number of meridians generating Gamma_n is exactly four. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, consequences of (T7) for Gamma_2 and all even n |
 | MRC-T4522-TRIVIAL-TANGLE-DECK-SPLITTING-GENUS-THREE | claim | proved / partial | For K=T(4,5;2,2), among Heegaard splittings of the double branched cover preserved on both sides by the actual deck involution and descending to trivial tangles, the minimum genus is three. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, genus-three lift of the four-bridge sphere and exclusion of smaller genus |
 | MRC-RANK-TWO-AFFINE-EQUIVALENCE-THM-EQUIVALENCE | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex: For the fixed onto $S_3$ colouring and $k\ge2$, the original rank-two-form transitive affine certificate in dimension $k$ exists if and only if $h\ge k-1$. Every such transitive image is the full affine group with linear parts fixing $R$ pointwise and inducing $S_3$ on $V/R$; its order is \[ 24\,8^{k-2}. \] For maximal dimension $k=h+1$, the original bound is $h+2=\ell$. | [meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex](meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex): thm:equivalence;line228 |
@@ -70971,7 +71069,7 @@ Tracked obligations from the catalogue:
 - **GAP-MRC-PRIME-GAP-TWO-REALIZATION** (mathematical; open): Construct a hyperbolic prime knot with mr-ar_C>=2. Two-sided protected U defects prove ar<=b-k, but the complete31-type DT classification and exact stabilizer theorem now force v<=2b-2k+2 for every exact protected knot tail. Therefore the DT support lower bound cannot certify gap2 for ANY number of disjoint U blocks, including all former12/22,16/28 and20/34 targets. Alternatively, keep the known sharp lower bound for a single protected block and improve the augmentation upper bound by one. The E5 unit-ideal test gives this route for K_(b,k), now known hyperbolic for the entire parameter range. Actual prime/hyperbolic gap2 existence remains open. For the stated four-bridge and uniform companion families, every odd-slope two-cable has ACTUAL gap<=1; it cannot amplify their gap to2. Odd-p cables using the same natural companion representation also have no rank-one extension, but other companion representations are not bounded by that obstruction. Rank-one cohomology is also excluded as an amplifier of the known protected bound: universal affine extension forces dimZ1-dimV+1<=b-k over every field, including reducible/unipotent modules. A cohomology approach must use meridian displacement rank at least2 or change the architecture. For the clipped GGLW certificate, every finite-dimensional module is bounded by one of its irreducible composition factors. Trivial/root-affine cocycle extensions cannot improve the certificate; the reverse uniform-bound equivalence makes irreducible modules the sufficient search domain. This does not rule out a new irreducible module. On an exact protected-U knot closure, any cohomology certificate above c=b-k obtained at meridian displacement rank at most two is achieved or exceeded by the unique nontrivial irreducible rank-two composition factor. Its integer cocycle defect must be at least 2c-1 to exceed c, or at least 2c+1 to certify a lower bound c+2 and hence obtain gap two from ar_C<=c. Existence of the requisite coefficient module and realization by a prime hyperbolic knot remain open.
 - **GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION** (mathematical; open): Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT** (mathematical; open): Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here.
-- **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.
+- **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66.
 - **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 - **GAP-MRC-PROTECTED-UNIT-IDEAL** (mathematical; open): Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR** (mathematical; open): Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.

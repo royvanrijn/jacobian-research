@@ -30,7 +30,12 @@ Here \(\doteq\) permits multiplication by a signed monomial.
 4. Such cancellations occur with arbitrarily large stable rank on
    reflection doubles, with lifts of the form \(J\#\overline J\).
 
-**Obstructions.** In (3), \(4\mid R_T\), \(R_T\ge 8\), and at least
+**Geometric bound.** The [one-crossing fillings](BAND_FLOER.md)
+give \(R_T\ge16\) without any special length conjecture. More precisely
+the lower bound increases with the gaps between diagonals having odd
+numbers of elementary blocks.
+
+**Pairing obstructions.** In (3), \(4\mid R_T\), \(R_T\ge 8\), and at least
 three special components are necessary. Under reflection doubling a positive
 rank with zero Euler polynomial grows to at least \(6R_T+8\) by
 [the concatenation formula](#exact-growth-under-concatenation). If the stable space is a sum

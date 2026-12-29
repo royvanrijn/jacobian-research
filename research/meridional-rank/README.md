@@ -94,6 +94,13 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | No geometric realization of the formal Watson complexes Yₙ | Internal result | proved | [Source](../jones-unknot/GRADED_WATSON.md) |
 | A braid index restriction on the branch link | Internal result | proved | [Source](../jones-unknot/Y2_TANGLES.md) |
 | An infinite family of unknot bands passing Alexander tests but failing Jones cancellation | Internal result | proved | [Source](../jones-unknot/Y2_TANGLES.md) |
+| Knot Floer rank after one band or rational replacement | Internal result | proved | [Source](../jones-unknot/BAND_FLOER.md) |
+| One-crossing fillings exclude Watson rank twelve | Internal result | proved | [Source](../jones-unknot/BAND_FLOER.md) |
+| Knot and link Floer ranks of all rational knot fillings and the straight link | Internal result | proved | [Source](../jones-unknot/FILLING_TRIANGLES.md) |
+| Reduced Khovanov rank after encircling the meridional arcs | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
+| A twice-punctured spanning disk gives a smaller zero Euler quotient | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
+| Khovanov rank of an EKT Hopf clasp with unknotted numerators | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
+| Watson rank sixteen requires at least two length-two specials | Internal result | proved | [Source](../jones-unknot/RANK_SIXTEEN.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

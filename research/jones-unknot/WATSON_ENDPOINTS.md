@@ -12,25 +12,27 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
 
 **Consequences for realization.**
 
-* **\(R_T\ge12\)** at arbitrary grading span. This uses no divisibility
-  conjecture on special lengths. At rank twelve the only half-length
-  multisets left by the argument are
-  \((2,2,1,1),(2,1,1,1,1),(1,1,1,1,1,1)\).
+* **\(R_T\ge16\)** at arbitrary grading span. The endpoint test
+  alone leaves three multisets at rank twelve. The [one-crossing
+  filling bound](BAND_FLOER.md#the-two-neighboring-knots) excludes
+  all three without a divisibility conjecture on special lengths.
+  At rank sixteen the [five remaining pairs of partitions](RANK_SIXTEEN.md)
+  use only length two and length four, with at least two length-two
+  specials. If every length is divisible by four, \(R_T\ge24\).
 * If one special contributes half the stable rank, all others have
   forced relative shifts up to reversal. At most one can have length
   two, and then only at a particular interior position. In particular
-  **three specials require rank at least sixteen**.
+  three specials require rank at least sixteen by this test, and
+  [the rank-sixteen exclusions](RANK_SIXTEEN.md) raise this to twenty.
 * For **\(R_T\le28\)** at least one component of the zero-surgery
   branch link is an unknot. The other has determinant one and zero
-  quadratic Conway coefficient. At rank twelve **both components
-  are unknots**. Through rank twenty a nontrivial component must be
+  quadratic Conway coefficient. Through rank twenty a nontrivial component must be
   prime and fibered with one of the [three sparse Alexander polynomials](#alexander-polynomials-at-small-rank).
 * The [Floer bound](#a-floer-bound-at-every-watson-rank) applies at
   every rank. The [graded obstruction](GRADED_WATSON.md) excludes
   the full formal complexes \(Y_n\) for all \(n\ge2\).
 
-These are necessary conditions. In particular the list at rank twelve
-is not a list of realized examples.
+These are necessary conditions. Realization at rank sixteen remains open.
 
 ## Two tests on the same endpoint space
 
@@ -540,10 +542,13 @@ complexes \(Y_n\) for \(n\ge2\), including the rank-nine component
 option. The [span obstruction](GEOMETRIC_SPLITTING.md#excluding-all-stable-spans-at-most-four)
 already excludes \(Y_1\). These tests leave open other Bar–Natan
 complexes, including ones whose stable dimensions agree with a
-formal model. At rank twelve a candidate has to realize two unknotted
-components with full scalar rank and one of the three multisets
-above. Under the additional assumption that all special lengths
-are divisible by four, the first rank to investigate remains sixteen.
+formal model. Rank twelve has been excluded by
+[the band argument](BAND_FLOER.md). At rank sixteen every diagonal
+must contain an even number of elementary blocks. At ranks sixteen
+and twenty the [straight link Floer rank](FILLING_TRIANGLES.md)
+is either 32 or 34. When both components
+are unknotted, the [disk obstruction](WRAPPING_TWO.md) requires at
+least four punctures in either direction at this rank.
 The [seven-strand construction](Y2_TANGLES.md) gives actual bands
 passing both Alexander tests but fails at a single Jones evaluation.
 
