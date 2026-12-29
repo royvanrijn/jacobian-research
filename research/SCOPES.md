@@ -130005,6 +130005,8 @@ Several moving primes give all minors of a uniform binary matrix. A common cutof
 
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
+Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -130526,6 +130528,62 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.
+
+### COMB-PFAFFIAN-LOCALITY
+
+[A locality obstruction for four-vertex Pfaffian checks](combinatorics/THETA_PFAFFIAN_CODES.md)
+
+**Exact scope:** For N readings of positive dimension k and distance D and a graph of edge expansion h>0 on the positions, kD is at most N plus 2/h times the sum over edges of the symmetric difference sizes of their fixed sets. Direct four-vertex checks have differences at most two, ruling out bounded average degree, expansion and positive limiting rate and relative distance together.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using an invertible linear change at a nonsingular principal block and the sum of membership cuts. Tested all 134144 pivot and reading pairs over five vertices.
+
+### COMB-PFAFFIAN-EQUAL-READINGS
+
+[Two-term Pfaffian identities for equal readings](combinatorics/THETA_PFAFFIAN_CODES.md)
+
+**Exact scope:** For odd sets T and U with the same nonzero cofactor vector, a probe pairing to one certifies equality by one symmetric difference identity. There is a chain of exactly half their symmetric difference size in direct four-vertex moves on the extended pool.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The intermediate readings need not be transmitted. The finite replay expanded all 3200 links of five small lifts.
+
+### COMB-PFAFFIAN-QUARTETS
+
+[Simultaneous four-term checks on distinct coefficient readings](combinatorics/THETA_PFAFFIAN_CODES.md)
+
+**Exact scope:** For the layered parity graph in Section 3 with b=4 or 12 and 2b colours, a graph of O(n) fixed primes realizes the full occurrence code uniformly. Every quartet has four nonzero coefficients in one four-vertex Pfaffian identity. Its copies are connected by two-term identities. Merging copies gives the partial parity extension with certified alternative representatives.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Checked kernel vectors, four Pfaffian coefficients, generator and check ranks and input directions on five lifts. The smaller [8,4,4] example has 119 direct pairs and 96 direct readings at level 1724. No effective bound on prime search.
+
+### COMB-PFAFFIAN-EXPANDERS
+
+[Asymptotically good expander codes with Pfaffian checks](combinatorics/THETA_PFAFFIAN_CODES.md)
+
+**Exact scope:** For independent uniform permutation lifts with b=4 or 12 the merged and occurrence Tanner and variable graphs expand with high probability. For b=4 the respective rates are at least 1/4 and 1/12 and relative distances exceed 1/128 and 1/96. For b=12 the bounds are 1/12 and 1/44, and 1/240 and 3/220. Both admit deterministic linear-time correction of a fixed positive fraction of adversarial errors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Probability is over the lift at growing block length. The prime law is for each fixed lift. The decoder takes binary words and the graph as input. Individual decoding trials give no asymptotic certificate. No claim of priority or improvement on classical LDPC parameters.
 
 ### COMB-BINARY-COMPLEMENT-MARKER
 

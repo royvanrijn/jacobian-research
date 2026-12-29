@@ -193799,6 +193799,127 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/theta_pfaffian_codes.py",
+          "artifact_hash": "sha256:373c2c3721eec8e89245eb982110d31607629d04977c832887eb435bac2796e1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_pfaffian_codes.py"
+          ],
+          "id": "COMB-PFAFFIAN-LOCALITY",
+          "title": "A locality obstruction for four-vertex Pfaffian checks",
+          "scope": "For N readings of positive dimension k and distance D and a graph of edge expansion h>0 on the positions, kD is at most N plus 2/h times the sum over edges of the symmetric difference sizes of their fixed sets. Direct four-vertex checks have differences at most two, ruling out bounded average degree, expansion and positive limiting rate and relative distance together.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using an invertible linear change at a nonsingular principal block and the sum of membership cuts. Tested all 134144 pivot and reading pairs over five vertices.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+              "locator": "Section 1, Theorem 1 and its diameter consequence"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_pfaffian_codes.py",
+          "artifact_hash": "sha256:373c2c3721eec8e89245eb982110d31607629d04977c832887eb435bac2796e1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_pfaffian_codes.py"
+          ],
+          "id": "COMB-PFAFFIAN-EQUAL-READINGS",
+          "title": "Two-term Pfaffian identities for equal readings",
+          "scope": "For odd sets T and U with the same nonzero cofactor vector, a probe pairing to one certifies equality by one symmetric difference identity. There is a chain of exactly half their symmetric difference size in direct four-vertex moves on the extended pool.",
+          "proof_type": "written with finite examples",
+          "verification_note": "The intermediate readings need not be transmitted. The finite replay expanded all 3200 links of five small lifts.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+              "locator": "Section 2, Lemma 2, with identities (1) and (2) in Section 1"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_pfaffian_codes.py",
+          "artifact_hash": "sha256:373c2c3721eec8e89245eb982110d31607629d04977c832887eb435bac2796e1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_pfaffian_codes.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-PFAFFIAN-QUARTETS",
+          "title": "Simultaneous four-term checks on distinct coefficient readings",
+          "scope": "For the layered parity graph in Section 3 with b=4 or 12 and 2b colours, a graph of O(n) fixed primes realizes the full occurrence code uniformly. Every quartet has four nonzero coefficients in one four-vertex Pfaffian identity. Its copies are connected by two-term identities. Merging copies gives the partial parity extension with certified alternative representatives.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Checked kernel vectors, four Pfaffian coefficients, generator and check ranks and input directions on five lifts. The smaller [8,4,4] example has 119 direct pairs and 96 direct readings at level 1724. No effective bound on prime search.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+              "locator": "Sections 3 and 5, Theorem 3 and the eleven-prime example"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_pfaffian_codes.py",
+          "artifact_hash": "sha256:373c2c3721eec8e89245eb982110d31607629d04977c832887eb435bac2796e1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_pfaffian_codes.py"
+          ],
+          "id": "COMB-PFAFFIAN-EXPANDERS",
+          "title": "Asymptotically good expander codes with Pfaffian checks",
+          "scope": "For independent uniform permutation lifts with b=4 or 12 the merged and occurrence Tanner and variable graphs expand with high probability. For b=4 the respective rates are at least 1/4 and 1/12 and relative distances exceed 1/128 and 1/96. For b=12 the bounds are 1/12 and 1/44, and 1/240 and 3/220. Both admit deterministic linear-time correction of a fixed positive fraction of adversarial errors.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Probability is over the lift at growing block length. The prime law is for each fixed lift. The decoder takes binary words and the graph as input. Individual decoding trials give no asymptotic certificate. No claim of priority or improvement on classical LDPC parameters.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+              "locator": "Section 4, Theorem 4, bounds in the opening table and decoding algorithms"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -196497,7 +196618,8 @@
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
-        "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17."
+        "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
+        "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime."
       ]
     },
     {
@@ -874377,6 +874499,70 @@
           "locator": "Section 4, thm:jointcost, and Appendix C"
         },
         "assessment": "The maximum active word forces independent lines in the stated cases. The shortening exclusion prevents joint attainment at nine and ten. Basis exchange constructs the upper bounds. The unique dimension-six generator gives the constant-count obstruction."
+      },
+      {
+        "id": "RULE-COMB-PFAFFIAN-LOCALITY",
+        "premises": [
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-PFAFFIAN-LOCALITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+          "locator": "Section 1, Theorem 1 and its diameter consequence"
+        },
+        "assessment": "At a pivot P the transformed support of the reading on T lies in the symmetric difference of T and P. Choose a centre among nonzero readings and count row weights."
+      },
+      {
+        "id": "RULE-COMB-PFAFFIAN-EQUAL-READINGS",
+        "premises": [
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-PFAFFIAN-EQUAL-READINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+          "locator": "Section 2, Lemma 2, with identities (1) and (2) in Section 1"
+        },
+        "assessment": "Differences are outside the support of both the vector and its adjacency image. Symmetric exchanges of nonsingular sets after adjoining the probe decrease the difference by two."
+      },
+      {
+        "id": "RULE-COMB-PFAFFIAN-QUARTETS",
+        "premises": [
+          "COMB-PFAFFIAN-EQUAL-READINGS",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-PFAFFIAN-QUARTETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+          "locator": "Sections 3 and 5, Theorem 3 and the eleven-prime example"
+        },
+        "assessment": "A basis starting with even colour patterns gives simultaneous projections to the triangle labels. Helper equations restrict the data to three dimensions. In the alternating form only the current triangle contributes."
+      },
+      {
+        "id": "RULE-COMB-PFAFFIAN-EXPANDERS",
+        "premises": [
+          "COMB-PFAFFIAN-QUARTETS"
+        ],
+        "conclusion": "COMB-PFAFFIAN-EXPANDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+          "locator": "Section 4, Theorem 4, bounds in the opening table and decoding algorithms"
+        },
+        "assessment": "Count collisions, internal pairings and cuts of paired colour classes. Connected bounded-size replacements preserve expansion. Marking and peeling or majority flipping correct the base errors, then restore partial sums and copies."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1026575,6 +1026761,159 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-JOINT-COSTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-KNUTH",
+          "title": "Overlapping Pfaffians",
+          "citation": "Donald E. Knuth, arXiv:math/9503234 (1995).",
+          "identifiers": {
+            "arxiv": "math/9503234"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/9503234"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Equation (1.1) is the four-vertex case. Signs disappear over the binary field.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, Tanner identity (1.0)–(1.1)",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-LOCALITY",
+                "COMB-PFAFFIAN-EQUAL-READINGS",
+                "COMB-PFAFFIAN-QUARTETS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-CAI-GORENSTEIN",
+          "title": "Matchgates Revisited",
+          "citation": "Jin-Yi Cai and Aaron Gorenstein, Theory of Computing 10 (2014), 167–197.",
+          "identifiers": {},
+          "urls": [
+            "https://theoryofcomputing.org/articles/v010a007/v010a007.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 3.2, equation (3.5), toggles the same index in the two sets. The proof here uses a matching involution.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, symmetric difference formula, Theorem 3.2",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-EQUAL-READINGS",
+                "COMB-PFAFFIAN-QUARTETS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-BRIJDER",
+          "title": "The Nullity Theorem for Principal Pivot Transform",
+          "citation": "Robert Brijder, arXiv:1307.4272 (2013).",
+          "identifiers": {
+            "arxiv": "1307.4272"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1307.4272"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1 assumes a nonsingular principal pivot. Only a directly proved coordinate change is needed here.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, kernel transformation, Theorem 1",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-LOCALITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-LIFTS",
+          "title": "Asymptotically Regular LDPC Codes with Linear Distance Growth and Thresholds Close to Capacity",
+          "citation": "Michael Lentmaier, David G. M. Mitchell, Gerhard P. Fettweis and Daniel J. Costello Jr., arXiv:1005.1062 (2010).",
+          "identifiers": {
+            "arxiv": "1005.1062"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1005.1062"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Section II describes replacing an entry one by a permutation matrix. We use the all-one base and prove our estimates directly.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, permutation lifts, Section II",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-EXPANDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-SIPSER-SPIELMAN",
+          "title": "Expander Codes",
+          "citation": "Michael Sipser and Daniel A. Spielman, IEEE Transactions on Information Theory 42 (1996), 1710–1722.",
+          "identifiers": {},
+          "urls": [
+            "https://cs-www.cs.yale.edu/homes/spielman/PAPERS/expandersIT.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Section V.A, Figure 2, Lemma 9 and Theorem 10 give the sequential implementation and correction argument at three quarters expansion. The degree-twelve case here uses strict expansion.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, sequential decoder, Section V.A",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-EXPANDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PFAFFIAN-VIDERMAN",
+          "title": "Linear-Time Decoding of Regular Expander Codes",
+          "citation": "Michael Viderman, Linear-Time Decoding of Regular Expander Codes, manuscript version with Find Erasures in Section 4.1.",
+          "identifiers": {},
+          "urls": [
+            "https://www.researchgate.net/publication/220137843_Linear-Time_decoding_of_regular_expander_codes"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Section 4, Find Erasures and Decode, Lemmas 4.1 and 4.2. The threshold two for degree four and the endpoint rounding are proved directly here.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+              "locator": "Section 6, marking and peeling, Sections 4.1–4.2",
+              "role": "context",
+              "nodes": [
+                "COMB-PFAFFIAN-EXPANDERS"
               ]
             }
           ]
@@ -1407571,6 +1407910,93 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Maximum-word group tests at ten and the three-line exclusions by shortening at nine and ten."
+        },
+        {
+          "path": "combinatorics/THETA_PFAFFIAN_CODES.md",
+          "sha256": "ca1c68d16e233a34185b6480d1abe6e15d03f9a3e778ea4fcda4d73d3ba286e4",
+          "role": "proof",
+          "claims": [
+            "COMB-PFAFFIAN-LOCALITY",
+            "COMB-PFAFFIAN-EQUAL-READINGS",
+            "COMB-PFAFFIAN-QUARTETS",
+            "COMB-PFAFFIAN-EXPANDERS"
+          ],
+          "dependencies": [
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-SIMPLEX-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Obstruction to direct expansion, equality certificates, four-term checks, two random lift families, decoders and exact arithmetic example.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (locality bound).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem 1 (locality bound).",
+              "nodes": [
+                "COMB-PFAFFIAN-LOCALITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (equal readings).",
+              "kind": "lemma",
+              "line": 131,
+              "title": "Lemma 2 (equal readings).",
+              "nodes": [
+                "COMB-PFAFFIAN-EQUAL-READINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (realization).",
+              "kind": "theorem",
+              "line": 195,
+              "title": "Theorem 3 (realization).",
+              "nodes": [
+                "COMB-PFAFFIAN-QUARTETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (expanding families).",
+              "kind": "theorem",
+              "line": 294,
+              "title": "Theorem 4 (expanding families).",
+              "nodes": [
+                "COMB-PFAFFIAN-EXPANDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/theta_pfaffian_codes.py",
+          "sha256": "373c2c3721eec8e89245eb982110d31607629d04977c832887eb435bac2796e1",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-PFAFFIAN-LOCALITY",
+            "COMB-PFAFFIAN-EQUAL-READINGS",
+            "COMB-PFAFFIAN-QUARTETS",
+            "COMB-PFAFFIAN-EXPANDERS"
+          ],
+          "gaps": [],
+          "explanation": "Permutation lifts, Pfaffian graph construction, local equality paths, encoder, two decoders and finite tests.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+          "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-PFAFFIAN-QUARTETS",
+            "COMB-UBC-MATCHINGS"
+          ],
+          "gaps": [],
+          "explanation": "Lattice counts for all 119 pairs and 96 selected readings of the eleven-prime example.",
+          "statements": []
         }
       ]
     },

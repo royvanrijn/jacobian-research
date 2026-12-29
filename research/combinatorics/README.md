@@ -45,6 +45,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Rank criterion for simultaneous attainment on a shortest blocking set | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Exclusion of three independent lines at lengths 26 and 29 | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Jointly optimal fixed primes and factor limits through dimension ten | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| A locality obstruction for four-vertex Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
+| Two-term Pfaffian identities for equal readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
+| Simultaneous four-term checks on distinct coefficient readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
+| Asymptotically good expander codes with Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | A complement marker for minimal binary codes | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Weight proofs for binary minimal lengths in dimensions ten through twelve | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Consequences of ordinary distance exclusions for minimal lengths | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
@@ -145,6 +149,7 @@ Scope limits:
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 - Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
+- Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 
 Tracked obligations (computed states):
 
