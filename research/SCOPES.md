@@ -69212,7 +69212,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.
 
-**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open.
+**Authored scope assessment:** For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open. The split pencil gives cancellation for C−D. Base three-rank one with cyclic first-layer three-class group and r(−6t)=0 has lower density at least 1/6. The action test still involves the marked ideal.
 
 **Authored scope assessment:** For negative squarefree t ≡ 5 mod 12 with r(t)=1, rank zero and Sha[3^∞]≃C₉² hold exactly when v₃(L(−13,χ_{−3t}))=2. The scalar continuation fails at 81 even for every compatible weight at −1399.
 
@@ -119932,6 +119932,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The mark removal comparison uses absolute bounds for the extra indicator. No saving over the thresholds follows here. The fixed-order module weights are heuristic.
 
+### ARITH-HECKE-THREE-PRIMARY-PENCIL
+
+[The mixed pencil gives a determinant character and one ideal evaluation](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|. The μ₃-cochain has dτ=x∪y. The local exponent at three transforms by κ₃(det h) on the split pencil. On global integral pencils it gives R=C−D, hence M=2C−R with C the Frobenius sum for the marked ideal.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal sign calculation using the two Baer summands. The finite controls check all 36² products and the oriented pencil at −31. The transformation law is local.
+
+### ARITH-HECKE-THREE-PRIMARY-DETERMINANT
+
+[Cancellation for the difference of the two ideal evaluations](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|. In each of the three rows of (19) the mean sum of ξ^(C−D) over nonzero oriented pairs tends to zero. Equivalently E[H kᵢ] tends to μᵢ for the number of eligible lines in the right kernel. The mean size of A₁/(3,T²)A₁ is three and the mean number of equivariant surjections to the dual numbers is one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the split estimates of Bhargava 2612.02815v1 with a fixed local test on the matrix pair. The determinant test and passage to the finite cover require the additional argument of (24).
+
+### ARITH-HECKE-THREE-PRIMARY-TRUNCATION
+
+[A fixed truncation of the mixed pencil phase loses the full entry](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|. For each fixed finite set S of primes p>3 the marked mean of ξ^(2C_S−R) tends to zero. In the successive discriminant, mark and prime limits the agreement probability with M tends to 1/3, with correlation bound (25).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Primitive local vector calculation with fixed prime sets. No growing modulus or simultaneous limit is inferred.
+
+### ARITH-HECKE-THREE-PRIMARY-CYCLIC
+
+[Cyclic first-layer three-class groups with trivial doubled mirror](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md)
+
+**Exact scope:** Negative squarefree t ≡ 5 mod 12, ordered by |t|. Base three-rank one with cyclic first-layer three-class group has lower relative density at least 1/4, at least 1/6 also imposing r(−6t)=0. In any row the upper conditional frequency of a=b below 2/3 on the cyclic population suffices for the simultaneous complete Sha conclusion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4 checks the cochain products, sign at −31 and the three abstract equality cases. The cyclic action estimate and simultaneous Sha density remain open.
+
 ### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
 
 [Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
@@ -121151,6 +121207,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | gap | open / partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): Remaining construction and ML1, infinite parameter tuples |
 | GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | gap | open / partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | [arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md): Theorem (Restriction hierarchy) and The infinite actions |
 | GAP-ARITH-HECKE-THREE-PRIMARY-COSINE | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (6) and Open question (Positive density) |
+| GAP-ARITH-HECKE-THREE-PRIMARY-CYCLIC-ACTION | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. For at least one of the rows of (19), is the limsup frequency of a=b conditional on Pᵢ and a≠0 strictly below 2/3? Equivalently count base three-part C₃ with first-layer C₉ and γ acting by seven in that population. | [arithmetic/HECKE_THREE_PRIMARY_PENCILS.md](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md): Open question (Action on the cyclic layer) following (27) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |

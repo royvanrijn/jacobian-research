@@ -40,6 +40,11 @@ The [first cyclotomic layer](#the-linear-iwasawa-coefficient-and-the-two-cubic-a
 identifies the two cubic actions with opposite linear coefficient
 tests. A [conditional obstruction frequency below four fifths](#a-one-sided-coefficient-estimate)
 would suffice even within either mirror rank separately.
+The [mixed pencil](HECKE_THREE_PRIMARY_PENCILS.md) gives cancellation
+for \(R=C-D\). The complete entry is \(2C-R\), retaining one
+Frobenius sum. A cyclic first-layer three-class group together
+with base three-rank one and \(r(-6t)=0\) has lower density at least \(1/6\).
+The action on that group remains to be controlled.
 
 ## The mixed block on the whole progression
 
