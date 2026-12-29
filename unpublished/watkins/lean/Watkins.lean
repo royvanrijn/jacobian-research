@@ -457,6 +457,26 @@ theorem coneDifferential {k M : Type*} [Field k] [AddCommGroup M] [Module k M]
   simp [hr, h₃, hl]
 
 
+/-- The trace in (Q6) over the vertical DVR. Here π reduces P_* to the product
+of its residue fields, D is the differential matrix and M gives multiplication
+in a free basis. The basis 1,x of the quadratic algebra gives the two blocks. -/
+theorem quarterTrace {P S n : Type*} [CommRing P] [CommRing S]
+    [Fintype n] [DecidableEq n] (π : P →+* S) (div : ∀ t, π t = 0 → 2 ∣ t)
+    (M : P →+* Matrix n n A) (D : Matrix (Fin 4) (Fin 4) P)
+    (h : (π.mapMatrix D).det = 0) :
+    ∃ j : P, D.det = 2 * j ∧ ∀ a b q : P,
+      (Matrix.fromBlocks (M (D.det * a)) (M (D.det * q * b))
+        (M (D.det * b)) (M (D.det * a))).trace = 4 * (M (j * a)).trace := by
+  obtain ⟨j, hj⟩ := div D.det (by rw [π.map_det]; exact h)
+  refine ⟨j, hj, ?_⟩
+  intro a b q
+  rw [hj, mul_assoc 2 j a, two_mul (j * a), map_add]
+  simp only [Matrix.trace, Matrix.diag_apply, Fintype.sum_sum_type,
+    Matrix.fromBlocks_apply₁₁, Matrix.fromBlocks_apply₂₂, Matrix.add_apply,
+    Finset.sum_add_distrib]
+  ring
+
+
 /-- In a triangular basis at distinct roots conjugation by B/x fixes
 C and has nonzero derivative on the normalized Frobenius. -/
 theorem distinctOrbit {k : Type*} [Field k] (u b c a d f : k)
@@ -724,6 +744,7 @@ end Homology
 #print axioms scalarConstraint
 #print axioms coneScaling
 #print axioms coneDifferential
+#print axioms quarterTrace
 #print axioms distinctOrbit
 #print axioms conjugationRows
 #print axioms alternatingPairing

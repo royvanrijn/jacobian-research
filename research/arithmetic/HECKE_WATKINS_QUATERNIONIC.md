@@ -17,10 +17,10 @@ where \(u\) counts all odd additive primes and \(d\) is the
 dimension of the unrestricted cohomology used in
 [(J)](HECKE_WATKINS_WILD_TWO.md#cyclic-cubic-image).
 
-One factor of two comes from the derivative of the ramified
-self-twist equation. To get the other we work on the quotient.
-There the special fibre is generically reduced, so we can divide
-a volume form by two if it vanishes at each generic point.
+We need a volume divisible by four. The ramified self-twist
+makes a trace count twice. Its quotient has generically reduced
+special fibre. There a single dependence among the four
+differentials will give the other factor of two.
 
 Which four coordinates should we use? If the off-diagonal entries
 see all four tangent directions, they suffice. Otherwise we must
@@ -352,58 +352,55 @@ Return to the slicing basis and put
  T=\operatorname{tr}(BC)/x\in P,\qquad
  \alpha=\operatorname{tr}(BC)/2=x(T/2)\in R[1/2].
 \]
-Here \(\eta(BC)=-1\). At every vertical DVR of \(P\) we have
-\(T\in(2)\), since inertia acts by unipotents on both parts
-of the reduced fibre. Let \(\mathfrak n\) correspond to the common
-nilpotent cone and \(K=\kappa(\mathfrak n)\). In the common residue
-field of (3) put \(r=\overline{T/2}\), \(x_0=\bar x\) and
-\(H=x_0r\). We claim
+Here \(\eta(BC)=-1\). Both inertia matrices are unipotent
+on a common line on both parts of the reduced fibre. Thus
+\(T\) vanishes in each vertical residue field of \(P\).
+
+Lift parameters modulo two to give a finite map
+\(A=O[[t_1,\ldots,t_4]]\to P\). Since \(P\) is reduced and
+each component dominates by dimension, \(P_*=P\otimes_A A_{(2)}\)
+is free over the DVR. By (3) its reduction is a product of
+the vertical residue fields. Thus \(T/2\in P_*\). Its characteristic
+polynomial has coefficients in \(A_{(2)}\) by freeness and in
+\(A[1/2]\) by normality and integrality there. Their intersection
+is \(A\). Thus \(\alpha\) is integral over \(R\), without assuming
+\(T/2\in P\).
+
+At the generic point of the common cone write \(K\) for the
+common residue field in (3), \(r=\overline{T/2}\),
+\(x_0=\bar x\) and \(H=x_0r\). We claim
 \[
                          H\in k.                                 \tag{5}
 \]
 
-First \(\alpha\) is integral over \(R\). It belongs to every
-localization of height at most one by the divisibility of \(T\)
-and (3). Thus it preserves the canonical module by the
-extension argument below. This finite module
-is faithful since \(R\) is reduced and the module has rank
-one at every minimal prime. The determinant trick gives
-integrality.
-
-Write the common cone as
+Parametrize the cone with a scale variable \(z\),
 \[
- B=I+bN_l,\quad C=I+cN_l,\quad F=I+fN_l,\qquad
- N_l=g_l E_{12}g_l^{-1},\qquad
+ B=I+zbN_l,\quad C=I+zcN_l,\quad F=I+zfN_l,\quad
+ N_l=g_l E_{12}g_l^{-1},\quad
  g_l=\begin{pmatrix}1&0\\l&1\end{pmatrix}.
 \]
-The completed cone ring embeds in \(S=k[[l,b,c,f]]\).
-Indeed the parametrization is dominant and the different
-homogeneous degrees in the matrix increments stay separate
-by degree in \(b,c,f\). Thus \(H\in\operatorname{Frac}S\)
-is integral over \(S\), so belongs to \(S\).
+This embeds the completed cone ring in \(L[[z]]\) for
+\(L=k(l,b,c,f)\) by dominance and separation of homogeneous
+degrees in \(z\). By integrality \(H\in L[[z]]\).
 
-Formal changes of frame act on \(R\). Indeed conjugate by
-a matrix of variables added to the identity. Every defining
-relation still vanishes at all coefficient points, hence on
-the reduced flat power series ring by density.
-To see that \(H\) is invariant write \(u\alpha=v\) with \(u,v\in R\) and \(\bar u\)
-nonzero on the cone. Conjugate \(u,v\) by a matrix formally
-near the identity. The equation persists since \(2\alpha\)
-is a trace and 2 is regular. At the generic point reduce
-coefficient by coefficient. The new denominator has nonzero
-constant term there and the ratio is still \(H\).
-In particular conjugation by \(g_V\) translates \(l\) by
-\(V\), so setting \(l=0\) shows independence of \(l\).
-Conjugation by \(g_l\operatorname{diag}(1+U,1)g_l^{-1}\)
-scales \(b,c,f\) by \(1+U\). Every positive degree \(j\)
-must therefore vanish since \((1+U)^j\ne1\) in \(k[[U]]\).
-This proves (5).
+Clear denominators in \(u\alpha=v\) with \(u,v\in R\) and
+\(u\) nonzero on the cone, using \(T/2\in P_*\). Formal
+conjugation near the identity acts on \(R\) by density of
+coefficient points. It preserves this equality with the same
+\(\alpha\) since \(2\alpha\) is a trace and 2 is regular.
+Reduce coefficientwise at the generic point. The conjugated
+denominator is a unit there by its constant term, so the ratio
+remains \(H\). Now \(g_l\operatorname{diag}(1+U,1)g_l^{-1}\)
+scales \(z\) by \(1+U\). Thus \(H\) is constant in \(z\)
+since \((1+U)^j\ne1\) for \(j>0\). At \(z=0\) its monic
+equation specializes over \(k\), so this element of \(L\)
+belongs to \(k\), proving (5).
 
 Thus \(dH=0\) in \(K\) itself. For \(w=\overline{B_{12}/x}\) we have
 \[
  x_0^{-1}=1+lw,\qquad l=\frac{\bar C_{21}}{\bar C_{11}-1}.
 \]
-Indeed \(x_0=1+bl\) and \(c,l\) are generically nonzero.
+Indeed \(x_0=1+zbl\) and \(z,c,l\) are nonzero.
 Thus \(r=H(1+lw)\) gives
 \[
         dr\wedge dw\wedge d\bar C_{21}\wedge d\bar C_{11}=0
@@ -434,63 +431,65 @@ vectors
                    X=E_{11},E_{12},E_{21},
 \]
 independent modulo two by [(F)](HECKE_WATKINS_WILD_TWO.md#the-order-and-the-three-conjugation-directions).
-Choose three coordinates giving a unit minor of these columns.
-Projection onto them splits off their span in \(\mathcal T\).
-The kernel is free of rank one, and any generator gives a
-primitive fourth column by saturation. We will not need its
-entries.
+A unit minor splits off their span. We never need to compute
+the fourth vector.
 
-Let \(W=\mathcal T/2\) in the ambient binary tangent, and \(p\)
-the projection to the two off-diagonals on each generator.
-Use the actual slicing basis with conjugate nonbinary
-axes. On \(W\) conjugation of coefficients interchanges the two
-off-diagonal lists up to units. This follows by descent of the
-rational elliptic representation and the sign condition, since
-the two slicing eigenlines are conjugate. On matrix variations
+Put \(W=\mathcal T/2\) and project by \(p\) to all the
+off-diagonals. In the slicing basis coefficient conjugation
+interchanges the two lists up to units on \(W\), since the
+elliptic representation and its sign descend and the axes are
+conjugate. On matrix variations
 at the identity, normalizing \(g\) by \(x^{\epsilon(g)}\)
 does not change the off-diagonal entries.
 
-We explain the integrality test used below. For an equidimensional
-flat quotient \(D\) of relative dimension four of a regular power
-series ring \(L\) in \(b\) variables use
+**Both divisions in one trace.** Suppose
+\(\Omega=du_1\wedge\cdots\wedge du_4\) with \(u_i\in P[1/2]\)
+regular at all vertical height-one primes of \(P\). We claim
 \[
-          \omega_D=\operatorname{Ext}^{b-4}_L(D,L)
-                               \otimes\det\widehat\Omega_{L/O}.
+ \bigwedge_i d\bar u_i=0\ \text{at every vertical generic point}
+                   \quad\Longrightarrow\quad
+                    \Omega/4\in\omega_R.                         \tag{7}
 \]
-It suffices to check a rational top form at primes of height at
-most one. Indeed the dual of a free resolution is exact below
-the codimension by grade. The cokernel at that step of the
-incoming differential has depth at least the local dimension
-of \(D\) by the depth lemma after localization. Its map to the
-next free module has torsion-free image over the ambient domain,
-so the kernel \(\omega_D\) has depth at least two at primes of
-height at least two, and at least one at height one. This proves
-extension and uniqueness by the first two local cohomology groups.
-We use this for \(P\) and \(R\), equidimensional by (3) and the
-generic description. After inverting 2 the extension (3) is
-étale, so the usual smooth adjunction formula applies to both.
-At vertical height one of \(P\) it also applies with integral
-differentials: the special fibre is generically reduced over a
-perfect field. Explicitly at such a prime the fraction field of
-the reduced component has 2-basis of size four by finite power
-series normalization over \(k\) and invariance of the 2-degree
-under finite extension. Derivations of power series in characteristic
-two are determined by the variables, by grouping monomials over
-squares. Thus the reduced fibre has Jacobian rank \(b-4\)
-there. Lift independent equations, using flatness and Nakayama
-to get local generators. The unit Jacobian minor gives exactly
-the integral volume in the remaining four coordinates.
+We pull the form back to \(R[1/2]\). The \(t_i\) only test
+integrality, so we need no independence on \(W\).
 
-Every integral form \(\theta\) on \(P\) yields on \(R\) the
-integral class
+Choose the \(t_i\) with \(d\bar t_i\) a basis in every such
+field. Indeed start with parameters \(z_i\) modulo two and power
+series generators \(y_j\) in the maximal ideal of \(P\). Take
+\(t_i=z_i^2+\sum_j z_1^{2n_{ij}}y_j\) with \(n_{ij}>0\).
+They generate the ideal of the four squares by Nakayama.
+Grouping over squares shows that \(d\bar y_j\) span. The
+dimension is four since finite extension from
+\(\operatorname{Frac}k[[\bar z_1,\ldots,\bar z_4]]\) preserves
+the degree over squares. Thus each differential determinant is
+a nonzero polynomial in the coefficients. The powers of
+\(\bar z_1^2\) form a common infinite set, so we can avoid all
+zeros at once.
+
+Hence \(P_*/2\) is finite separable over \(\operatorname{Frac}(A/2)\).
+Lift a primitive element of this product over an infinite field.
+Its powers lift a basis and the derivative of its characteristic polynomial is a unit.
+Thus \(P_*\) is étale and the coordinate derivations extend,
+reducing to the dual basis. They respect formal differentiation
+since one denominator clears their values on finite \(A\)-module
+generators, hence on \(P\), giving continuity by the product rule.
+
+Write \(\Omega=J\,dt_1\wedge\cdots\wedge dt_4\) generically.
+The \(u_i\) belong to \(P_*\) by localization at its maximal
+ideals, so the determinant \(J\) lies in \(2P_*\) by the
+hypothesis. By finite duality in the [trace lemma](HECKE_WATKINS_STRICT.md#trace-and-division-of-a-volume-form) the
+functional for \(\Omega/4\) is, over \(\operatorname{Frac} A\),
 \[
-                         \frac{1}{2x}\,\theta                    \tag{7}
+ a+xb\longmapsto
+ \tfrac14\operatorname{Tr}_{R/A}\big(J(a+xb)\big)
+       =\operatorname{Tr}_{P/A}\big((J/2)a\big),\qquad a,b\in P.
 \]
-in pullback notation. This is adjunction for the monic equation
-in (3), also at the vertical primes: extend a free resolution,
-then tensor with the two-term complex for that equation and use
-the variable \(X-1\). There is no smoothness requirement on
-\(R/2\). The unit \(x\) has weight zero.
+The right side lies in \(A_{(2)}\) by freeness. On the smooth
+generic fibre the form is regular. Thus finite duality over
+\(A[1/2]\) gives a functional valued there even if \(J\)
+has poles at ramification.
+Intersecting gives (7). The class has the weight of the form
+since \(\omega_R\) is 2-torsion free by finite duality.
 
 **Four plane directions.** If \(\dim pW=4\), take
 \[
@@ -508,35 +507,26 @@ component the first two differentials are dependent. In fact
 \(B-I\) is a square-zero matrix and the ratio of its off-diagonals
 is a square in the common residue field, by the determinant.
 If one entry vanishes identically the conclusion is immediate.
-It follows that \(\Omega/2\) is integral on \(P\). Equation (7)
-gives the desired valuation.
+By (7), \(\Omega/4\) is integral with valuation \(-2\).
 
 **Three plane directions.** Otherwise the three conjugations
 together with a nonzero scalar cocycle \(vI\) span \(W\). Indeed the
 kernel of projection consists of scalars by trace zero.
 By (4) we can normalize \(v(C)=1\). Take
 \[
- \theta=\frac{dT\wedge d(B_{12}/x)\wedge dC_{21}\wedge dC_{11}}{4}.
+ \Omega=d(T/2)\wedge d(B_{12}/x)\wedge dC_{21}\wedge dC_{11}.
                                                                     \tag{8}
 \]
-This form on \(P\) has weight zero. At each vertical DVR write
-\(dT=2d(T/2)\). We need the remaining wedge to vanish over
-its residue field. At the cone this is (6).
+The weight is zero. At the cone the test in (7) is exactly (6).
 
-At a prime with distinct Frobenius roots, use infinitesimal
-conjugation by \(1+\varepsilon B/x\) with \(\varepsilon^2=0\).
-It commutes with the self-twist since \(B/x\) is invariant,
-so induces a derivation on \(P\). It fixes \(B,x\) and
-the trace of \(BC\), hence also \(T/2\) in the DVR. On
-reduction it fixes \(C\) since the two inertia matrices
-are unipotent on a common line. If \(\bar B=I\) then
-\(d\overline{B_{12}/x}=0\) already. Otherwise the induced
-derivation of the residue field is nonzero. Indeed a
-nonscalar unipotent cannot commute with the normalized
-Frobenius, which has distinct eigenvalues. All four
-differentials kill this derivation, so their wedge vanishes
-in the four-dimensional differential space. This proves
-integrality on \(P\).
+At distinct roots conjugate by \(1+\varepsilon B/x\) with
+\(\varepsilon^2=0\). Since \(B/x\) is invariant this induces
+a derivation of \(P\). It fixes \(B,x,\operatorname{tr}(BC)\)
+and hence \(T/2\) in the DVR. On reduction it fixes \(C\)
+by the common inertia line. If \(\bar B=I\) the second row
+vanishes. Otherwise the residue derivation is nonzero since
+a nonscalar unipotent cannot commute with normalized Frobenius
+with distinct roots. All four rows kill it, so are dependent.
 
 At the elliptic point \(dT/2\) is integral on \(\mathcal T\)
 and reduces to zero on the conjugations. Indeed the trace of
@@ -557,9 +547,9 @@ eigenline, binary, and both off-diagonals are nonzero in the
 slicing basis. The \(C_{21}\) row reads a nonzero multiple of
 \(\operatorname{tr} X\). With that set to zero the \(B_{12}/x\)
 row reads \(X_{12}\), and then \(C_{11}\) reads a nonzero
-multiple of \(X_{21}\), by the commutator formula. This proves
-that (8) has value of valuation \(-1\) on the four vectors.
-Again (7) gives \(-2\).
+multiple of \(X_{21}\), by the commutator formula. Thus (8)
+has unit value on the four vectors. Again (7) gives an integral
+class of valuation \(-2\).
 
 Finally take the marked two-sign algebra
 \[
@@ -668,7 +658,7 @@ applies with \(\epsilon=0\) since the cubic field is disjoint
 from \(\mathbf Q(i)\).
 
 Use the [integral functional](HECKE_WATKINS_CYCLIC.md#the-integral-functional)
-with (7) as the dyadic class. There are nine local variables of
+with \(\Omega/4\) from (7) as the dyadic class. There are nine local variables of
 total weight zero and codimension five before the mark. On a
 homogeneous resolution the class kills the image from degree six,
 even if the resolution continues. On the product use (C4) with
@@ -688,7 +678,7 @@ The \(d\) plane classes, \(r+u+2\) scalars and \(r\) odd marks
 therefore leave binary nullity at least
 \(d+r+u+2+r-5-3r=d+u-r-3\) after the odd rows.
 There is one excess column, so \(j_0\ge d+u-r-4\).
-The two divisions in (7)–(8) or the four-plane case, the sign
+The two divisions in (7), the sign
 row and the orbit correction give
 \[
  -v_2\Lambda(e_E)=j_0+2+1+\sum_{p\ \mathrm{odd\ mult.}} a(p)-1

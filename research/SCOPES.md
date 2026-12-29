@@ -117988,7 +117988,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the two component weights from numerical Breuil–Mézard and the ramified self-twist computed from the four lines in E[3]. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
+**Verification limits:** Uses numerical Breuil–Mézard and the ramified self-twist computed from the four lines in E[3]. The differential determinant is even over the base DVR at (2) and the self-twist doubles the trace. Intersecting with the dual on the smooth generic fibre gives the class over the original ring. No Cohen–Macaulayness or global membership of the normalized half-trace in the quotient ring is needed. The unmarked calculation (10) gives indices 16 and 64 in the product of elliptic image orders. Lean checks the determinant and block trace identity given reduction and the matrix action.
 
 ### ARITH-HECKE-WATKINS-CYCLIC-BOUND
 
