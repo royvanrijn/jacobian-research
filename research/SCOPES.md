@@ -129322,7 +129322,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 open.
+**Computed obligation progress:** 5 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -129343,6 +129343,8 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
+
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 
 ### COMB-PETERSEN-52
 
@@ -129767,6 +129769,48 @@ At each length one span and finitely many signed prime sums suffice for consecut
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Perfect matching expansion at the varying prime, then a determinant on two equal parts and a strong blocking set. Four explicit words checked by direct lattice counts. No uniform assertion for growing prefixes.
+
+### COMB-THETA-MINIMUM-POOL
+
+[The smallest universal prime pool equals the shortest minimal binary code length](combinatorics/THETA_UNIVERSAL_POOLS.md)
+
+**Exact scope:** For h>=3 the minimum number of fixed primes for all labelled binary linear codes of dimension at most h is m(h,2), the minimum size of a strong blocking set in PG(h-1,2). Each bit uses one squarefree level-1724 matching coefficient with the same moving prime. The optimal pool allows at most 2h factors per index with varying normalizations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the 431 graph law. A simplex code with a zero column forces a strong blocking set. Basis vertices count toward the set in the reverse construction. No numerical evaluation of m(h,2) in unrestricted dimension.
+
+### COMB-THETA-MINIMUM-FACTORS
+
+[Optimal number of prime factors per universal coefficient](combinatorics/THETA_UNIVERSAL_POOLS.md)
+
+**Exact scope:** For h>=2 the exact minimum possible worst-case number of prime factors in one level-1724 matching reading per bit is 2 ceil(3h/4), including the common moving prime. The lower bound allows arbitrary finite pool size and varying factor counts. Constant factor count and a single modulus attain it using at most 6h fixed primes for all lengths and dimensions through h.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A maximum-weight row forces the lower bound. Even vectors on triples and a finite probabilistic extension give the matching bound. Arithmetic realization uses the internal 431 graph theorem.
+
+### COMB-THETA-SMALL-OPTIMA
+
+[Nine primes and one bit modulo sixteen for dimension four](combinatorics/THETA_UNIVERSAL_POOLS.md)
+
+**Exact scope:** For h=1,2,3,4 the least pool sizes in the one-bit squarefree 431 model are 3,4,6,9. Requiring all readings to have the common optimal factor count gives 4,4,7,9. Nine fixed primes give every code through dimension four via c(n)=8 modulo 16 on six-prime products.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct counts for all 64 entries of the dimension-three table and all 300 pairs of the dimension-four example. The 256 readings of the latter use six-vertex determinants and the matching rule. Internal checks only.
 
 ### COMB-THETA-MATROID-BASES
 
@@ -130768,6 +130812,8 @@ At each length one span and finitely many signed prime sums suffice for consecut
 |---|---|---|---|---|
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
+| COMB-THETA-SIMPLEX-TEST | claim | proved / partial | One bit per odd subset of a fixed 431 prime pool, with one common moving prime. Universality for all binary codes through dimension h is equivalent to containing every row of an h-dimensional binary subspace, including zero, among the Pfaffian cofactor rows, also with prescribed allowed subset sizes. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 1, simplex test, matching row and adjugate |
+| COMB-THETA-FORCED-COLUMNS | claim | proved / partial | Given the simplex subspace of dimension h, take each active coordinate as a functional and each inactive coordinate of its adjacency image as a functional. For a nonzero parameter the excluded active and included inactive columns span its annihilator for every reading support. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 2, active vertices and annihilators |
 
 ### Topic obligations
 
@@ -130775,6 +130821,7 @@ At each length one span and finitely many signed prime sums suffice for consecut
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?
 
 Tracked obligations from the catalogue:
 
@@ -130782,6 +130829,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?](combinatorics/THETA_UNIVERSAL_POOLS.md)
 
 ## Formal verification
 

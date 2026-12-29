@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24203 claim/source nodes, 19123 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 977; proved: 22909.
+The graph contains 24209 claim/source nodes, 19128 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 978; proved: 22914.
 
-The complete endpoint inventory contains 1183 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1184 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 22 | 3 | 3 | 16 | 4 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 653 | 151 | 3 | 499 | 68 | 309 |
-| Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
+| Combinatorics | 7 | 0 | 0 | 7 | 2 | 4 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1183 | 314 | 30 | 839 | 157 | 476 |
+| **Distinct endpoints** | 1184 | 314 | 30 | 840 | 157 | 477 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -14678,7 +14678,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 open.
+**Computed obligation progress:** 5 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -14699,6 +14699,8 @@ At 431 every neighbourhood on h bounded vertices occurs in a common interval. A 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
+
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -14732,6 +14734,9 @@ At each length one span and finitely many signed prime sums suffice for consecut
 | [COMB-CODE-THETA-SQUAREFREE](combinatorics/CODE_THETA.md) | proved | partial | none in declared routes |
 | [COMB-THETA-RADO](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CODE-DISTRIBUTIONS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
+| [COMB-THETA-MINIMUM-POOL](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-MINIMUM-FACTORS](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-SMALL-OPTIMA](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-MATROID-BASES](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -14808,6 +14813,7 @@ At each length one span and finitely many signed prime sums suffice for consecut
 |---|---|---|---|---|---|
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
+| GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count? | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
@@ -15380,7 +15386,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 85 routes (142 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 85 routes (148 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

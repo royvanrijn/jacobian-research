@@ -192585,6 +192585,228 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_theta_universal_pools.py",
+          "artifact_hash": "sha256:58c696f1efeff056450c539eb0403305afa05522bfb590b7be54f09484f30fcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "combinatorics/replay/check_theta_universal_pools.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-MINIMUM-POOL",
+          "title": "The smallest universal prime pool equals the shortest minimal binary code length",
+          "scope": "For h>=3 the minimum number of fixed primes for all labelled binary linear codes of dimension at most h is m(h,2), the minimum size of a strong blocking set in PG(h-1,2). Each bit uses one squarefree level-1724 matching coefficient with the same moving prime. The optimal pool allows at most 2h factors per index with varying normalizations.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using the 431 graph law. A simplex code with a zero column forces a strong blocking set. Basis vertices count toward the set in the reverse construction. No numerical evaluation of m(h,2) in unrestricted dimension.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "locator": "Section 3, minimum pool theorem and systematic construction"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_universal_pools.py",
+          "artifact_hash": "sha256:58c696f1efeff056450c539eb0403305afa05522bfb590b7be54f09484f30fcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "combinatorics/replay/check_theta_universal_pools.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-MINIMUM-FACTORS",
+          "title": "Optimal number of prime factors per universal coefficient",
+          "scope": "For h>=2 the exact minimum possible worst-case number of prime factors in one level-1724 matching reading per bit is 2 ceil(3h/4), including the common moving prime. The lower bound allows arbitrary finite pool size and varying factor counts. Constant factor count and a single modulus attain it using at most 6h fixed primes for all lengths and dimensions through h.",
+          "proof_type": "written with finite examples",
+          "verification_note": "A maximum-weight row forces the lower bound. Even vectors on triples and a finite probabilistic extension give the matching bound. Arithmetic realization uses the internal 431 graph theorem.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "locator": "Section 4, minimum factor count, maximum weight and paired triples"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_universal_pools.py",
+          "artifact_hash": "sha256:58c696f1efeff056450c539eb0403305afa05522bfb590b7be54f09484f30fcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "combinatorics/replay/check_theta_universal_pools.py",
+            "combinatorics/replay/check_theta_graph.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-SMALL-OPTIMA",
+          "title": "Nine primes and one bit modulo sixteen for dimension four",
+          "scope": "For h=1,2,3,4 the least pool sizes in the one-bit squarefree 431 model are 3,4,6,9. Requiring all readings to have the common optimal factor count gives 4,4,7,9. Nine fixed primes give every code through dimension four via c(n)=8 modulo 16 on six-prime products.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Direct counts for all 64 entries of the dimension-three table and all 300 pairs of the dimension-four example. The 256 readings of the latter use six-vertex determinants and the matching rule. Internal checks only.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_graph.py",
+              "sha256": "ddb7a8450f51b7c6c2ff49edd70da2f7b0caa61f630e9e7bbfd760db4043d5c1"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -194891,13 +195113,20 @@
           "kind": "mathematical",
           "question": "With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?",
           "source": "combinatorics/THETA_CONSECUTIVE.md"
+        },
+        {
+          "node": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
+          "kind": "mathematical",
+          "question": "For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?",
+          "source": "combinatorics/THETA_UNIVERSAL_POOLS.md"
         }
       ],
       "gap_ids": [
         "GAP-COMB-KEMPE-TRIPLE",
         "GAP-COMB-CODE-LINEAR-CUBE",
         "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
-        "GAP-COMB-THETA-CONSECUTIVE"
+        "GAP-COMB-THETA-CONSECUTIVE",
+        "GAP-COMB-THETA-COMMON-WIDTH-POOL"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -194909,7 +195138,8 @@
         "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
-        "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels."
+        "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
+        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes."
       ]
     },
     {
@@ -564576,6 +564806,60 @@
           }
         ],
         "assessment": "Written proof with finite algebra checks. Standard algebraic facts are used directly."
+      },
+      {
+        "id": "COMB-THETA-SIMPLEX-TEST",
+        "title": "Universal readings via the augmented simplex code",
+        "scope": "One bit per odd subset of a fixed 431 prime pool, with one common moving prime. Universality for all binary codes through dimension h is equivalent to containing every row of an h-dimensional binary subspace, including zero, among the Pfaffian cofactor rows, also with prescribed allowed subset sizes.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "locator": "Section 1, simplex test, matching row and adjugate"
+          }
+        ]
+      },
+      {
+        "id": "COMB-THETA-FORCED-COLUMNS",
+        "title": "Hyperplane spans forced by any universal prime pool",
+        "scope": "Given the simplex subspace of dimension h, take each active coordinate as a functional and each inactive coordinate of its adjacency image as a functional. For a nonzero parameter the excluded active and included inactive columns span its annihilator for every reading support.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "locator": "Section 2, active vertices and annihilators"
+          }
+        ]
+      },
+      {
+        "id": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
+        "title": "Pool size at the optimal constant number of prime factors",
+        "scope": "For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "locator": "Sections 4–5 and the final question in Section 7"
+          }
+        ],
+        "next_action": "For h=5 constrain the possible partitions of a minimum strong blocking set into active and inactive vertices using the rank and support bounds of Section 4."
       }
     ],
     "implications": [
@@ -869877,6 +870161,88 @@
         },
         "dependency_coverage": "partial",
         "assessment": "The generic parameter r belongs to the discriminant function field. The residual constant coefficient has a simple pole."
+      },
+      {
+        "id": "RULE-COMB-THETA-SIMPLEX-TEST",
+        "premises": [
+          "COMB-THETA-RADO"
+        ],
+        "conclusion": "COMB-THETA-SIMPLEX-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "locator": "Section 1, simplex test, matching row and adjugate"
+        },
+        "assessment": "Matching expansion, the adjugate of an odd alternating matrix and uniformity of the fresh adjacency column."
+      },
+      {
+        "id": "RULE-COMB-THETA-FORCED-COLUMNS",
+        "premises": [
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-THETA-FORCED-COLUMNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "locator": "Section 2, active vertices and annihilators"
+        },
+        "assessment": "Every nonzero row generates the restricted kernel. Active adjacency functionals vanish by linearity."
+      },
+      {
+        "id": "RULE-COMB-THETA-MINIMUM-POOL",
+        "premises": [
+          "COMB-THETA-RADO",
+          "COMB-THETA-SIMPLEX-TEST",
+          "COMB-THETA-FORCED-COLUMNS"
+        ],
+        "conclusion": "COMB-THETA-MINIMUM-POOL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "locator": "Section 3, minimum pool theorem and systematic construction"
+        },
+        "assessment": "Recover a strong blocking set from every realizing graph and realize a systematic set with no additional basis primes."
+      },
+      {
+        "id": "RULE-COMB-THETA-MINIMUM-FACTORS",
+        "premises": [
+          "COMB-THETA-RADO",
+          "COMB-THETA-SIMPLEX-TEST",
+          "COMB-THETA-FORCED-COLUMNS"
+        ],
+        "conclusion": "COMB-THETA-MINIMUM-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "locator": "Section 4, minimum factor count, maximum weight and paired triples"
+        },
+        "assessment": "Maximum weight controls the number of inactive constraints. The probabilistic construction attains the even rounding in every dimension."
+      },
+      {
+        "id": "RULE-COMB-THETA-SMALL-OPTIMA",
+        "premises": [
+          "COMB-THETA-RADO",
+          "COMB-THETA-SIMPLEX-TEST",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-THETA-MINIMUM-FACTORS"
+        ],
+        "conclusion": "COMB-THETA-SMALL-OPTIMA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
+        },
+        "assessment": "Finite hyperplane weights, odd-subset counts and explicit alternating matrices prove the small minima. The two example pools are checked separately."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -997603,6 +997969,14 @@
               "role": "context",
               "nodes": [
                 "COMB-THETA-CODE-DISTRIBUTIONS"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+              "locator": "Section 3, Definition 2.6 and Theorems 2.8–2.11 on page 5, interpretation of the finite geometry extremum",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-MINIMUM-POOL"
               ]
             }
           ]
@@ -1400182,6 +1400556,91 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Exact symbolic identities for representative maps, the parameter polynomial, Newton area and both nonsplitting examples."
+        },
+        {
+          "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
+          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "claims": [
+            "COMB-THETA-SIMPLEX-TEST",
+            "COMB-THETA-FORCED-COLUMNS",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-THETA-MINIMUM-FACTORS",
+            "COMB-THETA-SMALL-OPTIMA"
+          ],
+          "dependencies": [
+            "COMB-THETA-RADO"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-COMMON-WIDTH-POOL"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma (simplex test).** For odd $S$ let $w_S$ be supported on $S$, with",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (simplex test).** For odd $S$ let $w_S$ be supported on $S$, with",
+              "nodes": [
+                "COMB-THETA-SIMPLEX-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (columns forced by the rows).** At every active vertex $i$,",
+              "kind": "lemma",
+              "line": 86,
+              "title": "Lemma (columns forced by the rows).** At every active vertex $i$,",
+              "nodes": [
+                "COMB-THETA-FORCED-COLUMNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (minimum pool).** For $h\\ge3$,",
+              "kind": "theorem",
+              "line": 113,
+              "title": "Theorem (minimum pool).** For $h\\ge3$,",
+              "nodes": [
+                "COMB-THETA-MINIMUM-POOL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (minimum factor count).** For every $h\\ge2$,",
+              "kind": "theorem",
+              "line": 157,
+              "title": "Theorem (minimum factor count).** For every $h\\ge2$,",
+              "nodes": [
+                "COMB-THETA-MINIMUM-FACTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (small dimensions).** The following numbers include a",
+              "kind": "proposition",
+              "line": 240,
+              "title": "Proposition (small dimensions).** The following numbers include a",
+              "nodes": [
+                "COMB-THETA-SMALL-OPTIMA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Sharp universal pool size and factor count in the one-prime model with small examples and the joint optimization question."
+        },
+        {
+          "path": "combinatorics/replay/check_theta_universal_pools.py",
+          "sha256": "58c696f1efeff056450c539eb0403305afa05522bfb590b7be54f09484f30fcc",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-THETA-MINIMUM-FACTORS",
+            "COMB-THETA-SMALL-OPTIMA"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Lattice counts, independent cubic adjacency checks and cofactor tests for the finite examples."
         }
       ]
     },
