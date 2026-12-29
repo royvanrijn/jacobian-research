@@ -219,6 +219,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | Interior physical Gaussian collision for an ordinary three-column support | Internal result | proved | [Source](image-rigidity/SFC_PHYSICAL_ROW_MERGE_INTERIOR_COLLISION.md) |
 | Arithmetic of the interior Gaussian collision | Internal result | proved | [Source](image-rigidity/SFC_ORDINARY_SEARCH_NEAR_PHYSICAL_COLLISION.md) |
 | Exact ordinary ternary exclusions near the Gaussian row merger | Internal result | proved | [Source](image-rigidity/SFC_ORDINARY_SEARCH_NEAR_PHYSICAL_COLLISION.md) |
+| Three-term factorial moments arbitrarily close to a common zero | Internal result | proved | [Source](image-rigidity/SFC_TERNARY_NEAR_ZEROS.md) |
 | Uniform closure of the joint factorial curvature and relative centers | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_JOINT_CURVATURE_PROFILE_CLOSURE.md) |
 | Physical binary merger regularity with reserved private degrees | Internal result | proved | [Source](image-rigidity/SFC_PHYSICAL_BINARY_RESIDUAL_PRIVATE.md) |
 | Opposite Gamma factor pairing and radial separation | Internal result | proved | [Source](image-rigidity/MULTIVARIATE_PAIRED_GAMMA_ROOT_ANNULUS.md) |

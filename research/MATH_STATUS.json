@@ -70607,6 +70607,22 @@
           "graph_scope_note": "There is no projective zero at orders 2 through 4 in the source radius-one and merged radius-two entry boxes or the nearby arbitrary-split box. The swap-symmetric bounded search excludes 14,175,000 tuples. For the exact base, and 22,010 of 22,680 bases in the stated wider domain, a periodic sieve excludes every nonnegative split and merged multiplicity. For 2,048 tuples selected by log-moment proximity, exact tests exclude every length-three window starting at 1 through 12."
         },
         {
+          "id": "FACTORIAL-TERNARY-NEAR-ZEROS",
+          "title": "Three-term factorial moments arbitrarily close to a common zero",
+          "state": "proved",
+          "scope": "For three ordinary monomials over the complex numbers, orders 2 and 3 can vanish exactly while the fourth moment divided by the pure U moment is arbitrarily small of either sign in three variables. In 27 variables the same ratio can simultaneously be arbitrarily small above any prescribed finite set of primes. The constructed ordinary systems have nonzero resultant. For the one-pair family (10,10,8), (h+g,h-g,h) and its swap, integer h>=g>=1, a failure at orders 2,3,4 requires a gap g>16 in a density-zero set. At g=1 the real-exponent Gamma extension fails strictly between h=8.9999 and 8.99999.",
+          "canonical_source": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
+          "checker": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
+          "artifact_hash": "sha256:7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
+          "evidence": [],
+          "proof_type": "written with exact computation",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The real-exponent failure and the ordinary approximation results leave unrestricted Strong Factorial open."
+        },
+        {
           "id": "FACTORIAL-MULTIVARIATE-JOINT-CURVATURE-PROFILE-CLOSURE",
           "title": "Uniform closure of the joint factorial curvature and relative centers",
           "state": "proved",
@@ -378714,6 +378730,23 @@
         ]
       },
       {
+        "id": "FACT-TERNARY-NEAR-ZEROS-CHECKS",
+        "kind": "claim",
+        "title": "Exact determinant, root and interpolation checks for three monomials",
+        "scope": "Exact sign variations and root brackets for 16 gaps and seven successive unit-gap choices, coprimality tests over the rationals and fourth-moment enclosures at six heights, degree-384 limit determinant and interval tests on [1.009785,1.009786], diagonal limit and local interpolation checks.",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
+            "sha256": "7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
+            "locator": "next_height, greedy, limiting, marked and check_cuts"
+          }
+        ]
+      },
+      {
         "id": "FACT-FACTORIAL-PHYSICAL-ROW-MERGER-ARITHMETIC-OBSTRUCTIONS-CHECKS",
         "kind": "claim",
         "title": "Arithmetic of the interior Gaussian collision certificate",
@@ -682845,6 +682878,20 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-FACTORIAL-TERNARY-NEAR-ZEROS",
+        "premises": [
+          "FACT-TERNARY-NEAR-ZEROS-CHECKS"
+        ],
+        "conclusion": "FACTORIAL-TERNARY-NEAR-ZEROS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
+          "sha256": "c0c1d59341ca679e490d0ecb1b123d995e7c3be9f495ae30cba9fb3d871e3e17",
+          "locator": "Integer heights, the growing gap, integer incidence and simultaneous local divisibility. The symmetry and pole arguments are proved directly."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-FACTORIAL-PHYSICAL-ROW-MERGER-ARITHMETIC-OBSTRUCTIONS",
         "premises": [
           "FACTORIAL-PHYSICAL-ROW-MERGER-INTERIOR-COLLISION",
@@ -888752,6 +888799,14 @@
                 "FACTORIAL-SFC-REPEATED-CORE-WINDOWS",
                 "FACTORIAL-SFC-HOMOGENEOUS-THREE-PRIVATE-TERMS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
+              "locator": "Opening comparison with Theorems 3.3 and 3.10",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-TERNARY-NEAR-ZEROS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -904748,6 +904803,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-SFC-ARBITRARY-SUPPORT-TRANSLATION-WINDOW"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
+              "locator": "Opening comparison with Definition 2.7, Conjecture 2.8 and Theorem 3.2",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-TERNARY-NEAR-ZEROS"
               ]
             }
           ],
@@ -1112689,6 +1112752,22 @@
           "explanation": "The shifted noncollinear cubic gate requires v3(A^2/B)=1/2 and a bounded centered clock interval or odd-order resonance. Exact ternary digit criteria exclude whole window families. Simultaneous initial-form zeros at all three orders exist at starts 12 times a positive power of three, without an exact lift."
         },
         {
+          "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
+          "sha256": "c0c1d59341ca679e490d0ecb1b123d995e7c3be9f495ae30cba9fb3d871e3e17",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-TERNARY-NEAR-ZEROS"
+          ],
+          "dependencies": [
+            "FACT-TERNARY-NEAR-ZEROS-CHECKS"
+          ],
+          "gaps": [
+            "FACTORIAL-GENERAL-SFC"
+          ],
+          "statements": [],
+          "explanation": "Three-term ordinary near zeros, real-exponent failure, density restriction and arbitrary finite local precision."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_TRIANGULAR_INTEGER_ROW_TAGGING.md",
           "sha256": "4be8d7c6870811d0f0c99ad4dab4ee657b771a7512513e362c49d19b251dd761",
           "role": "proof",
@@ -1132739,6 +1132818,19 @@
           "gaps": [],
           "explanation": "Exact inputs, verification code or retained internal evidence for the named statements.",
           "statements": []
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
+          "sha256": "7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
+          "role": "evidence",
+          "claims": [
+            "FACT-TERNARY-NEAR-ZEROS-CHECKS",
+            "FACTORIAL-TERNARY-NEAR-ZEROS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact sign variations and root brackets for 16 gaps and seven successive unit-gap choices, coprimality tests over the rationals and fourth-moment enclosures at six heights, degree-384 limit determinant and interval tests on [1.009785,1.009786], diagonal limit and local interpolation checks."
         },
         {
           "path": "factorial/image-rigidity/verify_sfc_trace_centered_window.py",
