@@ -185081,6 +185081,124 @@
           "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight."
         },
         {
+          "id": "ARITH-KRW-TWO-FINITENESS",
+          "title": "Strong eigenform finiteness at two in level one",
+          "state": "proved",
+          "scope": "Kiming–Rustom–Wiese Conjecture 1 at N=1 and p=2. For every fixed m≥1 only finitely many full normalized level-one cuspidal eigenform expansions occur modulo the literal ideal 2^m, allowing all weights and arbitrary ramification. Each odd coefficient at this precision has a representative of local degree ≤2^m. No claim for other tame levels.",
+          "canonical_source": "arithmetic/KRW_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+              "locator": "KR1, Odd Hecke matrices, Integral splitting after moving the weight and Resolvents at successive radii, (3)–(7) including the T₂ estimate"
+            }
+          ],
+          "verification_note": "Written argument using the internal Gauss block proof of BC1. Neither the finite difference table nor the classification at 512 is needed. Independent review remains open.",
+          "bounds": [
+            {
+              "quantity": "degree over Q₂ of a smallest integral representative of an odd coefficient",
+              "domain": "level-one normalized cuspidal eigenforms, any odd index, literal reduction modulo 2^m for m≥1",
+              "sense": "upper",
+              "expression": "2^m"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-KRW-TWO-QF3-DIGITS",
+          "title": "First full residue digits of both odd generators in QF3",
+          "state": "proved",
+          "scope": "For the simple iterated factor of QF3 at every n≥1, e=0,1 and positive odd u, the first digits of a₃ and a₅ of degree 2^n are at zero-based positions 2rₙ+7 and 2rₙ+9. Each normalized involution difference reduces to one. The first nonrational digits are quadratic at positions 9 and 11. Both coefficients generate the full local field.",
+          "canonical_source": "arithmetic/KRW_TWO.md",
+          "checker": "arithmetic/check_krw_two.py",
+          "artifact_hash": "sha256:aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "evidence": [
+            "arithmetic/check_krw_two.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+              "locator": "KR2, (1)–(2), (8)–(12), displaced reduction, pairing and first adjacent coordinate"
+            }
+          ],
+          "verification_note": "Uses BC1 and QF3 plus the finite extraction in (8). Internal classical derivative checks at weights 30, 36, 4158 and 4164 agree through the first full digits.",
+          "bounds": [
+            {
+              "quantity": "first zero-based full-degree digit of a₃",
+              "domain": "QF3 simple iterated orbit at n≥1, both e and all positive odd u",
+              "sense": "exact",
+              "expression": "2rₙ+7"
+            },
+            {
+              "quantity": "first zero-based full-degree digit of a₅",
+              "domain": "QF3 simple iterated orbit at n≥1, both e and all positive odd u",
+              "sense": "exact",
+              "expression": "2rₙ+9"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-KRW-TWO-512",
+          "title": "Prime-to-two systems modulo 512 and sharp weight bounds",
+          "state": "proved",
+          "scope": "For level-one normalized cuspidal eigenforms the prime-to-two systems modulo 512 are exactly the 128 signatures (13) for either literal or valuative reduction. The least strong weight bounds for odd coefficients are 158 and 128 allowing cyclotomic twists.",
+          "canonical_source": "arithmetic/KRW_TWO.md",
+          "checker": "arithmetic/check_krw_two.py",
+          "artifact_hash": "sha256:aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "evidence": [
+            "arithmetic/check_krw_two.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+              "locator": "KR3, (8)–(9) and All odd systems modulo 512 through (13)–(14), including the modular realization of twists"
+            }
+          ],
+          "verification_note": "Internal finite differences, sharpness and twist enumeration passed. Uses Rustom (2.3) to compare characters away from two. The sharp weight bounds are not asserted for full expansions.",
+          "bounds": [
+            {
+              "quantity": "number of systems",
+              "domain": "normalized level-one cuspidal eigensystems away from two modulo 512",
+              "sense": "exact",
+              "value": 128
+            },
+            {
+              "quantity": "least strong weight bound",
+              "domain": "normalized level-one cuspidal eigensystems away from two modulo 512",
+              "sense": "exact",
+              "value": 158
+            },
+            {
+              "quantity": "least strong weight bound up to cyclotomic twist",
+              "domain": "normalized level-one cuspidal eigensystems away from two modulo 512",
+              "sense": "exact",
+              "value": 128
+            }
+          ]
+        },
+        {
           "id": "ARITH-GOUVEA-MAZUR-TWO",
           "title": "Exact Gouvêa–Mazur stability threshold at two",
           "state": "proved",
@@ -188601,6 +188719,12 @@
           "source": "arithmetic/BUZZARD_SLOPES.md"
         },
         {
+          "node": "VERIFY-ARITH-KRW-TWO",
+          "kind": "verification",
+          "question": "Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.",
+          "source": "arithmetic/KRW_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
           "kind": "verification",
           "question": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
@@ -189118,6 +189242,7 @@
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
+        "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
@@ -189619,6 +189744,7 @@
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
         "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
+        "VERIFY-ARITH-KRW-TWO",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
@@ -555368,6 +555494,139 @@
         "next_action": "Have a specialist reconstruct (8)–(17), the protected cut and (18)–(28) before public announcement."
       },
       {
+        "id": "ARITH-KRW-TWO-INTERPOLATION",
+        "title": "Integral interpolation of all odd operators",
+        "scope": "For both e, (3) has mixed differences bounded by (4). The operators on c₀ have (5) over unramified integral parameters and only finitely many whole functions occur at any fixed precision.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_TWO.md",
+            "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+            "locator": "Odd Hecke matrices, (3)–(5)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-TWO-SPLITTING",
+        "title": "Integral splitting on an unramified weight displacement",
+        "scope": "At Z=K+2^sω with non-prime-field residue of ω, s≥1 integral, the even operator is integrally similar to blocks of size ≤1+floor(s/2) with strictly increasing means. The same splitting is preserved by all odd operators.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_TWO.md",
+            "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+            "locator": "Integral splitting after moving the weight, (6) and conjugation"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-TWO-ROW-BOUND",
+        "title": "Row bound on the classical even Hecke operator",
+        "scope": "In the triangular classical basis scaled by 16^j the T₂ row i has valuation at least 4i−1 in every even level-one weight k≥12.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_FIELDS.md",
+            "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+            "locator": "Isolating the actual slope polynomial, general proof of (2)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-KRW-TWO-GENERATORS",
+        "title": "Completed prime-to-two Hecke generators at level one",
+        "scope": "Rustom 2609.16750v1, Definition 2.2 and (2.3), pp. 11–12. Continuous characters of the completed prime-to-two level-one algebra on divided congruences into a finite Z₂-algebra agree if equal on T₃,T₅,[5]. The weight action at k is 5^k.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_TWO.md",
+            "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+            "locator": "Method and inputs, Rustom (2.3) and the quotient by U"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+        "title": "Falling coefficients of the normalized third and fifth operators",
+        "scope": "The 23 and 43 retained mixed differences per e for T₃ and T₅ respectively give exactly (8) after scaling and reduction modulo four.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "locator": "level_two, coefficients and damaged entry"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "EVIDENCE-ARITH-KRW-TWO-WEIGHTS",
+        "title": "Finite signature coverage and minimality at 512",
+        "scope": "For (13) at even weights 12 through 158 and twists (14) with 0≤i<128, the cardinality 128 and both exact missing lists and cutoffs hold.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "locator": "signatures"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-KRW-TWO",
+        "title": "Review the level-one finiteness and digit arguments at two",
+        "scope": "Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_TWO.md",
+            "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+            "locator": "Replay and scope"
+          },
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "locator": "coefficients, signatures and classical"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct the uniform operator estimates and inverse comparison before auditing (11)–(12) and independently replaying the four classical controls and the two finite tables."
+      },
+      {
         "id": "ARITH-GOUVEA-MAZUR-TWO-QF3",
         "title": "First discrepancy one digit before each QF3 merger",
         "scope": "With r=rᵢ of QF3, e=0 or 1, t=3r+2−2e and u,u′ positive odd, weights 4(t+2^(2r−1)u)+2e and 4(t+2^(2r)u′)+2e have difference of valuation 2r+1 and first cuspidal U₂-slope discrepancy 6r+2−3e at level two.",
@@ -859803,6 +860062,102 @@
         }
       },
       {
+        "id": "RULE-ARITH-KRW-TWO-INTERPOLATION",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-KRW-TWO-INTERPOLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "locator": "Odd Hecke matrices, (3)–(5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-SPLITTING",
+        "premises": [
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS"
+        ],
+        "conclusion": "ARITH-KRW-TWO-SPLITTING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "locator": "Integral splitting after moving the weight, (6) and conjugation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-ROW-BOUND",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-KRW-TWO-ROW-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELDS.md",
+          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "locator": "Isolating the actual slope polynomial, general proof of (2)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-FINITENESS",
+        "premises": [
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-KRW-TWO-SPLITTING",
+          "ARITH-KRW-TWO-ROW-BOUND"
+        ],
+        "conclusion": "ARITH-KRW-TWO-FINITENESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "locator": "KR1, Odd Hecke matrices, Integral splitting after moving the weight and Resolvents at successive radii, (3)–(7) including the T₂ estimate"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-QF3-DIGITS",
+        "premises": [
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-KRW-TWO-SPLITTING",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES"
+        ],
+        "conclusion": "ARITH-KRW-TWO-QF3-DIGITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "locator": "KR2, (1)–(2), (8)–(12), displaced reduction, pairing and first adjacent coordinate"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-512",
+        "premises": [
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "EXT-ARITH-KRW-TWO-GENERATORS",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+          "EVIDENCE-ARITH-KRW-TWO-WEIGHTS"
+        ],
+        "conclusion": "ARITH-KRW-TWO-512",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "locator": "KR3, (8)–(9) and All odd systems modulo 512 through (13)–(14), including the modular realization of twists"
+        }
+      },
+      {
         "id": "RULE-ARITH-GOUVEA-MAZUR-TWO",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -1008252,6 +1008607,102 @@
               "role": "context",
               "nodes": [
                 "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-CONJECTURE",
+          "title": "On certain finiteness questions in the arithmetic of modular forms",
+          "citation": "I. Kiming, N. Rustom and G. Wiese, arXiv:1408.3249v4, §§1.1–1.2, Definition 1 and Conjecture 1.",
+          "urls": [
+            "https://arxiv.org/pdf/1408.3249#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "locator": "KR1, strong systems and comparison with the valuative reduction",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-FINITENESS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-RUSTOM-PRIME-POWERS",
+          "title": "Prime-power congruences for level-one eigenforms",
+          "citation": "N. Rustom, arXiv:2609.16750v1, Theorem 1.4, Definition 2.2, (2.3), (4.3) and Table 2.",
+          "urls": [
+            "https://arxiv.org/pdf/2609.16750#page=7",
+            "https://arxiv.org/pdf/2609.16750#page=12",
+            "https://arxiv.org/pdf/2609.16750#page=60"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "locator": "Method and inputs and KR3, Definition 2.2 and (2.3), completed algebra and weight operator",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-TWO-GENERATORS",
+                "ARITH-KRW-TWO-512"
+              ]
+            },
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "locator": "KR3 and Method and inputs, Theorem 1.4, (4.3) and Table 2, valuation convention and two predicted bounds",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-512"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-RUSTOM-GENERATORS",
+          "title": "Congruences modulo prime powers of Hecke eigenvalues in level 1",
+          "citation": "N. Rustom, arXiv:1710.00928v4, Proposition 3.8(i) and Theorem 7.2(i).",
+          "urls": [
+            "https://arxiv.org/pdf/1710.00928#page=18"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "locator": "Method and inputs, quotient by U in the full algebra presentation underlying (2.3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-TWO-GENERATORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-NIEDBALA-GIRAUDIN",
+          "title": "Hecke eigenvalues in level 1 modulo powers of 2 and 3: Hatada’s question (1981) and the Coleman–Stein conjecture",
+          "citation": "D. Niedbala Giraudin, Hexagon 2611.00035v1, Lemma 13.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00035v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/KRW_TWO.md",
+              "locator": "Method and inputs, Lemma 13 on T₅ modulo 512. The finite calculation (8) is separate.",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-512",
+                "ARITH-KRW-TWO-QF3-DIGITS"
               ]
             }
           ]
@@ -1384455,6 +1384906,83 @@
           "gaps": [],
           "statements": [],
           "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only."
+        },
+        {
+          "path": "arithmetic/KRW_TWO.md",
+          "sha256": "c3f1ae8a3bff52e427d17f43a1f5b2b218cbc18b9a472bac6cd3f81559c6c201",
+          "role": "proof",
+          "claims": [
+            "ARITH-KRW-TWO-FINITENESS",
+            "ARITH-KRW-TWO-QF3-DIGITS",
+            "ARITH-KRW-TWO-512",
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "ARITH-KRW-TWO-SPLITTING"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-KRW-TWO-ROW-BOUND",
+            "EXT-ARITH-KRW-TWO-GENERATORS",
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "EVIDENCE-ARITH-KRW-TWO-WEIGHTS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-KRW-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem KR1 (Finiteness).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem KR1 (Finiteness).",
+              "nodes": [
+                "ARITH-KRW-TWO-FINITENESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KR2 (First full digits).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem KR2 (First full digits).",
+              "nodes": [
+                "ARITH-KRW-TWO-QF3-DIGITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KR3 (Precision nine).",
+              "kind": "theorem",
+              "line": 50,
+              "title": "Theorem KR3 (Precision nine).",
+              "nodes": [
+                "ARITH-KRW-TWO-512"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "All-precision finiteness by unramified displacement and resolvents. QF3 digits and the precision-nine results use the finite differences."
+        },
+        {
+          "path": "arithmetic/check_krw_two.py",
+          "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "EVIDENCE-ARITH-KRW-TWO-WEIGHTS"
+          ],
+          "dependencies": [
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "ARITH-KRW-TWO-ROW-BOUND",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-KRW-TWO"
+          ],
+          "statements": [],
+          "explanation": "Finite difference table, negative control, signature counts and a separate classical adjugate computation at four weights."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",

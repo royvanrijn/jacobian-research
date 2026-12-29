@@ -3761,6 +3761,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | First slope multiplicities through ten and their local factors | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | Unbounded unramified coefficient degrees in level one | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
+| Strong eigenform finiteness at two in level one | Internal result | proved | [Source](KRW_TWO.md) |
+| First full residue digits of both odd generators in QF3 | Internal result | proved | [Source](KRW_TWO.md) |
+| Prime-to-two systems modulo 512 and sharp weight bounds | Internal result | proved | [Source](KRW_TWO.md) |
 | Exact Gouvêa–Mazur stability threshold at two | Internal result | proved | [Source](GOUVEA_MAZUR.md) |
 | Sharp linear constant and necessary logarithmic loss in dyadic slope stability | Internal result | proved | [Source](GOUVEA_MAZUR.md) |
 | Support and rank restrictions on the trace Smith factors | Internal result | proved | [Source](MAEDA_SQUARE_ZERO.md) |
@@ -3812,7 +3815,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 409 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 410 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4129,6 +4132,7 @@ Scope limits:
 - A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 - BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 - QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+- KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 - GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 - G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
@@ -4438,6 +4442,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices.](MAEDA_PROJECTORS.md) — VERIFY-ARITH-MAEDA-PROJECTORS
 - **verification / open:** [Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.](MAEDA_DYADIC_EXPONENT.md) — VERIFY-ARITH-MAEDA-DYADIC-EXPONENT
 - **verification / open:** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](BUZZARD_SLOPES.md) — VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL
+- **verification / open:** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](KRW_TWO.md) — VERIFY-ARITH-KRW-TWO
 - **verification / open:** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](GOUVEA_MAZUR.md) — VERIFY-ARITH-GOUVEA-MAZUR-TWO
 - **verification / open:** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](GHOST_TWO.md) — VERIFY-ARITH-GHOST-TWO
 - **verification / open:** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](SPECTRAL_TWO.md) — VERIFY-ARITH-SPECTRAL-TWO
