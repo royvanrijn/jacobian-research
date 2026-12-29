@@ -600,8 +600,14 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | One gonal pencil on every finite level after a target shear | Internal result | proved | [Source](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) |
 | Exact differentials with both permutation actions on a punctured source | Internal result | proved | [Source](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) |
 | Reduction of plane inversion to one failed vanishing order at a puncture | Internal result | proved | [Source](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) |
+| A polynomial pencil realizing the graph monodromy | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| Monodromy invariants after marking one end of a graph | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| Collisions of N+1 roots exclude finite orbits on the compact curve | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| No nonzero finite monodromy orbit on affine fibre cohomology | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| Geometric generic units and independence of the puncture divisors | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| Reduction to a boundary deficit under the finite orbit condition | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
 
-**Computed obligations:** 33 unresolved; 18 resolved within their exact scope.
+**Computed obligations:** 34 unresolved; 18 resolved within their exact scope.
 
 
 Scope limits:
@@ -644,6 +650,7 @@ Scope limits:
 - The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 - In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 - After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.
+- A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 
 Tracked obligations (computed states):
 
@@ -666,5 +673,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](monodromy-theory/GGV_DIFFERENTIAL.md) — GAP-JAC-PLANE-GGV-REMAINING-INDICES
 - **mathematical / open:** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](monodromy-theory/GGV_FREE_BOUNDARY.md) — GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING
 - **mathematical / open:** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) — GAP-JAC-PLANE-BOUNDARY-RAMIFICATION
+- **mathematical / open:** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) — GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
