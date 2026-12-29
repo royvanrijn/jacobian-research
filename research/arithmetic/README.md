@@ -3687,8 +3687,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A parameter criterion for individual local density at large primes | Internal result | proved | [Source](HECKE_KUMMER_TWISTS.md) |
 | A cubic map to the 431 gluing curve determines the second map | Internal result | proved | [Source](HECKE_KUMMER_CUBIC.md) |
 | Two quartic parameters on the 431 gluing curve agree up to sign | Internal result | proved | [Source](HECKE_KUMMER_QUARTIC.md) |
+| A compact period detecting the elliptic product in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
+| Elliptic Noether–Lefschetz modularity in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 
-**Computed obligations:** 357 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 359 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3981,6 +3983,7 @@ Scope limits:
 - Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
 - An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
 - For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.
+- A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 
 Tracked obligations (computed states):
 
@@ -4264,5 +4267,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.](HECKE_KUMMER_QUARTIC.md) — VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC
 - **mathematical / open:** [For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.](ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL
 - **verification / open:** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — VERIFY-ARITH-SERRE-SIEGEL
+- **mathematical / open:** [Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](GENUS_EIGHT_ELLIPTIC_PERIOD.md) — GAP-ARITH-G8-TORELLI
+- **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

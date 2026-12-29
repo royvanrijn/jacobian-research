@@ -182003,6 +182003,56 @@
               "locator": "Theorem (Equal quartic degrees on the 431 gluing)."
             }
           ]
+        },
+        {
+          "id": "ARITH-G8-ELLIPTIC-PERIOD",
+          "title": "A compact period detecting the elliptic product in genus eight",
+          "state": "proved",
+          "scope": "On the complex stack A₈ a real compactly supported class of degree 58 kills all degree-14 Hodge polynomials and pairs to 5/13 with the ordered product A₁ × A₇. Hence the difference from its tautological projection is nonzero in ordinary rational cohomology.",
+          "canonical_source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "checker": "arithmetic/check_genus_eight_period.py",
+          "artifact_hash": "sha256:0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+          "evidence": [
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+              "locator": "N8.1, Which elliptic factors occur? and The signed evaluation"
+            }
+          ],
+          "verification_note": "Internal written proof. Exact polynomial and determinant checks with CPython 3.12.3. The geometry, orientation and stack multiplicities await independent review."
+        },
+        {
+          "id": "ARITH-G8-NL-DIMENSION",
+          "title": "Elliptic Noether–Lefschetz modularity in genus eight",
+          "state": "proved",
+          "scope": "For the level-one homomorphism cycles in ordinary rational cohomology of A₈, Θ = (λ₇/24) E₁₆ + ([A₁ × A₇] − (680/3617)λ₇) E₄Δ and dim NL₈ = 2, giving García–Greer–Iribar López Conjecture 2 in genus eight.",
+          "canonical_source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+              "locator": "N8.2 and Modularity and the Torelli question"
+            }
+          ],
+          "verification_note": "Uses the preprint cohomological modularity theorem. No assertion of Chow modularity, a nonzero compact-type Torelli pullback or generation of the Gorenstein kernels."
         }
       ],
       "open_questions": [
@@ -183685,6 +183735,18 @@
           "kind": "verification",
           "question": "Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.",
           "source": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md"
+        },
+        {
+          "node": "GAP-ARITH-G8-TORELLI",
+          "kind": "mathematical",
+          "question": "Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?",
+          "source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md"
+        },
+        {
+          "node": "VERIFY-ARITH-G8-ELLIPTIC-PERIOD",
+          "kind": "verification",
+          "question": "Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.",
+          "source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md"
         }
       ],
       "scope_notes": [
@@ -183975,7 +184037,8 @@
         "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.",
         "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
-        "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open."
+        "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
+        "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184440,7 +184503,9 @@
         "VERIFY-ARITH-HECKE-KUMMER-431-CUBIC",
         "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC",
         "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
-        "VERIFY-ARITH-SERRE-SIEGEL"
+        "VERIFY-ARITH-SERRE-SIEGEL",
+        "GAP-ARITH-G8-TORELLI",
+        "VERIFY-ARITH-G8-ELLIPTIC-PERIOD"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -548039,6 +548104,117 @@
           }
         ],
         "next_action": "Check H3 in overlapping parabolic charts and H5 on nontrivial unitary fibres, then audit (5), (1) and (6) and replay the two exact arithmetic reductions."
+      },
+      {
+        "id": "SRC-ARITH-G8-PARABOLIC-CURRENT",
+        "title": "A closed current at finite height in the Siegel parabolic",
+        "scope": "The integral (3) on the genus-eight integral Siegel parabolic quotient defines a closed compactly supported 14-dimensional current annihilating the degree-14 Hodge polynomials.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "A compact family and A closed current on the parabolic quotient, (1)–(3)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-G8-MODULARITY",
+        "title": "Symplectic Noether–Lefschetz modularity",
+        "scope": "For g ≥ 2 the full elliptic homomorphism series with constant (−1)^g λ_{g−1}/24 is modular of weight 2g in ordinary cohomology. Use g=8 and the nonzero λ₇ in §4.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "N8.2, García–Greer–Iribar López, arXiv:2611.37860v1, Theorem A, §3 and Remark 4.2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-G8-BOUNDARY",
+        "title": "Restriction to compact type in full cohomology",
+        "scope": "For g=8 and k=7 the kernel on H¹⁴ of restriction from stable curves to compact type is the pushforward of H¹² from genus seven with two marks. Only the full cohomology row is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "Equation (5), Canning–Larson–Schmitt, arXiv:2607.02249, top row in the proof of Lemma 9"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-G8-DUAL-TORELLI-TEST",
+        "title": "Dual test for nonvanishing on compact type",
+        "scope": "For any extension of the genus-eight Torelli difference to the proper moduli space of stable curves, nonvanishing on compact type is equivalent to a nonzero integral against a degree-28 class killed by the pullback along nonseparating gluing. A rank increase for a proved set of relations suffices.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "Equation (5) and the restriction matrix test"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-G8-TORELLI",
+        "title": "Genus-eight Torelli pullback in ordinary cohomology",
+        "scope": "Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "Open question (compact-type Torelli pullback), equation (5)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Find a codimension-fourteen test on stable genus-eight curves whose nonseparating restriction vanishes by proved relations and whose pairing with the extended class is nonzero. See the rank test after (5)."
+      },
+      {
+        "id": "VERIFY-ARITH-G8-ELLIPTIC-PERIOD",
+        "title": "Independent review of the genus-eight period",
+        "scope": "Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+            "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+            "locator": "Evidence and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the endpoint orbit sums and compact support on the parabolic quotient, reconstruct the transverse pullback in a marked chart, and independently replay the arithmetic."
       }
     ],
     "implications": [
@@ -846999,6 +847175,50 @@
           "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
           "locator": "H7, (6), the Lagrangian quotient and reverse lattice count"
         }
+      },
+      {
+        "id": "RULE-ARITH-G8-ELLIPTIC-PERIOD",
+        "premises": [
+          "SRC-ARITH-G8-PARABOLIC-CURRENT"
+        ],
+        "conclusion": "ARITH-G8-ELLIPTIC-PERIOD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+          "locator": "N8.1, (4), branch classification and transverse evaluation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G8-NL-DIMENSION",
+        "premises": [
+          "ARITH-G8-ELLIPTIC-PERIOD",
+          "EXT-ARITH-G8-MODULARITY",
+          "EXT-ARITH-HODGE-CMOP"
+        ],
+        "conclusion": "ARITH-G8-NL-DIMENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+          "locator": "N8.2, first two coefficients and nonvanishing"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G8-DUAL-TORELLI-TEST",
+        "premises": [
+          "EXT-ARITH-G8-BOUNDARY"
+        ],
+        "conclusion": "ARITH-G8-DUAL-TORELLI-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+          "locator": "(5), Poincaré duality and the rank test"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -991114,6 +991334,15 @@
                 "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
                 "ARITH-G6-NL-PAIRING"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "N8.2, Theorem 6 and §3.4 on the ordered product (1,7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-G8-NL-DIMENSION"
+              ]
             }
           ]
         },
@@ -991160,6 +991389,14 @@
               "nodes": [
                 "EXT-ARITH-HODGE-TORELLI",
                 "ARITH-G6-NL-PAIRING"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "Open question, §6.4, Theorem 52 and Speculation 53",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-G8-TORELLI"
               ]
             }
           ]
@@ -991276,6 +991513,101 @@
               "nodes": [
                 "EXT-ARITH-SERRE-SIEGEL-CHI18",
                 "ARITH-SERRE-SIEGEL-CONTACT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G8-MODULARITY",
+          "title": "Symplectic Noether–Lefschetz modularity",
+          "citation": "L. García, F. Greer and A. Iribar López, arXiv:2611.37860v1, Theorem A, Conjecture 2, §§3–4 and Theorem D.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.37860"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For g ≥ 2 the full elliptic homomorphism series with constant (−1)^g λ_{g−1}/24 is modular of weight 2g in ordinary cohomology. Use g=8 and the nonzero λ₇ in §4.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "N8.2, proof of Theorem A via (25) and §4 through Remark 4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY",
+                "ARITH-G8-NL-DIMENSION"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "Smooth curves, Theorem D",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-G8-TORELLI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G8-PETERSEN",
+          "title": "The tautological ring of the space of pointed genus two curves of compact type",
+          "citation": "D. Petersen, arXiv:1310.7369, §§5.2–5.5 and Theorem 5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1310.7369"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Cusp restriction and the middle coefficient in the modular symbol for a genus-two Gysin map with local coefficients. The new current is constructed directly.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "Introduction to the period construction",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-G8-PARABOLIC-CURRENT",
+                "ARITH-G8-ELLIPTIC-PERIOD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G8-BOUNDARY",
+          "title": "The Gorenstein property and Pixton’s conjecture for compact type moduli",
+          "citation": "S. Canning, H. Larson and J. Schmitt, arXiv:2607.02249, Theorem 7 and proof of Lemma 9.",
+          "urls": [
+            "https://arxiv.org/pdf/2607.02249"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For g=8 and k=7 the kernel on H¹⁴ of restriction from stable curves to compact type is the pushforward of H¹² from genus seven with two marks. Only the full cohomology row is used.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "Top row of Lemma 9 for (5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-G8-DUAL-TORELLI-TEST",
+                "EXT-ARITH-G8-BOUNDARY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-G8-TORELLI",
+          "title": "Tautological and non-tautological cycles on the moduli space of abelian varieties",
+          "citation": "S. Canning, D. Oprea and R. Pandharipande, arXiv:2408.08718, Theorems 3–4, §3.3 and §6.4.",
+          "urls": [
+            "https://arxiv.org/pdf/2408.08718"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Equation (16) and kernel membership exclude direct boundary and top Hodge tests. The genus-eight calculation in §6.4 assumes completeness.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+              "locator": "Open question, restrictions and status of the genus-eight calculation",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-G8-TORELLI"
               ]
             }
           ]
@@ -1363082,6 +1363414,74 @@
           ],
           "explanation": "Exhaustive exact integer and rational character enumeration with a second cyclotomic construction, an intermediate-breakpoint failure and tensor controls.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md",
+          "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-G8-PARABOLIC-CURRENT",
+            "ARITH-G8-ELLIPTIC-PERIOD",
+            "ARITH-G8-NL-DIMENSION",
+            "ARITH-G8-DUAL-TORELLI-TEST"
+          ],
+          "dependencies": [
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-G8-BOUNDARY"
+          ],
+          "gaps": [
+            "GAP-ARITH-G8-TORELLI",
+            "VERIFY-ARITH-G8-ELLIPTIC-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem N8.1 (Product period).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem N8.1 (Product period).",
+              "nodes": [
+                "ARITH-G8-ELLIPTIC-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary N8.2 (The dimension and the cusp coefficient).",
+              "kind": "corollary",
+              "line": 19,
+              "title": "Corollary N8.2 (The dimension and the cusp coefficient).",
+              "nodes": [
+                "ARITH-G8-NL-DIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (compact-type Torelli pullback).",
+              "kind": "open question",
+              "line": 294,
+              "title": "Open question (compact-type Torelli pullback).",
+              "nodes": [
+                "GAP-ARITH-G8-TORELLI"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The current and projection argument give N8.1. The modularity input gives N8.2. The dual restriction test (5) has no known witness here."
+        },
+        {
+          "path": "arithmetic/check_genus_eight_period.py",
+          "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+          "role": "evidence",
+          "claims": [
+            "ARITH-G8-ELLIPTIC-PERIOD",
+            "SRC-ARITH-G8-PARABOLIC-CURRENT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-G8-ELLIPTIC-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Exact endpoint identities, corrupted-coefficient control, pure power reconstruction and two signed determinant computations for N8.1."
         }
       ]
     },

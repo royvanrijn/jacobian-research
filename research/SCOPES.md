@@ -69575,7 +69575,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 355 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 357 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70152,6 +70152,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
 
 **Authored scope assessment:** For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.
+
+**Authored scope assessment:** A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -121817,6 +121819,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 verification of the traces, projective stabilizer, double points, biquadratics and polynomial discriminants. The incidence and genus arguments are written proofs. No independent review or replay.
 
+### ARITH-G8-ELLIPTIC-PERIOD
+
+[A compact period detecting the elliptic product in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
+
+**Exact scope:** On the complex stack A₈ a real compactly supported class of degree 58 kills all degree-14 Hodge polynomials and pairs to 5/13 with the ordered product A₁ × A₇. Hence the difference from its tautological projection is nonzero in ordinary rational cohomology.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Exact polynomial and determinant checks with CPython 3.12.3. The geometry, orientation and stack multiplicities await independent review.
+
+### ARITH-G8-NL-DIMENSION
+
+[Elliptic Noether–Lefschetz modularity in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
+
+**Exact scope:** For the level-one homomorphism cycles in ordinary rational cohomology of A₈, Θ = (λ₇/24) E₁₆ + ([A₁ × A₇] − (680/3617)λ₇) E₄Δ and dim NL₈ = 2, giving García–Greer–Iribar López Conjecture 2 in genus eight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the preprint cohomological modularity theorem. No assertion of Chow modularity, a nonzero compact-type Torelli pullback or generation of the Gorenstein kernels.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -122639,6 +122669,7 @@ Tracked obligations from the catalogue:
 | ARITH-SQUAREFULL-LEAST-TYPE-COEFFICIENTS | claim | proved / partial | For a fixed least vector with product W and entry gcd d^2, d\|W, the coefficient is pi/(8 W^(3/2)) times the product of the reduced primitive congruence densities with the extra unit tests. Restricting to d=1 gives the primitive series. Summing over d gives B and weighting by the squarefree multiplier sum gives C. The finite comparisons do not give certified errors for the full constants. At each fixed least product cutoff W<=T, Q_T(X)=C_T sqrt(X)+O_T(X^(1/3)) unconditionally. No uniformity in T or sign conclusion for D is asserted. | [../results/square-full-sums-and-triples/main.tex](../results/square-full-sums-and-triples/main.tex): Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B; [arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md): Numerical comparisons, including Finite heights and the apparent second term |
 | ARITH-CERESA-FLAG-DIMENSIONS | claim | proved / partial | On m copies of a full level cover of complex genus-g moduli the Ceresa extensions, H¹ and Tate line have generic flag dimension m(N_g+b_g), with 2b_g=binom(2g,3)−2g. At points a surjective Hodge relation kills the corresponding projection of the translation kernel. | [arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md): TQ4, (4), real splittings and the generic group normalized by monodromy |
 | EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE | claim | proved / partial | For each fixed d and each epsilon>0, the number of degree-d fields of absolute discriminant D is O_(d,epsilon)(D^epsilon), also counting embedded fields. | [arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf](arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf): Conjecture 1.4 and Corollary 1.8; [arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md](arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md): Source and verification scope, Fields (F) with m=D |
+| ARITH-G8-DUAL-TORELLI-TEST | claim | proved / partial | For any extension of the genus-eight Torelli difference to the proper moduli space of stable curves, nonvanishing on compact type is equivalent to a nonzero integral against a degree-28 class killed by the pullback along nonseparating gluing. A rank increase for a proved set of relations suffices. | [arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md): Equation (5) and the restriction matrix test |
 | ARITH-HODGE-COMPACT-FORM | claim | proved / partial | On any neat Siegel level in genus g≥1 the invariant top Hodge form differs from a compactly supported smooth representative of the canonical toroidal top Chern class by the differential of a bounded smooth form. | [arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md](arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md): H3, (2) and the four metric estimates |
 | ARITH-HODGE-L2-LIFTS | claim | proved / partial | Classes extending to a smooth projective toroidal resolution have smooth harmonic L² representatives on the neat complex Siegel level. | [arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md](arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md): H4, restriction of the intersection complex and compactly supported tests |
 | ARITH-G6-TWO-EXCESS | claim | proved / partial | For a smooth genus-six curve in the complex ordered type (2,2,2) incidence, the mixed period derivative has rank at most seven out of nine. Double covers branched at two points give dimension eight. | [arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md](arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md): H6, involution and quadratic differentials |
@@ -125346,6 +125377,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC** (verification; open): Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.
 - **GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL** (mathematical; open): For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.
 - **VERIFY-ARITH-SERRE-SIEGEL** (verification; open): Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.
+- **GAP-ARITH-G8-TORELLI** (mathematical; open): Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?
+- **VERIFY-ARITH-G8-ELLIPTIC-PERIOD** (verification; open): Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.
 
 Tracked obligations from the catalogue:
 
@@ -125629,6 +125662,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC — verification; open.** [Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.](arithmetic/HECKE_KUMMER_QUARTIC.md)
 - **GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL — mathematical; open.** [For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md)
 - **VERIFY-ARITH-SERRE-SIEGEL — verification; open.** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md)
+- **GAP-ARITH-G8-TORELLI — mathematical; open.** [Is the pullback of \[A₁ × A₇\] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
+- **VERIFY-ARITH-G8-ELLIPTIC-PERIOD — verification; open.** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
 
 ## Combinatorics
 

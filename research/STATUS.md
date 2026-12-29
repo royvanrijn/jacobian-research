@@ -4720,7 +4720,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 357 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 359 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8403,6 +8403,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [A parameter criterion for individual local density at large primes](arithmetic/HECKE_KUMMER_TWISTS.md) | proved | proved | For the 431 surface at each sufficiently large good prime, the elliptic parameter suffices if its rational image has reduction index at most √log p and contains the first formal group in its closure. Over the full finite parameter curve both reductions can be generated simultaneously on each non-anomalous row. A primitive hyperelliptic pair as specified would give individual density at every sufficiently large prime. Its existence and uniform parameter control remain open. |
 | [A cubic map to the 431 gluing curve determines the second map](arithmetic/HECKE_KUMMER_CUBIC.md) | proved | proved | For s,t in Q(z) with deg s = 3, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. For two maps over Q to the original gluing curve D from a hyperelliptic curve, one of degree three, the Jacobian image lies in a graph in JD². The other degree is unrestricted. |
 | [Two quartic parameters on the 431 gluing curve agree up to sign](arithmetic/HECKE_KUMMER_QUARTIC.md) | proved | proved | For s,t in Q(z) with deg s = deg t = 4, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. Hence no such pair surjects onto JD². Unequal degrees starting with four are outside this result. |
+| [A compact period detecting the elliptic product in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | proved | On the complex stack A₈ a real compactly supported class of degree 58 kills all degree-14 Hodge polynomials and pairs to 5/13 with the ordered product A₁ × A₇. Hence the difference from its tautological projection is nonzero in ordinary rational cohomology. |
+| [Elliptic Noether–Lefschetz modularity in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | proved | For the level-one homomorphism cycles in ordinary rational cohomology of A₈, Θ = (λ₇/24) E₁₆ + ([A₁ × A₇] − (680/3617)λ₇) E₄Δ and dim NL₈ = 2, giving García–Greer–Iribar López Conjecture 2 in genus eight. |
 
 Tracked obligations (computed states):
 
@@ -8686,6 +8688,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.](arithmetic/HECKE_KUMMER_QUARTIC.md) — VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC
 - **mathematical / open:** [For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL
 - **verification / open:** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — VERIFY-ARITH-SERRE-SIEGEL
+- **mathematical / open:** [Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) — GAP-ARITH-G8-TORELLI
+- **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
 
 ## Combinatorics
 
