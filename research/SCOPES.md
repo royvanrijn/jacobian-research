@@ -70183,7 +70183,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 399 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 400 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70806,6 +70806,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 
 **Authored scope assessment:** BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
+
+**Authored scope assessment:** BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 
@@ -123353,7 +123355,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification.
+**Verification limits:** A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification. A further internal reconstruction checked the revised induction and specialization and reran all three controls.
+
+### ARITH-BUZZARD-CALEGARI-MAXIMUM
+
+[Sharp largest level-one slope at two by weight class](arithmetic/BUZZARD_SLOPES.md)
+
+**Exact scope:** Even k=12d+6e+4z with d=dim Sₖ>0, e∈{0,1}, z∈{0,1,2}. The largest T₂-slope is at most 4d−1+e+σ(z)=floor((k−1)/3)−e−z, with σ binary digit sum. Equality is characterized by (19), forces simplicity there and occurs infinitely often in each class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from BC1. Internal PARI checks of 49,152 digit comparisons and 68 level-one weights, including the increment overshoot at 372.
+
+### ARITH-BUZZARD-CALEGARI-DISTRIBUTION
+
+[Quantitative dyadic slope distribution and sharp multiplicity growth](arithmetic/BUZZARD_SLOPES.md)
+
+**Exact scope:** Even k≥12, d=dim Sₖ>0 in level one. Ordered T₂-slopes satisfy |sᵢ−4i|≤L+1 for L=ceil(log₂(k/2)). With normalization k−1, cumulative discrepancy from uniform on [0,1/3] is at most (3L+13)/(k−1), with limsup 3 after scaling by k/log₂ k. Dividing by log₂ k gives limsups 1 for the maximum absolute slope error and 1/2 for the largest multiplicity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI checks on the level-one spectra and on 32 centered intervals. The unrestricted lower bound uses the persistent blocks of BC1.
+
+### ARITH-BUZZARD-CALEGARI-LEVEL-TWO
+
+[Classical level-two spectrum and the moving central atom](arithmetic/BUZZARD_SLOPES.md)
+
+**Exact scope:** Even k=4K+2e≥12, trivial character. Cuspidal U₂-slopes are the level-one T₂-slopes, their reflections about (k−1)/2 and K−1−2d copies of (k−2)/2 with signs as in BC4. On Mₖ add slopes 0,k−1. After division by k−1 the cusp law tends to equal thirds uniform on [0,1/3], point mass at 1/2 and uniform on [2/3,1]. Wasserstein-1 error O(log k/k), cumulative distance tends to 1/3. Old slopes alone have the equal two-band law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI comparisons of the exact cusp and full characteristic polynomials at 64 level-two weights. External scrutiny remains open.
 
 ### ARITH-GHOST-TWO
 
@@ -127530,6 +127574,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MAEDA-PROJECTORS** (verification; open): Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices.
 - **VERIFY-ARITH-MAEDA-DYADIC-EXPONENT** (verification; open): Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.
 - **VERIFY-ARITH-BUZZARD-CALEGARI** (verification; proved / discharged): A separate AI reviewer reconstructed BC1, checked (8) at the upper boundary, (9), (12)–(17), the later rows and specialization through 2d, and rechecked the corrected argument for exterior cuts. The reviewer and author each ran the original checker, polynomial minors and PARI comparisons.
+- **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL** (verification; open): Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.
 - **VERIFY-ARITH-GHOST-TWO** (verification; open): Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.
 - **VERIFY-ARITH-MAEDA-SQUARE-ZERO** (verification; open): Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
@@ -127849,6 +127894,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MAEDA-PERIOD-FIBRES — verification; open.** [Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.](arithmetic/MAEDA_PERIOD_FIBRES.md)
 - **VERIFY-ARITH-MAEDA-PROJECTORS — verification; open.** [Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices.](arithmetic/MAEDA_PROJECTORS.md)
 - **VERIFY-ARITH-MAEDA-DYADIC-EXPONENT — verification; open.** [Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.](arithmetic/MAEDA_DYADIC_EXPONENT.md)
+- **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL — verification; open.** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](arithmetic/BUZZARD_SLOPES.md)
 - **VERIFY-ARITH-GHOST-TWO — verification; open.** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](arithmetic/GHOST_TWO.md)
 - **VERIFY-ARITH-MAEDA-SQUARE-ZERO — verification; open.** [Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.](arithmetic/MAEDA_SQUARE_ZERO.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)

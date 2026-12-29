@@ -13,7 +13,9 @@ This is an internal proof of
 [Buzzard–Calegari, Conjecture 1, p. 2](https://arxiv.org/pdf/math/0311364).
 A separate internal review led to the correction in (14a)–(14b).
 There is no assertion of simplicity, splitting or rational irreducibility
-in general.
+in general. [BC2–BC4](BUZZARD_SLOPES.md) give the sharp last-slope
+bound, quantitative distribution, optimal order of the largest
+multiplicity and the complete classical spectrum at level two.
 
 ## Idea and comparison
 
@@ -437,7 +439,12 @@ Both endpoint differences remain constant from the start of the step
 until an adjacent interval has merged in its entirety. Indeed an
 outermost block of an interval is absorbed only at its last merger.
 So strict order at depth \(p\) persists until the preceding bound
-applies. This proves (14b) in every case. The proposed partition is
+applies. To see the exhaustion of cases, a varying negative term
+requires a close \(t\in[2h,2h+2]\). An interval at this \(t\) would
+contain the cut in its interior. Also a centered block whose endpoint
+difference is changing can touch an exterior cut only if it fills its
+interval. These are precisely the two cases already estimated.
+This proves (14b) in every case. The proposed partition is
 the hull partition and has the retained information for the next step.
 
 ### Continuing the diagonal blocks
@@ -537,9 +544,12 @@ Equation (9) therefore gives
 Transposing gives the same formula with \(V^{-\mathsf T}\) for
 \(R^{\mathsf T}\). This proves (17) on the reflected block.
 
-Earlier rows have zero residue. On later rows, (8) expresses the
-residue as the reflected residue matrix just computed multiplied on
-the left by \(P^N_{h,I'}(t)\). We verify its integrality even for
+Earlier rows have zero residue. On later rows, put \(T_{j i}=\rho_i\mathbf1_{j=t-i}\)
+for \(j\in I', i\in I\). By (8) the residue on \(I'\) is
+\(N_{I'I'}(t)T N_{II}^{-1}(t)\), and on row \(h>\max I'\)
+it is \(N_{h,I'}(t)T N_{II}^{-1}(t)\). Thus the latter is
+\(P^N_{h,I'}(t)\) times the former. We verify strict positivity of
+the valuation of this multiplier even for
 arbitrarily distant rows. Write \(b'=t-a\), \(r_*=2b'-t<m/3\).
 If \(h+b'<t+m\), all possible poles for this right block are outside
 the open disc by (5), so (12) at \(p\) suffices. Otherwise for any
@@ -595,7 +605,9 @@ The cut after \(d=d_K\) is never lost. Every merger has endpoints
 \(Q_a(t)=[3a+e-t,3b+e-t)\) free of multiples of \(m\).
 If \(a\le d<b\) this interval contains \(K-t\), a contradiction.
 On the first \(d\) indices the grouping stabilizes as the valuations
-in (11) stabilize. All denominators there are regular at \(K\).
+in (11) stabilize. Indeed all its offsets are strictly below \(K\).
+The leading triangular squares are regular at \(K\) since
+\(i+j\le2d<K\).
 In the upper rectangle through column \(2d\) a possible pole at \(K\)
 is removable by (8), since \(i\le d_K\). Thus (12) specializes to
 the classical parameter, with strictness for the outside factors.
@@ -698,6 +710,22 @@ to the next first pivot need not give ordered means. The correction
 rechecked the corrected argument, including the case of simultaneous
 mergers. This repairs the induction for (12) without changing the
 theorem statement.
+
+A further internal reconstruction on 2026-12-29 used the revised proof
+at `7554d9faa`, M3, M16 and the primary parameter identities.
+It checked the two normalizations in (2)–(4), the support exception
+in (8), the orders of the bordered minors in (9), the initial depth,
+reflection and preservation of the cuts. In particular (14b) uses
+the old internal gaps only before an adjacent interval fills. After
+that the estimate subtracts the two losses even for simultaneous
+mergers. For (17) the inverse of the leading coefficient \(V\)
+controls the reflected residue. Multiplying by the normalized right
+block controls the later rows. At specialization it suffices to pass
+to the limit entrywise on the fixed rectangle, including its
+removable boundary poles. The scaled correction is strictly above
+every block mean. No further gap was found in this reconstruction.
+All three controls below were rerun successfully in the same WSL
+environment. This remains an internal audit.
 
 Run from the repository root with CPython 3.12.3, python-flint 0.9.0
 and PARI/GP 2.15.4.

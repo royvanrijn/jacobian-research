@@ -184743,11 +184743,131 @@
           "sources": [
             {
               "path": "arithmetic/BUZZARD_CALEGARI.md",
-              "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+              "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
               "locator": "Theorem BC1, (1)–(17) including (14a)–(14b), Returning to the classical space and Review, replay and limits"
             }
           ],
-          "verification_note": "A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification."
+          "verification_note": "A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification. A further internal reconstruction checked the revised induction and specialization and reran all three controls."
+        },
+        {
+          "id": "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "title": "Sharp largest level-one slope at two by weight class",
+          "state": "proved",
+          "scope": "Even k=12d+6e+4z with d=dim Sₖ>0, e∈{0,1}, z∈{0,1,2}. The largest T₂-slope is at most 4d−1+e+σ(z)=floor((k−1)/3)−e−z, with σ binary digit sum. Equality is characterized by (19), forces simplicity there and occurs infinitely often in each class.",
+          "canonical_source": "arithmetic/BUZZARD_SLOPES.md",
+          "checker": "arithmetic/check_buzzard_slopes.gp",
+          "artifact_hash": "sha256:5e35c7f9f71490271df14aad40b9838fc58dfc7c38d7c5be597eebb6b0fef760",
+          "evidence": [
+            "arithmetic/check_buzzard_slopes.gp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+              "locator": "BC2 (18)–(23), Legendre reduction and binary pairing across each suffix"
+            }
+          ],
+          "verification_note": "Written proof from BC1. Internal PARI checks of 49,152 digit comparisons and 68 level-one weights, including the increment overshoot at 372.",
+          "bounds": [
+            {
+              "quantity": "level-one-largest-dyadic-slope",
+              "domain": "Level-one T₂ on cusp forms, even k=4K+2e=12d+6e+4z≥12, d>0, e=0 or 1, z=0,1,2. L=ceil(log₂(k/2)).",
+              "sense": "upper",
+              "expression": "floor((k−1)/3)−e−z"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+          "title": "Quantitative dyadic slope distribution and sharp multiplicity growth",
+          "state": "proved",
+          "scope": "Even k≥12, d=dim Sₖ>0 in level one. Ordered T₂-slopes satisfy |sᵢ−4i|≤L+1 for L=ceil(log₂(k/2)). With normalization k−1, cumulative discrepancy from uniform on [0,1/3] is at most (3L+13)/(k−1), with limsup 3 after scaling by k/log₂ k. Dividing by log₂ k gives limsups 1 for the maximum absolute slope error and 1/2 for the largest multiplicity.",
+          "canonical_source": "arithmetic/BUZZARD_SLOPES.md",
+          "checker": "arithmetic/check_buzzard_slopes.gp",
+          "artifact_hash": "sha256:5e35c7f9f71490271df14aad40b9838fc58dfc7c38d7c5be597eebb6b0fef760",
+          "evidence": [
+            "arithmetic/check_buzzard_slopes.gp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+              "locator": "BC3 (24)–(25), carry counts, endpoint bounds, coupling and centered intervals of growing span"
+            }
+          ],
+          "verification_note": "Internal PARI checks on the level-one spectra and on 32 centered intervals. The unrestricted lower bound uses the persistent blocks of BC1.",
+          "bounds": [
+            {
+              "quantity": "level-one-dyadic-slope-multiplicity",
+              "domain": "Level-one T₂ on cusp forms, even k=4K+2e=12d+6e+4z≥12, d>0, e=0 or 1, z=0,1,2. L=ceil(log₂(k/2)).",
+              "sense": "upper",
+              "expression": "1+floor(log₂(K−2)/2)"
+            },
+            {
+              "quantity": "level-one-dyadic-slope-cdf-discrepancy",
+              "domain": "Level-one T₂ on cusp forms, even k=4K+2e=12d+6e+4z≥12, d>0, e=0 or 1, z=0,1,2. L=ceil(log₂(k/2)).",
+              "sense": "upper",
+              "expression": "(3L+13)/(k−1)"
+            },
+            {
+              "quantity": "level-one-dyadic-slope-cdf-scaled-limsup",
+              "domain": "Even k→∞ in level one. Cumulative discrepancy for T₂-slopes divided by k−1 against uniform on [0,1/3], multiplied by k/log₂ k.",
+              "sense": "exact",
+              "expression": "3"
+            },
+            {
+              "quantity": "level-one-dyadic-slope-multiplicity-log2-limsup",
+              "domain": "Even k→∞ in level one. Largest T₂-slope multiplicity divided by log₂ k.",
+              "sense": "exact",
+              "expression": "1/2"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "title": "Classical level-two spectrum and the moving central atom",
+          "state": "proved",
+          "scope": "Even k=4K+2e≥12, trivial character. Cuspidal U₂-slopes are the level-one T₂-slopes, their reflections about (k−1)/2 and K−1−2d copies of (k−2)/2 with signs as in BC4. On Mₖ add slopes 0,k−1. After division by k−1 the cusp law tends to equal thirds uniform on [0,1/3], point mass at 1/2 and uniform on [2/3,1]. Wasserstein-1 error O(log k/k), cumulative distance tends to 1/3. Old slopes alone have the equal two-band law.",
+          "canonical_source": "arithmetic/BUZZARD_SLOPES.md",
+          "checker": "arithmetic/check_buzzard_slopes.gp",
+          "artifact_hash": "sha256:5e35c7f9f71490271df14aad40b9838fc58dfc7c38d7c5be597eebb6b0fef760",
+          "evidence": [
+            "arithmetic/check_buzzard_slopes.gp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+              "locator": "BC4 (26)–(28), old quadratic, Fricke trace on the quotient and coupling"
+            }
+          ],
+          "verification_note": "Internal PARI comparisons of the exact cusp and full characteristic polynomials at 64 level-two weights. External scrutiny remains open.",
+          "bounds": [
+            {
+              "quantity": "level-two-cuspidal-dyadic-slope-wasserstein-one",
+              "domain": "Even k=4K+2e≥12 with e=0,1 and level-one dimension d>0. Full level-two cusp slopes divided by k−1 against (27), n=K−1−2d, A=ceil(log₂(k/2))+13/3.",
+              "sense": "upper",
+              "expression": "(2dA+n/2)/((K−1)(k−1))+2|d/(K−1)−1/3|"
+            }
+          ]
         },
         {
           "id": "ARITH-GHOST-TWO",
@@ -187876,6 +187996,12 @@
           "source": "arithmetic/MAEDA_DYADIC_EXPONENT.md"
         },
         {
+          "node": "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
+          "kind": "verification",
+          "question": "Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.",
+          "source": "arithmetic/BUZZARD_SLOPES.md"
+        },
+        {
           "node": "VERIFY-ARITH-GHOST-TWO",
           "kind": "verification",
           "question": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.",
@@ -188350,6 +188476,7 @@
         "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
+        "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open."
       ],
       "gap_ids": [
@@ -188844,6 +188971,7 @@
         "VERIFY-ARITH-MAEDA-PROJECTORS",
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
         "VERIFY-ARITH-BUZZARD-CALEGARI",
+        "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -554455,7 +554583,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+            "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
             "locator": "The matrix and its reflected boundary through What survives at a pole, (2)–(10)"
           },
           {
@@ -554478,7 +554606,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+            "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
             "locator": "Refining the weight disc, (11)–(17) and The instant of merging"
           }
         ],
@@ -554496,7 +554624,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+            "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
             "locator": "Exterior gaps, (14a)–(14b) and Review, replay and limits"
           },
           {
@@ -554517,7 +554645,32 @@
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "assessment": "Internal review on 2026-12-29 of d36158da2 and the revised proof. Equation (14b) subtracts both endpoint differences before comparing means. The finite replays shared the checkout and tool environment. No external human review or formal verification."
+        "assessment": "Internal review on 2026-12-29 of d36158da2 and the revised proof. Equation (14b) subtracts both endpoint differences before comparing means. The finite replays shared the checkout and tool environment. No external human review or formal verification. A further internal audit of 7554d9faa found no additional gap and made the exterior cases and later-row factorization explicit."
+      },
+      {
+        "id": "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
+        "title": "External review of the dyadic polygon and distributions",
+        "scope": "Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_CALEGARI.md",
+            "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
+            "locator": "Review, replay and limits"
+          },
+          {
+            "path": "arithmetic/BUZZARD_SLOPES.md",
+            "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+            "locator": "Exact controls and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Have a specialist reconstruct (8)–(17), the protected cut and (18)–(28) before public announcement."
       },
       {
         "id": "EXT-ARITH-GHOST-TWO-OPERATOR",
@@ -857971,7 +858124,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+          "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
           "locator": "(2)–(10), level-two coordinates, rational continuation of M16, trace and bordering minors"
         }
       },
@@ -857985,7 +858138,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+          "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
           "locator": "(11)–(17), especially exterior cuts (14a)–(14b), reflected residues and strict bounds on later rows"
         }
       },
@@ -858000,8 +858153,53 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+          "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
           "locator": "Returning to the classical space, protected cut, factorial identities, Fourier correction and principal minors"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-MAXIMUM",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_SLOPES.md",
+          "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+          "locator": "BC2 (18)–(23), Legendre reduction and binary pairing across each suffix"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_SLOPES.md",
+          "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+          "locator": "BC3 (24)–(25), carry counts, endpoint bounds, coupling and centered intervals of growing span"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_SLOPES.md",
+          "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+          "locator": "BC4 (26)–(28), old quadratic, Fricke trace on the quotient and coupling"
         }
       },
       {
@@ -1006220,6 +1006418,78 @@
               "role": "context",
               "nodes": [
                 "ARITH-GHOST-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BC-GOUVEA",
+          "title": "Where the Slopes Are",
+          "citation": "Fernando Q. Gouvêa, arXiv:math/0009046v1, §§1–2, pp. 3–9.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0009046"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the old quadratic, k−1 normalization, support question and dyadic prediction.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "locator": "Scope and precedents, Checked the old quadratic, k−1 normalization, support question and dyadic prediction.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BC-BUZZARD",
+          "title": "Questions about slopes of modular forms",
+          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.9–4.10, pp. 13–14.",
+          "urls": [
+            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "locator": "Scope and precedents, Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BC-BERGDALL-POLLACK-II",
+          "title": "Slopes of modular forms and the ghost conjecture, II",
+          "citation": "John Bergdall and Robert Pollack, arXiv:1710.01572v2, §§2–3, Theorem 3.1 and Corollaries 3.2–3.3.",
+          "urls": [
+            "https://arxiv.org/pdf/1710.01572"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the abstract ghost hypotheses, pN restriction and distribution statements with the classical slopes.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/BUZZARD_SLOPES.md",
+              "locator": "Scope and precedents, Compared the abstract ghost hypotheses, pN restriction and distribution statements with the classical slopes.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
               ]
             }
           ]
@@ -1381340,7 +1381610,7 @@
         },
         {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+          "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
           "role": "proof",
           "claims": [
             "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -1381352,7 +1381622,8 @@
             "ARITH-MAEDA-RECTANGULAR-FACTORS"
           ],
           "gaps": [
-            "VERIFY-ARITH-BUZZARD-CALEGARI"
+            "VERIFY-ARITH-BUZZARD-CALEGARI",
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
           ],
           "statements": [
             {
@@ -1381367,6 +1381638,57 @@
             }
           ],
           "explanation": "Classical Hecke polygon from a rational triangular factorization, level-two trace, reflected residues and block induction on binary digits."
+        },
+        {
+          "path": "arithmetic/BUZZARD_SLOPES.md",
+          "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem BC2 (Largest slope).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem BC2 (Largest slope).",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem BC3 (Quantitative distribution).",
+              "kind": "theorem",
+              "line": 133,
+              "title": "Theorem BC3 (Quantitative distribution).",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem BC4 (Old and full distributions).",
+              "kind": "theorem",
+              "line": 220,
+              "title": "Theorem BC4 (Old and full distributions).",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Sharp suffix inequality and distribution consequences of BC1 with exact finite controls in check_buzzard_slopes.gp."
         },
         {
           "path": "arithmetic/check_buzzard_calegari.py",
