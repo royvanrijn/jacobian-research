@@ -117738,6 +117738,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Twist on the horizontal i-model at each finite level before counting. On returning to the old special fibre both sets of operator differences square to zero. This argument proves the needed case of FM Theorem 5.1. It does not replace FM Theorem 1.1 at characteristic-zero points or verify that theorem’s own dependencies.
 
+### ARITH-HECKE-WATKINS-FULL-GERM
+
+[Full support on the mixed-characteristic germ at finite level](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Under the hypotheses of FM Theorem 5.1 and the finite-level inputs through §5.2, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The length comparison forces annihilators of increasing truncations to tend to zero on the reduced i-model. Uniform division and the generic incidence charts transfer this assertion to the type-one model. The sign intertwiners are applied before passing to the old quotient. This conditional alternative to FM §§5.3–4 does not verify the other steps in its modularity theorem. The article uses the shorter special-fibre proof for its crossings.
+
 ### ARITH-HECKE-WATKINS-TRACE-CHARTS
 
 [Trace charts and the loss of dimension at a crossing](arithmetic/HECKE_WATKINS_ADDITIVE.md)

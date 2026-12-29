@@ -3465,6 +3465,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral comparison of local traces with completed Hecke operators | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Length growth forces full support at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Propagation in the special fibre from finite auxiliary levels | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Full support on the mixed-characteristic germ at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Trace charts and the loss of dimension at a crossing | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Tree growth and the dimension of a Hecke component | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Finite Hecke support on a product of dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |

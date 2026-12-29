@@ -470,6 +470,243 @@ support is nilpotent on the completed source germ. It vanishes
 in the localization of the reduced locus, hence everywhere
 since a domain injects into its localization. \(\square\)
 
+### From the special fibre to mixed characteristic
+
+The article stops at the preceding proposition because its crossings
+all take place in the special fibre. There is a second use of
+propagation inside the cited modularity theorem. Here is a finite
+level argument for that stronger support statement too. It uses
+both tame models and the actual sign intertwiners. Throughout,
+\(i\) denotes a fourth root of unity with \(i^2=-1\).
+
+**Proposition (Propagation on the full germ).**
+Under the hypotheses of [FM Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=32),
+assume the finite stages of FM through §5.2, including (13)–(18),
+[Proposition 3.10 and the incidence description (9)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=21)
+and [Lemma 4.5(3)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=30).
+Then the old fixed-determinant type-one block module has full
+support on the enhanced completed framed ring after the indicated
+base changes. Thus every irreducible closed locus through the
+given curve is potentially pro-modular, including a horizontal
+locus.
+
+Here the curve is in characteristic two over an even-degree
+totally real solvable field split completely at two, with the
+fixed determinant and allowed set of that theorem. It is
+potentially pro-modular, with non-virtually-solvable generic
+image and finite images at all allowed odd places. For general
+residue we use the dimension bound in (17) as input. For the
+Watkins applications the [tree estimate](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component)
+supplies that bound for the relevant blocks.
+
+*Proof.* Use the same base changes, coefficient ring, independent
+frames and auxiliary groups as in the
+[special-fibre proof](#propagation-at-finite-level), with the
+chosen determinant \(\chi\) throughout. The determinant must
+satisfy the target
+hypothesis of FM Theorem 5.1. The proof uses no
+patched ring or module.
+
+**What a sequence of operators can kill.**
+For \(H=H_\eta=B_\eta\), \(\eta=i,1\), write \(M_n=M_{\eta,n}\)
+for the twisted finite module constructed above. The construction
+at type \(1\) uses the same auxiliary groups as the one at
+type \(i\). The number of generators is uniformly bounded in
+both models by the calculation modulo the old special fibre.
+Their \(J\)-graded pieces, up to any fixed degree for
+all sufficiently large \(n\), are the polynomial layers on the
+same \(C\), with the common action modulo \(\pi\).
+Here and below use the maximal ideal topology of the indicated
+local ring. We shall prove the implication
+\[
+  \left.
+  \begin{array}{c}
+     f_n\in H,\qquad
+     f_nM_n\subset \mathfrak m^{k_n}M_n\\
+     k_n\longrightarrow\infty
+  \end{array}
+  \right\}
+  \quad\Longrightarrow\quad
+     f_n\longrightarrow0\ \text{in }H_{\rm red}.                 \tag{A}
+\]
+No relation between \(k_n\) and the orders of the auxiliary
+groups is required. The left side means that for every
+\(q\) the action lands in \(\mathfrak m^q M_n\) for all sufficiently large \(n\).
+
+For \(H_i\) this follows directly from the two length estimates.
+Otherwise along a subsequence the images of \(f_n\) stay outside
+a fixed maximal ideal power in the horizontal domain
+\((H_i)_{\rm red}\). The norm argument gives an upper bound
+\(O(q^{e-1})\) for the length of \(M_n/\mathfrak m^q M_n\) whenever
+\(k_n\ge q\), since \(f_n\) kills this quotient. Fix a sufficiently
+large \(q\), then take \(n\) far enough along the subsequence
+for both this inequality and (Len). They contradict one another.
+
+We use two elementary consequences.
+
+1. In a reduced quotient of either ambient ring, \(z_n^w\to0\)
+   for a fixed positive integer \(w\) implies \(z_n\to0\).
+   On each positive-dimensional component take a discrete
+   valuation of the fraction field centred at its maximal ideal.
+   As in the norm argument, extend the maximal ideal order
+   from a finite power series normalization, over \(\mathcal L\)
+   on horizontal components and over its residue field on
+   vertical ones. Values of \(z_n\) go to infinity,
+   so the descending-ideal argument in the norm estimate
+   applies. The field case is immediate. The ring embeds in
+   the finite product of its components with induced topology
+   by Artin–Rees.
+2. If (A) holds and the generator bound is \(w\), it also holds
+   for any fixed quotient \(H/L\) and \(M_n/LM_n\). Lift \(f_n\)
+   from the quotient. Its action has entries in
+   \(L+\mathfrak m^{k_n}\) on \(w\) generators. The determinant
+   trick gives an annihilator congruent to \(f_n^w\) modulo
+   \(L+\mathfrak m^{k_n}\). Apply (A) upstairs and the first
+   observation in \((H/L)_{\rm red}\).
+
+Take \(L=(\pi)\) on the \(i\)-model. The rings and the twisted
+actions for the two models agree modulo \(\pi\), by the common
+presentations in (13), the congruence in FM §5.2 and the same
+character twist. We obtain (A) on \(H_1/\pi\) for
+\(M_{1,n}/\pi M_{1,n}\).
+
+**Uniform division.**
+Now work over \(H=H_1\). If \(\pi^t f_n\) satisfies the
+left side of (A) for a fixed \(t\), then so does \(f_n\).
+To see this fix \(s\ge1\). For all sufficiently large \(n\)
+multiplication by \(\pi^t\) gives an injection of \(H\)-modules
+\[
+      M_n/J^sM_n\ \longrightarrow\ M_n/J^{s+t}M_n .
+\]
+Indeed on graded pieces it is multiplication by a monomial
+in the variable for \(\pi\). Its image intersects each filtration
+step exactly in the image of the corresponding shifted step,
+by the first nonzero homogeneous term. Thus its cokernel has
+a filtration of fixed length by fixed sums of \(C\), given
+by the monomials outside that image. Apply the uniform
+Artin–Rees bound of the length lemma successively along the
+preimages of this filtration. For a constant \(c_{s,t}\)
+independent of \(n\), the hypothesis gives
+\[
+          f_nM_n\subset J^sM_n+
+                   \mathfrak m^{k_n-c_{s,t}}M_n
+          \qquad(k_n\ge c_{s,t}).
+\]
+Since \(J^rM_n\subset\mathfrak mM_n\) with \(r=1+h+b\)
+by the square-zero calculation on the old special fibre,
+first choosing \(s\) and then \(n\) proves uniform division.
+This step would not follow from injectivity of \(\pi\)
+separately at each level.
+
+
+**Lifting (A) to each component.**
+Let \(\mathfrak p\) be a minimal prime of \(H_1\) and
+\(D=H_1/\mathfrak p\). There is a special-fibre generic point
+\(\mathfrak q\) on this component through which no other
+horizontal component passes. In addition
+\[
+                     \mathfrak qD_{\mathfrak q}=\pi D_{\mathfrak q}.
+\]
+Here we use the same letter for the point on \(H_1\) and on
+\(D\). The extra equality concerns the **reduced horizontal
+component**. It does not assert reducedness of \(H_1/\pi\).
+
+Indeed the horizontal components in FM Proposition 3.10(3)
+are the images of the proper incidences for the unramified
+and ramified choices at each place. At the matching special
+generic point, every chosen ramified \(N_j=\tau_j-1\) is
+nonzero. On the open set where these matrices have rank one,
+their image lines are regular functions of the matrices, by
+using a column with a unit entry. Hence the projection from
+the integral incidence is an isomorphism there onto the
+reduced image. The special fibre of this incidence is integral
+by the free completed charts of (9) over the integral special
+fibre of the real and dyadic base and the connected closed
+fibre argument of Proposition 3.10. This gives the equality.
+Uniqueness uses the different patterns on the special fibre,
+as in (10). All minimal primes are horizontal.
+
+Set \(E_j=D\cap\pi^jD_{\mathfrak q}\). These ideals decrease
+to zero, so by completeness they eventually lie in every
+maximal ideal power. We show for \(f_n\) as in (A) that its
+image in \(D/E_j\) tends to zero for every \(j\). Start with
+\(E_0=D\). Given the assertion for \(j\), change \(f_n\) by
+terms tending to zero in \(H_1\) so its image \(u_n\) lies
+in \(E_j\). This is possible by lifting maximal ideal powers,
+and preserves the left side of (A).
+
+Fix \(v\notin\mathfrak q\) with \(vE_j\subset\pi^jD\),
+by clearing denominators on a finite generating set.
+Write \(v u_n=\pi^j g_n\) in \(D\). Choose \(z\) outside
+\(\mathfrak q\) in all the other minimal primes by multiplying
+one element from each, possible by uniqueness. With arbitrary
+lifts to \(H_1\), the difference
+\[
+                    zv f_n-\pi^j z g_n
+\]
+lies in every minimal prime. Raise it to a fixed power \(w_0\)
+for which the nilradical to that power is zero. The expansion shows that
+\(\pi^{jw_0}(z g_n)^{w_0}\) belongs to \((f_n)\), so satisfies
+the left side of (A). Divide uniformly, then apply (A)
+modulo \(\pi\). Thus \((z g_n)^{w_0}\to0\) in \(D/\mathfrak q\).
+Taking out the fixed power and using Artin–Rees on the
+injection given by multiplication by \(z\) gives
+\(g_n\to0\) in \(D/\mathfrak q\).
+
+Finally the map
+\[
+ E_j/E_{j+1}\ \longrightarrow\ D/\mathfrak q,\qquad
+                  u\longmapsto vu/\pi^j\bmod\mathfrak q
+\]
+is injective since \(\mathfrak qD_{\mathfrak q}=\pi D_{\mathfrak q}\).
+Artin–Rees gives the induced topology again. This proves the
+assertion for \(j+1\), and therefore convergence in \(D\).
+Taking all components proves (A) for \(H_1\).
+
+**Removing the signs.**
+Take the fixed old quotient \(R_1^f=H_1/I\) in mixed
+characteristic, with unipotent inertia at the allowed odd
+places. By the quotient observation, (A) holds for the
+modules \(W_n=M_{1,n}/IM_{1,n}\) over \(R_1^f\).
+Write \(N_1\) for the old untwisted block module and let
+\(x\in R_1^f\) annihilate \(N_1\).
+
+In \(W_n\) the determinant gives
+\[
+                      (1+X_j)^2=1 \qquad(1\le j\le b).
+\]
+For each sign tuple \(\sigma\), specialize \(1+X_j=\sigma_j\).
+This gives the untwisted finite module \(N_{1,n}\) with
+its action twisted by the corresponding quadratic character,
+then reduced modulo \(I\). By FM Lemma 4.5(3) and the sign
+intertwiners at the start of p. 38, this is isomorphic as
+an \(H_1\)-module to \(N_{1,n}/I N_{1,n}\). Apply the
+intertwiner **before** quotienting by the old ideal. There
+is no requirement that a ramified twist preserve that ideal.
+
+On the untwisted quotient, (18) gives \(V_j^2=0\) since
+auxiliary inertia has trace two. Modulo all \(V_j\) the
+action is the old one by (16), so \(x^{h+1}\) annihilates
+each sign specialization. The product of all \(2^b\) sign
+ideals acts by zero on \(W_n\). Indeed for each value of
+the first sign the product over the remaining signs lies
+in the first sign equation by induction, and the two first
+equations multiply to zero. Consequently
+\(x^{(h+1)2^b}W_n=0\) for all large \(n\). Applying (A)
+to this constant sequence makes \(x\) nilpotent. This is
+full support over \(R_1^f\).
+
+The descent from the completed germ now works for all the
+irreducible loci of the theorem. After base change they have
+the old local conditions on the reduced locus, so the support
+equations vanish at the germ by faithful flatness and then
+on the entire locus by irreducibility. \(\square\)
+
+The proof uses the stated finite stages and local geometry.
+It supplies a replacement for the support argument of FM
+§§5.3–5.4, without verifying the other ingredients of that
+preprint or its separate classicality argument.
+
 ### Finiteness and generic comparison
 
 For clarity about the FM input, assume a positive-dimensional special

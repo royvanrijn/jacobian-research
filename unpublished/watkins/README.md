@@ -91,6 +91,12 @@ Section 11 derives the component argument directly. Write \(d\) for the field de
 
 The [length lemma](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#propagation-at-finite-level) makes the quantifiers explicit. For each desired depth \(q\), choose the auxiliary level large enough that the first \(q\) layers are polynomial. The old module has dimension at least \(2d+4s-1\), where \(s=2d+u\). Counting the layers adds \(1+h+b\), giving the ambient exponent \(e=8d+4u+2h+2\). Missing support on the old quotient would give an upper bound of order \(q^{e-1}\), uniform even as the annihilator changes with the level.
 
+### The stronger propagation statement
+
+The [mixed-characteristic argument](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#from-the-special-fibre-to-mixed-characteristic) treats horizontal loci too. It is separate from the proof of Lemma 11.4. It uses both tame models and FM Lemma 4.5(3). The main extra check is uniform division by \(\pi^t\) for fixed \(t\). On polynomial layers multiplication shifts the degree by \(t\). The truncated cokernel has a fixed filtration by sums of the old module, so one can recover any chosen depth after division.
+
+Three details matter for review. In the type-one model the uniformizer generates the maximal ideal at the special generic point **on each reduced horizontal component**. This follows on the incidence where the ramified image lines are unique. The raw special fibre can have nilpotents. At the old level the sign intertwiners are applied before quotienting by the old ideal. Finally the product of the sign ideals kills the module even when the signs coincide modulo two. This gives another derivation of the support statement in FM Theorem 5.1 from the specified finite-level inputs. It leaves the other steps in the proof of FM Theorem 1.1 to be checked.
+
 For principal series the formula \(\max(0,j+1-c(\alpha)-c(\beta))\) in Section 9 gives both Hom counts. Run the finite check with
 
 ~~~sh
