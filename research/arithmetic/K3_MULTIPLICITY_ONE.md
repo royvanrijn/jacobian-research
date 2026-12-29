@@ -166,8 +166,8 @@ such a \(K\), since \(EK/\mathbf Q\) would be abelian.
 
 ## Review scope
 
-[Standalone paper](../../unpublished/k3-multiplicity-one/main.tex) ·
-[Review PDF](../../unpublished/k3-multiplicity-one/k3-multiplicity-one.pdf).
+[Standalone paper](../../results/k3-multiplicity-one/main.tex) ·
+[Paper PDF](../../results/k3-multiplicity-one/k3-multiplicity-one.pdf).
 Written proof, no ERH, finite experiment or uniform image input.
 Independent review remains due for absolute Hodge transport, the joint
 component calculation, period comparison, split-prime test and quartic

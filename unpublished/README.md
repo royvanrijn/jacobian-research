@@ -6,7 +6,6 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | draft |
 | [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | ready for author review and Hexagon upload |

@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "Exact agreement density for projective K3 surfaces over Q, a sharp 39/40 threshold for transcendental representations, a period classification of equality, and examples with and without a rational quadratic twist.",
-  "status": "draft",
+  "status": "submission-pending",
   "published": false,
   "catalogued_on": "2026-12-28",
   "source": "main.tex",
@@ -16,7 +16,7 @@
   "abstract_format": "latex",
   "checksums": "SHA256SUMS.txt",
   "verification": {
-    "scope": "Internal written proof review. No ERH or computational premise. Exact illustrative counts in README.md checked at 5, 67 and 199 under Python 3.12.3.",
+    "scope": "Internal written proof review. No ERH or computational premise. Exact illustrative counts in VERIFICATION.md checked at 5, 67 and 199 under Python 3.12.3.",
     "comparisons": "Checked Commelin 10.3 and 10.4(iii) for direct sums, Madapusi Pera 1.1–1.3 and 4.6(3) in characteristic zero for absolute Hodge maps, Rajan 3 for components, Ito 1.1(1) over the CM field, Bogomolov–Zarhin 1.4 and Livné–Schütt–Yui Tables 1–2. Compared Rajan 1 and Patankar–Rajan 2. No priority claim.",
     "logic": "Checked the finite trace locus, absence of the trivial constituent, scalar extension of the cross Hom, separation on translates, rescaling when m=1, period independence, the prime two and the quartic descent obstruction.",
     "blind_reader": {
@@ -43,14 +43,20 @@
       "sha256": "911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71",
       "fields": "hexagon-metadata.json",
       "copy_sheet": "HEXAGON.txt",
-      "review": "On 29 December 2026, checked the public deposit requirements and prepared the fields using the Watkins form layout. No upload or submission. The contributor must confirm disclosures, select a license and review the server preview.",
+      "review": "The contributor reported the pending Hexagon identifier. The fields were prepared locally on 29 December 2026 using the public requirements and the Watkins form layout. The checks cover the local source archive and PDF. No public deposit has been verified.",
       "build": "The ZIP passed its CRC check and contains only the unchanged main.tex. The recorded build from a clean extraction reproduced the eight-page PDF byte for byte. Inspected all eight rendered pages. A separate three-pass pdfLaTeX build without shell escape gave identical layout-preserving text and no final warnings."
     }
   },
   "next_steps": [
     "Obtain specialist review of absolute Hodge transport, joint monodromy and the period criterion.",
     "Review the use of Ito at completely split primes, the elementary count at infinity and the nonabelian example.",
-    "Before depositing, confirm the contributor declarations, human understanding and license, and compare the Hexagon preview with this edition."
+    "When the Hexagon edition is public, verify the version and archive its exact files, metadata and checksums."
   ],
+  "submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "hexagon:2612.11048",
+    "status": "pending",
+    "source": "Contributor report"
+  },
   "source_bundle": "k3-multiplicity-one-hexagon-source.zip"
 }

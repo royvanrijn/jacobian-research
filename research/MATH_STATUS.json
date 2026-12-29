@@ -171761,7 +171761,7 @@
           "checker": null,
           "artifact_hash": null,
           "evidence": [
-            "../unpublished/k3-multiplicity-one/main.tex"
+            "../results/k3-multiplicity-one/main.tex"
           ],
           "proof_type": "written",
           "independent_replay": false,
@@ -171773,11 +171773,11 @@
           "sources": [
             {
               "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-              "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+              "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
               "locator": "Exact agreement density (1)–(2) and Why the components suffice."
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
               "locator": "thm:formula, §§2–3, equations (2)–(8)."
             }
@@ -171792,7 +171792,7 @@
           "checker": null,
           "artifact_hash": null,
           "evidence": [
-            "../unpublished/k3-multiplicity-one/main.tex"
+            "../results/k3-multiplicity-one/main.tex"
           ],
           "proof_type": "written",
           "independent_replay": false,
@@ -171804,11 +171804,11 @@
           "sources": [
             {
               "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-              "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+              "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
               "locator": "Sharp threshold and classification, The endpoint and Examples and descent."
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
               "locator": "thm:sharp, §§4–5 including the direct count and (9)."
             }
@@ -537229,7 +537229,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
             "locator": "Why the components suffice, Rajan 3 and the finite union of trace levels."
           }
         ],
@@ -537247,7 +537247,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
             "locator": "The endpoint, base change to E in Ito 1.1(1)."
           }
         ],
@@ -537265,7 +537265,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
             "locator": "Examples and descent, rows 66 and 44."
           }
         ],
@@ -537282,13 +537282,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/k3-multiplicity-one/main.tex",
+            "path": "../results/k3-multiplicity-one/main.tex",
             "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
             "locator": "lem:separation"
           },
           {
             "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
             "locator": "Why the components suffice, matrix trace pairing."
           }
         ]
@@ -537305,7 +537305,7 @@
         "sources": [
           {
             "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-            "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+            "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
             "locator": "Review scope"
           }
         ],
@@ -839679,7 +839679,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
           "locator": "Exact agreement density (1)–(2) and Why the components suffice."
         }
       },
@@ -839696,7 +839696,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
           "locator": "Sharp threshold and classification, The endpoint and Examples and descent."
         }
       },
@@ -908993,7 +908993,7 @@
               ]
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem BZ §1.1 and Lemma 1.4, ordinarity and trace",
               "role": "mathematical_input",
               "nodes": [
@@ -924696,7 +924696,7 @@
               ]
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem R Theorem 3, disconnected component count",
               "role": "mathematical_input",
               "nodes": [
@@ -962221,7 +962221,7 @@
               ]
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem I Theorem 1.1(1), completely split primes",
               "role": "mathematical_input",
               "nodes": [
@@ -985300,7 +985300,7 @@
               ]
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem MP §§1.1–1.3 and Proposition 4.6(3), absolute Hodge realizations",
               "role": "mathematical_input",
               "nodes": [
@@ -989523,7 +989523,7 @@
               ]
             },
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem C Theorem 10.3 and Remark 10.4(iii), direct sum",
               "role": "mathematical_input",
               "nodes": [
@@ -991496,7 +991496,7 @@
           "resource_type": "paper",
           "uses": [
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem PR Theorem 2, connected comparison",
               "role": "context",
               "nodes": [
@@ -991525,7 +991525,7 @@
           "resource_type": "paper",
           "uses": [
             {
-              "path": "../unpublished/k3-multiplicity-one/main.tex",
+              "path": "../results/k3-multiplicity-one/main.tex",
               "locator": "bibitem LSY Tables 1–2, rows 66 and 44",
               "role": "mathematical_input",
               "nodes": [
@@ -1007474,13 +1007474,15 @@
       "documents": [
         {
           "path": "../results/README.md",
-          "claims": [],
+          "claims": [
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Retained collection/tooling information; it asserts no independent mathematical result.",
-          "sha256": "3d4a0c7c8ae5331104578eb7fabb2af57c67b8cbf2b69cb778dcf31fa5693434"
+          "sha256": "a67de9695e00fe3a85284104be7559f551e83269d30eac79965550cca19804a5"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1013621,7 +1013623,6 @@
             "FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-EVERY-INTEGER-TOP-DEGREE-IN-TWO-VARIABLES",
             "ARITH-GREENBERG-CUBIC-DENSITY",
             "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
-            "ARITH-K3-MULTIPLICITY-ONE",
             "ARITH-HECKE-WATKINS-RANK"
           ],
           "dependencies": [],
@@ -1013629,7 +1013630,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "cb93cb6c54e8e54489b4ebf69f88b41ec63d10076303d0ce72ff5cd4449ee667",
+          "sha256": "9c71681067f9d78d132b2248833591caacd51d3fafa23dda642841ed3bf0efa2",
           "unmapped_statements": []
         },
         {
@@ -1014814,8 +1014815,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/HEXAGON.txt",
-          "sha256": "6071c091c9a262de9ae44271a2e7d19bd19fbcf3c6d53a6b48548238a5fb639d",
+          "path": "../results/k3-multiplicity-one/HEXAGON.txt",
+          "sha256": "eff1753ff0cc663976a9a3d99b310b44ae1a25ef79de5f21ffa7e9b511d2b87d",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014825,12 +1014826,12 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Copy-ready Hexagon fields and contributor decisions. No submission.",
+          "explanation": "Local form fields and contributor-reported pending Hexagon identifier.",
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/README.md",
-          "sha256": "e23390f8c86454aaaecd0c229ecac6a063d630d83055249fffc7f18798e2a9c4",
+          "path": "../results/k3-multiplicity-one/README.md",
+          "sha256": "de917a399e68a2ee5c3ccef3104c3835ed7f953ea68d99e201956bd6e85aff7e",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014840,12 +1014841,27 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Hexagon package, build instructions and exact illustrative counts.",
+          "explanation": "The sharp density threshold, an extremal pair and the period criterion for equality.",
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/SHA256SUMS.txt",
-          "sha256": "392a333d4bbbe0742997c2f290572a13069be817f02d6703fd0e60cdfa8778d6",
+          "path": "../results/k3-multiplicity-one/VERIFICATION.md",
+          "sha256": "4c4dd21d39382c957975dd47f7c95f62b24c3355a7e073b734a4bb722198a541",
+          "role": "documentation",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Reproducible build, exact illustrative counts at three primes and limits of the internal review.",
+          "statements": []
+        },
+        {
+          "path": "../results/k3-multiplicity-one/SHA256SUMS.txt",
+          "sha256": "092d5a2492bac49ade20dd783a684c0be525f5de21177a485284286bc174d325",
           "role": "evidence",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014859,8 +1014875,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/hexagon-metadata.json",
-          "sha256": "0bd70f82135a465876a2423277b43cea7f768afb52a2f59a0b99785c4b0cd59f",
+          "path": "../results/k3-multiplicity-one/hexagon-metadata.json",
+          "sha256": "9c1af4e5afdb409da4edc68ccbc14c211939c5783ac9aec3c26f307230ded2f2",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014870,11 +1014886,11 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Local Hexagon field values, build command and archive and PDF hashes.",
+          "explanation": "Pending Hexagon identifier, locally prepared fields, build command and archive and PDF hashes.",
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/k3-multiplicity-one-hexagon-source.zip",
+          "path": "../results/k3-multiplicity-one/k3-multiplicity-one-hexagon-source.zip",
           "sha256": "911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71",
           "role": "manuscript",
           "claims": [
@@ -1014895,11 +1014911,11 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "The pdfLaTeX source ZIP contains only main.tex and reproduces the local eight-page PDF. No deposit.",
+          "explanation": "The pdfLaTeX source ZIP contains only main.tex and reproduces the local eight-page PDF.",
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/k3-multiplicity-one.pdf",
+          "path": "../results/k3-multiplicity-one/k3-multiplicity-one.pdf",
           "sha256": "47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6",
           "role": "manuscript",
           "claims": [
@@ -1014924,7 +1014940,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/main.tex",
+          "path": "../results/k3-multiplicity-one/main.tex",
           "sha256": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44",
           "role": "manuscript",
           "claims": [
@@ -1014968,8 +1014984,8 @@
           ]
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/metadata.json",
-          "sha256": "519e4b8745aa82ba83d8949bf68aa5413130302d52161572e89a30d47f84afb1",
+          "path": "../results/k3-multiplicity-one/metadata.json",
+          "sha256": "0f723c678bfa3894859f4c995b6bda2bbc6427ef3096afde590fad1c74d6159b",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014979,7 +1014995,7 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Article metadata, PDF-only reader record and review scope.",
+          "explanation": "Pending submission, article metadata, internal review and remaining specialist checks.",
           "statements": []
         },
         {
@@ -1358300,7 +1358316,7 @@
         },
         {
           "path": "arithmetic/K3_MULTIPLICITY_ONE.md",
-          "sha256": "7d55d7b3b52262074b972c59972eb51751083e96e491c18f9172e76a9417f602",
+          "sha256": "ff7fce6c377432fc9dd60bafcd5fb9fabe3f89995c8856f7368ac0559dcf3866",
           "role": "proof",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1384389,29 +1384405,29 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/k3-multiplicity-one/main.tex",
-          "source_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "entrypoint": "../results/k3-multiplicity-one/main.tex",
+          "source_path": "../results/k3-multiplicity-one/main.tex",
           "locator": "proof of thm:formula; reference lem:separation at line 333",
           "conclusion": "ARITH-K3-AGREEMENT-DENSITY",
-          "conclusion_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "conclusion_path": "../results/k3-multiplicity-one/main.tex",
           "dependency": "ARITH-K3-TRANSLATE-SEPARATION",
-          "dependency_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "dependency_path": "../results/k3-multiplicity-one/main.tex",
           "reference": "lem:separation",
-          "proof_locator": "proof of thm:formula beginning at ../unpublished/k3-multiplicity-one/main.tex:319",
+          "proof_locator": "proof of thm:formula beginning at ../results/k3-multiplicity-one/main.tex:319",
           "routes": [
             "RULE-ARITH-K3-AGREEMENT-DENSITY"
           ]
         },
         {
-          "entrypoint": "../unpublished/k3-multiplicity-one/main.tex",
-          "source_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "entrypoint": "../results/k3-multiplicity-one/main.tex",
+          "source_path": "../results/k3-multiplicity-one/main.tex",
           "locator": "proof of thm:formula; reference lem:separation at line 345",
           "conclusion": "ARITH-K3-AGREEMENT-DENSITY",
-          "conclusion_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "conclusion_path": "../results/k3-multiplicity-one/main.tex",
           "dependency": "ARITH-K3-TRANSLATE-SEPARATION",
-          "dependency_path": "../unpublished/k3-multiplicity-one/main.tex",
+          "dependency_path": "../results/k3-multiplicity-one/main.tex",
           "reference": "lem:separation",
-          "proof_locator": "proof of thm:formula beginning at ../unpublished/k3-multiplicity-one/main.tex:319",
+          "proof_locator": "proof of thm:formula beginning at ../results/k3-multiplicity-one/main.tex:319",
           "routes": [
             "RULE-ARITH-K3-AGREEMENT-DENSITY"
           ]
