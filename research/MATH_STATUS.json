@@ -177615,6 +177615,91 @@
           "verification_note": "Conditional extension using the pair of exceptional curves. The simple case has an unconditional proof."
         },
         {
+          "id": "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+          "title": "Multiplicativity of tautological projection on Siegel moduli",
+          "state": "proved",
+          "scope": "For every g≥1 over C the top Hodge pairing projection from the rational Chow ring of the stack A_g to its tautological ring is a Q-algebra homomorphism (Canning et al., Conjecture 8).",
+          "canonical_source": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+              "locator": "H1, Proof of multiplicativity and (5)"
+            }
+          ],
+          "verification_note": "Internal analytic proof. Review of the bounded transgression, harmonic decomposition, compact dual restriction and integration at the cusps is open. No product on intersection cohomology is assumed."
+        },
+        {
+          "id": "ARITH-G6-NL-PAIRING",
+          "title": "Torelli intersection with ordered complementary threefolds",
+          "state": "proved",
+          "scope": "Over C for all n≥1, the projection of J₆ times ordered NL of type (n,n,n) equals |Sp₆(Z/n)| times the projected ordered product intersection. With J₆ the compact-type pushforward, the λ₆ integral is |Sp₆(Z/n)|/60480², giving 1/2520 and 351/140 at two and three.",
+          "canonical_source": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "checker": "arithmetic/check_hodge_pairing.py",
+          "artifact_hash": "sha256:18cc2443b2f333cd1fe0008295bab435e43c18453f9df5940582866bc06141bd",
+          "evidence": [
+            "arithmetic/check_hodge_pairing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+              "locator": "H2, (1) and The genus-six intersection"
+            }
+          ],
+          "verification_note": "The total refined pairing includes compact-type degenerations. The fixed-target distribution is a separate local result. Internal CPython 3.12.3 replay checks both numerical reductions, with no geometric verification.",
+          "bounds": [
+            {
+              "quantity": "ordered genus-six Torelli and complementary threefold top Hodge intersection",
+              "domain": "complex stack, full Torelli pushforward, ordered type (n,n,n), integer n≥1",
+              "sense": "exact",
+              "expression": "|Sp₆(Z/n)| / 60480²",
+              "units": "rational stack degree"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-G6-PRIME-HECKE-BRANCHES",
+          "title": "Four ordered branches of the prime Hecke transform",
+          "state": "proved",
+          "scope": "At every prime p the unnormalized multiplier-p Hecke transform of the ordered product on complex A₆ equals the sum over r=0,1,2,3 of ordered type (1^r,p^(3−r)) times the square of ∏_{i=1}^r(p^i+1). The graph has source degree |Sp₆(F_p)| and target degree one.",
+          "canonical_source": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "checker": "arithmetic/check_hodge_pairing.py",
+          "artifact_hash": "sha256:18cc2443b2f333cd1fe0008295bab435e43c18453f9df5940582866bc06141bd",
+          "evidence": [
+            "arithmetic/check_hodge_pairing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+              "locator": "H7, (6), the Lagrangian quotient and reverse lattice count"
+            }
+          ],
+          "verification_note": "Internal CPython 3.12.3 replay compares all branch degrees at two and three with the degree quotient. The mixed-type discrepancy with the displayed Theorem 3 is separate from the scalar case."
+        },
+        {
           "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
           "title": "The mixed Cassels–Tate block for every negative twist in the inert progression",
           "state": "proved",
@@ -180324,6 +180409,12 @@
           "source": "arithmetic/GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md"
         },
         {
+          "node": "VERIFY-ARITH-HODGE-PAIRING",
+          "kind": "verification",
+          "question": "Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.",
+          "source": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md"
+        },
+        {
           "node": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
           "kind": "mathematical",
           "question": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
@@ -180722,7 +180813,8 @@
         "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
         "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.",
         "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.",
-        "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open."
+        "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
+        "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -181163,6 +181255,7 @@
         "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
         "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "VERIFY-ARITH-G6-COMPLEMENTS",
+        "VERIFY-ARITH-HODGE-PAIRING",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
@@ -542783,6 +542876,256 @@
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "next_action": "Estimate (17) on marked pairs with an absolute saving uniform in the mark scale. Higher ranks always satisfy equality. Fixed congruence data through 27 leave all three outcomes possible."
+      },
+      {
+        "id": "EXT-ARITH-HODGE-GP",
+        "title": "Chern classes of automorphic vector bundles",
+        "scope": "For a neat arithmetic quotient of a Hermitian domain as in GP §9, the patched Chern forms are controlled and the patched connection extends to the canonical toroidal bundle. The parabolic matrix formula (10.3.1), curvature formula and partition identities (3.2.2–5) are used for separate boundedness estimates.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H3, support and induction on strata — M. Goresky and W. Pardon, Invent. Math. 147 (2002), 561–612, §§3, 8–12 and 14, Theorems 11.8 and 13.2."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-RETRACTION",
+        "title": "Pure homology of algebraic varieties",
+        "scope": "For the proper surjective toroidal resolution over the complex numbers, the intersection complex of the target is a retract of the derived pushforward of the intersection complex upstairs. Restriction over the isomorphism locus normalizes the retraction.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H4, lifting restrictions from the toroidal resolution — A. Weber, Corollary 1.10 and appendix on the decomposition theorem."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-LOOIJENGA",
+        "title": "L²-cohomology of locally symmetric varieties",
+        "scope": "For a Hermitian arithmetic quotient the local L² complex on the Baily–Borel compactification represents its intersection complex. Use the fine resolution with trivial coefficients at neat level and the ordinary de Rham restriction over the interior.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H4, passage to closed square-integrable representatives — E. Looijenga, Compos. Math. 67 (1988), 3–20, theorem on p. 3 and §§1–4."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-VZ",
+        "title": "Unitary representations with non-zero cohomology",
+        "scope": "For irreducible unitary representations of Sp(2g,R) sharing an exterior K-type and with zero Casimir, trivial-coefficient cohomology is nonzero and the module is A_q. Only the extremal K-type of weight 2ρ(u∩p) can occur in the exterior algebra.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H5, relative cohomology and extremal weights — D. A. Vogan Jr. and G. J. Zuckerman, Compos. Math. 53 (1984), 51–90, Theorems 2.5 and 4.1, Proposition 3.2, Lemma 3.4 and Corollary 3.7."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-CMOP",
+        "title": "Tautological projection for cycles on the moduli space of abelian varieties",
+        "scope": "Rational Chow of complex Siegel moduli has the well-defined top Hodge evaluation, perfect on the tautological ring of socle g(g−1)/2. Use the compact dual presentation, the Bernoulli integral and restriction of compactified projection.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H1, perfectness and invariant forms, and H2, socle evaluation — S. Canning, S. Molcho, D. Oprea and R. Pandharipande, arXiv:2401.15768v4, Theorems 1, 3 and 6, Definition 4, (4), (7) and §3.2."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-IRIBAR",
+        "title": "Noether–Lefschetz cycles on the moduli space of abelian varieties",
+        "scope": "With compatible toroidal refinements the canonical Hodge bundles pull back under level, product and isogeny maps. Use ordered equal-dimensional gluing and the degree quotient of §3.1. For (n,n,n) it agrees with the displayed multiplier. H7 derives the mixed degrees directly and records the discrepancy with the printed theorem.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H1, compatible level, H2 and H7, ordered gluing and degree comparison — A. Iribar López, arXiv:2411.09910v2, Theorem 3 and its degree proof, Remark 11, §§2.2–3.1, 4 and Propositions 25–27."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-TORELLI",
+        "title": "Torelli loci, product cycles, and the homomorphism conjecture for A_g",
+        "scope": "Use the pushforward of compact-type curves and the ordered product map. The projection formula for J₆ on p. 5 uses the full pushforward. Theorem 7(iii) establishes the product case, which is recovered here without using its computations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H2, normalization of J and product, H1, statement comparison — S. Canning et al., arXiv:2601.04353v3, §§1.2–1.3, Theorem 7(iii), Conjecture 8 and §3.6."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-FABER",
+        "title": "Algorithms for computing intersection numbers on moduli spaces of curves, with an application to the class of the locus of Jacobians",
+        "scope": "The genus-six calculation uses half the Torelli pushforward. Its coefficients 384 and −1152 double on passing to the convention of H2. The remaining terms vanish in the split top pairing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H2, compact projection and its factor two — C. Faber, arXiv:alg-geom/9706006v2, §4, pp. 9–11."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HODGE-STRONG-TORELLI",
+        "title": "Jacobian varieties",
+        "scope": "Over the complex numbers an isomorphism of canonically polarized smooth Jacobians comes from a curve isomorphism up to sign. Apply this to the sign change descending from one factor at level two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H6, polarized involution — J. S. Milne, Jacobian Varieties, Theorem 12.1(a), §§12–13."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HODGE-COMPACT-FORM",
+        "title": "Bounded transgression of the top Hodge form",
+        "scope": "On any neat Siegel level in genus g≥1 the invariant top Hodge form differs from a compactly supported smooth representative of the canonical toroidal top Chern class by the differential of a bounded smooth form.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H3, (2) and the four metric estimates"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HODGE-L2-LIFTS",
+        "title": "Harmonic lifts of algebraic classes",
+        "scope": "Classes extending to a smooth projective toroidal resolution have smooth harmonic L² representatives on the neat complex Siegel level.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H4, restriction of the intersection complex and compactly supported tests"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HODGE-ANNIHILATION",
+        "title": "Annihilation of the nonconstant harmonic part",
+        "scope": "On neat complex Siegel levels in all genera, wedging with the invariant top Hodge form kills the complement of the constant coefficient functions in every L² harmonic form, pointwise.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H5, (3)–(4), Casimir, dual weights and restriction to the compact centralizer orbit"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-G6-TWO-EXCESS",
+        "title": "No smooth transverse incidence at multiplier two",
+        "scope": "For a smooth genus-six curve in the complex ordered type (2,2,2) incidence, the mixed period derivative has rank at most seven out of nine. Double covers branched at two points give dimension eight.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "H6, involution and quadratic differentials"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-HODGE-PAIRING",
+        "title": "Independent review of the top Hodge pairing argument",
+        "scope": "Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+            "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+            "locator": "Checks and review scope"
+          }
+        ],
+        "next_action": "Check H3 in overlapping parabolic charts and H5 on nontrivial unitary fibres, then audit (5), (1) and (6) and replay the two exact arithmetic reductions."
       }
     ],
     "implications": [
@@ -839787,6 +840130,113 @@
           "sha256": "075326ac2aa404a84b45a9e7b06aee6dba120b96a385374661b22bbbe6c1dc09",
           "locator": "Proposition (Coefficient thresholds), (19) and What the marked count supplies"
         }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-COMPACT-FORM",
+        "premises": [
+          "EXT-ARITH-HODGE-GP"
+        ],
+        "conclusion": "ARITH-HODGE-COMPACT-FORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H3, (2) and the four metric estimates"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-L2-LIFTS",
+        "premises": [
+          "EXT-ARITH-HODGE-RETRACTION",
+          "EXT-ARITH-HODGE-LOOIJENGA"
+        ],
+        "conclusion": "ARITH-HODGE-L2-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H4, restriction of the intersection complex and compactly supported tests"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-ANNIHILATION",
+        "premises": [
+          "EXT-ARITH-HODGE-VZ"
+        ],
+        "conclusion": "ARITH-HODGE-ANNIHILATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H5, (3)–(4), Casimir, dual weights and restriction to the compact centralizer orbit"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-TWO-EXCESS",
+        "premises": [
+          "EXT-ARITH-HODGE-STRONG-TORELLI"
+        ],
+        "conclusion": "ARITH-G6-TWO-EXCESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H6, involution and quadratic differentials"
+        }
+      },
+      {
+        "id": "RULE-ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+        "premises": [
+          "ARITH-HODGE-COMPACT-FORM",
+          "ARITH-HODGE-L2-LIFTS",
+          "ARITH-HODGE-ANNIHILATION",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR"
+        ],
+        "conclusion": "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H1, Proof of multiplicativity and (5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-NL-PAIRING",
+        "premises": [
+          "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR",
+          "EXT-ARITH-HODGE-TORELLI",
+          "EXT-ARITH-HODGE-FABER"
+        ],
+        "conclusion": "ARITH-G6-NL-PAIRING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H2, (1) and The genus-six intersection"
+        }
+      },
+      {
+        "id": "RULE-ARITH-G6-PRIME-HECKE-BRANCHES",
+        "premises": [
+          "EXT-ARITH-HODGE-IRIBAR"
+        ],
+        "conclusion": "ARITH-G6-PRIME-HECKE-BRANCHES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "locator": "H7, (6), the Lagrangian quotient and reverse lattice count"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -983130,6 +983580,208 @@
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-IWASAWA",
                 "GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-GP",
+          "title": "Chern classes of automorphic vector bundles",
+          "citation": "M. Goresky and W. Pardon, Invent. Math. 147 (2002), 561–612, §§3, 8–12 and 14, Theorems 11.8 and 13.2.",
+          "urls": [
+            "https://www.math.ias.edu/~goresky/pdf/chern.jour.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For a neat arithmetic quotient of a Hermitian domain as in GP §9, the patched Chern forms are controlled and the patched connection extends to the canonical toroidal bundle. The parabolic matrix formula (10.3.1), curvature formula and partition identities (3.2.2–5) are used for separate boundedness estimates.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H3, support and induction on strata",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-GP",
+                "ARITH-HODGE-COMPACT-FORM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-RETRACTION",
+          "title": "Pure homology of algebraic varieties",
+          "citation": "A. Weber, Corollary 1.10 and appendix on the decomposition theorem.",
+          "urls": [
+            "https://www.mimuw.edu.pl/~aweber/ps/pur.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For the proper surjective toroidal resolution over the complex numbers, the intersection complex of the target is a retract of the derived pushforward of the intersection complex upstairs. Restriction over the isomorphism locus normalizes the retraction.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H4, lifting restrictions from the toroidal resolution",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-RETRACTION",
+                "ARITH-HODGE-L2-LIFTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-LOOIJENGA",
+          "title": "L²-cohomology of locally symmetric varieties",
+          "citation": "E. Looijenga, Compos. Math. 67 (1988), 3–20, theorem on p. 3 and §§1–4.",
+          "urls": [
+            "https://www.numdam.org/article/CM_1988__67_1_3_0.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For a Hermitian arithmetic quotient the local L² complex on the Baily–Borel compactification represents its intersection complex. Use the fine resolution with trivial coefficients at neat level and the ordinary de Rham restriction over the interior.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H4, passage to closed square-integrable representatives",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-LOOIJENGA",
+                "ARITH-HODGE-L2-LIFTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-VZ",
+          "title": "Unitary representations with non-zero cohomology",
+          "citation": "D. A. Vogan Jr. and G. J. Zuckerman, Compos. Math. 53 (1984), 51–90, Theorems 2.5 and 4.1, Proposition 3.2, Lemma 3.4 and Corollary 3.7.",
+          "urls": [
+            "https://www.math.utah.edu/~ptrapa/math-library/vogan/vogan-zuckerman-nonzero-composiio-53-1984.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For irreducible unitary representations of Sp(2g,R) sharing an exterior K-type and with zero Casimir, trivial-coefficient cohomology is nonzero and the module is A_q. Only the extremal K-type of weight 2ρ(u∩p) can occur in the exterior algebra.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H5, relative cohomology and extremal weights",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-VZ",
+                "ARITH-HODGE-ANNIHILATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-CMOP",
+          "title": "Tautological projection for cycles on the moduli space of abelian varieties",
+          "citation": "S. Canning, S. Molcho, D. Oprea and R. Pandharipande, arXiv:2401.15768v4, Theorems 1, 3 and 6, Definition 4, (4), (7) and §3.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2401.15768"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Rational Chow of complex Siegel moduli has the well-defined top Hodge evaluation, perfect on the tautological ring of socle g(g−1)/2. Use the compact dual presentation, the Bernoulli integral and restriction of compactified projection.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H1, perfectness and invariant forms, and H2, socle evaluation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+                "ARITH-G6-NL-PAIRING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-IRIBAR",
+          "title": "Noether–Lefschetz cycles on the moduli space of abelian varieties",
+          "citation": "A. Iribar López, arXiv:2411.09910v2, Theorem 3 and its degree proof, Remark 11, §§2.2–3.1, 4 and Propositions 25–27.",
+          "urls": [
+            "https://arxiv.org/pdf/2411.09910",
+            "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/noetherlefschetz-cycles-on-the-moduli-space-of-abelian-varieties/C8676ACD8A2CB8DE0E028D7644505B57"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "With compatible toroidal refinements the canonical Hodge bundles pull back under level, product and isogeny maps. Use ordered equal-dimensional gluing and the degree quotient of §3.1. For (n,n,n) it agrees with the displayed multiplier. H7 derives the mixed degrees directly and records the discrepancy with the printed theorem.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H1, compatible level, H2 and H7, ordered gluing and degree comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-IRIBAR",
+                "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+                "ARITH-G6-NL-PAIRING",
+                "ARITH-G6-PRIME-HECKE-BRANCHES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-TORELLI",
+          "title": "Torelli loci, product cycles, and the homomorphism conjecture for A_g",
+          "citation": "S. Canning et al., arXiv:2601.04353v3, §§1.2–1.3, Theorem 7(iii), Conjecture 8 and §3.6.",
+          "urls": [
+            "https://arxiv.org/pdf/2601.04353"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Use the pushforward of compact-type curves and the ordered product map. The projection formula for J₆ on p. 5 uses the full pushforward. Theorem 7(iii) establishes the product case, which is recovered here without using its computations.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H2, normalization of J and product, H1, statement comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-TORELLI",
+                "ARITH-G6-NL-PAIRING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-FABER",
+          "title": "Algorithms for computing intersection numbers on moduli spaces of curves, with an application to the class of the locus of Jacobians",
+          "citation": "C. Faber, arXiv:alg-geom/9706006v2, §4, pp. 9–11.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9706006"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The genus-six calculation uses half the Torelli pushforward. Its coefficients 384 and −1152 double on passing to the convention of H2. The remaining terms vanish in the split top pairing.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H2, compact projection and its factor two",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-FABER",
+                "ARITH-G6-NL-PAIRING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HODGE-STRONG-TORELLI",
+          "title": "Jacobian varieties",
+          "citation": "J. S. Milne, Jacobian Varieties, Theorem 12.1(a), §§12–13.",
+          "urls": [
+            "https://jmilne.org/math/xnotes/JVs.pdf#page=38"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Over the complex numbers an isomorphism of canonically polarized smooth Jacobians comes from a curve isomorphism up to sign. Apply this to the sign change descending from one factor at level two.",
+          "uses": [
+            {
+              "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+              "locator": "H6, polarized involution",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-STRONG-TORELLI",
+                "ARITH-G6-TWO-EXCESS"
               ]
             }
           ]
@@ -1351843,6 +1352495,123 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md",
+          "sha256": "7e8ee4cc331fb3d641f9e792384c1b983574a053468f4ddefbb74e83244c662d",
+          "role": "proof",
+          "claims": [
+            "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
+            "ARITH-G6-NL-PAIRING",
+            "ARITH-HODGE-COMPACT-FORM",
+            "ARITH-HODGE-L2-LIFTS",
+            "ARITH-HODGE-ANNIHILATION",
+            "ARITH-G6-TWO-EXCESS",
+            "ARITH-G6-PRIME-HECKE-BRANCHES"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HODGE-GP",
+            "EXT-ARITH-HODGE-RETRACTION",
+            "EXT-ARITH-HODGE-LOOIJENGA",
+            "EXT-ARITH-HODGE-VZ",
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-HODGE-IRIBAR",
+            "EXT-ARITH-HODGE-TORELLI",
+            "EXT-ARITH-HODGE-FABER",
+            "EXT-ARITH-HODGE-STRONG-TORELLI",
+            "ARITH-G6-JOINT-LIMIT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HODGE-PAIRING"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem H1 (Multiplicativity).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem H1 (Multiplicativity).",
+              "nodes": [
+                "ARITH-TAUTOLOGICAL-HOMOMORPHISM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary H2 (Ordered complementary threefolds).",
+              "kind": "corollary",
+              "line": 22,
+              "title": "Corollary H2 (Ordered complementary threefolds).",
+              "nodes": [
+                "ARITH-G6-NL-PAIRING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma H3 (Compact representative).",
+              "kind": "lemma",
+              "line": 54,
+              "title": "Lemma H3 (Compact representative).",
+              "nodes": [
+                "ARITH-HODGE-COMPACT-FORM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma H4 (Lifts).",
+              "kind": "lemma",
+              "line": 146,
+              "title": "Lemma H4 (Lifts).",
+              "nodes": [
+                "ARITH-HODGE-L2-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma H5 (Pointwise annihilation).",
+              "kind": "lemma",
+              "line": 182,
+              "title": "Lemma H5 (Pointwise annihilation).",
+              "nodes": [
+                "ARITH-HODGE-ANNIHILATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition H6 (Excess at two).",
+              "kind": "proposition",
+              "line": 466,
+              "title": "Proposition H6 (Excess at two).",
+              "nodes": [
+                "ARITH-G6-TWO-EXCESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition H7 (Prime correspondence).",
+              "kind": "proposition",
+              "line": 501,
+              "title": "Proposition H7 (Prime correspondence).",
+              "nodes": [
+                "ARITH-G6-PRIME-HECKE-BRANCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "H1–H5 give the pairing argument and its ordered specialization. H6–H7 analyze excess and prime branches. The comparison with G6.4 does not use it as a premise of H1 or H2."
+        },
+        {
+          "path": "arithmetic/check_hodge_pairing.py",
+          "sha256": "18cc2443b2f333cd1fe0008295bab435e43c18453f9df5940582866bc06141bd",
+          "role": "evidence",
+          "claims": [
+            "ARITH-G6-NL-PAIRING",
+            "ARITH-G6-PRIME-HECKE-BRANCHES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HODGE-PAIRING"
+          ],
+          "statements": [],
+          "explanation": "Auxiliary exact arithmetic replay of the product restriction, socle reduction and prime branch degrees, with all constants in the source."
         }
       ]
     },

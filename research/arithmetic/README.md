@@ -3604,6 +3604,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Distinct-curve asymptotics for every simple target in genus six | Internal result | proved | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
 | Density-one Ceresa independence in prescribed windows under mixed finiteness | Internal result | conditional | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
 | Distinct-curve asymptotics for nonsimple targets under mixed finiteness | Internal result | conditional | [Source](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) |
+| Multiplicativity of tautological projection on Siegel moduli | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
+| Torelli intersection with ordered complementary threefolds | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
+| Four ordered branches of the prime Hecke transform | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
 | The mixed Cassels–Tate block for every negative twist in the inert progression | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Order-nine elements of the real quadratic tame kernel detect the mixed radical | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | An exact special-value test for rank zero and three-primary Sha of order nine | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
@@ -3651,7 +3654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous rank-two twists and local density at the split prime 12373 | Internal result | proved | [Source](HECKE_KUMMER_TWISTS.md) |
 | A parameter criterion for individual local density at large primes | Internal result | proved | [Source](HECKE_KUMMER_TWISTS.md) |
 
-**Computed obligations:** 351 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 352 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3940,6 +3943,7 @@ Scope limits:
 - At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
 - At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
 - Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
+- An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
 
 Tracked obligations (computed states):
 
@@ -4198,6 +4202,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **verification / open:** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](PRESCRIBED_THREEFOLD_QUOTIENTS.md) — VERIFY-ARITH-THREEFOLD-QUOTIENTS
 - **verification / open:** [Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) — VERIFY-ARITH-G6-COMPLEMENTS
+- **verification / open:** [Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.](TAUTOLOGICAL_HODGE_PAIRING.md) — VERIFY-ARITH-HODGE-PAIRING
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 - **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS
