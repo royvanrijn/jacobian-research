@@ -1537,6 +1537,50 @@ for the argument adapting FM §§7–8.
   quotient in the preceding lemma. Apply solvable descent as in §11.1.
   \(\square\)
 
+### Monodromy in the retained charts
+
+**Lemma (Monodromy in the retained charts).**
+
+Let \(\pi\) be a weight-two cuspidal packet over \(\mathbf Q\)
+with trivial centre. Use the cohomological representation
+\(r_\ell\), dual to the Tate convention. At an odd prime with
+\(\ell=2\), and at \(2\) with \(\ell=3\), we have
+\[
+  \mathrm{WD}(r_\ell|_{G_p})^{F\text{-}\mathrm{ss}}
+          \simeq\operatorname{rec}(\pi_p\otimes|\det|^{-1/2}).
+\]
+The same holds for \(p=\ell=2\) if the semisimple Weil representation
+has trivial or nonscalar inertia. The comparison retains monodromy.
+
+Away from \(\ell\) this is [BLGGT, Theorem 2.1.1(2)](https://arxiv.org/pdf/1010.2561v4#page=33).
+Weight two is regular algebraic with highest weight \((0,0)\).
+The packet is self-dual with polarization \(1\), and geometric
+Frobenius at good primes has polynomial \(X^2-a_pX+p\).
+At \(p=\ell=2\) use [BLGGT, Corollary 1.2](https://arxiv.org/pdf/1105.2242v1#page=6)
+only for the semisimple Weil representation. This does not require
+Shin-regularity. Weil inertia has finite image in characteristic zero
+and is unchanged up to isomorphism by semisimplification.
+
+* If inertia is nonscalar, both monodromy operators are zero.
+  Otherwise a nonzero operator would be one nilpotent Jordan block,
+  whose centralizer contains no nonscalar element of finite order.
+* If inertia is trivial, \(\pi_2\) is spherical or an unramified
+  twist of Steinberg by [Emerton, §2.1, pp. 289–290](https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf).
+  Both have Iwahori invariants. In the second case take the indicator
+  of one orbit in the projective line modulo constants. Thus
+  [BLGGT, Theorem 2.1.1(4)](https://arxiv.org/pdf/1010.2561v4#page=34)
+  applies before deciding which case holds. \(\square\)
+
+These cases suffice after the initial twists. Weil inertia is trivial
+in the semistable charts. In each remaining additive type its order
+is greater than two and it has determinant one, so it is nonscalar.
+In particular for the elliptic seed at defect eight we can compare
+the three-adic and dyadic Weil parameters at 2 through the same
+packet. Irreducible inertia forces Frobenius semisimplicity, since
+a power of Frobenius centralizes inertia and hence is scalar.
+Dualizing preserves the quadratic self-twist. This comparison moves
+no integral lattice between the two primes.
+
 ### Finiteness and generic comparison
 
 For clarity about the FM input, assume a positive-dimensional special
@@ -1671,10 +1715,8 @@ the finite special fibre. The same equations therefore work.
 
 At an absolutely irreducible characteristic-zero point use
 [modularity at the coefficient points](#modularity-at-the-coefficient-points).
-Use [Saito, Luminy Theorem 1, pp. 1–2](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf) at
-all finite places. It includes weight two over the rationals,
-since the additional discrete series hypothesis applies only in
-even degree. Frobenius semisimplification retains monodromy.
+Use [monodromy in the retained charts](#monodromy-in-the-retained-charts)
+at two and the same lemma at all odd primes.
 In [Emerton, §§1.3, 2.1–2.3, (4), Theorem 2.3.1 and §2.5](https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf)
 geometric Frobenius has the polynomial of arithmetic Frobenius
 on our Tate module. Thus by Chebotarev the representation

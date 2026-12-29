@@ -420,10 +420,9 @@ There are two ways to obtain these inputs.
 
 ### From the full Hecke order to the augmented ring
 
-Use [Saito, *Automorphic forms and ℓ-adic representations 4*, Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf)
-for local compatibility, including monodromy, over \(\mathbf Q\).
-Parallel weight two qualifies and the discrete-series proviso is for
-even field degree. In the covariant convention the unramified quotient
+Use [the monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts)
+for local compatibility over \(\mathbf Q\). Weil inertia at two
+is trivial on the semistable charts. In the covariant convention the unramified quotient
 at a special prime has arithmetic eigenvalue \(U_p\). Equivalently
 in the dual convention this is the geometric eigenvalue on the kernel
 of monodromy. A crystalline dyadic point would have good trace

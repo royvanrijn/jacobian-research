@@ -118270,11 +118270,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The paper uses only numerical Breuil–Mézard. Compact coinvariants give trace support, the inertia relation bounds the components, and a quadratic determinant cover gives their weights. The geometric comparison in the note also suffices. Lean checks the two implications over the natural numbers. The finite Hilbert functions test degrees zero through ten.
 
-### ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST
+### ARITH-HECKE-WATKINS-CLASSICAL-MONODROMY
 
-[The ramified quaternionic self-twist from three-division](arithmetic/HECKE_WATKINS_QUATERNIONIC.md)
+[Monodromy in the retained charts](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** For elliptic curves over Q₂ with inertia of order eight the four three-torsion lines determine a ramified unit character fixing both Weil extensions separately. For y²=x³+Ax+B its square class is −3(d²−4Ad+16A²) with d³=Δ. At split two-division it equals the isolated derivative class z.
+**Exact scope:** For a weight-two cusp form over Q with trivial centre, compare its cohomological parameter with rec(πₚ ⊗ |det|^(−1/2)), retaining monodromy away from the coefficient prime and at p = ℓ = 2 for trivial or nonscalar Weil inertia. In the nonscalar case this identifies the two coefficient choices at 2 used for the self-twist.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118282,7 +118282,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The partition of the four lines gives a character which has to be multiplied by the permutation sign. The calculation proves the classical resolvent by coefficient comparison. Lean checks the polynomial identities. The arithmetic test compares (Tw) with z on 24 direct records and counts both characters on the 3796 defect-eight rows in the population. These tests are finite.
+**Verification limits:** The finite inertia centralizing nonzero monodromy is scalar. For trivial inertia the smooth factor is spherical or an unramified twist of Steinberg, either of which has an Iwahori vector before monodromy is known. For the quaternionic application compare both dual parameters over C and dualize back. Only the character enters the integral deformation problem.
+
+### ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST
+
+[The ramified quaternionic self-twist from three-division](arithmetic/HECKE_WATKINS_QUATERNIONIC.md)
+
+**Exact scope:** On the auxiliary Tate module of an elliptic curve over Q₂ with inertia of order eight the four three-torsion lines determine a ramified unit character fixing both Weil extensions separately. For y²=x³+Ax+B its square class is −3(d²−4Ad+16A²) with d³=Δ. At split two-division it equals the isolated derivative class z.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The partition of the four lines gives a character which has to be multiplied by the permutation sign. The calculation proves the classical resolvent by coefficient comparison. Lean checks the polynomial identities. The arithmetic test compares (Tw) with z on 24 direct records and counts both characters on the 3796 defect-eight rows in the population. These tests are finite. For curves over Q, use the monodromy lemma at 2 to transport the self-twist to the dyadic parameter.
 
 ### ARITH-HECKE-WATKINS-QUATERNIONIC-FORM
 

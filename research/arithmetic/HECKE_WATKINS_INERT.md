@@ -579,7 +579,7 @@ its trace is monic in the original trace at fixed determinant.
 ### Integral comparison and defects
 
 Apply the [generic comparison](HECKE_WATKINS_SPLIT_SURFACES.md#from-the-full-hecke-order-to-the-augmented-ring)
-over the coefficient field. By [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf)
+over the coefficient field. By [the monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts)
 over \(\mathbf Q\), local compatibility retains monodromy. An
 unramified point with root a sign would have absolute trace
 \(p+1>2\sqrt p\), including the crystalline possibility at 2.

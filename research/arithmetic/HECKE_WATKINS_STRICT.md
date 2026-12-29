@@ -174,7 +174,7 @@ not enter the local trace on the curve.
 Generic global representations are absolutely irreducible by
 residual absolute irreducibility, including for principal series.
 Use [modularity at the coefficient points](HECKE_WATKINS_ADDITIVE.md#modularity-at-the-coefficient-points)
-with [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf). The dyadic conductor
+with [the monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts). The dyadic conductor
 is exactly \(n\), \(U_2=0\), and each odd new condition forces
 nonzero monodromy by the excluded pair test in that comparison. At \(U\) the Swan bound gives level
 dividing the target and the depleted vector realizes \(U_p=0\).

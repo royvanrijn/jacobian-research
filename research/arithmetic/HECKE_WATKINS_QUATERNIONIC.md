@@ -55,11 +55,18 @@ Kummer intersection or a canonical matrix lattice over the trace base.
 
 **Lemma (Quaternionic self-twist).**
 
-For an elliptic curve over \(\mathbf Q_2\) with inertia of
+On the auxiliary Tate module of an elliptic curve over \(\mathbf Q_2\) with inertia of
 order eight, the character of (Tw) fixes each Weil extension
 with the given determinant. Its square class is a ramified
 unit. At split two-division it is the derivative class at
 the isolated root.
+
+For a curve over \(\mathbf Q\) the [monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts)
+identifies the three-adic and dyadic Weil representations at 2
+after the same dualization. Inertia is irreducible, so a power of
+Frobenius centralizing it is scalar. The comparison therefore
+identifies the entire Weil extension. Only the resulting self-twist
+character is used in the dyadic deformation ring.
 
 For \(e=8\), the four lines of \(E[3]\) give a twist
 fixing each Weil extension separately. On the three-adic Tate

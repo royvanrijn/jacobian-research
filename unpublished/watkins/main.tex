@@ -113,9 +113,8 @@ the block and compatibility results of Pašk\=unas--Tung and
 Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
 as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
 recovers the required lengths or parity from these numbers.
-For passage to modular forms we use
-Saito's local compatibility and
-adjoint vanishing from Newton--Thorne and Kato. For the
+For the modular comparison we use Barnet-Lamb, Gee, Geraghty and Taylor,
+then adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
 \v Cesnavičius--Neururer--Saha. We give the precise versions
 at their points of use.
@@ -3914,10 +3913,13 @@ The quadratic chart constructs the exponent-three ring even
 without an elliptic lift of exponent three.
 
 \paragraph{Finding the ramified self-twist.}
-For \(e=8\), the four lines of \(E[3]\) give a twist
-fixing each Weil extension separately. On the three-adic Tate
-module, reduction is faithful on the inertia image of order
-eight since the kernel is pro-three. On the four lines
+For \(e=8\) compute on \(E[3]\). By Section~\ref{localwd} the
+three-adic and dyadic parameters of the dual Tate modules at 2
+both give \(\operatorname{rec}(\pi_2\otimes|\det|^{-1/2})\) over
+\(\mathbf C\) for the packet of \(E\). A power of Frobenius
+centralizes irreducible inertia, hence is scalar. Thus we lose
+nothing by semisimplification. Dualize back. Reduction is faithful on inertia
+of order eight since the kernel is pro-three. On the four lines
 \(\mathrm{PGL}_2(\F_3)=S_4\), with sign given by determinant.
 Inertia has determinant one and contains \(-I\), the only
 involution in \(\mathrm{SL}_2\). Its projective image is
@@ -7262,47 +7264,43 @@ where necessary. Since \(H/uH\) is a quotient of the original
 fibre, the pairing gives a nonzero smooth eigenfunction.
 This completes the descent test.
 
-\subsection{Recovering the level}
-Use local compatibility over \(\Q\) at every finite place,
-including 2, in Saito, Theorem 1~\cite{r2420}. The extra
-discrete series hypothesis applies only in even degree.
-Frobenius semisimplification retains the monodromy operator.
+\subsection{Recovering the level}\label{localwd}
+For a weight-two cuspidal packet \(\pi\) over \(\Q\) of trivial
+centre take polarization \(1\) as in Section~\ref{finite}.
+At \(p\ne\ell\), \cite[Theorem 2.1.1(2)]{BLGGT} identifies
+\(\mathrm{WD}(r_\ell|_{G_p})^{F\text{-}\mathrm{ss}}\) with
+\(\operatorname{rec}(\pi_p\otimes|\det|^{-1/2})\), retaining monodromy.
+Here \(r_\ell\) is the dual in our convention by Chebotarev.
+Geometric Frobenius has polynomial \(X^2-a_pX+p\) at good primes.
+
+At \(p=\ell=2\), \cite[Corollary 1.2]{LGC} identifies the
+semisimple Weil representations. In the retained additive types
+inertia is nonscalar, having determinant one and order greater than
+two. Thus both monodromies vanish, since a finite group commuting
+with a single nilpotent Jordan block is scalar. In the semistable
+charts Weil inertia is trivial. Hence \(\pi_2\) is spherical or
+an unramified twist of Steinberg. Both have Iwahori invariants
+(for Steinberg use one orbit on the projective line modulo constants),
+so \cite[Theorem 2.1.1(4)]{BLGGT} supplies full compatibility here too.
 
 \paragraph{Which Frobenius?}
-Use the classical correspondence in Emerton
-\cite[\S\S1.3, 2.1--2.3, (4), Theorem 2.3.1 and \S2.5]{EmClass}.
-There geometric Frobenius at a good prime \(p\ne2\)
-has polynomial \(X^2-a_p X+p\). Our arithmetic Frobenius
-has this polynomial on the covariant representation, so the
-representation there is our dual by Chebotarev. This is the
-dual convention of Section~\ref{weiltraces}. In particular
-at a special prime the line killed by monodromy in the dual
-is dual to our unramified quotient. Geometric Frobenius on
-that line has precisely the arithmetic quotient eigenvalue,
-giving \(U_p\) for the unramified twist of Steinberg.
-For a principal series with Weil characters \(\xi_1,\xi_2\),
-Emerton \cite[pp.~286, 289]{EmClass} uses ordinary induction
-from the \emph{lower} Borel \(\overline P\) of
-\((\xi_1,\xi_2|\cdot|)\) in diagonal order. Conjugating by
-the permutation matrix gives the upper Borel pair
-\((\xi_2|\cdot|,\xi_1)\). Dividing by the square root
-of the upper modulus \(|a/d|\) on \(\operatorname{diag}(a,d)\)
-gives the normalized pair
-\((\xi_2|\cdot|^{1/2},\xi_1|\cdot|^{1/2})\).
-At a uniformizer we recover the
-Weil values by multiplying by \(\sqrt p\), as used in
-Section~\ref{diff}.
+Use Emerton \cite[\S\S1.3, 2.1--2.3, (4), Theorem 2.3.1 and \S2.5]{EmClass}.
+For unramified twists of Steinberg the monodromy kernel in the
+dual is dual to our unramified quotient. Thus geometric Frobenius
+on it gives the arithmetic quotient eigenvalue \(U_p\).
+For Weil characters \(\xi_1,\xi_2\), ordinary induction from
+the lower Borel uses \((\xi_1,\xi_2|\cdot|)\)
+\cite[pp.~286, 289]{EmClass}. Swap the axes and divide by
+the square root of the upper modulus to obtain the normalized
+pair \((\xi_2|\cdot|^{1/2},\xi_1|\cdot|^{1/2})\).
+Hence the factor \(\sqrt p\) in Section~\ref{diff}.
 
 \paragraph{One excluded pair.}
-With zero monodromy the two Weil characters cannot differ
-by \(|\cdot|^{\pm1}\), even after a common ramified twist.
-Indeed the classical correspondence then gives a character
-through the determinant \cite[\S2.1.1]{EmClass}. But the
-normalized newform has nonzero first Fourier coefficient.
-Its adelic Whittaker functional, with the other factors fixed,
-is therefore nonzero and transforms under the upper unipotent
-by a nontrivial local character. This excludes a determinant
-character. The test is unchanged by taking duals.
+With zero monodromy a ratio \(|\cdot|^{\pm1}\) would give a
+determinant character \cite[\S2.1.1]{EmClass}, even after a
+common ramified twist. The first Fourier coefficient gives a
+nonzero Whittaker functional by fixing the other factors.
+Its nontrivial unipotent character rules this out.
 
 At 2 the good chart gives exponent zero. In the multiplicative
 chart a crystalline point would have Frobenius roots
@@ -9263,8 +9261,6 @@ Lemma 52.14.1, Tag 0ECR.
 \href{https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf}{\emph{Moduli stacks of étale \((\varphi,\Gamma)\)-modules and the existence of crystalline lifts}}.
 \bibitem{r2419} Shen-Ning Tung, arXiv 1908.06174v3,
 \href{https://arxiv.org/abs/1908.06174v3}{\emph{On the modularity of 2-adic potentially semi-stable deformation rings}}.
-\bibitem{r2420} Takeshi Saito, Luminy notes, Theorem 1, pp.~1--2,
-\href{https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf}{\emph{Automorphic forms and \(\ell\)-adic representations 4}}.
 \bibitem{EmClass} Matthew Emerton, Pure Appl. Math. Q. 2 (2006), 279--393,
 \href{https://www.intlpress.com/site/pub/files/_fulltext/journals/pamq/2006/0002/0002/PAMQ-2006-0002-0002-a001.pdf}{\emph{A local-global compatibility conjecture in the \(p\)-adic Langlands programme for \(\mathrm{GL}_2/\Q\)}}.
 \bibitem{r2468} Kazuya Kato, Astérisque 295 (2004),

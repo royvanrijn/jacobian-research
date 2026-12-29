@@ -340,7 +340,7 @@ is exactly the unit Kummer line
 ([Brinon–Conrad, Lemma 8.3.9 and Examples 9.2.8–9](https://math.stanford.edu/~conrad/papers/notes#page=125)).
 FM Theorem 1.1 gives a weight-two newform of trivial character,
 since the weights fix the twist and the determinant fixes the
-character. By [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf)
+character. By [the monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts)
 the local Weil–Deligne representations agree including monodromy
 over the rationals. A crystalline point at 2 would have roots
 \(\alpha,2\alpha\), giving the [excluded pair](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)

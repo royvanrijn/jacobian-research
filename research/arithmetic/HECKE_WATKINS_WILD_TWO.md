@@ -1790,7 +1790,7 @@ and give a WD line, so the Galois representation is absolutely
 irreducible. It is odd, unramified outside the specified finite set,
 with cyclotomic determinant and weights 0 and 1.
 [FM, Theorem 1.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
-and [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf)
+and [the monodromy comparison](HECKE_WATKINS_ADDITIVE.md#monodromy-in-the-retained-charts)
 give weight two with the prescribed local representation and \(U_2=0\). Projective inertia
 \(A_4\) excludes a CM induction, since it cannot preserve a pair
 of lines. For infinitesimal points (R) factors through the
