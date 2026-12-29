@@ -141057,6 +141057,107 @@
           ]
         },
         {
+          "id": "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+          "title": "A ramified split difference cannot be used twice for an individual gain",
+          "state": "proved",
+          "scope": "After cubic ramification at a split fibre its lifted difference is never three-divisible over Q(ζ₃), even at a later rational lift. With two split endpoints the relation space upstairs is totally isotropic for diag(1,−1). In a fixed tower pairing split and rational Weierstrass fibres, individual deck-fixed gains are finite for initial genus at least two.",
+          "canonical_source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written evaluation of the ratio under the deck transformation. This excludes repeated individual boundary gains, leaving joint relations and non-fixed torsion open in general.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+              "locator": "Proposition NS1 and its consequences"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS",
+          "title": "Two independent cubic gains with zero valuation loss",
+          "state": "proved",
+          "scope": "For the NS2 seed y²=1+a g^∘n(t) with n≥1, a=b³/k² and 3R=(b,kw) on Y²=X³+k² over Q with bkw nonzero, the two normalized substitutions A then B each add one deck-fixed direction over pullback. All marked continuations have zero valuation loss. The initial genus is 2(4^n−1)/3.",
+          "canonical_source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof via the ramification profiles of two degree-four maps and an elliptic triple. Increasing n changes the initial genus, without producing further successive gains.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+              "locator": "Theorem NS2 and (1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+          "title": "A persistent local obstruction to lifting through the cubic deck operator",
+          "state": "proved",
+          "scope": "For a norm-one torsion representative satisfying NS3 at a local point over Q(ζ₃) or a finite local extension away from three, the class pulled up any nonempty word in the marked cubic maps lies outside the image of the last deck operator τ*−1 on three-torsion over Q(ζ₃).",
+          "canonical_source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written unramified lifting and evaluation argument. The three noncube tests include the ratio and must hold at the same local point.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+              "locator": "Proposition NS3 and (2)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-NORMALIZED-CUBIC-ALL-WORDS",
+          "title": "Every normalized cubic word on an infinite genus-two family",
+          "state": "proved",
+          "scope": "For NS2 with n=1, k=q²−1, R=(k,qk), q=30 or sufficiently close at the eight specified primes, the exact Jacobian three-rank over Q and Q(ζ₃) is zero for the empty word, one for A and all words beginning with B or AA, and two for all words beginning with C, AB or AC. All have zero valuation loss. The initial curves vary geometrically.",
+          "canonical_source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "checker": "arithmetic/verify_normalized_cubic_switch.py",
+          "artifact_hash": "sha256:1c81156de4f41562489843d138536d94bf87161fd4367dbaf2ca7403d56159ea",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 check of the identities, elliptic evaluation, finite reductions at 13, 17, 41 and the local inputs at 31, 229. The uniformity over words and parameters is a written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+              "locator": "Theorem NS4, all first letters and suffixes"
+            },
+            {
+              "path": "arithmetic/verify_normalized_cubic_switch.py",
+              "sha256": "1c81156de4f41562489843d138536d94bf87161fd4367dbaf2ca7403d56159ea",
+              "locator": "Map identities, evaluation coefficients and exact reduction inputs"
+            }
+          ]
+        },
+        {
           "id": "ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER",
           "title": "Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility",
           "state": "proved",
@@ -186157,6 +186258,12 @@
           "kind": "verification",
           "question": "Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.",
           "source": "arithmetic/WEIL_SYLOW.md"
+        },
+        {
+          "node": "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH",
+          "kind": "verification",
+          "question": "Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.",
+          "source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md"
         }
       ],
       "scope_notes": [
@@ -186464,7 +186571,8 @@
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR8 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least seven, or at least eight for conjugate branches. General later steps and specialization jumps remain open.",
-        "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open."
+        "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.",
+        "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -186822,6 +186930,7 @@
         "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
         "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
         "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+        "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH",
         "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
         "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
@@ -537157,9 +537266,14 @@
             "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
             "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
             "locator": "VF2–VF5, two gains and the persistent-fibre restriction"
+          },
+          {
+            "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+            "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+            "locator": "NS2 and NS4, two gains with zero loss and their ceiling for the specified seeds"
           }
         ],
-        "next_action": "Test the normalized moving cubings in VF5 or seek a different family. The two VF2 gains leave at most one direction after valuations. T2 and T3 exclude the indicated fixed branch constructions."
+        "next_action": "Seek simultaneous split differences or non-fixed lifts outside NS4, or a different family. NS2 gives two gains with no local loss. Neither increasing the initial genus there nor the fixed constructions in T2 and T3 establish unbounded growth."
       },
       {
         "id": "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
@@ -537202,9 +537316,39 @@
             "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
             "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
             "locator": "VF1–VF5 and next construction"
+          },
+          {
+            "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+            "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+            "locator": "NS1–NS4, obstruction to reuse and complete classification for the specified seeds"
           }
         ],
-        "next_action": "With a retained rational Weierstrass point and two split labels, test the two normalized cubings for simultaneous divisibility and cube evaluation at persistent labels. VF2 gives only two gains."
+        "next_action": "Test joint split relations or non-fixed lifts through τ*−1 on another seed. NS1 prevents indefinite individual deck-fixed gains with a Weierstrass branch. NS4 bounds every word for its family."
+      },
+      {
+        "id": "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH",
+        "title": "Audit the normalized cubic switch and word classification",
+        "scope": "Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+            "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+            "locator": "NS1–NS4"
+          },
+          {
+            "path": "arithmetic/verify_normalized_cubic_switch.py",
+            "sha256": "1c81156de4f41562489843d138536d94bf87161fd4367dbaf2ca7403d56159ea",
+            "locator": "Finite inputs at the specified seed"
+          }
+        ],
+        "next_action": "Check the non-fixed torsion argument over Q(ζ₃) and the complementary model, especially AA at 41 and both local tests after C."
       },
       {
         "id": "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
@@ -841027,6 +841171,68 @@
         }
       },
       {
+        "id": "RULE-NORMALIZED-CUBIC-ALL-WORDS",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+          "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS",
+          "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION"
+        ],
+        "conclusion": "ARITH-NORMALIZED-CUBIC-ALL-WORDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+          "locator": "NS4, exact branch classifications for A, B and C and every suffix"
+        }
+      },
+      {
+        "id": "RULE-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST"
+        ],
+        "conclusion": "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+          "locator": "NS3, three residue tests and nonzero valuation over unramified lifts"
+        }
+      },
+      {
+        "id": "RULE-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+          "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+        ],
+        "conclusion": "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+          "locator": "NS2, two successive gains and a retained rational Weierstrass point"
+        }
+      },
+      {
+        "id": "RULE-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+          "locator": "NS1, local root of unity, pushforward and finiteness of the initial fibres"
+        }
+      },
+      {
         "id": "RULE-MOVING-CUBIC-BOUNDED-LOSS-TO-GROWTH",
         "premises": [
           "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS"
@@ -883507,6 +883713,15 @@
                 "EXT-FALTINGS-SATZ7",
                 "ARITH-MOVING-CUBIC-THIRD-STEP",
                 "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES"
+              ]
+            },
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "locator": "NS1, finiteness for the fixed initial curve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-SATZ7",
+                "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY"
               ]
             }
           ],
@@ -948773,6 +948988,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-ABC-CUBIC-TANGENT-FIELD-PRESERVING-ELLIPTIC-QUOTIENT-MAPS"
+              ]
+            },
+            {
+              "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+              "locator": "NS2, comparison with Corollary 4.8 for type (3,3,3)",
+              "role": "context",
+              "nodes": [
+                "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS"
               ]
             }
           ],
@@ -1375744,6 +1375967,85 @@
           ],
           "gaps": [],
           "explanation": "Marked incidence with affine lifts descends puncture relations. The line equation forces a unit for a source covered by polynomial curves and the discriminant controls geometric descent. Explicit rational surfaces show the limitation of global exactness alone."
+        },
+        {
+          "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
+          "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
+          "role": "proof",
+          "claims": [
+            "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+            "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS",
+            "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+            "ARITH-NORMALIZED-CUBIC-ALL-WORDS"
+          ],
+          "dependencies": [
+            "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+            "EXT-FALTINGS-SATZ7",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+            "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+            "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition NS1 (nondivisibility after ramification).",
+              "kind": "proposition",
+              "line": 51,
+              "title": "Proposition NS1 (nondivisibility after ramification).",
+              "nodes": [
+                "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem NS2 (two gains, zero loss).",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem NS2 (two gains, zero loss).",
+              "nodes": [
+                "ARITH-NORMALIZED-CUBIC-SWITCH-ZERO-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition NS3 (a local test stable under switching).",
+              "kind": "proposition",
+              "line": 199,
+              "title": "Proposition NS3 (a local test stable under switching).",
+              "nodes": [
+                "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem NS4 (classification of every word).",
+              "kind": "theorem",
+              "line": 260,
+              "title": "Theorem NS4 (classification of every word).",
+              "nodes": [
+                "ARITH-NORMALIZED-CUBIC-ALL-WORDS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Nondivisibility after ramification, two zero-loss gains, local tests and an exact rank classification for three marked branch choices."
+        },
+        {
+          "path": "arithmetic/verify_normalized_cubic_switch.py",
+          "sha256": "1c81156de4f41562489843d138536d94bf87161fd4367dbaf2ca7403d56159ea",
+          "role": "evidence",
+          "claims": [
+            "ARITH-NORMALIZED-CUBIC-ALL-WORDS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH"
+          ],
+          "statements": [],
+          "explanation": "Finite certificate for NS4 and the polynomial identities used in NS2–NS3."
         }
       ]
     },

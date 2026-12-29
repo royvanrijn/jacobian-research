@@ -2112,6 +2112,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact valuation loss after the second branch choice | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
 | Third-step obstruction for the moving octic | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
 | At most four rational fibres persist in a varying cubic tower | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
+| A ramified split difference cannot be used twice for an individual gain | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
+| Two independent cubic gains with zero valuation loss | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
+| A persistent local obstruction to lifting through the cubic deck operator | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
+| Every normalized cubic word on an infinite genus-two family | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
 | Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | A fixed rational function on the marked cubic cover cannot give a fifth virtual class on a positive proportion | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | Virtuality imposes exact power valuations on the binary forms of the divisor fibers | Internal result | proved | [Source](QUADRATIC_VIRTUALITY_BINARY_FORM_POWER_OBSTRUCTIONS.md) |
@@ -3751,7 +3755,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A two-endomorphism test for three further bits of cancellation | Internal result | proved | [Source](LEHMER_TANGENT_DIRECTIONS.md) |
 | Exact density of the remaining dyadic tests | Internal result | proved | [Source](LEHMER_TANGENT_DIRECTIONS.md) |
 
-**Computed obligations:** 387 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 388 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4061,6 +4065,7 @@ Scope limits:
 - T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 - QR1–QR8 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least seven, or at least eight for conjugate branches. General later steps and specialization jumps remain open.
 - Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
+- A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.
 
 Tracked obligations (computed states):
 
@@ -4375,5 +4380,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.](VARYING_CUBIC_BRANCH_FIBRES.md) — GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS
 - **verification / open:** [Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.](VARYING_CUBIC_BRANCH_FIBRES.md) — VERIFY-ARITH-MOVING-CUBIC-FIBRES
 - **verification / open:** [Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.](WEIL_SYLOW.md) — VERIFY-ARITH-WEIL-EIGHT-SYLOW
+- **verification / open:** [Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.](NORMALIZED_CUBIC_SWITCH.md) — VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
