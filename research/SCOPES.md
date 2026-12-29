@@ -34284,7 +34284,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 37 open; 19 proved / discharged.
+**Computed obligation progress:** 38 open; 19 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34377,6 +34377,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
 
 **Authored scope assessment:** For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.
+
+**Authored scope assessment:** A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.
 
 ### JACOBIAN-MONODROMY
 
@@ -43422,6 +43424,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
 
+### JAC-PLANE-LINEAR-SHEAR-IMAGE
+
+[Linear directions giving a polynomial Jacobian primitive](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** For any complex Keller plane pair F=(A,B) of determinant one, a polynomial weight outside ℂ[A,B] of degree d lies in J(A−λB,ℂ[x,y]) for at most O_F(d+1) slopes λ. Thus the common polynomial image for any infinite set of slopes equals the target algebra. The order of the number of slopes needed through degree d is sharp for geometric degree greater than one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-QUADRATIC-SHEAR-IMAGE
+
+[A general quadratic shear excludes all coordinate weights](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** For a complex plane Keller pair (A,B) of determinant one and geometric degree greater than one, a Zariski general quadratic f gives J(A−f(B),ℂ[x,y])∩ℂ[u]=ℂ simultaneously for every polynomial source coordinate u. This concerns polynomial primitives, with no assertion of irreducibility on all levels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COORDINATE-RANK-CONTACTS
+
+[One degeneration separates period combinations with level coefficients of arbitrary degree](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** For a complex plane Keller map F=(A,B) of determinant one and geometric degree greater than one and any r≥1, one shear P=A−f(B) of shear degree O_F(r) gives a nonzero escaping period germ at zero for every weight ∑Pⁱhᵢ(u) in any one polynomial source coordinate u with span of hᵢ modulo constants of dimension between one and r. The degrees and gaps of the powers are unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-NORMALIZED-COORDINATE-RANK
+
+[Arbitrarily high minimum rank on one normalized shear for each prescribed threshold](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** In the initial graph frame of a complex plane Keller counterexample F of determinant one, for each r a shear of degree O_F(r) retains the period obstruction of PlaneCoordinateRankContacts without a common degeneration. All levels are irreducible, no nonzero rational affine cohomology class in degree one has finite orbit, and there is no geometric generic puncture relation. Every tested combination fails a selected boundary test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COORDINATE-RANK-UPPER
+
+[A rectangle bound for the number of weights in a relation](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** For a complex plane polynomial P with polynomial Jacobian companion of determinant one, in any polynomial frame u,v with a=deg_v P≥1 there is a relation (1) with at most a independent weights in u modulo constants and level coefficients of degree ≤a−1. For total degree n≥2 the minimum ρ(P) over coordinates is at most n−1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SUBLINEAR-RANK-REDUCTION
+
+[Plane inversion is equivalent to a uniform sublinear bound on the minimum rank](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
+
+**Exact scope:** The complex plane Jacobian Conjecture is equivalent to PlaneSublinearCoordinateRank, also with the restrictions of no nonzero finite affine cohomology orbits and no geometric generic puncture relations. Only the linear upper bound is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43853,12 +43939,12 @@ Tracked obligations from the catalogue:
 | JAC-PF158-S3 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  For every NONINVERTIBLE plane Keller map and every polynomial source frame (x,t), every target polynomial coordinate restricts to degree at least TWO on every whole source-coordinate line t=c. This is the retained [PF52 reached-line criterion](jacobian/affine-complements/SOURCE_SYMMETRY_DESCENT_AND_TRACE_GATE.md), Section3: degree one makes the map injective on the line; degree zero makes the complementary target coordinate affine-linear there by the actual constant Jacobian. The retained one-line theorem then forces inversion.  Consequently, for any such target coordinate P with 2<=deg_x P<=4,  deg_t(leading_x P) <= deg_x P-1.                            (7)  Indeed degree at least two satisfies the half-degree requirement in (3) for D=2,3,4. The conclusion uses NONINVERTIBILITY and the WHOLE source lines. It is not a statement about an arbitrary polynomial P, a general quasi-finite map, or punctured source lines. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 3. Actual low-degree plane Keller consequence |
 | JAC-PF158-S4 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  By [PF157](jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md), EVERY actual quadratic factor L/E, with no minimality assumption, has marked source image  V_R0: w^2=u*Sigma(u)^2+u*A(u)*z,     u=t^2, w=t*(Sigma+A*x), z=2*Sigma*x+A*x^2,                   (8)  where A is monic, A(0)=0, gcd(A,Sigma)=1, and deg A>=1. The form comes from the reduced fraction Sigma/A=R0+2uR0' for proper rational R0 with a pole at zero. This includes every order-two subgroup of a larger deck group. Original target functions P,Q are regular on THIS actual image.  Suppose an actual target coordinate has generic ruling degree FOUR. Its unique regular expression is  P=c(u)*z^2+b1(u)*z+b0(u)+w*(a1(u)*z+a0(u)), c!=0.           (9)  All lower coefficient polynomials and c are arbitrary. There is no coprimality, root-multiplicity, Newton-support or companion-degree bound. Pull back (9) by the original whole-plane map (8). Its x-degree is four, and its leading x coefficient is EXACTLY | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 4. Close the entire covered quadratic ruling-four family |
 | JAC-PF158-S5 | claim | proved / partial | In the exact setting/notation of JAC-PF158, the named sub-result states:  The half-degree threshold cannot be weakened merely because two is a necessary whole-line degree. Consider local polynomials  P=w^d*(1-t^a*w)^e, D=d+e.  Put j=gcd(e,a*d), alpha=e/j, h=a*alpha, k0=a*d/j and  t=s^alpha, Z=1/w=s^h*(1+s^k0*Y),     Y^e=p*(1+s^k0*Y)^D.                                      (13)  For any lambda^e=p, the last equation has a unique Hensel solution Y=lambda+O(s^k0), since e*lambda^(e-1)!=0. The parameter is normalized: gcd(alpha,k0)=1. The first parameter coefficient of Z is at index r=h+k0=D*h/e, so (1) is SHARP on these branches.  For D=4,d=2, any a>=1, alpha=1 and partial_p w has order zero; omega is holomorphic, even for arbitrarily high leading multiplicity. For D=4,d=1,a=3, alpha=1 and omega has order -2. This illustrates why the actual PF52 degree-two condition matters. For D=5,d=2,a=4, alpha=3,h=12,r=20 and omega again has order -2. Thus the present argument DOES NOT close ruling degree five from line degree two. These are local polynomial controls, not Keller pairs or counterexamples. | [jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md](jacobian/affine-complements/HALF_SPECIALIZATION_POLE_BOUND_AND_QUADRATIC_RULING_FOUR_EXCLUSION.md): Section 5. Sharp local boundaries and a genuine new surface test family |
+| JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION | claim | proved / partial | In the exceptional immersed sole-transposition six-sheet (2,1,5) fold of the retained degree-60 theorem, the normalized source frame has maximum longitudinal partial degree at least 60. The equality restriction degrees (8,10) are compatible with full longitudinal partial degrees (48,60). The transverse axis and other source frames are outside this conclusion. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, exceptional immersed six-sheet fold |
 | JAC-PLANE-COMPANION-PENCIL-AUGMENTATION | goal | open / partial | For every noncoordinate complex polynomial submersion with every fibre irreducible, in a monic frame of y-degree n equal to total degree, a polynomial row of degree ≤rank B annihilates the displayed A+tB without annihilating the constant column 1. | [jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md](jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md): The remaining uniform assertion |
 | JAC-PLANE-GENERIC-TIME-NONEXACTNESS | goal | open / partial | Every complex polynomial submersion P of the affine plane with every fibre irreducible that is not a coordinate has no rational primitive of dy/P_x on its generic fibre. | [jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md](jacobian/monodromy-theory/PLANE_PERIODS_AT_INFINITY.md): Corollary PlanePeriodReduction and the remaining global question |
 | JAC-PLANE-SELECTED-PERIOD-NONVANISHING | goal | open / partial | For every noncoordinate complex plane polynomial submersion with all fibres irreducible, the finite test for G=1 detects a nonexact selected fractional coefficient or a nonzero selected integral residue at an extra attachment. Equivalently this holds for every allowed model, tree and operator. | [jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md](jacobian/monodromy-theory/PLANE_VERTICAL_PERIOD_COMPLETENESS.md): Corollary PlaneSelectedPeriodReduction and its open assertion |
 | JAC-PLANE-TWISTED-VOLUME-NONVANISHING | goal | open / partial | For every complex polynomial submersion P of the plane with all fibres irreducible that is not a coordinate, 1 lies outside the sum of the images of ∂x−sP_x and ∂y−sP_y on C(s)[x,y]. Equivalently a normalized dual functional exists in the one-variable matrix test. | [jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md](jacobian/monodromy-theory/PLANE_TWISTED_VOLUME.md): Corollary PlaneTwistedReduction and its open assertion |
 | JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open / partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | [jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md): A uniform depth bound for a fixed degree cap |
-| JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION | claim | proved / partial | In the exceptional immersed sole-transposition six-sheet (2,1,5) fold of the retained degree-60 theorem, the normalized source frame has maximum longitudinal partial degree at least 60. The equality restriction degrees (8,10) are compatible with full longitudinal partial degrees (48,60). The transverse axis and other source frames are outside this conclusion. | [jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md): Transfer to the repository’s plane families, exceptional immersed six-sheet fold |
 | JAC-INDEX4-COMPLETE-PARALLEL-UNIVERSAL-SHARP207 | claim | proved / partial | The universal cube-zero inverse theorem supplies polynomial invertibility and D,B<=29 for every base in the stated architecture, in arbitrary dimension. Thus every such two-parallel-layer map has inverse degree<=207, and the retained sharp base plus PS attains207. This is not an unrestricted Engel-index-four bound. | [jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md](jacobian/subtree-shuffling/CUBIC_INDEX_FOUR_COMPLETE_PARALLEL_RESTART.md): UniversalParallelRestartCeiling and sharp literal instance |
 | JAC-OREVKOV-PARTIAL-DEGREE-TEST | claim | conditional / partial | Every complex plane Orevkov map has m dH d2 max(dD,dR)>=24. At equality the complementary exponent m(n+dH)d2 max(dD,dR) is at least 84. | [jacobian/monodromy-theory/OREVKOV_PARTIAL_DEGREES.md](jacobian/monodromy-theory/OREVKOV_PARTIAL_DEGREES.md): A filter beyond the total degree cutoff |
 | JAC-PF157-S2 | claim | proved / partial | In the centered common source frame with nontrivial cyclic rational deck group D of order g, two first velocities generate the same field as the full derivative packet. For δ=t^k∂_x this field is the fixed field of the order-gcd(g,k+1) subgroup, over all generic degrees. For any nonzero polynomial p at minimal generic degree, the exact order is gcd(g,{n+1 : p_n≠0}). In minimal generic degree, absence of proper source-LND-equivariant factors is equivalent to a trivial deck group, in which case two first velocities suffice in all polynomial source frames. | [jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md](jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md): Section 2. Exact reconstruction by finite source jets |
@@ -44019,6 +44105,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION** (mathematical; open): Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.
 - **GAP-JAC-PLANE-PUNCTURED-EXCLUSION** (mathematical; open): Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.
 - **GAP-JAC-PLANE-COORDINATE-WEIGHT** (mathematical; open): For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.
+- **GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK** (mathematical; open): For complex plane submersions P with all fibres irreducible and 1 in J(P,ℂ[x,y]), is the least number ρ(P) of polynomials in one source coordinate, independent modulo constants but with dependent generic time classes over ℂ(P), uniformly o(deg P)?
 
 Tracked obligations from the catalogue:
 
@@ -44045,6 +44132,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION — mathematical; open.** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
 - **GAP-JAC-PLANE-PUNCTURED-EXCLUSION — mathematical; open.** [Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
 - **GAP-JAC-PLANE-COORDINATE-WEIGHT — mathematical; open.** [For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ\[x,y\]), must J(P,ℂ\[x,y\]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+- **GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK — mathematical; open.** [For complex plane submersions P with all fibres irreducible and 1 in J(P,ℂ\[x,y\]), is the least number ρ(P) of polynomials in one source coordinate, independent modulo constants but with dependent generic time classes over ℂ(P), uniformly o(deg P)?](jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md)
 
 ## Hessian and Schur reductions
 

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3278 cited resources; 1225 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3279 cited resources; 1225 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-327 scoped comparisons name 890 DAG nodes, including 396 of 8821 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+327 scoped comparisons name 890 DAG nodes, including 396 of 8827 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1653,6 +1653,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Image of the Burau representation at d-th roots of unity](https://arxiv.org/pdf/1205.6543) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-GRAPH-COMPACT-ORBITS |
 | [Images of adelic Galois representations for modular forms](https://arxiv.org/pdf/1411.1789) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-LEHMER-BRANCH-INDEPENDENCE, ARITH-LEHMER-EIGHT-BITS |
 | [Images of commuting differential operators of order one with constant leading coefficients](https://doi.org/10.1016/j.jalgebra.2010.04.022) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
+| [Images of Locally Finite Derivations of Polynomial Algebras in Two Variables](https://arxiv.org/pdf/1004.0521) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SUBLINEAR-RANK-REDUCTION |
 | [Immersed curves in Khovanov homology](https://arxiv.org/pdf/1910.14584) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; JONES-KNOT-FILLING-MATCHING, JONES-SPLIT-FIRST-DIFFERENTIAL, JONES-STABLE-EULER-FORMULA, JONES-WATSON-MODEL-EXCLUSION |
 | [Implementing 2-descent for Jacobians of hyperelliptic curves](https://www.impan.pl/shop/en/publication/transaction/download/product/83397) | paper | source_read | [arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf](arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf) :: Section 4, Corollary 4.7 and Lemma 4.9 | 5 uses; ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND, ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES, ARITH-GU-LI-TWISTS-TWO-DESCENT, ARITH-MORDELL-DOUBLED-SIMULTANEOUS-NEGATIVE-TWIST-COUNT, EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT, EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS |
 | [Improved Approximation Algorithms for Maximum Cut and Satisfiability Problems Using Semidefinite Programming](https://math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-UNRESTRICTED-DIRECTION-ADAPTIVE-ATTAINMENT, PIS-THREE-CELL-UNRESTRICTED-DIRECTION-UNIQUE-SCALAR-DUAL |
@@ -1981,7 +1982,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Moment vanishing problem and positivity: Some examples](https://www.math.bgu.ac.il/~pakovich/Publications/FPYZ.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; GAUSSIAN-EVEN-INVARIANT-CORE-SCALAR-RIGIDITY, IMAGE-BALANCED-PURITY-AND-FIXED-MARKER-RECOGNITION |
 | [Moments and distribution of central L-values of quadratic twists of elliptic curves](https://arxiv.org/abs/1403.7067) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-HECKE-TAMAGAWA-LAMBDA-LOCAL, ARITH-HECKE-TWIST-LOG-UPPER |
 | [Moments of the rank of elliptic curves](https://doi.org/10.4153/CJM-2011-037-7) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-TWIST-ANALYTIC-TAIL |
-| [Moments on Riemann surfaces and hyperelliptic Abelian integrals](https://doi.org/10.4171/CMH/314) | paper | citation_only | not retained; citation/application boundary recorded | 4 uses; FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR |
+| [Moments on Riemann surfaces and hyperelliptic Abelian integrals](https://doi.org/10.4171/CMH/314) | paper | citation_only | not retained; citation/application boundary recorded | 5 uses; FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR, JAC-PLANE-COORDINATE-RANK-CONTACTS |
 | [Monodromy and algebraic relations among periods](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-HODGE-FLAG-ORBIT, ARITH-K3-PERIOD-DEPENDENCE, ARITH-PROJECTIVE-PERIOD-RATIOS, ARITH-ZHENG-PERIOD-EXCLUSION, ARITH-ZHENG-PERIOD-FIELDS, ARITH-ZHENG-PERIOD-MZV, ARITH-ZHENG-PERIOD-THRESHOLDS, ARITH-ZHENG-PERIOD-VALUES, EXT-ZHENG-PERIOD-ORBIT, GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER |
 | [Monodromy and birational geometry of O’Grady’s sixfolds](https://arxiv.org/pdf/1909.07173v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HK-PARALLEL-TRANSPORT, EXT-HK-WALL-SQUARES |
 | [Monodromy and Tangential Center Problems](https://arxiv.org/pdf/0803.2110) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HOPF-WINDING-ONE-CUBIC-QUARTIC-DOMINANT-Q-LEFSCHETZ-EXCLUSION |

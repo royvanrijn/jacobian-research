@@ -654,8 +654,14 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | One degeneration detects every nonconstant polynomial in every source coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
 | All coordinate weights on one pencil without puncture relations | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
 | Reduction of plane inversion to the existence of one additional univariate weight | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| Linear directions giving a polynomial Jacobian primitive | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| A general quadratic shear excludes all coordinate weights | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| One degeneration separates period combinations with level coefficients of arbitrary degree | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| Arbitrarily high minimum rank on one normalized shear for each prescribed threshold | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| A rectangle bound for the number of weights in a relation | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
+| Plane inversion is equivalent to a uniform sublinear bound on the minimum rank | Internal result | proved | [Source](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) |
 
-**Computed obligations:** 37 unresolved; 19 resolved within their exact scope.
+**Computed obligations:** 38 unresolved; 19 resolved within their exact scope.
 
 
 Scope limits:
@@ -706,6 +712,7 @@ Scope limits:
 - Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 - A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
 - For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.
+- A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open.
 
 Tracked obligations (computed states):
 
@@ -732,5 +739,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) — GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION
 - **mathematical / open:** [Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.](monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md) — GAP-JAC-PLANE-PUNCTURED-EXCLUSION
 - **mathematical / open:** [For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) — GAP-JAC-PLANE-COORDINATE-WEIGHT
+- **mathematical / open:** [For complex plane submersions P with all fibres irreducible and 1 in J(P,ℂ[x,y]), is the least number ρ(P) of polynomials in one source coordinate, independent modulo constants but with dependent generic time classes over ℂ(P), uniformly o(deg P)?](monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md) — GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -64083,6 +64083,108 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-LINEAR-SHEAR-IMAGE",
+          "title": "Linear directions giving a polynomial Jacobian primitive",
+          "scope": "For any complex Keller plane pair F=(A,B) of determinant one, a polynomial weight outside ℂ[A,B] of degree d lies in J(A−λB,ℂ[x,y]) for at most O_F(d+1) slopes λ. Thus the common polynomial image for any infinite set of slopes equals the target algebra. The order of the number of slopes needed through degree d is sharp for geometric degree greater than one.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+          "title": "A general quadratic shear excludes all coordinate weights",
+          "scope": "For a complex plane Keller pair (A,B) of determinant one and geometric degree greater than one, a Zariski general quadratic f gives J(A−f(B),ℂ[x,y])∩ℂ[u]=ℂ simultaneously for every polynomial source coordinate u. This concerns polynomial primitives, with no assertion of irreducibility on all levels.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COORDINATE-RANK-CONTACTS",
+          "title": "One degeneration separates period combinations with level coefficients of arbitrary degree",
+          "scope": "For a complex plane Keller map F=(A,B) of determinant one and geometric degree greater than one and any r≥1, one shear P=A−f(B) of shear degree O_F(r) gives a nonzero escaping period germ at zero for every weight ∑Pⁱhᵢ(u) in any one polynomial source coordinate u with span of hᵢ modulo constants of dimension between one and r. The degrees and gaps of the powers are unrestricted.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+          "title": "Arbitrarily high minimum rank on one normalized shear for each prescribed threshold",
+          "scope": "In the initial graph frame of a complex plane Keller counterexample F of determinant one, for each r a shear of degree O_F(r) retains the period obstruction of PlaneCoordinateRankContacts without a common degeneration. All levels are irreducible, no nonzero rational affine cohomology class in degree one has finite orbit, and there is no geometric generic puncture relation. Every tested combination fails a selected boundary test.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COORDINATE-RANK-UPPER",
+          "title": "A rectangle bound for the number of weights in a relation",
+          "scope": "For a complex plane polynomial P with polynomial Jacobian companion of determinant one, in any polynomial frame u,v with a=deg_v P≥1 there is a relation (1) with at most a independent weights in u modulo constants and level coefficients of degree ≤a−1. For total degree n≥2 the minimum ρ(P) over coordinates is at most n−1.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+          "title": "Plane inversion is equivalent to a uniform sublinear bound on the minimum rank",
+          "scope": "The complex plane Jacobian Conjecture is equivalent to PlaneSublinearCoordinateRank, also with the restrictions of no nonzero finite affine cohomology orbits and no geometric generic puncture relations. Only the linear upper bound is established.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -64223,6 +64325,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
           "node": "GAP-JAC-PLANE-COORDINATE-WEIGHT"
+        },
+        {
+          "question": "For complex plane submersions P with all fibres irreducible and 1 in J(P,ℂ[x,y]), is the least number ρ(P) of polynomials in one source coordinate, independent modulo constants but with dependent generic time classes over ℂ(P), uniformly o(deg P)?",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "node": "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
         }
       ],
       "scope_notes": [
@@ -64271,7 +64379,8 @@
         "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.",
         "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.",
         "A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.",
-        "For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion."
+        "For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.",
+        "A hypothetical plane counterexample admits normalized shears for which the least number of independent polynomials in a single coordinate needed for a period relation over the level field grows linearly with the source degree of the pencil. A uniform sublinear estimate would suffice for inversion and remains open."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -64329,7 +64438,8 @@
         "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
         "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION",
         "GAP-JAC-PLANE-PUNCTURED-EXCLUSION",
-        "GAP-JAC-PLANE-COORDINATE-WEIGHT"
+        "GAP-JAC-PLANE-COORDINATE-WEIGHT",
+        "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
       ]
     },
     {
@@ -565886,6 +565996,141 @@
             "locator": "P6, three pair orbits and the variance calculation"
           }
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-LINEAR-SHEAR-IMAGE",
+        "title": "Evidence for linear directions giving a polynomial Jacobian primitive",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any complex Keller plane pair F=(A,B) of determinant one, a polynomial weight outside ℂ[A,B] of degree d lies in J(A−λB,ℂ[x,y]) for at most O_F(d+1) slopes λ. Thus the common polynomial image for any infinite set of slopes equals the target algebra. The order of the number of slopes needed through degree d is sharp for geometric degree greater than one.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Theorem PlaneLinearShearImage."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+        "title": "Evidence for a general quadratic shear excludes all coordinate weights",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair (A,B) of determinant one and geometric degree greater than one, a Zariski general quadratic f gives J(A−f(B),ℂ[x,y])∩ℂ[u]=ℂ simultaneously for every polynomial source coordinate u. This concerns polynomial primitives, with no assertion of irreducibility on all levels.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Corollary PlaneQuadraticShearImage."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COORDINATE-RANK-CONTACTS",
+        "title": "Evidence for one degeneration separates period combinations with level coefficients of arbitrary degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller map F=(A,B) of determinant one and geometric degree greater than one and any r≥1, one shear P=A−f(B) of shear degree O_F(r) gives a nonzero escaping period germ at zero for every weight ∑Pⁱhᵢ(u) in any one polynomial source coordinate u with span of hᵢ modulo constants of dimension between one and r. The degrees and gaps of the powers are unrestricted.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Theorem PlaneCoordinateRankContacts."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+        "title": "Evidence for arbitrarily high minimum rank on one normalized shear for each prescribed threshold",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the initial graph frame of a complex plane Keller counterexample F of determinant one, for each r a shear of degree O_F(r) retains the period obstruction of PlaneCoordinateRankContacts without a common degeneration. All levels are irreducible, no nonzero rational affine cohomology class in degree one has finite orbit, and there is no geometric generic puncture relation. Every tested combination fails a selected boundary test.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Corollary PlaneNormalizedCoordinateRank."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COORDINATE-RANK-UPPER",
+        "title": "Evidence for a rectangle bound for the number of weights in a relation",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane polynomial P with polynomial Jacobian companion of determinant one, in any polynomial frame u,v with a=deg_v P≥1 there is a relation (1) with at most a independent weights in u modulo constants and level coefficients of degree ≤a−1. For total degree n≥2 the minimum ρ(P) over coordinates is at most n−1.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Proposition PlaneCoordinateRankUpper."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+        "title": "Evidence for plane inversion is equivalent to a uniform sublinear bound on the minimum rank",
+        "kind": "source",
+        "status": "proved",
+        "scope": "The complex plane Jacobian Conjecture is equivalent to PlaneSublinearCoordinateRank, also with the restrictions of no nonzero finite affine cohomology orbits and no geometric generic puncture relations. Only the linear upper bound is established.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Corollary PlaneSublinearRankReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK",
+        "title": "Obtain a sublinear bound on the minimum number of coordinate weights in a relation",
+        "scope": "For complex plane submersions P with all fibres irreducible and 1 in J(P,ℂ[x,y]), is the least number ρ(P) of polynomials in one source coordinate, independent modulo constants but with dependent generic time classes over ℂ(P), uniformly o(deg P)?",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+            "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+            "locator": "Open question PlaneSublinearCoordinateRank."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Use the companion equation to seek a sublinear bound on the coefficient rank of a nonzero relation in a single coordinate algebra. The rectangle count alone gives only a linear bound."
       }
     ],
     "implications": [
@@ -871797,6 +872042,110 @@
           "sha256": "7e1854fed7ca443a2c8c6bda27251867263e53e5b769a2e621278ef76a798fff",
           "locator": "P4, the zonal matrix, nonzero twelfth coefficient, signed frames, Gram bound and simultaneous weights"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-LINEAR-SHEAR-IMAGE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-LINEAR-SHEAR-IMAGE",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SHEAR-KERNEL",
+          "JAC-PLANE-SHEAR-PENCIL",
+          "JAC-PLANE-NORMALIZED-SHEAR-TESTS"
+        ],
+        "conclusion": "JAC-PLANE-LINEAR-SHEAR-IMAGE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Theorem PlaneLinearShearImage."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+          "JAC-PLANE-LINEAR-SHEAR-IMAGE",
+          "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Corollary PlaneQuadraticShearImage."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COORDINATE-RANK-CONTACTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COORDINATE-RANK-CONTACTS",
+          "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "JAC-PLANE-SHEAR-KERNEL",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-COORDINATE-RANK-CONTACTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Theorem PlaneCoordinateRankContacts."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+          "JAC-PLANE-COORDINATE-RANK-CONTACTS",
+          "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+          "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+          "JAC-PLANE-GRAPH-PENCIL",
+          "JAC-PLANE-GRAPH-FINITE-ORBITS",
+          "JAC-PLANE-GEOMETRIC-UNITS",
+          "JAC-PLANE-FINITE-VERTICAL-TEST"
+        ],
+        "conclusion": "JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Corollary PlaneNormalizedCoordinateRank."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COORDINATE-RANK-UPPER",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COORDINATE-RANK-UPPER"
+        ],
+        "conclusion": "JAC-PLANE-COORDINATE-RANK-UPPER",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Proposition PlaneCoordinateRankUpper."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+          "JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+          "JAC-PLANE-COORDINATE-RANK-UPPER",
+          "JAC-PLANE-COORDINATE-SHEAR-PERIOD"
+        ],
+        "conclusion": "JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "locator": "Corollary PlaneSublinearRankReduction."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -871824,7 +872173,8 @@
           "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
           "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
           "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
-          "GAP-JAC-PLANE-COORDINATE-WEIGHT"
+          "GAP-JAC-PLANE-COORDINATE-WEIGHT",
+          "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
         ],
         "directions": [
           {
@@ -872471,6 +872821,36 @@
               "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
               "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
               "locator": "Corollary PlaneCoordinateWeightReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "JC2-TO-PLANE-SUBLINEAR-COORDINATE-RANK",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-PLANE-SUBLINEAR-RANK-REDUCTION"
+            ],
+            "conclusion": "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+              "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+              "locator": "Corollary PlaneSublinearRankReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "PLANE-SUBLINEAR-COORDINATE-RANK-TO-JC2",
+            "premises": [
+              "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK",
+              "JAC-PLANE-SUBLINEAR-RANK-REDUCTION"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+              "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+              "locator": "Corollary PlaneSublinearRankReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -893108,7 +893488,8 @@
           },
           "urls": [
             "https://doi.org/10.4171/CMH/314",
-            "https://www.math.bgu.ac.il/~pakovich/Publications/abelian.pdf"
+            "https://www.math.bgu.ac.il/~pakovich/Publications/abelian.pdf",
+            "https://www.math.univ-toulouse.fr/~gavrilov/publications/49.pdf"
           ],
           "local_sources": [],
           "uses": [
@@ -893137,6 +893518,14 @@
               "nodes": [
                 "FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+              "locator": "Theorem 2.1, the full sequence of moments on a fixed Riemann surface",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-RANK-CONTACTS"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -893146,7 +893535,7 @@
           ],
           "id": "EXT-PAPER-DOI-10-4171-CMH-314",
           "title_status": "source_title",
-          "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
+          "verification_basis": "Citation metadata/application record; no source-proof verification asserted Theorem 2.1 inspected for the fixed-surface comparison only."
         },
         {
           "title": "Maisonobe, Filtration relative, l'ideal de Bernstein et ses pentes",
@@ -1023151,6 +1023540,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-JC2-IMAGES-DERIVATIONS",
+          "title": "Images of Locally Finite Derivations of Polynomial Algebras in Two Variables",
+          "citation": "Arno van den Essen, David Wright and Wenhua Zhao, arXiv:1004.0521v2 (2010).",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1004.0521"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+              "locator": "Question 4.2 and Theorem 4.3 on divergence-free derivations with one in the image",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SUBLINEAR-RANK-REDUCTION"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "The hypotheses on the derivation and the equivalence in Theorem 4.3 were checked for comparison."
         }
       ],
       "internal_citations": [
@@ -1403405,6 +1403818,89 @@
           "gaps": [],
           "statements": [],
           "explanation": "Angle rows and twelfth frequency on the roots, all nine covers at three and the adapted mixed pairs."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_COORDINATE_PERIOD_RANK.md",
+          "sha256": "4a47afaa20d0c585488c1a89ec0a84329d13322801d4bb39654e70387e338476",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-LINEAR-SHEAR-IMAGE",
+            "JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+            "JAC-PLANE-COORDINATE-RANK-CONTACTS",
+            "JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+            "JAC-PLANE-COORDINATE-RANK-UPPER",
+            "JAC-PLANE-SUBLINEAR-RANK-REDUCTION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-LINEAR-SHEAR-IMAGE",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SHEAR-KERNEL",
+            "JAC-PLANE-SHEAR-PENCIL",
+            "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+            "EVIDENCE-JAC-PLANE-QUADRATIC-SHEAR-IMAGE",
+            "JAC-PLANE-LINEAR-SHEAR-IMAGE",
+            "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+            "EVIDENCE-JAC-PLANE-COORDINATE-RANK-CONTACTS",
+            "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+            "JAC-PLANE-COORDINATE-RANK-CONTACTS",
+            "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+            "JAC-PLANE-GRAPH-PENCIL",
+            "JAC-PLANE-GRAPH-FINITE-ORBITS",
+            "JAC-PLANE-GEOMETRIC-UNITS",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "EVIDENCE-JAC-PLANE-COORDINATE-RANK-UPPER",
+            "EVIDENCE-JAC-PLANE-SUBLINEAR-RANK-REDUCTION",
+            "JAC-PLANE-NORMALIZED-COORDINATE-RANK",
+            "JAC-PLANE-COORDINATE-RANK-UPPER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneLinearShearImage.",
+              "nodes": [
+                "JAC-PLANE-LINEAR-SHEAR-IMAGE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneQuadraticShearImage.",
+              "nodes": [
+                "JAC-PLANE-QUADRATIC-SHEAR-IMAGE"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneCoordinateRankContacts.",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-RANK-CONTACTS"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneNormalizedCoordinateRank.",
+              "nodes": [
+                "JAC-PLANE-NORMALIZED-COORDINATE-RANK"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneCoordinateRankUpper.",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-RANK-UPPER"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSublinearRankReduction.",
+              "nodes": [
+                "JAC-PLANE-SUBLINEAR-RANK-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Open question PlaneSublinearCoordinateRank.",
+              "nodes": [
+                "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
+          ],
+          "explanation": "Ordinary tangencies bound slopes with a polynomial primitive. Higher contacts separate arbitrary powers in level-dependent period relations. A rectangle dimension count gives a linear upper bound."
         }
       ]
     },
