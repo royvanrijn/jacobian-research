@@ -163338,7 +163338,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
-              "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+              "sha256": "c2cb83e0bcff92cf893ad13c5672b1b5b1b12b92f0e3da03b980708ac3d16b0c",
               "locator": "Theorem (Ordered traces and the three integral tests)."
             },
             {
@@ -505017,7 +505017,7 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
-            "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+            "sha256": "c2cb83e0bcff92cf893ad13c5672b1b5b1b12b92f0e3da03b980708ac3d16b0c",
             "locator": "Theorem (Ordered traces and the three integral tests)."
           }
         ],
@@ -813598,7 +813598,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
-          "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+          "sha256": "c2cb83e0bcff92cf893ad13c5672b1b5b1b12b92f0e3da03b980708ac3d16b0c",
           "locator": "Theorem (Ordered traces and the three integral tests)."
         }
       },
@@ -1316211,7 +1316211,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
-          "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+          "sha256": "c2cb83e0bcff92cf893ad13c5672b1b5b1b12b92f0e3da03b980708ac3d16b0c",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-ORDERED"

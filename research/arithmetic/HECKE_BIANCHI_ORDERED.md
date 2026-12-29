@@ -26,8 +26,8 @@ The following are equivalent.
    respecting the spherical traces. Here the ideal is a binary
    socle line and the first failure of equality is modulo 64.
 
-On the layer \(J_2/J_3\) the corresponding necessary and sufficient
-tests are \(A_{1,4},A_{2,3},A_{3,4}\), of lengths \(9,18,16\).
+For a marked map to \(T/J_3\) the corresponding necessary and
+sufficient tests on the layer \(J_2/J_3\) are \(A_{1,4},A_{2,3},A_{3,4}\), of lengths \(9,18,16\).
 In both lists test both places above two and both above 431.
 The fourth test \(A_{4,3}\) of length 18 follows by conjugation.
 Three is minimal for separating *arbitrary conjugation-stable ideals*
@@ -195,8 +195,9 @@ primitive \(N'\)-th root of unity. In (3) one may use **any**
 \]
 Changing any root adds cancelling terms since
 \(\chi(\sigma)-1=4,\ \chi(\tau)-1=-2\). In particular at
-length nine with \(\tau\) fixing an eighth root of 5 it suffices
-that \(\sigma\) fix a sixteenth root of 5.
+length nine, fix \(R_5\) with \(R_5^8=5\). If \(\tau\) fixes
+\(R_5\), it suffices that \(\sigma\) fix a square root of **that
+same** \(R_5\).
 
 Here is the proof. In the local group algebra
 \(B=(\mathbb Z/N')[x]/(x^m-1)\) let \(x\) shift the indices
@@ -693,8 +694,21 @@ Multiply using \(l^2=8t\). Both determinants and all four
 mixed minors vanish at both places. As sensitivity checks, adding
 \(4tI\) to either block separately at either place makes a minor
 nonzero. These perturbations test the arithmetic, with no assertion
-that they arise from global lifts. This proves (2). The dyadic
-ordinary identities therefore generate an ideal in \(J_2\) killed
+that they arise from global lifts. This proves (2).
+
+In this frame the remaining test (3) has especially small targets.
+With \(\sigma\) fixing a square root of the \(R_5\) used above,
+the two required matrices, in even and odd order, are
+\[
+     \begin{pmatrix}5&0\\2t&1\end{pmatrix},\qquad
+     \begin{pmatrix}5+8t&0\\14t&1+8t\end{pmatrix}.
+\]
+Indeed these are \(I-2H\) and doubling removes every ambiguity
+in lifting (7). The actual matrices agree with the displayed ones
+modulo \(8t\). The three bits of their possible difference at one
+place are precisely the final triple in (6).
+
+The dyadic ordinary identities therefore generate an ideal in \(J_2\) killed
 by projection to \(A_{1,4}\). This projection has length-one
 image on \(J_2\), giving the bound seven. \(\square\)
 
