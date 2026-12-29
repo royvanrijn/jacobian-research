@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3156 cited resources; 1194 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3157 cited resources; 1194 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-323 scoped comparisons name 879 DAG nodes, including 389 of 8646 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+323 scoped comparisons name 879 DAG nodes, including 389 of 8647 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2090,6 +2090,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On distributions of L-prime-values and orders of Sha groups in families of quadratic twists](https://arxiv.org/abs/2403.18382) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-TWIST-LOG-SPACING |
 | [On Elliptic Curves of prime power conductor over imaginary quadratic fields with class number one](https://www.famaf.unc.edu.ar/~apacetti/papers/curves.pdf#page=4) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-BIANCHI-COMPLEX-431, EXT-HECKE-BIANCHI-431-INPUTS |
 | [On endomorphisms of affine spaces and the Jacobian problem](https://arxiv.org/abs/2609.05746v1) | paper | source_read | [jacobian/mixed-characteristic-lifting/sources/bgv-2609.05746v1.pdf](jacobian/mixed-characteristic-lifting/sources/bgv-2609.05746v1.pdf) :: Theorem 28.6(1),(2.e), PDF pp.131-133 | 2 uses; DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-POSITION-LIFT-UNSATURATED, SRC-BGV-ODD-PRIME-RADIAL-WITT-LIFTS |
+| [On equations defining coincident root loci](https://arxiv.org/pdf/math/0110224#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-LONG-DEGREE-SIX-EXCLUSION |
 | [On even-degree subgraphs of linear hypergraphs](https://homepages.math.uic.edu/~mubayi/papers/tworeg-3g.pdf) | paper | source_read | [arithmetic/sources/abc-dellamonica-even-linear-hypergraphs.pdf](arithmetic/sources/abc-dellamonica-even-linear-hypergraphs.pdf) :: Section 4 | 1 uses; ARITH-ABC-NEAR-QUADRATIC-TRIPARTITE-SIGNED-TWELVE-EDGE-CANCELLATION |
 | [On exponential sums in finite fields](https://doi.org/10.2307/2373048) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-FERMAT-CONE-DUAL-FOUR-SHIFT-SQUARE-ROOT-CORRELATION, ARITH-ABC-FERMAT-FALSE-POPULAR-TARGET-FIBRES, EXT-ABC-BOMBIERI-ADDITIVE-CURVE-ESTIMATE |
 | [On families of 9-congruent elliptic curves](https://doi.org/10.4064/aa171-4-5) | paper | source_read | [arithmetic/sources/fisher-nine-congruent-2015.pdf](arithmetic/sources/fisher-nine-congruent-2015.pdf) :: Lemma4.1 and proof, p378 | 1 uses; ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD, EXT-ARITH-FISHER-RATIONAL-THREE-POINT-FULL-TORSION-FIELD |

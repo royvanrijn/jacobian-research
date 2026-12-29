@@ -13,7 +13,9 @@ including infinity. Consider the following two starting twists.
 [QR6](#the-sextic-admits-no-first-gain) proves this by descent to
 a fixed quartic and reduction of the new branch pair at 5. For Long
 a first gain with a rational parameter remains open. Any such gain
-requires a map of degree at least six by [QR7](#how-large-must-a-new-map-for-long-be).
+requires a map of degree at least seven, or at least eight for a
+conjugate pair, by [QR7](#how-large-must-a-new-map-for-long-be) and
+[QR8](#no-degree-six-map-for-long).
 
 **Theorem QR1 (One quadratic step).**
 Let \(q\) be any rational binary quadratic with two distinct roots,
@@ -954,6 +956,235 @@ of the linear term in the second. The checker verifies the exact
 square identities. The reflected section and parameter symmetry in
 QR4 also give these three maps directly. \(\square\)
 
+## No degree-six map for Long
+
+**Theorem QR8 (Degree six).**
+For the Long row and any rational binary quadratic \(q\) with
+two distinct geometric roots, the smooth curve \(C_{Dq}\) admits
+**no degree-six map over \(\mathbb Q\)** to any elliptic curve in
+the rational isogeny class of \(E\). There is no restriction on
+the multiplier or on the height of the pair.
+
+Consequently, a gain over a rational conic requires an elliptic
+map of degree at least **seven**. For a pair of conjugate
+quadratic branches the minimum is at least **eight**. A degree-seven
+map requires two individually rational new branches and the optimal
+target \(E_6\) of LT3.
+
+*Proof.* A common branch is excluded by QR1 as in QR7. Otherwise
+the genus is four. The connected-kernel quotient associated to
+a degree-six map has degree dividing six. Degrees one and two
+cannot account for ten branches, and degree three has zero linear
+kernel in QR7. Thus it suffices to exclude degree six for the
+pointed, connected-kernel map. We use its rationality, the target
+list and the two-torsion labels proved in QR7.
+
+The simplification in degree six is to work directly with the
+square factors in the four fibres. At an old branch the ratio of
+two *other* fibres is prescribed. Taking square roots converts
+this into a pair of possible linear equations over the branch
+field. For the remaining projective planes it will suffice to test
+133 points over \(\mathbb F_{11}\).
+
+### The square factors and their relative constants
+
+Use the [degree-six checker](verify_long_degree_six.py) with
+\(K=\mathbb Q(w)\), \(w^2=-15\). As in QR7, put the first
+conjugate pair above infinity. The four old orbit representatives
+are
+\[
+  \sqrt{-3}/3,\qquad w/5,\qquad (1+w)/8,\qquad (-1+w)/8 .
+\]
+Assign the last three representatives to any of the four labels
+and their conjugates accordingly. Assign a Galois-stable multiset
+of two new labels. Require even totals at most six and at least
+three occupied labels. For \(j=0,1,2\) all labels are rational,
+so both new branches must carry the same label. For \(E_6\) use
+the ordered labels
+\[
+      \infty,\quad 0,\quad -112+16w,\quad -112-16w
+\]
+with indices \(0,1,2,3\) respectively. Here the two new labels
+are either equal and rational or the pair \(2,3\).
+
+For coprime binary sextics \(P,Q\) let
+\(H_0=Q,\ H_i=P-e_iQ\) for the finite labels \(e_i\).
+Write \(F_i\) for the monic product of the linear factors for the
+old points assigned to \(i\), including conjugates as assigned.
+By a pure fibre we mean one receiving no new branch. Then
+\[
+ H_i=c_i F_i V_i^2,\qquad
+ \deg V_i=3-\tfrac12\deg F_i
+\]
+in binary forms. The coefficient field is \(\mathbb Q\) for a
+rational label and \(K\) for a nonrational label. This follows by
+factoring the residual form over that field, since every geometric
+multiplicity is even. Take conjugate factorizations for conjugate
+labels. Choose any one rational pure fibre as reference and scale
+\(P,Q\) together to set its constant to one.
+
+Let \(a\) be an old point with label \(i\), and \(h,k\) two
+different pure indices distinct from \(i\). Set
+\(b_{ji}=e_i-e_j\) if both indices are finite, and \(b_{ji}=1\)
+if one is the infinity index. Evaluation at the target coordinates
+\([e_i:1]\) or \([1:0]\) gives
+\[
+ \left(\frac{V_k(a)}{V_h(a)}\right)^2
+   = \frac{c_h}{c_k}\,r_{hk}(a),\qquad
+ r_{hk}(a)=\frac{b_{ki}F_h(a)}{b_{hi}F_k(a)}.                  \tag{4}
+\]
+Neither fibre vanishes there, by coprimality. Each square root in
+the field of evaluation gives a linear equation. Expand it in a
+rational basis, using both signs unless normalized below.
+
+For rational \(c_k/c_h\) and \(r=r_{hk}(a)\in\mathbb Q(\sqrt d)\)
+with \(d=-3,-15\), the possible classes of \(c_k/c_h\) are easy
+to exhaust. Require \(N(r)=s^2\) over \(\mathbb Q\), then take a
+nonzero \(c=\operatorname{Tr}(r)\pm2s\). Since
+\((r\pm s)^2=cr\), \(r/c\) is a square in the field. Exactly the
+classes \(c,dc\) work, since a rational number square in that
+quadratic field has class \(1\) or \(d\). Use signed squarefree
+representatives and absorb rational squares in the \(V_i\).
+
+### Three linear systems according to the labels
+
+1. **Rational labels on \(E_0,E_1,E_2\).** At each old representative
+   list the pure indices other than its label, in index order.
+   Compare the first to each other one by (4). These edges connect
+   the three pure indices. Indeed an old point over the remaining
+   label already connects all three. Otherwise the old points occupy
+   at least two pure labels, giving two distinct edges. Start with
+   the first edge, then use the first different edge to finish a
+   tree. On each tree edge introduce the new constant by the
+   quadratic-field test and fix one choice of the
+   square root by changing the sign of the newly introduced \(V_i\).
+   On every other edge the constants are set, so require a square
+   and use both signs. The conjugate equations follow automatically.
+   Recover \(P,Q\) from two pure fibres and check the third identity.
+
+2. **Equal new labels on \(E_6\).** Let \(h\) be the other rational
+   label with \(c_h=1\). Each of \(F_2,F_3\) has degree two.
+   Indeed at least one of the three old \(K\)-pairs must be split
+   between \(2,3\) to generate, and the number split must be even.
+   At one root \(a\) of \(F_3\) set \(c_2=r_{h2}(a)\) and
+   \(c_3=\bar c_2\), absorbing the square in \(K\) from (4).
+   Compare \(h,2\) at both roots of \(F_3\), fixing the first sign
+   by simultaneous negation of the conjugate square roots.
+   Write \(V_2=B+wC,\ V_3=B-wC\) for rational quadratics \(B,C\).
+   At each other old representative over \(h\), compare \(2,3\).
+   At one over the remaining rational label compare \(h,2\) at
+   both conjugates for a \(K\)-pair. For the first pair one such
+   comparison suffices as a necessary condition, evaluated over
+   \(K(\sqrt{-3})\). Use the same compositum for a comparison of
+   \(2,3\) at that pair. The checker uses
+   \(a_0=\sqrt{-3}+w\) satisfying \(a_0^4+36a_0^2+144=0\),
+   with \(2\sqrt{-3}=a_0+12/a_0\).
+   From \(H_2\) recover \(Q\) as minus its \(w\)-coefficient
+   divided by 16, then \(P\) as its rational component minus
+   \(112Q\). Check the rational pure fibre.
+
+3. **Different new labels on \(E_6\).** The pure fibres are
+   \(Q=F_0 V_0^2,\ P=c_1F_1V_1^2\). Here \(\deg F_2=\deg F_3\)
+   is one or three by parity. Compare \(0,1\) at all roots of
+   \(F_2\), using its first root to choose the two possible classes
+   of \(c_1\) and fix the relative sign. Again the conjugate
+   equations follow. In this case only, an additional multiplicity
+   test will be needed on projective planes.
+
+For each choice take the rational kernel in the coefficients of
+the square roots, using all coefficients through the binary degrees,
+including possible vanishing leading terms. The following counts are
+before identifying different systems that describe the same map.
+The constants column counts choices passing the required square
+tests, prior to sign choices. The last four columns count systems
+after sign choices by vector-space dimension.
+
+| Target | New labels | Assignments | Constants | 0 | 1 | 2 | 3 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| \(E_0\) | Equal | 210 | 126 | 534 | 120 | 66 | 0 |
+| \(E_1\) | Equal | 210 | 126 | 537 | 120 | 63 | 0 |
+| \(E_2\) | Equal | 210 | 114 | 393 | 129 | 54 | 0 |
+| \(E_6\) | Equal | 48 | 15 | 72 | 90 | 0 | 6 |
+| \(E_6\) | Different | 32 | 64 | 0 | 64 | 0 | 48 |
+
+For dimension one evaluate a generator. For dimension at least
+two with equal new labels, keep the kernel coordinates as
+indeterminates. In **all 189** such systems the homogeneous
+resultant of \(P,Q\) is identically zero. This uses the determinant
+of the full \(12\times12\) Sylvester matrix for sextics, so a common
+root at infinity is included. No specialization can restore degree six.
+
+Of the 523 generators, 30 lose degree or have a common root. For
+the others factor \(P Q(P^2+l_j P Q+m_j Q^2)\) as in QR7. Count
+the geometric odd roots by adding the degrees of the odd factors
+and one for infinity if the affine degree is odd. There are 26
+with eight branches, 3 with twelve, and 464 with fourteen. None
+has the required ten.
+
+The three cases with twelve branches give a direct control on this
+distinction. Put
+\[
+ \begin{aligned}
+ B&=-(33t^2+7)(119t^2+33),\\
+ P&=-32(5t^2+3)B,\quad Q=(3t^2+1)(13t^2-5)^2,\\
+ V&=256(13t^2-5)(2679t^4+1986t^2+391).
+ \end{aligned}
+\]
+Then \(P Q(P^2+224P Q+16384Q^2)=D B V^2\).
+The three ratios are \(P/Q\) and its substitutions by
+\(u(t),u(-t)\) for \(u=(t-1)/(3t+1)\), which preserve the class
+of \(D\). This genuine degree-six example uses the
+[quartic of LT4](LONG_TWIST_OBSTRUCTIONS.md#even-quartics-disjoint-from-the-octic).
+It adds four branches and \(B\) is strictly negative on the
+real projective line.
+
+### The remaining planes at 11
+
+Each of the 48 planes has different new labels and \(\deg F_2=1\).
+The residual binary quintic
+\[
+                         H=(P-e_2Q)/F_2
+\]
+must be a linear form times a quadratic squared, up to scale. This
+is the partition \((2,2,1)\) in the terminology of
+[Chipalkatti, Definition 2.2 and §3.1](https://arxiv.org/pdf/math/0110224#page=5).
+We only need necessary equations. The two homogeneous partial
+derivatives must have a common quadratic factor, even if some
+roots coincide. In the affine chart put \(f=5H-tH'\), \(g=H'\).
+Form the four-by-four coefficient matrix in bidegrees zero through
+three of
+\[
+                \frac{f(X)g(Y)-g(X)f(Y)}{X-Y}.
+\]
+It has rank at most two. After factoring out the common quadratic
+in each variable, the remaining divided difference for two binary
+quadratics has bidegree at most \((1,1)\). This argument still
+works if the common quadratic has a root at infinity, since the
+two remaining forms still have affine degree at most two.
+
+Use the three-by-three minors and split both rational components
+over \(K\). These equations are homogeneous in the three rational
+kernel coordinates. In 12 systems the common polynomial factor is
+the square of the first coordinate, which also divides every
+coefficient of \(Q\). Since \(Q\) cannot vanish identically, divide
+out that factor. In the other 36 systems the gcd is one. Clear
+rational denominators equation by equation. The checker evaluates
+each system at every point
+\[
+             [1:s:t],\qquad [0:1:t],\qquad [0:0:1]
+             \quad (s,t\in\mathbb F_{11}).
+\]
+In each system every one of these 133 points fails at least one
+equation. A rational solution would admit primitive integral
+coordinates, reducing to one of these points by homogeneity. This
+excludes the last cases without any assumption of good reduction
+of the original map at 11.
+
+This proves the exclusion. QR7 gives the asserted lower bounds
+and the odd-degree restriction. The conclusion concerns the degree
+of an elliptic map on a complementary curve. It gives no upper
+bound on that degree. \(\square\)
+
 ## From a tower to rational twists
 
 At any finite stage with a rational parameter \(z\), let \(b(z)\)
@@ -991,6 +1222,7 @@ Run from the repository root with SageMath 10.9.
 ~~~sh
 sage -python research/arithmetic/verify_quadratic_rank_steps.py
 sage -python research/arithmetic/verify_long_branch_units.py
+sage -python research/arithmetic/verify_long_degree_six.py
 ~~~
 
 The internal exact replay checks the 25 and 49 distinct pairs at
@@ -1000,22 +1232,25 @@ QR4 sieve, changes of variable and reflected section. For QR6 it also
 checks the point counts at 7, the centres at 5, all 68 anti-reciprocal
 forms at 67 and the two unit lists with their final candidates.
 For QR7 it checks the incidence table, the six forced discriminants
-and the three squareclasses. The second
-command replays the LT8 unit calculation used only in QR5. It returns
-the same three LT6 rows among 10020 proposals.
+and the three squareclasses. The second command replays the LT8
+unit calculation used only in QR5. It returns
+the same three LT6 rows among 10020 proposals. The third command
+checks QR8, including all 710 assignments, the rational kernels,
+the branch counts, the symbolic resultants and the 48 plane tests.
 The test at 19 with \(N=4\) returns no centre. The written arguments,
-including the Néron specialization, cubic pencil, label descent and
-quartic translation argument, still need independent review.
+including the Néron specialization, cubic pencil, label descent,
+quartic translation argument, sign choices and degree-six elimination,
+still need independent review.
 There is no independent replay or formal verification.
 
 QR6 excludes a strictly increasing tower starting at the sextic.
 A first rank-preserving change followed by a gain remains open.
 For Long the first gain is at most two and requires collision at 7.
 A rational step increasing rank needs height above 128 in these
-coordinates and must also leave the even case. QR7 requires a map of
-degree at least six. In odd optimal degree the two new branches
-must both be rational and carry distinct labels on \(E_6\)
-of LT3.
+coordinates and must also leave the even case. QR7 and QR8 require
+a map of degree at least seven. In odd optimal degree the two new
+branches must both be rational and carry distinct labels on \(E_6\)
+of LT3. With conjugate branches the first possible degree is eight.
 These are necessary conditions. After a general change of
 parameter the new branch set need not have either special form.
 For example if \(q\) shares \(s\) geometric roots with \(h\), the
