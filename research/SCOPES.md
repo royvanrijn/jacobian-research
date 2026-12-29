@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 365 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 366 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70179,6 +70179,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.
 
 **Authored scope assessment:** The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
+
+**Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -122054,6 +122056,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim.
 
+### ARITH-EVEN-NL-PERIOD
+
+[Compact tests realizing the Hecke translates of the central period](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** For every even g ≥ 4, every Manin tensor of degree 2g−2 gives the determinant sum (6) on elliptic homomorphism classes in ordinary cohomology on complex A_g. The period tensor of each level-one cusp form f of weight 2g gives −2 times the central period of T_d f for all d ≥ 1 and kills Hodge polynomials. Two genus-14 tests on degrees one and two have determinant one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof independent of central nonvanishing. Internal CPython 3.12.3 checks of four tensors through degree eight, mixed degree-12 normal determinants and negative controls. The finite computations do not prove the comparison.
+
+### ARITH-EVEN-NL-DIMENSION
+
+[Elliptic Noether–Lefschetz dimension in every even genus](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** For every even g ≥ 2 the coefficient map from the rational level-one weight-2g modular dual to the span of the elliptic homomorphism classes including the constant in H^(2g−2)(A_g,Q) is an isomorphism. The first 1+floor(g/6) coefficients form a basis, with the positive indices in that basis independent modulo Hodge polynomials. This gives García–Greer–Iribar López Conjecture 2 in even genus.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -125604,6 +125634,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-OBERDIECK** (verification; open): Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.
 - **GAP-ARITH-COMPACT-DELTA-INVARIANTS** (mathematical; open): Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?
 - **VERIFY-ARITH-COMPACT-DELTA** (verification; open): Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.
+- **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
 
 Tracked obligations from the catalogue:
 
@@ -125897,6 +125928,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-OBERDIECK — verification; open.** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](arithmetic/OBERDIECK_GENUS_THREE.md)
 - **GAP-ARITH-COMPACT-DELTA-INVARIANTS — mathematical; open.** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](arithmetic/COMPACT_TYPE_DELTA.md)
 - **VERIFY-ARITH-COMPACT-DELTA — verification; open.** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md)
+- **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
 
 ## Combinatorics
 

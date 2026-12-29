@@ -4722,7 +4722,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 367 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 368 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8420,6 +8420,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Two Fourier tests for the weight-36 prediction on A₆](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | proved | For Oberdieck’s tautologically projected genus-three quotient series on complex A₆, including degree zero, the weight-36 candidate fixed by degrees 0–3 agrees through degree 5. The coefficients at degrees 4 and 5 along λ₅λ₄λ₃ are 27369023773/66336 and 955054325303/11056. |
 | [The three-pair Gorenstein defect in genus three](arithmetic/COMPACT_TYPE_DELTA.md) | proved | proved | Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span. |
 | [Propagation of compact-type product differences by forgetting one mark](arithmetic/COMPACT_TYPE_DELTA.md) | proved | proved | Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4. |
+| [Compact tests realizing the Hecke translates of the central period](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md) | proved | proved | For every even g ≥ 4, every Manin tensor of degree 2g−2 gives the determinant sum (6) on elliptic homomorphism classes in ordinary cohomology on complex A_g. The period tensor of each level-one cusp form f of weight 2g gives −2 times the central period of T_d f for all d ≥ 1 and kills Hodge polynomials. Two genus-14 tests on degrees one and two have determinant one. |
+| [Elliptic Noether–Lefschetz dimension in every even genus](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md) | proved | proved | For every even g ≥ 2 the coefficient map from the rational level-one weight-2g modular dual to the span of the elliptic homomorphism classes including the constant in H^(2g−2)(A_g,Q) is an isomorphism. The first 1+floor(g/6) coefficients form a basis, with the positive indices in that basis independent modulo Hodge polynomials. This gives García–Greer–Iribar López Conjecture 2 in even genus. |
 
 Tracked obligations (computed states):
 
@@ -8713,6 +8715,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](arithmetic/OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
 - **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](arithmetic/COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
 - **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
+- **verification / open:** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-EVEN-NL-PERIOD
 
 ## Combinatorics
 

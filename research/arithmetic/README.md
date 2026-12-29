@@ -3702,8 +3702,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two Fourier tests for the weight-36 prediction on A₆ | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
 | The three-pair Gorenstein defect in genus three | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
 | Propagation of compact-type product differences by forgetting one mark | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
+| Compact tests realizing the Hecke translates of the central period | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
+| Elliptic Noether–Lefschetz dimension in every even genus | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
 
-**Computed obligations:** 367 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 368 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -4001,6 +4003,7 @@ Scope limits:
 - For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
 - On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.
 - The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
+- Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
 Tracked obligations (computed states):
 
@@ -4294,5 +4297,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
 - **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
 - **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
+- **verification / open:** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](EVEN_GENUS_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-EVEN-NL-PERIOD
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

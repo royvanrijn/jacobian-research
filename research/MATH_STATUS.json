@@ -182443,6 +182443,64 @@
             }
           ],
           "verification_note": "Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim."
+        },
+        {
+          "id": "ARITH-EVEN-NL-PERIOD",
+          "title": "Compact tests realizing the Hecke translates of the central period",
+          "state": "proved",
+          "scope": "For every even g ≥ 4, every Manin tensor of degree 2g−2 gives the determinant sum (6) on elliptic homomorphism classes in ordinary cohomology on complex A_g. The period tensor of each level-one cusp form f of weight 2g gives −2 times the central period of T_d f for all d ≥ 1 and kills Hodge polynomials. Two genus-14 tests on degrees one and two have determinant one.",
+          "canonical_source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+          "checker": "arithmetic/check_even_genus_periods.py",
+          "artifact_hash": "sha256:649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+          "evidence": [
+            "arithmetic/check_even_genus_periods.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+              "locator": "E1, (4)–(6), Unfolding and central periods, and Explicit tests in genera ten and fourteen"
+            }
+          ],
+          "verification_note": "Written proof independent of central nonvanishing. Internal CPython 3.12.3 checks of four tensors through degree eight, mixed degree-12 normal determinants and negative controls. The finite computations do not prove the comparison.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "Imported matrix operations and degree-fourteen polynomial"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-EVEN-NL-DIMENSION",
+          "title": "Elliptic Noether–Lefschetz dimension in every even genus",
+          "state": "proved",
+          "scope": "For every even g ≥ 2 the coefficient map from the rational level-one weight-2g modular dual to the span of the elliptic homomorphism classes including the constant in H^(2g−2)(A_g,Q) is an isomorphism. The first 1+floor(g/6) coefficients form a basis, with the positive indices in that basis independent modulo Hodge polynomials. This gives García–Greer–Iribar López Conjecture 2 in even genus.",
+          "canonical_source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+              "locator": "E2, The dimension argument and (7)"
+            }
+          ],
+          "verification_note": "Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion."
         }
       ],
       "open_questions": [
@@ -184185,6 +184243,12 @@
           "kind": "verification",
           "question": "Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.",
           "source": "arithmetic/COMPACT_TYPE_DELTA.md"
+        },
+        {
+          "node": "VERIFY-ARITH-EVEN-NL-PERIOD",
+          "kind": "verification",
+          "question": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
+          "source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md"
         }
       ],
       "scope_notes": [
@@ -184480,7 +184544,8 @@
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
         "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.",
         "On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.",
-        "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6."
+        "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
+        "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184955,7 +185020,8 @@
         "GOAL-ARITH-OBERDIECK-WEIGHT-36",
         "VERIFY-ARITH-OBERDIECK",
         "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
-        "VERIFY-ARITH-COMPACT-DELTA"
+        "VERIFY-ARITH-COMPACT-DELTA",
+        "VERIFY-ARITH-EVEN-NL-PERIOD"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -549449,6 +549515,80 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Replay the checker separately, audit the cut normalization and test the elliptic Gysin and vertical boundary computations."
+      },
+      {
+        "id": "SRC-ARITH-EVEN-NL-CURRENT",
+        "title": "Compact realization of the Manin tensor",
+        "scope": "For even g ≥ 4 the affine primitive of a Manin tensor gives a compactly supported closed test on complex A_g by (4). It kills Hodge polynomials, agrees with the arc test and permits changing both heights.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+            "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+            "locator": "From a binary polynomial to a compact test, (2)–(4) and the arc comparison"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-EVEN-NL-WALLS",
+        "title": "The signed contribution from a labelled elliptic wall",
+        "scope": "For fixed positive d on the compact support of (4), after increasing the heights the marked branches are indexed by (5) with nᵗp=d. The two torus integrals give unit density even for imprimitive generators, with signed factor −L_M for each matrix modulo sign.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+            "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+            "locator": "The full branch list and The signed density of one wall, (5)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-JIN-CENTRAL",
+        "title": "Central nonvanishing in level one for even half-weight",
+        "scope": "For even g and every normalized holomorphic cuspidal Hecke eigenform f of weight 2g on SL₂(Z), L(f,g)>0 in the classical normalization.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+            "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+            "locator": "The dimension argument, (7), S. Jin, arXiv:2612.28377v1, Theorem 1 and §§2–3"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
+        "title": "Independent review of the even-genus period comparison",
+        "scope": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+            "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+            "locator": "Evidence and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct the transverse pullback on neat level for imprimitive data, check the sign quotient at elliptic points and replay the exact arithmetic."
       }
     ],
     "implications": [
@@ -848885,6 +849025,38 @@
           "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
           "locator": "D2, threshold vanishing after D3 and propagation after D5"
         }
+      },
+      {
+        "id": "RULE-ARITH-EVEN-NL-PERIOD",
+        "premises": [
+          "SRC-ARITH-EVEN-NL-CURRENT",
+          "SRC-ARITH-EVEN-NL-WALLS"
+        ],
+        "conclusion": "ARITH-EVEN-NL-PERIOD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+          "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+          "locator": "E1, (5)–(6), unfolding on labelled matrices and change of variables in the period tensor"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EVEN-NL-DIMENSION",
+        "premises": [
+          "ARITH-EVEN-NL-PERIOD",
+          "EXT-ARITH-JIN-CENTRAL",
+          "EXT-ARITH-G8-MODULARITY",
+          "EXT-ARITH-HODGE-CMOP"
+        ],
+        "conclusion": "ARITH-EVEN-NL-DIMENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+          "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+          "locator": "E2, (7), separation of the cusp dual and compactly supported top Hodge pairing"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -993191,6 +993363,15 @@
                 "EXT-ARITH-HODGE-CMOP",
                 "ARITH-OBERDIECK-RANKS"
               ]
+            },
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "locator": "E2, Theorem 3 and §§2.5 and 3.2, boundary vanishing and the top Hodge integral following (19)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-EVEN-NL-DIMENSION"
+              ]
             }
           ]
         },
@@ -993448,6 +993629,23 @@
               "nodes": [
                 "GAP-ARITH-G8-TORELLI"
               ]
+            },
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "locator": "E2, Theorem A for all even g ≥ 2, (2), pushforward of (25) and Remark 4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY",
+                "ARITH-EVEN-NL-DIMENSION"
+              ]
+            },
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "locator": "E1, comparison with (37), Proposition 4.4 and Corollary 4.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-EVEN-NL-PERIOD"
+              ]
             }
           ]
         },
@@ -993477,6 +993675,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-DELTA-GYSIN"
+              ]
+            },
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "locator": "Introduction, comparison with the genus-two central symbol in §§5.2–5.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-EVEN-NL-PERIOD"
               ]
             }
           ]
@@ -993776,6 +993982,28 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-DELTA-FZ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-JIN-CENTRAL",
+          "title": "Zagier's central period conjecture and determination of eigenforms by fixed quadratic twists",
+          "citation": "S. Jin, arXiv:2612.28377v1, Theorem 1, (1)–(2) and §§2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.28377"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 1 uses the classical central point, level one, normalization a₁=1 and even half-weight. Lemmas 3–4 and the reduction in §3 give the nonzero index-one coefficient for (2). Imported preprint theorem.",
+          "uses": [
+            {
+              "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+              "locator": "E2 and (7), Theorem 1 for w=g",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-JIN-CENTRAL",
+                "ARITH-EVEN-NL-DIMENSION"
               ]
             }
           ]
@@ -1366169,6 +1366397,63 @@
           ],
           "statements": [],
           "explanation": "Exact enumeration and integration of the remaining genus-three relation data with sign and perturbation controls."
+        },
+        {
+          "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
+          "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-EVEN-NL-CURRENT",
+            "SRC-ARITH-EVEN-NL-WALLS",
+            "ARITH-EVEN-NL-PERIOD",
+            "ARITH-EVEN-NL-DIMENSION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-JIN-CENTRAL",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-HODGE-CMOP"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-EVEN-NL-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem E1 (Geometric Hecke comparison).** Let \\(g\\ge 4\\) be even and",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem E1 (Geometric Hecke comparison).** Let \\(g\\ge 4\\) be even and",
+              "nodes": [
+                "ARITH-EVEN-NL-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem E2 (Even genera).** Using the cohomological modularity theorem of",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem E2 (Even genera).** Using the cohomological modularity theorem of",
+              "nodes": [
+                "ARITH-EVEN-NL-DIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The signed wall calculation gives (6) and the Hecke comparison E1. Eigenform periods, nonvanishing, Hodge pairing and cohomological modularity give E2."
+        },
+        {
+          "path": "arithmetic/check_even_genus_periods.py",
+          "sha256": "649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+          "role": "evidence",
+          "claims": [
+            "ARITH-EVEN-NL-PERIOD",
+            "SRC-ARITH-EVEN-NL-WALLS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-EVEN-NL-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Exact Manin, Fourier and mixed normal determinant controls, including the genus-14 matrix and imprimitive test. Uses the pinned N8.1 matrix utilities."
         }
       ]
     },
