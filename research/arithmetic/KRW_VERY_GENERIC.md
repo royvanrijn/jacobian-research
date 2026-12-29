@@ -3,9 +3,9 @@
 **Theorem KRG1 (Localized strong finiteness).**
 Fix \(p\ge11\) prime, \(N\ge1\) prime to \(p\), a \(p\)-adic embedding
 and \(m\ge1\). Take the normalized cuspidal newforms on \(\Gamma_1(N)\)
-of all weights whose residual representation \(\bar\rho\) of
-\(G_{\mathbb Q}\) is absolutely irreducible and, over a finite
-extension of the residue field, satisfies
+of all weights whose semisimplified residual representation
+\(\bar\rho\) of \(G_{\mathbb Q}\), after a finite residue field
+extension, satisfies
 \[
  \bar\rho|_{G_{\mathbb Q_p}}\simeq
  \begin{pmatrix}
@@ -14,7 +14,9 @@ extension of the residue field, satisfies
  \end{pmatrix},\qquad 2\le a\le p-5.                         \tag{1}
 \]
 Here \(\omega\) is the mod \(p\) cyclotomic character, \(\alpha,\beta\ne0\)
-and either extension type is allowed. Use the Tate-module convention
+and either local extension type is allowed. There is **no global
+irreducibility hypothesis**. Semisimplification above is global,
+before restricting to the decomposition group. Use the Tate-module convention
 with arithmetic Frobenius trace \(a_\ell\) at good primes.
 
 There are only finitely many **full** \(q\)-expansions in this set modulo
@@ -30,9 +32,19 @@ Write \(v(p)=1\). Literal precision \(v\ge m\) implies their precision
 \(v>m-1\). On this family the strong weight bound follows by choosing
 one newform for each class. Their weak weight and fixed-weight intersection
 finiteness assertions follow immediately, and the Galois trace assertion
-follows by density of good Frobenius classes and continuity (their §1.3).
+follows by density of good Frobenius classes and continuity (their §1.4).
 The unrestricted conjecture and a uniform bound on actual field degrees
 do not follow.
+
+There are two distinct reductions. To allow globally reducible
+systems we keep the boundary of the modular curve. Its inertia
+calculation gives the same two weights as the cuspidal part.
+To relax the local estimates, [KRG3](#transfer-with-projection-losses)
+allows displaced block bounds \(B(s)\) with
+\(\sum_j 2^j/B(2^j)=\infty\) and quantified projection losses.
+[Weighted shifts](#sharpness-for-abstract-blocks) show the limit of
+a criterion based on block size alone. [KRG4](#a-reduction-without-residual-hypotheses)
+reduces the unrestricted problem to separate tame Hecke operators.
 
 ## The local statement and strategy
 
@@ -575,6 +587,221 @@ of powers. Passing to limits yields
 \]
 Together with (10)–(12) this proves KRG2.
 
+## Transfer with projection losses
+
+The next result separates the use of small blocks from their construction.
+The key is to spend only part of the accuracy at a given depth. A block
+of size \(B\) allows the Gauss valuation of the variable to increase by
+\(u/B\) at a cost of at most \(u\) in the inverse. The cost of the
+projections is paid **once per depth**, independently of the number of
+blocks. We give the statement with maps to blocks so that one can also
+work without matching spectral cuts.
+
+**Theorem KRG3 (Transfer at successive depths).**
+Fix a finite extension \(E/\mathbb Q_p\). Consider any collection of
+finite-dimensional normed spaces over \(E\) with lattice norms and
+commuting contractions \((T_i)_{i\in I}\) on each. Call these the
+centres. All spaces have lattice norms, with the corresponding
+supremum norms in lattice bases after scalar extension. Centre
+dimensions may be unbounded. For each centre and each
+sufficiently large dyadic depth \(s=2^j\) suppose there are test spaces
+over \(E\), called blocks, with commuting contractions \((S_i)\) and
+dimensions at most \(B(s)\ge1\). All uniformity below includes the
+starting depth. The blocks may depend on the centre.
+
+For each \(s\), let \((V,A_i)\) be either the centre or **any one**
+of its blocks at any later depth \(t>s\). Require finitely many
+contractions \(F_b:V\to W_b\) to blocks at depth \(s\), independent
+of \(i\), with
+\[
+ \max_b\|F_b v\|\ge p^{-L_s}\|v\|,\qquad
+ \|F_b A_i-S_{b,i}F_b\|\le p^{-D_s}\quad(i\in I).              \tag{T1}
+\]
+Here \(L_s\ge0\). It suffices to test the first inequality over \(E\).
+One may instead start with individual joint eigenlines over finite
+extensions at the centres, using (T1) on those lines with the
+targets extended to the same fields.
+The **blocks** must still be defined over the fixed field.
+
+Suppose that along a sequence of available increasing depths there
+are positive rational increments \(h_s\) with divergent sum and
+\[
+ c_s=\sum_{u\le s}\big(B(u)h_u+L_u\big)<D_s,                 \tag{T2}
+\]
+where only selected depths enter the sum. At any precision \(m>0\),
+stop at the first selected depth \(s\) with \(\sum_{u\le s}h_u\ge m\).
+Every joint eigencharacter \((x_i)\) at a centre agrees to valuation
+at least \(m\) in **all** coordinates with one joint eigencharacter
+of a block at this depth. The latter generates an extension of \(E\)
+of degree at most \(B(s)\).
+
+In particular it suffices that, uniformly for large dyadic \(s\),
+\[
+ D_s\ge d s-O(1),\qquad L_s\le l s+O(1),\qquad
+ 0\le l<d,\qquad \sum_j\frac{2^j}{B(2^j)}=\infty .           \tag{T3}
+\]
+We take integer dimension bounds. To see this, choose a rational
+\(a>0\) and an integer \(q\ge1\) with
+\((l+a)/(1-2^{-q})<d\). Some residue class of \(j\bmod q\)
+retains divergence. There use \(h_s=as/B(s)\). The geometric
+sum bounds \(c_s\) by \((l+a)s/(1-2^{-q})+O(\log s)\), so deleting
+a finite prefix suffices. In particular \(B(s)=O(s\log s)\) works,
+even for a fixed positive fractional loss strictly below the available
+linear accuracy. No regularity of \(B\) is used.
+
+*Proof.* First restrict to finitely many indices. Fix the centre and
+its joint character, adjoin the eigenvalues, and use independent
+indeterminates \(Z_i\) of Gauss norm one. Write
+\(x=\sum Z_i x_i\), \(A=\sum Z_i A_i\), and similarly \(S_b\).
+The \(x_i\) are integral by contraction. Use the Gauss valuation with \(v(X-x)=r\) over the Gauss field
+in the \(Z_i\). The lower bound in (T1) persists. Indeed the matrix
+stacking the maps has full column rank, and its largest Smith exponent
+in valuation units is at most \(L_s\). Integral basis changes and their
+inverses remain isometries after extension. The error bound also
+persists for the generic linear combination.
+
+At \(r=0\), every inverse \((X-A)^{-1}\), including those on all
+blocks, has norm at most one by the integral adjugate and monic
+determinant. Inductively, just before depth \(s\) let \(r\) be the
+sum of the preceding increments and \(c\) the preceding cost
+(initially zero). The inverses on **all remaining blocks** have
+norm at most \(p^c\). On an \(s\)-block, increasing \(r\) by \(h_s\)
+gives
+\[
+             \|(X-S_b)^{-1}\|\le p^{c+B(s)h_s}.                \tag{T4}
+\]
+Indeed, in powers of \(X-x\) each adjugate entry can only decrease
+in norm. A coefficient realizing the old determinant norm loses
+at most \(B(s)h_s\) in the exponent. This uses the old bound on
+the quotient of the two norms, so there is no new cost proportional
+to the old radius.
+
+For a vector in any later block or at the centre, (T1) now gives
+\[
+ p^{-c_s}\|v\|\le\max_b\|(X-S_b)F_bv\|
+ \le\max\{\|(X-A)v\|,p^{-D_s}\|v\|\}.
+\]
+The strict inequality in (T2) eliminates the error term for nonzero
+vectors. This proves the claimed induction bound \(p^{c_s}\).
+Only finite-dimensional inverses were used.
+
+At the stopping step, suppose every character \((\xi_i)\) on the
+chosen blocks for the centre misses the required precision. By
+simultaneous triangularization, the determinants in (T4) are products
+of factors \(X-\sum Z_i\xi_i\). Each factor retains its norm on
+setting \(X=x\), since \(v(\sum Z_i(x_i-\xi_i))=\min_i v(x_i-\xi_i)<m\).
+The adjugate norms can only decrease under evaluation. Thus (T4)
+still holds, and the same lower bound at the centre contradicts
+the eigenvector. There are finitely many candidate full characters on
+the finitely many chosen blocks, even for infinite \(I\). Indeed
+their commuting algebras are finite-dimensional and generated by
+finite subfamilies. Triangularize the full algebras so that every
+character on a restricted tuple extends. If all full characters fail,
+one failing coordinate per candidate gives a finite contradiction.
+All conjugates over \(E\) occur on the same block, proving the degree
+bound. This proves KRG3.
+
+**A smaller degree parameter.** One can replace the dimension
+bound by a bound \(B(s)\) for the degree of the minimal polynomial
+of each generic linear combination on an \(s\)-block, for every
+finite subfamily. The blocks must still be finite-dimensional.
+Indeed, for the minimal polynomial \(q\) over \(E(Z_i)\),
+\(q(X)(X-S_b)^{-1}\) is polynomial by \(q(S_b)=0\) and the
+difference of powers. In (T4) use this numerator and \(q\) as
+denominator. All its roots are eigenvalues, so evaluation still
+works. For the degree conclusion choose a finite subfamily
+generating the block algebra. The distinct conjugates of a joint
+character give distinct generic linear factors of \(q\).
+Thus repeated copies of the same block cost nothing extra.
+
+**How to verify (T1).** On a fixed space suppose the commuting tuples
+at depth \(s\) approximate the centre to valuation \(D_s\), with
+\(D_s\) nondecreasing. Suppose they split into invariant blocks with
+projections of norm at most \(p^{L_s}\). Restrict the projections
+to the centre or any later block, with inherited norms, after scaling
+each projection to norm one. Before scaling at least one image has
+norm at least that of the vector, since the projections sum to one.
+The scaled maps have error at most \(p^{-D_s}\) by subtraction of
+the two tuples. This proves (T1). The scaling factors exist by the
+lattice norms. The tuples at different depths need not commute.
+
+In an ambient Banach space the same proof only needs, for each
+source in (T1), finitely many block projections commuting with the
+tuple at depth \(s\) whose unscaled images detect the source norm
+up to a factor
+\(p^{-e_s}\). Add \(e_s\) to the projection loss. For instance, a
+finite sum of such projections differing from the identity by norm
+less than one on the source gives \(e_s=0\). This requires neither
+a common rank at every depth nor a density assertion. One must still
+check detection on the later blocks, not just on the original line.
+
+Here is a sufficient minor estimate in the compact setting of
+(6)–(10). At a separating circle of slope parameter \(h\) put
+\(b_h=\min_n(v(C_n)-nh)\) for the **actual** Fredholm determinant.
+If for all sizes \(n\) and all minors at that point
+\[
+                 v(D_{R,C})-nh\ge b_h-\lambda_s,              \tag{T5}
+\]
+with \(\lambda_s\ge0\), the finite adjugate argument of (7) gives
+inverse norm at most \(p^{\lambda_s}\). Take the constant term as
+in (10) to bound the projection by the same number. It suffices
+even to bound the Gauss norm of the entire adjugate \(Q\) by
+\(p^{-b_h+\lambda_s}\). Use this only at the two ends of each
+chosen block. Differences of projections cost the maximum, so
+\(L_s=\lambda_s+e_s\) suffices when the operators vary to
+accuracy \(D_s\). This allows grouping consecutive slopes. It
+does not infer (T5) or detection from the polygon.
+
+## Sharpness for abstract blocks
+
+For every integer bound \(B(2^j)\ge1\) with **convergent** series in
+(T3), even contractive decompositions at accuracy \(D_s=s\) allow
+infinitely many centre eigenvalues modulo one fixed power of \(p\).
+These matrices need not come from a single analytic family or
+from modular forms.
+
+Write \(n_j\) for the greatest power of two at most
+\(\min_{i\ge j} B(2^i)\). These sizes divide one another, tend to
+infinity and satisfy
+\[
+ \sum_{j\ge1}\frac{2^j}{n_j}
+ \le 2\sum_{j\ge1}2^j\sum_{i\ge j}\frac1{B(2^i)}
+ \le 4\sum_{i\ge1}\frac{2^i}{B(2^i)}<\infty .
+\]
+For each \(J\) use the cyclic shift on \(n_J\) orthonormal vectors
+over \(\mathbb Q_p\), with arrow from \(i\) to \(i+1\) (cyclically)
+weighted by
+\[
+                p^{a_i},\qquad a_i=\sum_{j\le J,\ n_j\mid i}2^j,
+                   \qquad 1\le i\le n_J .
+\]
+At \(s=2^j\), \(j\le J\), erase the arrows leaving multiples of
+\(n_j\). The error has valuation at least \(s\), and the consecutive
+blocks have size \(n_j\). For \(j>J\) keep the whole matrix as
+one block. Every eigenvalue of the centre has valuation
+\(\sum_{j\le J}2^j/n_j\), by taking the \(n_J\)-th power.
+These valuations increase strictly to a finite limit. Choose an
+integer \(m\) with \(m-1\) larger than the limit. The ultrametric
+inequality separates eigenvalues from different \(J\) even at
+precision \(v>m-1\).
+
+Block dimensions alone are insufficient even with the divergent
+bound \(B(s)=s\). Take \(n_j=4^j\) in the construction and increase
+the wrap exponent \(a_{n_J}\) by \(n_J\). This adds one to every
+centre eigenvalue valuation. At \(s\le n_J\), erase multiples of
+\(n_j\) if \(j\le J\), and otherwise just erase the wrap. All chains
+now have length \(b\le s^2\). On each chain add the diagonal
+\(p^s(1,2,\ldots,b)\). This triangular perturbation still has
+accuracy \(s\) and splits into rational eigenlines. For \(s>n_J\)
+keep the centre as a single block of size at most \(s\).
+The projections need not be well conditioned. For example, on a
+chain of length \(b=4^j\), \(j\le J\), the entry from first to last
+of the projection for eigenvalue \(p^s\) is the product of the
+\(b-1\) internal arrow weights divided by
+\(\prod_{i=2}^b(p^s-i p^s)\), by polynomial interpolation.
+The numerator valuation is at most \(b\sum_{u<j}2^u/4^u<b\).
+The denominator has valuation at least \(s(b-1)\).
+
 ## Simultaneous approximation
 
 Fix a classical centre in the progression and a finite-slope vector
@@ -598,60 +825,29 @@ at most \(2Ms\), by differences of the nested contractive projections.
 Over the fixed finite field extension \(E\) the unit balls are free
 lattices with orthonormal bases (reduce an integral basis modulo the
 uniformizer in the ambient unit ball, using saturation).
-Neither the dimension of \(V_0\) nor the position of the cut enters
-the next estimate.
 
-For finitely many operators use indeterminates \(Z_i\) of Gauss norm
-one, \(T=\sum Z_i T_{0,i}\), \(T_s=\sum Z_i T_{s,i}\), and let
-\(x=\sum Z_i x_i\) for their simultaneous eigenvalues at the centre.
-The eigenvalues are integral by contraction. Adjoin the algebraic
-constants first. For the variable \(X-x\) use Gauss valuation
-\(j/(4M)\) at step \(j\), over the completed Gauss field in the
-\(Z_i\). Then
+Apply KRG3 on \(V_0\) with \(D_s=s-1,\ L_s=0,\ B(s)=2Ms\).
+At step \(j\ge1\) use \(s=2^{j+1}\) and \(h_s=1/(4M)\). Then
 \[
-            v((X-T)^{-1})\ge -c_j,\qquad c_j=2(2^j-1).         \tag{18}
+       \sum_{u\le s}h_u=j/(4M),\qquad
+       c_s=2(2^j-1)=s-2<s-1.                                \tag{18}
 \]
-At step zero use the monic determinant and integral adjugate.
-From \(j-1\) to \(j\), take \(s=2(c_{j-1}+2)=2^{j+1}\).
-Transfer the old estimate to \(T_s\) by (17) and the geometric
-series. On each block the valuation of the inverse drops by at most
-\(2Ms/(4M)=s/2\). Its adjugate entries can only improve and the
-valuation of the determinant increases by at most its degree times
-the step size, by taking a previously minimizing coefficient.
-Orthogonality gives total loss at most \(c_{j-1}+s/2=c_j<s-1\).
-Transfer back by (17), proving (18).
-
-At \(j=4Mm\) the shifted family has a simultaneous character
-\((\xi_i)\) on some block with
+At step \(4Mm\) one joint character \((\xi_i)\) on a displaced block
+therefore approximates the original eigenvalues \((x_i)\) with
 \[
                          v(x_i-\xi_i)\ge m\quad\text{for all }i. \tag{19}
 \]
-Indeed simultaneous triangularization over the algebraic closure
-factors every determinant into terms \(X-\sum Z_i\xi_i\), without
-needing integral triangularizing bases. If (19) fails for every
-character, each such factor has exactly its Gauss valuation on
-evaluation at \(X=x\), since \(v(\sum Z_i(x_i-\xi_i))=\min_i v(x_i-\xi_i)\).
-The adjugates can only improve. The shifted inverse at \(x\) would
-therefore have loss at most \(c_j\), giving an inverse for \(x-T\),
-which has a kernel. Moreover the joint character field over \(E\)
-has degree at most the block size, since all its distinct conjugate
-characters occur on the block (or apply conjugation to the generic
-linear factors).
-
-Choose one operator from each congruence class of matrix functions
-at precision \(m\) by (5). Congruent operators have congruent values
-on any common eigenvector of norm one, also on the shifted block.
-A diagonal character can be taken on a common eigenvector, by
-restricting to its simultaneous generalized space. Thus (19) works
-for the whole commuting family. More explicitly, on the finite block the
-operators generate a finite-dimensional commutative algebra, generated
-by a finite subfamily. Include these additional generators in a
-simultaneous triangularization refining the chosen generalized space.
-The resulting joint character has degree over \(E\) at most
+Its field has degree over \(E\) at most
 \[
                               4M\,2^{4Mm}.                      \tag{20}
 \]
-There are only finitely many possible reductions. For each degree
+
+By (5) choose finitely many representatives of the operator
+functions modulo \(p^m\) across all centres in this model.
+Congruent matrices have congruent values on a common eigenvector
+of norm one, so just the reductions at these representatives
+determine the full tuple. There are finitely many possibilities.
+For each degree
 \(d\) up to (20), keep one monic lift for each coefficient tuple of
 degree \(d\) over \(\mathcal O/p^{md}\). At an integral root of the
 original polynomial its lift has valuation at least \(md\), so some
@@ -668,8 +864,9 @@ with the full Betti homology (both signs) and principal congruence
 levels \(K_t\) at \(p\). For the tame group \(K^p\) take the integral
 matrices invertible away from \(p\) with first column \((1,0)^t\)
 modulo \(N\). Its determinant-one group gives \(\Gamma_1(N)\).
-We recall the argument
-for the particular properties needed here. In the indefinite case
+Example 8.4 assumes
+absolute irreducibility. We use its tower and prove the needed
+properties below for (1) without that assumption. In the indefinite case
 the freeness needed for the tower is freeness on the upper and lower
 half-planes. The literal trivial-intersection description of neatness
 in Example 8.4 would exclude even the infinite torsion-free congruence
@@ -678,8 +875,7 @@ groups. We use that \(\Gamma_1(N)\) is torsion-free and has no central
 \(N\). The open curves at each principal level give finite free
 \(K/K_t\)-covers of the base, including all determinant components.
 
-Localize at the non-Eisenstein system of good Hecke eigenvalues of
-an absolutely irreducible \(\bar\rho\) as in (1), with residue field
+Localize at the good Hecke traces of \(\bar\rho\) in (1), with residue field
 enlarged to contain those values. Use inverse double cosets as in
 LTXZ §1.28, with the classical \(T_\ell\) normalization. Let
 \[
@@ -713,10 +909,21 @@ Here are the projectivity and specialization details.
     \Rightarrow H^{i+j}(Y,D)\)
    the good operators act by precomposition with the lifted
    correspondences. The \(H_0\) row vanishes on localization.
-   On components \(T_\ell\) acts by \(\ell+1\) times determinant
-   translation, giving only sums of two residual characters, excluded
-   by Chebotarev and absolute irreducibility. The same holds for
-   Ext from \(H_0\), since annihilators in the source still act by zero.
+   Indeed the components are indexed by determinants modulo
+   \(p^t\), by strong approximation and the full tame determinant.
+   On \(H_0\) the operator \(T_\ell\) acts by \(\ell+1\) times
+   determinant translation (by \(\ell\) on the component labels
+   obtained by clearing the denominator of the inverse coset). Each residual
+   character of the translation group factors through
+   \(\mathbb F_p^\times\), since the kernel is a \(p\)-group.
+   Even allowing generalized eigenspaces, the good eigensystems
+   therefore have the form \(\ell^u(1+\ell)\) for a fixed \(u\)
+   modulo \(p-1\). Chebotarev would give inertia exponents
+   \(u,u+1\), impossible in (1). Here and below equal residual
+   traces determine the semisimplification, since \(p>2\) gives
+   the determinant from the traces of \(g,g^2\), and we use
+   Brauer–Nesbitt. The exclusion holds also for Ext from \(H_0\),
+   since annihilators in the source still act by zero.
    Thus the localized \(H_1\) represents localized \(H^1\) and its
    \(\operatorname{Ext}^1\) to every simple module vanishes. It is
    projective. Indeed in a finite projective cover over this semiperfect
@@ -749,16 +956,9 @@ Here are the projectivity and specialization details.
    degree \(d\) polynomials is the symmetric power on row vectors,
    giving the local system from \(R^1\) by inverse action as in
    LTXZ §1.28. We detail the identification of double cosets below.
-   At \(K\) there is no noncuspidal contribution after localization. The boundary has only Eisenstein systems (on cusp
-   stabilizer cohomology the two triangular double-coset contributions
-   give characters times \(1,\ell^{d+1}\) at good primes).
-   Equivalently, one can see this last exclusion without a boundary
-   computation. Pull back to Iwahori level by the injective
-   characteristic-zero restriction, split by transfer divided by
-   \(p+1\). There the full Eichler–Shimura formula includes just
-   holomorphic modular forms and conjugate cusp forms, and the
-   Eisenstein eigenvalues are sums of two characters with the indicated
-   powers, including in weight two.
+   At \(K\) we use parabolic cohomology for the cusp forms
+   and retain the boundary quotient. At \(I\) we need only
+   existence of the classical cuspidal systems.
 
 **Double cosets on the classical subspace.** Use the upper half-plane
 coordinate with the usual fractional linear left action. On right
@@ -810,36 +1010,92 @@ representatives are exactly the preceding triangular matrices with
 only used for existence of eigenvectors in characteristic zero.
 No integral estimate uses its inverse.
 
-We check the list of possible simple \(K\)-quotients directly.
-For \(\sigma_{d,e}\), \(0\le d\le p-1\), any nonzero quotient lifts
-by projectivity to a nonzero map into the integral symmetric power
-twisted by \(\det^e\). On the base curve the twist multiplies the
-good \(T_\ell\) action by \(\ell^e\), since each positive determinant
-representative has determinant \(\ell\) in the polynomial action.
-Equivalently the inverse finite-adelic double coset has determinant
-\(\ell^{-1}\) at \(\ell\), made a unit by multiplying by the rational
-\(\ell\), giving component \(\ell\) at \(p\). The twist is trivial
-on the determinant-one arithmetic group. Thus a characteristic-zero
-cuspidal system of weight \(d+2\), twisted by the \(e\)-th cyclotomic
-power, reduces to \(\bar\rho\) up to semisimplification by good
-Frobenius comparison. Use here the decomposition into characteristic-zero
-systems in the localized Hom space, including oldforms.
+**Boundary at tame level.** For the \(K\)-level argument it suffices
+to know the action on the quotient by parabolic cohomology at
+primes \(\ell\nmid Np\) with \(\ell\equiv1\bmod N\). In weight
+\(d+2\) it is scalar
+\[
+                               1+\ell^{d+1}.                     \tag{B}
+\]
+We give the calculation to include weight two and avoid any
+semisimplicity assumption on the full cohomology.
 
-By the Deligne and Fontaine–Edixhoven alternatives as stated in
-[Buzzard–Gee, Theorem 1.2(2)–(3)](https://www.ma.imperial.ac.uk/~tsg/Index_files/slopes.pdf#page=2),
-the nonordinary case in weights \(2,\ldots,p+1\) has irreducible
-local reduction and is impossible. In the ordinary case the residual
-inertia characters have exponents \(e,d+1+e\). Their unordered pair
-must be \(b,a+1+b\). The very generic range forces exactly (2),
-since neither difference is \(0,1,-1\) modulo \(p-1\).
-Multiplicity zero for one of the two weights causes no difficulty.
-This argument also proves finiteness of the possible residual systems
-at fixed tame level. Each nonzero localization supplies a simple
-quotient, and only finitely many weights \(d+2\), twist residues
-and characteristic-zero systems in those weights occur. Conversely
-a form under consideration gives a nonzero localization by the Hom
-comparison. This verifies the hypotheses used above without requiring
-a multiplicity-one assertion or a deformation-ring action on \(H\).
+Work in characteristic zero and put \(\Gamma=\Gamma_1(N)\). By
+[Edixhoven §5.1, after (5.1.3)](https://arxiv.org/pdf/math/0312019#page=20),
+restriction to the cusp stabilizers has parabolic kernel. At a cusp
+\(g\infty\), \(g\in\mathrm{SL}_2(\mathbb Z)\), use coordinates
+transported by \(g\), writing \(n(x)\) for upper unipotent translation
+by \(x\). Restrict further to the translation \(n(N\ell)\). This
+detects the restriction because the subgroup has finite index and
+we are in characteristic zero. In the coinvariants of polynomials
+of degree at most \(d\) the top coefficient is a coordinate. Indeed
+differences by any nonzero translation span precisely the polynomials
+of degree less than \(d\). On any positive multiple of the cusp
+width the top coefficient of a cocycle value is proportional to the
+translation length, by the cocycle identity.
+
+In these coordinates use the representatives
+\[
+ A_j=\begin{pmatrix}1&Nj\\0&\ell\end{pmatrix}\quad(0\le j<\ell),
+ \qquad A_\infty=\begin{pmatrix}\ell&0\\0&1\end{pmatrix}.
+\]
+Their conjugates \(gA_i g^{-1}\) are integral of determinant \(\ell\),
+identity modulo \(N\), and have distinct kernels modulo \(\ell\),
+so give all \(\ell+1\) left cosets. For diagonal entries \(u,v\)
+of \(A_i\) one has
+\(A_i n(N\ell)=n(N\ell u/v)A_i\), with both lengths multiples of
+\(N\). Thus the coset permutation at this translation is identity.
+In the cocycle formula the corresponding term evaluates on the new
+translation and acts on the value by \(A_i\), as also follows by
+lifting the cusp loop in the double coset calculation above.
+The top coefficient is multiplied by \((u/v)u^d\), including the
+length change. Summing gives (B). This determines the scalar on
+the quotient even if the boundary restrictions satisfy relations.
+
+**Simple \(K\)-quotients.** For \(\sigma_{d,e}\), \(0\le d\le p-1\),
+any nonzero quotient lifts by projectivity to a nonzero map into
+the integral symmetric power twisted by \(\det^e\). Take a
+nonnegative representative of \(e\). On the base curve the twist
+multiplies the good \(T_\ell\) action by \(\ell^e\), since each
+positive determinant representative has determinant \(\ell\) in
+the polynomial action. The twist is trivial on the determinant-one
+arithmetic group. Thus some characteristic-zero system in this
+twisted cohomology reduces to the prescribed good traces. Indeed
+the nonzero localized Hom lattice is torsion-free, and over a
+splitting field the commuting good operators have joint composition
+factors. Such a factor occurs in the parabolic part or in the
+boundary quotient.
+
+* In the parabolic part, a cuspidal system of weight \(d+2\), possibly
+  old, twisted by the \(e\)-th cyclotomic power, reduces to
+  \(\bar\rho\) up to semisimplification by good Frobenius comparison.
+  By the Deligne and Fontaine–Edixhoven alternatives as stated in
+  [Buzzard–Gee, Theorem 1.2(2)–(3)](https://www.ma.imperial.ac.uk/~tsg/Index_files/slopes.pdf#page=2),
+  the nonordinary case in weights \(2,\ldots,p+1\) has irreducible
+  local reduction and is impossible. In the ordinary case the residual
+  inertia exponents are \(e,d+1+e\).
+* In the boundary quotient (B) gives traces
+  \(\ell^e+\ell^{d+1+e}\) for \(\ell\equiv1\bmod N\).
+  Chebotarev in the compositum of the residual field cut out by
+  \(\bar\rho\) with \(\mathbb Q(\mu_{Np})\) gives the same trace
+  identity on inertia at \(p\). Indeed every such inertia element
+  fixes \(\mu_N\), so its conjugacy class can be tested using these
+  primes. Distinct characters of \(\mathbb F_p^\times\) are linearly
+  independent over \(\overline{\mathbb F}_p\) and \(p>2\). Hence
+  the same unordered exponents \(e,d+1+e\) occur.
+
+In both cases the pair must be \(b,a+1+b\) modulo \(p-1\).
+The very generic range forces exactly (2), since neither difference
+is \(0,1,-1\) modulo \(p-1\). Multiplicity zero for one of the
+two weights causes no difficulty. This argument also proves
+finiteness of the possible residual systems at fixed tame level.
+Every nonzero localization supplies a simple quotient, and only
+finitely many weights \(d+2\), twist residues and characteristic-zero
+systems in **full** cohomology in those weights occur. Conversely
+a form under consideration of weight at least two gives a nonzero
+localization by the Hom comparison at \(I\) and stabilization below.
+This verifies the hypotheses used above without requiring a
+multiplicity-one assertion or a deformation-ring action on \(H\).
 
 ## The full expansions
 
@@ -881,6 +1137,35 @@ retaining all coefficients prime to \(q_i\). Equivalently only ask
 for the operators away from \(q_i\) there. The two finite lists of
 restricted systems together determine the expansion by multiplicativity
 at coprime indices. This proves KRG1.
+
+## A globally reducible example
+
+At level one and \(p=691\) the residual system of \(\Delta\)
+is \(1\oplus\omega^{11}\), so (1) holds with \(a=10,b=0\).
+Indeed the normalized level-one Eisenstein series satisfy
+\(691(E_4^3-E_{12})=432000\Delta\), by their first coefficients
+and the one-dimensional cusp space. Since
+\(691E_{12}=691+65520\sum_{n\ge1}\sigma_{11}(n)q^n\), reduction
+gives Ramanujan's congruence, hence the residual assertion by
+good Frobenius comparison.
+
+This example persists through all weights \(12+690t\), \(t\ge0\).
+The series \(E_{690}\) is \(691\)-integral and congruent to one.
+Indeed the Bernoulli recursion
+\(\sum_{i=0}^n\binom{n+1}{i}B_i=0\) for \(n\ge1\)
+gives integrality through \(n=689\) and
+\(691B_{690}\equiv-1\bmod691\), so use the Fourier multiplier
+\(-1380/B_{690}\). The form \(\Delta E_{690}^t\) reduces to a
+nonzero eigenvector for all good primes by the Fourier Hecke formula.
+Use the lattice of forms integral in their \(q\)-expansions, so
+reduction embeds into series. The corresponding local factor of the
+finite integral good Hecke algebra acting on this lattice is
+nonzero and torsion-free, hence survives in characteristic zero.
+The full Hecke algebra preserves this nonzero summand, so a
+simultaneous eigenform there gives the asserted residual system.
+All level-one cusp eigenforms are new. KRG1 thus applies
+at every precision across an unbounded set of weights with globally
+reducible residual representation.
 
 ## A fixed level for infinitely many primes
 
@@ -937,14 +1222,129 @@ starts at least at \(k-1\). Apply slope inclusion from (9).
 Thus even the finite slopes in this one residual system are
 unbounded.
 
+## A reduction without residual hypotheses
+
+**Theorem KRG4 (Separate Hecke operators suffice).**
+Fix any prime \(p\) and \(N\) prime to \(p\), and any subset of the
+normalized cuspidal newforms on \(\Gamma_1(N)\) across all weights.
+At every literal precision \(m\ge1\)
+there is a finite list of primes \(\ell\ne p\), depending only on
+\(N,p,m\), such that finiteness of the values of each \(a_\ell\)
+modulo \(p^m\) separately implies finiteness of the full expansions
+to that precision. In particular it suffices to realize KRG3
+separately for each fixed \(\ell\ne p\), uniformly in the forms
+being studied. The fields, spaces and estimates can depend on
+\(\ell\), and the approximations need not be simultaneous.
+
+Here is a proof on a single tame modular curve. It is related to
+the finite Hecke quotient in
+[KRW §2.7, Lemma 7, Proposition 8 and Lemma 9](https://arxiv.org/pdf/1408.3249#page=12).
+We use the integral cocycle matrices directly, and also bound \(T_p\)
+on them. First suppose \(N\ge5\), and take \(k=d+2\ge2\).
+Use the same parabolic comparison and right polynomial convention
+as in the modular input. Choose \(r\) generators for \(\Gamma_1(N)\).
+A cocycle is determined by its \(r\) values. For each prime \(\ell\),
+the coset formula defines an integral operator on the ambient space
+of \(r\) polynomials of degree at most \(d\), preserving cocycles and
+coboundaries. In detail, for each generator \(\gamma\) write
+\(A_i\gamma=\gamma_i A_{j(i)}\) using the left representatives
+of determinant \(\ell\). The output is the sum of the values at
+\(\gamma_i\) acted on by \(A_{j(i)}\), for the convention
+\(c(gh)=c(g)|h+c(h)\). This follows by the cocycle identity, or
+by lifting paths. Expand each \(\gamma_i\) in a fixed word in the
+generators and inverses, independently of \(d\). This defines
+the claimed extension also on arbitrary input tuples. In particular
+the classical systems occur on a subquotient. Here \(p\) plays
+no role in the choice of tame-level cosets, including for \(\ell=p\).
+
+For \(\ell\ne p\), each of the \(r^2\) entries is the action of
+a finite integral sum of matrices in \(\mathrm{GL}_2(\mathbb Z_p)\),
+independent of \(d\). Reducing this sum in the group ring of
+\(\mathrm{GL}_2(\mathbb Z/p^m)\) over \(\mathbb Z/p^m\) suffices
+for its action to precision \(m\) in **every** symmetric degree.
+Choose one prime per resulting matrix of group-ring elements. Equal
+reductions induce congruent actions on the saturated subquotient
+lattices. Indeed the difference divided by \(p^m\) preserves the
+ambient lattice and the rational subspaces defining the subquotient.
+On a common eigenvector of norm one the eigenvalues are congruent.
+This includes the tame bad primes.
+
+For \(\ell=p\), each of the \(r(p+1)\) terms on generator outputs
+ends with the action of a determinant-\(p\) representative. By
+integral Smith form its symmetric power has elementary divisors
+\(1,p,\ldots,p^d\). Thus the ambient matrix is within valuation
+\(2m\) of an integral matrix of rank at most \(R=2mr(p+1)\).
+Every size \(j>R\) minor has valuation at least \(2m(j-R)\)
+by multilinearity in the columns. If \(j>0\) eigenvalues have
+valuation less than \(m\), counting multiplicity, the coefficient
+of index \(j\) in the reverse characteristic polynomial has
+valuation less than \(mj\), by the unique product of least valuation.
+Consequently \(j<2R\). Every \(a_p\) visible to precision \(m\)
+has all its conjugates among these eigenvalues. The monic-lift
+argument following (20) proves finiteness for \(a_p\).
+
+There are finitely many nebentypus characters. For integers \(u\) prime
+to \(p\), all the powers \(u^{k-1}\bmod p^m\) are determined by
+\(k-1\bmod\varphi(p^m)\). For \(u=p\) the powers
+eventually vanish. Hence the prime-power recurrences and
+multiplicativity determine only finitely many expansions. Add
+weight one separately. For \(N<5\) use the two auxiliary levels
+as above, choosing representatives away from the auxiliary prime at
+each level. This proves KRG4.
+
+Thus one possible sufficient input at any prime is the following
+purely finite-dimensional estimate. For each fixed \(\ell\ne p\)
+on the required classical Hecke subquotients, approximate the
+single operator to accuracy \(s-O(1)\) in lattice norm by operators
+split over a fixed finite extension of \(\mathbb Q_p\) into invariant
+blocks of minimal polynomial degree \(O(s\log s)\) with projection
+norms at most \(p^{(1-\epsilon)s}\) for some
+\(\epsilon>0\). Apply (T1)–(T3) and the minimal polynomial variant.
+Alternatively one can verify (T1) directly. These are **open inputs** beyond
+the instances proved here. Congruence of two actions in the group
+ring gives the finite list, but gives no such block splitting.
+
+For precision \(m\), KRG3 would give a uniform bound on the degrees
+of approximants to each of the finitely many required \(a_\ell\).
+Apply the monic-lift argument separately at each prime, then KRG4.
+Thus it suffices to establish (T1)–(T2) on forms outside KRG1,
+including small primes. Union with KRG1 would give literal finiteness
+and hence KRW Conjecture 1. This implication imposes no requirement
+that the test blocks themselves consist of classical systems.
+
+### Comparison with slope results
+
+[Bergdall–Pollack, arXiv:2609.12281v2, Theorems A and B](https://arxiv.org/pdf/2609.12281#page=4)
+compare the ordered slopes of local ghost series and combine global
+slope lists. Theorem A orders the local slopes in opposite directions at odd
+and even indices and allows ratios \(\omega^{\pm2}\) in its
+generic range. Theorem B and its [§8.3 application](https://arxiv.org/pdf/2609.12281#page=47)
+assume global irreducibility and exclude these ratios as well as
+\(1,\omega^{\pm1}\). The slope inequalities do not bound (T5),
+as the triangular example after (7) shows. For KRG1 the global
+hypothesis is removed by the homology and boundary arguments,
+independently of the direct-sum slope comparison.
+
+[LTXZ §§5–6](https://arxiv.org/pdf/2302.07697#page=54) control
+arbitrary minors by interpolation and cofactor expansion. The
+restriction in Proposition 5.5(1) enters already in the halo
+estimate (Remarks 2.9 and 5.15). For the transfer one could instead
+bound the adjugate relative to the actual determinant at selected
+circles, prove a divergent size bound for the resulting groups and
+verify detection. A bound on the loss growing with the **position**
+of a block would require a new uniformity argument. In particular
+a logarithm of the slope index cannot simply be substituted for a
+logarithm of the displacement depth.
+
 ## Scope of review
 
 The proof is analytic and algebraic. No finite computation is an input.
 Independent review should check the two-sided norm in (9), Taylor
 coefficient bounds before substituting shifts, both degree lists
-in (11), the distances to the holes in (13)–(16), and the modular
-tower conventions at the bad primes. The result gives no assertion
-for globally reducible systems, irreducible local systems or the
-excluded inertia differences. A replacement for the primitive
-all-minor estimate and the corresponding control of cuts would be
-needed to apply this argument beyond its hypotheses.
+in (11), the distances to the holes in (13)–(16), the later-block
+quantifier in (T1), the specialization in (T4), the component and
+cusp actions including (B), and the cochain bounds in KRG4.
+KRG1 still assumes \(p\ge11\) and (1). In particular it does not
+settle the locally irreducible case or the exceptional inertia
+differences. KRG3 and KRG4 provide sufficient conditions for further
+cases. Unrestricted KRW Conjecture 1 remains open here.
