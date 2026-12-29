@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 373 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 375 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70191,6 +70191,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 
 **Authored scope assessment:** An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
+
+**Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -122290,6 +122292,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Imports genus-six nonvanishing and pairing ranks, with the notebook normalization. The Mayer–Vietoris test is existential. No signed intersection bound for all primes.
 
+### ARITH-WEIL-PRYM-THETA
+
+[Labelled homomorphism theta sums on triple-cover Pryms](arithmetic/WEIL_PRYM_THETA.md)
+
+**Exact scope:** Over C for n≥2 the two differences of lifted canonical cycles in WT2 give a basis of the integral Weil plane in the norm-one coefficient for endomorphisms congruent to 1 modulo 3. Dropping labels kills the fibre series for 3∤n. The enlarged cohomological theta vector has weight 2n+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The cycle input is geometric. HT on moduli supplies no fibre cycles. The CPython 3.12.3 checks test lattice arithmetic at n=2,3,4 and norms through 36 only.
+
+### ARITH-WEIL-PRYM-INTEGRAL
+
+[Integral Hodge classes on very general triple-cover Pryms](arithmetic/WEIL_PRYM_THETA.md)
+
+**Exact scope:** In every codimension on the connected Prym of a very general connected étale cyclic triple cover of smooth complex curves of base genus n+1≥3 every integral Hodge class is algebraic. The indicated saturated lattices (1) and (6) are algebraic for every such cover. No classification at special points or assertion on powers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal geometric proof. The checker only tests the exterior lattice and scalar sums. The monodromy and cycle arguments need independent review.
+
+### ARITH-WEIL-PRYM-TRANSPORT
+
+[Integral transport on the fourfold and sixfold Prym lattices](arithmetic/WEIL_PRYM_THETA.md)
+
+**Exact scope:** For n=2,3 on the full connected Weil domain with integral module I⊗ℤ²ⁿ, I the triple-cover augmentation lattice, dot product times symplectic polarization and cyclic action, (1) and (6) are algebraic everywhere. The integral Hodge conjecture follows on a very general member. No integral transfer to a different lattice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Dominance and specialization from a dense open with representatives. No variational theorem from one CM fibre and no higher-dimensional dominance assertion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -122567,6 +122611,8 @@ Tracked obligations from the catalogue:
 | ARITH-TRACE-ORDER-JOINT-PAIRWISE-DEPTH | claim | proved / partial | The exact joint denominator exponent lies between the largest pair projection exponent and the sum of the pair exponents. In the monogenic order with roots 0 and ell^a u_1,...,ell^a u_s for distinct unit u_j, every individual depth is a and the joint depth is sa. Its determinant-restricted general linear group has full residual image and generates the order by traces. | [arithmetic/ABC_FREY_JOINT_DIVISION_FIELDS.md](arithmetic/ABC_FREY_JOINT_DIVISION_FIELDS.md): Recovering the joint intersection from the denominator, (DF5) |
 | ARITH-TWO-SHIFT-OVERLAP-CHARACTER-REGION | claim | proved / complete | If the nonzero shifts a,b generate a finite abelian group H of order N and 0<=s<=N/2, two upper budgets B_d for \|A intersect (A+d)\| with \|A\|=s are simultaneously attainable iff a single character satisfies N\|\|psi(d)\|\|>=s-B_d for d=a,b. Complement and coset allocation give the other finite cases. | [arithmetic/TWO_SHIFT_OVERLAP_CHARACTER_BOUNDS.md](arithmetic/TWO_SHIFT_OVERLAP_CHARACTER_BOUNDS.md): The exact finite feasible region, equations (1) and (2), signed-dual orientation and filled-fibre converse |
 | ARITH-WEIERSTRASS-SEPTIC-REDUCIBILITY-AND-TWO-TORSION | claim | proved / partial | For a smooth genus-three curve y²=f(t) with f squarefree of degree seven over Q, the septic is reducible over Q if and only if the Jacobian has a nonzero rational point of order two. Thus exact full torsion C3³ requires an irreducible septic. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, finite branch subsets and pole orders at W |
+| ARITH-WEIL-HOM-OBSTRUCTION | claim | proved / partial | For a complex Weil 2n-fold A with n≥2 and endomorphism algebra the acting imaginary quadratic field, divisors, Hom graphs, classes on factors disjoint from A up to isogeny and the operations in WT1 have zero Weil projection on A. With full special unitary Hodge group the same holds allowing arbitrary cycle inputs of dimension or codimension <n on abelian products. | [arithmetic/WEIL_PRYM_THETA.md](arithmetic/WEIL_PRYM_THETA.md): WT1, scalar action, balanced Hodge circle and auxiliary factors |
+| ARITH-WEIL-PRYM-LATTICE | claim | proved / partial | For every connected étale cyclic triple cover of complex curves with base genus n+1≥3, the three translated Abel cycles on the connected Prym generate the saturation of the polarization line plus the Weil plane in degree 2n. Their differences generate the integral plane with Gram matrix (−1)ⁿ3ⁿ⁻¹ times [[2,1],[1,2]]. The sum and differences together have index three. | [arithmetic/WEIL_PRYM_THETA.md](arithmetic/WEIL_PRYM_THETA.md): WT2 (1)–(4), ordered products, normal bundle and saturation |
 | ARITH-WR1-CUBIC-FOURIER-MATRIX-AND-TORSION-COORDINATES | claim | proved / partial | In the common split model the conjugate twist isomorphisms give the matrix (zeta_3^(ij)). Its conjugate transpose composes to three. On the basis (0,sqrt(b)), (c,sqrt(-3b)) with c³=−4b, zeta_3 acts by a unipotent transvection. | [arithmetic/ABC_CUBIC_TANGENT_WEIL_RESTRICTION_SELMER.md](arithmetic/ABC_CUBIC_TANGENT_WEIL_RESTRICTION_SELMER.md): Theorem WR1, matrix and torsion basis calculations |
 | ARITH-ZETA-SIXTH-FIXED-PROBE-POWER-BARRIER | claim | proved / partial | For the exact-replacement symmetric-probe construction, fixed M=J+ell,m<=J and finite positive group counts s1,s2 give residual R=Q1+Q2-Q1Q2 with ideal norm at least binom(M,m)^(-s1-s2)>0 at zero frequency. Uniform replacement errors preserve half the bound. This excludes power decay from only enlarging primes in that construction; redesigned kernels remain outside scope. | [arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md](arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md): Section 9.3, Proposition FixedProbePowerBarrier and SM.23; [arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf](arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf): Theorem 4.1 proof, equations 4.21-4.26 and exceptional-pair formula |
 | ARITH-ZETA-SIXTH-INVARIANT-PRECISION-OBSTRUCTION | claim | proved / partial | For X=T^(3/2), any bank prime set P up to exp(log(X)^(2/5)) admits a_X(n)=exp(-sqrt(logX))*n_(P-prime)^(3iT/2), exactly bank-invariant and smaller than every fixed log power, whose smooth Dirichlet polynomial has energy at least delta^2 X/(log y)^6, exceeding Tlog^9T. General coefficient information obstruction, not an arithmetic d3 counterexample. | [arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md](arithmetic/SIXTH_ZETA_MOMENT_AVERAGED_DIVISOR_REMAINDER.md): Section 9.2, Proposition InvariantMomentPrecisionObstruction and SM.22 |
@@ -125868,6 +125914,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN** (verification; open): Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.
 - **GOAL-ARITH-LEHMER-NONVANISHING** (mathematical; open): For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).
 - **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.
+- **GAP-ARITH-WEIL-EIGHT-INTEGRAL** (mathematical; open): For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?
+- **VERIFY-ARITH-WEIL-PRYM** (verification; open): Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.
 
 Tracked obligations from the catalogue:
 
@@ -126169,6 +126217,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN — verification; open.** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md)
 - **GOAL-ARITH-LEHMER-NONVANISHING — mathematical; open.** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 - **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+- **GAP-ARITH-WEIL-EIGHT-INTEGRAL — mathematical; open.** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_PRYM_THETA.md)
+- **VERIFY-ARITH-WEIL-PRYM — verification; open.** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md)
 
 ## Combinatorics
 

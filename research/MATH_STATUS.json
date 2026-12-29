@@ -182936,6 +182936,92 @@
             }
           ],
           "verification_note": "Imports genus-six nonvanishing and pairing ranks, with the notebook normalization. The Mayer–Vietoris test is existential. No signed intersection bound for all primes."
+        },
+        {
+          "id": "ARITH-WEIL-PRYM-THETA",
+          "title": "Labelled homomorphism theta sums on triple-cover Pryms",
+          "state": "proved",
+          "scope": "Over C for n≥2 the two differences of lifted canonical cycles in WT2 give a basis of the integral Weil plane in the norm-one coefficient for endomorphisms congruent to 1 modulo 3. Dropping labels kills the fibre series for 3∤n. The enlarged cohomological theta vector has weight 2n+1.",
+          "canonical_source": "arithmetic/WEIL_PRYM_THETA.md",
+          "checker": "arithmetic/check_weil_prym_theta.py",
+          "artifact_hash": "sha256:c41244e2e7e9c99024ba54ad50b2183f1b9fb184cb76c5385b2d2982514b35a0",
+          "evidence": [
+            "arithmetic/check_weil_prym_theta.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+              "locator": "WT3 (5), unit orbits and shifted Poisson formula"
+            },
+            {
+              "path": "arithmetic/check_weil_prym_theta.py",
+              "sha256": "c41244e2e7e9c99024ba54ad50b2183f1b9fb184cb76c5385b2d2982514b35a0",
+              "locator": "Finite exterior lattice and Eisenstein norm tests for n = 2, 3, 4 only"
+            }
+          ],
+          "verification_note": "The cycle input is geometric. HT on moduli supplies no fibre cycles. The CPython 3.12.3 checks test lattice arithmetic at n=2,3,4 and norms through 36 only."
+        },
+        {
+          "id": "ARITH-WEIL-PRYM-INTEGRAL",
+          "title": "Integral Hodge classes on very general triple-cover Pryms",
+          "state": "proved",
+          "scope": "In every codimension on the connected Prym of a very general connected étale cyclic triple cover of smooth complex curves of base genus n+1≥3 every integral Hodge class is algebraic. The indicated saturated lattices (1) and (6) are algebraic for every such cover. No classification at special points or assertion on powers.",
+          "canonical_source": "arithmetic/WEIL_PRYM_THETA.md",
+          "checker": "arithmetic/check_weil_prym_theta.py",
+          "artifact_hash": "sha256:c41244e2e7e9c99024ba54ad50b2183f1b9fb184cb76c5385b2d2982514b35a0",
+          "evidence": [
+            "arithmetic/check_weil_prym_theta.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+              "locator": "WT4, (6), handle twists and bounded Hodge pairs"
+            },
+            {
+              "path": "arithmetic/check_weil_prym_theta.py",
+              "sha256": "c41244e2e7e9c99024ba54ad50b2183f1b9fb184cb76c5385b2d2982514b35a0",
+              "locator": "Finite exterior lattice and Eisenstein norm tests for n = 2, 3, 4 only"
+            }
+          ],
+          "verification_note": "Internal geometric proof. The checker only tests the exterior lattice and scalar sums. The monodromy and cycle arguments need independent review."
+        },
+        {
+          "id": "ARITH-WEIL-PRYM-TRANSPORT",
+          "title": "Integral transport on the fourfold and sixfold Prym lattices",
+          "state": "proved",
+          "scope": "For n=2,3 on the full connected Weil domain with integral module I⊗ℤ²ⁿ, I the triple-cover augmentation lattice, dot product times symplectic polarization and cyclic action, (1) and (6) are algebraic everywhere. The integral Hodge conjecture follows on a very general member. No integral transfer to a different lattice.",
+          "canonical_source": "arithmetic/WEIL_PRYM_THETA.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+              "locator": "WT5 (7), the quartic and bidegree (3,3) curves and specialization over a normalized curve"
+            }
+          ],
+          "verification_note": "Dominance and specialization from a dense open with representatives. No variational theorem from one CM fibre and no higher-dimensional dominance assertion."
         }
       ],
       "open_questions": [
@@ -184726,6 +184812,18 @@
           "kind": "verification",
           "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
+        },
+        {
+          "node": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+          "kind": "mathematical",
+          "question": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
+          "source": "arithmetic/WEIL_PRYM_THETA.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-PRYM",
+          "kind": "verification",
+          "question": "Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.",
+          "source": "arithmetic/WEIL_PRYM_THETA.md"
         }
       ],
       "scope_notes": [
@@ -185027,7 +185125,8 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open."
+        "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -185511,7 +185610,9 @@
         "VERIFY-ARITH-GENUS-TWO-P2",
         "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
         "GOAL-ARITH-LEHMER-NONVANISHING",
-        "VERIFY-ARITH-LEHMER-GEOMETRY"
+        "VERIFY-ARITH-LEHMER-GEOMETRY",
+        "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+        "VERIFY-ARITH-WEIL-PRYM"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -551139,6 +551240,78 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type."
+      },
+      {
+        "id": "ARITH-WEIL-HOM-OBSTRUCTION",
+        "title": "A weight obstruction for fibrewise homomorphism constructions",
+        "scope": "For a complex Weil 2n-fold A with n≥2 and endomorphism algebra the acting imaginary quadratic field, divisors, Hom graphs, classes on factors disjoint from A up to isogeny and the operations in WT1 have zero Weil projection on A. With full special unitary Hodge group the same holds allowing arbitrary cycle inputs of dimension or codimension <n on abelian products.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_PRYM_THETA.md",
+            "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+            "locator": "WT1, scalar action, balanced Hodge circle and auxiliary factors"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-PRYM-LATTICE",
+        "title": "Three integral cycles from the lifted canonical system",
+        "scope": "For every connected étale cyclic triple cover of complex curves with base genus n+1≥3, the three translated Abel cycles on the connected Prym generate the saturation of the polarization line plus the Weil plane in degree 2n. Their differences generate the integral plane with Gram matrix (−1)ⁿ3ⁿ⁻¹ times [[2,1],[1,2]]. The sum and differences together have index three.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_PRYM_THETA.md",
+            "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+            "locator": "WT2 (1)–(4), ordered products, normal bundle and saturation"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+        "title": "Integral middle classes over the full eightfold domain",
+        "scope": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_PRYM_THETA.md",
+            "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+            "locator": "Scope of the variational question, sixteen directions"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Test a smooth relative cycle parameter space for representatives of all three classes in (1). The Prym family has dimension at most twelve, leaving at least four transverse directions."
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-PRYM",
+        "title": "Independent review of the integral Prym calculation",
+        "scope": "Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_PRYM_THETA.md",
+            "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+            "locator": "Replay and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct (2)–(4) before using the discriminant comparison. Check the balanced circle argument and both period ranks separately."
       }
     ],
     "implications": [
@@ -851175,6 +851348,50 @@
           "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
           "locator": "L5, (7)–(9), the socle pairing and the Mayer–Vietoris sequence"
         }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-PRYM-THETA",
+        "premises": [
+          "ARITH-WEIL-PRYM-LATTICE"
+        ],
+        "conclusion": "ARITH-WEIL-PRYM-THETA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_PRYM_THETA.md",
+          "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+          "locator": "WT3 (5), unit orbits and shifted Poisson formula"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-PRYM-INTEGRAL",
+        "premises": [
+          "ARITH-WEIL-PRYM-LATTICE",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-PRYM-INTEGRAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_PRYM_THETA.md",
+          "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+          "locator": "WT4, (6), handle twists and bounded Hodge pairs"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-PRYM-TRANSPORT",
+        "premises": [
+          "ARITH-WEIL-PRYM-INTEGRAL",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-PRYM-TRANSPORT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_PRYM_THETA.md",
+          "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+          "locator": "WT5 (7), the quartic and bidegree (3,3) curves and specialization over a normalized curve"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -991790,6 +992007,16 @@
                 "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
                 "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT4 and WT5, bounded Hodge pairs, Theorem 1.1 on the Tate-twisted integral variations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-WEIL-PRYM-INTEGRAL",
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ]
             }
           ]
         },
@@ -996904,6 +997131,262 @@
               "role": "context",
               "nodes": [
                 "GOAL-ARITH-LEHMER-NONVANISHING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-MILNE",
+          "title": "Lefschetz classes on abelian varieties",
+          "citation": "J. S. Milne, 1999aP, Proposition 5.4 and Corollaries 5.5–5.6.",
+          "urls": [
+            "https://www.jmilne.org/math/articles/1999aP.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Direct images of Lefschetz classes and graphs of maps between abelian varieties are Lefschetz. Inspected PDF SHA-256 28ae245e58748438b7070680cac83f8b2f695c43f1643b59cde21eb94077fe53.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT1, push-pull and graphs",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-HOM-OBSTRUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-MZ",
+          "title": "Hodge classes on abelian varieties of low dimension",
+          "citation": "B. J. J. Moonen and Yu. G. Zarhin, arXiv:math/9901113v2, §3.",
+          "urls": [
+            "https://arxiv.org/pdf/math/9901113"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Lemmas 3.3–3.4 use uniqueness of a length-one representation. WT1 checks the balanced circle restriction directly. Inspected PDF SHA-256 66de41ca6bc194286db11ddb6cd915ea938f2769b9306faa81f22c8139178f9c.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT1, auxiliary factors",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-HOM-OBSTRUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-SCH",
+          "title": "Hodge classes on self-products of a variety with an automorphism",
+          "citation": "C. Schoen, Compositio Math. 65 (1988), 3–32, Theorem 2.0 and Corollary 3.1.",
+          "urls": [
+            "https://www.numdam.org/item/CM_1988__65_1_3_0.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Rational Weil classes on the primitive cyclic factor come from the lifted linear system for unramified covers. Inspected PDF SHA-256 3794a85d4671d0fe95113b972bcbe708588e2884d52b36910727a3c363ecdc73.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT2, the empty branch tuple",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-LATTICE",
+                "ARITH-WEIL-PRYM-INTEGRAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-PZ",
+          "title": "Algebraicity of Hodge classes on some generalized Prym varieties",
+          "citation": "D. Patel and Y. Zhang, arXiv:2506.13729v2, §§3–5.",
+          "urls": [
+            "https://arxiv.org/pdf/2506.13729"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Propositions 3.1, 3.2 and 3.4 isolate the nontrivial sheets. Theorem 4.3 treats rational algebraicity on the Prym. Inspected PDF SHA-256 46aa5e7ac3bd39eb29d02d9ccced7d550d84c3d9b1d51b028c4be00ad6628f66.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT2, lifts and Abel images",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-LATTICE",
+                "ARITH-WEIL-PRYM-INTEGRAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-I4",
+          "title": "The integral Hodge conjecture for one-cycles holds on principally polarized abelian fourfolds with an automorphism of order three",
+          "citation": "Hexagon 2612.00468v2, Theorem 3 and §4.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.00468v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The calculation in degree four concerns a unimodular Hermitian lattice. Its index-three submodule differs from the joint saturation on the Prym. Inspected PDF SHA-256 748c18e29a76d88e4f22762622fe710585218a809b3acfcc829679b0763bcfc9.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT2, saturation",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-LATTICE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-LLS",
+          "title": "Big monodromy for higher Prym representations",
+          "citation": "A. Landesman, D. Litt and W. Sawin, arXiv:2401.13906v2, Theorem 1.3, Corollary 1.10, §§7.16–17.",
+          "urls": [
+            "https://arxiv.org/pdf/2401.13906"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "For a free cyclic action their genus bound is four. WT4 gives the needed special linear subgroup directly from twists for base genus at least three. Inspected PDF SHA-256 293540451dd1e35ae6268d4d5305d17a2e9c40d58fc3c74f4e956e696b8bec71.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT4, handle argument",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-INTEGRAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-ADD",
+          "title": "Addendum to: Hodge classes on self-products of a variety with an automorphism",
+          "citation": "C. Schoen, Compositio Math. 114 (1998), 329–336, §§12–13.",
+          "urls": [
+            "https://doi.org/10.1023/A:1000566205021"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Lemma 13 obtains dominance for the triple-cover sixfolds by injectivity of (13.1). WT5 gives direct examples in both genera. Inspected PDF SHA-256 6b93d8362de6b1322a48944fa4bdca984e315eac334d56eb090e429fad1633ec.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT5, rank of (7)",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-WP",
+          "title": "Weil classes and Hodge classes on abelian powers",
+          "citation": "OpenAI, manuscript of 6 October 2026, Theorems 1.1–1.2, 3.1 and Proposition 8.3.",
+          "urls": [
+            "https://github.com/openai/math/blob/main/preprints/Weil-classes-and-Hodge-classes-on-abelian-powers-October-6-2026/paper.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Proposition 8.3 spreads rational classes from an analytic open. The integral specialization here uses representatives over an algebraic cover family. Inspected PDF SHA-256 c035db86eb70657344f5b43f1a1b9a39952b946a9dca4cde21cf047300dfdbde.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "WT5, comparison of spread arguments",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-VAR",
+          "title": "Hodge classes on abelian varieties",
+          "citation": "J. S. Milne, arXiv:2010.08857v2, §5.1, Theorem 3 and Remarks 2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/2010.08857"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Accessibility and the sufficient variational hypothesis use transport from one algebraic fibre. Inspected PDF SHA-256 c15fbeae79056e56225c800471a9ec47303d9a6198ca1e42321cad39cf8b08b9.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "Variational scope after WT5",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-TRANSPORT",
+                "GAP-ARITH-WEIL-EIGHT-INTEGRAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-CM",
+          "title": "The rational Hodge conjecture for CM abelian varieties",
+          "citation": "OpenAI, manuscript of 6 October 2026, Theorem 1.1 and Proposition 3.1.",
+          "urls": [
+            "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The CM theorem and nonzero four-factor surface period criterion concern rational classes. Neither is assumed in the Prym calculation. Inspected PDF SHA-256 6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "Variational scope, CM comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-HOM-OBSTRUCTION",
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-MARKMAN",
+          "title": "Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds",
+          "citation": "E. Markman, arXiv:2502.03415v2, Theorem 1.5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2502.03415"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The stated discriminant −1 theorem concerns the rational Weil classes. It is not an integral lattice calculation. Inspected PDF SHA-256 6e8cb6eb9c01be0246b085a9489e6b1ffa02e24ead76888cccbfee7af92598c1.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "Scope after WT5, split sixfolds",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-SEVERN",
+          "title": "Weil classes on abelian sixfolds and eightfolds of Weil type for Q(√−3)",
+          "citation": "B. Severn, Hexagon 2610.00387v2, Theorems A–B.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00387v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "The preprint states rational algebraicity for split eightfolds and every sixfold discriminant over Q(√−3). No integral deduction is assumed. Inspected PDF SHA-256 ee285c82b0a0b864bd63696dc6d701e1fab2c44272afb8747f0beef5d8fcccb4.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "locator": "Scope after WT5, eightfolds",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-WEIL-EIGHT-INTEGRAL"
               ]
             }
           ]
@@ -1009120,6 +1009603,49 @@
               "path": "arithmetic/HECKE_THETA_TATE.md",
               "sha256": "8c24b424c14f54ab77ecba31581953a05f47d6b461b60b327f3736b15d9ad890",
               "locator": "The signed congruence and the next digit through Relation to the classical congruence"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-WEIL-PRYM-CANONICAL-SHEETS",
+          "title": "Schoen cycles and the integral Prym lattice",
+          "nodes": [
+            "ARITH-WEIL-PRYM-LATTICE",
+            "ARITH-WEIL-PRYM-INTEGRAL",
+            "ARITH-WEIL-PRYM-TRANSPORT"
+          ],
+          "relation": "classical_method",
+          "application": "Use the empty branch tuple and degree 2g−2. Translate the Abel images to the connected Prym and retain all three integral classes.",
+          "novelty_limit": "The geometric source, rational algebraicity and sixfold dominance are precedents. No priority claim for the integral calculation.",
+          "remaining_obligation": "Review the integral normalization and joint saturation. Specialization to the full eightfold domain would require more than the rank obtained here.",
+          "inspection_scope": "Compared the cyclic-cover construction, the exceptional sheets, the two different polarizations and the differential of the period map.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-WEIL-SCH",
+              "locator": "C. Schoen, Compositio Math. 65 (1988), 3–32, Theorem 2.0 and Corollary 3.1.",
+              "statement": "Rational Weil classes on the primitive cyclic factor come from the lifted linear system for unramified covers."
+            },
+            {
+              "paper_id": "REF-ARITH-WEIL-PZ",
+              "locator": "D. Patel and Y. Zhang, arXiv:2506.13729v2, §§3–5.",
+              "statement": "Propositions 3.1, 3.2 and 3.4 isolate the nontrivial sheets. Theorem 4.3 treats rational algebraicity on the Prym."
+            },
+            {
+              "paper_id": "REF-ARITH-WEIL-I4",
+              "locator": "Hexagon 2612.00468v2, Theorem 3 and §4.",
+              "statement": "The calculation in degree four concerns a unimodular Hermitian lattice. Its index-three submodule differs from the joint saturation on the Prym."
+            },
+            {
+              "paper_id": "REF-ARITH-WEIL-ADD",
+              "locator": "C. Schoen, Compositio Math. 114 (1998), 329–336, §§12–13.",
+              "statement": "Lemma 13 obtains dominance for the triple-cover sixfolds by injectivity of (13.1). WT5 gives direct examples in both genera."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+              "locator": "WT2 and WT5, formulas (1)–(4) and (7)"
             }
           ]
         }
@@ -1370141,6 +1370667,94 @@
             }
           ],
           "explanation": "Integral Hodge class test, prime-degree cancellation, simultaneous congruences and the full boundary calculation on compact type."
+        },
+        {
+          "path": "arithmetic/WEIL_PRYM_THETA.md",
+          "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-HOM-OBSTRUCTION",
+            "ARITH-WEIL-PRYM-LATTICE",
+            "ARITH-WEIL-PRYM-THETA",
+            "ARITH-WEIL-PRYM-INTEGRAL",
+            "ARITH-WEIL-PRYM-TRANSPORT"
+          ],
+          "dependencies": [
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+            "VERIFY-ARITH-WEIL-PRYM"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition WT1 (Fibrewise obstruction).",
+              "kind": "proposition",
+              "line": 34,
+              "title": "Proposition WT1 (Fibrewise obstruction).",
+              "nodes": [
+                "ARITH-WEIL-HOM-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem WT2 (Integral middle lattice).",
+              "kind": "theorem",
+              "line": 164,
+              "title": "Theorem WT2 (Integral middle lattice).",
+              "nodes": [
+                "ARITH-WEIL-PRYM-LATTICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition WT3 (Detection and cancellation).",
+              "kind": "proposition",
+              "line": 337,
+              "title": "Proposition WT3 (Detection and cancellation).",
+              "nodes": [
+                "ARITH-WEIL-PRYM-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem WT4 (Integral Hodge classes on the Prym).",
+              "kind": "theorem",
+              "line": 374,
+              "title": "Theorem WT4 (Integral Hodge classes on the Prym).",
+              "nodes": [
+                "ARITH-WEIL-PRYM-INTEGRAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem WT5 (Fixed integral lattice).",
+              "kind": "theorem",
+              "line": 496,
+              "title": "Theorem WT5 (Fixed integral lattice).",
+              "nodes": [
+                "ARITH-WEIL-PRYM-TRANSPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Fibrewise obstruction, integral refinement of the lifted canonical cycles, labelled theta coefficients, invariant calculation and fixed-lattice specialization."
+        },
+        {
+          "path": "arithmetic/check_weil_prym_theta.py",
+          "sha256": "c41244e2e7e9c99024ba54ad50b2183f1b9fb184cb76c5385b2d2982514b35a0",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-PRYM-LATTICE",
+            "ARITH-WEIL-PRYM-THETA",
+            "ARITH-WEIL-PRYM-INTEGRAL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-PRYM"
+          ],
+          "statements": [],
+          "explanation": "Finite exterior algebra, saturation and scalar norm checks. No proof of geometric realization or genericity."
         }
       ]
     },
