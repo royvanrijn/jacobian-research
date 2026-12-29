@@ -70931,7 +70931,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
-**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.
+**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
 
 **Authored scope assessment:** GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 
@@ -123877,6 +123877,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument from finite Chebotarev, complex conjugation and the two trace valuations. No residual absolute irreducibility assumption.
 
+### ARITH-KRW-TWO-DENSITY-ONE-GENERATORS
+
+[Almost every individual Frobenius trace generates the completed tower](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** The KR6 limits remain absolutely irreducible on every open subgroup. On one set of odd primes of natural and Dirichlet density one, simultaneously for e=0,1 and every KR4 chain, aℓ(f∞) is transcendental over Q₂ and Q₂(aℓ(f∞)) is dense in E. The same holds for the fixed-determinant traces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from KR4 and KR6. The explicit unramified Frobenius comparison also gives a route independent of Ax. No effective bound on the exceptional primes.
+
+### ARITH-FROBENIUS-TRACE-DICHOTOMY
+
+[Algebraic or density-one transcendental Frobenius traces](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** For any number field F and prime p, a continuous finitely ramified representation of G_F in GL_d(C_p) irreducible on every open subgroup either has a model over a finite extension of Q_p or has transcendental Frobenius traces over Q_p at a set of places of natural and Dirichlet density one. The cases are exclusive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument combining KLR, the fixed-field theorem of Ax and finite Chebotarev. No connectedness, purity or residual irreducibility hypothesis.
+
 ### ARITH-GOUVEA-MAZUR-TWO
 
 [Exact Gouvêa–Mazur stability threshold at two](arithmetic/GOUVEA_MAZUR.md)
@@ -125468,6 +125496,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-CUBIC-QUARTIC-SURFACE-CUT | claim | proved / partial | The primitive solutions in Ux^3+B y^4=C with fixed B and C satisfy a coefficient-uniform unequal-box bound by an affine surface cover. Line and conic components have constant y; the remaining curves have the uniform degree-at-least-three integral-point bound. The resulting rational affine tangent cuts a unit-budget witness. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): A fixed-target surface with a cubic factor and a quartic power |
 | ARITH-ABC-CUBIC-TWO-QUARTICS-SURFACE-CUT | claim | proved / partial | Releasing one cubic and two quartic roots gives a coefficient-uniform unequal-box surface cover. The leading quartic leaves cover exponent half the geometric mean of the two other root masses. On lines and conics the two quartic roots have constant ratio, so primitivity fixes them. The affine support bounds the denominator-37 witness by 359/666. If the leading quartic cofactor has weight at least 1/8, a translated side congruence multiplies the cover exponent by at most 15/16 and improves that witness bound to 5583/10656. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): A diagonal surface with a cubic power and two quartic powers |
 | ARITH-ABC-SPLIT-QUARTIC-CYCLIC-SPLIT-DENOMINATOR-OBSTRUCTION | claim | proved / partial | Fix k>=2, a finite rational prime set S, finitely many nonconstant coordinates f_i on C_k over Q(mu_k), one pole of each with t-ramification e_i in {1,k}, an open interval I inside (0,1), and H>=1. For every sufficiently large X there is an admissible pair of height u<<X^(H A), where A=sum_i(e_i+1), with t in I and full specialization degree k. Each f_i has a denominator at H distinct primes in [X,2X] outside S that split completely in the specialization field. The H chart primes have product >>u^(1/A) and the statement applies to every lift with a suitable choice of places. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): Split primes obstruct integral charts for the cyclic fibres |
+| ARITH-FROBENIUS-TRACE-COMPARISON | claim | proved / partial | For two continuous finitely ramified C_p representations of the same dimension over a number field, each irreducible on every open subgroup, inequivalence up to finite character twist forces the trace equality locus to be proper on each component of the joint Zariski closure. Equality has natural and Dirichlet density zero. | [arithmetic/EIGENFORM_LIMIT.md](arithmetic/EIGENFORM_LIMIT.md): No component of trace equality, (8) and Density |
 | ARITH-HECKE-MS-INDEPENDENT-FLIPS | claim | proved / complete | For a binary determinant-one representation with full residual S3 image, the derived subgroup over the residual field through degree two is scalar and given by products of transposition tangents. On an order-three fibre over the maximal abelian part, the rank of the cubic readings gives the exact log degree of the least relative governing field. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex): th:flips |
 | ARITH-KRW-GENERIC-MODULAR | claim | proved / partial | At N≥5 prime to p the full localized modular tower for (1) is K-projective with only weights (2), admits integral tame operators including the bad primes, and realizes the classical systems at Iwahori level. Finitely many such residual localizations occur. | [arithmetic/KRW_VERY_GENERIC.md](arithmetic/KRW_VERY_GENERIC.md): The modular input, items 1–3 and determinant twists |
 | ARITH-SPLIT-RAY-ODD-ABELIAN-INVERSION-QUOTIENT | claim | proved / partial | Write an odd abelian A of order n>1 as a product of s cyclic groups. At any s+1 distinct primes q≡1 mod n, every quadratic K split at them admits a generalized dihedral A-extension over K, Galois over Q, of relative conductor dividing their product. The primes can also split in any one fixed quadratic field and avoid a prescribed finite set. | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): Split primes and the minus part of the ray group |
@@ -128241,7 +128270,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL** (verification; open): Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.
 - **VERIFY-ARITH-KRW-VERY-GENERIC** (verification; open): Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes.
 - **VERIFY-ARITH-KRW-TWO** (verification; open): Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.
-- **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.
+- **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO** (verification; open): Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.
 - **VERIFY-ARITH-GHOST-TWO** (verification; open): Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.
 - **VERIFY-ARITH-SPECTRAL-TWO** (verification; open): Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.
@@ -128579,7 +128608,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL — verification; open.** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](arithmetic/BUZZARD_SLOPES.md)
 - **VERIFY-ARITH-KRW-VERY-GENERIC — verification; open.** [Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes.](arithmetic/KRW_VERY_GENERIC.md)
 - **VERIFY-ARITH-KRW-TWO — verification; open.** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](arithmetic/KRW_TWO.md)
-- **VERIFY-ARITH-KRW-TWO-LIMIT — verification; open.** [Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.](arithmetic/EIGENFORM_LIMIT.md)
+- **VERIFY-ARITH-KRW-TWO-LIMIT — verification; open.** [Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.](arithmetic/EIGENFORM_LIMIT.md)
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO — verification; open.** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](arithmetic/GOUVEA_MAZUR.md)
 - **VERIFY-ARITH-GHOST-TWO — verification; open.** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](arithmetic/GHOST_TWO.md)
 - **VERIFY-ARITH-SPECTRAL-TWO — verification; open.** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](arithmetic/SPECTRAL_TWO.md)

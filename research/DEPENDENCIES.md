@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24048 claim/source nodes, 19035 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 963; proved: 22769.
+The graph contains 24054 claim/source nodes, 19039 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 963; proved: 22775.
 
 The complete endpoint inventory contains 1167 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9648,7 +9648,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
-**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.
+**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
 
 **Authored scope assessment:** GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 
@@ -13441,6 +13441,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT](arithmetic/EIGENFORM_LIMIT.md) | proved | partial | none in declared routes |
 | [ARITH-BUZZARD-CRYSTALLINE-TRACES](arithmetic/EIGENFORM_LIMIT.md) | proved | partial | none in declared routes |
 | [ARITH-KRW-TWO-LIMIT-REPRESENTATION](arithmetic/EIGENFORM_LIMIT.md) | proved | partial | none in declared routes |
+| [ARITH-KRW-TWO-DENSITY-ONE-GENERATORS](arithmetic/EIGENFORM_LIMIT.md) | proved | partial | none in declared routes |
+| [ARITH-FROBENIUS-TRACE-DICHOTOMY](arithmetic/EIGENFORM_LIMIT.md) | proved | partial | none in declared routes |
 | [ARITH-GOUVEA-MAZUR-TWO](arithmetic/GOUVEA_MAZUR.md) | proved | partial | none in declared routes |
 | [ARITH-GOUVEA-MAZUR-TWO-SHARPNESS](arithmetic/GOUVEA_MAZUR.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-SMITH-TRANSLATES](arithmetic/MAEDA_SQUARE_ZERO.md) | proved | partial | none in declared routes |
@@ -13790,7 +13792,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-K3-UNIFORM-DEGREE | verification | open | partial | Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3. | VERIFY-ARITH-K3-UNIFORM-DEGREE (open) |
 | VERIFY-ARITH-K3-UNIFORM-IMAGE | verification | open | partial | Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index. | VERIFY-ARITH-K3-UNIFORM-IMAGE (open) |
 | VERIFY-ARITH-KRW-TWO | verification | open | partial | Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately. | VERIFY-ARITH-KRW-TWO (open) |
-| VERIFY-ARITH-KRW-TWO-LIMIT | verification | open | partial | Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. | VERIFY-ARITH-KRW-TWO-LIMIT (open) |
+| VERIFY-ARITH-KRW-TWO-LIMIT | verification | open | partial | Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains. | VERIFY-ARITH-KRW-TWO-LIMIT (open) |
 | VERIFY-ARITH-KRW-VERY-GENERIC | verification | open | partial | Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes. | VERIFY-ARITH-KRW-VERY-GENERIC (open) |
 | VERIFY-ARITH-L-INVARIANT-FIELDS | verification | open | partial | Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations. | VERIFY-ARITH-L-INVARIANT-FIELDS (open) |
 | VERIFY-ARITH-L-INVARIANTS-SIGNS | verification | open | partial | Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds. | VERIFY-ARITH-L-INVARIANTS-SIGNS (open) |
@@ -14574,7 +14576,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9034 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9040 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

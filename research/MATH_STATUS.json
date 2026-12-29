@@ -185652,7 +185652,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
               "locator": "KR4, (1)–(5) and The limit and its field"
             }
           ],
@@ -185690,7 +185690,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
               "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
             }
           ],
@@ -185714,11 +185714,59 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
               "locator": "KR6, A representation over the completed tower, including the use of (6)"
             }
           ],
           "verification_note": "Internal argument from finite Chebotarev, complex conjugation and the two trace valuations. No residual absolute irreducibility assumption."
+        },
+        {
+          "id": "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+          "title": "Almost every individual Frobenius trace generates the completed tower",
+          "state": "proved",
+          "scope": "The KR6 limits remain absolutely irreducible on every open subgroup. On one set of odd primes of natural and Dirichlet density one, simultaneously for e=0,1 and every KR4 chain, aℓ(f∞) is transcendental over Q₂ and Q₂(aℓ(f∞)) is dense in E. The same holds for the fixed-determinant traces.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
+            }
+          ],
+          "verification_note": "Written proof from KR4 and KR6. The explicit unramified Frobenius comparison also gives a route independent of Ax. No effective bound on the exceptional primes."
+        },
+        {
+          "id": "ARITH-FROBENIUS-TRACE-DICHOTOMY",
+          "title": "Algebraic or density-one transcendental Frobenius traces",
+          "state": "proved",
+          "scope": "For any number field F and prime p, a continuous finitely ramified representation of G_F in GL_d(C_p) irreducible on every open subgroup either has a model over a finite extension of Q_p or has transcendental Frobenius traces over Q_p at a set of places of natural and Dirichlet density one. The cases are exclusive.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
+            }
+          ],
+          "verification_note": "Internal argument combining KLR, the fixed-field theorem of Ax and finite Chebotarev. No connectedness, purity or residual irreducibility hypothesis."
         },
         {
           "id": "ARITH-GOUVEA-MAZUR-TWO",
@@ -189255,7 +189303,7 @@
         {
           "node": "VERIFY-ARITH-KRW-TWO-LIMIT",
           "kind": "verification",
-          "question": "Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.",
+          "question": "Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
           "source": "arithmetic/EIGENFORM_LIMIT.md"
         },
         {
@@ -189827,7 +189875,7 @@
         "QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.",
         "KRG1 proves all-precision strong finiteness internally for p≥11 at fixed prime-to-p level under global absolute irreducibility and the very generic reducible local hypothesis (1). KRG2 bounds displaced blocks by 2Ms independently of slope. The unrestricted conjecture and independent review remain open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
-        "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.",
+        "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
@@ -556516,7 +556564,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
             "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
           }
         ],
@@ -556534,7 +556582,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
             "locator": "KR5, Galois input with conventions, dimensions of the invariant and crystalline period spaces"
           }
         ],
@@ -556552,16 +556600,88 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
             "locator": "KR6, Chebotarev and uniform convergence of traces"
           }
         ],
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+        "title": "Integral models, algebraic constants and descent in KLR",
+        "scope": "KLR arXiv:math/0404254v1, Lemmas 2.2 and 4.3, Corollary 4.4 and its proof. Compact image over C_p has an integral model. A finitely ramified pro-p Galois group over a number field is topologically finitely generated. In a complete Noetherian local W(k)-domain inside O_Cp with finite residue field k, elements integral over W(k) lie in one finite extension of Q_p. For an irreducible finitely ramified C_p representation, algebraic traces on a Dirichlet density-one set imply a model over a finite extension of Q_p.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "locator": "One field for algebraic traces and Choosing a conjugate, including the module-finite power series argument"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KLR-CHEBOTAREV",
+        "title": "Chebotarev over C_p for a proper locus on each component",
+        "scope": "KLR Proposition 2.3 and Theorem 2.4. For a compact matrix group over C_p, a regular function not identically zero on any component of its Zariski closure has neighborhoods of its zero set of arbitrarily small Haar measure. For a continuous finitely ramified representation of a number field, a conjugation-invariant closed locus proper on every component has Frobenius Dirichlet density zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "locator": "No component of trace equality and Density, block trace difference and finite congruence neighborhoods"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-AX-FIXED-FIELD",
+        "title": "Fixed points in C_p over a finite local field",
+        "scope": "For any finite extension M of Q_p inside Qpbar, the fixed field of Gal(Qpbar/M) acting continuously on C_p equals M. Ax, J. Algebra 15 (1970), theorem on p. 417 and proof in §3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "locator": "Choosing a conjugate, M=L(z) with z algebraic and v_p(t−z)>v_p(t)+1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-COMPARISON",
+        "title": "Trace equality forces a finite twist or has density zero",
+        "scope": "For two continuous finitely ramified C_p representations of the same dimension over a number field, each irreducible on every open subgroup, inequivalence up to finite character twist forces the trace equality locus to be proper on each component of the joint Zariski closure. Equality has natural and Dirichlet density zero.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "locator": "No component of trace equality, (8) and Density"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "VERIFY-ARITH-KRW-TWO-LIMIT",
-        "title": "Review the transcendental limit and both Galois applications",
-        "scope": "Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.",
+        "title": "Review the eigenform limit, the trace dichotomy and the Galois applications",
+        "scope": "Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -556570,7 +556690,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
             "locator": "Checks and review scope"
           },
           {
@@ -556581,7 +556701,7 @@
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Reconstruct (3)–(5) and the cancellation with KR2, then check (6) and the two representation arguments. Replay both branch choices from the classical matrices."
+        "next_action": "Reconstruct (3)–(5) and the cancellation with KR2, then check (6) and the two representation arguments. Replay both branch choices from the classical matrices. Audit the comparison (8) and the two choices of coefficient automorphism, then verify the digit criterion (9) and the branch quantifier."
       },
       {
         "id": "ARITH-GOUVEA-MAZUR-TWO-QF3",
@@ -862390,7 +862510,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
           "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
         }
       },
@@ -862408,7 +862528,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
           "locator": "KR4, (1)–(5) and The limit and its field"
         }
       },
@@ -862423,7 +862543,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
           "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
         }
       },
@@ -862439,8 +862559,72 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
           "locator": "KR6, A representation over the completed tower, including the use of (6)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-COMPARISON",
+        "premises": [
+          "EXT-ARITH-KLR-CHEBOTAREV",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "locator": "No component of trace equality, (8) and Density"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DICHOTOMY",
+        "premises": [
+          "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+          "EXT-ARITH-AX-FIXED-FIELD",
+          "ARITH-FROBENIUS-TRACE-COMPARISON"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DICHOTOMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+        "premises": [
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+          "ARITH-FROBENIUS-TRACE-DICHOTOMY"
+        ],
+        "conclusion": "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-DENSITY-ONE-GENERATORS-EXPLICIT",
+        "premises": [
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+          "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+          "ARITH-FROBENIUS-TRACE-COMPARISON"
+        ],
+        "conclusion": "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "locator": "KR7, strong irreducibility, (9), explicit residue Frobenius power fixing the common field and simultaneous choices"
         }
       },
       {
@@ -902613,6 +902797,14 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
                 "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "Density, Theorem 3.1 p. 3 for the finite images modulo p^j of the block sum, using natural density.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
               ]
             }
           ],
@@ -1007439,7 +1007631,7 @@
         {
           "id": "REF-K3-PATANKAR-RAJAN",
           "title": "Distinguishing Galois representations by their normalized traces",
-          "citation": "V. M. Patankar and C. S. Rajan, arXiv:1609.09724v1, Theorem 2.",
+          "citation": "V. M. Patankar and C. S. Rajan, arXiv:1609.09724v1, §2 and Theorems 2 and 3.",
           "urls": [
             "https://arxiv.org/pdf/1609.09724v1",
             "https://arxiv.org/pdf/1609.09724"
@@ -1007461,6 +1007653,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-K3-AGREEMENT-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "§2 and Theorem 3, comparison with the local coefficient field and connected monodromy hypotheses.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-COMPARISON"
               ]
             }
           ]
@@ -1011738,7 +1011938,7 @@
         {
           "id": "REF-ARITH-KR6-KHARE-LARSEN-RAMAKRISHNA",
           "title": "Transcendental ℓ-adic Galois representations",
-          "citation": "Chandrashekhar Khare, Michael Larsen and Ravi Ramakrishna, arXiv:math/0404254v1, Theorem 3.10 and Corollary 4.4.",
+          "citation": "Chandrashekhar Khare, Michael Larsen and Ravi Ramakrishna, arXiv:math/0404254v1, Lemma 2.2, Proposition 2.3, Theorems 2.4 and 3.10, Lemma 4.3 and Corollary 4.4. Math. Res. Lett. 12 (2005), 685–700, especially pp. 689 and 694.",
           "urls": [
             "https://arxiv.org/pdf/math/0404254"
           ],
@@ -1011753,8 +1011953,47 @@
               "nodes": [
                 "ARITH-KRW-TWO-LIMIT-REPRESENTATION"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "Lemmas 2.2 and 4.3, Corollary 4.4 with its finite-generation argument. In the published edition see Lemma 3.4 and Corollary 3.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-ALGEBRAIC-TRACES"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "Proposition 2.3 and Theorem 2.4 applied to the locus of equal block traces, including the natural density argument on p. 689 of the published proof.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-CHEBOTAREV"
+              ]
             }
-          ]
+          ],
+          "verification_basis": "Read arXiv v1 §§2.1 and 4 and checked the corresponding published statements and proofs. The p≥5 assumption of the example is unnecessary for the field and density inputs."
+        },
+        {
+          "id": "REF-ARITH-AX-FIXED-FIELD",
+          "title": "Zeros of Polynomials over Local Fields—The Galois Action",
+          "citation": "James Ax, Journal of Algebra 15 (1970), 417–428, theorem on p. 417 and §3, pp. 425–426.",
+          "urls": [
+            "https://math.bu.edu/people/jsweinst/AWS/Files/AxZerosOfPolynomialsOverLocalFields.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "Trace dichotomy, Choosing a conjugate. Fixed points for the finite local field L(z).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-AX-FIXED-FIELD"
+              ]
+            }
+          ],
+          "verification_basis": "Checked the fixed-field statement and its proof by approximation in characteristic zero. The base here is complete and perfect."
         },
         {
           "id": "REF-ARITH-BC-BERGDALL-POLLACK-II",
@@ -1026232,6 +1026471,38 @@
               "locator": "WT2 and WT5, formulas (1)–(4) and (7)"
             }
           ]
+        },
+        {
+          "id": "ANTECEDENT-ARITH-KR7-TRACES",
+          "title": "Algebraic traces and comparison up to finite twist",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-FROBENIUS-TRACE-DICHOTOMY",
+            "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS"
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "locator": "Trace dichotomy through (9), including the explicit alternative at two"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-ARITH-KR6-KHARE-LARSEN-RAMAKRISHNA",
+              "locator": "arXiv v1, Proposition 2.3, Theorem 2.4, Lemma 4.3 and Corollary 4.4",
+              "statement": "Sen’s lemma puts all algebraic constants in one finite extension of Q_p. The density theorem needs properness on every component. The descent corollary assumes algebraic traces at density one."
+            },
+            {
+              "paper_id": "REF-K3-PATANKAR-RAJAN",
+              "locator": "§2 and Theorem 3",
+              "statement": "Rajan’s positive-density trace comparison as quoted there uses local coefficients and one connected monodromy group."
+            }
+          ],
+          "application": "A single coefficient conjugate converts the algebraic locus to a trace comparison. Strong irreducibility gives the component test over C_p. KR4 supplies a transcendental trace and rules out the quadratic cases together with KR6.",
+          "inspection_scope": "Checked KLR’s common-field proof, the density conventions and the hypotheses of the comparison. Checked the normal subgroup argument and the cofinal digit degrees in KR7.",
+          "novelty_limit": "These are applications of known methods. No priority claim for the dichotomy or the example.",
+          "remaining_obligation": "Independent review of the combination and of the KR4–KR6 inputs."
         }
       ]
     },
@@ -1388411,13 +1388682,16 @@
         },
         {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
           "role": "proof",
           "claims": [
             "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
             "ARITH-BUZZARD-CRYSTALLINE-TRACES",
             "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
-            "ARITH-KRW-TWO-TRANSLATION"
+            "ARITH-KRW-TWO-TRANSLATION",
+            "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+            "ARITH-FROBENIUS-TRACE-DICHOTOMY",
+            "ARITH-FROBENIUS-TRACE-COMPARISON"
           ],
           "dependencies": [
             "ARITH-KRW-TWO-INTERPOLATION",
@@ -1388426,7 +1388700,11 @@
             "ARITH-KRW-TWO-QF3-DIGITS",
             "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
             "EXT-ARITH-KRW-TWO-NEWFORM",
-            "EXT-ARITH-KRW-TWO-FROBENIUS"
+            "EXT-ARITH-KRW-TWO-FROBENIUS",
+            "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+            "EXT-ARITH-KLR-CHEBOTAREV",
+            "EXT-ARITH-AX-FIXED-FIELD",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
           ],
           "gaps": [
             "VERIFY-ARITH-KRW-TWO-LIMIT"
@@ -1388435,7 +1388713,7 @@
             {
               "locator": "Theorem KR4 (Persistence and transcendence).",
               "kind": "theorem",
-              "line": 41,
+              "line": 46,
               "title": "Theorem KR4 (Persistence and transcendence).",
               "nodes": [
                 "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT"
@@ -1388445,7 +1388723,7 @@
             {
               "locator": "Theorem KR5 (Buzzard's Question 4.5).",
               "kind": "theorem",
-              "line": 259,
+              "line": 264,
               "title": "Theorem KR5 (Buzzard's Question 4.5).",
               "nodes": [
                 "ARITH-BUZZARD-CRYSTALLINE-TRACES"
@@ -1388455,15 +1388733,35 @@
             {
               "locator": "Theorem KR6 (Limit representation).",
               "kind": "theorem",
-              "line": 337,
+              "line": 342,
               "title": "Theorem KR6 (Limit representation).",
               "nodes": [
                 "ARITH-KRW-TWO-LIMIT-REPRESENTATION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KR7 (Density-one generators).",
+              "kind": "theorem",
+              "line": 399,
+              "title": "Theorem KR7 (Density-one generators).",
+              "nodes": [
+                "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Trace dichotomy).",
+              "kind": "proposition",
+              "line": 420,
+              "title": "Proposition (Trace dichotomy).",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DICHOTOMY"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Shifted eigenvector comparison, persistence, crystalline traces and the limit after diagonal conjugation."
+          "explanation": "Shifted eigenvector comparison, persistence, crystalline traces, the limit after diagonal conjugation, the trace dichotomy and density-one generation."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
