@@ -4720,7 +4720,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 363 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 365 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8413,6 +8413,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Elliptic Noether–Lefschetz modularity in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | proved | For the level-one homomorphism cycles in ordinary rational cohomology of A₈, Θ = (λ₇/24) E₁₆ + ([A₁ × A₇] − (680/3617)λ₇) E₄Δ and dim NL₈ = 2, giving García–Greer–Iribar López Conjecture 2 in genus eight. |
 | [Genus-three quotient invariants on A₆ by image dimension](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | proved | In rational Chow over C the tautological projection of Oberdieck’s genus-three quotient series on A₆ lies on the line λ₅λ₄λ₃. All degrees reduce to divisor and Humbert sums and excess-weighted top Hodge integrals of positive integral symmetric endomorphisms of principally polarized threefolds. |
 | [Two Fourier tests for the weight-36 prediction on A₆](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | proved | For Oberdieck’s tautologically projected genus-three quotient series on complex A₆, including degree zero, the weight-36 candidate fixed by degrees 0–3 agrees through degree 5. The coefficients at degrees 4 and 5 along λ₅λ₄λ₃ are 27369023773/66336 and 955054325303/11056. |
+| [The three-pair Gorenstein defect in genus three](arithmetic/COMPACT_TYPE_DELTA.md) | proved | proved | Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span. |
+| [Propagation of compact-type product differences by forgetting one mark](arithmetic/COMPACT_TYPE_DELTA.md) | proved | proved | Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4. |
 
 Tracked obligations (computed states):
 
@@ -8702,6 +8704,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
 - **mathematical / open:** [Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.](arithmetic/OBERDIECK_GENUS_THREE.md) — GOAL-ARITH-OBERDIECK-WEIGHT-36
 - **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](arithmetic/OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
+- **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](arithmetic/COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
+- **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
 
 ## Combinatorics
 

@@ -3697,8 +3697,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Elliptic Noether–Lefschetz modularity in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 | Genus-three quotient invariants on A₆ by image dimension | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
 | Two Fourier tests for the weight-36 prediction on A₆ | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
+| The three-pair Gorenstein defect in genus three | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
+| Propagation of compact-type product differences by forgetting one mark | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
 
-**Computed obligations:** 363 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 365 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3995,6 +3997,7 @@ Scope limits:
 - The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 - For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
 - On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.
+- The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
 
 Tracked obligations (computed states):
 
@@ -4284,5 +4287,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
 - **mathematical / open:** [Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.](OBERDIECK_GENUS_THREE.md) — GOAL-ARITH-OBERDIECK-WEIGHT-36
 - **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
+- **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
+- **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

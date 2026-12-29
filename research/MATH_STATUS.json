@@ -182271,6 +182271,58 @@
               "units": "rational scalar"
             }
           ]
+        },
+        {
+          "id": "ARITH-COMPACT-DELTA-THREE",
+          "title": "The three-pair Gorenstein defect in genus three",
+          "state": "proved",
+          "scope": "Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span.",
+          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "checker": "arithmetic/check_compact_type_delta.py",
+          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+          "evidence": [
+            "arithmetic/check_compact_type_delta.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+              "locator": "D1, D4 and Detection and the space of matchings"
+            }
+          ],
+          "verification_note": "Internal CPython 3.12.3 exact check of 123 residual relations after the geometric reduction. CLS completeness is imported. The whole invariant radical is not determined."
+        },
+        {
+          "id": "ARITH-COMPACT-DELTA-PROPAGATION",
+          "title": "Propagation of compact-type product differences by forgetting one mark",
+          "state": "proved",
+          "scope": "Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4.",
+          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "checker": "arithmetic/check_compact_type_delta.py",
+          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+          "evidence": [
+            "arithmetic/check_compact_type_delta.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+              "locator": "D2, D3, D5 and conclusion of D2"
+            }
+          ],
+          "verification_note": "Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim."
         }
       ],
       "open_questions": [
@@ -183989,6 +184041,18 @@
           "kind": "verification",
           "question": "Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.",
           "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
+        },
+        {
+          "node": "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
+          "kind": "mathematical",
+          "question": "Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?",
+          "source": "arithmetic/COMPACT_TYPE_DELTA.md"
+        },
+        {
+          "node": "VERIFY-ARITH-COMPACT-DELTA",
+          "kind": "verification",
+          "question": "Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.",
+          "source": "arithmetic/COMPACT_TYPE_DELTA.md"
         }
       ],
       "scope_notes": [
@@ -184283,7 +184347,8 @@
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
         "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.",
-        "On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open."
+        "On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.",
+        "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184754,7 +184819,9 @@
         "GAP-ARITH-G8-TORELLI",
         "VERIFY-ARITH-G8-ELLIPTIC-PERIOD",
         "GOAL-ARITH-OBERDIECK-WEIGHT-36",
-        "VERIFY-ARITH-OBERDIECK"
+        "VERIFY-ARITH-OBERDIECK",
+        "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
+        "VERIFY-ARITH-COMPACT-DELTA"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -548900,6 +548967,244 @@
             "locator": "GW2, The cubic of discriminant 49 — L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4."
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+        "title": "Torelli loci, product cycles, and the homomorphism conjecture for A_g",
+        "scope": "Ordered single-splitting product and normalized determinant projection, zero-sum Abel–Jacobi pullbacks and virtual forgetful compatibility. Theorem 52 supplies kernel membership for s≤1 and for s=2 in g≤4, and nonvanishing at (6,0), (5,1), (4,2).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "The cycle and its normalization, D2–D3, detection — Canning et al., arXiv:2601.04353v3, Theorems 12, 51, 52, §5.7 and (56)–(67)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-EXCESS",
+        "title": "Tautological and non-tautological cycles on the moduli space of abelian varieties",
+        "scope": "Top Hodge vanishing, ordered elliptic product equal to 21λ₂ on A₃ and single-edge excess ψ−λ₁ at the genus-two leaf.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D3 and Detection and the space of matchings — Canning–Oprea–Pandharipande, arXiv:2408.08718v3, (3), Theorem 1, Proposition 2, §1.6 and (43)–(44)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-COMPLETENESS",
+        "title": "The Gorenstein property and Pixton’s conjecture for compact type moduli",
+        "scope": "For degree five on Mct(3,6) the 3-spin presentation is complete on the within-pair invariants, dimension 13160 versus at most 13159 in degree four. Also use completeness in degree five for (4,4), (5,2), (6,0), and perfection below 2g+n=12 except (2,7).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D1, D3 and conclusion of D2 — Canning–Larson–Schmitt, arXiv:2607.02249v2, Theorems 2, 7, proofs of Propositions 29 and 33, §7.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-PIXTON",
+        "title": "The tautological ring of the moduli space of curves",
+        "scope": "The 3-spin space is spanned by one-vertex insertions with the given series, parity and partition constraints. These relations vanish in cohomology.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D4, reduction and coefficients — A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-FZ",
+        "title": "Conjectural relations in the tautological ring of Mbar_g,n",
+        "scope": "Equivalent hypergeometric formula and definition of the insertion span. Completeness is used only via CLS.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D4, comparison of conventions — A. Pixton, arXiv:1207.1918v1, §§2.2–3."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COMPACT-DELTA-GYSIN",
+        "title": "Tautological rings of spaces of pointed genus two curves of compact type",
+        "scope": "Mct(2,0) identifies with A₂. The restriction of V(4,4) has one ordered product invariant and its Gysin into H²(A₂,V(4,4)) is nonzero (a=2).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D5, local system projection — D. Petersen, arXiv:1310.7369v4, §2 and §5, Theorem 5.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-COMPACT-DELTA-FORGET",
+        "title": "Forgetting a weighted point of an Abel–Jacobi difference",
+        "scope": "Over C, g≥2, zero-sum integral rows, the pushforward of Δ after isolating last-column weight d is d² times the class for the remaining rows. For disjoint differences π_*Δ(g,s+1)=q*Δ(g,s) with q* injective in rational Chow and cohomology.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D2, (1)–(3), Forgetting with an arbitrary weight"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-COMPACT-DELTA-KERNEL",
+        "title": "Reduction of kernel membership in the number of rows",
+        "scope": "At fixed g≥2 membership for disjoint differences through s=g−2 implies membership for every zero-sum integral matrix on compact type. In particular this holds in rational Chow in genera 2, 3 and 4.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D3 and its application"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-COMPACT-DELTA-CHECK",
+        "title": "Exact residual 3-spin evaluations",
+        "scope": "With the stated fixed-curve descendant rules the 8, 63, 48, 4 residual data for q=0,1,2,3 all give zero at a=1,b=−1 over Q.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D4, Exact check and (5)"
+          },
+          {
+            "path": "arithmetic/check_compact_type_delta.py",
+            "sha256": "f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+            "locator": "relations, polynomials, main and all supporting functions"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-COMPACT-DELTA-SPLIT",
+        "title": "A linear functional detecting the genus-one plus genus-two split",
+        "scope": "In codimension five on compact-type genus-three strata with six labeled marks the fixed-curve functional (4) at (1,−1) annihilates the 3-spin subspace.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D4, (4)–(5) and Exact check"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-COMPACT-DELTA-TWO",
+        "title": "The four-pair difference in genus two",
+        "scope": "The Abel–Jacobi pullback Δ(2,4) is nonzero in rational cohomology on compact-type curves by the V(4,4) Gysin on A₂.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "D5"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
+        "title": "Full invariant kernel in genus three",
+        "scope": "Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Prove a lower bound 13159 on the rank of the invariant pairing, or find another independent kernel class."
+      },
+      {
+        "id": "VERIFY-ARITH-COMPACT-DELTA",
+        "title": "Review of the compact-type defect and propagation",
+        "scope": "Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+            "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Replay the checker separately, audit the cut normalization and test the elliptic Gysin and vertical boundary computations."
       }
     ],
     "implications": [
@@ -848151,6 +848456,104 @@
           "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
           "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
         }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-FORGET",
+        "premises": [
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-FORGET",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D2, proof of (3) including the vertical component calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-KERNEL",
+        "premises": [
+          "ARITH-COMPACT-DELTA-FORGET",
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+          "EXT-ARITH-COMPACT-DELTA-EXCESS"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-KERNEL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D3, polarization, clean excess and induction by complementary degree"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-SPLIT",
+        "premises": [
+          "EXT-ARITH-COMPACT-DELTA-PIXTON",
+          "EXT-ARITH-COMPACT-DELTA-FZ",
+          "ARITH-COMPACT-DELTA-CHECK"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-SPLIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D4, cut compatibility, enumeration and parity contraction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-TWO",
+        "premises": [
+          "EXT-ARITH-COMPACT-DELTA-GYSIN",
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D5, Leray projection and proper generically finite pullback"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-THREE",
+        "premises": [
+          "ARITH-COMPACT-DELTA-SPLIT",
+          "ARITH-COMPACT-DELTA-KERNEL",
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+          "EXT-ARITH-COMPACT-DELTA-EXCESS",
+          "EXT-ARITH-COMPACT-DELTA-COMPLETENESS"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-THREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D1, formula (6), invariant completeness, the five by five minor and the matching relations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-COMPACT-DELTA-PROPAGATION",
+        "premises": [
+          "ARITH-COMPACT-DELTA-THREE",
+          "ARITH-COMPACT-DELTA-TWO",
+          "ARITH-COMPACT-DELTA-KERNEL",
+          "ARITH-COMPACT-DELTA-FORGET",
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+          "EXT-ARITH-COMPACT-DELTA-COMPLETENESS"
+        ],
+        "conclusion": "ARITH-COMPACT-DELTA-PROPAGATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "locator": "D2, threshold vanishing after D3 and propagation after D5"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -992507,6 +992910,14 @@
                 "EXT-ARITH-HODGE-TORELLI",
                 "ARITH-OBERDIECK-RANKS"
               ]
+            },
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "The cycle and its normalization, D2–D3, detection — Canning et al., arXiv:2601.04353v3, Theorems 12, 51, 52, §5.7 and (56)–(67).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-PRODUCT"
+              ]
             }
           ]
         },
@@ -992675,6 +993086,14 @@
                 "SRC-ARITH-G8-PARABOLIC-CURRENT",
                 "ARITH-G8-ELLIPTIC-PERIOD"
               ]
+            },
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D5, local system projection — D. Petersen, arXiv:1310.7369v4, §2 and §5, Theorem 5.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-GYSIN"
+              ]
             }
           ]
         },
@@ -992697,6 +993116,14 @@
                 "ARITH-G8-DUAL-TORELLI-TEST",
                 "EXT-ARITH-G8-BOUNDARY"
               ]
+            },
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D1, D3 and conclusion of D2 — Canning–Larson–Schmitt, arXiv:2607.02249v2, Theorems 2, 7, proofs of Propositions 29 and 33, §7.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-COMPLETENESS"
+              ]
             }
           ]
         },
@@ -992717,6 +993144,14 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-G8-TORELLI"
+              ]
+            },
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D3 and Detection and the space of matchings — Canning–Oprea–Pandharipande, arXiv:2408.08718v3, (3), Theorem 1, Proposition 2, §1.6 and (43)–(44).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-EXCESS"
               ]
             }
           ]
@@ -992915,6 +993350,48 @@
               "nodes": [
                 "EXT-ARITH-GW-BG",
                 "ARITH-OBERDIECK-FOURIER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPACT-DELTA-PIXTON",
+          "title": "The tautological ring of the moduli space of curves",
+          "citation": "A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
+          "urls": [
+            "https://websites.umich.edu/~pixton/papers/tautological.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The 3-spin space is spanned by one-vertex insertions with the given series, parity and partition constraints. These relations vanish in cohomology.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D4, reduction and coefficients — A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-PIXTON"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPACT-DELTA-FZ",
+          "title": "Conjectural relations in the tautological ring of Mbar_g,n",
+          "citation": "A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/1207.1918"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Equivalent hypergeometric formula and definition of the insertion span. Completeness is used only via CLS.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D4, comparison of conventions — A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-FZ"
               ]
             }
           ]
@@ -1365051,6 +1365528,103 @@
           ],
           "statements": [],
           "explanation": "Exact arithmetic over Q through degree five with geometric inputs from the proof. Only degrees zero through three fix the candidate."
+        },
+        {
+          "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+          "role": "proof",
+          "claims": [
+            "ARITH-COMPACT-DELTA-THREE",
+            "ARITH-COMPACT-DELTA-PROPAGATION",
+            "ARITH-COMPACT-DELTA-FORGET",
+            "ARITH-COMPACT-DELTA-KERNEL",
+            "ARITH-COMPACT-DELTA-SPLIT",
+            "ARITH-COMPACT-DELTA-TWO"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+            "EXT-ARITH-COMPACT-DELTA-COMPLETENESS",
+            "EXT-ARITH-COMPACT-DELTA-EXCESS",
+            "EXT-ARITH-COMPACT-DELTA-PIXTON",
+            "EXT-ARITH-COMPACT-DELTA-FZ",
+            "EXT-ARITH-COMPACT-DELTA-GYSIN",
+            "ARITH-COMPACT-DELTA-CHECK"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-COMPACT-DELTA",
+            "GAP-ARITH-COMPACT-DELTA-INVARIANTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem D1 (The three pairs).** The class of",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem D1 (The three pairs).** The class of",
+              "nodes": [
+                "ARITH-COMPACT-DELTA-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem D2 (Forgetting and propagation).** If \\(\\pi\\) forgets",
+              "kind": "theorem",
+              "line": 29,
+              "title": "Theorem D2 (Forgetting and propagation).** If \\(\\pi\\) forgets",
+              "nodes": [
+                "ARITH-COMPACT-DELTA-PROPAGATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma D3 (Reduction in the number of rows).** Fix \\(g\\ge2\\).",
+              "kind": "lemma",
+              "line": 144,
+              "title": "Lemma D3 (Reduction in the number of rows).** Fix \\(g\\ge2\\).",
+              "nodes": [
+                "ARITH-COMPACT-DELTA-KERNEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma D4 (The split test).** In codimension five with six marks",
+              "kind": "lemma",
+              "line": 209,
+              "title": "Lemma D4 (The split test).** In codimension five with six marks",
+              "nodes": [
+                "ARITH-COMPACT-DELTA-SPLIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma D5 (Four pairs in genus two).** The class",
+              "kind": "lemma",
+              "line": 526,
+              "title": "Lemma D5 (Four pairs in genus two).** The class",
+              "nodes": [
+                "ARITH-COMPACT-DELTA-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The split functional and matching span, weighted recurrence, kernel reduction and genus-two Gysin argument."
+        },
+        {
+          "path": "arithmetic/check_compact_type_delta.py",
+          "sha256": "f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COMPACT-DELTA-CHECK",
+            "ARITH-COMPACT-DELTA-SPLIT",
+            "ARITH-COMPACT-DELTA-THREE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COMPACT-DELTA-PIXTON"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-COMPACT-DELTA"
+          ],
+          "statements": [],
+          "explanation": "Exact enumeration and integration of the remaining genus-three relation data with sign and perturbation controls."
         }
       ]
     },
