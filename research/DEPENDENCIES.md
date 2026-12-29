@@ -9531,17 +9531,17 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 
+**Authored scope assessment:** The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
+
 **Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.
 
 **Authored scope assessment:** The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 
-**Authored scope assessment:** The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
-
 **Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
-**Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
-
 **Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
+
+**Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13237,17 +13237,17 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY](arithmetic/HECKE_KUMMER_QUARTIC.md) | proved | partial | none in declared routes |
 | [ARITH-G8-ELLIPTIC-PERIOD](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | partial | none in declared routes |
 | [ARITH-G8-NL-DIMENSION](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md) | proved | partial | none in declared routes |
+| [ARITH-COMPACT-DELTA-THREE](arithmetic/COMPACT_TYPE_DELTA.md) | proved | partial | none in declared routes |
+| [ARITH-COMPACT-DELTA-PROPAGATION](arithmetic/COMPACT_TYPE_DELTA.md) | proved | partial | none in declared routes |
 | [ARITH-OBERDIECK-RANKS](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | partial | none in declared routes |
 | [ARITH-OBERDIECK-FOURIER](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | partial | none in declared routes |
 | [ARITH-OBERDIECK-THETA](arithmetic/OBERDIECK_GENUS_THREE.md) | proved | partial | none in declared routes |
-| [ARITH-COMPACT-DELTA-THREE](arithmetic/COMPACT_TYPE_DELTA.md) | proved | partial | none in declared routes |
-| [ARITH-COMPACT-DELTA-PROPAGATION](arithmetic/COMPACT_TYPE_DELTA.md) | proved | partial | none in declared routes |
 | [ARITH-EVEN-NL-PERIOD](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-EVEN-NL-DIMENSION](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
-| [ARITH-GENUS-TWO-P2](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-ELLIPTIC-PERIOD](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-RANGE](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-WEIGHTS](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
+| [ARITH-GENUS-TWO-P2](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|

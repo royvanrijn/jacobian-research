@@ -182375,6 +182375,58 @@
           "verification_note": "Uses the preprint cohomological modularity theorem. No assertion of Chow modularity, a nonzero compact-type Torelli pullback or generation of the Gorenstein kernels."
         },
         {
+          "id": "ARITH-COMPACT-DELTA-THREE",
+          "title": "The three-pair Gorenstein defect in genus three",
+          "state": "proved",
+          "scope": "Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span.",
+          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "checker": "arithmetic/check_compact_type_delta.py",
+          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+          "evidence": [
+            "arithmetic/check_compact_type_delta.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+              "locator": "D1, D4 and Detection and the space of matchings"
+            }
+          ],
+          "verification_note": "Internal CPython 3.12.3 exact check of 123 residual relations after the geometric reduction. CLS completeness is imported. The whole invariant radical is not determined."
+        },
+        {
+          "id": "ARITH-COMPACT-DELTA-PROPAGATION",
+          "title": "Propagation of compact-type product differences by forgetting one mark",
+          "state": "proved",
+          "scope": "Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4.",
+          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
+          "checker": "arithmetic/check_compact_type_delta.py",
+          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
+          "evidence": [
+            "arithmetic/check_compact_type_delta.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
+              "locator": "D2, D3, D5 and conclusion of D2"
+            }
+          ],
+          "verification_note": "Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim."
+        },
+        {
           "id": "ARITH-OBERDIECK-RANKS",
           "title": "Genus-three quotient invariants on A₆ by image dimension",
           "state": "proved",
@@ -182482,58 +182534,6 @@
           "verification_note": "Internal written proof. HT treats paired measures for source dimension less than target dimension. The GW comparison is after projection for (3,6). CPython 3.12.3 checked elliptic inputs 1–24, seven surface types and coefficients through degree five. No checker establishes the analytic estimates, all-prime mass formula or obstruction theory."
         },
         {
-          "id": "ARITH-COMPACT-DELTA-THREE",
-          "title": "The three-pair Gorenstein defect in genus three",
-          "state": "proved",
-          "scope": "Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span.",
-          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
-          "checker": "arithmetic/check_compact_type_delta.py",
-          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
-          "evidence": [
-            "arithmetic/check_compact_type_delta.py"
-          ],
-          "proof_type": "hybrid",
-          "independent_replay": false,
-          "formal_verification": false,
-          "external_review": false,
-          "review_status": "internal_only",
-          "dependency_coverage": "partial",
-          "sources": [
-            {
-              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
-              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
-              "locator": "D1, D4 and Detection and the space of matchings"
-            }
-          ],
-          "verification_note": "Internal CPython 3.12.3 exact check of 123 residual relations after the geometric reduction. CLS completeness is imported. The whole invariant radical is not determined."
-        },
-        {
-          "id": "ARITH-COMPACT-DELTA-PROPAGATION",
-          "title": "Propagation of compact-type product differences by forgetting one mark",
-          "state": "proved",
-          "scope": "Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4.",
-          "canonical_source": "arithmetic/COMPACT_TYPE_DELTA.md",
-          "checker": "arithmetic/check_compact_type_delta.py",
-          "artifact_hash": "sha256:f1b014fd8d50c668756593a5a022718334415a6fb8f84b42c042cace03ab3950",
-          "evidence": [
-            "arithmetic/check_compact_type_delta.py"
-          ],
-          "proof_type": "hybrid",
-          "independent_replay": false,
-          "formal_verification": false,
-          "external_review": false,
-          "review_status": "internal_only",
-          "dependency_coverage": "partial",
-          "sources": [
-            {
-              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
-              "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
-              "locator": "D2, D3, D5 and conclusion of D2"
-            }
-          ],
-          "verification_note": "Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim."
-        },
-        {
           "id": "ARITH-EVEN-NL-PERIOD",
           "title": "Compact tests realizing the Hecke translates of the central period",
           "state": "proved",
@@ -182590,32 +182590,6 @@
             }
           ],
           "verification_note": "Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion."
-        },
-        {
-          "id": "ARITH-GENUS-TWO-P2",
-          "title": "Speculation 53 P2 in genus two for every number of markings",
-          "state": "proved",
-          "scope": "Over C, on Mct(2,n) for all n≥0, rational tautological Chow equals tautological cohomology via cycle class. In either theory the socle radical is generated by disjoint-pair Δ(2,2a), a≥2, using multiplication and forgetful pullback and pushforward. Its degree-d part is the sum (2) of Gysin lines with their full marking multiplicities. Only genus two is asserted in P2.",
-          "canonical_source": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "checker": "arithmetic/check_genus_two_gorenstein_kernel.py",
-          "artifact_hash": "sha256:9c22314bdd74f37c328bb11e6c150b0cd4ab2207a5fbacc8669ea502808c8249",
-          "evidence": [
-            "arithmetic/check_genus_two_gorenstein_kernel.py"
-          ],
-          "proof_type": "written",
-          "independent_replay": false,
-          "formal_verification": false,
-          "external_review": false,
-          "review_status": "internal_only",
-          "dependency_coverage": "partial",
-          "sources": [
-            {
-              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-              "sha256": "ac98576124fba3d75006209df183464ad7f24114141514a3cc3a073107bd197b",
-              "locator": "G1, (1)–(2), G2–G5 and dimension comparison"
-            }
-          ],
-          "verification_note": "Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim."
         },
         {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
@@ -182701,6 +182675,32 @@
             }
           ],
           "verification_note": "Upper bounds import the low-weight intersection cohomology tables, lowest-weight comparison and base modularity. No Chow vanishing follows from the cohomology calculation alone."
+        },
+        {
+          "id": "ARITH-GENUS-TWO-P2",
+          "title": "Speculation 53 P2 in genus two for every number of markings",
+          "state": "proved",
+          "scope": "Over C, on Mct(2,n) for all n≥0, rational tautological Chow equals tautological cohomology via cycle class. In either theory the socle radical is generated by disjoint-pair Δ(2,2a), a≥2, using multiplication and forgetful pullback and pushforward. Its degree-d part is the sum (2) of Gysin lines with their full marking multiplicities. Only genus two is asserted in P2.",
+          "canonical_source": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+          "checker": "arithmetic/check_genus_two_gorenstein_kernel.py",
+          "artifact_hash": "sha256:9c22314bdd74f37c328bb11e6c150b0cd4ab2207a5fbacc8669ea502808c8249",
+          "evidence": [
+            "arithmetic/check_genus_two_gorenstein_kernel.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+              "sha256": "ac98576124fba3d75006209df183464ad7f24114141514a3cc3a073107bd197b",
+              "locator": "G1, (1)–(2), G2–G5 and dimension comparison"
+            }
+          ],
+          "verification_note": "Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim."
         }
       ],
       "open_questions": [
@@ -184421,12 +184421,6 @@
           "source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md"
         },
         {
-          "node": "VERIFY-ARITH-OBERDIECK",
-          "kind": "verification",
-          "question": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
-          "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
-        },
-        {
           "node": "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
           "kind": "mathematical",
           "question": "Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?",
@@ -184439,16 +184433,16 @@
           "source": "arithmetic/COMPACT_TYPE_DELTA.md"
         },
         {
+          "node": "VERIFY-ARITH-OBERDIECK",
+          "kind": "verification",
+          "question": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
+          "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
+        },
+        {
           "node": "VERIFY-ARITH-EVEN-NL-PERIOD",
           "kind": "verification",
           "question": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
           "source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md"
-        },
-        {
-          "node": "VERIFY-ARITH-GENUS-TWO-P2",
-          "kind": "verification",
-          "question": "Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.",
-          "source": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md"
         },
         {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -184461,6 +184455,12 @@
           "kind": "verification",
           "question": "Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.",
           "source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-GENUS-TWO-P2",
+          "kind": "verification",
+          "question": "Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.",
+          "source": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md"
         }
       ],
       "scope_notes": [
@@ -184754,12 +184754,12 @@
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
+        "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
         "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.",
         "The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.",
-        "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
-        "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
-        "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open."
+        "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
+        "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -185231,14 +185231,14 @@
         "VERIFY-ARITH-SERRE-SIEGEL",
         "GAP-ARITH-G8-TORELLI",
         "VERIFY-ARITH-G8-ELLIPTIC-PERIOD",
-        "GOAL-ARITH-OBERDIECK-WEIGHT-36",
-        "VERIFY-ARITH-OBERDIECK",
         "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
         "VERIFY-ARITH-COMPACT-DELTA",
+        "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "VERIFY-ARITH-OBERDIECK",
         "VERIFY-ARITH-EVEN-NL-PERIOD",
-        "VERIFY-ARITH-GENUS-TWO-P2",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
-        "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+        "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "VERIFY-ARITH-GENUS-TWO-P2"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -549370,174 +549370,6 @@
         "next_action": "Check U3–U5 against the actual coefficient systems and the compactification, then review (10)–(11) and the precise product convention."
       },
       {
-        "id": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
-        "title": "Oberdieck’s projected weight-36 prediction",
-        "scope": "The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).",
-        "topic": "arithmetic",
-        "kind": "goal",
-        "origin": "internal",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW3 (11)–(16) and the equality of the normalized HT period with A"
-          }
-        ],
-        "gap_kind": "mathematical"
-      },
-      {
-        "id": "VERIFY-ARITH-OBERDIECK",
-        "title": "Independent review of the genus-three quotient calculation",
-        "scope": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
-        "topic": "arithmetic",
-        "kind": "gap",
-        "origin": "internal",
-        "status": "open",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "Replay and review"
-          },
-          {
-            "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
-            "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
-            "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
-          }
-        ],
-        "gap_kind": "verification",
-        "next_action": "Check HT (5) at simultaneous degenerations, then the kernel gluing and density factors in GW3 alongside the GW1–GW2 audit."
-      },
-      {
-        "id": "EXT-ARITH-GW-O",
-        "title": "Gromov-Witten theory of abelian varieties in families and modular forms",
-        "scope": "Use the one-mark translation quotient, the Euler class in Proposition 5.5, Siebert formula (A.1) and the labelled surface divisor degrees with Theorem B.2. Example 4.9 is conditional. The surface correction is explicit on p. 42.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, rank splitting, (3)–(8) and virtual class comparison. GW2, Humbert coefficients. GW3 compares Example 4.9. — G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams)."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-ELLIPTIC",
-        "title": "Quantum cohomology of the Hilbert scheme of points on an elliptic surface",
-        "scope": "For an elliptic target and one point in genus three the cycle multiplied by μ₂ equals −μ₃μ₂E₆. Only the numerical pairing with μ₁ψ₁ is used.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, elliptic term (3) — G. Oberdieck and A. Pixton, arXiv:2312.13188v1, Proposition 6.8 and Example 6.9."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-BOPY",
-        "title": "Curve counting on abelian surfaces and threefolds",
-        "scope": "Primitive positive-square surface classes have fixed-system μ₁ integral s²σ₃(s)/12 and the two-point integral is 2/s times this. The quotient argument of Lemmas 17–18 is adapted explicitly.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, translation and primitive surface calculation (4) — J. Bryan, G. Oberdieck, R. Pandharipande and Q. Yin, arXiv:1506.00841v3, Theorem 1(i), Proposition 2, (19), Lemmas 14 and 17–18."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-MC",
-        "title": "The multiple cover formula for K3 and abelian surfaces",
-        "scope": "The proven two-point Hodge case has multiple-cover exponent seven for g=3, m=2 on abelian surfaces. After division by twice the half-square the power is five.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, (4) for imprimitive classes — G. Oberdieck and R. Pandharipande, arXiv:2605.30008v1, Theorem 3, §§2.2, 3.4 and 7.3."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-KT",
-        "title": "Reduced classes and curve counting on surfaces I: theory",
-        "scope": "The Hodge equation holds on Artin tests. Surjective cup product with a positive-square class gives the reduced stable map obstruction theory. The relative application uses the splitting over an affine base.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, Why the surface family has the Humbert weight — M. Kool and R. Thomas, arXiv:1112.3069v4, Proposition 2.2, Theorem 2.4, Lemma 2.5 and Remark 3.1."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-BF",
-        "title": "The intrinsic normal cone",
-        "scope": "Relative virtual classes pull back under regular base immersions with the indicated resolutions. The smooth diagonal construction realizes refined intersection by the normal cone.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW1, transverse slice and the diagonal theory in (7)–(8) — K. Behrend and B. Fantechi, arXiv:alg-geom/9601010v1, Proposition 7.2 and Example 7.6."
-          }
-        ]
-      },
-      {
-        "id": "EXT-ARITH-GW-BG",
-        "title": "On Hilbert modular threefolds of discriminant 49",
-        "scope": "The real cubic order is maximal and principal, the prime level has index 336 in SL₂, and the parallel weight-one line has cube 12 on the smooth toroidal model. The eigenline comparison and stack normalization are local arguments.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "evidence_type": "external_theorem",
-        "sources": [
-          {
-            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-            "locator": "GW2, The cubic of discriminant 49 — L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4."
-          }
-        ]
-      },
-      {
         "id": "EXT-ARITH-COMPACT-DELTA-PRODUCT",
         "title": "Torelli loci, product cycles, and the homomorphism conjecture for A_g",
         "scope": "Ordered single-splitting product and normalized determinant projection, zero-sum Abel–Jacobi pullbacks and virtual forgetful compatibility. Theorem 52 supplies kernel membership for s≤1 and for s=2 in g≤4, and nonvanishing at (6,0), (5,1), (4,2).",
@@ -549776,6 +549608,174 @@
         "next_action": "Replay the checker separately, audit the cut normalization and test the elliptic Gysin and vertical boundary computations."
       },
       {
+        "id": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "title": "Oberdieck’s projected weight-36 prediction",
+        "scope": "The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW3 (11)–(16) and the equality of the normalized HT period with A"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "VERIFY-ARITH-OBERDIECK",
+        "title": "Independent review of the genus-three quotient calculation",
+        "scope": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "Replay and review"
+          },
+          {
+            "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+            "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
+            "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check HT (5) at simultaneous degenerations, then the kernel gluing and density factors in GW3 alongside the GW1–GW2 audit."
+      },
+      {
+        "id": "EXT-ARITH-GW-O",
+        "title": "Gromov-Witten theory of abelian varieties in families and modular forms",
+        "scope": "Use the one-mark translation quotient, the Euler class in Proposition 5.5, Siebert formula (A.1) and the labelled surface divisor degrees with Theorem B.2. Example 4.9 is conditional. The surface correction is explicit on p. 42.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, rank splitting, (3)–(8) and virtual class comparison. GW2, Humbert coefficients. GW3 compares Example 4.9. — G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-ELLIPTIC",
+        "title": "Quantum cohomology of the Hilbert scheme of points on an elliptic surface",
+        "scope": "For an elliptic target and one point in genus three the cycle multiplied by μ₂ equals −μ₃μ₂E₆. Only the numerical pairing with μ₁ψ₁ is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, elliptic term (3) — G. Oberdieck and A. Pixton, arXiv:2312.13188v1, Proposition 6.8 and Example 6.9."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BOPY",
+        "title": "Curve counting on abelian surfaces and threefolds",
+        "scope": "Primitive positive-square surface classes have fixed-system μ₁ integral s²σ₃(s)/12 and the two-point integral is 2/s times this. The quotient argument of Lemmas 17–18 is adapted explicitly.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, translation and primitive surface calculation (4) — J. Bryan, G. Oberdieck, R. Pandharipande and Q. Yin, arXiv:1506.00841v3, Theorem 1(i), Proposition 2, (19), Lemmas 14 and 17–18."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-MC",
+        "title": "The multiple cover formula for K3 and abelian surfaces",
+        "scope": "The proven two-point Hodge case has multiple-cover exponent seven for g=3, m=2 on abelian surfaces. After division by twice the half-square the power is five.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, (4) for imprimitive classes — G. Oberdieck and R. Pandharipande, arXiv:2605.30008v1, Theorem 3, §§2.2, 3.4 and 7.3."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-KT",
+        "title": "Reduced classes and curve counting on surfaces I: theory",
+        "scope": "The Hodge equation holds on Artin tests. Surjective cup product with a positive-square class gives the reduced stable map obstruction theory. The relative application uses the splitting over an affine base.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, Why the surface family has the Humbert weight — M. Kool and R. Thomas, arXiv:1112.3069v4, Proposition 2.2, Theorem 2.4, Lemma 2.5 and Remark 3.1."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BF",
+        "title": "The intrinsic normal cone",
+        "scope": "Relative virtual classes pull back under regular base immersions with the indicated resolutions. The smooth diagonal construction realizes refined intersection by the normal cone.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW1, transverse slice and the diagonal theory in (7)–(8) — K. Behrend and B. Fantechi, arXiv:alg-geom/9601010v1, Proposition 7.2 and Example 7.6."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-GW-BG",
+        "title": "On Hilbert modular threefolds of discriminant 49",
+        "scope": "The real cubic order is maximal and principal, the prime level has index 336 in SL₂, and the parallel weight-one line has cube 12 on the smooth toroidal model. The eigenline comparison and stack normalization are local arguments.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW2, The cubic of discriminant 49 — L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4."
+          }
+        ]
+      },
+      {
         "id": "SRC-ARITH-EVEN-NL-CURRENT",
         "title": "Compact realization of the Manin tensor",
         "scope": "For even g ≥ 4 the affine primitive of a Manin tensor gives a compactly supported closed test on complex A_g by (4). It kills Hodge polynomials, agrees with the arc test and permits changing both heights.",
@@ -549848,6 +549848,116 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Reconstruct the transverse pullback on neat level for imprimitive data, check the sign quotient at elliptic points and replay the exact arithmetic."
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+        "title": "Intersection cohomology with symplectic coefficients in low weights",
+        "scope": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Small weights, Theorem 2.4 and Tables 2–4 — Canning–Petersen–Taïbi, arXiv:2601.05888v1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+        "title": "A compact current on universal powers at finite height",
+        "scope": "For g≥2 and s≥0 the two Betti fields per slot commute with the base fields. The endpoint relations (5) give a closed current killing the tautological ring in degree 2(g+s−1) and factoring for s>0 through the highest weight (s,s) summand.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "A compact current with fibre directions and Which component the test detects, (3)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "title": "The coefficient of the ordered universal product",
+        "scope": "For g≥2, s≥1 the product in rational cohomology has fibre multidegree (2,…,2) and is the base Gysin of the tensor power of the elliptic point form. The invariant component is given by (13).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Small weights, (12)–(13)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "title": "Recovering the coefficient class from disjoint Abel–Jacobi differences",
+        "scope": "On complex compact-type curves, g≥2, s≥1, disjoint differences give a split injection on the fibre multidegree (2,…,2) summand of the relative Jacobian power in ordinary rational cohomology. Nonvanishing of the pulled-back product difference is equivalent to survival of its coefficient under Torelli restriction.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "UP4, (15)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+        "title": "Torelli restriction of the genus-seven coefficient line",
+        "scope": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "What remains on compact type, after (15)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test restriction with local coefficients, or find a degree-26 class on stable two-pointed genus-seven curves killing nonseparating restriction and pairing nontrivially with the extended pullback."
+      },
+      {
+        "id": "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "title": "Review of the generalized elliptic periods and restriction criterion",
+        "scope": "Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Checks and review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (4)–(10) including the genus-three endpoint limit, replay the finite controls separately and check the coefficient Gysin, table indices and (15)."
       },
       {
         "id": "EXT-ARITH-GENUS-TWO-PETERSEN",
@@ -550118,116 +550228,6 @@
             "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
           }
         ]
-      },
-      {
-        "id": "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
-        "title": "Intersection cohomology with symplectic coefficients in low weights",
-        "scope": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "external",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "Small weights, Theorem 2.4 and Tables 2–4 — Canning–Petersen–Taïbi, arXiv:2601.05888v1"
-          }
-        ],
-        "evidence_type": "external_theorem"
-      },
-      {
-        "id": "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
-        "title": "A compact current on universal powers at finite height",
-        "scope": "For g≥2 and s≥0 the two Betti fields per slot commute with the base fields. The endpoint relations (5) give a closed current killing the tautological ring in degree 2(g+s−1) and factoring for s>0 through the highest weight (s,s) summand.",
-        "topic": "arithmetic",
-        "kind": "source",
-        "origin": "internal",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "A compact current with fibre directions and Which component the test detects, (3)–(7)"
-          }
-        ],
-        "evidence_type": "written_proof"
-      },
-      {
-        "id": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-        "title": "The coefficient of the ordered universal product",
-        "scope": "For g≥2, s≥1 the product in rational cohomology has fibre multidegree (2,…,2) and is the base Gysin of the tensor power of the elliptic point form. The invariant component is given by (13).",
-        "topic": "arithmetic",
-        "kind": "claim",
-        "origin": "internal",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "Small weights, (12)–(13)"
-          }
-        ]
-      },
-      {
-        "id": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
-        "title": "Recovering the coefficient class from disjoint Abel–Jacobi differences",
-        "scope": "On complex compact-type curves, g≥2, s≥1, disjoint differences give a split injection on the fibre multidegree (2,…,2) summand of the relative Jacobian power in ordinary rational cohomology. Nonvanishing of the pulled-back product difference is equivalent to survival of its coefficient under Torelli restriction.",
-        "topic": "arithmetic",
-        "kind": "claim",
-        "origin": "internal",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "UP4, (15)"
-          }
-        ]
-      },
-      {
-        "id": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
-        "title": "Torelli restriction of the genus-seven coefficient line",
-        "scope": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
-        "topic": "arithmetic",
-        "kind": "gap",
-        "origin": "internal",
-        "status": "open",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "What remains on compact type, after (15)"
-          }
-        ],
-        "gap_kind": "mathematical",
-        "endpoint_role": "active_goal",
-        "next_action": "Test restriction with local coefficients, or find a degree-26 class on stable two-pointed genus-seven curves killing nonseparating restriction and pairing nontrivially with the extended pullback."
-      },
-      {
-        "id": "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-        "title": "Review of the generalized elliptic periods and restriction criterion",
-        "scope": "Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.",
-        "topic": "arithmetic",
-        "kind": "gap",
-        "origin": "internal",
-        "status": "open",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-            "locator": "Checks and review scope"
-          }
-        ],
-        "gap_kind": "verification",
-        "endpoint_role": "source_audit",
-        "next_action": "Reconstruct (4)–(10) including the genus-three endpoint limit, replay the finite controls separately and check the coefficient Gysin, table indices and (15)."
       }
     ],
     "implications": [
@@ -849584,43 +849584,6 @@
         }
       },
       {
-        "id": "RULE-ARITH-OBERDIECK-RANKS",
-        "premises": [
-          "EXT-ARITH-HODGE-CMOP",
-          "EXT-ARITH-HODGE-IRIBAR",
-          "EXT-ARITH-HODGE-TORELLI",
-          "EXT-ARITH-GW-O",
-          "EXT-ARITH-GW-ELLIPTIC",
-          "EXT-ARITH-GW-BOPY",
-          "EXT-ARITH-GW-MC",
-          "EXT-ARITH-GW-KT",
-          "EXT-ARITH-GW-BF"
-        ],
-        "conclusion": "ARITH-OBERDIECK-RANKS",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-          "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
-        }
-      },
-      {
-        "id": "RULE-ARITH-OBERDIECK-FOURIER",
-        "premises": [
-          "ARITH-OBERDIECK-RANKS",
-          "EXT-ARITH-GW-BG"
-        ],
-        "conclusion": "ARITH-OBERDIECK-FOURIER",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-          "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
-        }
-      },
-      {
         "id": "RULE-ARITH-COMPACT-DELTA-FORGET",
         "premises": [
           "EXT-ARITH-COMPACT-DELTA-PRODUCT"
@@ -849719,6 +849682,43 @@
         }
       },
       {
+        "id": "RULE-ARITH-OBERDIECK-RANKS",
+        "premises": [
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR",
+          "EXT-ARITH-HODGE-TORELLI",
+          "EXT-ARITH-GW-O",
+          "EXT-ARITH-GW-ELLIPTIC",
+          "EXT-ARITH-GW-BOPY",
+          "EXT-ARITH-GW-MC",
+          "EXT-ARITH-GW-KT",
+          "EXT-ARITH-GW-BF"
+        ],
+        "conclusion": "ARITH-OBERDIECK-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+          "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-OBERDIECK-FOURIER",
+        "premises": [
+          "ARITH-OBERDIECK-RANKS",
+          "EXT-ARITH-GW-BG"
+        ],
+        "conclusion": "ARITH-OBERDIECK-FOURIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+          "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
+        }
+      },
+      {
         "id": "RULE-ARITH-EVEN-NL-PERIOD",
         "premises": [
           "SRC-ARITH-EVEN-NL-CURRENT",
@@ -849748,6 +849748,84 @@
           "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
           "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
           "locator": "E2, (7), separation of the cusp dual and compactly supported top Hodge pairing"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "premises": [
+          "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP1, branch bounds, transverse integral and positive middle modular symbol (8)–(10)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-RANGE",
+        "premises": [
+          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-RANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP2, forgetting a universal coordinate and adjointness for tautological projection"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "premises": [
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "Fibre multiplication, coefficient Gysin and symplectic invariant projection, (7), (12)–(13)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+        "premises": [
+          "ARITH-UNIVERSAL-PRODUCT-RANGE",
+          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+          "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+          "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+          "EXT-ARITH-G8-MODULARITY"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP3, Small weights and the genus-seven line"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "premises": [
+          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+          "EXT-ARITH-UNIVERSAL-AJ"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP4, (15), auxiliary mark and fibre integration with local coefficients"
         }
       },
       {
@@ -849906,84 +849984,6 @@
           "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
           "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
           "locator": "GW3 (10) and Conclusion, determination of the modular form from degrees zero through three"
-        }
-      },
-      {
-        "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-        "premises": [
-          "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
-          "EXT-ARITH-UNIVERSAL-RING"
-        ],
-        "conclusion": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "locator": "UP1, branch bounds, transverse integral and positive middle modular symbol (8)–(10)"
-        }
-      },
-      {
-        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-RANGE",
-        "premises": [
-          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-          "EXT-ARITH-UNIVERSAL-RING"
-        ],
-        "conclusion": "ARITH-UNIVERSAL-PRODUCT-RANGE",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "locator": "UP2, forgetting a universal coordinate and adjointness for tautological projection"
-        }
-      },
-      {
-        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-        "premises": [
-          "EXT-ARITH-UNIVERSAL-RING"
-        ],
-        "conclusion": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "locator": "Fibre multiplication, coefficient Gysin and symplectic invariant projection, (7), (12)–(13)"
-        }
-      },
-      {
-        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
-        "premises": [
-          "ARITH-UNIVERSAL-PRODUCT-RANGE",
-          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-          "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
-          "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
-          "EXT-ARITH-G8-MODULARITY"
-        ],
-        "conclusion": "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "locator": "UP3, Small weights and the genus-seven line"
-        }
-      },
-      {
-        "id": "RULE-ARITH-UNIVERSAL-PAIR-RESTRICTION",
-        "premises": [
-          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-          "EXT-ARITH-UNIVERSAL-AJ"
-        ],
-        "conclusion": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "locator": "UP4, (15), auxiliary mark and fibre integration with local coefficients"
         }
       }
     ],
@@ -994472,15 +994472,6 @@
               ]
             },
             {
-              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-              "locator": "GW1, genus-three pushforward of degree two on p. 5 and the λ₃ pairing",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-HODGE-TORELLI",
-                "ARITH-OBERDIECK-RANKS"
-              ]
-            },
-            {
               "path": "arithmetic/COMPACT_TYPE_DELTA.md",
               "locator": "The cycle and its normalization, D2–D3, detection — Canning et al., arXiv:2601.04353v3, Theorems 12, 51, 52, §5.7 and (56)–(67).",
               "role": "mathematical_input",
@@ -994489,11 +994480,12 @@
               ]
             },
             {
-              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-              "locator": "G1, G3 and G5, (18)–(19) — Canning et al., arXiv:2601.04353v3, §1.11, Theorems 12, 51, 52(i)–(ii), §§5.7, 6.2–6.4 and Speculation 53.",
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "locator": "GW1, genus-three pushforward of degree two on p. 5 and the λ₃ pairing",
               "role": "mathematical_input",
               "nodes": [
-                "EXT-ARITH-GENUS-TWO-PRODUCT"
+                "EXT-ARITH-HODGE-TORELLI",
+                "ARITH-OBERDIECK-RANKS"
               ]
             },
             {
@@ -994516,6 +994508,14 @@
               "nodes": [
                 "ARITH-UNIVERSAL-PRODUCT-RANGE",
                 "GAP-ARITH-G7-UNIVERSAL-TORELLI"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+              "locator": "G1, G3 and G5, (18)–(19) — Canning et al., arXiv:2601.04353v3, §1.11, Theorems 12, 51, 52(i)–(ii), §§5.7, 6.2–6.4 and Speculation 53.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PRODUCT"
               ]
             }
           ]
@@ -994682,20 +994682,20 @@
               ]
             },
             {
-              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
-              "locator": "HT introduction, Theorem 3.6 and §§2–3 treat the elliptic cusp with regular nonzero sections. HT gives its own transformation and localization arguments.",
-              "role": "context",
-              "nodes": [
-                "ARITH-HOMOMORPHISM-THETA-PERIOD"
-              ]
-            },
-            {
               "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
               "locator": "(14), García–Greer–Iribar López v1, Theorem A and (4) at d=1 for g=2,3,4,5,7",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-G8-MODULARITY",
                 "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "locator": "HT introduction, Theorem 3.6 and §§2–3 treat the elliptic cusp with regular nonzero sections. HT gives its own transformation and localization arguments.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
               ]
             }
           ]
@@ -994737,19 +994737,19 @@
               ]
             },
             {
-              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-              "locator": "G2–G5, (3)–(9) and dimension comparison — D. Petersen, arXiv:1310.7369v4, Theorem 2.1, Propositions 2.4 and 3.1, Lemma 3.3, Theorems 3.4, 3.6 and 5.1.",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-GENUS-TWO-PETERSEN"
-              ]
-            },
-            {
               "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
               "locator": "UP1, genus-two comparison with §§5.4–5.5 and Theorem 5.1",
               "role": "context",
               "nodes": [
                 "ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+              "locator": "G2–G5, (3)–(9) and dimension comparison — D. Petersen, arXiv:1310.7369v4, Theorem 2.1, Propositions 2.4 and 3.1, Lemma 3.3, Theorems 3.4, 3.6 and 5.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PETERSEN"
               ]
             }
           ]
@@ -994849,6 +994849,48 @@
               "nodes": [
                 "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
                 "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPACT-DELTA-PIXTON",
+          "title": "The tautological ring of the moduli space of curves",
+          "citation": "A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
+          "urls": [
+            "https://websites.umich.edu/~pixton/papers/tautological.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The 3-spin space is spanned by one-vertex insertions with the given series, parity and partition constraints. These relations vanish in cohomology.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D4, reduction and coefficients — A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-PIXTON"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COMPACT-DELTA-FZ",
+          "title": "Conjectural relations in the tautological ring of Mbar_g,n",
+          "citation": "A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/1207.1918"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Equivalent hypergeometric formula and definition of the insertion span. Completeness is used only via CLS.",
+          "uses": [
+            {
+              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
+              "locator": "D4, comparison of conventions — A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-FZ"
               ]
             }
           ]
@@ -995039,48 +995081,6 @@
           ]
         },
         {
-          "id": "REF-ARITH-COMPACT-DELTA-PIXTON",
-          "title": "The tautological ring of the moduli space of curves",
-          "citation": "A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
-          "urls": [
-            "https://websites.umich.edu/~pixton/papers/tautological.pdf"
-          ],
-          "verification": "source_read",
-          "resource_type": "paper",
-          "verification_basis": "The 3-spin space is spanned by one-vertex insertions with the given series, parity and partition constraints. These relations vanish in cohomology.",
-          "uses": [
-            {
-              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
-              "locator": "D4, reduction and coefficients — A. Pixton, Princeton thesis (2013), (5.1)–(5.2), definition before Conjecture 5.2 and Corollary 6.2.",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-COMPACT-DELTA-PIXTON"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "REF-ARITH-COMPACT-DELTA-FZ",
-          "title": "Conjectural relations in the tautological ring of Mbar_g,n",
-          "citation": "A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
-          "urls": [
-            "https://arxiv.org/pdf/1207.1918"
-          ],
-          "verification": "source_read",
-          "resource_type": "paper",
-          "verification_basis": "Equivalent hypergeometric formula and definition of the insertion span. Completeness is used only via CLS.",
-          "uses": [
-            {
-              "path": "arithmetic/COMPACT_TYPE_DELTA.md",
-              "locator": "D4, comparison of conventions — A. Pixton, arXiv:1207.1918v1, §§2.2–3.",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-COMPACT-DELTA-FZ"
-              ]
-            }
-          ]
-        },
-        {
           "id": "REF-ARITH-JIN-CENTRAL",
           "title": "Zagier's central period conjecture and determination of eigenforms by fixed quadratic twists",
           "citation": "S. Jin, arXiv:2612.28377v1, Theorem 1, (1)–(2) and §§2–3.",
@@ -995098,6 +995098,28 @@
               "nodes": [
                 "EXT-ARITH-JIN-CENTRAL",
                 "ARITH-EVEN-NL-DIMENSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
+          "title": "The low degree cohomology of compactifications of A_g",
+          "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4.",
+          "urls": [
+            "https://arxiv.org/pdf/2601.05888"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
+          "uses": [
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "Small weights, Theorem 2.4 and Tables 2–4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
               ]
             }
           ]
@@ -995224,28 +995246,6 @@
               "role": "context",
               "nodes": [
                 "ARITH-HOMOMORPHISM-THETA-PERIOD"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
-          "title": "The low degree cohomology of compactifications of A_g",
-          "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4.",
-          "urls": [
-            "https://arxiv.org/pdf/2601.05888"
-          ],
-          "verification": "source_read",
-          "resource_type": "paper",
-          "verification_basis": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
-          "uses": [
-            {
-              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-              "locator": "Small weights, Theorem 2.4 and Tables 2–4",
-              "role": "mathematical_input",
-              "nodes": [
-                "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
-                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
               ]
             }
           ]
@@ -1367653,86 +1367653,6 @@
           "explanation": "Internal arithmetic check of (3) using exterior products in symplectic blocks, rational pairing ranks and 45 monomial tests."
         },
         {
-          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
-          "role": "proof",
-          "claims": [
-            "ARITH-OBERDIECK-RANKS",
-            "ARITH-OBERDIECK-FOURIER",
-            "ARITH-OBERDIECK-THETA",
-            "GOAL-ARITH-OBERDIECK-WEIGHT-36"
-          ],
-          "dependencies": [
-            "EXT-ARITH-HODGE-CMOP",
-            "EXT-ARITH-HODGE-IRIBAR",
-            "EXT-ARITH-HODGE-TORELLI",
-            "EXT-ARITH-GW-O",
-            "EXT-ARITH-GW-ELLIPTIC",
-            "EXT-ARITH-GW-BOPY",
-            "EXT-ARITH-GW-MC",
-            "EXT-ARITH-GW-KT",
-            "EXT-ARITH-GW-BF",
-            "EXT-ARITH-GW-BG",
-            "ARITH-G6-PRIME-HECKE-BRANCHES",
-            "ARITH-G6-NL-PAIRING",
-            "ARITH-HOMOMORPHISM-THETA-PERIOD",
-            "ARITH-HODGE-COMPACT-FORM"
-          ],
-          "gaps": [
-            "VERIFY-ARITH-OBERDIECK"
-          ],
-          "statements": [
-            {
-              "locator": "Theorem GW1 (Reduction to polarized endomorphisms).",
-              "kind": "theorem",
-              "line": 12,
-              "title": "Theorem GW1 (Reduction to polarized endomorphisms).",
-              "nodes": [
-                "ARITH-OBERDIECK-RANKS"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "Theorem GW2 (Two coefficients beyond the dimension bound).",
-              "kind": "theorem",
-              "line": 31,
-              "title": "Theorem GW2 (Two coefficients beyond the dimension bound).",
-              "nodes": [
-                "ARITH-OBERDIECK-FOURIER"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "Theorem GW3 (Projected weight 36).",
-              "kind": "theorem",
-              "line": 665,
-              "title": "Theorem GW3 (Projected weight 36).",
-              "nodes": [
-                "ARITH-OBERDIECK-THETA"
-              ],
-              "mapping_kind": "exact-statement"
-            }
-          ],
-          "explanation": "GW1 reduces the quotient invariants, GW2 determines the prefix and GW3 applies HT and H3 with the two source mass identities. H2 and H7 are comparisons."
-        },
-        {
-          "path": "arithmetic/check_oberdieck_genus_three.py",
-          "sha256": "27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
-          "role": "evidence",
-          "claims": [
-            "ARITH-OBERDIECK-FOURIER",
-            "ARITH-OBERDIECK-THETA"
-          ],
-          "dependencies": [
-            "ARITH-OBERDIECK-RANKS"
-          ],
-          "gaps": [
-            "VERIFY-ARITH-OBERDIECK"
-          ],
-          "statements": [],
-          "explanation": "Exact arithmetic over Q through degree five, interpolation from degrees zero through three and direct low-type saturation counts as consistency checks for GW3."
-        },
-        {
           "path": "arithmetic/COMPACT_TYPE_DELTA.md",
           "sha256": "b147f06f0c5eedfbe99217bad96eb804419213742f33433795cd55f3a19a6ce2",
           "role": "proof",
@@ -1367830,6 +1367750,86 @@
           "explanation": "Exact enumeration and integration of the remaining genus-three relation data with sign and perturbation controls."
         },
         {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+          "role": "proof",
+          "claims": [
+            "ARITH-OBERDIECK-RANKS",
+            "ARITH-OBERDIECK-FOURIER",
+            "ARITH-OBERDIECK-THETA",
+            "GOAL-ARITH-OBERDIECK-WEIGHT-36"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-HODGE-IRIBAR",
+            "EXT-ARITH-HODGE-TORELLI",
+            "EXT-ARITH-GW-O",
+            "EXT-ARITH-GW-ELLIPTIC",
+            "EXT-ARITH-GW-BOPY",
+            "EXT-ARITH-GW-MC",
+            "EXT-ARITH-GW-KT",
+            "EXT-ARITH-GW-BF",
+            "EXT-ARITH-GW-BG",
+            "ARITH-G6-PRIME-HECKE-BRANCHES",
+            "ARITH-G6-NL-PAIRING",
+            "ARITH-HOMOMORPHISM-THETA-PERIOD",
+            "ARITH-HODGE-COMPACT-FORM"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-OBERDIECK"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem GW1 (Reduction to polarized endomorphisms).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem GW1 (Reduction to polarized endomorphisms).",
+              "nodes": [
+                "ARITH-OBERDIECK-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem GW2 (Two coefficients beyond the dimension bound).",
+              "kind": "theorem",
+              "line": 31,
+              "title": "Theorem GW2 (Two coefficients beyond the dimension bound).",
+              "nodes": [
+                "ARITH-OBERDIECK-FOURIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem GW3 (Projected weight 36).",
+              "kind": "theorem",
+              "line": 665,
+              "title": "Theorem GW3 (Projected weight 36).",
+              "nodes": [
+                "ARITH-OBERDIECK-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "GW1 reduces the quotient invariants, GW2 determines the prefix and GW3 applies HT and H3 with the two source mass identities. H2 and H7 are comparisons."
+        },
+        {
+          "path": "arithmetic/check_oberdieck_genus_three.py",
+          "sha256": "27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
+          "role": "evidence",
+          "claims": [
+            "ARITH-OBERDIECK-FOURIER",
+            "ARITH-OBERDIECK-THETA"
+          ],
+          "dependencies": [
+            "ARITH-OBERDIECK-RANKS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-OBERDIECK"
+          ],
+          "statements": [],
+          "explanation": "Exact arithmetic over Q through degree five, interpolation from degrees zero through three and direct low-type saturation counts as consistency checks for GW3."
+        },
+        {
           "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
           "sha256": "b9c2b89b13a2f094c769194fa895fc62e21316d8b26e523c28118ad564401682",
           "role": "proof",
@@ -1367885,6 +1367885,88 @@
           ],
           "statements": [],
           "explanation": "Exact Manin, Fourier and mixed normal determinant controls, including the genus-14 matrix and imprimitive test. Uses the pinned N8.1 matrix utilities."
+        },
+        {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+            "ARITH-UNIVERSAL-PRODUCT-RANGE",
+            "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+            "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+            "ARITH-UNIVERSAL-PAIR-RESTRICTION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-UNIVERSAL-RING",
+            "EXT-ARITH-UNIVERSAL-AJ",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+            "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem UP1 (Direct period).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem UP1 (Direct period).",
+              "nodes": [
+                "ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem UP2 (Propagation).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem UP2 (Propagation).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PRODUCT-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary UP3 (Small weights).",
+              "kind": "corollary",
+              "line": 49,
+              "title": "Corollary UP3 (Small weights).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition UP4 (Restriction criterion).",
+              "kind": "proposition",
+              "line": 514,
+              "title": "Proposition UP4 (Restriction criterion).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PAIR-RESTRICTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Compact periods, propagation, the small-weight comparison and the cohomological restriction criterion for one chosen elliptic factor."
+        },
+        {
+          "path": "arithmetic/check_universal_elliptic_period.py",
+          "sha256": "51df8320efd2b2b1c4bdcf5ad80185d7df52cd261165fce16fe09c415b2cc788",
+          "role": "evidence",
+          "claims": [
+            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Finite exact endpoint, commutator and complex normal determinant controls using the pinned N8.1 matrix utilities and tensor."
         },
         {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
@@ -1368018,88 +1368100,6 @@
             }
           ],
           "explanation": "HT derives the scalar transformation law, clean excess, cancellation and uniform estimates for compactly tested periods. No Gromov–Witten comparison is needed for HT."
-        },
-        {
-          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
-          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
-          "role": "proof",
-          "claims": [
-            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
-            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-            "ARITH-UNIVERSAL-PRODUCT-RANGE",
-            "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
-            "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
-            "ARITH-UNIVERSAL-PAIR-RESTRICTION"
-          ],
-          "dependencies": [
-            "EXT-ARITH-UNIVERSAL-RING",
-            "EXT-ARITH-UNIVERSAL-AJ",
-            "EXT-ARITH-G8-MODULARITY",
-            "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
-            "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS"
-          ],
-          "gaps": [
-            "GAP-ARITH-G7-UNIVERSAL-TORELLI",
-            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
-          ],
-          "statements": [
-            {
-              "locator": "Theorem UP1 (Direct period).",
-              "kind": "theorem",
-              "line": 26,
-              "title": "Theorem UP1 (Direct period).",
-              "nodes": [
-                "ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "Theorem UP2 (Propagation).",
-              "kind": "theorem",
-              "line": 43,
-              "title": "Theorem UP2 (Propagation).",
-              "nodes": [
-                "ARITH-UNIVERSAL-PRODUCT-RANGE"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "Corollary UP3 (Small weights).",
-              "kind": "corollary",
-              "line": 49,
-              "title": "Corollary UP3 (Small weights).",
-              "nodes": [
-                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "Proposition UP4 (Restriction criterion).",
-              "kind": "proposition",
-              "line": 514,
-              "title": "Proposition UP4 (Restriction criterion).",
-              "nodes": [
-                "ARITH-UNIVERSAL-PAIR-RESTRICTION"
-              ],
-              "mapping_kind": "exact-statement"
-            }
-          ],
-          "explanation": "Compact periods, propagation, the small-weight comparison and the cohomological restriction criterion for one chosen elliptic factor."
-        },
-        {
-          "path": "arithmetic/check_universal_elliptic_period.py",
-          "sha256": "51df8320efd2b2b1c4bdcf5ad80185d7df52cd261165fce16fe09c415b2cc788",
-          "role": "evidence",
-          "claims": [
-            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
-            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT"
-          ],
-          "dependencies": [],
-          "gaps": [
-            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
-          ],
-          "statements": [],
-          "explanation": "Finite exact endpoint, commutator and complex normal determinant controls using the pinned N8.1 matrix utilities and tensor."
         }
       ]
     },

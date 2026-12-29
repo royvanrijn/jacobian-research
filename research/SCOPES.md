@@ -70174,17 +70174,17 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 
+**Authored scope assessment:** The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
+
 **Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.
 
 **Authored scope assessment:** The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 
-**Authored scope assessment:** The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
-
 **Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
-**Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
-
 **Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
+
+**Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -122032,6 +122032,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the preprint cohomological modularity theorem. No assertion of Chow modularity, a nonzero compact-type Torelli pullback or generation of the Gorenstein kernels.
 
+### ARITH-COMPACT-DELTA-THREE
+
+[The three-pair Gorenstein defect in genus three](arithmetic/COMPACT_TYPE_DELTA.md)
+
+**Exact scope:** Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 exact check of 123 residual relations after the geometric reduction. CLS completeness is imported. The whole invariant radical is not determined.
+
+### ARITH-COMPACT-DELTA-PROPAGATION
+
+[Propagation of compact-type product differences by forgetting one mark](arithmetic/COMPACT_TYPE_DELTA.md)
+
+**Exact scope:** Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim.
+
 ### ARITH-OBERDIECK-RANKS
 
 [Genus-three quotient invariants on A₆ by image dimension](arithmetic/OBERDIECK_GENUS_THREE.md)
@@ -122074,34 +122102,6 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. HT treats paired measures for source dimension less than target dimension. The GW comparison is after projection for (3,6). CPython 3.12.3 checked elliptic inputs 1–24, seven surface types and coefficients through degree five. No checker establishes the analytic estimates, all-prime mass formula or obstruction theory.
 
-### ARITH-COMPACT-DELTA-THREE
-
-[The three-pair Gorenstein defect in genus three](arithmetic/COMPACT_TYPE_DELTA.md)
-
-**Exact scope:** Over C the class Δ(3,3) of Canning et al. is nonzero in RH¹⁰ and in the rational Chow Gorenstein kernel in degree five on Mct(3,6). The 15 matchings span dimension five, with a one-dimensional S₂³-fixed part in this span.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal CPython 3.12.3 exact check of 123 residual relations after the geometric reduction. CLS completeness is imported. The whole invariant radical is not determined.
-
-### ARITH-COMPACT-DELTA-PROPAGATION
-
-[Propagation of compact-type product differences by forgetting one mark](arithmetic/COMPACT_TYPE_DELTA.md)
-
-**Exact scope:** Over C the normalized pair recurrence holds for every g≥2, s≥0. For 2≤g≤6 nonvanishing holds even in cohomology precisely for g+s≥6, with Chow vanishing below. All integral zero-row-sum matrix classes lie in the kernel for 2≤g≤4.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal proof uses D1, the Petersen Gysin theorem and Canning et al. Theorem 52. The checker only treats the residual calculation for D1. No all-genus nonvanishing claim.
-
 ### ARITH-EVEN-NL-PERIOD
 
 [Compact tests realizing the Hecke translates of the central period](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
@@ -122129,20 +122129,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion.
-
-### ARITH-GENUS-TWO-P2
-
-[Speculation 53 P2 in genus two for every number of markings](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
-
-**Exact scope:** Over C, on Mct(2,n) for all n≥0, rational tautological Chow equals tautological cohomology via cycle class. In either theory the socle radical is generated by disjoint-pair Δ(2,2a), a≥2, using multiplication and forgetful pullback and pushforward. Its degree-d part is the sum (2) of Gysin lines with their full marking multiplicities. Only genus two is asserted in P2.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim.
 
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
@@ -122185,6 +122171,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Upper bounds import the low-weight intersection cohomology tables, lowest-weight comparison and base modularity. No Chow vanishing follows from the cohomology calculation alone.
+
+### ARITH-GENUS-TWO-P2
+
+[Speculation 53 P2 in genus two for every number of markings](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
+
+**Exact scope:** Over C, on Mct(2,n) for all n≥0, rational tautological Chow equals tautological cohomology via cycle class. In either theory the socle radical is generated by disjoint-pair Δ(2,2a), a≥2, using multiplication and forgetful pullback and pushforward. Its degree-d part is the sum (2) of Gysin lines with their full marking multiplicities. Only genus two is asserted in P2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim.
 
 ### Supporting statements and targets
 
@@ -125742,14 +125742,14 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-SIEGEL** (verification; open): Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.
 - **GAP-ARITH-G8-TORELLI** (mathematical; open): Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?
 - **VERIFY-ARITH-G8-ELLIPTIC-PERIOD** (verification; open): Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.
-- **GOAL-ARITH-OBERDIECK-WEIGHT-36** (mathematical; proved / discharged): The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).
-- **VERIFY-ARITH-OBERDIECK** (verification; open): Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.
 - **GAP-ARITH-COMPACT-DELTA-INVARIANTS** (mathematical; open): Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?
 - **VERIFY-ARITH-COMPACT-DELTA** (verification; open): Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.
+- **GOAL-ARITH-OBERDIECK-WEIGHT-36** (mathematical; proved / discharged): The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).
+- **VERIFY-ARITH-OBERDIECK** (verification; open): Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.
 - **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
-- **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
+- **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 
 Tracked obligations from the catalogue:
 
@@ -126039,13 +126039,13 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-SIEGEL — verification; open.** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md)
 - **GAP-ARITH-G8-TORELLI — mathematical; open.** [Is the pullback of \[A₁ × A₇\] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
 - **VERIFY-ARITH-G8-ELLIPTIC-PERIOD — verification; open.** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
-- **VERIFY-ARITH-OBERDIECK — verification; open.** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](arithmetic/OBERDIECK_GENUS_THREE.md)
 - **GAP-ARITH-COMPACT-DELTA-INVARIANTS — mathematical; open.** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](arithmetic/COMPACT_TYPE_DELTA.md)
 - **VERIFY-ARITH-COMPACT-DELTA — verification; open.** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md)
+- **VERIFY-ARITH-OBERDIECK — verification; open.** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](arithmetic/OBERDIECK_GENUS_THREE.md)
 - **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
-- **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
+- **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 
 ## Combinatorics
 
