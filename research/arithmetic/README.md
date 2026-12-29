@@ -3613,6 +3613,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A finite rational test for the octic multiplicities | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Low-degree obstruction for Long’s genus pattern (2,2,3,3) | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Positive-rank parameters with four sections in all three rows | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
+| One rational quadratic step gives rank at most three for the sextic and five for Long’s octic | Internal result | proved | [Source](QUADRATIC_RANK_STEPS.md) |
+| Power substitutions preserve rank two for the sextic twist | Internal result | proved | [Source](QUADRATIC_RANK_STEPS.md) |
+| The degree of a complementary elliptic quotient at a node | Internal result | proved | [Source](QUADRATIC_RANK_STEPS.md) |
+| No rational gain through primitive branch height 128 | Internal result | proved | [Source](QUADRATIC_RANK_STEPS.md) |
+| Every even quadratic with rational parameter preserves Long’s rank three | Internal result | proved | [Source](QUADRATIC_RANK_STEPS.md) |
 | Unramified double covers preserve rank four in the three LT14 examples | Internal result | proved | [Source](LONG_TWO_BRANCHES.md) |
 | Sharp density for a fixed elliptic curve or abelian surface | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
 | Local denominator bounds for prescribed quotient maps | Internal result | proved | [Source](PRESCRIBED_ABELIAN_QUOTIENTS.md) |
@@ -3727,7 +3732,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral Hodge classes on very general triple-cover Pryms | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 | Integral transport on the fourfold and sixfold Prym lattices | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 
-**Computed obligations:** 380 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 382 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4034,6 +4039,7 @@ Scope limits:
 - On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.
 - R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
 - T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
+- QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
 
 Tracked obligations (computed states):
 
@@ -4289,6 +4295,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.](HECKE_GU_LI_TWISTS.md) — VERIFY-ARITH-GU-LI-TWISTS
 - **verification / open:** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).](QUADRATIC_UNITARY_AVERAGE.md) — VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE
 - **mathematical / open:** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](LONG_TWO_BRANCHES.md) — GAP-ARITH-LONG-TWO-BRANCH-SIX
+- **mathematical / open:** [Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback.](QUADRATIC_RANK_STEPS.md) — GAP-ARITH-QUADRATIC-RANK-GAIN
+- **verification / open:** [Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently.](QUADRATIC_RANK_STEPS.md) — VERIFY-ARITH-QUADRATIC-RANK-STEPS
 - **verification / open:** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](LONG_TWO_BRANCHES.md) — VERIFY-ARITH-LONG-TWO-BRANCHES
 - **verification / open:** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](PRESCRIBED_ABELIAN_QUOTIENTS.md) — VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS
 - **verification / open:** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](PRESCRIBED_THREEFOLD_QUOTIENTS.md) — VERIFY-ARITH-THREEFOLD-QUOTIENTS

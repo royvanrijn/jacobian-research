@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23686 claim/source nodes, 18811 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 919; proved: 22443.
+The graph contains 23695 claim/source nodes, 18816 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 921; proved: 22450.
 
-The complete endpoint inventory contains 1123 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1125 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 599 | 150 | 2 | 447 | 67 | 264 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 601 | 150 | 2 | 449 | 67 | 266 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1123 | 310 | 29 | 784 | 155 | 433 |
+| **Distinct endpoints** | 1125 | 310 | 29 | 786 | 155 | 435 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8958,7 +8958,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 378 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 380 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9563,6 +9563,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
 
 **Authored scope assessment:** T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
+
+**Authored scope assessment:** QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13171,6 +13173,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-LONG-OCTIC-DEGREE-BOUND](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-TWO-BRANCH-MAPS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-TWO-BRANCH-PARAMETERS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
+| [ARITH-QUADRATIC-RANK-STEP](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-SEXTIC-POWER-RANK](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-ELLIPTIC-QUOTIENT-NODE](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-BOUNDED-QUADRATIC-RANK-STEPS](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-EVEN-QUADRATIC-STEPS](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-QUOTIENT-DENSITY](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
@@ -13434,6 +13441,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION | mathematical | open | partial | Determine defined and sufficient reduced central-extension data for every actual group and branch-class list in the minimal polynomial domain. D3 gives zero reduced multiplier for Sn with a transposition; D4 resolves A7 DT classes with C3; D5 supplies genuine H576 cubic separation; D6 propagates it to all-b C_b-wr-A7 sectors; D7 gives a strict-class quadratic criterion and genuine primitive A15 separation. F6–F7 distinguish the split single-cycle family in every block degree by intrinsic classes or, for matching classes, a reduced quadratic invariant. Other groups and completeness remain open. | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION (open) |
 | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR | mathematical | open | partial | For unequal fixed offsets u>v, improve the error in the aligned common-neighbor graph argument itself from O_(u,v)(r^(-11/5)) to O_(u,v)(r^(-5/2)) after the leading saving 2/r^2. The numerical count at that threshold follows from the stronger abc endpoint bound. | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR (open) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | mathematical | open | partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT (open) |
+| GAP-ARITH-QUADRATIC-RANK-GAIN | mathematical | open | partial | Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback. | GAP-ARITH-QUADRATIC-RANK-GAIN (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY | mathematical | open | partial | For the critical model, cutoff and countable geometric grids of equation (6), prove almost-sure empirical convergence for clipped conditional intensities μ_n at fixed integer cutoffs and on a countable convergence-determining bounded Lipschitz class. Prove vanishing empirical and Haar clipping errors as the cutoffs tend to infinity, along the same grids. The finite k=2 one- and two-root moment comparison and arithmetic tail estimate are the initial test. | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP | mathematical | open | partial | For every fixed k>=2 at gamma=1-1/k, lambda=1, 2 admitted, fix 0<b<1 and expose primes through exp((log X)^b). Almost surely on a countable geometric-grid family with ratios decreasing to 1, prove X^-1 sum_{n<=X} Delta_n=o(1), where Delta_n sums conditional joint probabilities over distinct unordered representations of n with intersecting unexposed prime supports, as in (6). | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-TWO-COPY-ENERGY-UPPER | mathematical | open | partial | In the same independent critical model, fixed k, cutoff F_Y and geometric grids as the empirical conditional intensity obligation, prove almost surely limsup_X X^-1 E[sum_{n<=X}r_k^(1)(n)r_k^(2)(n)\|F_Y]<=B^2 E_U S^2. The two completions are independent above Y and share the exposed primes. The constant is the exact product (11). This is sufficient for the empirical intensity law. | GAP-ARITH-RANDOM-PRIME-CRITICAL-TWO-COPY-ENERGY-UPPER (open) |
@@ -13597,6 +13605,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION | verification | open | partial | Reconstruct E1-E3 unrestricted proof, cycle-label transport, mixed-braid generators, zero-offset normalization, equal-length quotient, identical3cycle exception, gcd block construction and actual alternating direct-product normal closure. Independently replay exact controls; current audit/replay is internal. | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION (open) |
 | VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS | verification | open | partial | Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration. | VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS (open) |
 | VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS | verification | open | partial | Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input. | VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS (open) |
+| VERIFY-ARITH-QUADRATIC-RANK-STEPS | verification | open | partial | Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently. | VERIFY-ARITH-QUADRATIC-RANK-STEPS (open) |
 | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS | verification | open | partial | Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds. | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS (open) |
 | VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE | verification | open | partial | Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31). | VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE (open) |
 | VERIFY-ARITH-SERRE-ADELIC | verification | open | partial | Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem. | VERIFY-ARITH-SERRE-ADELIC (open) |
@@ -14326,7 +14335,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8763 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8772 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

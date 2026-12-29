@@ -69680,7 +69680,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 378 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 380 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70285,6 +70285,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
 
 **Authored scope assessment:** T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
+
+**Authored scope assessment:** QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -120892,6 +120894,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and exact SageMath 10.9 replay. No independent replay, formal verification or external review.
 
+### ARITH-QUADRATIC-RANK-STEP
+
+[One rational quadratic step gives rank at most three for the sextic and five for Long’s octic](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** For E:Y²=X³+1, h=t⁶+1 and E:Y²=X(X−120)(X+8), h=D(t) of Long §3, the ranks of E^(h) over Q(t)(√q) for any rational binary quadratic q with two distinct roots, including nonsplit conics are at most three and five respectively. A gain requires a repeated root of primitive q modulo 5 and 7 respectively. Specialization jumps and subsequent arbitrary steps remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact SageMath 10.9 replay. Standard background is partially mapped. Independent review remains open.
+
+### ARITH-SEXTIC-POWER-RANK
+
+[Power substitutions preserve rank two for the sextic twist](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** For E:Y²=X³+1 and every m≥1 and nonzero rational c, the twist by 1+c⁶z^(6m) has rank exactly two over Q(z).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Standard background is partially mapped. Independent review remains open.
+
+### ARITH-ELLIPTIC-QUOTIENT-NODE
+
+[The degree of a complementary elliptic quotient at a node](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** For a dimension g+1 Jacobian over Q containing B isogenous to E^g over Q, suppose E is good at p and a totally ramified local extension gives integral one-node reduction with smooth genus g normalization. For complementary elliptic degree n and order d of the difference above the node, n away from p divides d and d divides n. The prime-to-p part divides p+1−εa_p(E) with the nodal splitting sign ε.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Standard background is partially mapped. Independent review remains open.
+
+### ARITH-BOUNDED-QUADRATIC-RANK-STEPS
+
+[No rational gain through primitive branch height 128](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** In both QR1 rows every split conic defined by a binary quadratic with primitive coefficient maximum at most 128 preserves the rank, with unrestricted scalar. Up to reflection and squares the only gains on arbitrary conics in that box are −(16t²+7) and −(79t²+10t+23) in the Long row. Neither has a real point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact SageMath 10.9 replay. Standard background is partially mapped. Independent review remains open.
+
+### ARITH-LONG-EVEN-QUADRATIC-STEPS
+
+[Every even quadratic with rational parameter preserves Long’s rank three](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** For Long’s octic twist over Q(t)(√(at²+c)) with a,c nonzero rational, rank is three except for the squareclass −(16t²+7), when it is four. The exceptional conic has no real point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Standard background is partially mapped. Independent review remains open.
+
 ### ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS
 
 [Unramified double covers preserve rank four in the three LT14 examples](arithmetic/LONG_TWO_BRANCHES.md)
@@ -126032,6 +126104,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE** (verification; open): Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; proved / discharged): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
+- **GAP-ARITH-QUADRATIC-RANK-GAIN** (mathematical; open): Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback.
+- **VERIFY-ARITH-QUADRATIC-RANK-STEPS** (verification; open): Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently.
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).
@@ -126336,6 +126410,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GU-LI-TWISTS — verification; open.** [Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups.](arithmetic/HECKE_GU_LI_TWISTS.md)
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
+- **GAP-ARITH-QUADRATIC-RANK-GAIN — mathematical; open.** [Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback.](arithmetic/QUADRATIC_RANK_STEPS.md)
+- **VERIFY-ARITH-QUADRATIC-RANK-STEPS — verification; open.** [Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently.](arithmetic/QUADRATIC_RANK_STEPS.md)
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
