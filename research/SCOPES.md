@@ -129812,6 +129812,8 @@ At each length one span and finitely many signed prime sums suffice for consecut
 
 In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 
+Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -130277,6 +130279,48 @@ In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Direct counts for all 64 entries of the dimension-three table and all 300 pairs of the dimension-four example. The 256 readings of the latter use six-vertex determinants and the matching rule. Internal checks only.
+
+### COMB-BINARY-MINIMAL-TEN
+
+[The shortest minimal binary code of dimension ten has length 29](combinatorics/THETA_DIMENSION_TEN.md)
+
+**Exact scope:** m(10,2)=29, equivalently the smallest strong blocking set in PG(9,2) has 29 points. No divisibility assumption is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Adjoining the all-ones word and extending by parity would contradict Jaffe. The internal proof separately excludes the needed case by a covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.
+
+### COMB-THETA-POOL-TEN
+
+[Twenty-nine fixed primes are optimal through dimension ten](combinatorics/THETA_DIMENSION_TEN.md)
+
+**Exact scope:** N(10)=29 for the level-1724 one-bit matching model with a common moving prime. The explicit pool reads all binary linear codes through dimension ten with at most twenty factors per index.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact counts for all 235 prescribed edges and support tests on 1024 forms. Distribution and large indices use the arithmetic graph theorem. The minimum at constant factor count 16 is separate.
+
+### COMB-THETA-NESTED-POOLS
+
+[A growing family of minimal codes and universal prime pools](combinatorics/THETA_DIMENSION_TEN.md)
+
+**Exact scope:** For every h>=10 deterministic extension retains the previous prime pool and readings. The lengths start at 29 and 36 and are at most ceil((2h+2)/log2(4/3)) for h>=12, giving asymptotic lower rate log2(4/3)/2. Restricting to old rows and columns recovers the old matrix.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A conditional expectation controls disjoint pairs and a normalized weight sum. Direct coefficient checks through dimension 12 cover 534 fixed edges. No polynomial running time, bound on prime sizes or optimality beyond ten is claimed.
 
 ### COMB-THETA-MATROID-BASES
 
@@ -131276,6 +131320,7 @@ In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
 |---|---|---|---|---|
+| COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |

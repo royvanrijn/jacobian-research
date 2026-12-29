@@ -41,6 +41,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The smallest universal prime pool equals the shortest minimal binary code length | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Optimal number of prime factors per universal coefficient | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Nine primes and one bit modulo sixteen for dimension four | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
+| The shortest minimal binary code of dimension ten has length 29 | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
+| Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
+| A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
@@ -129,6 +132,7 @@ Scope limits:
 - On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
+- Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 
 Tracked obligations (computed states):
 

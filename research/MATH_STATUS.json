@@ -193404,6 +193404,183 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_binary_ten.cpp",
+          "artifact_hash": "sha256:c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_DIMENSION_TEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_DIMENSION_TEN.md",
+            "combinatorics/replay/check_binary_ten.cpp",
+            "combinatorics/replay/check_theta_ten.py"
+          ],
+          "id": "COMB-BINARY-MINIMAL-TEN",
+          "title": "The shortest minimal binary code of dimension ten has length 29",
+          "scope": "m(10,2)=29, equivalently the smallest strong blocking set in PG(9,2) has 29 points. No divisibility assumption is needed.",
+          "proof_type": "written with exhaustive computation",
+          "verification_note": "Adjoining the all-ones word and extending by parity would contradict Jaffe. The internal proof separately excludes the needed case by a covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "locator": "Section 1, binary optimum and upper witness"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_theta_ten.py",
+              "sha256": "b0a232544a60f164932e75bd205419fb3d01c656b4e36a7865125f70a189c971"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_ten.py",
+          "artifact_hash": "sha256:b0a232544a60f164932e75bd205419fb3d01c656b4e36a7865125f70a189c971",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_DIMENSION_TEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_DIMENSION_TEN.md",
+            "combinatorics/replay/check_theta_ten.py",
+            "combinatorics/replay/check_binary_ten.cpp",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-POOL-TEN",
+          "title": "Twenty-nine fixed primes are optimal through dimension ten",
+          "scope": "N(10)=29 for the level-1724 one-bit matching model with a common moving prime. The explicit pool reads all binary linear codes through dimension ten with at most twenty factors per index.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Exact counts for all 235 prescribed edges and support tests on 1024 forms. Distribution and large indices use the arithmetic graph theorem. The minimum at constant factor count 16 is separate.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "locator": "Section 3, 29 fixed primes and systematic readings"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_binary_ten.cpp",
+              "sha256": "c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_theta_ten.py",
+          "artifact_hash": "sha256:b0a232544a60f164932e75bd205419fb3d01c656b4e36a7865125f70a189c971",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_DIMENSION_TEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/THETA_DIMENSION_TEN.md",
+            "combinatorics/replay/check_theta_ten.py",
+            "combinatorics/replay/check_code_theta.py",
+            "combinatorics/replay/check_code_l_values.py",
+            "combinatorics/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-THETA-NESTED-POOLS",
+          "title": "A growing family of minimal codes and universal prime pools",
+          "scope": "For every h>=10 deterministic extension retains the previous prime pool and readings. The lengths start at 29 and 36 and are at most ceil((2h+2)/log2(4/3)) for h>=12, giving asymptotic lower rate log2(4/3)/2. Restricting to old rows and columns recovers the old matrix.",
+          "proof_type": "written with finite examples",
+          "verification_note": "A conditional expectation controls disjoint pairs and a normalized weight sum. Direct coefficient checks through dimension 12 cover 534 fixed edges. No polynomial running time, bound on prime sizes or optimality beyond ten is claimed.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "locator": "Section 4, nested family by conditional expectations and Section 5, reproduction"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+              "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -195736,7 +195913,8 @@
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
-        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes."
+        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.",
+        "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time."
       ]
     },
     {
@@ -566447,6 +566625,28 @@
             "locator": "LO3–LO4 and diagonal formula"
           }
         ]
+      },
+      {
+        "id": "COMB-BINARY-RADIUS-28",
+        "title": "Covering radius of the even length-28 subcode",
+        "scope": "Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_DIMENSION_TEN.md",
+            "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+            "locator": "Section 2, covering radius by two shortenings and coset enumeration"
+          },
+          {
+            "path": "combinatorics/replay/check_binary_ten.cpp",
+            "sha256": "c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae",
+            "locator": "Seed, run and check24 including the final coset test"
+          }
+        ]
       }
     ],
     "implications": [
@@ -872679,6 +872879,56 @@
           "locator": "MC6 (15)–(19) and consequences"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-COMB-BINARY-MINIMAL-TEN",
+        "premises": [
+          "COMB-BINARY-RADIUS-28"
+        ],
+        "conclusion": "COMB-BINARY-MINIMAL-TEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_DIMENSION_TEN.md",
+          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "locator": "Section 1, binary optimum and upper witness"
+        },
+        "assessment": "After padding to length 28, adjoining ones gives a code of distance at least nine. Its even part contains a dimension-ten subcode with a coset of distance at least nine, contradicting the radius lemma. The explicit length-29 matrix attains the bound."
+      },
+      {
+        "id": "RULE-COMB-THETA-POOL-TEN",
+        "premises": [
+          "COMB-BINARY-MINIMAL-TEN",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-THETA-POOL-TEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_DIMENSION_TEN.md",
+          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "locator": "Section 3, 29 fixed primes and systematic readings"
+        },
+        "assessment": "Transfer the binary minimum and use the explicit coefficient bits with the systematic construction."
+      },
+      {
+        "id": "RULE-COMB-THETA-NESTED-POOLS",
+        "premises": [
+          "COMB-THETA-POOL-TEN",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-SIMPLEX-TEST"
+        ],
+        "conclusion": "COMB-THETA-NESTED-POOLS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_DIMENSION_TEN.md",
+          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "locator": "Section 4, nested family by conditional expectations and Section 5, reproduction"
+        },
+        "assessment": "Use the verified dimension-eleven extension, then choose new primes with a conditional expectation below one. The uniform graph law ensures termination of each prime scan."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1001073,6 +1001323,14 @@
               "nodes": [
                 "COMB-THETA-MINIMUM-POOL"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "locator": "Section 4, Theorem 2.11 on page 5 for the comparison with the separate-dimension rate",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-NESTED-POOLS"
+              ]
             }
           ]
         },
@@ -1024122,7 +1024380,9 @@
           },
           "urls": [
             "https://arxiv.org/abs/2312.00885",
-            "https://arxiv.org/abs/2312.00885v3"
+            "https://arxiv.org/abs/2312.00885v3",
+            "https://arxiv.org/html/2312.00885v3#S4",
+            "https://arxiv.org/pdf/2312.00885v3#page=17"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1024136,6 +1024396,14 @@
               "role": "context",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "locator": "Section 1, Table 2 and the left generator on page 17 of v3, transcribed and checked here",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-MINIMAL-TEN"
               ]
             }
           ]
@@ -1024276,6 +1024544,58 @@
             }
           ],
           "verification": "source_read"
+        },
+        {
+          "id": "REF-COMB-JAFFE-ANNOUNCEMENT",
+          "title": "New results on binary linear codes",
+          "citation": "David B. Jaffe, research announcement, arXiv:math/9508219v1 (1995).",
+          "identifiers": {
+            "arxiv": "math/9508219"
+          },
+          "urls": [
+            "https://arxiv.org/html/math/9508219/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the statement and extension outline, including the omitted extension details in §IX. The covering radius proof is independent of it.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "locator": "Section 1, §§VI–IX of the announcement",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-MINIMAL-TEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-JAFFE-BINARY",
+          "title": "Optimal binary linear codes of length ⩽30",
+          "citation": "David B. Jaffe, Discrete Mathematics 223 (2000), 135–155.",
+          "identifiers": {
+            "doi": "10.1016/S0012-365X(99)00135-1"
+          },
+          "urls": [
+            "https://doi.org/10.1016/S0012-365X(99)00135-1"
+          ],
+          "local_sources": [],
+          "verification": "citation_only",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The journal abstract explicitly excludes a binary [29,11,10] code. The full journal proof was unavailable and is unnecessary for the internal proof.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "locator": "Section 1, journal abstract",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-MINIMAL-TEN"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1036680,6 +1037000,37 @@
               "locator": "Definition 24, Lemmas 27-29, Propositions 30 and 32, Lemmas 34-37, Theorem 39 and Section 5.5.7, equations (15) and (44), proofs of Propositions 68, 80 and 81"
             }
           ]
+        },
+        {
+          "id": "ANT-COMB-BINARY-TEN",
+          "title": "Dimension-ten length and the ordinary binary distance table",
+          "relation": "classical_corollary",
+          "nodes": [
+            "COMB-BINARY-MINIMAL-TEN"
+          ],
+          "references": [
+            {
+              "paper_id": "REF-COMB-JAFFE-ANNOUNCEMENT",
+              "locator": "§§I, VI–IX",
+              "statement": "Jaffe rules out a binary [29,11,10] code."
+            },
+            {
+              "paper_id": "REF-UBC-CHUBENKO-KURZ",
+              "locator": "Theorem 2, Table 2 and p. 17",
+              "statement": "The bounds on the weights and the length-29 minimal code give the ingredients for the application."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "combinatorics/THETA_DIMENSION_TEN.md",
+              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "locator": "Sections 1 and 2, extension and separate exhaustive obstruction"
+            }
+          ],
+          "inspection_scope": "Read the announcement with its omission of some extension details, the journal abstract, and the table and generator of Chubenko and Kurz.",
+          "application": "The lower and upper weight constraints together force an excluded parity extension. Direct shortening and coset enumeration also prove the needed obstruction.",
+          "novelty_limit": "The ordinary code nonexistence and the length-29 example are prior results. No priority claim for combining them.",
+          "remaining_obligation": "An external review of the application and exhaustive proof would be separate from the internal replay."
         }
       ]
     },
@@ -1404721,6 +1405072,93 @@
           ],
           "statements": [],
           "explanation": "MC1–MC3 give joint quantitative necessary conditions, MC4 gives individual-axis rigidity, and MC5–MC6 prove sharp local and simultaneous cost comparisons."
+        },
+        {
+          "path": "combinatorics/THETA_DIMENSION_TEN.md",
+          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "claims": [
+            "COMB-BINARY-MINIMAL-TEN",
+            "COMB-BINARY-RADIUS-28",
+            "COMB-THETA-POOL-TEN",
+            "COMB-THETA-NESTED-POOLS"
+          ],
+          "dependencies": [
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-SIMPLEX-TEST"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (binary optimum).** The shortest binary minimal linear code of",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (binary optimum).** The shortest binary minimal linear code of",
+              "nodes": [
+                "COMB-BINARY-MINIMAL-TEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (covering radius).** Every even binary $[28,10]$ code containing",
+              "kind": "lemma",
+              "line": 85,
+              "title": "Lemma (covering radius).** Every even binary $[28,10]$ code containing",
+              "nodes": [
+                "COMB-BINARY-RADIUS-28"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (fixed primes).** The minimum pool size in this model through",
+              "kind": "theorem",
+              "line": 253,
+              "title": "Theorem (fixed primes).** The minimum pool size in this model through",
+              "nodes": [
+                "COMB-THETA-POOL-TEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (nested family).** Starting at the two displayed pools, one",
+              "kind": "theorem",
+              "line": 313,
+              "title": "Theorem (nested family).** Starting at the two displayed pools, one",
+              "nodes": [
+                "COMB-THETA-NESTED-POOLS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Binary minimum via a covering-radius obstruction, an optimal 29-prime pool and a compatible family in all larger dimensions."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_ten.cpp",
+          "sha256": "c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-RADIUS-28",
+            "COMB-BINARY-MINIMAL-TEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Enumerate every required intermediate code from three shortened matrices and test all possible cosets."
+        },
+        {
+          "path": "combinatorics/replay/check_theta_ten.py",
+          "sha256": "b0a232544a60f164932e75bd205419fb3d01c656b4e36a7865125f70a189c971",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-MINIMAL-TEN",
+            "COMB-THETA-POOL-TEN",
+            "COMB-THETA-NESTED-POOLS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Recheck the binary witnesses, grow the prime pools and compare adjacency bits against direct ternary counts."
         }
       ]
     },
