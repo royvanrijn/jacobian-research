@@ -3648,6 +3648,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cancellation for the difference of the two ideal evaluations | Internal result | proved | [Source](HECKE_THREE_PRIMARY_PENCILS.md) |
 | A fixed truncation of the mixed pencil phase loses the full entry | Internal result | proved | [Source](HECKE_THREE_PRIMARY_PENCILS.md) |
 | Cyclic first-layer three-class groups with trivial doubled mirror | Internal result | proved | [Source](HECKE_THREE_PRIMARY_PENCILS.md) |
+| First-layer counts for the two contributions to cyclotomic λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
+| One Jacobi sum on zero pencil entries detects λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
+| A degree-nine field asymptotic and the multiplicity-one test for λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
+| Distribution modulo three near the three cyclotomic cutoffs | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
 | Mixed pairing cancellation, matched local data and the two cubic actions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Scalar Selmer reduction at every positive even Tate twist | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
@@ -3692,7 +3696,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A compact period detecting the elliptic product in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 | Elliptic Noether–Lefschetz modularity in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 
-**Computed obligations:** 360 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 361 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3987,6 +3991,7 @@ Scope limits:
 - For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.
 - A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 - The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
+- For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
 
 Tracked obligations (computed states):
 
@@ -4249,6 +4254,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.](TAUTOLOGICAL_HODGE_PAIRING.md) — VERIFY-ARITH-HODGE-PAIRING
 - **verification / open:** [Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.](UNIVERSAL_HODGE_PAIRING.md) — VERIFY-ARITH-UNIVERSAL-HODGE
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
+- **mathematical / open:** [Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density?](IWASAWA_LAMBDA_TWO.md) — GOAL-ARITH-IWASAWA-TWO
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 - **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS
 - **verification / open:** [Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.](HECKE_THETA_TATE.md) — VERIFY-ARITH-HECKE-THETA-TATE

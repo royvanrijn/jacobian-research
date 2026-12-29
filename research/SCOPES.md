@@ -69575,7 +69575,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 358 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 359 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70156,6 +70156,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 
 **Authored scope assessment:** The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
+
+**Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -121263,6 +121265,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** PARI/GP 2.15.4 checks the cochain products, sign at −31 and the three abstract equality cases. The cyclic action estimate and simultaneous Sha density remain open.
 
+### ARITH-IWASAWA-TWO-LAYER
+
+[First-layer counts for the two contributions to cyclotomic λ = 2](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. The proposed loss B equals Y₂ − 6·1{H=3, λ=2}. The other contribution is H=9, Y₂=0. The number Z of zero pencil entries on pairs of lines has mean 1/4 and detects λ≥2. The upper proportion with λ=2 is at most 3/16. Inequalities (4) use unrestricted surjections.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The three formal distributions show the limits of the size and determinant moments. PARI/GP 2.15.4 also checks nine certified first layers. No strict saving in the loss is assumed.
+
+### ARITH-IWASAWA-TWO-ENDPOINT
+
+[One Jacobi sum on zero pencil entries detects λ = 2](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. The three sums at n/9, 2n/9 and 4n/9 agree and are nonzero modulo three precisely at λ=2. On Z>0 or Y₂>0 just the first sum suffices. The exact combined weight W* has mean 3/16. Positive lower density is equivalent to an upper zero frequency below one under Z.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the all-rank characteristic ideal and first-layer group-ring formula. The unshifted frequency remains open.
+
+### ARITH-IWASAWA-TWO-NONIC
+
+[A degree-nine field asymptotic and the multiplicity-one test for λ = 2](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. Degree-nine fields containing Q(ζ₉)⁺ with signed discriminant −3¹²n³ and closure degree 6·3ʲ number Yⱼ/6 for j=2,3. For closure degree 54 their count through absolute discriminant D is asymptotic to D^(1/3)/(648π²). Occurrence once in the union is equivalent to H=3 and λ=2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Counts Q-isomorphism classes. No leading term for closure degree 162 or for singleton discriminants.
+
+### ARITH-IWASAWA-TWO-SHIFTS
+
+[Distribution modulo three near the three cyclotomic cutoffs](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. For L tending to infinity with log L = o(log X), the three Jacobi sums shifted back by a common 0 ≤ k < L have vanishing average absolute discrepancy (9) from uniform on F₃³, uniformly for k-independent complex weights bounded by H².
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Theorem 32 (70) applies to fixed correlation length and subpower modulus. The unshifted vector under Y₂ is confined to the diagonal.
+
 ### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
 
 [Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
@@ -122568,6 +122626,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-HECKE-SHA-DIVISIBLE-HIERARCHY | gap | open / partial | For every n≥3, can the marked restriction hierarchy with the same rational graph and all finite groups fixed be achieved for towers with nonzero divisible top two-primary Sha? | [arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md](arithmetic/HECKE_SHA_RESTRICTION_HIERARCHY.md): Theorem (Restriction hierarchy) and The infinite actions |
 | GAP-ARITH-HECKE-THREE-PRIMARY-COSINE | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (6) and Open question (Positive density) |
 | GAP-ARITH-HECKE-THREE-PRIMARY-CYCLIC-ACTION | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. For at least one of the rows of (19), is the limsup frequency of a=b conditional on Pᵢ and a≠0 strictly below 2/3? Equivalently count base three-part C₃ with first-layer C₉ and γ acting by seven in that population. | [arithmetic/HECKE_THREE_PRIMARY_PENCILS.md](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md): Open question (Action on the cyclic layer) following (27) |
+| GAP-ARITH-IWASAWA-TWO-LOSS | gap | open / partial | For squarefree n > 0 congruent to 7 mod 12, K = Q(√−n), is limsup E[Y₂·1{H≥9} + Y₃·1{H=3}/3] < 1? This is equivalent to positive lower density at H=3 and λ₃=2. | [arithmetic/IWASAWA_LAMBDA_TWO.md](arithmetic/IWASAWA_LAMBDA_TWO.md): Open question (Cyclic base), (2), (4)–(6) and (8) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |
@@ -125390,6 +125449,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HODGE-PAIRING** (verification; open): Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.
 - **VERIFY-ARITH-UNIVERSAL-HODGE** (verification; open): Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY** (mathematical; open): For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.
+- **GOAL-ARITH-IWASAWA-TWO** (mathematical; open): Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density?
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE** (verification; open): Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.
 - **VERIFY-ARITH-HECKE-TATE-TWISTS** (verification; open): Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.
 - **VERIFY-ARITH-HECKE-THETA-TATE** (verification; open): Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.
@@ -125676,6 +125736,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HODGE-PAIRING — verification; open.** [Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.](arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md)
 - **VERIFY-ARITH-UNIVERSAL-HODGE — verification; open.** [Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.](arithmetic/UNIVERSAL_HODGE_PAIRING.md)
 - **GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY — mathematical; open.** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
+- **GOAL-ARITH-IWASAWA-TWO — mathematical; open.** [Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density?](arithmetic/IWASAWA_LAMBDA_TWO.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-TRACE — verification; open.** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](arithmetic/HECKE_KUMMER_TRACE.md)
 - **VERIFY-ARITH-HECKE-TATE-TWISTS — verification; open.** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md)
 - **VERIFY-ARITH-HECKE-THETA-TATE — verification; open.** [Independently audit the multiplier, seventh bracket, integral scaling and Hecke normalizations. Replay the two Sturm prefixes and check the antecedent comparison.](arithmetic/HECKE_THETA_TATE.md)

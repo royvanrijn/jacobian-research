@@ -181011,6 +181011,104 @@
           ]
         },
         {
+          "id": "ARITH-IWASAWA-TWO-LAYER",
+          "title": "First-layer counts for the two contributions to cyclotomic λ = 2",
+          "state": "proved",
+          "scope": "Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. The proposed loss B equals Y₂ − 6·1{H=3, λ=2}. The other contribution is H=9, Y₂=0. The number Z of zero pencil entries on pairs of lines has mean 1/4 and detects λ≥2. The upper proportion with λ=2 is at most 3/16. Inequalities (4) use unrestricted surjections.",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
+          "artifact_hash": "sha256:d1d11837b60f43e83784d6e67a72fb189eac2412797a0e1e20777f4c67796ad7",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp"
+          ],
+          "proof_type": "written with finite controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The three formal distributions show the limits of the size and determinant moments. PARI/GP 2.15.4 also checks nine certified first layers. No strict saving in the loss is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "locator": "Theorem (First-layer identities), (1)–(4) and Sharpness for the given moments"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-IWASAWA-TWO-ENDPOINT",
+          "title": "One Jacobi sum on zero pencil entries detects λ = 2",
+          "state": "proved",
+          "scope": "Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. The three sums at n/9, 2n/9 and 4n/9 agree and are nonzero modulo three precisely at λ=2. On Z>0 or Y₂>0 just the first sum suffices. The exact combined weight W* has mean 3/16. Positive lower density is equivalent to an upper zero frequency below one under Z.",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the all-rank characteristic ideal and first-layer group-ring formula. The unshifted frequency remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "locator": "Theorem (Endpoint criterion), (5)–(7) and the two quotient types"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-IWASAWA-TWO-NONIC",
+          "title": "A degree-nine field asymptotic and the multiplicity-one test for λ = 2",
+          "state": "proved",
+          "scope": "Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. Degree-nine fields containing Q(ζ₉)⁺ with signed discriminant −3¹²n³ and closure degree 6·3ʲ number Yⱼ/6 for j=2,3. For closure degree 54 their count through absolute discriminant D is asymptotic to D^(1/3)/(648π²). Occurrence once in the union is equivalent to H=3 and λ=2.",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Counts Q-isomorphism classes. No leading term for closure degree 162 or for singleton discriminants.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "locator": "Theorem (Nonic counts), (8), relative ramification and character orbits"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-IWASAWA-TWO-SHIFTS",
+          "title": "Distribution modulo three near the three cyclotomic cutoffs",
+          "state": "proved",
+          "scope": "Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. For L tending to infinity with log L = o(log X), the three Jacobi sums shifted back by a common 0 ≤ k < L have vanishing average absolute discrepancy (9) from uniform on F₃³, uniformly for k-independent complex weights bounded by H².",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Theorem 32 (70) applies to fixed correlation length and subpower modulus. The unshifted vector under Y₂ is confined to the diagonal.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "locator": "Theorem (Common shifts), (9)–(11), correlation bound and obstruction at shift zero"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-THREE-PRIMARY-EXAMPLES",
           "title": "Mixed pairing cancellation, matched local data and the two cubic actions",
           "state": "proved",
@@ -183661,6 +183759,12 @@
           "source": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md"
         },
         {
+          "node": "GOAL-ARITH-IWASAWA-TWO",
+          "kind": "mathematical",
+          "question": "Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density?",
+          "source": "arithmetic/IWASAWA_LAMBDA_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
           "kind": "verification",
           "question": "Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.",
@@ -184095,7 +184199,8 @@
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
-        "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate."
+        "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
+        "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184540,6 +184645,7 @@
         "VERIFY-ARITH-HODGE-PAIRING",
         "VERIFY-ARITH-UNIVERSAL-HODGE",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
+        "GOAL-ARITH-IWASAWA-TWO",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
         "VERIFY-ARITH-HECKE-THETA-TATE",
@@ -546473,6 +546579,64 @@
         "next_action": "Control the joint test C=−R on the rank-one lines with R≠0. Equation (25) shows why a fixed finite portion of the ideal character loses this correlation."
       },
       {
+        "id": "CERT-ARITH-IWASAWA-TWO",
+        "title": "Nine certified first layers and three formal moment distributions",
+        "scope": "PARI/GP 2.15.4 on n = 7, 31, 211, 379, 907, 1399, 4027, 6583, 19651. Base and sextic class groups, involution, character lengths, first-layer coefficients, loss identities and formal tables A–C.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
+            "sha256": "d1d11837b60f43e83784d6e67a72fb189eac2412797a0e1e20777f4c67796ad7",
+            "locator": "layer, example, model and run"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-IWASAWA-TWO",
+        "title": "Positive density of imaginary quadratic fields with cyclotomic λ = 2",
+        "scope": "Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density?",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+            "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+            "locator": "Open question (Positive lower density) and (5)–(6)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Bound the upper frequency of 3 dividing the Jacobi sum to n/9 strictly below one on the zero entries of the mixed pencil. The common-shift estimate leaves the exact endpoint open."
+      },
+      {
+        "id": "GAP-ARITH-IWASAWA-TWO-LOSS",
+        "title": "Control of the two losses from the V₂ mean",
+        "scope": "For squarefree n > 0 congruent to 7 mod 12, K = Q(√−n), is limsup E[Y₂·1{H≥9} + Y₃·1{H=3}/3] < 1? This is equivalent to positive lower density at H=3 and λ₃=2.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+            "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+            "locator": "Open question (Cyclic base), (2), (4)–(6) and (8)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Count the discriminants occurring just once in the union in (8), or bound the mean of 2Y₃ + Y₂₁ strictly below six in upper limit. The models after (4) separate the two costs."
+      },
+      {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE",
         "title": "Cosine estimate over cubic fields of negative discriminant",
         "scope": "Negative squarefree t ≡ 5 mod 12, ordered by |t|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4?",
@@ -847342,6 +847506,87 @@
         }
       },
       {
+        "id": "RULE-IWASAWA-TWO-LAYER",
+        "premises": [
+          "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
+          "ARITH-HECKE-THREE-PRIMARY-IWASAWA",
+          "ARITH-HECKE-THREE-PRIMARY-DETERMINANT",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "CERT-ARITH-IWASAWA-TWO"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-LAYER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "locator": "Theorem (First-layer identities), (1)–(4) and Sharpness for the given moments"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-ENDPOINT",
+        "premises": [
+          "ARITH-IWASAWA-TWO-LAYER",
+          "ARITH-HECKE-THREE-PRIMARY-IWASAWA",
+          "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-ENDPOINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "locator": "Theorem (Endpoint criterion), (5)–(7) and the two quotient types"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-NONIC",
+        "premises": [
+          "ARITH-IWASAWA-TWO-LAYER",
+          "ARITH-IWASAWA-TWO-ENDPOINT",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-NONIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "locator": "Theorem (Nonic counts), (8), relative ramification and character orbits"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-SHIFTS",
+        "premises": [
+          "ARITH-IWASAWA-TWO-LAYER",
+          "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-SHIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "locator": "Theorem (Common shifts), (9)–(11), correlation bound and obstruction at shift zero"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-DENSITY",
+        "premises": [
+          "ARITH-IWASAWA-TWO-LAYER",
+          "GAP-ARITH-IWASAWA-TWO-LOSS"
+        ],
+        "conclusion": "GOAL-ARITH-IWASAWA-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "locator": "Theorem (First-layer identities), (1) and (2)"
+        }
+      },
+      {
         "id": "RULE-ARITH-HODGE-COMPACT-FORM",
         "premises": [
           "EXT-ARITH-HODGE-GP"
@@ -877293,6 +877538,14 @@
               "nodes": [
                 "EXT-CUBIC-NORMAL-CLOSURE-CONDUCTOR"
               ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Sections 1.1 and 6, Corollary 6.2. Comparison with fixed quadratic resolvent and growing conductor.",
+              "role": "context",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-NONIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -881518,6 +881771,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-HIGHER-BRAUER"
+              ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "V.3.5–7, Example 3.9 at modulus one, and V.3.27 for cyclic cubic discriminants.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-IWASAWA-TWO-NONIC"
               ]
             }
           ],
@@ -989325,6 +989587,15 @@
                 "ARITH-HECKE-THREE-PRIMARY-DETERMINANT",
                 "ARITH-HECKE-THREE-PRIMARY-TRUNCATION"
               ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 32 (70) and §17.6, pp. 58–59, 63–64, H² on residue sets with subpower level in (11).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+                "ARITH-IWASAWA-TWO-SHIFTS"
+              ]
             }
           ]
         },
@@ -991601,6 +991872,14 @@
               "nodes": [
                 "GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT"
               ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Conjecture 1.3, p. 2, full nonsplit family only.",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-IWASAWA-TWO"
+              ]
             }
           ]
         },
@@ -991642,6 +991921,36 @@
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-IWASAWA",
                 "GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT"
+              ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 5.1, proof and Corollary 5.2, pp. 11–12, and Heuristic 6.2. The block argument is included in (1)–(3) from control.",
+              "role": "context",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-LAYER",
+                "GOAL-ARITH-IWASAWA-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LAMZOURI-ZAHARESCU-1104-4957",
+          "title": "Randomness of character sums modulo m",
+          "citation": "Y. Lamzouri and A. Zaharescu, arXiv:1104.4957, J. Number Theory 132 (2012), 2779–2792.",
+          "urls": [
+            "https://arxiv.org/pdf/1104.4957",
+            "https://doi.org/10.1016/j.jnt.2012.05.024"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorems 1 and 3, pp. 2–4. Comparison with varying endpoints at one prime and a short list of prime arguments.",
+              "role": "context",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-SHIFTS"
               ]
             }
           ]
@@ -1362474,6 +1362783,94 @@
               "title": "Open question (Action on the cyclic layer).",
               "nodes": [
                 "GAP-ARITH-HECKE-THREE-PRIMARY-CYCLIC-ACTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "role": "proof",
+          "claims": [
+            "ARITH-IWASAWA-TWO-LAYER",
+            "ARITH-IWASAWA-TWO-ENDPOINT",
+            "ARITH-IWASAWA-TWO-NONIC",
+            "ARITH-IWASAWA-TWO-SHIFTS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
+            "ARITH-HECKE-THREE-PRIMARY-IWASAWA",
+            "ARITH-HECKE-THREE-PRIMARY-DETERMINANT",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "CERT-ARITH-IWASAWA-TWO",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+            "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-IWASAWA-TWO",
+            "GAP-ARITH-IWASAWA-TWO-LOSS"
+          ],
+          "explanation": "First-layer tests in both ranks, single-sum criterion, nonic asymptotic, formal sharpness and nearby shifts. The strict loss and density estimates remain open.",
+          "statements": [
+            {
+              "locator": "Theorem (First-layer identities).",
+              "kind": "theorem",
+              "line": 46,
+              "title": "Theorem (First-layer identities).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-LAYER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Endpoint criterion).",
+              "kind": "theorem",
+              "line": 174,
+              "title": "Theorem (Endpoint criterion).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-ENDPOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Nonic counts).",
+              "kind": "theorem",
+              "line": 266,
+              "title": "Theorem (Nonic counts).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-NONIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Common shifts).",
+              "kind": "theorem",
+              "line": 349,
+              "title": "Theorem (Common shifts).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-SHIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Positive lower density).",
+              "kind": "open question",
+              "line": 501,
+              "title": "Open question (Positive lower density).",
+              "nodes": [
+                "GOAL-ARITH-IWASAWA-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Cyclic base).",
+              "kind": "open question",
+              "line": 505,
+              "title": "Open question (Cyclic base).",
+              "nodes": [
+                "GAP-ARITH-IWASAWA-TWO-LOSS"
               ],
               "mapping_kind": "exact-statement"
             }

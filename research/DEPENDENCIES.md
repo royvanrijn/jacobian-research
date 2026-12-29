@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23538 claim/source nodes, 18740 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 895; proved: 22319.
+The graph contains 23545 claim/source nodes, 18745 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 897; proved: 22324.
 
-The complete endpoint inventory contains 1098 records. Curated topic obligation lists omit 153 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1100 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 206 | 84 | 2 | 120 | 34 | 33 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 576 | 149 | 2 | 425 | 65 | 247 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 578 | 149 | 2 | 427 | 66 | 247 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1098 | 309 | 29 | 760 | 153 | 415 |
+| **Distinct endpoints** | 1100 | 309 | 29 | 762 | 154 | 415 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8947,7 +8947,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 358 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 359 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9528,6 +9528,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 
 **Authored scope assessment:** The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
+
+**Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13171,6 +13173,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-THREE-PRIMARY-DETERMINANT](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-PRIMARY-TRUNCATION](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-PRIMARY-CYCLIC](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md) | proved | partial | none in declared routes |
+| [ARITH-IWASAWA-TWO-LAYER](arithmetic/IWASAWA_LAMBDA_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-IWASAWA-TWO-ENDPOINT](arithmetic/IWASAWA_LAMBDA_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-IWASAWA-TWO-NONIC](arithmetic/IWASAWA_LAMBDA_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-IWASAWA-TWO-SHIFTS](arithmetic/IWASAWA_LAMBDA_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-PRIMARY-EXAMPLES](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TATE-SCALAR-REDUCTION](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TATE-EXPONENT-NINE](arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md) | proved | partial | none in declared routes |
@@ -13335,6 +13341,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-HURWITZ-TERMINAL-MASS-PLATEAU-ESCAPE | mathematical | open | partial | For every r>=7 and every full-A_(2r+1) full-cycle DT tuple with mu=m>0, find a braid staying at mass m which reaches either a minimizing outer one-contact, or an adjacent pair rotation with intermediate masses <=m and a final rotating-factor mass <m. This sufficient monotone strategy remains open and is not asserted equivalent to unrestricted extraction. | GAP-ARITH-HURWITZ-TERMINAL-MASS-PLATEAU-ESCAPE (open) |
 | GAP-ARITH-HURWITZ-THREE-FACTOR-MINIMUM-EXCLUSION | mathematical | open | partial | For every full-A_(2r+1) full-cycle DT orbit, r>=7, with hypothetical positive minimum m, find a minimizing representative and a consecutive three-factor window whose complete local orbit has a candidate mass below m. Seven-weight coefficients and at most twelve literal endpoint labels give the finite inequalities. This is a sufficient local strategy, not an asserted equivalence with extraction. All 189 owners of one nine-label forest are classified. Theorem 17 leaves only singleton cuts (1,t;2t), even t, N=3t+1 and m=(N-4)/3; Lemma 18 gives antipodal middle roots and the exact projected terminal tree. Theorem 20 excludes this family by a different argument; direct three-factor-window control for other local support forests remains unproved. | GAP-ARITH-HURWITZ-THREE-FACTOR-MINIMUM-EXCLUSION (open) |
 | GAP-ARITH-INTEGER-HASSE-EXISTENCE | mathematical | open | partial | Construct an integral fixed-Phi Hasse target or prove none exists. Its quadratic resolvent must ramify at3, while the resolvent-order conductor f must be prime to3 and squarefree supported on primes1mod3. Exact Q2 criteria cover evenpi and oddpi/evenc; the odd/odd branch retains two TAR3 patterns. | GAP-ARITH-INTEGER-HASSE-EXISTENCE (open) |
+| GAP-ARITH-IWASAWA-TWO-LOSS | mathematical | open | partial | For squarefree n > 0 congruent to 7 mod 12, K = Q(√−n), is limsup E[Y₂·1{H≥9} + Y₃·1{H=3}/3] < 1? This is equivalent to positive lower density at H=3 and λ₃=2. | GAP-ARITH-IWASAWA-TWO-LOSS (open) |
 | GAP-ARITH-K3-QUADRATIC-ABSOLUTE | mathematical | open | partial | Bound the extension degree for dense exact quadratic points independently of both primitive degree and field degree on every geometric rank-one K3 over a number field. Only the divisorial case remains in this approach. | GAP-ARITH-K3-QUADRATIC-ABSOLUTE (open) |
 | GAP-ARITH-LONG-TWO-BRANCH-SIX | mathematical | open | partial | Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters? | GAP-ARITH-LONG-TWO-BRANCH-SIX (open) |
 | GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT | mathematical | open | partial | Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8). | GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT (open) |
@@ -13694,6 +13701,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-POINTWISE | mathematical | proved / discharged | partial | Bound the number of simple six-cycles in every balanced coprime square-full kernel graph by O_epsilon(T^(2+epsilon)) with T comparable to N^(1/5). The graph-only bound is of the desired order on average, while the pointwise codegree bound gives O_epsilon(T^(3+epsilon)). | none in declared routes |
 | GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-RESIDUAL | mathematical | proved / discharged | partial | For every balanced target N, bound by O_epsilon(T^(2+epsilon)) the actual selected-edge simple cycles with both kernel-side lcms>8T^2 and either U!=V or U=V with intrinsic coherent gcd g_*>sqrt(T). This is equivalent to the full pointwise six-cycle obligation under the proved complementary sector counts. | none in declared routes |
 | GAP-ARITH-ERDOS943-COHERENT-PRODUCT-RATIO-RESIDUAL | mathematical | proved / discharged | partial | Bound O_epsilon(T^(2+epsilon)) for every balanced selected-edge coprime graph on the residual where both kernel-side lcms>8T^2, nonsingular cycles have non-power U/V of reduced height>T^(5/2+eta/4), and singular cycles have g_*>sqrt(T), H(P/Q)>T^(1/4), and reduced cube-root height>T^(1/6) whenever P/Q is a rational cube. Eta is the absolute fixed-ratio saving. Equivalent to the full balanced cycle bound. | none in declared routes |
+| GOAL-ARITH-IWASAWA-TWO | goal | open | partial | Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density? | GAP-ARITH-IWASAWA-TWO-LOSS (open) |
 | GAP-ARITH-HECKE-THREE-PRIMARY-MARKED-COEFFICIENT | mathematical | open | partial | Squarefree t=−n<0 with n≡7 mod 12. Ordered by n, does at least one of the three weighted limsup frequencies ηᵢ of (19) fall strictly below 8/9? The weights are m², m(H−G)/2 and m(G−1)/2 with m=(H−1)/2. | THREE-PRIMARY-PAIRING-NONIC-ESTIMATES (open) |
 | GAP-ARITH-HURWITZ-UNIFORM-MARKED-PURE-DT | mathematical | proved / discharged | partial | For each integer r>=7 let N=2r+1 and fix an N-cycle P. Prove transitivity on the absolute X_D space with the first branch marked, under H=<Q_2,...,Q_(r-1),Q_1^2>. The absolute quotient uses simultaneous sheet relabeling preserving P. Powers of the full twist realize every such relabeling in the marked subgroup. | none in declared routes |
 | GAP-ARITH-HURWITZ-UNIFORM-REMOVABLE-DT-REPRESENTATIVE | mathematical | proved / discharged | partial | For every r>=7 and every full-cycle polynomial DT tuple on N=2r+1 sheets, some braid representative has one factor with one exclusive leaf in each transposition. Theorem 20 proves this even without a monodromy hypothesis. Moving that factor to the end by positive moves retains both leaves; deleting them and the factor gives a lower full-cycle tuple. Mixed connectivity is established separately by Theorem M7 of MIXED_HURWITZ_ISOLATION_AND_CONNECTIVITY.md. | none in declared routes |
@@ -14233,7 +14241,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8631 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8638 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
