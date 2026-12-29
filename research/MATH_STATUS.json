@@ -185031,6 +185031,86 @@
           "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight."
         },
         {
+          "id": "ARITH-GOUVEA-MAZUR-TWO",
+          "title": "Exact Gouvêa–Mazur stability threshold at two",
+          "state": "proved",
+          "scope": "For even k,k′≥4 with k,k′≥h+2 and k≡k′ mod 2^m, m≥0 integral, the U₂-slope multisets on Sₖ(Γ₀(2)) with trivial character agree through h for 0≤h<B(m). Here B(m)>m is given by GM1, including (2). At B(m) exceptions exist with both weights arbitrarily large. The same holds for the full holomorphic spaces.",
+          "canonical_source": "arithmetic/GOUVEA_MAZUR.md",
+          "checker": "arithmetic/check_gouvea_mazur.gp",
+          "artifact_hash": "sha256:54d975884b4d31a96c6609e4c11689c62aef5855d60902827e1bb4f9bcdac411",
+          "evidence": [
+            "arithmetic/check_gouvea_mazur.gp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+              "locator": "GM1, (1)–(3) and (6)–(10), classical reflection, two fixed cuts, tail and small depths"
+            }
+          ],
+          "verification_note": "Written deduction from BC1, BC2 and BC4. Internal PARI checks include all even level-two weights from 4 to 128 and interval comparisons for m=5,…,66.",
+          "bounds": [
+            {
+              "quantity": "level-two-first-dyadic-slope-discrepancy",
+              "domain": "First possible classical cuspidal U₂ slope discrepancy B(m) at tame level one, trivial character, even weights ≥4 congruent modulo 2^m and at least the slope plus two. Integer m≥0.",
+              "sense": "exact",
+              "expression": "3,3,4,5,8 for m=0,…,4 and the minimum (2) for m≥5"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GOUVEA-MAZUR-TWO-SHARPNESS",
+          "title": "Sharp linear constant and necessary logarithmic loss in dyadic slope stability",
+          "state": "proved",
+          "scope": "For the first failure B(m) of GM1, 3m−4−3 floor(log₂ m)≤B(m)≤3m−2 for integers m≥5. Thus B(m)/m tends to 3. The limsup of (3m−B(m))/log₂ m is 3, with B(2r+N+1)=6r−1 for r=2^N−1, N≥2.",
+          "canonical_source": "arithmetic/GOUVEA_MAZUR.md",
+          "checker": "arithmetic/check_gouvea_mazur.gp",
+          "artifact_hash": "sha256:54d975884b4d31a96c6609e4c11689c62aef5855d60902827e1bb4f9bcdac411",
+          "evidence": [
+            "arithmetic/check_gouvea_mazur.gp"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+              "locator": "GM2, (4)–(5) and (11), complementary binary digits, paired prefix averages and spans 2^N−1"
+            }
+          ],
+          "verification_note": "Written prefix inequality and infinite extremal family. Internal PARI checks include 384 prefix bounds and full level-one Fourier matrices at weights 550 and 1062.",
+          "bounds": [
+            {
+              "quantity": "level-two-first-dyadic-slope-discrepancy",
+              "domain": "First possible classical cuspidal U₂ slope discrepancy B(m) at tame level one, trivial character, even weights ≥4 congruent modulo 2^m and at least the slope plus two. Integer m≥5.",
+              "sense": "lower",
+              "expression": "3m−4−3 floor(log₂ m)"
+            },
+            {
+              "quantity": "level-two-first-dyadic-slope-discrepancy",
+              "domain": "First possible classical cuspidal U₂ slope discrepancy B(m) at tame level one, trivial character, even weights ≥4 congruent modulo 2^m and at least the slope plus two. Integer m≥5.",
+              "sense": "upper",
+              "expression": "3m−2"
+            },
+            {
+              "quantity": "level-two-first-dyadic-slope-discrepancy-logarithmic-loss-limsup",
+              "domain": "First possible classical cuspidal U₂ slope discrepancy B(m) at tame level one, trivial character, even weights ≥4 congruent modulo 2^m and at least the slope plus two. Limsup of (3m−B(m))/log₂ m as m tends to infinity.",
+              "sense": "exact",
+              "expression": "3"
+            }
+          ]
+        },
+        {
           "id": "ARITH-MAEDA-SMITH-TRANSLATES",
           "title": "Support and rank restrictions on the trace Smith factors",
           "scope": "Level one, k=4K≥12. The least denominator of a proper nonzero rational projector of last index m divides the (jm−j+1)-st Smith factor of R_{jm} for every j≤d/m. At each odd denominator prime of residual rank q, twice the denominator valuation is at most every paired sum in (41) among the last 2q trace valuations.",
@@ -188471,6 +188551,12 @@
           "source": "arithmetic/BUZZARD_SLOPES.md"
         },
         {
+          "node": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
+          "kind": "verification",
+          "question": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
+          "source": "arithmetic/GOUVEA_MAZUR.md"
+        },
+        {
           "node": "VERIFY-ARITH-GHOST-TWO",
           "kind": "verification",
           "question": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.",
@@ -188976,6 +189062,7 @@
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
+        "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
@@ -189475,6 +189562,7 @@
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
         "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
+        "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
@@ -555222,6 +555310,44 @@
         "next_action": "Have a specialist reconstruct (8)–(17), the protected cut and (18)–(28) before public announcement."
       },
       {
+        "id": "ARITH-GOUVEA-MAZUR-TWO-QF3",
+        "title": "First discrepancy one digit before each QF3 merger",
+        "scope": "With r=rᵢ of QF3, e=0 or 1, t=3r+2−2e and u,u′ positive odd, weights 4(t+2^(2r−1)u)+2e and 4(t+2^(2r)u′)+2e have difference of valuation 2r+1 and first cuspidal U₂-slope discrepancy 6r+2−3e at level two.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GOUVEA_MAZUR.md",
+            "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+            "locator": "GM3, The QF3 pairs, first slope and its multiplicity using the leftmost block of QF3 (6)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
+        "title": "Independent review of optimal dyadic stability",
+        "scope": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GOUVEA_MAZUR.md",
+            "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+            "locator": "Exact controls and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct GM1–GM3 from the BC1 cuts and classical polygon, and replay the PARI controls independently."
+      },
+      {
         "id": "EXT-ARITH-GHOST-TWO-OPERATOR",
         "title": "The tame-level-one twist and the compact U₂ operator",
         "scope": "Buzzard–Calegari math/0503362v1, §§2–3. For κ=⟨·⟩^(−12S), |S|<8 and 0<r<1/2+min(v₂(S),0)/6 rational, h^(−S) times the Tate algebra in 2^(12r)F carries compact U₂ by even coefficient extraction, with radius-independent Fredholm series. The Coleman comparison is used only for sufficiently small r.",
@@ -859371,6 +859497,54 @@
         }
       },
       {
+        "id": "RULE-ARITH-GOUVEA-MAZUR-TWO",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+        ],
+        "conclusion": "ARITH-GOUVEA-MAZUR-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GOUVEA_MAZUR.md",
+          "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+          "locator": "GM1, (1)–(3) and (6)–(10), classical reflection, two fixed cuts, tail and small depths"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GOUVEA-MAZUR-TWO-SHARPNESS",
+        "premises": [
+          "ARITH-GOUVEA-MAZUR-TWO",
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM"
+        ],
+        "conclusion": "ARITH-GOUVEA-MAZUR-TWO-SHARPNESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GOUVEA_MAZUR.md",
+          "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+          "locator": "GM2, (4)–(5) and (11), complementary binary digits, paired prefix averages and spans 2^N−1"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GOUVEA-MAZUR-TWO-QF3",
+        "premises": [
+          "ARITH-GOUVEA-MAZUR-TWO",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+        ],
+        "conclusion": "ARITH-GOUVEA-MAZUR-TWO-QF3",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GOUVEA_MAZUR.md",
+          "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+          "locator": "GM3, The QF3 pairs, first slope and its multiplicity using the leftmost block of QF3 (6)"
+        }
+      },
+      {
         "id": "RULE-ARITH-MAEDA-SMITH-TRANSLATES",
         "premises": [
           "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1007816,13 +1007990,13 @@
         {
           "id": "REF-ARITH-BC-LTXZ",
           "title": "Slopes of modular forms and geometry of eigencurves",
-          "citation": "R. Liu, N. X. Truong, L. Xiao and B. Zhao, arXiv:2302.07697v4, Theorem 1.3 and §6, Lemmas 6.2 and 6.4.",
+          "citation": "R. Liu, N. X. Truong, L. Xiao and B. Zhao, arXiv:2302.07697v4, Theorem 1.3 and §6, Lemmas 6.2 and 6.4. Also Theorems 1.19 and 8.10.",
           "urls": [
             "https://arxiv.org/pdf/2302.07697"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Compared the p≥11 genericity hypotheses and the Atkin–Lehner cofactor expansion. The result at two uses its own trace and residues.",
+          "verification_basis": "Compared the p≥11 genericity hypotheses and the Atkin–Lehner cofactor expansion. The result at two uses its own trace and residues. Checked Theorems 1.19 and 8.10 on localized stability through m−4, p≥11.",
           "local_sources": [],
           "uses": [
             {
@@ -1007839,6 +1008013,58 @@
               "role": "context",
               "nodes": [
                 "ARITH-GHOST-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "locator": "Scope and comparison, Theorems 1.19 and 8.10 on localized stability through m−4, p≥11.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GM-REN",
+          "title": "The localized Gouvêa–Mazur conjecture",
+          "citation": "Rufei Ren, arXiv:2206.11577v2, Theorems 1.3 and 2.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2206.11577"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the localized multiplicity statement with the ghost slope range under the p≥11 genericity hypotheses.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "locator": "Scope and comparison, Theorems 1.3 and 2.3 on the localized and ghost comparisons.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GM-COUNTEREXAMPLE",
+          "title": "A counterexample to the Gouvêa–Mazur conjecture",
+          "citation": "Kevin Buzzard and Frank Calegari, C. R. Acad. Sci. Paris, Ser. I 338 (2004), 751–753, Conjecture 1.1 and Theorem 2.1.",
+          "urls": [
+            "https://www.numdam.org/item/10.1016/j.crma.2004.03.016.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the stated weight cutoff and the level 59 counterexample.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "locator": "Scope and comparison, Conjecture 1.1 and Theorem 2.1 at p=59.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO"
               ]
             }
           ]
@@ -1007870,14 +1008096,15 @@
         {
           "id": "REF-ARITH-BC-BUZZARD",
           "title": "Questions about slopes of modular forms",
-          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.3–4.4 and 4.9–4.10, pp. 12–14.",
+          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.3–4.4 and 4.9–4.10, pp. 12–14. Also p. 3 and Question 4.11.",
           "urls": [
             "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14",
-            "https://www.numdam.org/item/AST_2005__298__1_0.pdf#page=13"
+            "https://www.numdam.org/item/AST_2005__298__1_0.pdf#page=13",
+            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=15"
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes. Checked Questions 4.3 and 4.4 on the full local coefficient field.",
+          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes. Checked Questions 4.3 and 4.4 on the full local coefficient field. Checked p. 3 and Question 4.11 on the implication from the recursive conjecture.",
           "local_sources": [],
           "uses": [
             {
@@ -1007897,6 +1008124,14 @@
               "nodes": [
                 "ARITH-BUZZARD-QUARTIC",
                 "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ]
+            },
+            {
+              "path": "arithmetic/GOUVEA_MAZUR.md",
+              "locator": "Scope and comparison, p. 3 and Question 4.11 on the implication from the recursive conjecture.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO"
               ]
             }
           ]
@@ -1383640,6 +1383875,60 @@
             }
           ],
           "explanation": "Standalone classical counterexample, high precision isolation, first weights and the iterated reflection giving simple unramified factors."
+        },
+        {
+          "path": "arithmetic/GOUVEA_MAZUR.md",
+          "sha256": "6d57a18d7f5818c96f47d418686bc5c078b18bfe49b51ffbe7c4242d46749266",
+          "role": "proof",
+          "claims": [
+            "ARITH-GOUVEA-MAZUR-TWO",
+            "ARITH-GOUVEA-MAZUR-TWO-SHARPNESS",
+            "ARITH-GOUVEA-MAZUR-TWO-QF3"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GOUVEA-MAZUR-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem GM1 (Classical stability and the exact threshold).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem GM1 (Classical stability and the exact threshold).",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem GM2 (Sharp linear and logarithmic terms).",
+              "kind": "theorem",
+              "line": 40,
+              "title": "Theorem GM2 (Sharp linear and logarithmic terms).",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO-SHARPNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition GM3 (One digit before the QF3 merger).",
+              "kind": "proposition",
+              "line": 322,
+              "title": "Proposition GM3 (One digit before the QF3 merger).",
+              "nodes": [
+                "ARITH-GOUVEA-MAZUR-TWO-QF3"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Exact classical cutoffs, reflected prefix formula, sharp logarithmic loss and explicit pairs from the QF3 block geometry."
         },
         {
           "path": "arithmetic/audit_buzzard_quartic.py",
