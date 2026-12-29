@@ -1013255,8 +1013255,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/k3-multiplicity-one/README.md",
-          "sha256": "fd3c8b9e6267e3d42a84ea5b76e64511c9a2d0fded011b0d76238da11f27e805",
+          "path": "../unpublished/k3-multiplicity-one/HEXAGON.txt",
+          "sha256": "6071c091c9a262de9ae44271a2e7d19bd19fbcf3c6d53a6b48548238a5fb639d",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1013266,12 +1013266,27 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Build and exact illustrative counts.",
+          "explanation": "Copy-ready Hexagon fields and contributor decisions. No submission.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/README.md",
+          "sha256": "e23390f8c86454aaaecd0c229ecac6a063d630d83055249fffc7f18798e2a9c4",
+          "role": "documentation",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Hexagon package, build instructions and exact illustrative counts.",
           "statements": []
         },
         {
           "path": "../unpublished/k3-multiplicity-one/SHA256SUMS.txt",
-          "sha256": "0dbaf2665c7cf66394bb18bf2a1614b3d3cb6abcddadeb8d7ca3bbde166d85cf",
+          "sha256": "392a333d4bbbe0742997c2f290572a13069be817f02d6703fd0e60cdfa8778d6",
           "role": "evidence",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1013281,7 +1013296,47 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Checksums of this draft and review metadata.",
+          "explanation": "Checksums of the local paper, review metadata and Hexagon package.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/hexagon-metadata.json",
+          "sha256": "0bd70f82135a465876a2423277b43cea7f768afb52a2f59a0b99785c4b0cd59f",
+          "role": "documentation",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "Local Hexagon field values, build command and archive and PDF hashes.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/k3-multiplicity-one/k3-multiplicity-one-hexagon-source.zip",
+          "sha256": "911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "ARITH-K3-TRANSLATE-SEPARATION"
+          ],
+          "dependencies": [
+            "ARITH-K3-TRACE-SUPPORT",
+            "ARITH-K3-LOCALLY-CONSTANT-TRACE",
+            "EXT-K3-ABSOLUTE-HODGE",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-K3-ORDINARY-TRACE",
+            "EXT-K3-RAJAN-COMPONENTS",
+            "EXT-K3-ITO-SPLIT-HEIGHT",
+            "EXT-K3-LSY-MODELS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
+          ],
+          "explanation": "The pdfLaTeX source ZIP contains only main.tex and reproduces the local eight-page PDF. No deposit.",
           "statements": []
         },
         {
@@ -1013355,7 +1013410,7 @@
         },
         {
           "path": "../unpublished/k3-multiplicity-one/metadata.json",
-          "sha256": "2198b53313f41c8434c3df234745098d094ac0c2f3c94a69ac61683daaa6e152",
+          "sha256": "519e4b8745aa82ba83d8949bf68aa5413130302d52161572e89a30d47f84afb1",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",

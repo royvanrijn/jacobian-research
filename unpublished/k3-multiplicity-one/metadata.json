@@ -37,10 +37,20 @@
     "limits": "Partial graph coverage of standard background. No external review, formal verification or independent replay.",
     "external_review": false,
     "formal_verification": false,
-    "independent_replay": false
+    "independent_replay": false,
+    "archive_check": {
+      "source": "k3-multiplicity-one-hexagon-source.zip",
+      "sha256": "911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71",
+      "fields": "hexagon-metadata.json",
+      "copy_sheet": "HEXAGON.txt",
+      "review": "On 29 December 2026, checked the public deposit requirements and prepared the fields using the Watkins form layout. No upload or submission. The contributor must confirm disclosures, select a license and review the server preview.",
+      "build": "The ZIP passed its CRC check and contains only the unchanged main.tex. The recorded build from a clean extraction reproduced the eight-page PDF byte for byte. Inspected all eight rendered pages. A separate three-pass pdfLaTeX build without shell escape gave identical layout-preserving text and no final warnings."
+    }
   },
   "next_steps": [
     "Obtain specialist review of absolute Hodge transport, joint monodromy and the period criterion.",
-    "Review the use of Ito at completely split primes, the elementary count at infinity and the nonabelian example."
-  ]
+    "Review the use of Ito at completely split primes, the elementary count at infinity and the nonabelian example.",
+    "Before depositing, confirm the contributor declarations, human understanding and license, and compare the Hexagon preview with this edition."
+  ],
+  "source_bundle": "k3-multiplicity-one-hexagon-source.zip"
 }

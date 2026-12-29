@@ -1,0 +1,88 @@
+HEXAGON   /   NEW SUBMISSION                                      Roy van Rijn
+https://hexagonmath.org/submit
+
+Upload only k3-multiplicity-one-hexagon-source.zip. Keep this sheet, the JSON
+and the reference PDF outside the ZIP. Prepared locally on 29 December 2026.
+
+01   THE WORK
+
+Title
+Sharp multiplicity one for K3 point counts modulo p
+
+Abstract   ·   paste the paragraph including the dollar signs
+For two projective K3 surfaces over $\mathbb{Q}$, we compute the natural density of primes $p$ at which their point counts agree modulo $p$. Above $39/40$ the transcendental Galois representations are isomorphic at every prime $\ell$, and the congruence holds at every common good prime. Equality occurs precisely when the two surfaces have the same degree-$20$ Hodge endomorphism field and the ratio of two nonzero periods of rational two-forms generates a quadratic extension of that field. We give examples where the transcendental representations are quadratic twists over $\mathbb{Q}$ and examples where they are not. The proof separates matrix coefficients on each component of joint monodromy and identifies the remaining character by its action on a holomorphic two-form.
+
+Author comments   ·   optional and public
+8 pages. Section 5 gives two pairs attaining the bound, including one for which the quadratic character does not descend to the rationals.
+
+Primary subject
+math.NT — Number Theory
+
+Cross-list
+math.AG — Algebraic Geometry
+
+Tags   ·   comma-separated
+K3 surfaces, point counts, multiplicity one, Galois representations, Hodge structures, Frobenius traces, quadratic twists
+
+MSC2020   ·   add one code per field, in order
+11G35   Varieties over global fields
+14J28   K3 surfaces and Enriques surfaces
+11F80   Galois representations
+14C30   Hodge theory in algebraic geometry
+
+arXiv identifier
+Leave blank unless this work has since received an identifier.
+
+02   CONTRIBUTOR
+
+Roy van Rijn   ·   submitting contributor
+ORCID 0009-0000-2808-0645   ·   https://orcid.org/0009-0000-2808-0645
+Affiliation   ·   optional
+
+Text origin   ·   proposed, confirm for this edition
+Primarily AI-generated
+
+Human understanding   ·   choose personally
+Select the answer that reflects what a human has checked and understood
+in this paper. The isolated AI readings count as internal AI review.
+
+Provenance statement   ·   confirm before pasting
+OpenAI ChatGPT assisted with the mathematical arguments, literature checks, exposition, proof review and verification code. The internal review included isolated AI readings of the paper. Python was used to check illustrative point counts at three primes. The proof does not depend on these computations. OpenAI Codex prepared and tested the source archive.
+
+03   TOOLS   ·   add one at a time
+
+OpenAI                       ChatGPT
+OpenAI                       Codex
+Python Software Foundation   Python 3.12.3
+
+04   FORMALIZATION   ·   optional
+
+Leave the formalization links empty. This paper has a written proof.
+
+05   FILES AND LICENSE
+
+Source ZIP   k3-multiplicity-one-hexagon-source.zip
+Main file    main.tex   ·   pdfLaTeX with inline bibliography
+License      Choose personally. CC BY 4.0 follows earlier deposits.
+AI provenance files   No separate attachments are included.
+
+BEFORE DEPOSIT
+
+Compare the processed title, abstract and contributor with the paper.
+In the local PDF, Theorem 1 on page 1 uses the strict bound > 39/40.
+Theorem 2 on page 2 gives the two densities. Pages 6–7 contain both
+equality examples, with equation (9) on page 7. Check the seven
+references on page 8. Page breaks may differ in the server preview.
+
+Review the declarations on correctness, mathematical interest and citation
+accuracy. Confirm your authority and distribution rights for this edition.
+Read the terms at https://hexagonmath.org/about before submitting.
+
+LOCAL CHECKS
+
+ZIP SHA-256   911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71
+PDF SHA-256   47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6
+
+A clean extraction reproduced k3-multiplicity-one.pdf byte for byte
+with the recorded build. The ZIP contains main.tex only.
+MSC2020   https://msc2020.org/

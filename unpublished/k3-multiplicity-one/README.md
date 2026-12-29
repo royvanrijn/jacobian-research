@@ -9,9 +9,24 @@ a rational quadratic twist and an example where the character over the
 common endomorphism field cannot descend to a quadratic character over
 the rationals.
 
+## Hexagon submission
+
+[Source ZIP](k3-multiplicity-one-hexagon-source.zip) · [Copy-ready form](HEXAGON.txt) · [Structured fields](hexagon-metadata.json) · [Deposit terms](https://hexagonmath.org/about)
+
+The package is prepared locally. Only the ZIP goes in the source field on
+[Hexagon](https://hexagonmath.org/submit). Its sole member is the pdfLaTeX
+entry point `main.tex`. The form uses standard TeX in place of the paper’s
+local macros. Confirm the contributor details, AI disclosures, extent of
+human understanding, license and declarations before depositing. Compare
+the processed abstract and PDF with the local edition. No submission has
+been made. The [specialist review](../../research/arithmetic/K3_MULTIPLICITY_ONE.md#review-scope)
+remains open.
+
 ## Build and verification
 
-Run from this directory with TeX Live 2023 (Debian) and latexmk 4.83.
+Run the build command here or in a clean extraction of the ZIP with
+TeX Live 2023 (Debian) and latexmk 4.83. Run the checksum command in
+this directory, which contains the complete local package.
 
 ```sh
 SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=k3-multiplicity-one main.tex

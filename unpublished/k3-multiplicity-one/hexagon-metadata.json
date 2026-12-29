@@ -1,0 +1,87 @@
+{
+  "venue": "Hexagon",
+  "submissionUrl": "https://hexagonmath.org/submit",
+  "requirementsUrl": "https://hexagonmath.org/about",
+  "status": "prepared-locally",
+  "requirementsChecked": "2026-12-29",
+  "fields": {
+    "title": "Sharp multiplicity one for K3 point counts modulo p",
+    "abstract": "For two projective K3 surfaces over $\\mathbb{Q}$, we compute the natural density of primes $p$ at which their point counts agree modulo $p$. Above $39/40$ the transcendental Galois representations are isomorphic at every prime $\\ell$, and the congruence holds at every common good prime. Equality occurs precisely when the two surfaces have the same degree-$20$ Hodge endomorphism field and the ratio of two nonzero periods of rational two-forms generates a quadratic extension of that field. We give examples where the transcendental representations are quadratic twists over $\\mathbb{Q}$ and examples where they are not. The proof separates matrix coefficients on each component of joint monodromy and identifies the remaining character by its action on a holomorphic two-form.",
+    "comments": "8 pages. Section 5 gives two pairs attaining the bound, including one for which the quadratic character does not descend to the rationals.",
+    "subject": "math.NT",
+    "crossListSubjects": [
+      "math.AG"
+    ],
+    "tags": [
+      "K3 surfaces",
+      "point counts",
+      "multiplicity one",
+      "Galois representations",
+      "Hodge structures",
+      "Frobenius traces",
+      "quadratic twists"
+    ],
+    "mscCodes": [
+      "11G35",
+      "14J28",
+      "11F80",
+      "14C30"
+    ],
+    "arxivId": null,
+    "authors": [
+      {
+        "name": "Roy van Rijn",
+        "orcid": "0009-0000-2808-0645",
+        "affiliation": null
+      }
+    ],
+    "textOrigin": "Primarily AI-generated",
+    "humanUnderstanding": null,
+    "provenance": "OpenAI ChatGPT assisted with the mathematical arguments, literature checks, exposition, proof review and verification code. The internal review included isolated AI readings of the paper. Python was used to check illustrative point counts at three primes. The proof does not depend on these computations. OpenAI Codex prepared and tested the source archive.",
+    "tools": [
+      {
+        "provider": "OpenAI",
+        "name": "ChatGPT",
+        "version": null
+      },
+      {
+        "provider": "OpenAI",
+        "name": "Codex",
+        "version": null
+      },
+      {
+        "provider": "Python Software Foundation",
+        "name": "Python",
+        "version": "3.12.3"
+      }
+    ],
+    "formalizations": [],
+    "aiProvenanceFiles": [],
+    "license": null
+  },
+  "archive": {
+    "file": "k3-multiplicity-one-hexagon-source.zip",
+    "entryPoint": "main.tex",
+    "sha256": "911a649c4ef56d63495c669657edd714046c5b840ace186693cd9b2e379ada71",
+    "engine": "pdfLaTeX",
+    "bytes": 10468,
+    "buildCommand": "SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=k3-multiplicity-one main.tex",
+    "pdfSha256": "47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6",
+    "pages": 8,
+    "sourceFiles": [
+      "main.tex"
+    ],
+    "ancillaryFiles": []
+  },
+  "reviewPdf": {
+    "file": "k3-multiplicity-one.pdf",
+    "sha256": "47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6"
+  },
+  "reviewRecord": "metadata.json",
+  "contributorToConfirm": [
+    "Confirm contributor details, text origin, tools and provenance for this edition.",
+    "Report how much of this paper a human has checked and understood.",
+    "Choose the distribution license. CC BY 4.0 follows earlier deposits.",
+    "Check the processed fields and PDF, then review the declarations on correctness, interest, citation accuracy, authority and rights to distribute."
+  ]
+}
