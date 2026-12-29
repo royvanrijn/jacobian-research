@@ -7,6 +7,11 @@ divisors**, all components of an explicit section jump on the pointed
 sphere. The list may be empty. An extra isogeny factor requires a larger
 jump than the residual determinant test does.
 
+W31 reduces the two ideals on the marked curve with one moving label
+to 80 columns. W32 excludes smooth jumps approaching a family of
+paired limits with that label still free. Other marked lifts remain
+open.
+
 Work on a connected finite marking of the smooth twenty-point space in
 [W23–W26](WEIL_HURWITZ.md), modulo projective coordinates. Let \(D\)
 be the branch divisor on the sphere and \(S\) the marked base. Write
@@ -564,6 +569,392 @@ can vary a single label in its cross-ratio. For general \(c\) no
 component of the level is among the finitely many jump divisors.
 This verifies the claimed failure despite transversality.
 
+## One moving label on the marked space
+
+Normalize three of the nineteen fixed labels. Take the function field
+\(K_0=\mathbb C(M_{0,19})\), write \(t\) for the last label, and pull
+the marking back to
+\[
+             \mathbb P^1_{K_0}\setminus\{p_1,\ldots,p_{19}\}.
+\]
+Write \(\Gamma\) for this finite étale cover. Use **all** components
+after any further extension of constants. A geometric point on the
+first jump on \(\Gamma\) lies over a closed point of this curve by W30.
+Its closure on the original marked space is a divisor dominant on
+forgetting this label, by transcendence degree. Conversely each such
+jump divisor gives points here. The same holds for the second jump.
+By W27 one choice of forgotten label suffices to detect every possible
+improvement, although the converse Hodge implications need not hold.
+
+For comparison, [Vermeulen, Theorem 38](https://arxiv.org/pdf/2306.05269#page=31)
+bounds the *largest* scrollar invariant for an irreducible resolvent
+of a cover of degree at least four in characteristic zero or characteristic
+larger than the degree. Here we need the bottom of the splitting in
+one representation. [Morris, Theorem 1.1](https://arxiv.org/pdf/2512.08620#page=2)
+concerns persistence of a polarizable variation along an isomonodromy
+leaf. Its codimension bound \(g-(r-\ell)^2-\ell\) is nonpositive on
+the sphere. Neither bound decides these minors.
+
+**Proposition W31 (Eighty columns).**
+
+On \(\Gamma\), for each embedding, the W30 ideals of minors of sizes
+680 and 679 equal those of sizes **80 and 79**, respectively, of a
+locally defined \(240\times80\) matrix. The construction uses only
+\(B=E_X,\ B'=E_{X^\vee}\), their pairing and the twenty pairs of odd
+lines. It also works locally on the full smooth marked space, with
+no balance assumption on either bundle.
+
+### Eleven polar coefficients at a label
+
+The map from (45) taking a root symbol to
+\(v^2\otimes v^*\) in \(\operatorname{Sym}^2 X\otimes X^\vee\)
+is an isomorphism. Here \(v^*\) is the Hermitian covector, so the
+scaling by a unit is correct. The 126 tensors have rank 126 modulo
+\((13,\omega-3)\) in the scaled W18 coordinates. This proves the
+claim in characteristic zero. Contraction gives a nonzero multiple
+of root evaluation, with kernel \(Y\).
+
+Start with
+\[
+ L=\ker\left[(\operatorname{Sym}^2 B\otimes B')(1)
+                   \longrightarrow B(1)\right]
+\]
+using contraction. This map is surjective even at a label, where the
+pairing has rank five. Indeed in even and odd bases contracting a
+product of an even basis vector and any basis vector against the
+matching even dual recovers the latter vector up to a nonzero scalar.
+We have \(H^0(L)=0\) by negativity. The untwisted tensor has rank 126
+and degree \(-630\), since \(B,B'\) have rank six and degree \(-10\).
+Thus \(\chi(L)=-378-2=-380\).
+
+At \(p_i\) take odd generators \(l_i,l'_i\) of the two bundles.
+Relative to the ordinary tensor bundle, equivariant tensors allow a
+simple pole exactly on products containing at least two odd factors.
+Indeed the frame upstairs has a factor \(u^m\) for \(m\) odd factors,
+whereas equivariance only requires \(u^{m\bmod 2}\). In a local
+coordinate the possible principal parts, suppressing the common
+line factors, are
+\[
+ R_i=l_i^2\otimes d_i+(l_i b_i+b_i l_i)\otimes l'_i,\qquad
+ d_i\in B'_{p_i},\quad b_i\in B_{p_i}/\langle l_i\rangle .          \tag{53}
+\]
+Here juxtaposition in the parenthesis denotes ordered tensor product.
+Choose a lift of \(b_i\), absorbing changes into \(d_i\). All such
+parts have regular contraction since the odd lines are radicals at
+the label. Subtracting a regular tensor cancels that contraction.
+Thus there is an exact sequence
+\[
+ 0\longrightarrow L\longrightarrow E_Y(1)\longrightarrow
+                 \bigoplus_i R_i\longrightarrow 0,                \tag{54}
+\]
+where on the right we mean the spaces of parts supported at the
+labels, each of dimension eleven. The connecting map to \(H^1(L)\)
+is a \(380\times220\) presentation, with kernel of dimension \(k_Y\).
+It can be computed by lifting (53) with zero contraction on the
+discs and taking the resulting Laurent classes on the overlaps.
+
+### Removing 140 columns everywhere
+
+Use an affine coordinate \(x\) finite at all twenty labels. Put
+\[
+ A_0=H^0(B^*(-1)),\quad V_0=H^0(B^*(-2))
+\]
+and likewise \(A'_0,V'_0\) for \(B'\). The dimensions are ten and
+four on each side by negativity, splitting and degree. Evaluation
+on \(l_i\) embeds \(A_0\) in \(\mathbb C^{20}\) on a complex fibre.
+Indeed the kernel is \(H^0(B'(-1))=0\) by the local pairing.
+Normalize \(l'_i\) so the inverse pairing has principal coefficient
+\(l_i\otimes l'_i\) in these affine frames. The residue theorem for
+the resulting differential of twist \(-2\) gives
+\(A'_0=A_0^\perp\) for the coordinate dot product. The same
+arguments work over geometric residue fields.
+
+Write \(a_i\in A_0^*\) for the coordinate functionals, and
+\(T=\operatorname{diag}(p_i)\). In the affine trivializations
+\[
+                V_0=\{f\in A_0:Tf\in A_0\},                       \tag{55}
+\]
+and similarly on the other side. In fact if \(xf\) has the same
+odd evaluations as \(g\in A_0\), their difference as a section of
+\(B^*\) belongs to \(H^0(B')=0\). Thus \(f\) has the required
+vanishing at infinity.
+
+The twenty squares \(a_i^2\) are independent. Otherwise a nonzero
+diagonal matrix \(D_0\) would send \(A_0\) into \(A'_0\), and hence
+\(V_0\) into \(V'_0\) by (55). Commuting with \(T\) then induces
+a bundle map \(B^*(-1)\to B'^*(-1)\). Indeed these bundles are
+globally generated and the relations of evaluation are the linear
+relations between consecutive monomials used in W29. They are
+preserved since both \(f,xf\) go to \(D_0 f,xD_0 f\) for \(f\in V_0\).
+The transpose after untwisting sends \(l'_i\) to \((D_0)_{ii}l_i\).
+It therefore extends upstairs to a constant equivariant map as in
+W29. This contradicts the distinct central characters of \(X\) and
+\(X^\vee\). Global generation ensures a nonzero diagonal entry
+cannot act trivially.
+
+Choose four indices \(I\) on which \(V'_0\) evaluates isomorphically
+on the odd lines, possible by injectivity. Keep all \(d_i\) columns
+and just the \(b_i\) columns with \(i\in I\) for the following
+independence test. If these parts lift to a section, pair with any
+\(f,g\in A_0,\ h\in A'_0\). The residue theorem gives
+\[
+ \sum_i f_i g_i\,h(p_i)(d_i)
+   +\sum_{i\in I}\big(f_i g(p_i)(b_i)+g_i f(p_i)(b_i)\big)h_i=0.    \tag{56}
+\]
+Subscripts denote odd evaluations. For \(h\) zero on \(I\), independence
+of the squares shows all \(h(p_i)(d_i)=0\). Thus each of these
+functionals of \(h\) is a combination \(\sum_{j\in I}c_{ij}h_j\).
+Applying this to \(h,xh\) with \(h\in V'_0\) gives
+\((p_i-p_j)c_{ij}=0\) for each \(j\), by choice of \(I\).
+Global generation now gives \(d_i=0\) outside \(I\) and
+\(d_i=c_{ii}l'_i\) on \(I\). Taking the four coordinates of \(h\)
+separately in (56) and setting \(g=f\) yields
+\(f_i(2f(p_i)(b_i)+c_{ii} f_i)=0\) identically. Again by global
+generation the parts are zero.
+
+The injection on these \(120+20\) columns persists locally by a unit
+minor. Quotient their image out of \(H^1(L)\) and use the remaining
+sixteen blocks of five columns. The target of the connecting map commutes
+with base change by \(H^0(L)=0\) and constant Euler characteristic.
+Both this presentation and W30 present \(R^1\) of the same twisted
+bundle over the parameter base. The two ideals are its Fitting ideals
+of indices 160 and 161. Equivalently over a marked curve local ring,
+diagonalize either presentation by unit row and column operations
+and the elementary divisor algorithm. The free cokernel rank is 160
+and the torsion factors are intrinsic. This proves W31, including
+at jumps of \(B\) or \(B'\).
+
+### Entries on a splitting chart
+
+Here is a version using power sums. It works pointwise, or over a
+chart carrying the indicated splittings. At a change of splitting
+type use (54) over the local ring for orders of vanishing.
+
+Take summands of \(B,B'\) of degrees \(-u_j,-v_k\), respectively.
+For each symmetric tensor coordinate \(\alpha=(j,l,k)\) put
+\(n_\alpha=u_j+u_l+v_k-1\). Given the parts (53) in the affine
+frames, form
+\[
+ m_{\alpha,d}=\sum_i p_i^d R_{i,\alpha}.
+\]
+Use the 378 rows \(0\le d<n_\alpha-1\) and six more rows obtained
+by contracting the vector \((m_{\alpha,n_\alpha-1})_\alpha\)
+in the frames at infinity. Indeed the only possible affine section
+with these parts and decay at infinity has coordinates
+\(\sum_i R_{i,\alpha}/(x-p_i)\). The first rows impose decay
+\(O(x^{-n_\alpha})\), and the next coefficient is the value at
+infinity. Its contraction suffices since a regular section of
+\(B(1)\) vanishing there belongs to \(H^0(B)=0\).
+
+For the presentation statement let \(L_\infty\) impose contraction
+zero just at infinity in the ordinary twisted tensor. Then
+\(L_\infty/L\simeq B(1)(-\infty)\), so \(H^1(L)\) injects into
+\(H^1(L_\infty)\) with four-dimensional cokernel. In the two-chart
+description of \(H^1(L_\infty)\) at infinity, affine polynomials
+remove the nonnegative powers of \(x\), and regular germs there
+remove the terms starting at \(x^{-n_\alpha}\) subject to the six
+contraction conditions at that order. This gives exactly the 384
+rows above, up to sign. The lift with prescribed parts on the
+affine chart needs no trace correction for \(L_\infty\). Thus the
+rows compute (54) followed by that injection. One may keep the four
+redundant rows when eliminating the 140 columns. This changes neither
+ideal of minors.
+
+### Reading a closed point
+
+At each interior point let \(e_1\ge e_2\ge\cdots\ge e_{80}\ge0\)
+be the valuations of the diagonal factors, padded by zeros. The two
+orders of common vanishing are \(\sum e_j\) and \(\sum_{j>1}e_j\).
+In particular a double zero of the first ideal alone need not give
+the second jump. On the normalization of the completed marked curve
+discard the entire inverse image of the nineteen collisions, or
+saturate both ideals by its reduced ideal. Include the point at
+infinity if smooth. On changing a pivot chart redo the elimination
+where a pivot ceases to be a unit. Norms of individual minors on
+the \(t\)-line can give false common zeros from different markings.
+
+## Moving through nine paired collisions
+
+**Proposition W32 (The paired limits of W9).**
+
+In the W9 arrangement keep one pair \(s=s_h\) at \(c,t\) and
+coalesce the other nine doubled blocks \(r_i=s_i,\ i\ne h\), at
+generic distinct centres \(a_i\), with \(c\) also generic. Use
+the sheets of the outer cover described below, allowing every sign
+and every \(h\). On this limiting moving curve both jump loci are
+empty off the collisions. Even at its ends **no smooth first jump
+can specialize to these configurations**. Some limiting first
+jumps at \(t=c\) have to be removed to obtain this last assertion.
+
+The qualification on sheets matters. Outside the nine discs each
+paired block has product one, the other two monodromies are \(s,s\),
+and at the discs the two letters are \(r_i,r_i\) up to conjugation
+by \(s\) from a choice of path. At a triple collision with disc \(j\)
+we include internal braids of that cluster, retaining outer product
+\(s\) and local subgroup \(\langle s,r_j\rangle\) in these frames.
+The statement does not assert that every marked point above a
+nine-pair degeneration has this form.
+
+### Equations on the outer cover
+
+Use \(U=Y\), with \(U^+,U^-\) the eigenspaces of \(s\), of
+dimensions 80 and 40. On the outer double cover write
+\(y^2=(x-c)(x-t)\). A twisted section is
+\(A+xB+yC\), with \(A,B\in U^+,\ C\in U^-\), since the odd
+function line has degree \(-1\). The nodal gluing of W30 requires
+\[
+  (1-r_i)(A+a_i B+q_i C)=0,\qquad
+             q_i^2=(a_i-c)(a_i-t).                                \tag{57}
+\]
+The two signs encode the two choices of sheet, or equivalently
+conjugation of the letter by \(s\). Simultaneous reversal changes
+the sign of \(C\). At \(t=\infty\) use the homogeneous version,
+so the right hand side is a nonzero constant times \(a_i-c\).
+At \(t=c\) the odd frame becomes \(x-c\) and (57) includes the
+matching at \(c\).
+
+At \(t=a_j\) put \(q_j=0\). These equations are necessary for
+smooth limits even when the three labels collide at different
+rates. Here are details of the limiting argument. Normalize a
+nonzero equivariant section upstairs to have supremum norm one
+in a fixed metric on the twist and a unitary metric on \(U\).
+On compact sets off the cluster centres take a converging
+subsequence on the identified sheets by local boundedness.
+The limit extends on the normalized outer cover by removability.
+It is nonzero, since on each small disc a holomorphic trivialization
+of the twist and the maximum principle bound the interior by the
+boundary up to a fixed factor. For a cluster take any connected
+piece over its disc. The limiting boundary values as the radius
+shrinks form a finite set, one value per incident sheet. In each
+coordinate apply the maximum principle to the product of the
+differences from these finitely many coordinate values. First
+choose a sufficiently small fixed radius, then go far enough in
+the sequence. Throughout the piece each coordinate must lie in
+disjoint small neighbourhoods of the possible values, thus in a
+single one by connectedness. Consequently all incident values agree.
+This imposes invariance under the whole local subgroup. At the
+triple centre the outer value is already \(s\)-fixed and must
+also be \(r_j\)-fixed, as asserted.
+
+### A linear calculation independent of the square roots
+
+First let every \(q_i\ne0\). The \(A,B\) map in (57) is injective.
+On the 126-symbol module use \(1+s\) on each input to span its
+plus space. The rank modulo 13 at \(a_i=0,\ldots,8\) in increasing
+order of the nine indices is 169. At most nine come from \(X\),
+leaving the full 160 on \(Y\).
+
+Every simultaneous odd covector for \(s,r_i\) annihilates \(C\),
+by (57). Sum the \(s\)-odd rows over powers of \(r_i s\) to obtain
+these covectors, since the product has order two or three. Intersect
+their kernels with \((1+s)C=0\) and the kernel of root evaluation
+in (45). Call the result \(J\). If it is a line with generator
+\(C_0\), let \(W\) be the space of multipliers \(q\) allowing (57)
+with \(C=C_0\), now allowing arbitrary coordinates of \(q\).
+Take \(W=0\) for \(J=0\). The checker gives the following upper
+bounds and the indicated sign sets, in the original numbering.
+
+| \(h\) | \(\dim J\) at most | \(\dim W\) at most | Minus signs | Free signs |
+|---|---:|---:|---|---|
+| 1 | 1 | 0 | | |
+| 3 | 1 | 4 | 9 | 2, 6 |
+| 4 | 1 | 5 | 2, 3, 7 | 6, 8, 9 |
+| 9 | 1 | 5 | 3 | 4, 7, 8 |
+| other | 0 | 0 | | |
+
+For the first bound use rank modulo 13 at \(\omega=3\). If a
+line survives in characteristic zero, a primitive generator local
+at this prime reduces to a generator of the computed line. To
+bound \(W\) append the nine columns for independent multipliers
+of \(C_0\). Their rank increase over 169 is at least the modular
+increase, since 169 is also the characteristic-zero upper bound on
+the original rank. The codimension of \(W\) is that increase.
+The conjugate embedding follows by conjugation of the identities
+and nonzero minors.
+
+For each of the three rows with positive bound on \(W\), take
+signs \(\delta_i\) as in the table, positive elsewhere. Conjugate
+\(r_i\) by \(s\) at each minus sign. The joint fixed space of these
+nine letters on the symbols has dimension two. This is an exact
+count. In the monomial action each connected orbit contributes one
+if all cycle multipliers are one, zero otherwise, and the six units
+remain distinct modulo 13. The changed normals span at least five
+dimensions by modular rank. Hence there is a nonzero fixed vector
+\(v\in Y\). Its minus part cannot vanish, since adjoining \(s\)
+recovers the generating tuple. Now
+\[
+        A+xB=(b+dx)v^+,\qquad C=v^-,\qquad
+        q_i=\delta_i(b+da_i)
+\]
+solve the linear equations. Taking general \(b,d\) puts \(v^-\)
+in \(J\). Thus \(W\) contains all these signed affine vectors.
+Varying a free sign gives the corresponding coordinate axis.
+The dimension is already the upper bound in the table, so \(W\)
+is exactly the space of vectors signed affine off the free indices,
+unrestricted on them.
+
+There are at least three indices off the free set. Agreement of
+\((b+dx)^2\) with \((x-c)(x-t)\) at those centres gives a polynomial
+identity, forcing \(t=c\) and excluding infinity as well. At \(t=c\)
+the only first jumps are the listed sign patterns up to simultaneous
+reversal. Each kernel has dimension exactly one by the bounds on
+\(J\) and injectivity on \(A,B\). There is no second jump.
+
+### The two ends of the calculation
+
+At \(t=a_j\) the eight remaining radicands are independent modulo
+squares as functions of \(c\) over the field of the centres. Each
+has its own simple zero at \(c=a_i\). Thus it suffices to certify
+one specialization of one sign choice for generic injectivity on
+all branches. More explicitly, adjoining the square roots gives
+degree \(2^8\), since a square root of an element of the base field
+in a multiquadratic extension is an eigenvector for the sign group
+and hence a scalar times a product of the previous radicals.
+The monic equations are free over the base ring, so the resulting
+integral family has no additional vertical component.
+
+Specialize \(c=a_j\) in these equations. Writing \(y=x-a_j\)
+identifies the test with (52) with coincident centres for \(h,j\).
+Indeed the matching at \(a_j\) for \(s\) is built into
+\(A+xB+(x-a_j)C\). The other signs conjugate the corresponding
+letters by \(s\). Use centres \(i-1\) except that both special
+centres are \(\min(h,j)-1\). Use positive signs except for the
+unordered pair \(\{3,9\}\), where the sign at 1 is negative.
+The rank is 250 modulo 13 for all these tests, including both
+orderings in the signed case. The two unavoidable \(X\) dimensions
+exhaust the kernel. This specialization tests equations only. It
+does not identify the cover of a four-label collision with a smooth
+cover.
+
+Finally consider a listed kernel at \(t=c\). Use the smoothing
+\(y^2=(x-m)^2-e\) of this last pair, keeping \(m=c\) fixed for
+the transverse calculation. With the other nine pairs nodal the
+equations are still (57) with
+\[
+ q_i=\delta_i\left(a_i-m-\frac{e}{2(a_i-m)}\right)\bmod e^2.
+\]
+The kernel vector does not lift modulo \(e^2\). The simultaneous
+odd tests still put \(C\) in the constant line \(J\), since the
+\(q_i\) are units. Rescale to \(C_0\). The derivative of \(q\)
+does not belong to \(W\), since \(1/(x-m)\) cannot agree with
+an affine function at three distinct centres. This is a first-order
+test in \(e\), which is quadratic in the ordered label difference.
+
+To check saturation, use the ten independent disc smoothings of
+W30 with variable centres, before ordering the two labels in each
+disc. On the divisor \(e=0\) there is always a section. Off the
+last disc take \((x-m)v\) with the fixed vector for the changed
+nine letters, which extends across their smoothings by invariance.
+It matches at the last node by vanishing. Locally the section test
+is a matrix of vector bundles by evaluation after a sufficiently
+large twist, using vanishing of first cohomology there and nearby.
+At our point eliminate a full rank block leaving just one column.
+Every entry vanishes along \(e=0\), and at least one is a unit
+times \(e\) by the failed lift. The local ideal is exactly \((e)\).
+Thus no smooth jump approaches this point, even when the other
+nodes smooth simultaneously. Pullback to ordered labels or a
+further marking preserves this exclusion. This completes W32.
+
 ## Evidence and remaining search
 
 Run from the root with CPython 3.12.3 and the standard library,
@@ -576,16 +967,31 @@ python3 research/arithmetic/check_weil_divisors.py
 The [checker](check_weil_divisors.py) uses the W9 roots and the
 W23 reflection table. It checks the orbit of 80, both 250 ranks,
 the constant-section ranks 126 and the augmented determinant.
-The zero-column control has determinant zero. These finite checks
-do not verify the bundle or Hodge arguments. Independent review
-should check the right averaging, moving one label, both uses of
-(46), the recovery from (51), and the passage to the nodal fibre.
+The zero-column control has determinant zero. It checks the tensor
+basis of W31, the ranks and signed fixed spaces for W32 and all
+triple specializations. These finite checks do not verify the bundle,
+limiting or Hodge arguments. Independent review should check the
+right averaging, moving one label, both uses of (46), recovery from
+(51), the odd evaluations in (55)–(56) and saturation at the last
+node.
 
-What remains is to determine the divisorial parts of the two
-smooth-base jump loci. For the larger jump check (48), including
-the single-label derivative test at two, then the actual rational
-isogeny and its integral effect. For the other route check (44)
-on the smaller lattice, then algebraicity of the correspondence.
-No qualifying divisor has been constructed or excluded in full.
-These restrictions concern the specified kernel volume and give
-no lower bound for arbitrary cycles on the eightfold.
+The remaining problem is to compute the two interior ideals of W31
+on the entire marked curve. In particular W32 controls only the
+specified sheets. Even above the same paired base a braid crossing
+two adjacent distinct blocks can put distinct letters in a disc.
+For example a pure square twist on the middle letters of
+\((a,a,b,b)\) with \(ab\) of order three changes the middle
+pair to \((bab,a)\). Neither outer block then has trivial product.
+The marked curve can acquire several components in the limit.
+Connectedness before specialization would not force a zero to
+specialize on a tested component. The other outer products and
+attachments still require control, or one can calculate the local
+elementary divisors directly on the smooth marked curve.
+
+For surviving second jumps check (48), including the single-label
+derivative test at two, then the actual rational isogeny and its
+integral effect. For the other route check (44) on the smaller
+lattice, then algebraicity of the correspondence. No qualifying
+divisor has been constructed or excluded in full. These restrictions
+concern the specified kernel volume and give no lower bound for
+arbitrary cycles on the eightfold.
