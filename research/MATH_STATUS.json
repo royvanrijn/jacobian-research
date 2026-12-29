@@ -181356,6 +181356,32 @@
           "verification_note": "Internal proof and SageMath 10.9 replay at 79. Descent, coverage of the three geometric classes and the valuation argument await independent review. No independent replay or formal verification."
         },
         {
+          "id": "ARITH-LONG-ISOGENY-RANK-FIVE",
+          "title": "Every étale cover of Long’s rank-five parameter curve preserves geometric rank five",
+          "state": "proved",
+          "scope": "For E:Y²=X(X−120)(X+8) and Long’s H on T:w²=(3t²+1)(5−13t²), every connected finite étale cover over Qbar has generic twist rank five. Over Q this covers every smooth projective geometrically integral finite cover of T with infinitely many rational points. At 31 the new Prym parts for [2] and [3] are ordinary of dimensions 18 and 48. No restriction on individual rank jumps.",
+          "canonical_source": "arithmetic/LONG_ISOGENIES.md",
+          "checker": "arithmetic/verify_long_isogenies.py",
+          "artifact_hash": "sha256:a3d1b55f39d7ba126466c0cc82b4b71ae0aaa6511fd9a69b64a5ed68484c3e97",
+          "evidence": [
+            "arithmetic/verify_long_isogenies.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+              "locator": "Theorem LT16, elliptic quotient through Rational parameters and scope"
+            }
+          ],
+          "verification_note": "Internal argument and SageMath 10.9 replay. The order intersection uses both primes and a Galois conjugate at 31. Independent audit and replay remain open."
+        },
+        {
           "id": "ARITH-PRESCRIBED-QUOTIENT-DENSITY",
           "title": "Sharp density for a fixed elliptic curve or abelian surface",
           "state": "proved",
@@ -186856,6 +186882,12 @@
           "source": "arithmetic/LONG_TWO_BRANCHES.md"
         },
         {
+          "node": "VERIFY-ARITH-LONG-ISOGENIES",
+          "kind": "verification",
+          "question": "Independently audit LT16, especially the 31-power étale conjugate, primitive character after specialization and cyclic quotient determinant. Replay the two primes and the direct multiplication checks.",
+          "source": "arithmetic/LONG_ISOGENIES.md"
+        },
+        {
           "node": "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
           "kind": "verification",
           "question": "Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.",
@@ -187510,6 +187542,7 @@
         "With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.",
         "For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.",
         "In Long’s three (2,2,3,3) rows the fixed double-factor locus is finite by marked optimality and effective Zilber–Pink. The rational test is also finite by a separate discriminant argument. The low-degree calculation excludes both least degrees through four in a simultaneous example. Each LT14 example has positive-sign specializations and geometric generic rank four, unchanged on all étale double covers and under [2]. Rank six remains open.",
+        "LT16 treats Long’s actual rank-five family. The geometric generic rank is five on every finite étale cover of T, including all translated isogenies. A finite cover carrying infinitely many rational points cannot supply a sixth independent section. Specialization jumps remain open.",
         "A fixed complex elliptic curve has moving-branch threshold g. Every fixed complex abelian surface occurs densely as a quotient in every hyperelliptic genus g≥2, even with generating curve maps birational after every target isogeny. Below the prescribed codimension, including all targets of dimension at least three, the uniform proper cover uses effective Zilber–Pink.",
         "On full smooth curve moduli every fixed abelian threefold occurs densely as a quotient for every g≥3. The strict mixed dimension drop for a relation uses no finiteness input. The uniform exceptional set and dense independent sequences use the point estimate (F) from recent mixed Hodge preprints.",
         "For negative squarefree t ≡ 5 mod 12, the complete three-primary outcome at t and 2t is equivalent to v₃(L(−1,χ_{−3t}))=1 and r(−6t)=0, using the converse on the double. The class-rank triple (1,0,0) has lower density at least 2/9. The number of exact order-nine elements of the reflected tame kernel equals six times the nonic count N_t with prescribed cubic action. The limsup mean of N_t is at most 2/3. A limsup mean below 1/3 would suffice, even counting only discriminants occurring once. This estimate remains open. The split pencil gives cancellation for C−D. Base three-rank one with cyclic first-layer three-class group and r(−6t)=0 has lower density at least 1/6. The action test still involves the marked ideal.",
@@ -187991,6 +188024,7 @@
         "GAP-ARITH-QUADRATIC-RANK-GAIN",
         "VERIFY-ARITH-QUADRATIC-RANK-STEPS",
         "VERIFY-ARITH-LONG-TWO-BRANCHES",
+        "VERIFY-ARITH-LONG-ISOGENIES",
         "VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS",
         "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "VERIFY-ARITH-G6-COMPLEMENTS",
@@ -547677,7 +547711,7 @@
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "For disjoint quartics seek three copies with maps of degree at least four and an infinite rational parameter curve. For the three (2,2,3,3) rows test simultaneous factors with both least octic degrees at least five. Specialization jumps remain possible.",
+        "next_action": "For disjoint quartics seek three copies with maps of degree at least four and an infinite rational parameter curve. For the three (2,2,3,3) rows test simultaneous factors with both least octic degrees at least five. For Long’s rank-five T investigate jumps on rational fibres. LT16 excludes generic gains on all finite covers retaining infinitely many rational points.",
         "sources": [
           {
             "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
@@ -547688,6 +547722,11 @@
             "path": "arithmetic/LONG_TWO_BRANCHES.md",
             "sha256": "357c109eac26be1537638f76d7b13dc5eaabfd41b3376e52ec7d9fe6b60a75d0",
             "locator": "Parameters and independence through Replay and open problem"
+          },
+          {
+            "path": "arithmetic/LONG_ISOGENIES.md",
+            "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+            "locator": "Rational parameters and scope"
           }
         ]
       },
@@ -549610,6 +549649,80 @@
             "path": "arithmetic/LONG_TWO_BRANCHES.md",
             "sha256": "357c109eac26be1537638f76d7b13dc5eaabfd41b3376e52ec7d9fe6b60a75d0",
             "locator": "Replay and open problem"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-LONG-ISOGENY-CHECKS",
+        "title": "Character determinants for Long’s isogeny covers",
+        "scope": "Verify the model, traces and projective order, the two obstruction polynomials, field and order tests, both two-torsion blocks and exact differential dimensions under [2] and [3].",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_long_isogenies.py",
+            "sha256": "a3d1b55f39d7ba126466c0cc82b4b71ae0aaa6511fd9a69b64a5ed68484c3e97",
+            "locator": "All deterministic inputs and assertions at 17, 31 and 23"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+        "title": "Degree and good reduction of elliptic Frobenius",
+        "scope": "Over a finite field the degree of a nonzero elliptic endomorphism is its determinant on a prime-to-characteristic Tate module. Frobenius has polynomial X²−aX+q with a=q+1−#E(Fq), also the polynomial on the Tate module at good reduction away from the auxiliary prime.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/milne-abelian-varieties-v2-2008.pdf",
+            "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+            "locator": "I Proposition 10.20 with Lemmas 10.21–22, II Theorem 1.1 and IV after Corollary 3.6"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LONG-ETALE-LIFT",
+        "title": "Lifting finite étale covers of a proper model",
+        "scope": "Stacks Project, Lemma 58.9.1. For a proper scheme over a henselian local ring restriction to the closed fibre is an equivalence on finite étale covers. LT16 uses the complete DVR case with its lifted deck action.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_ISOGENIES.md",
+            "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+            "locator": "Étale reduction at 31 in arbitrary degree, item 1, linked Stacks §58.9, Lemma 58.9.1"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-LONG-ISOGENIES",
+        "title": "Audit the rank-five obstruction over all isogenies",
+        "scope": "Independently audit LT16, especially the 31-power étale conjugate, primitive character after specialization and cyclic quotient determinant. Replay the two primes and the direct multiplication checks.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Verify the line orbit and good model, the descent of exact forms through a cyclic p-cover and the two polynomial eliminations. Recompute the level-two and level-three blocks directly.",
+        "sources": [
+          {
+            "path": "arithmetic/LONG_ISOGENIES.md",
+            "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+            "locator": "Replay and review"
           }
         ]
       },
@@ -853052,6 +853165,26 @@
         }
       },
       {
+        "id": "RULE-ARITH-LONG-ISOGENY-RANK-FIVE",
+        "premises": [
+          "EXT-ARITH-LONG-FIVE-TWISTS",
+          "EXT-ARITH-LONG-NERON-EXTENSION",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-FALTINGS-SATZ7",
+          "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+          "EXT-ARITH-LONG-ETALE-LIFT",
+          "SRC-ARITH-LONG-ISOGENY-CHECKS"
+        ],
+        "conclusion": "ARITH-LONG-ISOGENY-RANK-FIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LONG_ISOGENIES.md",
+          "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+          "locator": "Theorem LT16, elliptic quotient through Rational parameters and scope"
+        }
+      },
+      {
         "id": "RULE-ARITH-LONG-TWO-BRANCH-RIGIDITY",
         "premises": [
           "SRC-ARITH-LONG-FLAT-FORMS",
@@ -871385,6 +871518,14 @@
                 "CM-RICCATI-DICKSON-ORDINARY",
                 "CM-RICCATI-TWISTED-COVERS"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, What a surviving map forces, §2.2 for the Cartier interpretation of exact differentials",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -886543,6 +886684,15 @@
               "nodes": [
                 "EXT-FALTINGS-SATZ7",
                 "ARITH-JOINT-CUBIC-UNIFORM-LOSS"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, Rational parameters and scope, finiteness for ramified source curves and each fixed squareclass",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE",
+                "EXT-FALTINGS-SATZ7"
               ]
             }
           ],
@@ -920304,6 +920454,15 @@
                 "ARITH-QUADRATIC-RANK-STEP",
                 "ARITH-ELLIPTIC-QUOTIENT-NODE",
                 "EXT-ARITH-NODAL-JACOBIAN-DUALITY"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, I Proposition 10.20, II Theorem 1.1 and IV after Corollary 3.6 for degrees and the Frobenius action at 17, 23 and 31",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE",
+                "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS"
               ]
             }
           ],
@@ -955506,6 +955665,15 @@
                 "ARITH-ELLIPTIC-QUOTIENT-NODE",
                 "EXT-ARITH-NODAL-JACOBIAN-DUALITY",
                 "ARITH-QUADRATIC-RANK-STEP"
+              ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, specialization of the odd map on the smooth proper double curve via §1.4 Proposition 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE",
+                "EXT-ARITH-LONG-NERON-EXTENSION"
               ]
             }
           ]
@@ -999030,6 +999198,15 @@
                 "ARITH-BOUNDED-QUADRATIC-RANK-STEPS",
                 "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16 uses §§2–3, Proposition 2 and its proof, and the squareclass in §6.",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE",
+                "EXT-ARITH-LONG-FIVE-TWISTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -999108,11 +999285,86 @@
               "nodes": [
                 "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
               ]
+            },
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, Rational parameters and scope, interpretation of the first row in §8.3",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Inspected §8.3, first table and the definition of rank bound.",
           "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-LONG-SILVERMAN-UNRAMIFIED",
+          "title": "The rank of elliptic surfaces in unramified abelian towers",
+          "citation": "Joseph H. Silverman, arXiv:math/0305028v1, §§2–3 and Theorem 13.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0305028"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Introduction, comparison with the nonconstant j assumption in §2 and the Tate hypothesis and orbit bound in Theorem 13.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, Introduction, comparison with the nonconstant j assumption in §2 and the Tate hypothesis and orbit bound in Theorem 13.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LONG-OZMAN-PRIES",
+          "title": "Ordinary and almost ordinary Prym varieties",
+          "citation": "Ekin Ozman and Rachel Pries, arXiv:1502.05959, §8.2 Proposition 8.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1502.05959"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Introduction, Raynaud theta criterion on the orbit of a character for prime degree different from the characteristic.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, Introduction, Raynaud theta criterion on the orbit of a character for prime degree different from the characteristic.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LONG-STACKS-ETALE",
+          "title": "Finite étale covers of proper schemes",
+          "citation": "The Stacks Project, §58.9, Lemma 58.9.1, complete local case.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0BQC"
+          ],
+          "resource_type": "reference",
+          "verification": "source_read",
+          "verification_basis": "Étale reduction at 31, proper henselian equivalence via nilpotent thickenings and algebraization over a complete Noetherian ring, and full faithfulness.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/LONG_ISOGENIES.md",
+              "locator": "LT16, Étale reduction at 31, proper henselian equivalence via nilpotent thickenings and algebraization over a complete Noetherian ring, and full faithfulness.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LONG-ETALE-LIFT",
+                "ARITH-LONG-ISOGENY-RANK-FIVE"
+              ]
+            }
+          ]
         },
         {
           "id": "REF-SET-NAIRIAN-DENSE",
@@ -1373090,6 +1373342,40 @@
           "statements": []
         },
         {
+          "path": "arithmetic/LONG_ISOGENIES.md",
+          "sha256": "8cc92ff5bda626a5b21b870f7ff249fd07c37e4836dd376e8e990abdee9c3886",
+          "role": "proof",
+          "claims": [
+            "ARITH-LONG-ISOGENY-RANK-FIVE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LONG-FIVE-TWISTS",
+            "EXT-ARITH-LONG-NERON-EXTENSION",
+            "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-FALTINGS-SATZ7",
+            "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+            "EXT-ARITH-LONG-ETALE-LIFT",
+            "SRC-ARITH-LONG-ISOGENY-CHECKS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LONG-INFINITE-RANK-SIX",
+            "VERIFY-ARITH-LONG-ISOGENIES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem LT16 (Rank five on every étale cover).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem LT16 (Rank five on every étale cover).",
+              "nodes": [
+                "ARITH-LONG-ISOGENY-RANK-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "LT16, exact differential obstruction for every character order and all finite covers retaining infinitely many rational parameters."
+        },
+        {
           "path": "arithmetic/LONG_TWIST_OBSTRUCTIONS.md",
           "sha256": "c9255d1f66b4b0c3d6a3fae29fcf5680e789565b2010c600b5f8ff622be55d6d",
           "role": "proof",
@@ -1375142,6 +1375428,19 @@
           "gaps": [],
           "statements": [],
           "explanation": "QR8 sign and squareclass enumeration, identity and resultant tests, binary odd parts and exclusion on all 133 points of each remaining plane modulo 11. QR10 uses the same systems with larger square factors and a final quadratic equation for equal new labels."
+        },
+        {
+          "path": "arithmetic/verify_long_isogenies.py",
+          "sha256": "a3d1b55f39d7ba126466c0cc82b4b71ae0aaa6511fd9a69b64a5ed68484c3e97",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-LONG-ISOGENY-CHECKS",
+            "ARITH-LONG-ISOGENY-RANK-FIVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite-field matrices for all orders and direct checks on the two multiplication covers."
         },
         {
           "path": "arithmetic/verify_long_odd_degree.py",
