@@ -33,10 +33,10 @@ gives windows that hold for every \(z\).
   proves the corresponding statement for infinitely many orders in one
   family when \(D\ge4\). The
   [note on the two-moment window](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
-  proves it at every order for that family with \(D\le23\) in two variables.
+  proves it at every order for that family in two variables.
   It also proves the length two for \(f_z\) in up to twelve variables,
-  without the theorem of Filaseta and Trifonov. The statement is open for
-  \(D\ge24\) and for the other two families.
+  without the theorem of Filaseta and Trifonov. The [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+  covers the entire one-coordinate family at integer degrees.
 - The proofs use the theorem of Filaseta and Trifonov as stated; its proof
   was not audited. Nothing here was reviewed outside this project, and no
   novelty is claimed.
@@ -363,20 +363,13 @@ the length two in every case tested here.
 
 ## What remains open
 
-- Is the length two valid for \(f_z\) in \(n\ge13\) variables? It says that
-  the tails \(\tau_{n-1}B_N\) and \(\tau_{n-1}B_{N+1}\) are coprime. The
-  [note on the two-moment window](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
-  proves it for \(n\le12\), and in every dimension at the orders \(r\) with
-  a prime \(p\) in \(r+n<p\le2r+n\).
-- For \(D\ge3\): are consecutive moment polynomials of \(S^D+c\,x^aS^b\)
-  coprime? For \(S^D+c\,xS^{D-2}\) in two variables the same note proves it
-  at every order when \(D\le23\). The
-  [note on a flat top with a linear angular term](FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
-  has criteria at single primes for every \(D\) and a three-term recurrence.
-  Open: \(D\ge24\), more variables for \(D\ge4\), and the families
-  \(S^D+c\,x^{D-1}\) and \(S^D+c\,x\).
-- Two different nonzero linear coefficients, \(S^2+dx_1+ex_2\), are not
-  treated. In two variables the earlier note gives the length four, and two
-  when \(d+e=0\).
+- The [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md) gives length
+  two for \(f_z\) also in \(n\ge13\) variables, and for
+  \(S^D+c\,x S^{D-2}\) in every dimension at each integer \(D\ge2\).
+  Other perturbations such as \(S^D+c\,x^{D-1}\) and \(S^D+c\,x\)
+  for \(D\ge3\) remain separate questions.
+- With two free coefficients the [binary quadratic theorem](FLAT_TOP_LINEAR_FORMS.md#separation-for-the-binary-quadratic)
+  gives the sharp length three. The group problem with unused
+  coordinates remains open in general.
 - The proof of Filaseta and Trifonov was not audited. There is no independent
   review of this note.

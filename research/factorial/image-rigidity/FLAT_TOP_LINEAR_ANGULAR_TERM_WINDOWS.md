@@ -15,8 +15,9 @@ statement that no two consecutive positive moments \(\Lambda_n(f^m)\),
 \(c\). It is proved there for \(D=2\) and \(n=2,3\). This note treats
 \(D\ge3\), and adds orders for \(D=2\) and \(n\ge4\). The
 [note on the two-moment window](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
-builds on this one and proves the target at every order for \(D\le23\) in
-two variables.
+builds on this one and proves the target at every integer degree in
+two variables. The [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+proves it in every dimension for all integers \(D\ge2\).
 
 - The moment of order \(m\) is a positive constant times a monic integer
   polynomial \(P_m(c)\) of degree \(m\). Two consecutive moments have a common
@@ -44,9 +45,9 @@ two variables.
   Conjecture for \(f\) in two variables for these \(D\), because \(f\) has
   \(2D\) monomials. Both use exact symbolic computations.
 - The criteria of this note do not reach every order for any \(D\ge3\). The
-  note on the two-moment window does, for \(D\le23\) in two variables. The
-  target is open for \(D\ge24\). An experiment with Newton polygons at all
-  primes found no obstruction for \(D\le6\) and \(m\le150\).
+  [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md) covers every order
+  by other methods. An experiment with Newton polygons at all primes found
+  no obstruction for \(D\le6\) and \(m\le150\).
 - Nothing here was reviewed outside this project, and no novelty is claimed.
 
 ## The moment polynomials
@@ -659,31 +660,15 @@ These are finite tests. They prove nothing about other orders or degrees.
 
 ## What remains open
 
-- The target at all orders for \(D\ge24\), and in more than two variables
-  for \(D\ge4\). For \(D\le23\) in two variables it is proved in the
-  [note on the two-moment window](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md),
-  which bounds the degree of a common factor by \(D-2\) at a prime above
-  the order. With the criteria of this note alone, the orders not reached in
-  two variables are those where \(m+1\) and \(m+2\) have no admissible
-  prime, or only one together with no suitable prime above the order. The
-  first for \(D=3\) is \(m=23\), with \(m+1=24\), \(m+2=25\), \(2m+3=49\)
-  and \(2m+5=51\).
-- A statement at the primes that are not admissible. The experiment suggests
-  that the primes dividing \((m+1)(m+2)\) nearly suffice, and that a prime
-  power \(p^e\) exactly dividing \(m+1\) or \(m+2\) divides the degree of the
-  gcd when the cofactor is at most \(p\) and \(p>4D-5\). The lemmas prove
-  this only for \(e=1\) and cofactor below \(p/D\). Small primes, and primes
-  with a large cofactor, need a different statement. The proposition on
-  powers of two is one such statement, for the prime 2 and odd \(D\). An
-  order such as \(m=23\) for \(D=3\) needs the polygons at 2 and 3 for
-  \(m+1=2^3\cdot3\).
+- For the one-coordinate family, the [sharp two-moment theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+  also excludes longer runs, including the orders not covered by the
+  recurrence or the prime tests here. For instance at \(D=3,\ m=23\)
+  in two variables the four integers \(24,25,49,51\) in the original
+  criteria are composite.
 - Irreducibility of \(P_m\) for all even \(m\). For \(D=3\) the polygons
   leave a possible linear factor at some odd orders, which the positivity
   argument cannot exclude.
-- Three consecutive moments for \(D\ge4\), and the shape of \(T_m\) for
-  general \(D\). For \(D\le10\) three consecutive zeros force \(c\) to have
-  degree at most \(2D-3\) over \(\mathbb Q\).
-- More than two variables for \(D\ge3\): only the criteria at primes above
-  the order are proved there. Several perturbation terms are not treated.
+- The shape of \(T_m\) for general \(D\), and the [sharp window for
+  several independently weighted groups](FLAT_TOP_LINEAR_FORMS.md#remaining-question).
 - The computations were not replayed independently, and there is no review
   of this note.

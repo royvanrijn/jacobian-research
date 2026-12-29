@@ -42,8 +42,10 @@ Here are the distinctions that matter for longer runs.
   along growing triples. This [excludes offsets](#short-offsets-without-the-two-resultant-tests)
   \(3\le L\le c\sqrt{\log N}\) for fixed \(c<1/\sqrt2\)
   when \(N+L=Kp\) with prime \(p>6(L+K)\).
-  Both nodes would have linear size and one would approach the
-  scaled Laguerre zeros in each complex embedding.
+  [Theorem 22](BINARY_CUBIC_CONJUGATE_PAIRS.md) shows that all but
+  a bounded number of embeddings give nonreal conjugate pairs.
+  At large starts the two nodes generate the same field and their
+  ratio cannot be an algebraic integer.
 * In every dimension an explicit window works for arbitrary coefficients.
   If \(s\) counts the distinct values among **all** \(a_i\), including zero
   when present, its length is \(n+s+(D-1)s^2\), improved to \(n+s\)
@@ -2326,14 +2328,14 @@ all prime factors of each degree are eventually at most
 Proposition 18 excludes the stated short offsets even at primes
 dividing the earlier resultants. It remains to address starts without
 a qualifying offset and with all three factorizations this smooth.
-At primes with \(p^3\le3j\) the two-level argument would have to
-allow a third factorial floor and further simultaneous cancellations.
-The coarse norm conditions alone admit the
-integer examples preceding Theorem 13. Analytically, (15)
-leaves the region near the scaled Laguerre zeros. The next analytic
-step is to compare both columns of the transfer matrix there, retaining
-both oscillating contributions and the transition at the endpoints.
-The ratio expansion (18) alone requires a fixed zero-free disc.
+The [arbitrary-depth carry argument](BINARY_CUBIC_UNIFORM_CARRIES.md)
+restricts the local ties further and gives a quadratic logarithmic
+lower bound on the field degree. Analytically,
+[Theorem 22](BINARY_CUBIC_CONJUGATE_PAIRS.md) uses both oscillatory
+terms and the Airy approximation. At sufficiently large starts it
+suffices to exclude a conjugate pair with nonintegral algebraic ratio
+satisfying the [remaining real equations](BINARY_CUBIC_CONJUGATE_PAIRS.md#remaining-real-equations).
+The bounded exceptions theorem gives no explicit starting threshold.
 Counting free scalars in an arbitrary subfamily cannot suffice, as the special lines after
 Proposition 1 show. The group structure is part of the question.
 All proofs here are internal. No independent review, formal verification

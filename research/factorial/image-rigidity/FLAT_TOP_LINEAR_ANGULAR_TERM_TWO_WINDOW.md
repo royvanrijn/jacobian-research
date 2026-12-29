@@ -169,11 +169,12 @@ to 30 the third range gives every order for every real \(D\ge65\).
   proposed by another agent and passed on by the repository owner; the
   numbers were computed again here. With the other parts this gives the
   target in two variables for every integer \(D\ge2\) at every order.
-- Open: more than two variables for \(D\ge4\), and thirteen or more
-  variables for \(D=2,3\); other perturbation terms; a proof in two
-  variables for all \(D\) at once, without the separate ranges and their
-  finite computations; real \(D\) that are not integers, for \(D<63\) at
-  the orders above 30 and for \(63<D<65\) at the orders \(30<m<200\). Nothing here was reviewed
+- The [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md) covers every
+  integer degree in higher dimensions too. Further questions include other
+  perturbation terms and a proof in two variables without separate ranges
+  and finite computations. Nonintegral real degrees remain to be treated
+  for \(D<63\) at orders above 30 and for \(63<D<65\) at orders
+  \(30<m<200\). Nothing here was reviewed
   outside this project, the computations were not replayed independently,
   and no novelty is claimed.
 
@@ -4452,17 +4453,10 @@ installation.
   of the roots, is 1.67 at \(D=4\), \(m=6\), between 0.08 and 0.17 for
   \(D=8,12,20\), about 0.05 for \(D=30\) and 0.02 at \(D=40\), \(m=100\). So
   no separation uniform in \(D\) is visible.
-- More than two variables and \(D\ge4\). The bound \(D-2\) holds at every
-  order with a window prime, but in the analogue of the exact identity the
-  constant \(K_m\) becomes a polynomial of degree \(n-2\), and the criterion
-  was not worked out. The orders up to ten are settled for every \(D\) and
-  \(n\) in the section on fixed orders, and the orders
-  \(n-1\le m\le p_D-n-1\) by the corollary on the largest prime factor.
-  The proof of the proposition on one prime for an order works for every
-  \(n\) and \(m\ge n\) with a prime \(p>m+n\). No such prime was computed
-  for \(n\ge3\).
-- \(D=2,3\) and \(n\ge13\): for each \(n\) only finitely many small orders
-  have no window prime; they were not examined.
+- For more than two variables the [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+  settles every integer \(D\ge2\), including \(D=2,3\) for \(n\ge13\).
+  The large-order comparison for [real degrees](FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+  has separate restrictions on \(D\) and the order.
 - Several perturbation terms, and other single terms such as
   \(S^D+c\,x_1^{D-1}\), are not treated.
 - The computations were not replayed independently, and there is no review

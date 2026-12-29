@@ -12,8 +12,11 @@ The target is that no two consecutive positive moments \(\Lambda_n(f^m)\),
 reduces it to the coprimality of two polynomials \(P_m\), \(P_{m+1}\) in
 \(c\), and the
 [note on the two-moment window](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
-proves it in two variables. This note treats \(n\) variables at large orders
-and a large top degree. It follows a common root \(c\) through the number
+proves it in two variables. The [all-dimensions theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+settles the target for every integer \(D\ge2\) at every order, by a
+different argument. This note gives a comparison for real top degrees
+in \(n\) variables at large orders and a large top degree. It follows a
+common root \(c\) through the number
 \(h=c/D\).
 
 - **Escaping roots.** For every real \(D\ge\max(6400,2n)\) and every order
@@ -32,10 +35,8 @@ and a large top degree. It follows a common root \(c\) through the number
   in \(R\). For \(D<6400\) this is the only statement of the note.
 - **Every order.** Every root of \(P_m\) satisfies \(|c|\ge nD\), for every
   real \(D\ge1\).
-- **Not proved here.** The orders below \(m_0(n)\), and the top degrees
-  below \(\max(6400,2n)\). For a given \(n\) the first is a bounded range of
-  orders for infinitely many top degrees, so it is not a finite computation.
-  For \(n\ge3\) this note settles no top degree at every order.
+- For degrees outside these estimates, including nonintegral real
+  degrees, see the [scope of this method](#scope-of-this-method).
 - In the disc the complex logarithms of the two determinants are compared to
   the second order in \(1/m\). Three sum rules for the traces identify the
   terms of the first order. A common root would be a zero of an explicit
@@ -1188,25 +1189,19 @@ statements above. It is not part of a proof.
 The script ran in about seven seconds on 25 December 2026 and reported no
 failure.
 
-## What is open
+## Scope of this method
 
-- The orders below \(m_0(n)\) for \(D\ge\max(6400,2n)\), outside the orders
-  of the two earlier notes. For a given \(n\) these are the orders in a
-  bounded range for every top degree, so infinitely many pairs. In two
-  variables the note on the two-moment window has a statement for real
-  \(D\ge128(m+1)\), where the roots lie near a circle. An analogue in \(n\)
-  variables is not written. With one, the open pairs with
-  \(D\ge\max(6400,2n)\) would be finitely many for each \(n\).
-- The top degrees below \(\max(6400,2n)\) at the orders above the earlier
-  notes. Here only the proposition on a bounded disc applies, and the roots
-  outside a disc are not treated.
-- The constants are not optimized. The bound \(4/\sqrt D\) for the norm is
-  about twice the norm, the sum of the eight terms is \(0.32\) against
-  \(\frac12\), and \(B_2\) is about a thousand times the size seen in part K
-  of the script.
-- For \(n\ge3\) and \(D\ge4\) the target is therefore open at every top
-  degree, outside the orders of the two earlier notes and of the corollary.
-  For \(D=3\) the note on the two-moment window proves it for \(n\le12\).
+For integer \(D\ge2\) the [sharp two-moment theorem](FLAT_TOP_ALL_DIMENSIONS.md)
+includes all \(n\ge1\) and \(m\ge1\). In particular there is no
+remaining integer-degree exception at small orders or in higher dimensions.
+
+For nonintegral real \(D\) the question concerns the interpolated
+polynomials \(P_m,P_{m+1}\). The corollary above requires both
+\(D\ge\max(6400,2n)\) and \(m\ge m_0(n)\). Below that degree threshold
+the bounded-disc proposition does not control escaping roots. In two
+variables see the [additional real-degree ranges](FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md#what-remains-open).
+The argument here treats one coordinate. With two free coefficients,
+[adjacent zeros are attainable](FLAT_TOP_LINEAR_FORMS.md#how-many-values-can-be-prescribed).
 
 ## Sources
 
