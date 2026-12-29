@@ -13,9 +13,10 @@ including infinity. Consider the following two starting twists.
 [QR6](#the-sextic-admits-no-first-gain) proves this by descent to
 a fixed quartic and reduction of the new branch pair at 5. For Long
 a first gain with a rational parameter remains open. Any such gain
-requires a map of degree at least seven, or at least eight for a
-conjugate pair, by [QR7](#how-large-must-a-new-map-for-long-be) and
-[QR8](#no-degree-six-map-for-long).
+requires a map of **even degree at least eight**. [QR7](#how-large-must-a-new-map-for-long-be)
+and [QR8](#no-degree-six-map-for-long) handle low degrees.
+[QR9](#no-odd-degree-map-for-long) excludes all odd degrees by a
+norm condition on the two new branches.
 
 **Theorem QR1 (One quadratic step).**
 Let \(q\) be any rational binary quadratic with two distinct roots,
@@ -1185,6 +1186,141 @@ and the odd-degree restriction. The conclusion concerns the degree
 of an elliptic map on a complementary curve. It gives no upper
 bound on that degree. \(\square\)
 
+## No odd-degree map for Long
+
+**Theorem QR9 (All odd degrees).**
+For the Long row, let \(q\) be any rational binary quadratic with
+two distinct geometric roots. Every nonconstant map over \(\mathbb Q\)
+from \(C_{Dq}\) to an elliptic curve in the rational isogeny class
+of \(E\) has **even degree**. This holds for every multiplier,
+including nonsplit parameter conics. Together with QR7 and QR8 it
+forces degree at least **eight** for any gain over a rational conic.
+
+*Proof.* Such a map gives a nonzero homomorphism to \(E\) up to
+isogeny, hence a strict increase by (1). By QR1 the new pair must
+coalesce at 7. As in QR7 this excludes a common branch with \(D\).
+Suppose the degree is odd. The pointed map for the connected-kernel
+quotient in [QR7](#pointing-the-map-over-the-rationals) still has
+odd degree. Its target is
+\[
+ E_6:Y^2=X(X^2+224X+16384),\qquad e=-112+16w,\qquad w^2=-15.
+\]
+Write \(O,T,R,S\) for the labels with coordinates
+\(\infty,0,e,\bar e\). The roots of \(A=3t^2+1\) carry \(O\).
+The new roots \(u,v\) are individually rational and carry \(O,T\)
+respectively, in some order.
+
+### A norm common to both rational labels
+
+Each of the three old pairs
+\[
+ B=5t^2+3,\qquad C_-=4t^2-t+1,\qquad C_+=4t^2+t+1
+\]
+either carries a single rational label or contributes one branch
+each to \(R,S\). Call the latter pairs selected. The number selected
+is one or three by parity in the fibre of \(R\).
+
+Write the induced line map in coprime rational binary forms as
+\(P/Q\). Work over \(K=\mathbb Q(w)\). As in QR8 the fibre of
+\(R\) satisfies \(P-eQ=c F V^2\), where \(F\) is the monic product
+of the linear factors for branches carrying \(R\), \(c\in K^\times\)
+and \(V\) is a binary form over \(K\). Indeed, all remaining
+multiplicities are even, also at infinity. Taking norms gives
+\[
+ P^2+224P Q+16384Q^2=d\,G(V\bar V)^2,
+ \qquad d=c\bar c>0,\quad G=F\bar F.
+\]
+Here \(G\) is the product of the selected quadratics made monic.
+At **every** branch \(a\) carrying \(O\) or \(T\), the left side
+is \(P^2\) or \((128Q)^2\), nonzero. Thus \(dG(a)\) is a nonzero
+square in the residue field of \(a\), since \(V\bar V\) has rational
+coefficients. The condition is independent of homogeneous coordinates
+because \(G\) has even degree.
+
+For \(z=G(a)\) in an imaginary quadratic field with norm \(s^2\),
+\(s>0\) rational, use
+\[
+             (z+s)^2=(\operatorname{Tr}(z)+2s)z.
+\]
+When \(r=\operatorname{Tr}(z)+2s>0\), this forces the positive
+rational squareclass of \(d\) to be that of \(r\). A positive
+rational number square in an imaginary quadratic field is already
+a rational square. Put
+\(\alpha=\sqrt{-3}/3,\ \beta=w/5,\ \gamma=(1+w)/8\), roots of
+\(A,B,C_-\) respectively. The following evaluations use only
+branches carrying rational labels.
+
+| Selected | \(a\) | \(G(a)\) | \(s\) | \(r\) | Class of \(d\) |
+|---|---|---|---:|---:|---:|
+| \(B\) | \(\alpha\) | \(4/15\) | \(4/15\) | \(16/15\) | 15 |
+| \(B\) | \(\gamma\) | \((61+5w)/160\) | \(2/5\) | \(25/16\) | 1 |
+| \(C_-\) | \(\alpha\) | \(-(1+\sqrt{-3})/12\) | \(1/6\) | \(1/6\) | 6 |
+| \(C_-\) | \(\beta\) | \(-(7+w)/20\) | \(2/5\) | \(1/10\) | 10 |
+| All three | \(\alpha\) | \(1/135\) | \(1/135\) | \(4/135\) | 15 |
+
+The two requirements in each single-pair case conflict.
+Reflection \(t\mapsto-t\) exchanges the two \(C\)'s.
+With all three selected we have \(G=B C_- C_+/80\). Since
+\(d\) has class 15, **both** \(u\) and \(v\) must lift to
+rational points of
+\[
+             s^2=240G(t)=3(5t^2+3)(16t^4+7t^2+1).
+\]
+Infinity is excluded by the leading coefficient 240.
+
+### Rational parameters on the auxiliary sextic
+
+For \(t\ne0\) there is a map
+\[
+ X=15+9/t^2,\qquad Y=9s/t^3,\qquad
+ L:Y^2=X(X^2+33X+576).
+\]
+We show that \(L(\mathbb Q)=\{O,(0,0),(24,\pm216)\}\).
+
+Use [Cremona, §3.6, (3.6.2), pp. 84–86](sources/cremona-modular-elliptic-curves-chapter3.pdf)
+as in QR6. For the coefficients \((a,b)=(33,576)\) and their
+two-isogenous partner \((-66,-1215)\) the descent image sizes
+multiply to \(2^{2+\operatorname{rk}L(\mathbb Q)}\). Each image
+contains the classes of \(1,b\). Every class has a representative
+that is a signed squarefree divisor \(r\) of \(b\) and requires a
+solution with coprime integers \(m,n\) to
+\[
+              z^2=r m^4+a m^2 n^2+(b/r)n^4.
+\]
+On \(L\) positivity of \(X\) away from \(O,(0,0)\) leaves
+\(1,2,3,6\). For \(r=2,3\) the only residues of the right side
+modulo 5 are 2 and 3. Class 6 occurs at \((24,216)\).
+On the partner the possibilities are
+\(\pm1,\pm3,\pm5,\pm15\). Modulo the subgroup generated by
+\(-15\), test \(-1,3,-3\). The first two give only
+\(\{7,12,15\}\) and \(\{3,11,12\}\) modulo 16 respectively,
+and the last fails modulo 128. For the last, the residues modulo 128
+after normalization are
+\[
+                     5,21,29,69,80,93,117,125.
+\]
+For each modulus \(p^k\) one checks \((m,1)\) for all residues
+\(m\) and \((1,n)\) for \(p\mid n\), since scaling by a unit
+multiplies by a fourth power. The [checker](verify_long_odd_degree.py)
+gives the full tests. Both images have size two, so the rank is zero.
+
+By Mordell–Weil the group is finite. At the good primes 7 and 11
+direct counting gives 12 points in each case. Reduction at each
+prime \(p\) is injective on torsion of order prime to \(p\), so
+the group order divides 12.
+There is no rational point of order three. Such a point would have
+\(Y\ne0\) and \(X(2P)=X(P)\), giving by the tangent formula
+\[
+           3(X+12)(X^3+32X^2+768X-9216)=0.
+\]
+At \(-12\) the curve has negative right side. The monic cubic has
+no root modulo 7. The four displayed points thus exhaust the group.
+
+Since \(X>15\), we must have \(X=24\) and \(t=\pm1\). Restoring
+\(t=0\) gives precisely \(0,1,-1\), with \(s=\pm3\) at zero and
+\(s=\pm24\) at the other two. No two distinct members coalesce
+at 7, contradicting QR1. \(\square\)
+
 ## From a tower to rational twists
 
 At any finite stage with a rational parameter \(z\), let \(b(z)\)
@@ -1223,6 +1359,7 @@ Run from the repository root with SageMath 10.9.
 sage -python research/arithmetic/verify_quadratic_rank_steps.py
 sage -python research/arithmetic/verify_long_branch_units.py
 sage -python research/arithmetic/verify_long_degree_six.py
+sage -python research/arithmetic/verify_long_odd_degree.py
 ~~~
 
 The internal exact replay checks the 25 and 49 distinct pairs at
@@ -1237,20 +1374,23 @@ unit calculation used only in QR5. It returns
 the same three LT6 rows among 10020 proposals. The third command
 checks QR8, including all 710 assignments, the rational kernels,
 the branch counts, the symbolic resultants and the 48 plane tests.
+The fourth checks the QR9 norm classes, auxiliary sextic map,
+local descent tests, torsion and final collision obstruction.
 The test at 19 with \(N=4\) returns no centre. The written arguments,
 including the Néron specialization, cubic pencil, label descent,
-quartic translation argument, sign choices and degree-six elimination,
-still need independent review.
+quartic translation argument, sign choices, degree-six elimination
+and odd-degree norm obstruction, still need independent review.
 There is no independent replay or formal verification.
 
 QR6 excludes a strictly increasing tower starting at the sextic.
 A first rank-preserving change followed by a gain remains open.
 For Long the first gain is at most two and requires collision at 7.
 A rational step increasing rank needs height above 128 in these
-coordinates and must also leave the even case. QR7 and QR8 require
-a map of degree at least seven. In odd optimal degree the two new
-branches must both be rational and carry distinct labels on \(E_6\)
-of LT3. With conjugate branches the first possible degree is eight.
+coordinates and must also leave the even-quadratic case. QR7–QR9
+require an elliptic map of even degree at least eight. In degree
+eight the possible optimal targets are \(E_0,E_1,E_2,E_6\) of LT3.
+The new labels must coincide or, on \(E_6\), form the nonrational
+pair as in QR8.
 These are necessary conditions. After a general change of
 parameter the new branch set need not have either special form.
 For example if \(q\) shares \(s\) geometric roots with \(h\), the
@@ -1258,8 +1398,9 @@ pullback to the conic has \(2(2g+2-s)\) branches, hence genus
 \(2g+1-s\) for its untwisting curve. A later gain need not use all
 but one dimension of the new complementary Jacobian, as required by
 QR3. The next construction problem is to find a rational conic and
-an odd map for one of the surviving Long complements, then test a second
-step on that actual pullback. Neither arbitrarily long increasing
+a map intertwining the two involutions for a surviving Long
+complement, then test a second step on that pullback.
+Neither arbitrarily long increasing
 towers nor infinitely many distinct rational twists of rank at least
 six follow. The bounds concern generic ranks and do not control
 specialization jumps or [the genus-one two-branch problem](LONG_TWO_BRANCHES.md#replay-and-open-problem).

@@ -70450,7 +70450,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 
-**Authored scope assessment:** QR1–QR8 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least seven, or at least eight for conjugate branches. General later steps and specialization jumps remain open.
+**Authored scope assessment:** QR1–QR9 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least eight. General later steps and specialization jumps remain open.
 
 **Authored scope assessment:** Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
 
@@ -121290,7 +121290,21 @@ Tracked obligations from the catalogue:
 
 [No degree-six elliptic map on a quadratic complement of Long’s octic](arithmetic/QUADRATIC_RANK_STEPS.md)
 
-**Exact scope:** For E:Y²=X(X−120)(X+8), h=D(t) of Long §3 and every rational binary quadratic q with distinct roots, C_(Dq) admits no degree-six map over Q to an elliptic curve in the rational isogeny class of E. A rational first gain requires degree at least seven, at least eight for conjugate branches. Higher degrees remain open.
+**Exact scope:** For E:Y²=X(X−120)(X+8), h=D(t) of Long §3 and every rational binary quadratic q with distinct roots, C_(Dq) admits no degree-six map over Q to an elliptic curve in the rational isogeny class of E. A rational first gain requires degree at least seven, at least eight for conjugate branches.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact SageMath 10.9 replay. Standard background is partially mapped. Independent review remains open.
+
+### ARITH-LONG-ODD-DEGREE-EXCLUSION
+
+[All elliptic maps to Long’s isogeny class on the quadratic complements have even degree](arithmetic/QUADRATIC_RANK_STEPS.md)
+
+**Exact scope:** For E:Y²=X(X−120)(X+8), h=D(t) of Long §3 and every rational binary quadratic q with two distinct geometric roots, every nonconstant map over Q from C_(Dq) to an elliptic curve in the rational isogeny class of E has even degree. There is no height or multiplier restriction. A gain over a rational conic requires even degree at least eight. Existence of a gain remains open.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -126681,7 +126695,7 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MIXED-CUBIC-ASYMPTOTIC** (mathematical; proved / discharged): Prove a liminf mean of M(D)M(8D) at least 1/36 on the same odd real family.
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX** (mathematical; open): Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?
 - **GAP-ARITH-QUADRATIC-RANK-GAIN** (mathematical; open): Can a split conic increase Long’s generic rank three? Can a rank-preserving first step from the sextic be followed by a gain outside the Klein four case?
-- **VERIFY-ARITH-QUADRATIC-RANK-STEPS** (verification; open): Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination, degree-six sign and squareclass enumeration, plane test and specialization bridge. Replay QR1–QR8 independently.
+- **VERIFY-ARITH-QUADRATIC-RANK-STEPS** (verification; open): Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination, degree-six sign and squareclass enumeration, plane test, odd-degree norm obstruction, auxiliary descent and specialization bridge. Replay QR1–QR9 independently.
 - **VERIFY-ARITH-LONG-TWO-BRANCHES** (verification; open): Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS** (verification; open): Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS** (verification; open): Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).
@@ -126992,7 +127006,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE — verification; open.** [Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31).](arithmetic/QUADRATIC_UNITARY_AVERAGE.md)
 - **GAP-ARITH-LONG-TWO-BRANCH-SIX — mathematical; open.** [Does one LT6 row admit a disjoint rational binary quadratic with octic contributions at least two and one in either order and infinitely many rational parameters?](arithmetic/LONG_TWO_BRANCHES.md)
 - **GAP-ARITH-QUADRATIC-RANK-GAIN — mathematical; open.** [Can a split conic increase Long’s generic rank three? Can a rank-preserving first step from the sextic be followed by a gain outside the Klein four case?](arithmetic/QUADRATIC_RANK_STEPS.md)
-- **VERIFY-ARITH-QUADRATIC-RANK-STEPS — verification; open.** [Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination, degree-six sign and squareclass enumeration, plane test and specialization bridge. Replay QR1–QR8 independently.](arithmetic/QUADRATIC_RANK_STEPS.md)
+- **VERIFY-ARITH-QUADRATIC-RANK-STEPS — verification; open.** [Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination, degree-six sign and squareclass enumeration, plane test, odd-degree norm obstruction, auxiliary descent and specialization bridge. Replay QR1–QR9 independently.](arithmetic/QUADRATIC_RANK_STEPS.md)
 - **VERIFY-ARITH-LONG-TWO-BRANCHES — verification; open.** [Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15.](arithmetic/LONG_TWO_BRANCHES.md)
 - **VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS — verification; open.** [Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration.](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md)
 - **VERIFY-ARITH-THREEFOLD-QUOTIENTS — verification; open.** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](arithmetic/PRESCRIBED_THREEFOLD_QUOTIENTS.md)
