@@ -3776,6 +3776,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral slope projectors at arbitrary multiplicity | Internal result | proved | [Source](KRW_VERY_GENERIC.md) |
 | Finiteness transfer with growing blocks and projection losses | Internal result | proved | [Source](KRW_VERY_GENERIC.md) |
 | Reduction of strong finiteness to separate tame Hecke eigenvalues | Internal result | proved | [Source](KRW_VERY_GENERIC.md) |
+| A three-halves lower bound for the new Hecke index | Internal result | proved | [Source](HECKE_NORMALIZATION_INDEX.md) |
 | Strong eigenform finiteness at two in level one | Internal result | proved | [Source](KRW_TWO.md) |
 | First full residue digits of both odd generators in QF3 | Internal result | proved | [Source](KRW_TWO.md) |
 | Prime-to-two systems modulo 512 and sharp weight bounds | Internal result | proved | [Source](KRW_TWO.md) |
@@ -3837,7 +3838,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 426 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 427 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4156,6 +4157,7 @@ Scope limits:
 - QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
 - QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
 - KRG1 gives strong finiteness at p≥11 under the very generic reducible local hypothesis (1), including globally reducible systems. KRG2 supplies contractive displaced blocks. KRG3 permits O(s log s) and controlled losses. KRG4 reduces the remaining problem to separate tame Hecke operators. Unrestricted finiteness and independent review remain open.
+- HI1 gives a lower bound of order d^(3/2) for the p-adic normalization index valuation of the full new Hecke order as its new dimension d grows at fixed N and p. The integral lifts include every Tₛ. HI5 shows sharpness only for the ambient matrix span. Independent review remains open.
 - KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 - KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
 - CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.
@@ -4476,6 +4478,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does Kiming–Rustom–Wiese Conjecture 1 hold at every p∤N across all weights, without any residual hypothesis? KRG1 leaves locally irreducible systems, exceptional inertia differences and small primes in general.](KRW_VERY_GENERIC.md) — GOAL-ARITH-KRW-STRONG
 - **mathematical / open:** [For each p∤N and fixed prime ℓ≠p, do the eigenvalues a_ℓ outside KRG1 admit uniform tests (T1)–(T2) over a fixed finite base, possibly using the minimal polynomial variant?](KRW_VERY_GENERIC.md) — GAP-ARITH-KRW-BLOCKS
 - **verification / open:** [Independently review KRG1–KRG4. Check the minor normalization, envelopes, both companion counts, punctured disc, later-block maps, joint characters, component and cusp actions, tame bad primes and the cochain bounds.](KRW_VERY_GENERIC.md) — VERIFY-ARITH-KRW-VERY-GENERIC
+- **verification / open:** [Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.](HECKE_NORMALIZATION_INDEX.md) — VERIFY-ARITH-HECKE-NORMALIZATION-INDEX
 - **verification / open:** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](KRW_TWO.md) — VERIFY-ARITH-KRW-TWO
 - **verification / open:** [Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.](EIGENFORM_LIMIT.md) — VERIFY-ARITH-KRW-TWO-LIMIT
 - **verification / open:** [Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.](THREE_FAMILY_LIMIT.md) — VERIFY-ARITH-THREE-FAMILY-LIMIT

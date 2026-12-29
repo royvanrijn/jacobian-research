@@ -1551,6 +1551,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-KRW-GENERIC-PROJECTORS | proved | dimension of a generalized finite-slope space at the displaced weight | KRG2, total K-multiplicity M, integral depth s≥2 with non-prime-field residue direction as in (3) | upper: 2Ms |  |
 | ARITH-KRW-DEPTH-TRANSFER | proved | degree of an approximating joint character over E | KRG3, (T1)–(T2), first selected s with sum of increments at least m | upper: B(s) |  |
 | ARITH-KRW-INDIVIDUAL-HECKE | proved | number of eigenvalues of valuation below m on the ambient Tₚ cocycle matrix | KRG4, N≥5, p∤N, k≥2, r generators of Γ₁(N), integer m≥1, counted with multiplicity | upper: 4mr(p+1)−1 |  |
+| ARITH-HECKE-NORMALIZATION-INDEX | proved | p-adic valuation of the normalization index | HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators | lower: Σ_{i=1}^d (⌈√(i/C)⌉−1) ≥ 2d^(3/2)/(3√C) − d |  |
+| ARITH-HECKE-NORMALIZATION-INDEX | proved | number of Smith exponents below m | HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators, integer m≥1 | upper: Cm² |  |
+| ARITH-HECKE-NORMALIZATION-INDEX | proved | base-p logarithm of the cardinality of the image in O/p^mO | HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators, integer m≥1 | upper: C m(m+1)(2m+1)/6 |  |
 | ARITH-KRW-TWO-FINITENESS | proved | degree over Q₂ of a smallest integral representative of an odd coefficient | level-one normalized cuspidal eigenforms, any odd index, literal reduction modulo 2^m for m≥1 | upper: 2^m |  |
 | ARITH-KRW-TWO-QF3-DIGITS | proved | first zero-based full-degree digit of a₃ | QF3 simple iterated orbit at n≥1, both e and all positive odd u | exact: 2rₙ+7 |  |
 | ARITH-KRW-TWO-QF3-DIGITS | proved | first zero-based full-degree digit of a₅ | QF3 simple iterated orbit at n≥1, both e and all positive odd u | exact: 2rₙ+9 |  |
@@ -2361,6 +2364,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-NL-PROJECTED-MINIMUM | proved | least absolute determinant of a saturated plane containing u | integral P with primitive u of positive square and definite orthogonal complement; {"H": "square of u", "T": "upper bound on absolute discriminant", "j": "rank P minus one, positive"} | upper: floor(j H^(1−1/j) T^(1/j)) |  |
 | ARITH-NL-TOTAL-HEEGNER-DEGREE | proved | total degree of reduced Heegner supports | K3 or cubic period quotient embedded by weight w; {"H": "discriminant group order", "L": "positive Fourier cutoff", "V": "degree of compactification", "n": "period dimension 19 or 20", "w": "very ample weight"} | upper: 2 exp(2π) V/w (1+sqrt(H) L^(1+n/2)) |  |
 | ARITH-K3-PERIOD-AREA | proved | pullback degree of the period embedding | algebraic maps from smooth connected curves to the level-three K3 period quotient; {"p": "genus of completion", "s": "geometric punctures", "w": "weight in (9)"} | upper: w max(0,2p−2+s) |  |
+| ARITH-HECKE-SYMMETRIC-SPAN | proved | rank needed for a saturated lattice of approximations | HI2, p prime, n≥0, m≥1 integral, all matrices in M₂(ℤₚ) | upper: (p³+p²+p+1)m² |  |
 
 ## Comparable improvements
 

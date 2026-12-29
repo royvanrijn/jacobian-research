@@ -185899,6 +185899,50 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-NORMALIZATION-INDEX",
+          "title": "A three-halves lower bound for the new Hecke index",
+          "state": "proved",
+          "scope": "HI1. For the full new order T on Γ₁(N) with normalization O, k≥2, any prime p and d the new dimension, vₚ([O:T]) ≥ 2d^(3/2)/(3√C) − d. At most Cm² Smith exponents are below m, with C=r²(p³+p²+p+1) for r generators of Γ₁(N). Includes Tₚ, all bad primes and p dividing N. The same Smith estimate holds on any projection to field factors.",
+          "canonical_source": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+              "locator": "HI1, (1)–(2) and Descent to the normalization, (8)–(9)"
+            }
+          ],
+          "verification_note": "Internal written proof. HI5 concerns the unrestricted matrix span. Neither optimality for Hecke orders nor priority is established.",
+          "bounds": [
+            {
+              "quantity": "p-adic valuation of the normalization index",
+              "domain": "HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators",
+              "sense": "lower",
+              "expression": "Σ_{i=1}^d (⌈√(i/C)⌉−1) ≥ 2d^(3/2)/(3√C) − d"
+            },
+            {
+              "quantity": "number of Smith exponents below m",
+              "domain": "HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators, integer m≥1",
+              "sense": "upper",
+              "expression": "Cm²"
+            },
+            {
+              "quantity": "base-p logarithm of the cardinality of the image in O/p^mO",
+              "domain": "HI1, full Γ₁(N) new order, k≥2, N≥1, p prime, d the new dimension, C=r²(p³+p²+p+1) for r generators, integer m≥1",
+              "sense": "upper",
+              "expression": "C m(m+1)(2m+1)/6"
+            }
+          ]
+        },
+        {
           "id": "ARITH-KRW-TWO-FINITENESS",
           "title": "Strong eigenform finiteness at two in level one",
           "state": "proved",
@@ -189773,6 +189817,12 @@
           "source": "arithmetic/KRW_VERY_GENERIC.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-NORMALIZATION-INDEX",
+          "kind": "verification",
+          "question": "Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.",
+          "source": "arithmetic/HECKE_NORMALIZATION_INDEX.md"
+        },
+        {
           "node": "VERIFY-ARITH-KRW-TWO",
           "kind": "verification",
           "question": "Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.",
@@ -190376,6 +190426,7 @@
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.",
         "KRG1 gives strong finiteness at p≥11 under the very generic reducible local hypothesis (1), including globally reducible systems. KRG2 supplies contractive displaced blocks. KRG3 permits O(s log s) and controlled losses. KRG4 reduces the remaining problem to separate tame Hecke operators. Unrestricted finiteness and independent review remain open.",
+        "HI1 gives a lower bound of order d^(3/2) for the p-adic normalization index valuation of the full new Hecke order as its new dimension d grows at fixed N and p. The integral lifts include every Tₛ. HI5 shows sharpness only for the ambient matrix span. Independent review remains open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
         "CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.",
@@ -190888,6 +190939,7 @@
         "GOAL-ARITH-KRW-STRONG",
         "GAP-ARITH-KRW-BLOCKS",
         "VERIFY-ARITH-KRW-VERY-GENERIC",
+        "VERIFY-ARITH-HECKE-NORMALIZATION-INDEX",
         "VERIFY-ARITH-KRW-TWO",
         "VERIFY-ARITH-KRW-TWO-LIMIT",
         "VERIFY-ARITH-THREE-FAMILY-LIMIT",
@@ -557346,6 +557398,106 @@
         "next_action": "Reconstruct (6)–(16), check (T1)–(T5) and both shift examples, then audit the homology and boundary calculation (B) and the separate-prime argument in KRG4."
       },
       {
+        "id": "ARITH-HECKE-SYMMETRIC-SPAN",
+        "title": "Symmetric powers of integral matrices at finite precision",
+        "scope": "HI2. At any prime p, degree n≥0 and precision m≥1, a saturated lattice in the endomorphisms of homogeneous binary forms contains approximants modulo p^m for every integral matrix action. Each projective residue class costs at most m² dimensions.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+            "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+            "locator": "HI2, (3)–(4), diagonal factors, corner and saturation"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "rank needed for a saturated lattice of approximations",
+            "domain": "HI2, p prime, n≥0, m≥1 integral, all matrices in M₂(ℤₚ)",
+            "sense": "upper",
+            "expression": "(p³+p²+p+1)m²"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-INTEGRAL-LIFTS",
+        "title": "Integral lifts of all Hecke operators to generator tuples",
+        "scope": "HI3. For k≥2 and Γ₁(N) with r generators, the algebra of integral lifts on r copies of degree k−2 binary forms maps onto the full new Hecke order. All blocks are integral sums of matrix actions. The reduced target has rank at least d.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+            "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+            "locator": "HI3, (5)–(7), injectivity of periods and word relations"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-HECKE-INDEX-DESCENT",
+        "title": "Ambient divisibility implies divisibility in the normalization",
+        "scope": "HI4. If a unital integral matrix algebra surjects onto a finite free reduced commutative ℤₚ-order T, a rank R saturated approximation to the algebra modulo p^m gives at most R additive generators over ℤₚ for the image of T in its normalization modulo p^m.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+            "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+            "locator": "HI4, Cayley–Hamilton and (8)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-HECKE-AMBIENT-SHARPNESS",
+        "title": "A lower bound for the unrestricted matrix span",
+        "scope": "HI5. For each p and m≥1 some degrees n=p^a−1 have a projected span modulo p^m of positive determinant integral actions with (1+⌊m/4⌋)² cyclic summands of length at least m/2. This does not impose Hecke relations.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+            "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+            "locator": "HI5, Vandermonde tensor product and factorials"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-NORMALIZATION-INDEX",
+        "title": "Review the new Hecke normalization index bound",
+        "scope": "Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+            "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+            "locator": "Comparison and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (5)–(8) on generator tuples for all levels, then verify both Smith counts and the scope of HI5."
+      },
+      {
         "id": "ARITH-KRW-TWO-INTERPOLATION",
         "title": "Integral interpolation of all odd operators",
         "scope": "For both e, (3) has mixed differences bounded by (4). The operators on c₀ have (5) over unramified integral parameters and only finitely many whole functions occur at any fixed precision.",
@@ -864148,6 +864300,22 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-NORMALIZATION-INDEX",
+        "premises": [
+          "ARITH-HECKE-SYMMETRIC-SPAN",
+          "ARITH-HECKE-INTEGRAL-LIFTS",
+          "ARITH-HECKE-INDEX-DESCENT"
+        ],
+        "conclusion": "ARITH-HECKE-NORMALIZATION-INDEX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+          "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+          "locator": "Proof of HI1, blockwise approximation of words, (8), Smith generators, summation and (9)"
+        }
+      },
+      {
         "id": "RULE-ARITH-KRW-691",
         "premises": [
           "ARITH-KRW-VERY-GENERIC",
@@ -983048,7 +983216,8 @@
             "arxiv": "math/0406243"
           },
           "urls": [
-            "https://arxiv.org/abs/math/0406243"
+            "https://arxiv.org/abs/math/0406243",
+            "https://arxiv.org/pdf/math/0406243#page=9"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -983058,10 +983227,18 @@
               "locator": "What was run, and what is open",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, Conjecture 1 at prime level",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX"
+              ]
             }
           ],
-          "verification": "citation_only",
-          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "verification": "source_read",
+          "verification_basis": "For the HI1 comparison read Conjecture 1 and its weight restriction on pp. 9–10. Context only.",
           "local_sources": []
         },
         {
@@ -983439,7 +983616,8 @@
             "arxiv": "2602.02954"
           },
           "urls": [
-            "https://arxiv.org/abs/2602.02954"
+            "https://arxiv.org/abs/2602.02954",
+            "https://arxiv.org/pdf/2602.02954#page=3"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -983449,10 +983627,18 @@
               "locator": "What was run, and what is open",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, Theorem 1.2 for one eigenform",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX"
+              ]
             }
           ],
-          "verification": "citation_only",
-          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "verification": "source_read",
+          "verification_basis": "For the HI1 comparison read the coefficient order definition, Proposition 1.1 and Theorem 1.2 on pp. 1–3. Context only.",
           "local_sources": []
         },
         {
@@ -1014230,6 +1014416,14 @@
                 "ARITH-KRW-INDIVIDUAL-HECKE",
                 "GOAL-ARITH-KRW-STRONG"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, finite quotient away from p, §2.7",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX"
+              ]
             }
           ]
         },
@@ -1015315,11 +1015509,12 @@
           "title": "The Hecke Algebra Tₖ has Large Index",
           "citation": "F. Calegari and M. Emerton, arXiv:math/0311367v1, Theorem 2.1.",
           "urls": [
-            "https://arxiv.org/pdf/math/0311367"
+            "https://arxiv.org/pdf/math/0311367",
+            "https://www.math.uchicago.edu/~emerton/pdffiles/index.pdf#page=2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Read the definition for the normalization of the new Hecke algebra and Theorem 2.1. The fixed-prime lower bound for index growth does not yield an upper bound on the exponent of the global quotient.",
+          "verification_basis": "Read the definition for the normalization of the new Hecke algebra and Theorem 2.1. The fixed-prime lower bound for index growth does not yield an upper bound on the exponent of the global quotient. For HI1 checked §2 and the proof strategy in §3 of the authors’ March 2004 PDF, with the separate 2011 correction.",
           "uses": [
             {
               "path": "arithmetic/MAEDA_PROJECTORS.md",
@@ -1015327,6 +1015522,57 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-PROJECTOR-UPPER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, full order and Theorem 2.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-CALEGARI-EMERTON-INDEX-ERRATUM",
+          "title": "Erratum to “The Hecke Algebra Tₖ has Large Index”",
+          "citation": "F. Calegari and M. Emerton, January 8, 2011, pp. 1–2.",
+          "urls": [
+            "https://www.math.uchicago.edu/~emerton/pdffiles/index-erratum.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the diagonal coefficient ring obstruction and the correction by adjoining coefficients, including the treatment of Tₚ. HI4 does not use this proof.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, diagonal ring and extension of scalars",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX",
+                "ARITH-HECKE-INDEX-DESCENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PASOL-POPA-PERIOD-POLYNOMIALS",
+          "title": "Modular forms and period polynomials",
+          "citation": "V. Paşol and A. A. Popa, arXiv:1202.5802v5, Theorem 2.1 and §5.1, Proposition 5.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1202.5802#page=10"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the period isomorphism statement, the definition of Δₙ for Γ₁(N) in §5.1 and the Eichler integral proof of Proposition 5.2. HI3 gives its own action on generator values.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "locator": "Comparison and review, period method and full Hecke operators",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INTEGRAL-LIFTS"
               ]
             }
           ]
@@ -1029312,6 +1029558,49 @@
           "inspection_scope": "Checked KLR’s common-field proof, the density conventions and the hypotheses of the comparison. Checked the normal subgroup argument and the cofinal digit degrees in KR7.",
           "novelty_limit": "These are applications of known methods. No priority claim for the dichotomy or the example.",
           "remaining_obligation": "Independent review of the combination and of the KR4–KR6 inputs."
+        },
+        {
+          "id": "ANT-ARITH-HECKE-NORMALIZATION-INDEX",
+          "title": "Full new order, finite quotients and period actions",
+          "nodes": [
+            "ARITH-HECKE-NORMALIZATION-INDEX",
+            "ARITH-HECKE-INTEGRAL-LIFTS",
+            "ARITH-HECKE-INDEX-DESCENT"
+          ],
+          "relation": "classical_method",
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+              "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+              "locator": "HI1–HI4, especially (5)–(9) and Comparison and review"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-MAEDA-CALEGARI-EMERTON",
+              "locator": "§2, Theorem 2.1",
+              "statement": "Linear growth in weight for the normalization index valuation."
+            },
+            {
+              "paper_id": "REF-ARITH-CALEGARI-EMERTON-INDEX-ERRATUM",
+              "locator": "pp. 1–2",
+              "statement": "The diagonal coefficient ring used for comparison may be absent from the normalization."
+            },
+            {
+              "paper_id": "REF-ARITH-KRW-CONJECTURE",
+              "locator": "§2.7, Lemma 7 and Proposition 8",
+              "statement": "A finite cohomological quotient across weights away from p."
+            },
+            {
+              "paper_id": "REF-ARITH-PASOL-POPA-PERIOD-POLYNOMIALS",
+              "locator": "Theorem 2.1 and Proposition 5.2",
+              "statement": "The period polynomial description and the Hecke action for Γ₁(N), including indices sharing level factors."
+            }
+          ],
+          "application": "HI3 constructs integral matrices on generator tuples. HI4 descends their divisibility over ℤₚ, and HI2 controls their span at one weight uniformly in that weight.",
+          "inspection_scope": "Checked the full-order convention, erratum, finite quotient statement, period action and determinant normalization.",
+          "novelty_limit": "The period method and use of cohomological congruences are classical. These comparisons do not establish priority for (1)–(2).",
+          "remaining_obligation": "Independent review of the congruence transfer and a wider priority check remain open."
         }
       ]
     },
@@ -1057316,6 +1057605,75 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_NORMALIZATION_INDEX.md",
+          "sha256": "b3622ab207f36021c19fe3582367316ceb70d25d30f18d57f6184802a4be77d5",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-NORMALIZATION-INDEX",
+            "ARITH-HECKE-SYMMETRIC-SPAN",
+            "ARITH-HECKE-INTEGRAL-LIFTS",
+            "ARITH-HECKE-INDEX-DESCENT",
+            "ARITH-HECKE-AMBIENT-SHARPNESS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-NORMALIZATION-INDEX"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem HI1 (Smith factors of the new Hecke order).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem HI1 (Smith factors of the new Hecke order).",
+              "nodes": [
+                "ARITH-HECKE-NORMALIZATION-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma HI2 (A saturated lattice of approximations).",
+              "kind": "lemma",
+              "line": 64,
+              "title": "Lemma HI2 (A saturated lattice of approximations).",
+              "nodes": [
+                "ARITH-HECKE-SYMMETRIC-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma HI3 (Integral lifts on generator values).",
+              "kind": "lemma",
+              "line": 122,
+              "title": "Lemma HI3 (Integral lifts on generator values).",
+              "nodes": [
+                "ARITH-HECKE-INTEGRAL-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma HI4 (Ambient congruences and Smith factors).",
+              "kind": "lemma",
+              "line": 237,
+              "title": "Lemma HI4 (Ambient congruences and Smith factors).",
+              "nodes": [
+                "ARITH-HECKE-INDEX-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition HI5 (Sharpness before imposing Hecke relations).",
+              "kind": "proposition",
+              "line": 303,
+              "title": "Proposition HI5 (Sharpness before imposing Hecke relations).",
+              "nodes": [
+                "ARITH-HECKE-AMBIENT-SHARPNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "HI2–HI4 imply HI1 for the entire order by lifting words and using integrality. HI5 tests the limit of the ambient estimate separately."
         },
         {
           "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",
