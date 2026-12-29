@@ -3801,8 +3801,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Degree bounds for a terminal signed cubic relation | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
 | Local obstruction for the invariant sign of a reciprocal quartic | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
 | Two joint gains from a genus-one seed and failure at the ninth power | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
+| The twelve branches of an elliptic sixth-power Prym split over a multiquadratic field | Internal result | proved | [Source](SIX_PRYM.md) |
+| No isogeny with kernel killed by two presents the minimal sixth-power Prym | Internal result | proved | [Source](SIX_PRYM.md) |
+| Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
+| Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 404 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 406 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4122,6 +4126,7 @@ Scope limits:
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 - G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
+- SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 
 Tracked obligations (computed states):
 
@@ -4453,5 +4458,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.](WEIL_HODGE_DIVISORS.md) — VERIFY-ARITH-WEIL-DIVISORS
 - **mathematical / open:** [For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.](TERMINAL_CUBIC_RELATIONS.md) — GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS
 - **verification / open:** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](TERMINAL_CUBIC_RELATIONS.md) — VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS
+- **mathematical / open:** [Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.](SIX_PRYM.md) — GOAL-ARITH-SIX-PRYM
+- **verification / open:** [Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.](SIX_PRYM.md) — VERIFY-ARITH-SIX-PRYM
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

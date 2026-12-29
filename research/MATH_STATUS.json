@@ -186514,6 +186514,106 @@
               "locator": "TC3 polynomial and endpoint checks"
             }
           ]
+        },
+        {
+          "id": "ARITH-SIX-PRYM-BRANCH-MODULE",
+          "title": "The twelve branches of an elliptic sixth-power Prym split over a multiquadratic field",
+          "state": "proved",
+          "scope": "For a smooth double cover of an elliptic T over Q with Prym Q-isogenous to E⁶, both E and T have a rational point of order two and the twelve branches split over a multiquadratic field. Compatible good reduction is impossible at 3, 5 and 7. Good reduction of the two elliptic curves alone is insufficient.",
+          "canonical_source": "arithmetic/SIX_PRYM.md",
+          "checker": "arithmetic/verify_six_prym.py",
+          "artifact_hash": "sha256:5eaf3122a3fdbd34a1d253f287186115f9f67c41393e243bfdef76694e9ebe84",
+          "evidence": [
+            "arithmetic/verify_six_prym.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+              "locator": "SP1, Branch points and counting"
+            }
+          ],
+          "verification_note": "Internal written argument and local SageMath 10.9 replay. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open."
+        },
+        {
+          "id": "ARITH-SIX-PRYM-POLARIZATION",
+          "title": "No isogeny with kernel killed by two presents the minimal sixth-power Prym",
+          "state": "proved",
+          "scope": "For any ramified double cover of an elliptic curve over Q in genus seven, there is no Q-isogeny from F⁶ to its Prym with kernel killed by two, for any elliptic F. The degree bound uses all twelve ramification points.",
+          "canonical_source": "arithmetic/SIX_PRYM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+              "locator": "SP1 through SP2, especially (3), (4) and the enlarged lattice"
+            }
+          ],
+          "verification_note": "Internal written proof. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open."
+        },
+        {
+          "id": "ARITH-SIX-PRYM-SPLIT-TWO",
+          "title": "Full rational Prym two-torsion and split Klein four covers are excluded in genus seven",
+          "state": "proved",
+          "scope": "For a double cover of an elliptic curve over Q with Prym Q-isogenous to E⁶, the Prym two-torsion is not entirely rational. The composite with a double map to the line cannot be a Klein four cover over Q with all its branch values rational. For non-CM E the geometric automorphism group is rational of order dividing 48.",
+          "canonical_source": "arithmetic/SIX_PRYM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+              "locator": "SP3, Full rational two-torsion, formula (5), hyperelliptic quotients and automorphisms"
+            }
+          ],
+          "verification_note": "Internal written proof. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open."
+        },
+        {
+          "id": "ARITH-SIX-PRYM-SPLIT-SIGN-COVER",
+          "title": "Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym",
+          "state": "proved",
+          "scope": "For (6) over Q with four distinct nonzero rational marks and any nonzero rational multipliers, each elliptic Q-isogeny class has Prym multiplicity at most five. The displayed rectangular family has multiplicity four for its specified target and at t=2/3 the genus-one base has positive rank.",
+          "canonical_source": "arithmetic/SIX_PRYM.md",
+          "checker": "arithmetic/verify_six_prym.py",
+          "artifact_hash": "sha256:5eaf3122a3fdbd34a1d253f287186115f9f67c41393e243bfdef76694e9ebe84",
+          "evidence": [
+            "arithmetic/verify_six_prym.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+              "locator": "SP4, A genus-nine construction through Replay, with the product argument of SP3 and the binary bound"
+            }
+          ],
+          "verification_note": "Internal written argument and local SageMath 10.9 replay. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open."
         }
       ],
       "open_questions": [
@@ -188484,6 +188584,18 @@
           "kind": "verification",
           "question": "Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.",
           "source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md"
+        },
+        {
+          "node": "GOAL-ARITH-SIX-PRYM",
+          "kind": "mathematical",
+          "question": "Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.",
+          "source": "arithmetic/SIX_PRYM.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SIX-PRYM",
+          "kind": "verification",
+          "question": "Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.",
+          "source": "arithmetic/SIX_PRYM.md"
         }
       ],
       "scope_notes": [
@@ -188801,7 +188913,8 @@
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
-        "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows."
+        "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
+        "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -189315,7 +189428,9 @@
         "VERIFY-ARITH-WEIL-HURWITZ",
         "VERIFY-ARITH-WEIL-DIVISORS",
         "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
-        "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS"
+        "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS",
+        "GOAL-ARITH-SIX-PRYM",
+        "VERIFY-ARITH-SIX-PRYM"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -558272,6 +558387,82 @@
           }
         ],
         "next_action": "Check specialization of (6) on each local open set and the two valuations after normalization. Recompute the polynomial and determinant identities independently."
+      },
+      {
+        "id": "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS",
+        "title": "Full-two vertices in rational elliptic isogeny graphs",
+        "scope": "The elliptic curves with full rational two-torsion in a single Q-isogeny class, if present, form a singleton, a degree-two pair, a path of two successive degree-two edges, or a degree-three pair.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/chiloyan-lozano-robledo-isogeny-graphs-2001.05616v3.pdf",
+            "sha256": "ceaaf3fe15cf387fb40f61a754c54c35ac9d6c8e066e9debf95a327fe66d0f7d",
+            "locator": "Theorem 1.2 and §6, pp. 17–19, full rational two-torsion vertices of T4, T6, T8 and S"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-SIX-PRYM-CHECKS",
+        "title": "Exact trace, Legendre ratio and point-order tests",
+        "scope": "SageMath 10.9 local run of the stated trace exclusions and exact orbit intersections, 180 sextic deletions, 72 rectangular comparisons and reduction orders 8 and 3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "internal_proof_source",
+        "sources": [
+          {
+            "path": "arithmetic/verify_six_prym.py",
+            "sha256": "5eaf3122a3fdbd34a1d253f287186115f9f67c41393e243bfdef76694e9ebe84",
+            "locator": "All deterministic loops and assertions"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-SIX-PRYM",
+        "title": "Six rational elliptic factors in one Prym over a positive-rank base",
+        "scope": "Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test a three-isogeny between full-two curves with nontrivial Prym two-torsion action against (1) and (4). In genus nine replace the two extra rational branches by a quadratic pair.",
+        "sources": [
+          {
+            "path": "arithmetic/SIX_PRYM.md",
+            "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+            "locator": "Replay and open construction"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-SIX-PRYM",
+        "title": "Audit the branch, polarization and sign-cover obstructions",
+        "scope": "Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check both period rows in (4), the determinant-54 projection and the split genus-two gluing. Replay the SageMath assertions independently.",
+        "sources": [
+          {
+            "path": "arithmetic/SIX_PRYM.md",
+            "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+            "locator": "Replay and open construction"
+          }
+        ]
       }
     ],
     "implications": [
@@ -861143,6 +861334,74 @@
           "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
           "locator": "After (2), JR1 yields at least n simultaneous virtual directions without fixing the seed"
         }
+      },
+      {
+        "id": "RULE-ARITH-SIX-PRYM-BRANCH-MODULE",
+        "premises": [
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
+          "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+          "SRC-ARITH-SIX-PRYM-CHECKS"
+        ],
+        "conclusion": "ARITH-SIX-PRYM-BRANCH-MODULE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SIX_PRYM.md",
+          "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+          "locator": "SP1, Branch points and counting"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SIX-PRYM-POLARIZATION",
+        "premises": [
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+        ],
+        "conclusion": "ARITH-SIX-PRYM-POLARIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SIX_PRYM.md",
+          "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+          "locator": "SP1 through SP2, especially (3), (4) and the enlarged lattice"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SIX-PRYM-SPLIT-TWO",
+        "premises": [
+          "ARITH-SIX-PRYM-POLARIZATION",
+          "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY"
+        ],
+        "conclusion": "ARITH-SIX-PRYM-SPLIT-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SIX_PRYM.md",
+          "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+          "locator": "SP3, Full rational two-torsion, formula (5), hyperelliptic quotients and automorphisms"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SIX-PRYM-SPLIT-SIGN-COVER",
+        "premises": [
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+          "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+          "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS",
+          "SRC-ARITH-SIX-PRYM-CHECKS"
+        ],
+        "conclusion": "ARITH-SIX-PRYM-SPLIT-SIGN-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SIX_PRYM.md",
+          "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+          "locator": "SP4, A genus-nine construction through Replay, with the product argument of SP3 and the binary bound"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -923902,6 +924161,17 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-LONG-ISOGENY-RANK-FIVE",
+                "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS"
+              ]
+            },
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "locator": "I.10.1, II.1.1 and III.6.1, 11.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+                "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+                "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
                 "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS"
               ]
             }
@@ -1002703,6 +1002973,14 @@
                 "ARITH-LONG-ISOGENY-RANK-FIVE",
                 "EXT-ARITH-LONG-FIVE-TWISTS"
               ]
+            },
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "locator": "Theorem 1 and Proposition 2",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-SIX-PRYM"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1002788,6 +1003066,14 @@
               "role": "context",
               "nodes": [
                 "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+              ]
+            },
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "locator": "§8.3, first table, fixed twists",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-SIX-PRYM"
               ]
             }
           ],
@@ -1009102,6 +1009388,58 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-CHILOYAN-LOZANO-ROBLEDO-ISOGENY-GRAPHS",
+          "title": "A classification of isogeny-torsion graphs of Q-isogeny classes of elliptic curves",
+          "citation": "Garen Chiloyan and Álvaro Lozano-Robledo, arXiv:2001.05616v3, Theorem 1.2 and §6.",
+          "urls": [
+            "https://arxiv.org/pdf/2001.05616v3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "locator": "Theorem 1.2 and §6, pp. 17–19, full rational two-torsion vertices of T4, T6, T8 and S",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1.2 and §6, pp. 17–19, full rational two-torsion vertices of T4, T6, T8 and S.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/chiloyan-lozano-robledo-isogeny-graphs-2001.05616v3.pdf",
+              "sha256": "ceaaf3fe15cf387fb40f61a754c54c35ac9d6c8e066e9debf95a327fe66d0f7d",
+              "locator": "Theorem 1.2 and §6, pp. 17–19, full rational two-torsion vertices of T4, T6, T8 and S"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-IKEDA-GLOBAL-PRYM-TORELLI",
+          "title": "Global Prym-Torelli theorem for double coverings of elliptic curves",
+          "citation": "Atsushi Ikeda, arXiv:1812.07837, Theorem 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1812.07837#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/SIX_PRYM.md",
+              "locator": "Theorem 1.2, injectivity for elliptic base, not an image criterion",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-SIX-PRYM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorem 1.2, injectivity for elliptic base, not an image criterion.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1385503,6 +1385841,98 @@
           ],
           "statements": [],
           "explanation": "Exact coefficient, norm determinant, trace and example checks. Local divisibility and the two gains use written arguments."
+        },
+        {
+          "path": "arithmetic/SIX_PRYM.md",
+          "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
+          "role": "proof",
+          "claims": [
+            "ARITH-SIX-PRYM-BRANCH-MODULE",
+            "ARITH-SIX-PRYM-POLARIZATION",
+            "ARITH-SIX-PRYM-SPLIT-TWO",
+            "ARITH-SIX-PRYM-SPLIT-SIGN-COVER"
+          ],
+          "dependencies": [
+            "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS",
+            "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
+            "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
+            "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+            "SRC-ARITH-SIX-PRYM-CHECKS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-SIX-PRYM",
+            "VERIFY-ARITH-SIX-PRYM"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem SP1 (Branch points and counting)",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem SP1 (Branch points and counting)",
+              "nodes": [
+                "ARITH-SIX-PRYM-BRANCH-MODULE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem SP2 (Kernels killed by two)",
+              "kind": "theorem",
+              "line": 199,
+              "title": "Theorem SP2 (Kernels killed by two)",
+              "nodes": [
+                "ARITH-SIX-PRYM-POLARIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem SP3 (Full rational two-torsion)",
+              "kind": "theorem",
+              "line": 242,
+              "title": "Theorem SP3 (Full rational two-torsion)",
+              "nodes": [
+                "ARITH-SIX-PRYM-SPLIT-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem SP4 (A genus-nine construction)",
+              "kind": "theorem",
+              "line": 391,
+              "title": "Theorem SP4 (A genus-nine construction)",
+              "nodes": [
+                "ARITH-SIX-PRYM-SPLIT-SIGN-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Branch module, degree and integral lattice arguments, split hyperelliptic quotients, genus-nine construction and exclusions."
+        },
+        {
+          "path": "arithmetic/verify_six_prym.py",
+          "sha256": "5eaf3122a3fdbd34a1d253f287186115f9f67c41393e243bfdef76694e9ebe84",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-SIX-PRYM-CHECKS",
+            "ARITH-SIX-PRYM-BRANCH-MODULE",
+            "ARITH-SIX-PRYM-SPLIT-SIGN-COVER"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact local tests, rational functions, orbit intersections and specialization group checks."
+        },
+        {
+          "path": "arithmetic/sources/chiloyan-lozano-robledo-isogeny-graphs-2001.05616v3.pdf",
+          "sha256": "ceaaf3fe15cf387fb40f61a754c54c35ac9d6c8e066e9debf95a327fe66d0f7d",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-FULL-TWO-ISOGENY-GRAPHS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rational isogeny graphs with full rational elliptic two-torsion."
         }
       ]
     },

@@ -4765,7 +4765,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 404 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 406 unresolved; 108 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8562,6 +8562,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Degree bounds for a terminal signed cubic relation](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | For F squarefree over Q of degree 2d ≥ 4 with nonzero square constant and leading coefficients, on y²=F(z^M), M=3^n, n≥1, g=dM−1, divisibility of either marked signed difference by three is equivalent to (1) with degrees (3g+3,2g+2,2g+1). The common-factor test (2) also suffices and is necessary for existence within its caps. No height bound. |
 | [Local obstruction for the invariant sign of a reciprocal quartic](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | Over Q₃, for every squarefree quartic (x²−a₀x+D⁹)²−4b₀x² with D b₀ nonzero, the sum of the two differences with the markings of (3) has no rational third at M=9 or any higher power of three. The opposite sign is outside this exclusion. |
 | [Two joint gains from a genus-one seed and failure at the ninth power](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | For F=(x²+398x+1)(x²+898x+1) over Q the first two cubings of the same pair with scale one give two independent classes with simultaneous zero valuation loss on their span. At M=9 neither joint sign survives. No upper bound on the full rank. |
+| [The twelve branches of an elliptic sixth-power Prym split over a multiquadratic field](arithmetic/SIX_PRYM.md) | proved | proved | For a smooth double cover of an elliptic T over Q with Prym Q-isogenous to E⁶, both E and T have a rational point of order two and the twelve branches split over a multiquadratic field. Compatible good reduction is impossible at 3, 5 and 7. Good reduction of the two elliptic curves alone is insufficient. |
+| [No isogeny with kernel killed by two presents the minimal sixth-power Prym](arithmetic/SIX_PRYM.md) | proved | proved | For any ramified double cover of an elliptic curve over Q in genus seven, there is no Q-isogeny from F⁶ to its Prym with kernel killed by two, for any elliptic F. The degree bound uses all twelve ramification points. |
+| [Full rational Prym two-torsion and split Klein four covers are excluded in genus seven](arithmetic/SIX_PRYM.md) | proved | proved | For a double cover of an elliptic curve over Q with Prym Q-isogenous to E⁶, the Prym two-torsion is not entirely rational. The composite with a double map to the line cannot be a Klein four cover over Q with all its branch values rational. For non-CM E the geometric automorphism group is rational of order dividing 48. |
+| [Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym](arithmetic/SIX_PRYM.md) | proved | proved | For (6) over Q with four distinct nonzero rational marks and any nonzero rational multipliers, each elliptic Q-isogeny class has Prym multiplicity at most five. The displayed rectangular family has multiplicity four for its specified target and at t=2/3 the genus-one base has positive rank. |
 
 Tracked obligations (computed states):
 
@@ -8893,6 +8897,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.](arithmetic/WEIL_HODGE_DIVISORS.md) — VERIFY-ARITH-WEIL-DIVISORS
 - **mathematical / open:** [For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.](arithmetic/TERMINAL_CUBIC_RELATIONS.md) — GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS
 - **verification / open:** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](arithmetic/TERMINAL_CUBIC_RELATIONS.md) — VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS
+- **mathematical / open:** [Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.](arithmetic/SIX_PRYM.md) — GOAL-ARITH-SIX-PRYM
+- **verification / open:** [Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.](arithmetic/SIX_PRYM.md) — VERIFY-ARITH-SIX-PRYM
 
 ## Combinatorics
 

@@ -70183,7 +70183,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 402 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 404 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70814,6 +70814,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 
 **Authored scope assessment:** For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
+
+**Authored scope assessment:** SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -124075,6 +124077,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 check of the quartic, squarefreeness, norm, coprimality and leading terms. The gains and stopping argument use JR1, TC2 and NS1.
 
+### ARITH-SIX-PRYM-BRANCH-MODULE
+
+[The twelve branches of an elliptic sixth-power Prym split over a multiquadratic field](arithmetic/SIX_PRYM.md)
+
+**Exact scope:** For a smooth double cover of an elliptic T over Q with Prym Q-isogenous to E⁶, both E and T have a rational point of order two and the twelve branches split over a multiquadratic field. Compatible good reduction is impossible at 3, 5 and 7. Good reduction of the two elliptic curves alone is insufficient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and local SageMath 10.9 replay. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open.
+
+### ARITH-SIX-PRYM-POLARIZATION
+
+[No isogeny with kernel killed by two presents the minimal sixth-power Prym](arithmetic/SIX_PRYM.md)
+
+**Exact scope:** For any ramified double cover of an elliptic curve over Q in genus seven, there is no Q-isogeny from F⁶ to its Prym with kernel killed by two, for any elliptic F. The degree bound uses all twelve ramification points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open.
+
+### ARITH-SIX-PRYM-SPLIT-TWO
+
+[Full rational Prym two-torsion and split Klein four covers are excluded in genus seven](arithmetic/SIX_PRYM.md)
+
+**Exact scope:** For a double cover of an elliptic curve over Q with Prym Q-isogenous to E⁶, the Prym two-torsion is not entirely rational. The composite with a double map to the line cannot be a Klein four cover over Q with all its branch values rational. For non-CM E the geometric automorphism group is rational of order dividing 48.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open.
+
+### ARITH-SIX-PRYM-SPLIT-SIGN-COVER
+
+[Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym](arithmetic/SIX_PRYM.md)
+
+**Exact scope:** For (6) over Q with four distinct nonzero rational marks and any nonzero rational multipliers, each elliptic Q-isogeny class has Prym multiplicity at most five. The displayed rectangular family has multiplicity four for its specified target and at t=2/3 the genus-one base has positive rank.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and local SageMath 10.9 replay. Standard Jacobian, lattice and descent facts are only partially mapped. Independent review remains open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -127728,6 +127786,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-WEIL-DIVISORS** (verification; open): Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.
 - **GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS** (mathematical; open): For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.
 - **VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS** (verification; open): Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.
+- **GOAL-ARITH-SIX-PRYM** (mathematical; open): Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.
+- **VERIFY-ARITH-SIX-PRYM** (verification; open): Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.
 
 Tracked obligations from the catalogue:
 
@@ -128059,6 +128119,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-WEIL-DIVISORS — verification; open.** [Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.](arithmetic/WEIL_HODGE_DIVISORS.md)
 - **GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS — mathematical; open.** [For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.](arithmetic/TERMINAL_CUBIC_RELATIONS.md)
 - **VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS — verification; open.** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](arithmetic/TERMINAL_CUBIC_RELATIONS.md)
+- **GOAL-ARITH-SIX-PRYM — mathematical; open.** [Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.](arithmetic/SIX_PRYM.md)
+- **VERIFY-ARITH-SIX-PRYM — verification; open.** [Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.](arithmetic/SIX_PRYM.md)
 
 ## Combinatorics
 
