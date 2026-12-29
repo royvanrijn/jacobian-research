@@ -98432,6 +98432,78 @@
           "graph_scope_note": "No strong inversion on a nontrivial prime knot J of at most nine crossings in the cited tables gives the unlink Jones polynomial at zero surgery. The bound is on the lift J."
         },
         {
+          "id": "JONES-REFLECTION-ZERO-EULER",
+          "title": "Reflection reduces the unknotting-number-one problem to zero Watson Euler polynomial",
+          "state": "proved",
+          "scope": "Existence of a knot of unknotting number one with Jones polynomial 1 is equivalent to existence of a strong inversion with positive Watson rank R and identically zero graded Euler polynomial S. It suffices to consider reflection doubles, with lifts J connected summed with their mirrors. If any example exists, the stable ranks of such doubles are unbounded.",
+          "canonical_source": "jones-unknot/ZERO_WATSON_EULER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal reduction by symmetric closure, the stable Euler formula and a morphism rank identity. Neither existence statement is decided.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Existence of a knot of unknotting number one with Jones polynomial 1 is equivalent to existence of a strong inversion with positive Watson rank R and identically zero graded Euler polynomial S. It suffices to consider reflection doubles, with lifts J connected summed with their mirrors. If any example exists, the stable ranks of such doubles are unbounded."
+        },
+        {
+          "id": "JONES-WATSON-CANCELLATION-BOUNDS",
+          "title": "Restrictions on complete Watson cancellation",
+          "state": "proved",
+          "scope": "Over F₂ a nonzero Watson invariant with S=0 needs at least three special components and rank divisible by four and at least eight. For sums of the four-dimensional KWZ blocks the rank is divisible by eight and at least sixteen.",
+          "canonical_source": "jones-unknot/ZERO_WATSON_EULER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal pairing and matching argument. No divisibility conjecture on special lengths is assumed for the general bound.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over F₂ a nonzero Watson invariant with S=0 needs at least three special components and rank divisible by four and at least eight. For sums of the four-dimensional KWZ blocks the rank is divisible by eight and at least sixteen."
+        },
+        {
+          "id": "JONES-FORMAL-WATSON-CANCELLATION",
+          "title": "Formal cancellation in Bar–Natan tangle complexes",
+          "state": "proved",
+          "scope": "For every n≥1 an abstract finite complex over the F₂ tangle algebra has the trivial meridional pairing and a rank 8n special contribution after the reduced cone. Its graded Euler pairing agrees with that of the trivial tangle against every bounded finite test complex.",
+          "canonical_source": "jones-unknot/ZERO_WATSON_EULER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal path and homotopy computation. No geometric realization is asserted.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every n≥1 an abstract finite complex over the F₂ tangle algebra has the trivial meridional pairing and a rank 8n special contribution after the reduced cone. Its graded Euler pairing agrees with that of the trivial tangle against every bounded finite test complex."
+        },
+        {
+          "id": "JONES-WATSON-CONCATENATION",
+          "title": "Watson ranks of concatenated preferred tangles",
+          "state": "proved",
+          "scope": "For preferred T,U over F₂ the signed slopes add and the Watson ranks add with correction four times the sum over special pairs of the smaller half-length. Reflection doubling gives rank at least 4R, and at least 6R+8 when R>0 and S=0.",
+          "canonical_source": "jones-unknot/ZERO_WATSON_EULER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal morphism calculation for horizontal concatenation, including the same-slope special pair rank. No classification of composite inversions is assumed.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For preferred T,U over F₂ the signed slopes add and the Watson ranks add with correction four times the sum over special pairs of the smaller half-length. Reflection doubling gives rank at least 4R, and at least 6R+8 when R>0 and S=0."
+        },
+        {
           "id": "JONES-EKT-BAND-EXCLUSION",
           "title": "Homology obstruction to unknot bands in the EKT families",
           "state": "proved",
@@ -389983,6 +390055,79 @@
         ]
       },
       {
+        "id": "JONES-DOUBLE-RANK-IDENTITY",
+        "kind": "source",
+        "title": "Reflection slope and double rank identity",
+        "scope": "Every reflected double has rational slope zero and its stable rank is twice the original rank plus half the homology dimension of the endomorphism complex of the special part.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/ZERO_WATSON_EULER.md",
+            "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+            "locator": "Reflection and the rank of the double, equation (2)"
+          }
+        ]
+      },
+      {
+        "id": "JONES-VERTICAL-SPECIAL-PAIRING",
+        "kind": "source",
+        "title": "Graded zero-arc pairing for every vertical special",
+        "scope": "Over F₂ the contribution of a special of length 2n is (1+z³) times the sum of z^(2i) for 0≤i<n, z=xt, up to translation. The infinity-arc pairing vanishes.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/ZERO_WATSON_EULER.md",
+            "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+            "locator": "A two-generator factor for arbitrary special lengths, equation (3)"
+          }
+        ]
+      },
+      {
+        "id": "JONES-KNOT-FILLING-MATCHING",
+        "kind": "source",
+        "title": "Bar–Natan matching on the stable part",
+        "scope": "When S=0, edges of degree (1,r), r positive in Jones grading, match all but at most one generator of each homological parity.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/ZERO_WATSON_EULER.md",
+            "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+            "locator": "A knot filling restricts cancellations, normal form at the +1 filling"
+          }
+        ]
+      },
+      {
+        "id": "JONES-WATSON-MATRIX-CHECKS",
+        "kind": "source",
+        "title": "Mod-G matrices for the vertical special pairings",
+        "scope": "For half-lengths one through seven, internal Python 3.12.3 replay checks the graded arc pairings, seven formal Euler cancellations and 49 ordered special pairs by exact binary elimination.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/ZERO_WATSON_EULER.md",
+            "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+            "locator": "Finite matrix check"
+          },
+          {
+            "path": "jones-unknot/verify_watson_pairing.py",
+            "sha256": "12be7c7c0c16e38e6d0aca3816121ae55200402b2d7f268379e4a4cfd410dd2c",
+            "locator": "special, morphism_homology and main"
+          }
+        ]
+      },
+      {
         "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
         "kind": "claim",
         "title": "Counterexample to exceptional clasp collapse",
@@ -494998,6 +495143,26 @@
             "path": "jones-unknot/STRONG_INVERSION_JONES.md",
             "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
             "locator": "Remaining question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-JONES-ZERO-WATSON-EULER",
+        "kind": "gap",
+        "title": "Realization of zero Watson Euler polynomial with nonzero stable space",
+        "scope": "Does a strong inversion have positive Watson rank over F₂ but identically zero integer graded Euler polynomial? This is equivalent to the full unknotting-number-one Jones counterexample problem. Abstract tangle complexes alone do not realize it.",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/ZERO_WATSON_EULER.md",
+            "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+            "locator": "What remains open"
           }
         ],
         "gap_kind": "mathematical",
@@ -713283,6 +713448,67 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-JONES-REFLECTION-ZERO-EULER",
+        "premises": [
+          "JONES-STRONG-INVERSION-CRITERION",
+          "JONES-UNKNOT-BAND-SKEIN-TRANSFER",
+          "JONES-DOUBLE-RANK-IDENTITY"
+        ],
+        "conclusion": "JONES-REFLECTION-ZERO-EULER",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/ZERO_WATSON_EULER.md",
+          "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+          "locator": "Reflection and the rank of the double, iteration and equivalence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-WATSON-CANCELLATION-BOUNDS",
+        "premises": [
+          "JONES-VERTICAL-SPECIAL-PAIRING",
+          "JONES-KNOT-FILLING-MATCHING"
+        ],
+        "conclusion": "JONES-WATSON-CANCELLATION-BOUNDS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/ZERO_WATSON_EULER.md",
+          "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+          "locator": "A knot filling restricts cancellations, signed balance and isolated vertices"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FORMAL-WATSON-CANCELLATION",
+        "premises": [
+          "JONES-VERTICAL-SPECIAL-PAIRING"
+        ],
+        "conclusion": "JONES-FORMAL-WATSON-CANCELLATION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/ZERO_WATSON_EULER.md",
+          "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+          "locator": "Formal cancellation before geometric realization, homotopy and cone splitting"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-WATSON-CONCATENATION",
+        "premises": [
+          "JONES-VERTICAL-SPECIAL-PAIRING",
+          "JONES-FORMAL-WATSON-CANCELLATION",
+          "JONES-WATSON-CANCELLATION-BOUNDS"
+        ],
+        "conclusion": "JONES-WATSON-CONCATENATION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/ZERO_WATSON_EULER.md",
+          "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+          "locator": "Exact growth under concatenation, equations (5) and (6), using the end-column homotopy from Formal cancellation before geometric realization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-JONES-EKT-BAND-EXCLUSION",
         "premises": [
           "JONES-UNKNOT-BAND-SKEIN-TRANSFER",
@@ -877543,7 +877769,8 @@
         "members": [
           "GAP-JONES-UNKNOTTING-NUMBER-ONE",
           "GAP-JONES-NONSPLIT-UNKNOT-BAND",
-          "GAP-JONES-STRONG-INVERSION-REALIZATION"
+          "GAP-JONES-STRONG-INVERSION-REALIZATION",
+          "GAP-JONES-ZERO-WATSON-EULER"
         ],
         "directions": [
           {
@@ -877605,6 +877832,38 @@
               "path": "jones-unknot/STRONG_INVERSION_JONES.md",
               "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
               "locator": "The lift and the normalization and Recovering the shift and proving the criterion. Use the converse criterion and the splitting disk obstruction for a nontrivial lift"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "STRONG-LIFT-TO-ZERO-EULER",
+            "premises": [
+              "GAP-JONES-STRONG-INVERSION-REALIZATION",
+              "JONES-REFLECTION-ZERO-EULER",
+              "JONES-STRONG-INVERSION-CRITERION"
+            ],
+            "conclusion": "GAP-JONES-ZERO-WATSON-EULER",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+              "locator": "Reflection and the rank of the double. Reflection doubling preserves the unit through coefficient and forces slope zero with positive rank"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "ZERO-EULER-TO-STRONG-LIFT",
+            "premises": [
+              "GAP-JONES-ZERO-WATSON-EULER",
+              "JONES-REFLECTION-ZERO-EULER",
+              "JONES-STRONG-INVERSION-CRITERION"
+            ],
+            "conclusion": "GAP-JONES-STRONG-INVERSION-REALIZATION",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+              "locator": "Reflection and the rank of the double. Equation (1) gives slope zero and through coefficient one, hence the full strong inversion criterion"
             },
             "dependency_coverage": "partial"
           }
@@ -938355,6 +938614,14 @@
                 "JONES-STRONG-INVERSION-CRITERION",
                 "GAP-JONES-STRONG-INVERSION-REALIZATION"
               ]
+            },
+            {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "locator": "Reflection and the rank of the double, nontriviality of the lift",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-REFLECTION-ZERO-EULER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -938364,7 +938631,7 @@
           "id": "REF-JONES-KWZ-INVERSIONS",
           "title": "Khovanov homology and strong inversions",
           "title_status": "source_title",
-          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, Open Book Series 5 (2022), §1, Example 2.2, Theorems 3.1–3.2, Lemma 3.6, Table 1 and §4.",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, Open Book Series 5 (2022), §1, Example 2.2, Theorems 3.1–3.2, Lemma 3.6, Table 1 and §4 and Definition 2.4, Lemma 2.5, Definition 3.5 and pp. 236–237.",
           "urls": [
             "https://msp.org/obs/2022/5-1/obs-v5-n1-p10-p.pdf"
           ],
@@ -938382,18 +938649,31 @@
                 "JONES-STRONG-INVERSION-CRITERION",
                 "JONES-STABLE-RANK-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "locator": "Reflection and the rank of the double through A knot filling restricts cancellations",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-DOUBLE-RANK-IDENTITY",
+                "JONES-VERTICAL-SPECIAL-PAIRING",
+                "JONES-KNOT-FILLING-MATCHING",
+                "JONES-WATSON-CANCELLATION-BOUNDS",
+                "JONES-WATSON-CONCATENATION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the decomposition, resolution maps and rank formula. Inspected Table 1 and the 15 survivor grids from the published paper. No recomputation of curve complexes."
+          "verification_basis": "Checked the decomposition, resolution maps and rank formula. Inspected Table 1 and the 15 survivor grids from the published paper. No recomputation of curve complexes. Checked the integer filling ranks, zero-arc description, four-dimensional block and the conjectural status of the special length condition."
         },
         {
           "id": "REF-JONES-KWZ-PAIRING",
           "title": "Immersed curves in Khovanov homology",
           "title_status": "source_title",
-          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:1910.14584v2, Theorem 1.9 and Example 6.6.",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:1910.14584v2, Theorem 1.9 and Example 6.6 and Propositions 3.6 and 3.8.",
           "urls": [
-            "https://arxiv.org/pdf/1910.14584"
+            "https://arxiv.org/pdf/1910.14584",
+            "https://arxiv.org/pdf/1910.14584#page=22"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -938406,10 +938686,18 @@
               "nodes": [
                 "JONES-STABLE-EULER-FORMULA"
               ]
+            },
+            {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "locator": "A knot filling restricts cancellations, reduced Bar–Natan decomposition",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-KNOT-FILLING-MATCHING"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the bigraded pairing up to shifts and the rational-tangle curve description."
+          "verification_basis": "Checked the bigraded pairing up to shifts and the rational-tangle curve description. Checked the reduced normal form over a field, homological and quantum degrees and single free generator for knots."
         },
         {
           "id": "REF-JONES-KRCATOVICH",
@@ -938506,6 +938794,39 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the records directly. The checker retains the braid words and expected coefficients. The note records the digest of the workbook."
+        },
+        {
+          "id": "REF-JONES-KWZ-MUTATION",
+          "title": "On mutation invariance in Khovanov homology",
+          "title_status": "source_title",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:2602.23442v1, §§2.1–2.3 and 2.7–2.8, Corollary 3.7, Lemma 3.9, Proposition 3.10, Definitions 3.12 and 3.14, Remark 3.13, Corollary 3.16, Theorems 3.17 and 4.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2602.23442",
+            "https://arxiv.org/pdf/2602.23442#page=7",
+            "https://arxiv.org/pdf/2602.23442#page=11",
+            "https://arxiv.org/pdf/2602.23442#page=16",
+            "https://arxiv.org/pdf/2602.23442#page=17",
+            "https://arxiv.org/pdf/2602.23442#page=20"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/ZERO_WATSON_EULER.md",
+              "locator": "Reflection and the rank of the double, A two-generator factor for arbitrary special lengths, Formal cancellation before geometric realization and Exact growth under concatenation",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-DOUBLE-RANK-IDENTITY",
+                "JONES-VERTICAL-SPECIAL-PAIRING",
+                "JONES-FORMAL-WATSON-CANCELLATION",
+                "JONES-WATSON-CONCATENATION",
+                "JONES-WATSON-MATRIX-CHECKS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the algebra, graded cone convention and special row diagram, the two-complex pairing including its rank factor, mirror and twist actions, rational components and the half-turn signs in characteristic two."
         },
         {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
@@ -1210874,6 +1211195,26 @@
           ]
         },
         {
+          "path": "jones-unknot/ZERO_WATSON_EULER.md",
+          "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
+          "role": "proof",
+          "explanation": "Reflection equivalence, matching bounds, formal complexes and a rank formula for horizontal concatenation.",
+          "claims": [
+            "JONES-REFLECTION-ZERO-EULER",
+            "JONES-WATSON-CANCELLATION-BOUNDS",
+            "JONES-FORMAL-WATSON-CANCELLATION",
+            "JONES-WATSON-CONCATENATION",
+            "JONES-VERTICAL-SPECIAL-PAIRING",
+            "JONES-KNOT-FILLING-MATCHING",
+            "JONES-DOUBLE-RANK-IDENTITY",
+            "JONES-WATSON-MATRIX-CHECKS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
           "path": "jones-unknot/jones_fifth_orbits.cpp",
           "sha256": "1801399d7daf065cc0a64f7f2e7841c8303793a54870b37057a32bee6089a26f",
           "role": "evidence",
@@ -1210925,6 +1211266,17 @@
           "claims": [
             "JONES-PRIME-LIFT-GRIDS",
             "JONES-PRIME-LIFTS-THROUGH-NINE"
+          ],
+          "dependencies": [],
+          "gaps": []
+        },
+        {
+          "path": "jones-unknot/verify_watson_pairing.py",
+          "sha256": "12be7c7c0c16e38e6d0aca3816121ae55200402b2d7f268379e4a4cfd410dd2c",
+          "role": "evidence",
+          "explanation": "Binary matrices for graded arc and special pairings modulo G through half-length seven.",
+          "claims": [
+            "JONES-WATSON-MATRIX-CHECKS"
           ],
           "dependencies": [],
           "gaps": []

@@ -74,6 +74,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Oriented link bands and Jones counterexamples of unknotting number one | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | An Alexander and stable Khovanov criterion for the unknot band | Internal result | proved | [Source](../jones-unknot/STRONG_INVERSION_JONES.md) |
 | No prime lift through nine crossings for the unknot band | Internal result | proved | [Source](../jones-unknot/STRONG_INVERSION_JONES.md) |
+| Reflection reduces the unknotting-number-one problem to zero Watson Euler polynomial | Internal result | proved | [Source](../jones-unknot/ZERO_WATSON_EULER.md) |
+| Restrictions on complete Watson cancellation | Internal result | proved | [Source](../jones-unknot/ZERO_WATSON_EULER.md) |
+| Formal cancellation in Bar–Natan tangle complexes | Internal result | proved | [Source](../jones-unknot/ZERO_WATSON_EULER.md) |
+| Watson ranks of concatenated preferred tangles | Internal result | proved | [Source](../jones-unknot/ZERO_WATSON_EULER.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

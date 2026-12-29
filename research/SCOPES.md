@@ -69699,6 +69699,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python 3.12.3 replay. Of 84 braid closures, nine pass the Alexander test. All 15 remaining inversion grids fail. The published Khovanov complexes were not recomputed.
 
+### JONES-REFLECTION-ZERO-EULER
+
+[Reflection reduces the unknotting-number-one problem to zero Watson Euler polynomial](jones-unknot/ZERO_WATSON_EULER.md)
+
+**Exact scope:** Existence of a knot of unknotting number one with Jones polynomial 1 is equivalent to existence of a strong inversion with positive Watson rank R and identically zero graded Euler polynomial S. It suffices to consider reflection doubles, with lifts J connected summed with their mirrors. If any example exists, the stable ranks of such doubles are unbounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal reduction by symmetric closure, the stable Euler formula and a morphism rank identity. Neither existence statement is decided.
+
+### JONES-WATSON-CANCELLATION-BOUNDS
+
+[Restrictions on complete Watson cancellation](jones-unknot/ZERO_WATSON_EULER.md)
+
+**Exact scope:** Over F₂ a nonzero Watson invariant with S=0 needs at least three special components and rank divisible by four and at least eight. For sums of the four-dimensional KWZ blocks the rank is divisible by eight and at least sixteen.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal pairing and matching argument. No divisibility conjecture on special lengths is assumed for the general bound.
+
+### JONES-FORMAL-WATSON-CANCELLATION
+
+[Formal cancellation in Bar–Natan tangle complexes](jones-unknot/ZERO_WATSON_EULER.md)
+
+**Exact scope:** For every n≥1 an abstract finite complex over the F₂ tangle algebra has the trivial meridional pairing and a rank 8n special contribution after the reduced cone. Its graded Euler pairing agrees with that of the trivial tangle against every bounded finite test complex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal path and homotopy computation. No geometric realization is asserted.
+
+### JONES-WATSON-CONCATENATION
+
+[Watson ranks of concatenated preferred tangles](jones-unknot/ZERO_WATSON_EULER.md)
+
+**Exact scope:** For preferred T,U over F₂ the signed slopes add and the Watson ranks add with correction four times the sum over special pairs of the smaller half-length. Reflection doubling gives rank at least 4R, and at least 6R+8 when R>0 and S=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal morphism calculation for horizontal concatenation, including the same-slope special pair rank. No classification of composite inversions is assumed.
+
 ### JONES-EKT-BAND-EXCLUSION
 
 [Homology obstruction to unknot bands in the EKT families](jones-unknot/EKT_BAND_HOMOLOGY.md)
@@ -70110,8 +70166,6 @@ Tracked obligations from the catalogue:
 | MRC-TERNARY-AFFINE-PANEL-BOUND | claim | open / partial | For the original16 PDs,the stated full GL3(F3) rank-one base enumeration yields only principal admissible affine lifts; this excludes the specified27-point/homogeneous4 architecture,not larger fields/dimensions or actual cover ranks. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Complete ternary affine bases and new cover quotients |
 | MRC-THIRTEEN-POINT-HOMOLOGY-REPORT | claim | open / partial | The16 inequivalent point/dual covers have the stated integral homologies and maximal Betti gain4 away from13; direct characteristic13 cocycle dimension14 is below25.No exhaustion of every index13 subgroup or actual cover-rank bound follows. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Exact thirteen-point homology and characteristic-thirteen boundary |
 | MRC-WHITEHEAD-TORUS-APPLICATION | claim | open / partial | For the cited fixed untwisted Whitehead pattern and coprime2<=p<q,the companion torus peripheral family meets the preprint iterable-branch criterion and gives ar=mr=b=p*2^N on Wh^N(T(p,q)); not a new retained-panel knot equality. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Actual peripheral curves for torus Whitehead iterates |
-| GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
-| GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
 | MRC-HYPERBOLIC-FIXED-TRIPLE-GENERATES-ALL-LARGE-CONE-ORDERS | claim | open / partial | For a fixed triple of positive meridians in the same hyperbolic classical knot group, its image generates G/⟪μ^n⟫ for every sufficiently large integer n. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Other cone orders and finite-index subgroups, separability criterion for all sufficiently large orders |
 | MRC-HYPERBOLIC-FIXED-TRIPLE-GENERATES-ALL-LARGE-FACTORIAL-CONE-ORDERS | claim | open / partial | For a fixed triple of positive meridians in the same hyperbolic classical knot group, its image generates G/⟪μ^(n!)⟫ for every sufficiently large n. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Other cone orders and finite-index subgroups, separability criterion for sufficiently large factorial orders |
 | MRC-HYPERBOLIC-FIXED-TRIPLE-GENERATES-ORIGINAL-GROUP | claim | open / partial | For a fixed triple of positive meridians in the same hyperbolic classical knot group, the three meridians generate the original knot group G. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A homological positive certificate in the hyperbolic case, necessity and sufficiency for a fixed triple |
@@ -70193,6 +70247,9 @@ Tracked obligations from the catalogue:
 | MRC-SIMPLE-COVER-RANK-ADDITIVITY-COR-SHARP | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/SIMPLE_COVER_RANK_ADDITIVITY.tex: If $C(K_i)=\mr(K_i)$ for every summand, then \[ \mr(\mathop{\#}_i K_i)=\sum_i\mr(K_i)-(t-1). \] If instead one has matching cover lower and bridge upper certificates $C(K_i)=b(K_i)=b_i$, then \[ \mr(\mathop{\#}_i K_i)=b(\mathop{\#}_i K_i) =\sum_i b_i-(t-1). \] | [meridional-rank/representations/SIMPLE_COVER_RANK_ADDITIVITY.tex](meridional-rank/representations/SIMPLE_COVER_RANK_ADDITIVITY.tex): cor:sharp;line212 |
 | MRC-TREFOIL-AMALGAMS-SHARP-FOUR-COR-GROUPS | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/TREFOIL_AMALGAMS_SHARP_FOUR.tex: All four cover groups are infinite and nonabelian, and have rank exactly two. | [meridional-rank/representations/TREFOIL_AMALGAMS_SHARP_FOUR.tex](meridional-rank/representations/TREFOIL_AMALGAMS_SHARP_FOUR.tex): cor:groups;line324 |
 | MRC-UNIFORM-THREADED-CURL-DIAGRAM-TRANSFER | claim | proved / partial | For everyb>=5, exactsourceRII contracts produce the indexedladder, twofinitecells performq²RIIIandqRI forq=b-5, andaninductivefourportendpointbinding gives orientedlinkisotopy closure(Qprime_b P_b)=closure(R sigma4^(2q)). All56Uports andK/Cidentitiesarefixed. Thisisawrittenallb induction, notinferencefromboundedcontrols. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Uniform diagram lemma and Sections2-4; [../results/prime-knot-augmentation-gaps/geometry.tex](../results/prime-knot-augmentation-gaps/geometry.tex): lem:isotopy; [../results/prime-knot-augmentation-gaps/diagram-isotopy.tex](../results/prime-knot-augmentation-gaps/diagram-isotopy.tex): The ladder slides, cap and marked insertion-band induction |
+| GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
+| GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
+| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Does a strong inversion have positive Watson rank over F₂ but identically zero integer graded Euler polynomial? This is equivalent to the full unknotting-number-one Jones counterexample problem. Abstract tangle complexes alone do not realize it. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open |
 | MRC-T4522-EVEN-CONE-MERIDIONAL-GENERATING-NUMBER-FOUR | claim | proved / partial | For K=T(4,5;2,2) and every even n≥2, the least number of meridians generating Gamma_n is exactly four. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, consequences of (T7) for Gamma_2 and all even n |
 | MRC-T4522-TRIVIAL-TANGLE-DECK-SPLITTING-GENUS-THREE | claim | proved / partial | For K=T(4,5;2,2), among Heegaard splittings of the double branched cover preserved on both sides by the actual deck involution and descending to trivial tangles, the minimum genus is three. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, genus-three lift of the four-bridge sphere and exclusion of smaller genus |
 | MRC-RANK-TWO-AFFINE-EQUIVALENCE-THM-EQUIVALENCE | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex: For the fixed onto $S_3$ colouring and $k\ge2$, the original rank-two-form transitive affine certificate in dimension $k$ exists if and only if $h\ge k-1$. Every such transitive image is the full affine group with linear parts fixing $R$ pointwise and inducing $S_3$ on $V/R$; its order is \[ 24\,8^{k-2}. \] For maximal dimension $k=h+1$, the original bound is $h+2=\ell$. | [meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex](meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex): thm:equivalence;line228 |
