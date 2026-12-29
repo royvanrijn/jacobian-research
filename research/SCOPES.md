@@ -117766,6 +117766,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The minor equations present the completed Rees algebra of (2,v,w). The remaining monic quadratic preserves the injection and exponent differences separate its normal forms. Lean checks the raw determinant and commutator formulas. Reduction modulo the coefficient uniformizer can have nilpotents.
 
+### ARITH-HECKE-WATKINS-AUXILIARY-PRIMES
+
+[Exact auxiliary count by trace evaluation](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Let F be totally real of degree d split at two and S contain the real and dyadic places. For a continuous non-virtually-solvable two-dimensional representation over a characteristic-two Laurent series field with finite constant field, regular primes at each depth leave exactly the scalar characters of −1 and 2 in the localization kernel. For sufficiently large fixed h this gives 2h+1 relative tangent coordinates and a ray quotient (Z/2^n)^(h−2d+2) at the same h primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The full adjoint is self-dual at finite lattice depth, so the two projection dimensions give (Bal). The real and dyadic corrections cancel. The first-order trace map on the tower kernel detects classes up to inner derivations. Lean checks the algebraic implication from the product rule, vanishing trace and full matrix span. No Frobenius eigenbasis is required.
+
 ### ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION
 
 [Propagation in the special fibre from finite auxiliary levels](arithmetic/HECKE_WATKINS_ADDITIVE.md)
@@ -117784,7 +117798,7 @@ Tracked obligations from the catalogue:
 
 [Full support on the mixed-characteristic germ at finite level](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** Under the hypotheses of FM Theorem 5.1 and the finite-level inputs through §5.2, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.
+**Exact scope:** Under the hypotheses of FM Theorem 5.1 and the indicated curve, tame incidence and finite-level action inputs, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

@@ -5497,8 +5497,8 @@ the allowed odd places. Every irreducible closed locus in
 the special fibre containing it is potentially pro-modular.
 \end{lemma}
 \begin{proof}
-We use the prime and character choices of FM \S5.1 and give a
-length argument in place of patching in FM \S\S5.3--4.
+We construct the auxiliary levels and use lengths in place
+of patching in FM \S\S5.3--4.
 Section~\ref{generic} still uses FM Theorem 1.1.
 
 \paragraph{The old quotient.}
@@ -5523,23 +5523,128 @@ inertia. This is \(R_i^f/\pi=R_1^f/\pi\) in FM, since
 \(i+i^{-1}\) and \(2\) agree there. We seek full support
 over \(R_0\).
 
-\paragraph{The finite inputs.}
-Use FM Lemmas 5.2--3 for \(h\) auxiliary primes at depth \(n\),
-with regular semisimple curve Frobenius. Write \(H=B_i\)
-for the product of the framed local rings with \(2h+1\)
-variables adjoined. At the odd places the inertia eigenvalues
-are \(i,-i\) and the Frobenius determinant is free.
-We claim, with FM (13)--(14),
+\paragraph{What the primes must do.}
+Write \(F\) for the new field, \(S\) for the \(s\) places,
+\(K=k((z))\) for the curve field and \(\rho\) for its
+representation. At every depth \(n\ge1\) we need \(h\) auxiliary
+places \(Q\), with \(h\) fixed, for two purposes. They must
+cut down a dual Selmer group and supply \(h-2d+2\) independent
+twists. We give a trace version of FM Lemmas 5.2--3.
+One tower does both jobs.
+
+\paragraph{Counting by finite duality.}
+Use \(M=\operatorname{End}_K(K^2)\) with conjugation by
+\(\rho\), since the determinant may vary. In
+\(H^1(G_{F,S\cup Q},M)\) let \(X,Y\) be the kernels of
+localization at \(S,Q\), respectively. We claim
+\[
+  \dim X-\dim Y=\tfrac12\left(\sum_Q h^1_v-\sum_S h^1_v\right),
+       \qquad h^j_v=\dim_K H^j(F_v,M).                     \tag{Bal}
+\]
+Indeed take the endomorphism lattice \(T\) of a stable
+\(k[[z]]\)-lattice. On \(T/z^aT\) use the matrix trace
+pairing followed by extraction of the coefficient of
+\(z^{a-1}\) and the field trace to \(\F_2=\mu_2\).
+This is perfect. By Poitou--Tate
+\cite[I.2.3, I.4.10]{r387} the localization image is
+its own annihilator. Its projection to the \(Q\)-summand
+has annihilator its intersection with that summand.
+Subtracting the two projection dimensions gives (Bal)
+at finite level.
+
+Divide the \(k\)-dimensions by \(a\) and pass to the limit.
+Indeed continuous cochains for \(T\) are inverse limits,
+and cohomology commutes with the limit by finite-level
+finiteness. It is finite over \(k[[z]]\) by compact Nakayama,
+since reduction modulo \(z\) injects into cohomology modulo
+\(z\). Inverting \(z\) gives the cohomology of \(M\) by
+compactness of the cochain domains. Modulo \(z^a\) the
+cokernel of the same injection is bounded by the torsion
+in the next degree. Thus localization kernels also give
+the asserted limits by elementary divisors. This proves
+(Bal) and finiteness, including for \(Q\) empty.
+
+\paragraph{Two undetected characters.}
+Put
+\[
+ F_\infty=F(\mu_{2^\infty},2^{1/2^\infty}),\qquad
+ U=\ker(G_{F,S}\to\operatorname{Gal}(F_\infty/F)).
+\]
+The tower over \(\Q\) is solvable and pro-two, unramified
+away from two. Its quadratic subfields are exactly those
+given by \(-1,2,-2\). None splits at two, so the tower is
+disjoint from \(F\), since any nontrivial intersection
+would contain a quadratic field.
+
+For \(\sigma\in U\) with \(\operatorname{tr}\rho(\sigma)\ne0\)
+test classes in \(H^1(G_{F,S},M)\) by
+\[
+           c\longmapsto\operatorname{tr}\dot\rho(\sigma),
+              \qquad \dot\rho(g)=c(g)\rho(g).
+\]
+These tests kill coboundaries by cyclicity of trace. Such \(\sigma\) are dense in
+\(U\). Indeed every open subgroup of \(U\) acts absolutely
+irreducibly, since otherwise an open subgroup of \(G_{F,S}\)
+would have solvable image by the solvable tower quotient.
+The subgroup matrices span \(M\) by Burnside, hence so do those in
+every coset.
+
+If all tests vanish, take the \(K\)-span of
+\(\rho(g)+e\dot\rho(g)\) for \(g\in U\), where \(e^2=0\).
+It is an algebra projecting onto \(M\), with trace in \(K\)
+by continuity. The projection has zero kernel since \(eA\) in the kernel
+forces \(\operatorname{tr}(AB)=0\) for every \(B\).
+Thus the span is the graph of a derivation \(D\).
+It is inner. Indeed give \(B\) the columns \(D(E_{j1})e_1\).
+Differentiating \(AE_{j1}=\sum_i A_{ij}E_{i1}\) gives
+\(D(A)=BA-AB\). Thus \(c\) restricts to a coboundary on \(U\).
+By inflation--restriction, since \(M^U=K\), the common kernel
+consists exactly of the two scalar tower directions.
+
+Choose a basis of the span of the tests and pad the list
+to a fixed size \(h>2d-2\). By Chebotarev
+\cite[V.3.23]{MilCFT} choose distinct primes outside \(S\)
+with Frobenii close enough to preserve rank and nonzero
+trace, splitting in \(F(\mu_{2^{n+1}},2^{1/2^n})\).
+These open conditions use only finite quotients and the
+tests are conjugacy invariant. Now \(Y\) has dimension
+exactly two. Indeed its classes descend to \(G_{F,S}\)
+since inertia acts trivially at \(Q\), and vanish on the new
+Frobenius tests. Conversely the two tower
+characters vanish locally at \(Q\).
+
+\paragraph{The fixed old map.}
+By local duality and the Euler formula
+\cite[I.2.3, I.2.8]{r387}, \(h^1_v-2h^0_v\) is four at
+two and zero at odd places. At a real place it is minus
+four by the involution complex in characteristic two,
+with ordinary \(h^0_v\). At \(Q\) nonzero trace gives
+distinct eigenvalues, so \(h^0_v=2\). Thus (Bal) gives
+\[
+     \dim X+\sum_S h^0_v-1=2h+1 .                           \tag{Gen}
+\]
+This is the relative tangent dimension of the global
+ring \(R_{i,n}\) over the product of the framed local rings
+at \(S\). Allow ramification at \(Q\), fixing the determinant
+only at real and dyadic places and on bad inertia. At bad
+places impose inertia eigenvalues \(i,-i\) as in FM (6).
+A relative lift is locally trivial at \(S\), so gives a
+class in \(X\). Each such class admits local trivializations,
+forming a torsor under \(\bigoplus_S H^0(F_v,M)\), modulo one
+common scalar.
+
+Adjoin \(2h+1\) variables to the local product to get \(H\).
+By complete Nakayama we obtain
 \[
   H\twoheadrightarrow R_{i,n}\twoheadrightarrow R_0,\qquad
-  e=\dim H=8d+4u+2h+2 .
+              e=\dim H=8d+4u+2h+2 .
 \]
-Here \(R_{i,n}\) permits auxiliary ramification and allows the
-determinant to vary subject to its prescribed values at real
-and dyadic places and on bad inertia. Fix the composite independently
-of \(n\) by FM Lemma 5.2, last assertion. Lift the same old
-generators and take the additional ones in the kernel of the
-old quotient.
+We verify the dimension next. Fix the composite once and
+for all by lifting fixed representatives of an old relative
+cotangent basis. Complete to a basis with elements of the
+actual kernel of \(R_{i,n}\to R_0\). Indeed relative
+cotangents are maximal ideals modulo squares and the local
+base ideal, both of which map onto their counterparts.
 
 \paragraph{The ambient ring is a domain.}
 Here is the part of FM Proposition 3.10 that we need.
@@ -5791,9 +5896,27 @@ loses one by catenarity since its quotient has dimension one.
 Completion preserves dimension. Independent frames add \(4s-1\)
 at the absolutely irreducible curve.
 
+\paragraph{The same primes supply the twists.}
+There is a Galois quotient
+\[
+           A_n=(\Z/2^n)^b,\qquad b=h-2d+2 ,
+\]
+split at real and dyadic places and unramified outside \(Q\).
+Indeed take the ordinary ray class group of modulus the
+product of \(Q\) and kill the dyadic prime classes
+\cite[V.1.7, V.5.3 and V.5.5]{MilCFT}. The map from the
+product of the residue unit groups has kernel the image of
+\(O_F[1/2]^\times\), of free rank \(2d-1\)
+\cite[Theorem 5.11]{MilANT}. The element \(2\) is primitive
+by its valuations. Both \(2\) and \(-1\) die in the cyclic
+residue quotients of order \(2^n\) by our splitting
+conditions. Thus only \(2d-2\) generators impose relations.
+Elementary divisors give the claimed quotient first of the
+image of the residue units, hence of the whole group.
+Indeed a subgroup with this quotient forces at least \(b\)
+cyclic factors of order divisible by \(2^n\).
+
 \paragraph{Twist before counting.}
-With \(b=h-2d+2\) use the character quotient
-\(A_n=(\Z/2^{a_n})^b\) of FM Lemma 5.3, where \(a_n\to\infty\).
 Give
 \[
              M_n=N_n\otimes_{\mathcal L}\mathcal L[A_n]
@@ -5832,7 +5955,7 @@ For each \(q\) and all sufficiently large \(n\),
 \]
 Indeed for \(0\le j\le q\) the \(j\)-th \(J\)-graded piece
 is a sum of \(\binom{j+r-1}{r-1}\) copies of \(C\) with the
-fixed \(H\)-action. The group relations \((1+Z)^{2^a}-1\) have
+fixed \(H\)-action. The group relations \((1+Z)^{2^n}-1\) have
 order tending to infinity in \((\pi,Z)\) by the binomial
 formula. Thus the graded ring of the group algebra of the product
 is polynomial in \(r\) variables through that degree. Before passing to graded pieces, \(M_n\) is flat over the
@@ -7465,8 +7588,9 @@ and (K), identities in (Tw), length equations over the integers
 and matrix and series calculations in (Q3)--(Q7). In Section~\ref{finite}
 it checks the determinant pairing, denominator cancellation
 in (Act), the kernel bound given two generators modulo \(X\),
-the line tests and the inequalities from (C). It also checks
-the fixed-scheme and projector identities.
+the line tests, the inequalities from (C), the inner derivation
+test, (Min) and inversion given (Edge). It also checks the
+fixed-scheme and projector identities.
 The geometry, modularity inputs and passage from deformation
 rings to modular degree remain written arguments.
 
@@ -7492,6 +7616,12 @@ correspondence between Barsotti--Tate groups and Kisin modules when
 \(p=2\)}}, Theorem 2.2.1.
 \bibitem{r387} J. S. Milne,
 \href{https://www.jmilne.org/math/Books/ADTnot.pdf}{\emph{Arithmetic Duality Theorems}}.
+\bibitem{MilCFT} J. S. Milne,
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{\emph{Class Field Theory}},
+v4.03.
+\bibitem{MilANT} J. S. Milne,
+\href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{\emph{Algebraic Number Theory}},
+v3.08.
 \bibitem{Conn} The Stacks Project Authors,
 \href{https://stacks.math.columbia.edu/tag/0ECR}{\emph{Application to connectedness}},
 Lemma 52.14.1, Tag 0ECR.

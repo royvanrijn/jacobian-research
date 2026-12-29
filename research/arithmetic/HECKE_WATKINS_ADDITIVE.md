@@ -244,6 +244,171 @@ are \(2^{\dim C}\) and \(2^{\dim R'}\), as the tower formula cancels
 the same extension degree before and after squaring. This
 gives \(\dim R'\ge\dim C-3-m\). \(\square\)
 
+### Choosing the auxiliary primes
+
+**Lemma (Auxiliary primes by trace evaluation).**
+Let \(F\) be totally real of degree \(d\), split completely
+at two, and \(S\) finite containing the real and dyadic places.
+Let \(K=k((z))\) for \(k\) finite of characteristic two and
+\(\rho:G_{F,S}\to\mathrm{GL}_2(K)\) continuous with
+non-virtually-solvable image. For each sufficiently large fixed
+\(h\) and each \(n\ge1\) choose a set \(Q\) of \(h\) primes
+outside \(S\) with norms one modulo \(2^{n+1}\) and regular
+semisimple Frobenius so that the following hold.
+
+* The classes in \(H^1(G_{F,S},\operatorname{ad}\rho)\) vanishing
+  at \(Q\) are exactly the scalar characters spanned by the
+  quadratic classes of \(-1\) and \(2\). The framed relative
+  tangent count with full adjoint and fixed matrices at \(S\)
+  is \(2h+1\).
+* There is a quotient \((\mathbf Z/2^n)^{h-2d+2}\) of
+  \(G_{F,S\cup Q}\) trivial at the real and dyadic places
+  and unramified outside \(Q\).
+
+*Proof.* We adapt [FM Lemmas 5.2–3](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33).
+The trace test avoids any choice of eigenvalues. We use only
+distinctness, including for (Edge) below.
+
+**Counting by finite duality.**
+Use \(M=\operatorname{End}_K(K^2)\) with conjugation by
+\(\rho\), since the determinant may vary. In
+\(H^1(G_{F,S\cup Q},M)\) let \(X,Y\) be the kernels of
+localization at \(S,Q\), respectively. We claim
+\[
+  \dim X-\dim Y=\tfrac12\left(\sum_Q h^1_v-\sum_S h^1_v\right),
+       \qquad h^j_v=\dim_K H^j(F_v,M).                     \tag{Bal}
+\]
+Indeed take the endomorphism lattice \(T\) of a stable
+\(k[[z]]\)-lattice. On \(T/z^aT\) use the matrix trace
+pairing followed by extraction of the coefficient of
+\(z^{a-1}\) and the field trace to \(\mathbf F_2=\mu_2\).
+This is perfect. By Poitou–Tate
+[Milne, Arithmetic Duality Theorems, I.2.3 and I.4.10](https://www.jmilne.org/math/Books/ADTnot.pdf#page=65) the localization image is
+its own annihilator. Its projection to the \(Q\)-summand
+has annihilator its intersection with that summand.
+Subtracting the two projection dimensions gives (Bal)
+at finite level.
+
+Divide the \(k\)-dimensions by \(a\) and pass to the limit.
+Indeed continuous cochains for \(T\) are inverse limits,
+and cohomology commutes with the limit by finite-level
+finiteness. It is finite over \(k[[z]]\) by compact Nakayama,
+since reduction modulo \(z\) injects into cohomology modulo
+\(z\). Inverting \(z\) gives the cohomology of \(M\) by
+compactness of the cochain domains. Modulo \(z^a\) the
+cokernel of the same injection is bounded by the torsion
+in the next degree. Thus localization kernels also give
+the asserted limits by elementary divisors. This proves
+(Bal) and finiteness, including for \(Q\) empty.
+
+**Two undetected characters.**
+Put
+\[
+ F_\infty=F(\mu_{2^\infty},2^{1/2^\infty}),\qquad
+ U=\ker(G_{F,S}\to\operatorname{Gal}(F_\infty/F)).
+\]
+The tower over \(\mathbf Q\) is solvable and pro-two, unramified
+away from two. Its quadratic subfields are exactly those
+given by \(-1,2,-2\). None splits at two, so the tower is
+disjoint from \(F\), since any nontrivial intersection
+would contain a quadratic field.
+
+For \(\sigma\in U\) with \(\operatorname{tr}\rho(\sigma)\ne0\)
+test classes in \(H^1(G_{F,S},M)\) by
+\[
+           c\longmapsto\operatorname{tr}\dot\rho(\sigma),
+              \qquad \dot\rho(g)=c(g)\rho(g).
+\]
+These tests kill coboundaries by cyclicity of trace. Such \(\sigma\) are dense in
+\(U\). Indeed every open subgroup of \(U\) acts absolutely
+irreducibly, since otherwise an open subgroup of \(G_{F,S}\)
+would have solvable image by the solvable tower quotient.
+The subgroup matrices span \(M\) by Burnside, hence so do those in
+every coset.
+
+If all tests vanish, take the \(K\)-span of
+\(\rho(g)+e\dot\rho(g)\) for \(g\in U\), where \(e^2=0\).
+It is an algebra projecting onto \(M\), with trace in \(K\)
+by continuity. The projection has zero kernel since \(eA\) in the kernel
+forces \(\operatorname{tr}(AB)=0\) for every \(B\).
+Thus the span is the graph of a derivation \(D\).
+It is inner. Indeed give \(B\) the columns \(D(E_{j1})e_1\).
+Differentiating \(AE_{j1}=\sum_i A_{ij}E_{i1}\) gives
+\(D(A)=BA-AB\). Thus \(c\) restricts to a coboundary on \(U\).
+By inflation–restriction, since \(M^U=K\), the common kernel
+consists exactly of the two scalar tower directions.
+
+Choose a basis of the span of the tests and pad the list
+to a fixed size \(h>2d-2\). By Chebotarev
+[Milne, Class Field Theory, V.3.23](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=173) choose distinct primes outside \(S\)
+with Frobenii close enough to preserve rank and nonzero
+trace, splitting in \(F(\mu_{2^{n+1}},2^{1/2^n})\).
+These open conditions use only finite quotients and the
+tests are conjugacy invariant. Now \(Y\) has dimension
+exactly two. Indeed its classes descend to \(G_{F,S}\)
+since inertia acts trivially at \(Q\), and vanish on the new
+Frobenius tests. Conversely the two tower
+characters vanish locally at \(Q\).
+
+**The generator count.**
+By local duality and the Euler formula
+[Milne, I.2.3 and I.2.8](https://www.jmilne.org/math/Books/ADTnot.pdf#page=39), \(h^1_v-2h^0_v\) is four at
+two and zero at odd places. At a real place it is minus
+four by the involution complex in characteristic two,
+with ordinary \(h^0_v\). At \(Q\) nonzero trace gives
+distinct eigenvalues, so \(h^0_v=2\). Thus (Bal) gives
+\[
+     \dim X+\sum_S h^0_v-1=2h+1 .                           \tag{Gen}
+\]
+
+**The same primes supply the twists.**
+There is a Galois quotient
+\[
+           A_n=(\mathbf Z/2^n)^b,\qquad b=h-2d+2 ,
+\]
+split at real and dyadic places and unramified outside \(Q\).
+Indeed take the ordinary ray class group of modulus the
+product of \(Q\) and kill the dyadic prime classes
+[Milne, V.1.7, V.5.3 and V.5.5](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=188). The map from the
+product of the residue unit groups has kernel the image of
+\(O_F[1/2]^\times\), of free rank \(2d-1\)
+[Milne, Algebraic Number Theory, Theorem 5.11](https://www.jmilne.org/math/CourseNotes/ANT.pdf#page=92). The element \(2\) is primitive
+by its valuations. Both \(2\) and \(-1\) die in the cyclic
+residue quotients of order \(2^n\) by our splitting
+conditions. Thus only \(2d-2\) generators impose relations.
+Elementary divisors give the claimed quotient first of the
+image of the residue units, hence of the whole group.
+Indeed a subgroup with this quotient forces at least \(b\)
+cyclic factors of order divisible by \(2^n\). \(\square\)
+
+**Compatible presentations.**
+Use [FM Lemma 3.4](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=13) at a curve as above with
+independent \(S\)-frames. Work with the two tame models
+\(\eta=i,1\) of (6), allowing determinant variation away
+from the fixed real and dyadic places and bad inertia.
+In the tangent space relative to the framed local rings
+at \(S\), each class of \(X\) admits local trivializations.
+Their choices form a torsor for \(\bigoplus_S H^0(F_v,M)\)
+modulo a common scalar. Thus (Gen) is the relative tangent
+dimension for both models.
+
+For each type write \(R_{\eta,n}\twoheadrightarrow R_\eta\)
+for passage to the old variable-determinant level. Fix
+representatives for a basis of the relative cotangent
+space of \(R_\eta\). At every depth lift them and complete
+to a basis using elements in the actual kernel. This is
+possible because the squares of the maximal ideals and
+the local base ideals map onto their counterparts.
+The cotangent spaces agree for the two types since they
+are computed modulo \(\pi\). Make the choices first in that
+common diagram. After arbitrary lifting to each type, the
+image in the old ring can be adjusted to its prescribed
+value by subtracting \(\pi\) times a lift of the discrepancy
+divided by \(\pi\). Any such division suffices. This also works
+for prescribed value zero. Complete Nakayama gives the maps
+in (13) with identical reductions and fixed old composites,
+without a torsion-freeness assumption.
+
 ### The real and dyadic base
 
 **Lemma (The enhanced base).**
@@ -628,9 +793,8 @@ the allowed odd places. Every irreducible closed locus in
 the special fibre containing it is potentially pro-modular.
 
 *Proof.* This concerns the direct support step. We derive
-the characteristic-two case of FM Theorem 5.1 from the
-[prime and character choices of §5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33),
-using the two preceding lemmas. The appeal to FM Theorem 1.1 at
+the characteristic-two case of FM Theorem 5.1 using the preceding
+lemmas. The appeal to FM Theorem 1.1 at
 characteristic-zero points still carries that theorem's
 proof dependencies.
 
@@ -656,23 +820,20 @@ inertia. This is \(R_i^f/\pi=R_1^f/\pi\) in FM, since
 \(i+i^{-1}\) and \(2\) agree there. We seek full support
 over \(R_0\).
 
-**The finite inputs.**
-Use FM Lemmas 5.2–3 for \(h\) auxiliary primes at depth \(n\),
-with regular semisimple curve Frobenius. Write \(H=B_i\)
-for the product of the framed local rings with \(2h+1\)
-variables adjoined. At the odd places the inertia eigenvalues
-are \(i,-i\) and the Frobenius determinant is free.
-We claim, with FM (13)–(14),
+**The two counts.**
+Choose the \(h\) auxiliary places and \(b=h-2d+2\) twisting
+directions of [the prime calculation](#choosing-the-auxiliary-primes).
+With \(H=B_i\) the product of the framed local rings at \(S\)
+with \(2h+1\) variables adjoined, take the resulting presentations
 \[
   H\twoheadrightarrow R_{i,n}\twoheadrightarrow R_0,\qquad
-  e=\dim H=8d+4u+2h+2 .
+  e=\dim H=8d+4u+2h+2 ,
 \]
-Here \(R_{i,n}\) permits auxiliary ramification and allows the
-determinant to vary subject to its prescribed values at real
-and dyadic places and on bad inertia. Fix the composite independently
-of \(n\) by FM Lemma 5.2, last assertion. Lift the same old
-generators and take the additional ones in the kernel of the
-old quotient.
+where the composite is independent of \(n\). Here \(R_{i,n}\)
+allows ramification at the auxiliary places and varying determinant
+subject to its prescribed values at the real and dyadic places
+and on bad inertia. At the bad places the inertia eigenvalues
+are \(i,-i\) with Frobenius determinant free.
 
 For the dimension formula use [the real and dyadic base](#the-real-and-dyadic-base)
 \(A_{\rm rd}\), a flat domain of
@@ -693,8 +854,7 @@ Completion preserves dimension. Independent frames add \(4s-1\)
 at the absolutely irreducible curve.
 
 **Twist before counting.**
-With \(b=h-2d+2\) use the character quotient
-\(A_n=(\mathbf Z/2^{a_n})^b\) of FM Lemma 5.3, where \(a_n\to\infty\).
+Use the character quotient \(A_n=(\mathbf Z/2^n)^b\) above.
 Give
 \[
              M_n=N_n\otimes_{\mathcal L}\mathcal L[A_n]
@@ -753,7 +913,8 @@ both tame models and the actual sign intertwiners. Throughout,
 
 **Proposition (Propagation on the full germ).**
 Under the hypotheses of [FM Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=32),
-assume the finite stages of FM through §5.2, including (13)–(18),
+assume the curve and level reductions in FM Lemmas 3.4, 3.9 and 4.6,
+the compatible actions (15)–(18) of FM §5.2,
 [Proposition 3.10 and the incidence description (9)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=21)
 and [Lemma 4.5(3)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=30).
 Then the old fixed-determinant type-one block module has full
@@ -774,7 +935,10 @@ supplies that bound for the relevant blocks.
 *Proof.* Use the same base changes, coefficient ring, independent
 frames and auxiliary groups as in the
 [special-fibre proof](#propagation-at-finite-level), with the
-chosen determinant \(\chi\) throughout. The determinant must
+chosen determinant \(\chi\) throughout. The
+[trace test and compatible presentations](#choosing-the-auxiliary-primes)
+give (13) and the character quotient for both models.
+Proposition 3.10 gives (14). The determinant must
 satisfy the target
 hypothesis of FM Theorem 5.1. The proof uses no
 patched ring or module.

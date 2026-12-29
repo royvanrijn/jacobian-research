@@ -3467,6 +3467,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral diamond operators and recovery of the old action | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | The real and dyadic base at the enhanced curve | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Integrality of the raw type-i tame ring | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Exact auxiliary count by trace evaluation | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Propagation in the special fibre from finite auxiliary levels | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Full support on the mixed-characteristic germ at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Trace charts and the loss of dimension at a crossing | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |

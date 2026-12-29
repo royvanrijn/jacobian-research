@@ -858,6 +858,98 @@ theorem crossingCount (d m u rel n h red tr : ℤ)
 end Support
 
 
+section TraceDetection
+open Matrix
+variable {k G : Type*} [Field k] [Mul G]
+local notation "Mat" => Matrix (Fin 2) (Fin 2) k
+
+/-- A trace-invisible first order change is inner once the original
+matrices span. The product rule is the cocycle identity for d g = c g * ρ g.
+This test also works in characteristic two without dividing by the rank. -/
+theorem traceDetection (ρ d : G → Mat)
+    (mul : ∀ g h, ρ (g * h) = ρ g * ρ h)
+    (rule : ∀ g h, d (g * h) = d g * ρ h + ρ g * d h)
+    (full : ∀ A, A ∈ Submodule.span k (Set.range ρ))
+    (zero : ∀ g, (d g).trace = 0) :
+    ∃ B, ∀ g, d g = B * ρ g - ρ g * B := by
+  let P := Submodule.span k (Set.range (fun g => (ρ g, d g)))
+  have gen (g : G) : (ρ g, d g) ∈ P := Submodule.subset_span ⟨g, rfl⟩
+  have lift (A : Mat) : ∃ D : Mat, (A, D) ∈ P := by
+    induction full A using Submodule.span_induction with
+    | mem _ h => obtain ⟨g, rfl⟩ := h; exact ⟨_, gen g⟩
+    | zero => exact ⟨0, P.zero_mem⟩
+    | add _ _ _ _ ih ij =>
+      obtain ⟨X, hX⟩ := ih
+      obtain ⟨Y, hY⟩ := ij
+      exact ⟨X + Y, P.add_mem hX hY⟩
+    | smul a _ _ ih =>
+      obtain ⟨X, hX⟩ := ih
+      exact ⟨a • X, P.smul_mem a hX⟩
+  have tr (p : Mat × Mat) (hp : p ∈ P) : p.2.trace = 0 := by
+    induction hp using Submodule.span_induction with
+    | mem _ h => obtain ⟨g, rfl⟩ := h; exact zero g
+    | zero => exact trace_zero _ _
+    | add p q _ _ hp hq => simp [hp, hq]
+    | smul a p _ hp => simp [hp]
+  have left (g : G) (p : Mat × Mat) (hp : p ∈ P) :
+      (ρ g * p.1, d g * p.1 + ρ g * p.2) ∈ P := by
+    induction hp using Submodule.span_induction with
+    | mem _ h =>
+      obtain ⟨j, rfl⟩ := h
+      simpa only [mul, rule] using gen (g * j)
+    | zero => simp; exact P.zero_mem
+    | add p q _ _ hp hq =>
+      simpa only [Prod.fst_add, Prod.snd_add, Matrix.mul_add, Prod.mk_add_mk, add_add_add_comm]
+        using P.add_mem hp hq
+    | smul a p _ hp =>
+      simpa only [Prod.smul_fst, Prod.smul_snd, Matrix.mul_smul, Prod.smul_mk, smul_add]
+        using P.smul_mem a hp
+  have ker (X : Mat) (hx : ((0 : Mat), X) ∈ P) : X = 0 := by
+    have test (A : Mat) : (A * X).trace = 0 := by
+      induction full A using Submodule.span_induction with
+      | mem _ h =>
+        obtain ⟨g, rfl⟩ := h
+        simpa using tr _ (left g _ hx)
+      | zero => simp
+      | add A B _ _ ha hb => simp [Matrix.add_mul, ha, hb]
+      | smul a A _ ha => simp [ha]
+    have h₁ := test !![1, 0; 0, 0]
+    have h₂ := test !![0, 1; 0, 0]
+    have h₃ := test !![0, 0; 1, 0]
+    have h₄ := test !![0, 0; 0, 1]
+    simp [Matrix.trace, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h₁ h₂ h₃ h₄
+    ext i j
+    fin_cases i <;> fin_cases j <;> simp [h₁, h₂, h₃, h₄]
+  obtain ⟨X, hx⟩ := lift !![1, 0; 0, 0]
+  obtain ⟨Y, hy⟩ := lift !![0, 0; 1, 0]
+  refine ⟨!![X 0 0, Y 0 0; X 1 0, Y 1 0], ?_⟩
+  intro g
+  have col (A Z : Mat) (hz : (A, Z) ∈ P) (j : Fin 2)
+      (e : ρ g * A = ρ g 0 j • !![1, 0; 0, 0] + ρ g 1 j • !![0, 0; 1, 0]) :
+      d g * A + ρ g * Z - (ρ g 0 j • X + ρ g 1 j • Y) = 0 := by
+    apply ker
+    have m := P.sub_mem (left g _ hz) (P.add_mem (P.smul_mem (ρ g 0 j) hx)
+        (P.smul_mem (ρ g 1 j) hy))
+    rw [← sub_eq_zero.mpr e]
+    exact m
+  have a := col _ _ hx 0 (by
+    ext i j
+    fin_cases j <;> fin_cases i <;> simp [Matrix.mul_apply, Fin.sum_univ_two])
+  have b := col _ _ hy 1 (by
+    ext i j
+    fin_cases j <;> fin_cases i <;> simp [Matrix.mul_apply, Fin.sum_univ_two])
+  ext i j
+  have hi := congrArg (fun Z : Mat => Z i 0) a
+  have hj := congrArg (fun Z : Mat => Z i 0) b
+  simp [Matrix.mul_apply, Fin.sum_univ_two] at hi hj
+  fin_cases j <;> fin_cases i <;> simp [Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at hi hj ⊢
+  · linear_combination hi
+  · linear_combination hi
+  · linear_combination hj
+  · linear_combination hj
+
+end TraceDetection
+
 section AuxiliaryLevel
 universe u
 variable {R : Type*} {X Y : Type u} [CommRing R] [AddCommGroup X] [Module R X]
@@ -1012,6 +1104,7 @@ end Homology
 #print axioms squareDegree
 #print axioms crossingDimension
 #print axioms crossingCount
+#print axioms traceDetection
 #print axioms tameMinors
 #print axioms edgeIsomorphism
 #print axioms fourTorsionSign
