@@ -1,0 +1,29 @@
+{
+  "title": "A weight-four counterexample to the local congruence conjecture of Conti and Gräf",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "In the standard semistable normalization the opposite-sign local parameters ±1/3125 at five in weight four give exact depth one, though Conti–Gräf Conjecture 2.1 predicts depth at least six. Two proofs cover every p ≥ 5 in weight four with negative parameter valuations. No conclusion about global Conjecture 1.9.",
+  "status": "ready-for-review",
+  "published": false,
+  "catalogued_on": "2026-12-29",
+  "source": "main.tex",
+  "pdf": "conti-graf-local.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=conti-graf-local -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "At \\(p=5\\) and weight four, the parameters \\(1/3125\\) and \\(-1/3125\\)\nwith opposite signs satisfy the hypotheses of Conti and Gr\\\"af's local\nConjecture~2.1. In the standard semistable normalization the predicted\ncongruence is modulo \\(15625\\). The Galois traces agree modulo \\(5\\)\nand already differ modulo \\(25\\). We give two proofs of exact depth\none for every \\(p\\ge5\\) in weight four when both parameters have\nnegative valuation. The global conjecture on modular twins is separate.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal mathematical and source review. Checked Conti–Gräf v1 pp. 4–6 and 8 against Breuil–Mézard Example 3.1.2.2(iv) and §4.3.3, the residual cases in Theorem 4.2.4.7(iii) and Proposition 4.1.1(ii), the torsion functor in §3.2 and Liu's zero-loss comparison and specialization. Checked the signed basis identities symbolically and inspected all four rendered pages. A clean build from main.tex alone reproduced the PDF byte for byte.",
+    "sha256": {
+      "main.tex": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+      "conti-graf-local.pdf": "c7e355aaf8a3bf6d67f81f9107de07aca50f7069809bf1500b0b48659e480aed"
+    },
+    "limits": "Written proofs. The algebra check is supplementary. No independent replay, formal verification, external review, isolated PDF-only reading, submission, deposit or priority claim."
+  },
+  "next_steps": [
+    "Have a specialist check the interpretation of the v1 sign and dual, the height-three comparison over the root tower and the reduction of the filtered quotient at u=0, including v(1/L)=1.",
+    "Obtain an isolated reading of this PDF and record the contribution, idea, hardest step, limitations and any obstacle to verification before deciding on submission."
+  ]
+}

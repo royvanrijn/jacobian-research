@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24138 claim/source nodes, 19083 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22846.
+The graph contains 24139 claim/source nodes, 19084 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22847.
 
 The complete endpoint inventory contains 1180 records. Curated topic obligation lists omit 156 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -13759,7 +13759,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-COMPACT-DELTA | verification | open | partial | Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals. | VERIFY-ARITH-COMPACT-DELTA (open) |
 | VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN | verification | open | partial | Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately. | VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN (open) |
 | VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER | verification | open | partial | Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1. | VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER (open) |
-| VERIFY-ARITH-CONTI-GRAF-LOCAL | verification | open | partial | Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments. | VERIFY-ARITH-CONTI-GRAF-LOCAL (open) |
+| VERIFY-ARITH-CONTI-GRAF-LOCAL | verification | open | partial | Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, torsion filtered quotient at u=0, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments. | VERIFY-ARITH-CONTI-GRAF-LOCAL (open) |
 | VERIFY-ARITH-CONTI-GRAF-TWO | verification | open | partial | Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398. | VERIFY-ARITH-CONTI-GRAF-TWO (open) |
 | VERIFY-ARITH-EIGENCURVE-LOOPS | verification | open | partial | Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields. | VERIFY-ARITH-EIGENCURVE-LOOPS (open) |
 | VERIFY-ARITH-EIGENCURVE-MONODROMY | verification | open | partial | Audit EM2 and EM3, especially the deleted discs, long jumps, common splitting, étale transport, the moving tent, the modulo-four Fredholm comparison, both branch values and the classical inertia action. Replay both degree families. | VERIFY-ARITH-EIGENCURVE-MONODROMY (open) |
@@ -14631,7 +14631,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9091 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9092 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

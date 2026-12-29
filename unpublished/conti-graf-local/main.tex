@@ -1,0 +1,323 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[hmargin=1.08in,vmargin=1.02in]{geometry}
+\usepackage{amssymb}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={A weight-four counterexample to the local congruence conjecture of Conti and Gräf},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Sfr}{\mathfrak S}
+\newcommand{\st}{\mathrm{st}}
+\DeclareMathOperator{\Fil}{Fil}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\title[Opposite signs in weight four]{A weight-four counterexample to the local\\
+congruence conjecture of Conti and Gr\"af}
+\author{Roy van Rijn}
+\subjclass[2020]{11F80, 11F33, 11S20}
+\keywords{Semistable representations, $\LL$-invariants, congruences, integral $p$-adic Hodge theory}
+\begin{document}
+\begin{abstract}
+At \(p=5\) and weight four, the parameters \(1/3125\) and \(-1/3125\)
+with opposite signs satisfy the hypotheses of Conti and Gr\"af's local
+Conjecture~2.1. In the standard semistable normalization the predicted
+congruence is modulo \(15625\). The Galois traces agree modulo \(5\)
+and already differ modulo \(25\). We give two proofs of exact depth
+one for every \(p\ge5\) in weight four when both parameters have
+negative valuation. The global conjecture on modular twins is separate.
+\end{abstract}
+\maketitle
+
+\section{The local prediction}
+How much congruence does exact cancellation of two $\LL$-invariants
+force when the signs are opposite? Write $G=G_{\Q_p}$, normalize
+$v(p)=1$ and set $v(0)=+\infty$. Conti and Gr\"af
+\cite[Definition~1.6 and Conjecture~2.1]{CG} take $L,L'\in\Q_p$ with
+\begin{equation}\label{tests}
+ v(L),v(L')<-C_{p,k},\qquad v(L+L')\ge-C_{p,k},\qquad
+ C_{p,k}=\left\lfloor\log_p\frac{k-2}{p-1}\right\rfloor+5 .
+\end{equation}
+They predict congruence of $V_{k,L,1}$ and $V_{k,L',-1}$ modulo
+$p^{1-v(L)}$. We use their two notions of congruence
+\cite[Definitions~1.3 and 1.4]{CG}. Trace congruence modulo $p^n$
+means equality of traces modulo $p^n$ on every $g\in G$.
+Physical congruence means that some $G$-stable $\Z_p$-lattices have
+isomorphic reductions modulo $p^n$. In either case depth is the
+supremum of the integers $n\ge0$ for which congruence holds.
+
+\begin{theorem}\label{main}
+Let $p\ge5$ and $k=4$. In the semistable normalization
+\eqref{module}, if $L,L'\in\Q_p$ have negative valuation, then
+$V_+(L)$ and $V_-(L')$ have trace and physical depth exactly one.
+\end{theorem}
+
+For $p=5$ we have $C_{5,4}=\lfloor\log_5(1/2)\rfloor+5=4$.
+Take
+\[
+ L=5^{-5}=1/3125,\qquad L'=-5^{-5}.
+\]
+Both valuations are $-5<-4$ and $v(L+L')=+\infty$.
+Thus Conjecture~2.1 predicts at least six digits, or congruence
+modulo $5^6=15625$. The theorem rules out even two digits.
+In fact $C_{p,4}=4$ for every $p\ge5$, since $1/p<2/(p-1)<1$.
+
+The first digit comes from an induced residual representation on
+which the unramified quadratic twist has no effect. The next digit
+detects the sign. We show in two ways that a congruence modulo $25$
+would force $30\equiv-30\pmod{25}$ for the Frobenius actions.
+
+The local statement concerns \emph{every} pair satisfying \eqref{tests}.
+The global Conjecture~1.9 of \cite{CG} starts with an admissible
+newform of weight $k$ and level $\Gamma_0(p)$ with $p$ split completely
+in its Hecke field. It asks for a unique opposite-sign twin with
+cancellation and congruent spherical Hecke eigensystems. Restricting
+a global trace congruence gives a local one for those twins. Our
+locally specified pair supplies no counterexample to Conjecture~1.9.
+
+\section{Conventions and the obstruction}
+
+For $s=\pm1$ write $V_s(L)$ for the representation with
+$D_{\st}^*(V_s(L))=D_{\st}(V_s(L)^\vee)=D_s(L)$, where
+\begin{equation}\label{module}
+ \varphi=s\diag(p^2,p),\qquad Ne_1=e_2,\quad Ne_2=0,\qquad
+ \Fil^i D_s(L)=\Q_p(e_1+L e_2)\quad(1\le i\le3).
+\end{equation}
+The filtration is full through degree zero and zero from degree four.
+The Hodge and Newton totals are both three. The only proper nonzero
+$(\varphi,N)$-stable subspace is $\Q_p e_2$, with Hodge number zero
+and Newton number one. This gives a weakly admissible module and a
+semistable noncrystalline representation over $\Q_p$.
+
+\smallskip
+\noindent\textit{Reading the signs in version 1.}
+Conti and Gr\"af \cite[\S1.2, pp.~4--5]{CG} take the dual of the
+representation attached to the module, as in our $D_{\st}^*$ convention.
+Their finite display prints $\varepsilon\varpi^{k-2}$ twice, with
+$\varpi^2=p$. A scalar Frobenius is incompatible with
+$N\varphi=p\varphi N$ for $N\ne0$, and its Newton total would be $k-2$.
+Keeping the second entry forces the first to be
+$\varepsilon\varpi^k$. This gives \eqref{module} with $s=\varepsilon$,
+as in the classification they cite \cite[Example~3.1.2.2(iv)]{BM}
+and, for $s=1$, \cite[(1.1)]{BLL}. The twist of \cite[\S2.1]{CG}
+by the unramified quadratic character negates both eigenvalues and
+keeps $L$ fixed. In the basis $e_1,L e_2$ only the monodromy
+coefficient $1/L$ varies. Thus at infinity one must also restore
+the sign omitted in the second display of \cite[p.~5]{CG}.
+
+Breuil and M\'ezard's covariant realization \cite[Corollary~3.1.2.1(ii)]{BM}
+gives the same representation here. Indeed $\bigwedge^2 D_s(L)$ has
+Frobenius $p^3$ and filtration jump three, so the determinant pairing
+identifies $D_s(L)^\vee$ with $D_s(L)$ tensored by the inverse determinant
+line. Thus a filtered $(\varphi,N)$-map $D_s(L)\to B_{\st}$ is
+equivalently an element of $\Fil^3(B_{\st}\otimes D_s(L))$ with
+$\varphi=p^3$ and $N=0$.
+
+For modular labels, \cite[\S4.3.3]{BM} gives
+$s=\mu=p/a_p=-\varepsilon(f)$ by \cite[\S1.1]{CG}, and their line
+coordinate is the negative of Mazur's invariant. Exchanging both sign
+labels twists both representations by the same character. Negating
+both parameters preserves \eqref{tests} and interchanges our two
+numerical values. Either convention therefore gives depth one.
+
+\smallskip
+The obstruction is the signed number
+\begin{equation}\label{a}
+                  a_s=s\,p(p+1).
+\end{equation}
+It is the trace of \emph{module} Frobenius. At the ramified prime
+we cannot use it as the trace of a Galois element. Our first proof
+recovers it from a lattice restricted to a tower of radical extensions.
+The second reads it on a rank-one quotient of a torsion Breuil module.
+Both proofs use the following elementary observation.
+
+\begin{lemma}\label{traces}
+For two stable rank-two lattices with absolutely irreducible reductions
+modulo $p$, trace congruence modulo $p^n$ implies that these lattices
+are isomorphic modulo $p^n$.
+\end{lemma}
+\begin{proof}
+For $n\ge1$ put $R=\Z/p^n\Z$. Both maps $R[G]\to M_2(R)$ are onto, by density
+modulo $p$ and Nakayama's lemma. For either map $\rho$, an element $x$
+is in its kernel exactly when $\tr\rho(xy)=0$ for all $y\in R[G]$,
+by the perfect matrix trace pairing. Equal traces give equal kernels,
+hence an $R$-algebra automorphism of $M_2(R)$ carrying one map to the
+other. It is inner. The images of the diagonal matrix units split $R^2$
+into two isomorphic free lines, and the off-diagonal units transport a
+basis of one to a basis of the other.
+\end{proof}
+
+\section{First proof via the root tower}
+
+Apply Breuil and M\'ezard \cite[Theorem~4.2.4.7(iii)]{BM} to both
+parameters. Here $4<p$ and $v(L),v(L')<2-k/2=0$. This is precisely the small-weight case
+credited to them after \cite[Theorem~1.1]{BLL}. Over $\overline{\F}_p$
+the residual representation is induced from the unramified quadratic
+extension, with inertia characters $\omega_2^3,\omega_2^{3p}$ for a
+fundamental character $\omega_2$ of level two. These are distinct
+since $p+1\nmid3$, and Frobenius exchanges them. Thus the reduction
+is absolutely irreducible.
+
+The inducing character is independent of
+$L$ for fixed sign, and the quadratic twist is trivial on the inducing
+subgroup. The traces therefore agree modulo $p$, giving physical
+congruence by Lemma~\ref{traces}.
+
+Suppose the traces agree modulo $p^2$. By Lemma~\ref{traces} the
+lattice reductions are isomorphic, hence remain so on
+$G_\infty=\operatorname{Gal}(\overline{\Q}_p/
+\Q_p(p^{1/p^\infty}))$, using compatible roots.
+By Kisin's theorem as stated in \cite[Theorem~5.4.1]{Liu}, each
+restricted lattice has a finite free module $\mathfrak M$ over
+$\Sfr=\Z_p[[u]]$ with $\varphi(u)=u^p$ and height at most three.
+Thus $(u-p)^3$ kills the cokernel of linearized Frobenius.
+The quotient $\mathfrak M/p^2$ realizes the restricted lattice
+modulo $p^2$ by the construction at the start of \cite[\S6]{Liu}
+applied to multiplication by $p^2$. Liu's torsion comparison
+\cite[Theorem~2.4.2 and Corollary~4.2.5(2)]{Liu} has loss zero here,
+since $er=1\cdot3<p-1$. Consequently the two free
+$\Sfr/p^2$-modules are isomorphic with Frobenius.
+
+At $u=0$ Frobenius becomes linear over $\Z_p$. Its trace on
+$\mathfrak M/u\mathfrak M$ is $a_s$ of \eqref{a}. Indeed the comparison following
+\cite[Theorem~5.4.1]{Liu}, with \cite[\S\S5.2--5.3]{Liu}, identifies
+\[
+ S[1/p]\otimes_{\varphi,\Sfr}\mathfrak M
+       \simeq S[1/p]\otimes_{\Q_p} D_s(L)
+\]
+with Frobenius, where $S$ is the completed divided power ring below.
+The rational identification is independent of the lattice by
+\cite[Corollary~4.2.6]{Liu}, since any two lattices are commensurable.
+Evaluation at zero commutes with Frobenius and its coefficient twist
+on $\Z_p$ is trivial. Thus the rational trace computes the integral
+one. Reducing the latter modulo $p^2$ would give
+$a_+\equiv a_-\pmod{p^2}$, impossible since
+$v(2p(p+1))=1$. At five the two traces are $30$ and $-30$.
+This proves Theorem~\ref{main}. \qed
+
+\section{Second proof via a filtered quotient}
+
+We construct the lattices explicitly. This proof uses neither the
+root tower nor the semistable reduction table. We use the small-weight
+theory of \cite[\S3.2]{BM} over $\Z_p$, valid up to $k=p-1$.
+A strongly divisible lattice $\M$ in the filtered module over $S[1/p]$
+gives a stable lattice $T$ in $V_s(L)$, and $T/p^nT$ is the realization
+of $\M/p^n\M$ \cite[Corollary~3.2.2.3(i) and Lemma~3.2.3.1]{BM}.
+The functor on the \emph{torsion} modules is fully faithful
+\cite[Lemma~3.2.2.1(iii)]{BM}. Thus a Galois isomorphism modulo $p^2$
+would preserve the filtration and the divided Frobenius.
+
+\subsection*{An integral basis}
+Write $E=u-p$. The ring $S$ consists of $\sum_{j\ge0} b_j E^j/j!$
+with $b_j\in\Z_p$ tending to zero. Write $F^iS$ for expansions
+starting in degree $i$. Use $\varphi(u)=u^p$, $N_S=-u\,d/du$ and
+the tensor product operators on $S[1/p]\otimes D_s(L)$. We have
+$\varphi(F^3S)\subset p^3 S$ and $c=\varphi(E)/p$ is a unit.
+Put $t=1/L\in p\Z_p$, $b=L e_2$ and
+\[
+ x=e_1+b,\qquad y=p^{-3}\varphi(x),\qquad
+ z=Nx=t b=\frac{t}{1-p}(s p^2y-px).
+\]
+Then $\varphi y=-x+a_s y$, $Ny=s z/p$ and $\varphi z=spz$.
+In particular $\M=Sx+Sy$ is stable under both operators.
+Set
+\[
+ \ell=E/p-E^2/(2p^2),\qquad w=x+\ell z.
+\]
+Since $z\in p^2\M$, $w$ is integral. Its $x$ coefficient is a unit,
+as its constant term in $E$ is one and positive divided powers lie
+in the maximal ideal of $S$. We claim
+\begin{equation}\label{fil}
+             F^3\M=S w+(F^3S)\M .
+\end{equation}
+Indeed, by the recursion in \cite[\S3.2.3]{BM}, a vector $f$ belongs
+to the rational third filtration step precisely when $f,Nf,N^2f$
+at $u=p$ all lie in $\Q_p x$. Since $Nw=(E^2/p^2)z$, $w$ passes
+these tests. In the basis $w,y$ the tests on the remaining multiple
+of $y$ successively kill its first three Taylor coefficients, as
+$N_SE$ at $p$ equals $-p$. Intersecting with $\M$ gives \eqref{fil}
+and saturation. The recursion also gives
+$F^1S\,N(F^3\M)\subset F^3\M$.
+
+On $F^3\M$ write $\varphi_3=p^{-3}\varphi$. Since
+$\varphi(\ell)=c-c^2/2$, we obtain
+\begin{equation}\label{images}
+ q=\frac{t\varphi(\ell)}{1-p}\in pS,\qquad
+ Y=\varphi_3(w)=(1+q)y-\frac{s q}{p}x,\qquad
+ \varphi_3(E^3y)=c^3(-x+a_s y).
+\end{equation}
+The two images generate $\M$, since after removing $c^3$ their
+determinant is $1+q-s q a_s/p=1-pq$. Divisibility on $(F^3S)\M$
+follows from that on $F^3S$. This verifies strong divisibility.
+
+\subsection*{The common reduction}
+Since $1+q$ is a unit, \eqref{images} gives a basis $x,Y$. Modulo $p$, $w$ is $A x$ with
+$A=1-pt\ell/(1-p)$, a unit with $\varphi(A)\equiv1\pmod p$.
+Hence the filtered part is generated by $x$ and $(F^3S)\M$ modulo $p$,
+and $\varphi_3(x)=Y$ there. Also
+\[
+ \varphi x\equiv0,\qquad \varphi Y\equiv-x,\qquad Nx\equiv NY\equiv0
+ \pmod{p\M}.
+\]
+Indeed $Y=y+q(y-sx/p)$ with $\varphi(y-sx/p)=-x+s p y$ and
+$N(y-sx/p)=0$. Although $y-sx/p$ has a denominator, $N_S q\in p^2S$
+by $N_S\varphi(\ell)=p\varphi(-1+E^2/p^2)$.
+The remaining values follow from
+$\varphi_3(fm)=(\varphi(f)/p^3)\varphi(m)$ for $f\in F^3S$, $m\in\M$.
+These are exactly the data of the simple crystalline reduction in
+the proof of \cite[Proposition~4.1.1(ii)]{BM} with $k=4$ and $\nu=0$.
+Its inertia exponents $3,3p$ give absolute irreducibility as above.
+This proves congruence modulo $p$ for our lattices.
+
+\subsection*{Where the second digit differs}
+Ordinary Frobenius is recoverable on $\M/p^2\M$ by
+$\varphi(m)=c^{-3}\varphi_3(E^3m)$. Specialize this torsion module
+along $S\to\Z/p^2\Z$ given by $u=0$. This commutes with
+Frobenius and makes it linear. Under this specialization $F^3S$
+vanishes, since $j-v_p(j!)\ge3$ for $j\ge3$.
+Also $\ell(0)=-3/2$ and $z\in p^2\M$, so \eqref{fil} maps to the
+line generated by $x$. Frobenius kills that line modulo $p^2$.
+We obtain the free rank-one quotient
+\[
+ \frac{\M\otimes_{S,\,u\mapsto0}\Z/p^2\Z}{\operatorname{im}(F^3\M)}
+    =(\Z/p^2\Z)\cdot[y],\qquad \varphi[y]=a_s[y],
+\]
+where $[y]$ denotes the class of $y$.
+This construction is preserved by every isomorphism of the torsion
+modules. At $p=5$ the scalars are $5$ and $20$ in $\Z/25\Z$.
+For every $p\ge5$ they differ by a nonzero multiple of $p$ modulo
+$p^2$. Full faithfulness excludes a Galois isomorphism of these
+lattices modulo $p^2$, and Lemma~\ref{traces} excludes trace congruence.
+Physical congruence for any lattices would imply trace congruence.
+This completes the second proof. \qed
+
+\medskip
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{BLL}
+\bibitem[BLL]{BLL}
+J. Bergdall, B. Levin and T. Liu,
+\emph{Reductions of 2-dimensional semi-stable representations with large
+$\LL$-invariant}, \href{https://arxiv.org/abs/2006.16294v2}{arXiv:2006.16294v2} (2022).
+\bibitem[BM]{BM}
+C. Breuil and A. M\'ezard,
+\href{https://www.imo.universite-paris-saclay.fr/~christophe.breuil/PUBLICATIONS/multiplicite.pdf}{\emph{Multiplicit\'es modulaires et repr\'esentations de
+$\mathrm{GL}_2(\Z_p)$ et de $\mathrm{Gal}(\overline{\Q}_p/\Q_p)$ en $\ell=p$}},
+with an appendix by G. Henniart, Duke Math. J. \textbf{115} (2002), 205--310.
+\bibitem[CG]{CG}
+A. Conti and P. M. Gr\"af,
+\emph{$\LL$-invariants and deep congruences between newforms},
+\href{https://arxiv.org/abs/2602.15211v1}{arXiv:2602.15211v1} (2026).
+\bibitem[Liu]{Liu}
+T. Liu, \href{https://www.numdam.org/item/ASENS_2007_4_40_4_633_0/}{\emph{Torsion $p$-adic Galois representations and a conjecture of Fontaine}},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{40} (2007), 633--674.
+\end{thebibliography}
+\end{document}

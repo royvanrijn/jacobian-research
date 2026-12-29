@@ -185588,7 +185588,7 @@
           "id": "ARITH-CONTI-GRAF-LOCAL",
           "title": "Counterexample to the Conti–Gräf local congruence conjecture",
           "state": "proved",
-          "scope": "CG-L. In the standard semistable normalization at k=4 and p≥5 every opposite-sign pair with both invariant valuations negative has exact Galois trace depth one. At five the parameters ±1/3125 satisfy v1 Conjecture 2.1 but fail modulo 25 instead of reaching 5⁶. The global conjecture is separate.",
+          "scope": "CG-L. In the standard semistable normalization at k=4 and p≥5 every opposite-sign pair of Qp parameters of negative valuation has exact trace and physical depth one. At five ±1/3125 satisfy the hypotheses of v1 Conjecture 2.1 but fail modulo 25 instead of reaching 5⁶. Global Conjecture 1.9 is separate.",
           "canonical_source": "arithmetic/CONTI_GRAF_LOCAL.md",
           "checker": null,
           "artifact_hash": null,
@@ -185604,11 +185604,16 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-              "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
-              "locator": "CG-L and its proof, (1)–(2) and the explicit denominator 3125"
+              "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
+              "locator": "CG-L, (1)–(2) and the second proof after CG-L2"
+            },
+            {
+              "path": "../unpublished/conti-graf-local/main.tex",
+              "sha256": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+              "locator": "main"
             }
           ],
-          "verification_note": "Internal proof. Uses the standard normalization of the filtered module. The finite obstruction does not use the Conti–Torti display. Independent review pending."
+          "verification_note": "Two internal proofs, by torsion Kisin comparison and by an explicit filtered quotient of a torsion Breuil module. Neither uses a deformation branch or modular computation. Independent review pending."
         },
         {
           "id": "ARITH-CONTI-GRAF-SEVENTEEN",
@@ -185630,7 +185635,7 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-              "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+              "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
               "locator": "CG-L4, complete signed bases, Sturm comparison and the two depth-six pairs"
             }
           ],
@@ -190051,7 +190056,7 @@
         {
           "node": "VERIFY-ARITH-CONTI-GRAF-LOCAL",
           "kind": "verification",
-          "question": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
+          "question": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, torsion filtered quotient at u=0, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
           "source": "arithmetic/CONTI_GRAF_LOCAL.md"
         },
         {
@@ -559030,7 +559035,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L1, Liu Theorems 2.4.2, 5.4.1, Corollary 4.2.5(2) and start of §6"
           }
         ],
@@ -559048,7 +559053,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L, BLL (1.1)–(1.2), Theorem 1.1 and the small-weight qualification"
           }
         ],
@@ -559057,7 +559062,7 @@
       {
         "id": "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
         "title": "Breuil–Mézard lattices and residual types in small even weight",
-        "scope": "BM §§3.2, 4.2.4, 4.3. Strongly divisible lattices and reduction compatibility for k<p, induced exterior and nonsplit reducible integral negative cases, sign and unit dependence. Ordinary residual description also in weight p+1 by Remark 4.3.2.2.",
+        "scope": "BM §§3.2, 4.1, 4.2.4, 4.3. For k<p, strongly divisible lattices, reduction compatibility and full faithfulness on torsion, crystalline reduction for ν=0, induced exterior and nonsplit reducible integral negative cases, sign and unit dependence. Ordinary residual description also in weight p+1 by Remark 4.3.2.2.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -559066,8 +559071,8 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
-            "locator": "CG-L2–CG-L4, BM §§3.1–3.2, 4.2.4 and 4.3"
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
+            "locator": "CG-L and CG-L2–CG-L4, BM §§3.1–3.2, Lemma 3.2.2.1(iii), Proposition 4.1.1(ii), §§4.2.4 and 4.3"
           }
         ],
         "evidence_type": "external_theorem"
@@ -559084,11 +559089,34 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L3, BM §5.2.3(viii), Proposition 5.2.4.1 and Theorem 5.3.1 proof (i)–(ii)"
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-LOCAL-TRACE",
+        "title": "From trace congruence to conjugacy of stable lattices",
+        "scope": "For two rank-two Zp lattices with absolutely irreducible reduction, equal Galois traces modulo pⁿ imply isomorphic reductions of the lattices modulo pⁿ for each n≥1.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/conti-graf-local/main.tex",
+            "sha256": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+            "locator": "traces"
+          },
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
+            "locator": "CG-L1, matrix trace pairing and matrix units"
+          }
+        ],
+        "evidence_type": "written_proof"
       },
       {
         "id": "ARITH-CONTI-GRAF-LOCAL-BOUND",
@@ -559102,7 +559130,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L1 and (2), restriction to the root tower and specialization at zero"
           }
         ],
@@ -559120,7 +559148,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L2, (3), divided Frobenius on w and the basis x,Y"
           }
         ],
@@ -559138,7 +559166,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L3, (4)–(6), nonsplit lattices and the individual BM branch"
           }
         ],
@@ -559156,7 +559184,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L4, last paragraph, and (6) applied to the shift by one"
           }
         ],
@@ -559174,7 +559202,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L4 table and exact comparison, and weight four at five"
           },
           {
@@ -559197,7 +559225,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L, Which signs and which traces, Conjecture 2.1 of v1"
           }
         ],
@@ -559217,7 +559245,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-A and the local class criterion (6)"
           }
         ],
@@ -559228,7 +559256,7 @@
       {
         "id": "VERIFY-ARITH-CONTI-GRAF-LOCAL",
         "title": "Audit the local obstruction and modular partners",
-        "scope": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
+        "scope": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, torsion filtered quotient at u=0, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -559237,19 +559265,24 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
             "locator": "CG-L and CG-L1–CG-L4"
           },
           {
             "path": "arithmetic/check_conti_graf_local.py",
             "sha256": "a89ac520ca05cf3936015ca68095bd50a5803f857940fd623a779c40d4cbc6ce",
             "locator": "Full checker"
+          },
+          {
+            "path": "../unpublished/conti-graf-local/main.tex",
+            "sha256": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+            "locator": "Theorem 1, both proofs including v(1/L)=1"
           }
         ],
         "evidence_type": "verification_task",
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments."
+        "next_action": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, torsion filtered quotient at u=0, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments."
       },
       {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
@@ -864341,14 +864374,15 @@
       {
         "id": "RULE-ARITH-CONTI-GRAF-LOCAL-BOUND",
         "premises": [
-          "EXT-ARITH-LIU-TORSION-COMPARISON"
+          "EXT-ARITH-LIU-TORSION-COMPARISON",
+          "ARITH-CONTI-GRAF-LOCAL-TRACE"
         ],
         "conclusion": "ARITH-CONTI-GRAF-LOCAL-BOUND",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L1 and (2), restriction to the root tower and specialization at zero"
         }
       },
@@ -864363,8 +864397,23 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L and its proof, (1)–(2) and the explicit denominator 3125"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL-FILTERED-QUOTIENT",
+        "premises": [
+          "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+          "ARITH-CONTI-GRAF-LOCAL-TRACE"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/conti-graf-local/main.tex",
+          "sha256": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+          "locator": "§2 and Lemma 1, §4 equations (4)–(5), common reduction and Frobenius on the filtered quotient at u=0"
         }
       },
       {
@@ -864377,7 +864426,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L2, (3), divided Frobenius on w and the basis x,Y"
         }
       },
@@ -864393,7 +864442,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L3, (4)–(6), nonsplit lattices and the individual BM branch"
         }
       },
@@ -864410,7 +864459,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L4, complete signed bases, Sturm comparison and the two depth-six pairs"
         }
       },
@@ -864425,7 +864474,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "locator": "CG-L4, last paragraph, and (6) applied to the shift by one"
         }
       },
@@ -983849,7 +983898,8 @@
             "https://arxiv.org/abs/2602.15211",
             "https://arxiv.org/pdf/2602.15211#page=2",
             "https://arxiv.org/pdf/2602.15211v1#page=4",
-            "https://arxiv.org/pdf/2602.15211v1#page=8"
+            "https://arxiv.org/pdf/2602.15211v1#page=8",
+            "https://arxiv.org/abs/2602.15211v1"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -983888,6 +983938,15 @@
                 "ARITH-CONTI-GRAF-SEVENTEEN",
                 "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS"
               ]
+            },
+            {
+              "path": "../unpublished/conti-graf-local/main.tex",
+              "locator": "bibitem CG — v1 pp. 4–6, 8. Definitions 1.3, 1.4, 1.6, the two Frobenius displays, Conjectures 1.9 and 2.1 and the quadratic twist",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-CONTI-GRAF-LOCAL-V1",
+                "ARITH-CONTI-GRAF-LOCAL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -983901,7 +983960,8 @@
           "urls": [
             "https://arxiv.org/pdf/2006.16294v2#page=1",
             "https://arxiv.org/pdf/2006.16294v2#page=2",
-            "https://arxiv.org/pdf/2006.16294v2#page=3"
+            "https://arxiv.org/pdf/2006.16294v2#page=3",
+            "https://arxiv.org/abs/2006.16294v2"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -983909,6 +983969,14 @@
             {
               "path": "arithmetic/CONTI_GRAF_LOCAL.md",
               "locator": "BLL §§1.1–1.3, (1.1)–(1.2), Theorem 1.1 with the BM exception and Table 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BLL-LARGE-INVARIANT"
+              ]
+            },
+            {
+              "path": "../unpublished/conti-graf-local/main.tex",
+              "locator": "bibitem BLL — (1.1), Theorem 1.1 and its attribution to BM for weight four at p≥5",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-BLL-LARGE-INVARIANT"
@@ -983925,7 +983993,8 @@
           "citation": "Tong Liu, Annales scientifiques de l’École normale supérieure 40 (2007), 633–674.",
           "urls": [
             "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0.pdf#page=22",
-            "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0.pdf#page=28"
+            "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0.pdf#page=28",
+            "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0/"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -983937,10 +984006,18 @@
               "nodes": [
                 "EXT-ARITH-LIU-TORSION-COMPARISON"
               ]
+            },
+            {
+              "path": "../unpublished/conti-graf-local/main.tex",
+              "locator": "bibitem Liu — Theorems 2.4.2, 5.4.1, Corollaries 4.2.5(2), 4.2.6, §§5.2–5.4 and the start of §6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LIU-TORSION-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected Theorems 2.4.2 and 5.4.1, proof of Corollary 4.2.5(2), §5.4 comparison and §6 reduction to torsion.",
+          "verification_basis": "Inspected Theorems 2.4.2 and 5.4.1, proof of Corollary 4.2.5(2), §5.4 comparison and §6 reduction to torsion. Checked Corollary 4.2.6 and the Frobenius base change of §§5.2–5.3.",
           "local_sources": []
         },
         {
@@ -983961,10 +984038,18 @@
                 "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
                 "EXT-ARITH-BREUIL-MEZARD-DISC"
               ]
+            },
+            {
+              "path": "../unpublished/conti-graf-local/main.tex",
+              "locator": "bibitem BM — Corollary 3.1.2.1(ii), Example 3.1.2.2(iv), §3.2, Lemma 3.2.2.1(iii), Corollary 3.2.2.3(i), Lemma 3.2.3.1, proof of Proposition 4.1.1(ii), Theorem 4.2.4.7(iii) and §4.3.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected BM Example 3.1.2.2, §§3.2 and 4.3, Proposition 4.2.4.6 and Theorem 4.2.4.7, §5.2.3(viii), Proposition 5.2.4.1 and the individual surjection in the proof of Theorem 5.3.1, where the one-variable calculation is left to the reader.",
+          "verification_basis": "Inspected BM Example 3.1.2.2, §§3.2 and 4.3, Proposition 4.2.4.6 and Theorem 4.2.4.7, §5.2.3(viii), Proposition 5.2.4.1 and the individual surjection in the proof of Theorem 5.3.1, where the one-variable calculation is left to the reader. Checked the torsion Hom isomorphism in Lemma 3.2.2.1(iii), reduction compatibility, and the explicit residual module in the proof of Proposition 4.1.1(ii).",
           "local_sources": []
         },
         {
@@ -1036290,14 +1036375,15 @@
             "ARITH-GREENBERG-CUBIC-DENSITY",
             "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
             "ARITH-HECKE-WATKINS-RANK",
-            "ARITH-COMPACT-TYPE-GORENSTEIN"
+            "ARITH-COMPACT-TYPE-GORENSTEIN",
+            "ARITH-CONTI-GRAF-LOCAL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "33f32486a7c21bb3c9de34023d01081cab660912a585b24541836e64ceb2d219",
+          "sha256": "cdfd0ff97f95af0c0d49ce17c8e2192a9496a897ffe07672984d33cd2ffe45ec",
           "unmapped_statements": []
         },
         {
@@ -1381805,6 +1381891,93 @@
           "statements": []
         },
         {
+          "path": "../unpublished/conti-graf-local/main.tex",
+          "sha256": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-CONTI-GRAF-LOCAL",
+            "ARITH-CONTI-GRAF-LOCAL-TRACE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+            "EXT-ARITH-BLL-LARGE-INVARIANT",
+            "EXT-ARITH-LIU-TORSION-COMPARISON"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [
+            {
+              "locator": "main",
+              "kind": "theorem",
+              "line": 55,
+              "title": "main",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "traces",
+              "kind": "lemma",
+              "line": 140,
+              "title": "traces",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL-TRACE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Theorem 1 and its two finite proofs of local depth one. Lemma 1 converts trace equality into a lattice isomorphism for absolutely irreducible reduction."
+        },
+        {
+          "path": "../unpublished/conti-graf-local/conti-graf-local.pdf",
+          "sha256": "c7e355aaf8a3bf6d67f81f9107de07aca50f7069809bf1500b0b48659e480aed",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-CONTI-GRAF-LOCAL",
+            "ARITH-CONTI-GRAF-LOCAL-TRACE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+            "EXT-ARITH-BLL-LARGE-INVARIANT",
+            "EXT-ARITH-LIU-TORSION-COMPARISON"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [],
+          "explanation": "Four-page review edition with the normalization, both proofs and bibliography."
+        },
+        {
+          "path": "../unpublished/conti-graf-local/README.md",
+          "sha256": "2636473e2572d8dbb14892697ab0b98b237d2fed69390eb081b6707b89fcda96",
+          "role": "documentation",
+          "claims": [
+            "ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [],
+          "explanation": "Scope, checks and review tasks for the local counterexample."
+        },
+        {
+          "path": "../unpublished/conti-graf-local/metadata.json",
+          "sha256": "b02fae64bf26f3e8ba27f9d3aff09dec6d8c1da08629a21847fdfc25967cc4ee",
+          "role": "documentation",
+          "claims": [
+            "ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [],
+          "explanation": "Review status, reproducible build and edition hashes."
+        },
+        {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
           "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
           "role": "manuscript",
@@ -1392333,7 +1392506,7 @@
         },
         {
           "path": "arithmetic/CONTI_GRAF_LOCAL.md",
-          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "sha256": "cb1d1cb66d38ca5559cf1ba8c861943ff5a5c2791f6f666fd533633b6e6e7f84",
           "role": "proof",
           "claims": [
             "ARITH-CONTI-GRAF-LOCAL",
@@ -1392342,7 +1392515,8 @@
             "ARITH-CONTI-GRAF-LOCAL-CLASS",
             "ARITH-CONTI-GRAF-SEVENTEEN",
             "ARITH-CONTI-GRAF-LOCAL-SHIFT",
-            "GOAL-ARITH-CONTI-GRAF-LOCAL-V1"
+            "GOAL-ARITH-CONTI-GRAF-LOCAL-V1",
+            "ARITH-CONTI-GRAF-LOCAL-TRACE"
           ],
           "dependencies": [
             "EXT-ARITH-LIU-TORSION-COMPARISON",
@@ -1392371,7 +1392545,7 @@
             {
               "locator": "Lemma CG-L1 (Frobenius bound).",
               "kind": "lemma",
-              "line": 78,
+              "line": 83,
               "title": "Lemma CG-L1 (Frobenius bound).",
               "nodes": [
                 "ARITH-CONTI-GRAF-LOCAL-BOUND"
@@ -1392381,7 +1392555,7 @@
             {
               "locator": "Lemma CG-L2 (Integral limit at weight four).",
               "kind": "lemma",
-              "line": 162,
+              "line": 168,
               "title": "Lemma CG-L2 (Integral limit at weight four).",
               "nodes": [
                 "ARITH-CONTI-GRAF-LOCAL-LIMIT"
@@ -1392391,7 +1392565,7 @@
             {
               "locator": "Proposition CG-L3 (One possible class).",
               "kind": "proposition",
-              "line": 251,
+              "line": 296,
               "title": "Proposition CG-L3 (One possible class).",
               "nodes": [
                 "ARITH-CONTI-GRAF-LOCAL-CLASS"
@@ -1392401,7 +1392575,7 @@
             {
               "locator": "Theorem CG-L4 (All modular points at \\(p=17,k=14\\)).",
               "kind": "theorem",
-              "line": 367,
+              "line": 412,
               "title": "Theorem CG-L4 (All modular points at \\(p=17,k=14\\)).",
               "nodes": [
                 "ARITH-CONTI-GRAF-SEVENTEEN"
@@ -1392411,7 +1392585,7 @@
             {
               "locator": "Conjecture CG-A (Local partners on the modular set).",
               "kind": "conjecture",
-              "line": 504,
+              "line": 549,
               "title": "Conjecture CG-A (Local partners on the modular set).",
               "nodes": [
                 "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS"
