@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 375 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 378 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70193,6 +70193,10 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
 
 **Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.
+
+**Authored scope assessment:** R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
+
+**Authored scope assessment:** T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -99542,6 +99546,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written injectivity of the divided-divisor map on norm-cube function classes and exact basis input CK2.
 
+### ARITH-THREE-POWER-COVER-STABILIZATION
+
+[A first-level test for stabilization in towers of cubic covers](arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md)
+
+**Exact scope:** For t=c u^(3^n) over a smooth curve over Q with simple boundary split over at most a quadratic extension of L=Q(ζ₉)⁺ and at least one L-rational boundary point, assume the first deck group fixes the L-rational Jacobian three-torsion. Injectivity of the first-level boundary map is equivalent to stabilization from level one. Any consecutive equality over L forces subsequent equality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written invariant-divisor proof and cyclotomic descent to exponent two or three. Equality over Q alone is insufficient for this test.
+
+### ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR
+
+[The marked octic has three-rank four after every iterated cubing](arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md)
+
+**Exact scope:** For the MO1 octic at c u^(3^n), every n≥1 and nonzero rational c, the Jacobian three-torsion over Q and Q(ζ₉)⁺ consists of the same four inherited directions. Every norm-cube function with divisor divisible by three is in their span modulo cubes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 reductions at 89 and 17 and replay of CK2. The argument for all scales and levels is written.
+
+### ARITH-LYW-THREE-POWER-COVER-RANK-FIVE
+
+[The Levin–Yan–Wiljanen decic has three-rank five throughout translated cubic towers](arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md)
+
+**Exact scope:** For the LY1 decic at b+c u^(3^n) with rational b divisible by 179 in Z₁₇₉, nonzero rational c and n≥1, the Jacobian three-rank is exactly five over Q and Q(ζ₉)⁺. The five divided divisors give a basis. For c=−2a the valuation loss is zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 certificate at 179 and Python 3.12.3 with SymPy 1.14.0 for the LY1–LY2 inputs. This does not resolve the unit loss in real quadratic specializations.
+
 ### ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER
 
 [Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility](arithmetic/MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md)
@@ -115412,6 +115458,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Direct cohomological proof with unramified Artin reciprocity and Kummer theory. Includes a derivation of the reflection inequalities. The size estimates up to constants also follow by quadratic base change from Česnavičius.
 
+### ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND
+
+[Split-prime correction to the Mordell rank bound](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
+
+**Exact scope:** For rational k with k and −3k nonsquares, rank of y²=x³+k is at most r(k)+r(−3k)+1+b_k+b_{−27k}, where b counts relations modulo three among the indicated split prime classes. For k=d³ with d signed squarefree, the correction is at most one if d≡1 mod 4 and zero otherwise.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written descent. The fixed twist implication also follows from the uniform Selmer comparison. Neither unboundedness nor priority is claimed.
+
+### ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS
+
+[Optimal valuation loss on quadratic specializations](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
+
+**Exact scope:** For a smooth hyperelliptic double cover of the rational line over Q of genus g≥2, M(C) is the rational Jacobian three-rank minus the minimum rank of the local valuation rows. The kernel dimension is at most M(C) and is attained with injective evaluation on ≫ X^(1/(g+1))/(log X)^2 distinct quadratic fields of discriminant size ≤X of each attainable sign. Both mirror ranks are then at least M(C)−1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written local and thin-set argument using Kulkarni–Levin Theorem 1.2. The ceiling applies to marked evaluations only.
+
 ### ARITH-HECKE-THREE-NEAR-COMPANIONS
 
 [Mazur–Rubin at three for the twist by two is equivalent to an unbounded class-rank gap](arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md)
@@ -125783,6 +125857,9 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR** (mathematical; open): For E/Q given by y²=x³+16 and E^(2), three-Selmer near-companionship over Q implies isomorphic three-torsion. Since the invariant dimensions differ, the task is to disprove near-companionship for this pair.
 - **GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP** (mathematical; open): Over rational squareclasses d, the absolute difference of the three-ranks of the class groups at d and 2d is unbounded.
 - **GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS** (mathematical; open): For each sign the three-ranks of ordinary class groups of quadratic fields of that sign are unbounded.
+- **VERIFY-ARITH-THREE-RANK-GROWTH** (verification; open): Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.
+- **GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK** (mathematical; open): Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.
+- **GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK** (mathematical; open): Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?
 - **VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS** (verification; open): Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison.
 - **VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS** (verification; open): Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker.
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT** (mathematical; open): Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?
@@ -126219,6 +126296,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL — mathematical; open.** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_PRYM_THETA.md)
 - **VERIFY-ARITH-WEIL-PRYM — verification; open.** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md)
+- **GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS — mathematical; open.** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
+- **GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK — mathematical; open.** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
+- **GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK — mathematical; open.** [Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
+- **VERIFY-ARITH-THREE-RANK-GROWTH — verification; open.** [Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.](arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md)
 
 ## Combinatorics
 

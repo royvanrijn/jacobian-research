@@ -2104,6 +2104,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The rational three-torsion of a cubic Prym is controlled by its boundary divisor pushforwards | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | The marked genus-eleven cubic cover has exactly the four known rational three-torsion directions | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | All globally cube-divisible cubic norm functions on the marked cover lie in the four marked directions | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
+| A first-level test for stabilization in towers of cubic covers | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
+| The marked octic has three-rank four after every iterated cubing | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
+| The Levin–Yan–Wiljanen decic has three-rank five throughout translated cubic towers | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
 | Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | A fixed rational function on the marked cubic cover cannot give a fifth virtual class on a positive proportion | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | Virtuality imposes exact power valuations on the binary forms of the divisor fibers | Internal result | proved | [Source](QUADRATIC_VIRTUALITY_BINARY_FORM_POWER_OBSTRUCTIONS.md) |
@@ -3232,6 +3235,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Higher Selmer rank separation for reducible two-torsion | Internal result | proved | [Source](HECKE_REDUCIBLE_HIGHER_SELMER.md) |
 | Two-power Selmer near-companions detect the next division level over number fields | Internal result | proved | [Source](HECKE_REDUCIBLE_HIGHER_SELMER.md) |
 | Full three-Selmer dimensions of rational twists with a three-isogeny | Internal result | proved | [Source](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md) |
+| Split-prime correction to the Mordell rank bound | Internal result | proved | [Source](QUADRATIC_THREE_RANK_GROWTH.md) |
+| Optimal valuation loss on quadratic specializations | Internal result | proved | [Source](QUADRATIC_THREE_RANK_GROWTH.md) |
 | Mazur–Rubin at three for the twist by two is equivalent to an unbounded class-rank gap | Internal result | proved | [Source](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md) |
 | Bounded average size of the full three-Selmer group in rational three-isogeny twist families | Internal result | proved | [Source](HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md) |
 | Exact local Kummer equations and the bound sel2 ≤ 1+d+h2+t+r−b | Internal result | proved | [Source](HECKE_WATKINS_SPLIT_PRIMES.md) |
@@ -3722,7 +3727,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral Hodge classes on very general triple-cover Pryms | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 | Integral transport on the fourfold and sixfold Prym lattices | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 
-**Computed obligations:** 377 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 380 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4027,6 +4032,8 @@ Scope limits:
 - For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 - An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
 - On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.
+- R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
+- T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 
 Tracked obligations (computed states):
 
@@ -4330,5 +4337,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
 - **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](WEIL_PRYM_THETA.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
 - **verification / open:** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](WEIL_PRYM_THETA.md) — VERIFY-ARITH-WEIL-PRYM
+- **mathematical / open:** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS
+- **mathematical / open:** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK
+- **mathematical / open:** [Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK
+- **verification / open:** [Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.](HYPERELLIPTIC_THREE_POWER_COVERS.md) — VERIFY-ARITH-THREE-RANK-GROWTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

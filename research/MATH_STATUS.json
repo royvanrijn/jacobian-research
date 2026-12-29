@@ -140534,6 +140534,93 @@
           "artifact_hash": null
         },
         {
+          "id": "ARITH-THREE-POWER-COVER-STABILIZATION",
+          "title": "A first-level test for stabilization in towers of cubic covers",
+          "state": "proved",
+          "scope": "For t=c u^(3^n) over a smooth curve over Q with simple boundary split over at most a quadratic extension of L=Q(ζ₉)⁺ and at least one L-rational boundary point, assume the first deck group fixes the L-rational Jacobian three-torsion. Injectivity of the first-level boundary map is equivalent to stabilization from level one. Any consecutive equality over L forces subsequent equality.",
+          "canonical_source": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written invariant-divisor proof and cyclotomic descent to exponent two or three. Equality over Q alone is insufficient for this test.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+              "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+              "locator": "Proposition T1 and its consequence"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR",
+          "title": "The marked octic has three-rank four after every iterated cubing",
+          "state": "proved",
+          "scope": "For the MO1 octic at c u^(3^n), every n≥1 and nonzero rational c, the Jacobian three-torsion over Q and Q(ζ₉)⁺ consists of the same four inherited directions. Every norm-cube function with divisor divisible by three is in their span modulo cubes.",
+          "canonical_source": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "checker": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+          "artifact_hash": "sha256:1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 reductions at 89 and 17 and replay of CK2. The argument for all scales and levels is written.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+              "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+              "locator": "Theorem T2"
+            },
+            {
+              "path": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+              "sha256": "1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+              "locator": "Exact reduction inputs and order-three independence tests"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE",
+          "title": "The Levin–Yan–Wiljanen decic has three-rank five throughout translated cubic towers",
+          "state": "proved",
+          "scope": "For the LY1 decic at b+c u^(3^n) with rational b divisible by 179 in Z₁₇₉, nonzero rational c and n≥1, the Jacobian three-rank is exactly five over Q and Q(ζ₉)⁺. The five divided divisors give a basis. For c=−2a the valuation loss is zero.",
+          "canonical_source": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "checker": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+          "artifact_hash": "sha256:1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 certificate at 179 and Python 3.12.3 with SymPy 1.14.0 for the LY1–LY2 inputs. This does not resolve the unit loss in real quadratic specializations.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+              "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+              "locator": "Theorem T3"
+            },
+            {
+              "path": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+              "sha256": "1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+              "locator": "Exact reduction inputs and order-three independence tests"
+            },
+            {
+              "path": "arithmetic/verify_lyw_degree_ten_mirror_slice.py",
+              "sha256": "297a922208fd949a7fd0e6a0d8df62998cf7c253c4c09f4cee6b8e884bd022d3",
+              "locator": "F_COEFFS and Y_COEFFS imported by the tower checker"
+            }
+          ]
+        },
+        {
           "id": "ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER",
           "title": "Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility",
           "state": "proved",
@@ -168790,6 +168877,54 @@
           ]
         },
         {
+          "id": "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND",
+          "title": "Split-prime correction to the Mordell rank bound",
+          "state": "proved",
+          "scope": "For rational k with k and −3k nonsquares, rank of y²=x³+k is at most r(k)+r(−3k)+1+b_k+b_{−27k}, where b counts relations modulo three among the indicated split prime classes. For k=d³ with d signed squarefree, the correction is at most one if d≡1 mod 4 and zero otherwise.",
+          "canonical_source": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written descent. The fixed twist implication also follows from the uniform Selmer comparison. Neither unboundedness nor priority is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+              "locator": "Proposition R1 and (1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+          "title": "Optimal valuation loss on quadratic specializations",
+          "state": "proved",
+          "scope": "For a smooth hyperelliptic double cover of the rational line over Q of genus g≥2, M(C) is the rational Jacobian three-rank minus the minimum rank of the local valuation rows. The kernel dimension is at most M(C) and is attained with injective evaluation on ≫ X^(1/(g+1))/(log X)^2 distinct quadratic fields of discriminant size ≤X of each attainable sign. Both mirror ranks are then at least M(C)−1.",
+          "canonical_source": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written local and thin-set argument using Kulkarni–Levin Theorem 1.2. The ceiling applies to marked evaluations only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+              "locator": "Theorem R2 and (2)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-THREE-NEAR-COMPANIONS",
           "title": "Mazur–Rubin at three for the twist by two is equivalent to an unbounded class-rank gap",
           "state": "proved",
@@ -184824,6 +184959,30 @@
           "kind": "verification",
           "question": "Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.",
           "source": "arithmetic/WEIL_PRYM_THETA.md"
+        },
+        {
+          "node": "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+          "kind": "mathematical",
+          "question": "Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.",
+          "source": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md"
+        },
+        {
+          "node": "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
+          "kind": "mathematical",
+          "question": "Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?",
+          "source": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md"
+        },
+        {
+          "node": "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+          "kind": "mathematical",
+          "question": "Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.",
+          "source": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-THREE-RANK-GROWTH",
+          "kind": "verification",
+          "question": "Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.",
+          "source": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md"
         }
       ],
       "scope_notes": [
@@ -185126,7 +185285,9 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six."
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.",
+        "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
+        "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -185480,6 +185641,9 @@
         "GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR",
         "GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP",
         "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "VERIFY-ARITH-THREE-RANK-GROWTH",
+        "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+        "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
         "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
         "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT",
@@ -424500,9 +424664,14 @@
             "path": "arithmetic/MARKED_OCTIC_COMMON_FIELD_BRANCH_OBSTRUCTION.md",
             "sha256": "a1355827b25013213251f91dd18b36a10e80a217b93881309cef7f3bbdae0554",
             "locator": "BF2–BF3, restrictions on the rational common-field route on the BS4 slices"
+          },
+          {
+            "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+            "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+            "locator": "T2, obstruction for every scaled iterated cubing"
           }
         ],
-        "next_action": "Seek field-dependent classes, thinner parameter families or a different cover. A common-field construction from the two inequivalent admissible covers must prove infinitude, extra independence and the required local conditions; changing scale or trying another fixed list on the same covers cannot close the generic route. On the two inequivalent BS4 covers, BF2–BF3 exclude quadratic towers and maps of degree below twelve from this common-field route. This restriction leaves thin arithmetic families and higher degrees open."
+        "next_action": "T2 excludes generic growth through iterated cubings of the same parameter. Seek field-dependent classes, thinner parameter families or a different cover. A common-field construction from the two inequivalent admissible covers must prove infinitude, extra independence and the required local conditions; changing scale or trying another fixed list on the same covers cannot close the generic route. On the two inequivalent BS4 covers, BF2–BF3 exclude quadratic towers and maps of degree below twelve from this common-field route. This restriction leaves thin arithmetic families and higher degrees open."
       },
       {
         "id": "GAP-ARITH-MARKED-OCTIC-MARKED-SPACE-AVOIDS-UNIT-LINE",
@@ -535739,9 +535908,89 @@
             "path": "arithmetic/HECKE_THREE_SELMER_QUADRATIC_CLASS_GROUPS.md",
             "sha256": "608844b54f9a3c54e2049253cb9f9abe364d48d66b335fa5b2b5b68d1091439b",
             "locator": "Proposition (Uniform comparison) and Theorem (The fixed multiplier two)"
+          },
+          {
+            "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+            "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+            "locator": "R1–R3, two sufficient conditions"
           }
         ],
-        "next_action": "By the comparison it suffices to prove unbounded three-Selmer dimensions in any one fixed rational three-isogeny twist family. The doubling gap is stronger than needed."
+        "next_action": "Seek unbounded twist rank for a single three-isogeny curve, or hyperelliptic Jacobians with unbounded rank left after local valuation conditions. Unbounded three-Selmer dimension also suffices. The doubling gap is stronger than needed."
+      },
+      {
+        "id": "VERIFY-ARITH-THREE-RANK-GROWTH",
+        "title": "Audit quadratic three-rank growth and stabilization",
+        "scope": "Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+            "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+            "locator": "R1–R3"
+          },
+          {
+            "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+            "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+            "locator": "T1–T3"
+          },
+          {
+            "path": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+            "sha256": "1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+            "locator": "Finite field certificates"
+          }
+        ],
+        "next_action": "Check T1 for a conjugate pair and the infinity class in the 179 certificate. Check the real-unit loss separately."
+      },
+      {
+        "id": "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+        "title": "Unbounded rank after local valuation conditions",
+        "scope": "Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+            "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+            "locator": "R3, sufficient growth conditions"
+          },
+          {
+            "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+            "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+            "locator": "Theorems T2 and T3, excluded constructions"
+          }
+        ],
+        "next_action": "Seek varying branch fibres or a different family. Scaled cubings of MO1 and the translated LY1 covers in T3 have bounded three-ranks."
+      },
+      {
+        "id": "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
+        "title": "Unbounded twist ranks for one fixed rational three-isogeny curve",
+        "scope": "Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+            "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+            "locator": "R3, sufficient growth conditions"
+          }
+        ],
+        "next_action": "For y²=x³+1 seek arbitrarily large independent sets on y²=x³+d³ for a common squarefree d per set. Large Selmer dimension alone does not give the points."
       },
       {
         "id": "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
@@ -838692,6 +838941,114 @@
         }
       },
       {
+        "id": "RULE-THREE-VALUATION-GROWTH-TO-UNBOUNDED-CLASS-RANKS",
+        "premises": [
+          "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+        ],
+        "conclusion": "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+          "locator": "R3(2), fixing one curve at each target rank"
+        }
+      },
+      {
+        "id": "RULE-THREE-TWIST-RANK-TO-UNBOUNDED-CLASS-RANKS",
+        "premises": [
+          "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+          "EXT-ARITH-MILNE-MORDELL-WEIL"
+        ],
+        "conclusion": "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+          "locator": "Fixed-curve Kummer injection and R3(1), reflection for both signatures"
+        }
+      },
+      {
+        "id": "RULE-LYW-THREE-POWER-COVER-RANK",
+        "premises": [
+          "ARITH-THREE-POWER-COVER-STABILIZATION",
+          "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+        ],
+        "conclusion": "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+          "locator": "T3, conjugate boundary pair, reduction at 179 and simultaneous zero valuation rows"
+        }
+      },
+      {
+        "id": "RULE-OCTIC-THREE-POWER-COVER-RANK",
+        "premises": [
+          "ARITH-THREE-POWER-COVER-STABILIZATION",
+          "ARITH-MARKED-OCTIC-CUBIC-COVER-EXACT-RATIONAL-THREE-TORSION",
+          "ARITH-MARKED-OCTIC-CUBIC-COVER-NORM-FUNCTIONS-EXHAUSTED",
+          "ARITH-MARKED-OCTIC-BOUNDARY-DIVISOR-EXACT-ODD-PRIME-ORDER"
+        ],
+        "conclusion": "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+          "locator": "T2, two sign quotients and nondivisibility at 17 and 89"
+        }
+      },
+      {
+        "id": "RULE-THREE-COVER-CYCLOTOMIC-STABILIZATION",
+        "premises": [
+          "ARITH-CUBIC-PRYM-RATIONAL-THREE-TORSION-RAMIFICATION-DIVISOR-CRITERION"
+        ],
+        "conclusion": "ARITH-THREE-POWER-COVER-STABILIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+          "locator": "T1, extension of the invariant-divisor argument and the operator D"
+        }
+      },
+      {
+        "id": "RULE-THREE-LOCAL-ROWS-TO-QUADRATIC-SPECIALIZATION",
+        "premises": [
+          "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+        ],
+        "conclusion": "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+          "locator": "R2, norm-one functions, the trace cubics and reflection"
+        }
+      },
+      {
+        "id": "RULE-MORDELL-THREE-SPLIT-VALUATIONS",
+        "premises": [
+          "EXT-ARITH-MILNE-MORDELL-WEIL",
+          "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON"
+        ],
+        "conclusion": "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+          "locator": "R1, two cokernels and the relations among split prime classes"
+        }
+      },
+      {
         "id": "RULE-HECKE-RESOLVE-RATIONAL-TWO-TORSION-TWISTS",
         "premises": [
           "ARITH-HECKE-ALL-TWO-POWER-NEAR-COMPANIONS",
@@ -913919,6 +914276,15 @@
                 "EXT-ARITH-LV-JACOBIAN-FROBENIUS",
                 "ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "locator": "R1, I Theorem 16.7 for elliptic curves over Q",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-MORDELL-WEIL",
+                "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND"
+              ]
             }
           ],
           "resource_type": "book",
@@ -943759,6 +944125,23 @@
               "nodes": [
                 "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "locator": "R3, comparison with Theorems 2, 3 and 5",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+              ]
+            },
+            {
+              "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+              "locator": "T3, Theorem 9 and its proof, coefficients and unshifted first cover",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
+                "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -947271,6 +947654,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "locator": "R2, Theorem 1.2 and §3 after imposing local balls and removing the trace covers",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+                "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
               ]
             }
           ],
@@ -993066,6 +993458,14 @@
                 "ARITH-GU-LI-TWISTS-CASSELS-TATE",
                 "ARITH-GU-LI-ISOGENY-EXPONENT"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "locator": "R1, comparison with Theorem 3 and the finite example in Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND"
+              ]
             }
           ]
         },
@@ -997387,6 +997787,48 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-WEIL-EIGHT-INTEGRAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-TOP-THREE-RANK",
+          "title": "Descent by 3-isogeny and 3-rank of quadratic fields",
+          "citation": "Jaap Top, September 1991 author copy, §§4–5.",
+          "urls": [
+            "https://www.math.rug.nl/~top/3rank.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+              "locator": "R1, comparison with Lemma 4.1 and §5, second example",
+              "role": "context",
+              "nodes": [
+                "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-RASMUSSEN-TAMAGAWA-CYCLIC-COVERS",
+          "title": "Cyclic Covers and Ihara’s Question",
+          "citation": "Christopher Rasmussen and Akio Tamagawa, arXiv:1803.08524, Theorem B and introduction.",
+          "urls": [
+            "https://arxiv.org/pdf/1803.08524"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+              "locator": "Evidence and scope, projective-line comparison only",
+              "role": "context",
+              "nodes": [
+                "ARITH-THREE-POWER-COVER-STABILIZATION"
               ]
             }
           ]
@@ -1370755,6 +1371197,139 @@
           ],
           "statements": [],
           "explanation": "Finite exterior algebra, saturation and scalar norm checks. No proof of geometric realization or genericity."
+        },
+        {
+          "path": "arithmetic/QUADRATIC_THREE_RANK_GROWTH.md",
+          "sha256": "1258b83f85d2d4aa7055542d21caade32eed18e1b1aca9a9560d55ea0e7fb761",
+          "role": "proof",
+          "claims": [
+            "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-THREE-SELMER-CLASS-COMPARISON",
+            "EXT-ARITH-MILNE-MORDELL-WEIL",
+            "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+            "ARITH-GENUS-THREE-INDEPENDENT-TWO-AND-FIVE-VIRTUAL-UNIT-OBSTRUCTIONS",
+            "ARITH-MARKED-OCTIC-REAL-CLASS-RANK-TWO-IMAGINARY-MIRROR-RANK-THREE",
+            "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+            "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR",
+            "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
+          ],
+          "gaps": [
+            "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
+            "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+            "VERIFY-ARITH-THREE-RANK-GROWTH"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition R1 (Mordell descent).",
+              "kind": "proposition",
+              "line": 52,
+              "title": "Proposition R1 (Mordell descent).",
+              "nodes": [
+                "ARITH-MORDELL-SPLIT-PRIME-RANK-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem R2 (optimal valuation loss).",
+              "kind": "theorem",
+              "line": 198,
+              "title": "Theorem R2 (optimal valuation loss).",
+              "nodes": [
+                "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary R3 (sufficient growth conditions).",
+              "kind": "corollary",
+              "line": 246,
+              "title": "Corollary R3 (sufficient growth conditions).",
+              "nodes": [
+                "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
+                "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+                "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Descent with a split-prime correction and exact minimum valuation loss on the rational parameter line. Both growth hypotheses are open."
+        },
+        {
+          "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
+          "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
+          "role": "proof",
+          "claims": [
+            "ARITH-THREE-POWER-COVER-STABILIZATION",
+            "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR",
+            "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
+          ],
+          "dependencies": [
+            "ARITH-CUBIC-PRYM-RATIONAL-THREE-TORSION-RAMIFICATION-DIVISOR-CRITERION",
+            "ARITH-MARKED-OCTIC-CUBIC-COVER-EXACT-RATIONAL-THREE-TORSION",
+            "ARITH-MARKED-OCTIC-BOUNDARY-DIVISOR-EXACT-ODD-PRIME-ORDER",
+            "ARITH-MARKED-OCTIC-CUBIC-COVER-NORM-FUNCTIONS-EXHAUSTED",
+            "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-THREE-RANK-GROWTH",
+            "GAP-ARITH-MARKED-OCTIC-FIFTH-INDEPENDENT-VIRTUAL-CLASS",
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition T1 (stabilization test).",
+              "kind": "proposition",
+              "line": 42,
+              "title": "Proposition T1 (stabilization test).",
+              "nodes": [
+                "ARITH-THREE-POWER-COVER-STABILIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem T2.",
+              "kind": "theorem",
+              "line": 127,
+              "title": "Theorem T2.",
+              "nodes": [
+                "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem T3.",
+              "kind": "theorem",
+              "line": 219,
+              "title": "Theorem T3.",
+              "nodes": [
+                "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "A boundary test over the real cubic cyclotomic field and exact stabilization for the marked octic and translated decic."
+        },
+        {
+          "path": "arithmetic/verify_hyperelliptic_three_power_covers.py",
+          "sha256": "1eaec5e8fcb2c73d4453bed27b177c9afbdb3c8b2d700547592a8810edd9fd04",
+          "role": "evidence",
+          "claims": [
+            "ARITH-OCTIC-THREE-POWER-COVER-RANK-FOUR",
+            "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
+          ],
+          "dependencies": [
+            "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-THREE-RANK-GROWTH"
+          ],
+          "statements": [],
+          "explanation": "Finite reduction orders and independent generators at 17, 89 and 179. Inputs include the LY1 arrays."
         }
       ]
     },
