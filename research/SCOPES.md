@@ -130003,6 +130003,8 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 
 Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
+Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -130469,6 +130471,48 @@ Several moving primes give all minors of a uniform binary matrix. A common cutof
 
 **Verification limits:** Direct counts for all 64 entries of the dimension-three table and all 300 pairs of the dimension-four example. The 256 readings of the latter use six-vertex determinants and the matching rule. Internal checks only.
 
+### COMB-BINARY-COMPLEMENT-MARKER
+
+[A complement marker for minimal binary codes](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For every minimal binary linear [n,k] code C with k at least one, adjoining the all-ones vector to (C,0) gives an [n+1,k+1] code of distance at least k. Thus m(k,2) ≥ n₂(k+1,k)−1 for the ordinary shortest length n₂.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The support columns span the ambient space and the zero columns span a hyperplane. This works for either parity and with zero or repeated columns.
+
+### COMB-BINARY-MARKED-WEIGHTS
+
+[Weight proofs for binary minimal lengths in dimensions ten through twelve](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For unrestricted binary linear minimal codes, m(10,2)=29, m(11,2)≥32 and m(12,2)≥35. The argument excludes the marked codes needed after removing repetitions, without invoking an ordinary distance table.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The dual counts and quadratic sums give contradictions including the zero-column cases at lengths 28 and 34. Exact rational checks of all identities and the 1023 hyperplanes of the length-29 witness. No external classification is used for these three bounds.
+
+### COMB-BINARY-MARKER-TABLE
+
+[Consequences of ordinary distance exclusions for minimal lengths](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** Excluding binary linear [41,14,14] codes implies m(13,2)≥40 and m(14,2)≥42. The tabulated inequality d₂(35,17)≤8 implies m(17,2)≥52. The test retains the lower bounds 45 and 47 in dimensions 15 and 16 of Chubenko and Kurz, Table 2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Checked all 17 rows with the stated inputs. Bouyuklieva and Bouyukliev, Proposition 2, is used without rerunning the classification. The dimension-17 implication uses Grassl’s bound. The underlying Jaffe preprint was unavailable. No claim of priority or of sharpness in dimensions 11–17.
+
 ### COMB-BINARY-MINIMAL-TEN
 
 [The shortest minimal binary code of dimension ten has length 29](combinatorics/THETA_DIMENSION_TEN.md)
@@ -130481,7 +130525,7 @@ Several moving primes give all minors of a uniform binary matrix. A common cutof
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Adjoining the all-ones word and extending by parity would contradict Jaffe. The internal proof separately excludes the needed case by a covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.
+**Verification limits:** Proposition 4.3 gives a weight proof using the complement marker. The note gives the reduction to Jaffe and a separate covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.
 
 ### COMB-THETA-POOL-TEN
 
@@ -131551,6 +131595,7 @@ Several moving primes give all minors of a uniform binary matrix. A common cutof
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
 |---|---|---|---|---|
+| COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |

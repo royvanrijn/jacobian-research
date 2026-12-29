@@ -4,7 +4,7 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound.",
+  "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. By marking the complement coset we obtain the exact minimum 29 for dimension ten and lower bounds 32 and 35 for dimensions eleven and twelve. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-29",
@@ -12,26 +12,27 @@
   "pdf": "paper.pdf",
   "source_bundle": "source.zip",
   "build": "SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "One integral cusp form of weight $3/2$ and level $1724$ realizes\nthe uniform distribution on every binary linear code. Each coordinate\nreads one bit of a Fourier coefficient at a squarefree index, with the\nsame prime varying in every coordinate. For dimension at most $h$ the\nfixed primes can be chosen before the code or its length. For $h\\ge3$\nthe minimum number of fixed primes equals the shortest length of a\nminimal binary code of dimension $h$. Optimizing separately, the least\npossible maximum number of prime factors per index is\n$2\\lceil3h/4\\rceil$ for $h\\ge2$. The coefficient bit counts perfect\nmatchings modulo two. Expanding at the moving vertex gives linear\nforms in a uniformly distributed column of adjacencies. Several\nmoving primes give a uniform binary matrix and all its minors.\nWith no edges among them, twice the corank of each square submatrix\nis the two-Selmer dimension of the corresponding twist. We prove\nthe joint law even with a common prime bound.",
+  "abstract": "One integral cusp form of weight $3/2$ and level $1724$ realizes\nthe uniform distribution on every binary linear code. Each coordinate\nreads one bit of a Fourier coefficient at a squarefree index, with the\nsame prime varying in every coordinate. For dimension at most $h$ the\nfixed primes can be chosen before the code or its length. For $h\\ge3$\nthe minimum number of fixed primes equals the shortest length of a\nminimal binary code of dimension $h$. By marking the complement\ncoset and testing the resulting weight distribution we obtain\n$m(10,2)=29$, $m(11,2)\\ge32$ and $m(12,2)\\ge35$.\nOptimizing separately, the least\npossible maximum number of prime factors per index is\n$2\\lceil3h/4\\rceil$ for $h\\ge2$. The coefficient bit counts perfect\nmatchings modulo two. Expanding at the moving vertex gives linear\nforms in a uniformly distributed column of adjacencies. Several\nmoving primes give a uniform binary matrix and all its minors.\nWith no edges among them, twice the corank of each square submatrix\nis the two-Selmer dimension of the corresponding twist. We prove\nthe joint law even with a common prime bound.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and primary-source review, isolated PDF-only reading, exact SageMath and PARI/GP checks, clean archive rebuild and visual review of all 19 pages. See README.md.",
+    "scope": "Internal proof and literature review, PDF-only reading followed by clarification, exact SageMath and PARI/GP checks including marker weight identities and all 17 table comparisons, clean archive rebuild and visual review of all 21 pages. See README.md.",
     "sha256": {
-      "main.tex": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
-      "paper.pdf": "af1b9c85b8ee484ce401a9e299730164c3cf481d66c8717ea5a41d75100b5069",
+      "main.tex": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+      "paper.pdf": "4fcbf4a253960bdc16107028952fdfeb2f76c42284af65d77d370139405e0a03",
       "symbols.gp": "16c5eb83985881f1f6d43dfa77d7f543fa65cbdd6a95771d0137729e864ed3f7",
-      "verify.py": "1287911ba3e9febe8f22ebf8409db206a6c9a0abdf7b3559c4484f5482f91226",
-      "REPRODUCE.md": "ff108c2e525786156e441b9c7ae2c4bff59c90ca6de7b6d19ba855b085fe45c1",
-      "LITERATURE.md": "2dd94eed454af3643e5c8dd7d185ac03fb436cbb865ec9c0377aa142a0a0ba0b",
-      "source.zip": "2deab029c8caad71bbd2b28113226f173b4d83137ab1fefe97bd3d33b5d09a0c",
-      "README.md": "94c8cd3338179e9b2642b5c4b26f8039cb6bfc44c8441f5bf910c069036ef1a2"
+      "verify.py": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
+      "REPRODUCE.md": "c649fef466958e5ab5420b2aa9c7e2d91f771906cf293cfe039c1841965cba6e",
+      "LITERATURE.md": "0675c8195e837fccab8f26c5b98a05496091b6a144284a67fd1c8d41bce7af1b",
+      "source.zip": "9501064e66cc5c3b7a51e73a67c880a0c4a6afca742bff9e6fb8235ff362e16e",
+      "README.md": "47a28eb969a51cfb43ae16021c030b9766598ecbd3b338f4a6c23465961e2b80"
     },
-    "limits": "The two optima are separate. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review, priority claim, submission or deposit."
+    "limits": "The two optima are separate. Dimensions 13 and 14 use a published exclusion without replay of its enumeration. The dimension-17 bound uses the tabulated distance bound at length 35 and dimension 17. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review, priority claim, submission or deposit."
   },
   "next_steps": [
     "Seek specialist review of the local indices, Selmer specialization and Kato component in Appendix A.",
     "Obtain a separate arithmetic replay of the finite inputs and an external reading of the coding bounds.",
-    "Check the character restriction, ray modulus and ninth-moment estimate of Lemma 7.3 in a separate review."
+    "Check the character restriction, ray modulus and ninth-moment estimate of Lemma 7.3 in a separate review.",
+    "Audit the length-35, dimension-17 distance bound behind the final table row and review the weight identities in Proposition 4.3."
   ]
 }

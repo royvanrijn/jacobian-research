@@ -140,3 +140,76 @@ divisibility and the congruent-number determinant formula. No correction
 changing the cited inputs was identified. The comparisons are limited to
 the statements inspected. They establish neither priority nor completeness
 of the search. No general Birch–Swinnerton-Dyer formula is an input.
+
+## Minimal lengths and the complement coset
+
+The comparison fixes the edition of [Chubenko and Kurz, Section 4,
+Table 2](https://arxiv.org/html/2312.00885v3#S4). These are the
+unrestricted binary lengths, with no divisibility hypothesis. The
+first nine are exact. The dimension-ten upper witness is the left
+matrix on [p. 17](https://arxiv.org/pdf/2312.00885v3#page=17) with
+its identity block moved to the front. The paper includes the columns
+and checks the spanning condition directly.
+
+For each lower endpoint b the table below records the upper bound on
+the ordinary binary linear distance at length b+1 and dimension k+1
+as returned by [Grassl's tables](https://www.codetables.de/) on
+29 December 2026. A value strictly below k rules out b. The two
+rows marked by the last column's reference to Proposition 2 use the
+stronger published exclusion below. The updated intervals retain
+the upper endpoints of the specified edition.
+
+| k | b | Ordinary parameters | Distance upper bound | Updated interval and input |
+|---:|---:|---:|---:|:---|
+| 1 | 1 | 2, 2 | 1 | 1 |
+| 2 | 3 | 4, 3 | 2 | 3 |
+| 3 | 6 | 7, 4 | 3 | 6 |
+| 4 | 9 | 10, 5 | 4 | 9 |
+| 5 | 13 | 14, 6 | 5 | 13 |
+| 6 | 15 | 16, 7 | 6 | 15 |
+| 7 | 20 | 21, 8 | 8 | 20 |
+| 8 | 24 | 25, 9 | 8 | 24 |
+| 9 | 26 | 27, 10 | 9 | 26 |
+| 10 | 28 | [29, 11](https://www.codetables.de/BKLC/BKLC.php?q=2&n=29&k=11) | 9 | 29 by Proposition 4.3 |
+| 11 | 31 | [32, 12](https://www.codetables.de/BKLC/BKLC.php?q=2&n=32&k=12) | 10 | 32–35 by Proposition 4.3 |
+| 12 | 34 | [35, 13](https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=13) | 11 | 35–38 by Proposition 4.3 |
+| 13 | 39 | [40, 14](https://www.codetables.de/BKLC/BKLC.php?q=2&n=40&k=14) | 13 | 40–43 by Proposition 2 and parity |
+| 14 | 41 | [42, 15](https://www.codetables.de/BKLC/BKLC.php?q=2&n=42&k=15) | 14 | 42–48 by Proposition 2 directly |
+| 15 | 45 | [46, 16](https://www.codetables.de/BKLC/BKLC.php?q=2&n=46&k=16) | 15 | 45–52 |
+| 16 | 47 | [48, 17](https://www.codetables.de/BKLC/BKLC.php?q=2&n=48&k=17) | 16 | 47–56 |
+| 17 | 51 | [52, 18](https://www.codetables.de/BKLC/BKLC.php?q=2&n=52&k=18) | 16 | 52–62 using the tabulated residual bound |
+
+* For dimensions 10–12 the direct arguments use the all-ones word
+  and, in even dimension, distinct columns. They exclude the required
+  marked codes without reproducing Jaffe's general nonexistence
+  results. The length-32 test uses dual weight counts. The other
+  two use the common magnitude of the nonzero quadratic character
+  sums. A possible zero column of the even subcode has its own case.
+* S. Bouyuklieva and I. Bouyukliev, [Classification of Linear Codes
+  by Extending Their Residuals](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340893/),
+  ICMS 2020, pp. 173–180, Proposition 2 on p. 179. Checked the full
+  statement and the reduction to even codes of dual distance six.
+  The authors report 209 inequivalent even [35,9,14] codes of dual
+  distance at least three and no extension to [41,14,14]. We use their
+  result without replaying the classification. Their Remark 1 on
+  [40,13,14] is a different question. At dimension 14 the original
+  minimum-weight inequality already suffices.
+* The entry at length 52 and dimension 18 follows by taking a residual
+  at weight 17. The last external input is the upper bound eight for
+  [length 35 and dimension 17](https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=17).
+  Grassl attributes this to D. B. Jaffe, *Binary linear codes: new
+  results on nonexistence*, 1996. We checked both entries and the
+  residual argument. The cited preprint was unavailable for inspection.
+  The dimension-17 conclusion is given explicitly subject to this
+  input. The table check in the supplement does not prove that input.
+* For k from 10 to 17, the ordinary distance upper bounds checked at
+  the next lengths b+2 in dimension k+1 were 10, 11, 12, 14, 14, 16,
+  16 and 17 respectively. These give no further exclusion by direct
+  comparison. They do not establish that the revised lower endpoints
+  are attainable.
+
+The search covered binary minimal and intersecting codes, strong and
+affine blocking sets, augmentation by the all-ones word, and the
+individual ordinary parameters. The comparison measures changes to
+one published table. It establishes no priority for the construction
+or the bounds.

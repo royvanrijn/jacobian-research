@@ -50,8 +50,22 @@ online service, precomputed ideal table or other project files are needed.
   all row and column subsets it compares 16,384 block ranks and 5,120
   square determinants, including empty matrices. Odd sizes here test
   linear algebra only, without invoking a twist of odd support.
+* For Proposition 4.3 the script spans each of the 1,023 hyperplanes
+  using the 29 columns in the paper. It evaluates the length-32
+  polynomial on both endpoints and all eleven possible interior
+  weights. At lengths 29 and 35 it uses the allowed even weights.
+  At lengths 28 and 34 it also imposes complement symmetry. Each
+  displayed weight identity is checked by exact rational row reduction
+  modulo the constraints on the first three dual counts.
+* The final check takes the seventeen lower and upper endpoints in
+  Chubenko and Kurz and the seventeen ordinary distance upper bounds
+  recorded in LITERATURE.md. It applies the distance test and the
+  length-41 exclusion after extension or shortening. The replay uses
+  these external inputs offline. It does not reproduce the external
+  classifications.
 
 Failure of a required identity, assertion or GP check stops the replay.
-A successful run ends with the line about 300 direct pair counts and
-256 six-vertex determinants. Finite checks do not establish the
-unrestricted valuation formula or the density theorem.
+A successful run ends with the lower bounds
+`[1, 3, 6, 9, 13, 15, 20, 24, 26, 29, 32, 35, 40, 42, 45, 47, 52]`.
+Finite checks do not establish the unrestricted valuation formula
+or the density theorem.

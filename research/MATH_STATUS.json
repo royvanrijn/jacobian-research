@@ -193475,7 +193475,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "Section 3.1, systematic strong blocking set"
             }
           ],
@@ -193554,7 +193554,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "Sections 3.2 and 3.3, factor bound"
             }
           ],
@@ -193633,7 +193633,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "prop:small"
             }
           ],
@@ -193677,6 +193677,102 @@
           ]
         },
         {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-BINARY-COMPLEMENT-MARKER",
+          "title": "A complement marker for minimal binary codes",
+          "scope": "For every minimal binary linear [n,k] code C with k at least one, adjoining the all-ones vector to (C,0) gives an [n+1,k+1] code of distance at least k. Thus m(k,2) ≥ n₂(k+1,k)−1 for the ordinary shortest length n₂.",
+          "proof_type": "written",
+          "verification_note": "The support columns span the ambient space and the zero columns span a hyperplane. This works for either parity and with zero or repeated columns.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "locator": "Section 4, lem:marker, both weight inequalities and the extra coordinate"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/verify.py",
+          "artifact_hash": "sha256:bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/verify.py",
+            "../unpublished/universal-binary-codes/symbols.gp"
+          ],
+          "id": "COMB-BINARY-MARKED-WEIGHTS",
+          "title": "Weight proofs for binary minimal lengths in dimensions ten through twelve",
+          "scope": "For unrestricted binary linear minimal codes, m(10,2)=29, m(11,2)≥32 and m(12,2)≥35. The argument excludes the marked codes needed after removing repetitions, without invoking an ordinary distance table.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The dual counts and quadratic sums give contradictions including the zero-column cases at lengths 28 and 34. Exact rational checks of all identities and the 1023 hyperplanes of the length-29 witness. No external classification is used for these three bounds.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "locator": "Section 4, prop:marker, the length-32 polynomial and the even subcodes at lengths 29 and 35"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/symbols.gp",
+              "sha256": "16c5eb83985881f1f6d43dfa77d7f543fa65cbdd6a95771d0137729e864ed3f7"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/verify.py",
+          "artifact_hash": "sha256:bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/verify.py",
+            "../unpublished/universal-binary-codes/symbols.gp",
+            "../unpublished/universal-binary-codes/LITERATURE.md"
+          ],
+          "id": "COMB-BINARY-MARKER-TABLE",
+          "title": "Consequences of ordinary distance exclusions for minimal lengths",
+          "scope": "Excluding binary linear [41,14,14] codes implies m(13,2)≥40 and m(14,2)≥42. The tabulated inequality d₂(35,17)≤8 implies m(17,2)≥52. The test retains the lower bounds 45 and 47 in dimensions 15 and 16 of Chubenko and Kurz, Table 2.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Checked all 17 rows with the stated inputs. Bouyuklieva and Bouyukliev, Proposition 2, is used without rerunning the classification. The dimension-17 implication uses Grassl’s bound. The underlying Jaffe preprint was unavailable. No claim of priority or of sharpness in dimensions 11–17.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "locator": "Section 4, The remaining rows, conditional on the specified ordinary distance exclusions"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+              "sha256": "0675c8195e837fccab8f26c5b98a05496091b6a144284a67fd1c8d41bce7af1b",
+              "locator": "Minimal lengths and the complement coset, all seventeen input rows and the external assumptions"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/symbols.gp",
+              "sha256": "16c5eb83985881f1f6d43dfa77d7f543fa65cbdd6a95771d0137729e864ed3f7"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_binary_ten.cpp",
           "artifact_hash": "sha256:c3eca838b89b3c515bece098aafcca6724e7805b54ba2b2a37e19110d240dbae",
           "independent_replay": false,
@@ -193695,11 +193791,11 @@
           "title": "The shortest minimal binary code of dimension ten has length 29",
           "scope": "m(10,2)=29, equivalently the smallest strong blocking set in PG(9,2) has 29 points. No divisibility assumption is needed.",
           "proof_type": "written with exhaustive computation",
-          "verification_note": "Adjoining the all-ones word and extending by parity would contradict Jaffe. The internal proof separately excludes the needed case by a covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.",
+          "verification_note": "Proposition 4.3 gives a weight proof using the complement marker. The note gives the reduction to Jaffe and a separate covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.",
           "sources": [
             {
               "path": "combinatorics/THETA_DIMENSION_TEN.md",
-              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
               "locator": "Section 1, binary optimum and upper witness"
             }
           ],
@@ -193741,7 +193837,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_DIMENSION_TEN.md",
-              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
               "locator": "Section 3, 29 fixed primes and systematic readings"
             }
           ],
@@ -193814,7 +193910,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_DIMENSION_TEN.md",
-              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+              "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
               "locator": "Section 4, nested family by conditional expectations and Section 5, reproduction"
             }
           ],
@@ -193879,7 +193975,7 @@
         },
         {
           "checker": "../unpublished/universal-binary-codes/verify.py",
-          "artifact_hash": "sha256:1287911ba3e9febe8f22ebf8409db206a6c9a0abdf7b3559c4484f5482f91226",
+          "artifact_hash": "sha256:bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -193899,7 +193995,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
             }
           ],
@@ -193912,7 +194008,7 @@
         },
         {
           "checker": "../unpublished/universal-binary-codes/verify.py",
-          "artifact_hash": "sha256:1287911ba3e9febe8f22ebf8409db206a6c9a0abdf7b3559c4484f5482f91226",
+          "artifact_hash": "sha256:bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -193932,7 +194028,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
             }
           ],
@@ -193962,7 +194058,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
               "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
             }
           ]
@@ -196278,7 +196374,8 @@
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
-        "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension."
+        "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
+        "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17."
       ]
     },
     {
@@ -566212,7 +566309,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "lem:simplex"
           }
         ]
@@ -566234,7 +566331,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "lem:force"
           }
         ]
@@ -566638,12 +566735,12 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/verify.py",
-            "sha256": "1287911ba3e9febe8f22ebf8409db206a6c9a0abdf7b3559c4484f5482f91226",
+            "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
             "locator": "Short vectors, ideal classes, direct coefficients, matrix_examples and rank_profiles, and small code checks"
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "Sections 5 and 7, A.1, A.3 and Appendix B"
           }
         ],
@@ -566661,7 +566758,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "prop:theta, Section 5"
           }
         ]
@@ -566678,7 +566775,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "thm:ordinary, equation (6) and Appendix A"
           }
         ]
@@ -566695,7 +566792,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "thm:graph, Sections 2 and 6"
           }
         ]
@@ -566712,7 +566809,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "thm:main, Sections 1–3"
           }
         ]
@@ -567088,7 +567185,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_DIMENSION_TEN.md",
-            "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+            "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
             "locator": "Section 2, covering radius by two shortenings and coset enumeration"
           },
           {
@@ -567224,7 +567321,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
           }
         ]
@@ -567241,7 +567338,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
             "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
           }
         ]
@@ -567323,6 +567420,28 @@
             "path": "arithmetic/LEHMER_E8_SHARING.md",
             "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
             "locator": "J3, the angular matrix and sign formula"
+          }
+        ]
+      },
+      {
+        "id": "COMB-BINARY-MINIMAL-SPANS",
+        "title": "The two spans of a nonzero word in a minimal binary code",
+        "scope": "In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "locator": "Section 4, proof of Lemma 4.2, the support and zero columns"
+          },
+          {
+            "path": "combinatorics/THETA_DIMENSION_TEN.md",
+            "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
+            "locator": "Section 1, the two spanning conditions"
           }
         ]
       }
@@ -873333,7 +873452,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "prop:theta, Section 5"
         },
         "assessment": "The two packets and their stabilizers give the class sum divided by the unit index. Taking the ratio removes both the absolute normalization and the common norm."
@@ -873352,7 +873471,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "thm:ordinary, equation (6) and Appendix A"
         },
         "assessment": "The translated symbols are normalized at −3. Matching degrees remove the missing integral factor in rational divisibility. Local errors are bounded in order in the tower and retained in (16) at augmentation. This route needs no small-conductor absolute BSD calculation."
@@ -873372,7 +873491,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "thm:graph, Sections 2 and 6"
         },
         "assessment": "The reference at −3 supplies base vanishing. Transposition lines give one alternating matrix, and the cocycle image over the residual field supplies uniform lifts after adjoining roots of unity."
@@ -873387,7 +873506,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "thm:main, Sections 1–3"
         },
         "assessment": "Standalone argument in Sections 2–3. The matching expansion forces a full subspace of rows, hence a strong blocking set. The maximum weight bound and paired triples attain the separate factor optimum. The auxiliary prime is absent from the model readings."
@@ -873691,7 +873810,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_DIMENSION_TEN.md",
-          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
           "locator": "Section 1, binary optimum and upper witness"
         },
         "assessment": "After padding to length 28, adjoining ones gives a code of distance at least nine. Its even part contains a dimension-ten subcode with a coset of distance at least nine, contradicting the radius lemma. The explicit length-29 matrix attains the bound."
@@ -873709,7 +873828,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_DIMENSION_TEN.md",
-          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
           "locator": "Section 3, 29 fixed primes and systematic readings"
         },
         "assessment": "Transfer the binary minimum and use the explicit coefficient bits with the systematic construction."
@@ -873726,7 +873845,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_DIMENSION_TEN.md",
-          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
           "locator": "Section 4, nested family by conditional expectations and Section 5, reproduction"
         },
         "assessment": "Use the verified dimension-eleven extension, then choose new primes with a conditional expectation below one. The uniform graph law ensures termination of each prime scan."
@@ -873844,7 +873963,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
         },
         "assessment": "Vanishing at the reference twist and the transverse local conditions produce the single-prime basis and its localization matrix. Reciprocity makes the matrix symmetric with zero diagonal."
@@ -873862,7 +873981,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
         },
         "assessment": "Restrict the single-prime classes to quadratic characters over the cubic field. Their pairwise products remain nontrivial by the joint image in Section 6.2. Complete a ninth moment on products of balanced prime generators using ray periodicity."
@@ -873877,7 +873996,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
         },
         "assessment": "Forbid edges within the fixed set. Every equal-sided matching is then crosswise, with the factor 3 determined by the parity of the order. The prime law applies one column at a time."
@@ -873893,7 +874012,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
         },
         "assessment": "The possible second components form the radical of the restricted form. The kernel of projection has dimension a−rank N."
@@ -873909,7 +874028,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
         },
         "assessment": "Apply the two-variable estimate after fixing all but the endpoints of one moving edge. The other weights separate, and finite sign expansion gives the law."
@@ -873999,6 +874118,66 @@
           "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
           "locator": "J5, determinant and trace table, splitting of the characteristic polynomial, 64 graph planes and branch signs"
         }
+      },
+      {
+        "id": "RULE-COMB-BINARY-COMPLEMENT-MARKER",
+        "premises": [
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-BINARY-COMPLEMENT-MARKER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "locator": "Section 4, lem:marker"
+        },
+        "assessment": "Append a zero coordinate and adjoin the vector of all ones. The added bit distinguishes the two cosets and compensates for the possible weight k−1 in the complement."
+      },
+      {
+        "id": "RULE-COMB-BINARY-MARKED-WEIGHTS",
+        "premises": [
+          "COMB-BINARY-COMPLEMENT-MARKER"
+        ],
+        "conclusion": "COMB-BINARY-MARKED-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "locator": "Section 4, prop:marker"
+        },
+        "assessment": "Use dual-weight nonnegativity in dimension eleven. In even dimension apply quadratic sign sums to the even subcode, treating its possible zero column separately. Test the length-29 columns in all hyperplanes."
+      },
+      {
+        "id": "RULE-COMB-BINARY-TEN-WEIGHTS",
+        "premises": [
+          "COMB-BINARY-MARKED-WEIGHTS"
+        ],
+        "conclusion": "COMB-BINARY-MINIMAL-TEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "locator": "Section 4, prop:marker, dimension ten"
+        },
+        "assessment": "Specialize the weight proof and the explicit hyperplane witness to dimension ten."
+      },
+      {
+        "id": "RULE-COMB-BINARY-MARKER-TABLE",
+        "premises": [
+          "COMB-BINARY-COMPLEMENT-MARKER"
+        ],
+        "conclusion": "COMB-BINARY-MARKER-TABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "locator": "Section 4, The remaining rows"
+        },
+        "assessment": "This is an implication from the two stated distance inputs. Parity extension and shortening reduce dimensions thirteen and fourteen to length 41. The residual at weight seventeen reduces dimension seventeen to length 35."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1025777,10 +1025956,12 @@
           "uses": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "locator": "bibitem CK Section 4, minimum lengths",
+              "locator": "bibitem CK Section 4, Table 2 and the generator on page 17",
               "role": "context",
               "nodes": [
-                "COMB-THETA-SMALL-OPTIMA"
+                "COMB-THETA-SMALL-OPTIMA",
+                "COMB-BINARY-MARKED-WEIGHTS",
+                "COMB-BINARY-MARKER-TABLE"
               ]
             },
             {
@@ -1026100,6 +1026281,74 @@
               "role": "context",
               "nodes": [
                 "ARITH-LEHMER-E8-GAUSSIAN-LINES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-BOUYUKLIEVA-BOUYUKLIEV",
+          "title": "Classification of Linear Codes by Extending Their Residuals",
+          "citation": "Stefka Bouyuklieva and Iliya Bouyukliev, ICMS 2020, LNCS 12097, 173–180.",
+          "identifiers": {
+            "doi": "10.1007/978-3-030-52200-1_17"
+          },
+          "urls": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340893/",
+            "https://doi.org/10.1007/978-3-030-52200-1_17"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Proposition 2 and its proof on page 179 exclude binary linear [41,14,14]. The reported enumeration of 209 shorter codes and their extensions was not replayed.",
+          "uses": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem BB Proposition 2, p. 179",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-BINARY-MARKER-TABLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GRASSL-DISTANCE",
+          "title": "Bounds on the minimum distance of linear codes",
+          "citation": "Markus Grassl, online tables for binary linear codes, consulted 29 December 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://www.codetables.de/",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=29&k=11",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=32&k=12",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=13",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=40&k=14",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=42&k=15",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=46&k=16",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=48&k=17",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=52&k=18",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=17"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "Read the binary entries at each lower endpoint plus one. The entry for [52,18] follows from the one for [35,17], which cites Jaffe. The preprint behind this latter entry was not inspected.",
+          "uses": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Grassl binary entries (35,17), (46,16), (48,17) and (52,18)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-BINARY-MARKER-TABLE"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+              "locator": "Minimal lengths and the complement coset, upper bounds for ordinary distances",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-MARKER-TABLE"
               ]
             }
           ]
@@ -1038530,12 +1038779,17 @@
           "proof_sources": [
             {
               "path": "combinatorics/THETA_DIMENSION_TEN.md",
-              "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
-              "locator": "Sections 1 and 2, extension and separate exhaustive obstruction"
+              "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
+              "locator": "Sections 1 and 2, marker and separate exhaustive obstruction"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "locator": "Proposition 4.3, the cases of lengths 28 and 29"
             }
           ],
           "inspection_scope": "Read the announcement with its omission of some extension details, the journal abstract, and the table and generator of Chubenko and Kurz.",
-          "application": "The lower and upper weight constraints together force an excluded parity extension. Direct shortening and coset enumeration also prove the needed obstruction.",
+          "application": "The weight bounds force an excluded code by marking the complement coset. Proposition 4.3 also gives a direct weight proof. The separate exhaustive proof uses two shortenings and coset enumeration.",
           "novelty_limit": "The ordinary code nonexistence and the length-29 example are prior results. No priority claim for combining them.",
           "remaining_obligation": "An external review of the application and exhaustive proof would be separate from the internal replay."
         }
@@ -1406214,7 +1406468,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
+          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406229,7 +1406483,11 @@
             "COMB-UBC-MINORS",
             "COMB-UBC-SELMER-PROFILES",
             "COMB-UBC-TWO-VERTICES",
-            "COMB-UBC-JOINT-DENSITY"
+            "COMB-UBC-JOINT-DENSITY",
+            "COMB-BINARY-COMPLEMENT-MARKER",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE",
+            "COMB-BINARY-MINIMAL-SPANS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406244,7 +1406502,7 @@
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 94,
+              "line": 97,
               "title": "Uniform words and optimal costs",
               "nodes": [
                 "COMB-UBC-UNIVERSAL"
@@ -1406254,7 +1406512,7 @@
             {
               "locator": "thm:graph",
               "kind": "theorem",
-              "line": 182,
+              "line": 185,
               "title": "Arithmetic graph",
               "nodes": [
                 "COMB-UBC-MATCHINGS"
@@ -1406264,7 +1406522,7 @@
             {
               "locator": "lem:simplex",
               "kind": "lemma",
-              "line": 215,
+              "line": 218,
               "title": "A test using the simplex code",
               "nodes": [
                 "COMB-THETA-SIMPLEX-TEST"
@@ -1406274,7 +1406532,7 @@
             {
               "locator": "lem:force",
               "kind": "lemma",
-              "line": 238,
+              "line": 241,
               "title": "Forced columns",
               "nodes": [
                 "COMB-THETA-FORCED-COLUMNS"
@@ -1406284,7 +1406542,7 @@
             {
               "locator": "prop:small",
               "kind": "proposition",
-              "line": 362,
+              "line": 365,
               "title": "prop:small",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA"
@@ -1406292,9 +1406550,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "lem:marker",
+              "kind": "lemma",
+              "line": 450,
+              "title": "lem:marker",
+              "nodes": [
+                "COMB-BINARY-COMPLEMENT-MARKER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:marker",
+              "kind": "proposition",
+              "line": 481,
+              "title": "prop:marker",
+              "nodes": [
+                "COMB-BINARY-MARKED-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "prop:theta",
               "kind": "proposition",
-              "line": 531,
+              "line": 702,
               "title": "Theta normalization",
               "nodes": [
                 "ARITH-UBC-THETA-RATIO"
@@ -1406304,7 +1406582,7 @@
             {
               "locator": "thm:ordinary",
               "kind": "theorem",
-              "line": 581,
+              "line": 752,
               "title": "Ordinary comparison",
               "nodes": [
                 "ARITH-UBC-ORDINARY-RATIO"
@@ -1406314,7 +1406592,7 @@
             {
               "locator": "thm:minors",
               "kind": "theorem",
-              "line": 696,
+              "line": 867,
               "title": "Simultaneous minors",
               "nodes": [
                 "COMB-UBC-MINORS"
@@ -1406324,7 +1406602,7 @@
             {
               "locator": "prop:profiles",
               "kind": "proposition",
-              "line": 742,
+              "line": 913,
               "title": "Selmer dimensions",
               "nodes": [
                 "COMB-UBC-SELMER-PROFILES"
@@ -1406334,7 +1406612,7 @@
             {
               "locator": "lem:edges",
               "kind": "lemma",
-              "line": 801,
+              "line": 972,
               "title": "Two moving vertices",
               "nodes": [
                 "COMB-UBC-TWO-VERTICES"
@@ -1406344,7 +1406622,7 @@
             {
               "locator": "thm:joint",
               "kind": "theorem",
-              "line": 872,
+              "line": 1043,
               "title": "Joint density",
               "nodes": [
                 "COMB-UBC-JOINT-DENSITY"
@@ -1406353,11 +1406631,11 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Standalone paper on universal binary codes, matrix minors, simultaneous Selmer dimensions and the full joint prime law for a common bound."
+          "explanation": "Standalone paper on universal binary codes, minimal length bounds, simultaneous minors and Selmer dimensions, with a joint prime law for a common bound."
         },
         {
           "path": "../unpublished/universal-binary-codes/paper.pdf",
-          "sha256": "af1b9c85b8ee484ce401a9e299730164c3cf481d66c8717ea5a41d75100b5069",
+          "sha256": "4fcbf4a253960bdc16107028952fdfeb2f76c42284af65d77d370139405e0a03",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406372,7 +1406650,11 @@
             "COMB-UBC-MINORS",
             "COMB-UBC-SELMER-PROFILES",
             "COMB-UBC-TWO-VERTICES",
-            "COMB-UBC-JOINT-DENSITY"
+            "COMB-UBC-JOINT-DENSITY",
+            "COMB-BINARY-COMPLEMENT-MARKER",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE",
+            "COMB-BINARY-MINIMAL-SPANS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406387,7 +1406669,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/source.zip",
-          "sha256": "2deab029c8caad71bbd2b28113226f173b4d83137ab1fefe97bd3d33b5d09a0c",
+          "sha256": "9501064e66cc5c3b7a51e73a67c880a0c4a6afca742bff9e6fb8235ff362e16e",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406402,7 +1406684,11 @@
             "COMB-UBC-MINORS",
             "COMB-UBC-SELMER-PROFILES",
             "COMB-UBC-TWO-VERTICES",
-            "COMB-UBC-JOINT-DENSITY"
+            "COMB-UBC-JOINT-DENSITY",
+            "COMB-BINARY-COMPLEMENT-MARKER",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE",
+            "COMB-BINARY-MINIMAL-SPANS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406417,19 +1406703,21 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/verify.py",
-          "sha256": "1287911ba3e9febe8f22ebf8409db206a6c9a0abdf7b3559c4484f5482f91226",
+          "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
           "claims": [
-            "CERT-UBC-431-FINITE"
+            "CERT-UBC-431-FINITE",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Standalone exact arithmetic and coding examples including direct coefficient checks and exhaustive small block ranks. Invokes the GP companion."
+          "explanation": "Arithmetic and coding checks, including the marker weight identities, length-29 witness, the table comparison and small block ranks. Invokes the GP companion."
         },
         {
           "path": "../unpublished/universal-binary-codes/metadata.json",
-          "sha256": "872b4c86b4d59ca53e49f7112fbec84e5d72d6a5a4c720bcd397408f17f106b0",
+          "sha256": "9e2e3d20cb6b474475edcc23792d2c2278b79d0671d615c2a0d2d01603463e1b",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL"
@@ -1406441,7 +1406729,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/README.md",
-          "sha256": "94c8cd3338179e9b2642b5c4b26f8039cb6bfc44c8441f5bf910c069036ef1a2",
+          "sha256": "47a28eb969a51cfb43ae16021c030b9766598ecbd3b338f4a6c23465961e2b80",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL"
@@ -1406453,10 +1406741,12 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-          "sha256": "2dd94eed454af3643e5c8dd7d185ac03fb436cbb865ec9c0377aa142a0a0ba0b",
+          "sha256": "0675c8195e837fccab8f26c5b98a05496091b6a144284a67fd1c8d41bce7af1b",
           "claims": [],
           "dependencies": [
-            "COMB-UBC-UNIVERSAL"
+            "COMB-UBC-UNIVERSAL",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE"
           ],
           "gaps": [],
           "statements": [],
@@ -1406465,7 +1406755,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/REPRODUCE.md",
-          "sha256": "ff108c2e525786156e441b9c7ae2c4bff59c90ca6de7b6d19ba855b085fe45c1",
+          "sha256": "c649fef466958e5ab5420b2aa9c7e2d91f771906cf293cfe039c1841965cba6e",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL"
@@ -1406710,7 +1407000,7 @@
         },
         {
           "path": "combinatorics/THETA_DIMENSION_TEN.md",
-          "sha256": "cbd4079f4f831b19c9c63e4dd7d4c3f7a817281852381754f2eea2514f11c167",
+          "sha256": "529e8c1f9da1b5beb5d7482bea26c5ae514e3a113f28350071ab91fdb6139c9a",
           "claims": [
             "COMB-BINARY-MINIMAL-TEN",
             "COMB-BINARY-RADIUS-28",
@@ -1406720,14 +1407010,18 @@
           "dependencies": [
             "COMB-THETA-MINIMUM-POOL",
             "COMB-UBC-MATCHINGS",
-            "COMB-THETA-SIMPLEX-TEST"
+            "COMB-THETA-SIMPLEX-TEST",
+            "COMB-BINARY-COMPLEMENT-MARKER",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-BINARY-MARKER-TABLE",
+            "COMB-BINARY-MINIMAL-SPANS"
           ],
           "gaps": [],
           "statements": [
             {
               "locator": "Theorem (binary optimum).** The shortest binary minimal linear code of",
               "kind": "theorem",
-              "line": 13,
+              "line": 14,
               "title": "Theorem (binary optimum).** The shortest binary minimal linear code of",
               "nodes": [
                 "COMB-BINARY-MINIMAL-TEN"
@@ -1406737,7 +1407031,7 @@
             {
               "locator": "Lemma (covering radius).** Every even binary $[28,10]$ code containing",
               "kind": "lemma",
-              "line": 85,
+              "line": 99,
               "title": "Lemma (covering radius).** Every even binary $[28,10]$ code containing",
               "nodes": [
                 "COMB-BINARY-RADIUS-28"
@@ -1406747,7 +1407041,7 @@
             {
               "locator": "Theorem (fixed primes).** The minimum pool size in this model through",
               "kind": "theorem",
-              "line": 253,
+              "line": 267,
               "title": "Theorem (fixed primes).** The minimum pool size in this model through",
               "nodes": [
                 "COMB-THETA-POOL-TEN"
@@ -1406757,7 +1407051,7 @@
             {
               "locator": "Theorem (nested family).** Starting at the two displayed pools, one",
               "kind": "theorem",
-              "line": 313,
+              "line": 327,
               "title": "Theorem (nested family).** Starting at the two displayed pools, one",
               "nodes": [
                 "COMB-THETA-NESTED-POOLS"
@@ -1406766,7 +1407060,7 @@
             }
           ],
           "role": "proof",
-          "explanation": "Binary minimum via a covering-radius obstruction, an optimal 29-prime pool and a compatible family in all larger dimensions."
+          "explanation": "Complement marker, alternate dimension-ten obstruction by covering radius, an optimal 29-prime pool and a compatible family in larger dimensions."
         },
         {
           "path": "combinatorics/replay/check_binary_ten.cpp",
@@ -1423805,13 +1424099,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference thm:minors at line 881",
+          "locator": "proof of thm:joint; reference thm:minors at line 1052",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:879",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1050",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1423819,13 +1424113,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference lem:edges at line 886",
+          "locator": "proof of thm:joint; reference lem:edges at line 1057",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-TWO-VERTICES",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:edges",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:879",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1050",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1423833,13 +1424127,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:minors; reference thm:graph at line 717",
+          "locator": "proof of thm:minors; reference thm:graph at line 888",
           "conclusion": "COMB-UBC-MINORS",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MATCHINGS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:graph",
-          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:709",
+          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:880",
           "routes": [
             "RULE-COMB-UBC-MINORS"
           ]

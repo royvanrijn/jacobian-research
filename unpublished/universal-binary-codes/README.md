@@ -7,6 +7,12 @@ Roy van Rijn · 29 December 2026 · Ready for mathematical review
 Theorem 1.1 constructs uniform binary linear codes by reading a single bit
 per coordinate with a common moving prime. It determines two separate
 minima in this model. Section 4 gives explicit primes for a Hamming code.
+Lemma 4.2 marks the complement coset, giving the general lower bound
+$m(k,2)\ge n_2(k+1,k)-1$. Proposition 4.3 gives direct proofs of
+$m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$. The [table
+comparison](LITERATURE.md#minimal-lengths-and-the-complement-coset)
+covers dimensions 1–17, including the external inputs for 13, 14 and 17.
+
 Section 6 and Appendix A prove the arithmetic input in terms of negative
 twist ratios at conductor 431.
 
@@ -19,7 +25,7 @@ no other manuscript from this project.
 
 ## Verification and review
 
-The current PDF has 19 pages. The [metadata](metadata.json) pins the
+The current PDF has 21 pages. The [metadata](metadata.json) pins the
 edition and supplement. The following internal checks were performed by
 Codex on 29 December 2026.
 
@@ -57,23 +63,34 @@ Codex on 29 December 2026.
   16,384 block ranks and 5,120 determinant identities. Altering the
   repeated-column coefficient from 8 to 12 in a test copy triggered
   the expected assertion. The Selmer dimensions use Section 6.
-* **PDF-only reading.** A fresh isolated Codex reviewer received just
-  the 19-page PDF with SHA-256
-  `af1b9c85b8ee484ce401a9e299730164c3cf481d66c8717ea5a41d75100b5069`
+* **Minimal lengths.** Verified the two spans and both marker cosets,
+  including dimension one. In the even subcode distinct columns allow
+  at most one zero column. Both cases are covered. Checked the length-32
+  polynomial, each weight identity by exact rational row reduction and
+  the dimension-ten generator on 1,023 hyperplanes. Changing 2944 to
+  2943 in a test copy failed at the expected identity. Replayed all
+  17 comparisons. The length-41 exclusion is taken from Proposition 2
+  of Bouyuklieva and Bouyukliev without repeating their enumeration.
+  The length-35, dimension-17 exclusion is a table input. Its underlying
+  preprint was unavailable. No claim of priority is made.
+* **PDF-only reading.** An isolated Codex reviewer received just the
+  21-page PDF with SHA-256
+  `0b6d39fac9d50cfdaaed4d97125f7cd20450afa96036e003051b449ae6588d03`
   and the five reader questions. It identified the separate coding
-  optima and the matrix and Selmer extension, explained matching
-  expansion and uniform adjacencies, and located the main difficulty
-  in Theorem 6.1 and Appendix A. It distinguished Lemma 7.3 from the
-  successive-prime argument and identified the fixed-size restriction
-  and the moving-block condition for twice the corank. It could not
-  check the cited normalizations or replay the supplement from the
-  article alone. It suggested a table comparing the conventions in
-  Kato with equation (7). Section A.6 gives that comparison in prose.
-  Checking those conventions remains a priority for specialist review.
+  optima, the three direct marker results and the several-prime law.
+  It traced matching expansion, the simplex test and forced columns to
+  the pool result. It located the hardest step in Theorem 6.1 and
+  Appendix A, and the common-bound estimate in Lemma 7.3. It noted the
+  limits on simultaneous optimization and on the corank formula.
+  It could not audit Kato's conventions, the outside exclusions,
+  priority or the computational supplement from the PDF alone.
+  It requested explicit mention of the fifth dual weight equation.
+  The revised proof now states where it is used for both lengths.
+  Rechecked the affected identities and pages in the final build.
 * **Build and layout.** The clean archive rebuild reproduced the PDF
   byte for byte. There were no unresolved references, citation or box
-  warnings. Checked all rendered pages, the three tables, appendix
-  displays and all 19 bibliography link targets.
+  warnings. Checked all rendered pages, the tables, appendix displays
+  and all 21 bibliography link targets.
 
 The review is internal. There has been no independent replay, formal
 verification, external human review, submission or public deposit.

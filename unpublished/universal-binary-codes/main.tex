@@ -34,7 +34,10 @@ reads one bit of a Fourier coefficient at a squarefree index, with the
 same prime varying in every coordinate. For dimension at most $h$ the
 fixed primes can be chosen before the code or its length. For $h\ge3$
 the minimum number of fixed primes equals the shortest length of a
-minimal binary code of dimension $h$. Optimizing separately, the least
+minimal binary code of dimension $h$. By marking the complement
+coset and testing the resulting weight distribution we obtain
+$m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$.
+Optimizing separately, the least
 possible maximum number of prime factors per index is
 $2\lceil3h/4\rceil$ for $h\ge2$. The coefficient bit counts perfect
 matchings modulo two. Expanding at the moving vertex gives linear
@@ -357,7 +360,7 @@ The modulus for the coefficient test is $2^{1+(h+d)/2}$ throughout.
 This completes the proof of Theorem~\ref{thm:main} given
 Theorem~\ref{thm:graph}.
 
-\section{When the two optima coincide}\label{sec:small}
+\section{Small pools and bounds from minimal codes}\label{sec:small}
 
 \begin{proposition}\label{prop:small}
 Let $N_{=}(h)$ minimize pool size subject to exactly $L(h)$
@@ -438,6 +441,174 @@ giving the $[7,4,3]$ Hamming code. Each sum specifies an even subset
 on each triple, hence a single coefficient. For example $x_1+x_2+x_3$
 uses $A_2,A_3,B_1,B_2,R_2$ and $q$. Each word has density $1/16$.
 Determining $N_{=}(h)$ in general remains a separate question.
+
+\subsection*{Marking the complement coset}
+The two weight bounds on a minimal code can be used together.
+Write $n_2(K,d)$ for the shortest length of a binary linear code
+of dimension $K$ and minimum distance at least $d$.
+
+\begin{lemma}\label{lem:marker}
+For any minimal binary $[n,k]$ code $C$, $k\ge1$, the code
+\[
+ C^+=\{(c,0),\,(\mathbf1+c,1):c\in C\}
+\]
+has parameters $[n+1,k+1,\ge k]$. Thus $m(k,2)\ge n_2(k+1,k)-1$.
+\end{lemma}
+\begin{proof}
+For a nonzero word the columns on its support span the whole
+space, since a disjoint nonzero word would violate minimality
+via their sum. The remaining columns span a hyperplane. Hence
+$k\le\operatorname{wt}(c)\le n-k+1$ for $c\ne0$. Adjoining the
+all-ones row to $(C,0)$ raises the dimension by one and gives each
+new word weight $n+1-\operatorname{wt}(c)\ge k$.
+\end{proof}
+
+Here is the effect on Table~2 of Chubenko and Kurz \cite{CK}.
+The nine exact values for $k=1,\ldots,9$ remain
+$1,3,6,9,13,15,20,24,26$. In the remaining rows we keep their
+upper bounds. For $k\ge3$ each interval applies also to $N(k)$.
+\[
+\begin{array}{c|rrrrrrrr}
+ k&10&11&12&13&14&15&16&17\\ \hline
+ \text{Table 2 lower bound }b&28&31&34&39&41&45&47&51\\
+ \text{upper bound}&29&35&38&43&48&52&56&62\\
+ \text{lower bound with marker}&29&32&35&40&42&45&47&52
+\end{array}
+\]
+For the last entry we use the tabulated distance bound specified
+below. We give direct proofs for the first three improvements.
+
+\begin{proposition}\label{prop:marker}
+We have $m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$.
+\end{proposition}
+\begin{proof}
+For attainment in dimension ten take the identity columns and
+the following ten-bit columns from \cite[p.~17, left]{CK}, read
+with the first row as the low bit,
+\[
+\begin{gathered}
+365,\ 375,\ 791,\ 91,\ 613,\ 197,\ 313,\ 153,\ 457,\ 470,\\
+678,\ 582,\ 1018,\ 170,\ 330,\ 658,\ 802,\ 828,\ 960 .
+\end{gathered}
+\]
+For each $1\le u<1024$ the columns orthogonal to $u$ span
+$512$ vectors. To check this, start with $\{0\}$ and for each
+such column $v$ take the union of the current set with its
+translate by $v$. This is the strong blocking condition.
+
+For the lower bounds suppose the length is at most $b$. Remove
+zero and repeated columns and add distinct nonzero columns up to
+$b$. The hyperplane spanning condition persists. The marked code
+$D=C^+$ contains $\mathbf1$ and has distinct columns, since its
+extra column lies over zero.
+
+For a binary linear code $T$ of length $l$ write $A_w,B_j$ for
+the numbers of words of weights $w,j$ in $T,T^\perp$ respectively.
+We use
+\begin{equation}\label{eq:moments}
+ |T|B_j=\sum_w A_w K_j(w),\qquad
+ K_j(w)=[z^j](1-z)^w(1+z)^{l-w}.
+\end{equation}
+Indeed, summing $(-1)^{a\cdot x}$ over $x\in T$ and vectors $a$
+of weight $j$ in either order gives the two sides.
+
+For $k=11$ take $T=D$ of length 32. Complementation leaves only
+weights $11$ through $21$ besides $0,32$. The polynomial
+\[
+ F=65K_0+25K_2+3K_4+5K_{30}+55K_{32}
+\]
+takes value $122880$ at both ends and is nonpositive on the
+eleven interior weights. Thus
+$65\cdot4096\le\sum_w A_w F(w)\le2\cdot122880$, a contradiction.
+
+For $k=10,12$ we need a divisibility constraint on the weight
+counts. On any even code $T$ the function $q(x)=\operatorname{wt}(x)/2
+\bmod 2$ is quadratic with polar form $x\cdot y$. Put
+\[
+ W(a)=\sum_{x\in T}(-1)^{q(x)+a\cdot x},\quad
+ Q=W(0),\qquad S=\sum_{i=1}^{l}W(e_i).
+\]
+Writing the second variable in the square as $x+z$ gives
+\[
+ W(a)^2=|T|\sum_{z\in T\cap T^\perp}(-1)^{q(z)+a\cdot z}.
+\]
+On this intersection $q$ is linear. Thus every nonzero $W(a)$
+has the same magnitude $H$, a power of two. Some $W(a)$ is
+nonzero since their sum over $a\in\F^l$ is $2^l$. In particular
+$H$ divides both $Q$ and $S$, with $|Q|\le H$ and $|S|\le lH$.
+Their coefficients on $A_w$ are $(-1)^{w/2}$ and
+$(l-2w)(-1)^{w/2}$ respectively.
+
+Now $D$ has odd length $3k-1$, so $D=E\oplus\langle\mathbf1\rangle$
+with $E$ its even subcode of dimension $k$. The nonzero weights
+in $E$ are even and lie between $k$ and $2k-2$ by complementation.
+Its columns are distinct, since adding $\mathbf1$ cannot
+distinguish two equal columns.
+
+First suppose $E$ has no zero column. Take $T=E$ and write
+$x=B_3$, $y=B_4$. We have $A_0=B_0=1$, $B_1=B_2=0$.
+For length 29 solve \eqref{eq:moments} for $j=0,\ldots,4$ on
+weights $10,12,14,16,18$. Substituting in the $j=5$ equation
+and the two sign sums gives
+\[
+ \begin{aligned}
+ A_{12}&=4-16y, & B_5&=181-10x+y,\\
+ Q&=-1472+64x-64y, & S+3Q&=-2944-256y .
+ \end{aligned}
+\]
+Hence $y=0$, $x\le18$ and $Q\le-320$. But $H$ divides
+$2944=128\cdot23$, so $H\le128$.
+For length 35 use the same five equations and $Q$ on the six
+even weights from 12 to 22. Again substituting for $B_5$ and
+$S$ gives
+\[
+ 11A_{14}+8B_5=-1000-256y-53Q/32,\qquad
+ S-Q=22784-512x+512y .
+\]
+The first identity forces $Q<-512$. The second gives
+$S-Q\equiv256\bmod512$, so $H\le256$.
+
+Finally suppose $E$ has a zero column. Delete it and adjoin the
+all-ones row on the remaining $l=3k-2$ coordinates. This gives
+an even code $T$ of dimension $k+1$ since $2k-2<l$. Its other
+nonzero weights still lie between $k$ and $2k-2$. Again
+$B_1=B_2=0$. Pairing $A_w=A_{l-w}$ in \eqref{eq:moments} for
+$j=0,2,4$ with $y=B_4$ gives
+\[
+\begin{aligned}
+ l=28\qquad & A_{12}+A_{16}=126-64y,\qquad Q=-1792-128y,\\
+ l=34\qquad & S=35328+1024y .
+\end{aligned}
+\]
+For $l=28$, $y\le1$ puts $|Q|$ strictly between consecutive
+powers of two. For $l=34$, $S\equiv512\bmod1024$ gives $H\le512$,
+whereas $S>34\cdot512$. This exhausts the cases.
+\end{proof}
+
+\subsection*{The remaining rows}
+Write $d_2(l,K)$ for the largest minimum distance at length $l$
+and dimension $K$. An exclusion at distance $d$ also rules out
+higher distances at those parameters. Puncture in a minimum word
+until the distance drops to $d$, then pad with zero coordinates.
+
+Bouyuklieva and Bouyukliev \cite[Proposition 2]{BB} exclude a
+binary linear $[41,14,14]$ code. Pad shorter codes by zeros. For $k=13$ the marker at $b=39$
+gives $[40,14,\ge13]$. An overall parity bit gives the forbidden
+parameters. For $k=14$ it gives $[42,15,\ge14]$. Shortening at
+the marker, that is, retaining only words with last bit zero and
+deleting it, gives the same contradiction. In this row the
+original minimum weight already suffices.
+
+For $k=17$ use $d_2(35,17)\le8$ from Grassl's tables \cite{Grassl}.
+A marked code at $b=51$ would give $[52,18,\ge17]$. Reduce to
+distance 17 as above and delete the support of a weight-17 word
+$v$. The kernel is $\langle v\rangle$. For a word outside it, the
+weights of that word and its sum with $v$ add to 17 plus twice
+the surviving weight. Hence the image is $[35,17,\ge9]$.
+Thus $m(17,2)\ge52$ subject to the tabulated exclusion.
+For $k=15,16$ the upper bounds on $d_2(46,16)$ and $d_2(48,17)$
+in \cite{Grassl} are 15 and 16, so the distance test alone gives
+no increase.
 
 \section{The form and a ratio of central values}\label{sec:form}
 
@@ -1412,6 +1583,11 @@ dimensions in the table use the kernel identification.
 The general density and the passage to six-factor coefficients
 are proved in the text.
 
+For Section~\ref{sec:small} the script tests all 1023 hyperplanes
+and verifies the weight identities as linear relations over
+$\Q$. It applies the listed distance bounds to the seventeen rows.
+The external exclusions in the last rows are inputs.
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -1420,12 +1596,18 @@ exposition, proof review and verification code.
 \bibitem{ABDN} N. Alon, A. Bishnoi, S. Das and A. Neri,
 Strong blocking sets and minimal codes from expander graphs,
 \href{https://arxiv.org/abs/2305.15297v1}{arXiv:2305.15297v1}.
+\bibitem{BB} S. Bouyuklieva and I. Bouyukliev,
+\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7340893/}{Classification of linear codes by extending their residuals},
+\emph{ICMS 2020}, Lecture Notes in Comput. Sci. \textbf{12097} (2020), 173--180.
 \bibitem{CST} L. Cai, J. Shu and Y. Tian,
 \href{https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf}{Explicit Gross--Zagier and Waldspurger formulae},
 \emph{Algebra Number Theory} \textbf{8} (2014), 2523--2572.
 \bibitem{Cam} P. J. Cameron, The random graph, \href{https://arxiv.org/abs/1301.7544}{arXiv:1301.7544}.
 \bibitem{CK} V. Chubenko and S. Kurz, Divisible minimal codes,
 \href{https://arxiv.org/abs/2312.00885v3}{arXiv:2312.00885v3}.
+\bibitem{Grassl} M. Grassl,
+\href{https://www.codetables.de/}{Bounds on the minimum distance of linear codes},
+binary tables, entries $(35,17)$, $(46,16)$, $(48,17)$ and $(52,18)$.
 \bibitem{Greenberg} R. Greenberg, Iwasawa theory for elliptic curves,
 \href{https://arxiv.org/abs/math/9809206}{arXiv:math/9809206}.
 \bibitem{Kato} K. Kato, \href{https://www.numdam.org/item/AST_2004__295__117_0/}{$p$-adic Hodge theory and values of zeta

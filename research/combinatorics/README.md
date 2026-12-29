@@ -41,6 +41,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The smallest universal prime pool equals the shortest minimal binary code length | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Optimal number of prime factors per universal coefficient | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Nine primes and one bit modulo sixteen for dimension four | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
+| A complement marker for minimal binary codes | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Weight proofs for binary minimal lengths in dimensions ten through twelve | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Consequences of ordinary distance exclusions for minimal lengths | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | The shortest minimal binary code of dimension ten has length 29 | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
@@ -137,6 +140,7 @@ Scope limits:
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 - Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
+- Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Tracked obligations (computed states):
 

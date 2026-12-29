@@ -364,6 +364,100 @@ def check_four():
     print("h=4, 300 direct pair counts and 256 six-vertex determinants")
 
 
+def marker_bounds():
+    """Check all the weight identities in Section 4 as rational linear forms."""
+    from math import comb
+    from sage.all import vector
+
+    def K(n, j, w):
+        # Coefficients by multiplying the two binomials.
+        return sum((-1)**i * comb(w, i) * comb(n-w, j-i) for i in range(j+1))
+
+    def F(w):
+        return sum(c*K(32, j, w) for j, c in [(0, 65), (2, 25), (4, 3), (30, 5), (32, 55)])
+    assert F(0) == F(32) == 122880
+    assert max(map(F, range(11, 22))) == 0
+    assert 65*4096 > 2*F(0)
+
+    for k in (10, 12):
+        n = 3*k-1  # 29 or 35
+        weights = [0] + list(range(k, n-k+1, 2))
+        for zero in (False, True):
+            length, dim = n-int(zero), k+int(zero)
+            allowed = weights + ([length] if zero else [])
+
+            def row(f):
+                return vector(QQ, [f(w) for w in allowed])
+
+            def A(i):
+                return row(lambda w: int(w == i))
+
+            def B(j):
+                return row(lambda w: K(length, j, w)) / (1 << dim)
+
+            # Homogenize every constant by A_0. If two expressions differ
+            # by a combination of the constraints, the identity is exact.
+            unit = A(0)
+            constraints = [B(0)-unit, B(1), B(2)]
+            if zero:
+                constraints += [A(w)-A(length-w) for w in allowed]
+            relations = matrix(QQ, constraints).row_space()
+            x, y = B(3), B(4)
+            Q = row(lambda w: (-1)**(w//2))
+            S = row(lambda w: (length-2*w)*(-1)**(w//2))
+            if length == 29:
+                assert A(12) - (4*unit-16*y) in relations
+                assert B(5) - (181*unit-10*x+y) in relations
+                assert Q - (-1472*unit+64*x-64*y) in relations
+                assert S + 3*Q + 2944*unit + 256*y in relations
+                assert -1472+64*18 == -320 and 2944 % 256 == 128
+            elif length == 35:
+                assert 11*A(14)+8*B(5) + 1000*unit + 256*y + 53*Q/32 in relations
+                assert S - Q - (22784*unit - 512*x + 512*y) in relations
+                assert 22784 % 512 == 256 and 32000 > 512*53
+            elif length == 28:
+                assert A(12) + A(16) - (126*unit-64*y) in relations
+                assert Q + 1792*unit + 128*y in relations
+                assert 1024 < 1792 <= 1792+128 < 2048
+            else:
+                assert length == 34
+                assert S - 35328*unit - 1024*y in relations
+                assert 35328 % 1024 == 512 and 35328 > 34*1024
+
+    # Chubenko and Kurz, version 3, p. 17 left, top row low bit.
+    cols = [1 << i for i in range(10)] + [
+        365, 375, 791, 91, 613, 197, 313, 153, 457, 470,
+        678, 582, 1018, 170, 330, 658, 802, 828, 960]
+    assert len(set(cols)) == 29 and 0 not in cols
+    for u in range(1, 1024):
+        span = {0}
+        for v in cols:
+            if (v & u).bit_count() % 2 == 0:
+                span |= {w ^ v for w in span}
+        assert len(span) == 512
+    print("Marker identities at lengths 28, 29, 32, 34, 35 and 1023 hyperplanes at length 29")
+
+
+def marker_table():
+    """Apply the stated inputs, without attempting to prove the table entries."""
+    lower = [1, 3, 6, 9, 13, 15, 20, 24, 26, 28, 31, 34, 39, 41, 45, 47, 51]
+    upper = lower[:9] + [29, 35, 38, 43, 48, 52, 56, 62]
+    # Grassl upper bounds at (lower[k-1]+1, k+1), before the 2020 exclusion.
+    distance = [1, 2, 3, 4, 5, 6, 8, 8, 9, 9, 10, 11, 13, 14, 15, 16, 16]
+    result = []
+    for k, (lo, hi, d) in enumerate(zip(lower, upper, distance), 1):
+        n, dim = lo+1, k+1
+        # Parity extension (odd d) or shortening to the forbidden parameters.
+        extension = (n+1, dim, k+1) if k % 2 else None
+        shortening = (n-1, dim-1, k)
+        excluded = d < k or (41, 14, 14) in (extension, shortening)
+        assert lo + excluded <= hi
+        result.append(lo + excluded)
+    assert result == lower[:9] + [29, 32, 35, 40, 42, 45, 47, 52]
+    assert (52-17, 18-1, (17+1)//2) == (35, 17, 9)
+    print("Table 2 with the specified distance bounds", result)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
@@ -382,3 +476,5 @@ if __name__ == "__main__":
     matrix_examples()
     rank_profiles()
     check_four()
+    marker_bounds()
+    marker_table()
