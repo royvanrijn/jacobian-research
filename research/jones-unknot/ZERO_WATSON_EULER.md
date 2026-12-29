@@ -33,7 +33,11 @@ Here \(\doteq\) permits multiplication by a signed monomial.
 **Geometric bound.** The [one-crossing fillings](BAND_FLOER.md)
 give \(R_T\ge16\) without any special length conjecture. More precisely
 the lower bound increases with the gaps between diagonals having odd
-numbers of elementary blocks.
+numbers of elementary blocks. At ranks sixteen and twenty
+[both branch components are unknots](BRANCH_FLOER.md) and
+[every closure preserves the Conway polynomial](CONWAY_FILLINGS.md)
+of the corresponding closure of two straight strands. At sixteen
+[three pairs of partitions remain](RANK_SIXTEEN.md).
 
 **Pairing obstructions.** In (3), \(4\mid R_T\), \(R_T\ge 8\), and at least
 three special components are necessary. Under reflection doubling a positive

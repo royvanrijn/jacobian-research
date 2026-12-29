@@ -139,7 +139,7 @@ def same_multiset(solver, xs, ys):
     solver.add(z.Or(*[z.And(*[x == y for x, y in zip(xs, order)]) for order in permutations(ys)]))
 
 
-def mixed(ours, other, tests):
+def mixed(ours, other, tests, refined=False):
     """Fix the two sides of the balance equation and test component ranks."""
     lengths = ours + other
     n = len(lengths)
@@ -171,6 +171,28 @@ def mixed(ours, other, tests):
         ])
 
     solver.add(parity(odd))
+    if refined:
+        # The two diagonal levels and the perfect matching of elementary starts.
+        points = [(x+2*r, y+2*r) for x, y, length in zip(u, j, lengths)
+                  for r in range(length)]
+        delta = z.Int("delta")
+        solver.add(delta % 2 == 1)
+        solver.add(*[z.Or(y-x == 0, y-x == delta) for x, y in points])
+
+        def arrow(p, q):
+            x, y = p
+            a, b = q
+            return z.And(x > a, a-2*b == x-2*y+1)
+
+        def perfect(seq):
+            if not seq:
+                return True
+            return z.Or(*[z.And(z.Or(arrow(seq[0], q), arrow(q, seq[0])),
+                                perfect(seq[1:k] + seq[k+1:]))
+                          for k, q in enumerate(seq) if k])
+
+        solver.add(perfect(points))
+
     u = u + [x + 2*k + 1 for x, k in zip(u, lengths)] + [z.Int('u_extra')]
     j = j + [x + 2*k for x, k in zip(j, lengths)] + [z.Int('j_extra')]
     ell = [x - 2*y for x, y in zip(u, j)]
@@ -225,8 +247,27 @@ def mixed(ours, other, tests):
             left, right = boolean_matrix("L"), boolean_matrix("R")
             for i, k in pairs:
                 solver.add(scalar[i, k] == product(left, right, i, k, c))
+        if refined and not (ours == other == (2, 1, 1)):
+            gap = z.If(delta > 0, delta, -delta)
+
+            def shape(width):
+                return z.Or(*[z.And(b == a+1, c == a+width, d == c+1)
+                              for a, b, c, d in permutations(levels)])
+
+            if ours == (1, 1, 1, 1):
+                allowed = z.Or(shape(1), shape(gap+1))
+                controls = [(1, 1), (3, 4)]
+            else:
+                allowed = z.And(gap == 1, shape(2))
+                controls = [(1, 2)]
+            for distance, width in controls:
+                solver.push()
+                solver.add(gap == distance, shape(width))
+                assert solver.check() == z.sat, (ours, other, distance, width)
+                solver.pop()
+            solver.add(z.Not(allowed))
         result = solver.check()
-        print(ours, other, "component rank", rho, result, flush=True)
+        print(ours, other, "component rank", rho, "refined exclusions" if refined else "initial", result, flush=True)
         assert result == expected, (ours, other, rho, result)
         solver.pop()
 
@@ -242,3 +283,6 @@ if __name__ == "__main__":
         mixed((3, 1), side, [(1, z.unsat), (7, z.unsat)])
     mixed((2, 2), (2, 1, 1), [(1, z.unsat), (7, z.sat)])
     mixed((2, 1, 1), (2, 1, 1), [(7, z.unsat)])
+    for side in ((2, 2), (2, 1, 1), (1, 1, 1, 1)):
+        mixed(side, (1, 1, 1, 1), [(1, z.unsat)], refined=True)
+    mixed((2, 1, 1), (2, 1, 1), [(1, z.unsat)], refined=True)

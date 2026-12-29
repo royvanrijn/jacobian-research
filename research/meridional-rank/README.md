@@ -100,7 +100,11 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Reduced Khovanov rank after encircling the meridional arcs | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
 | A twice-punctured spanning disk gives a smaller zero Euler quotient | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
 | Khovanov rank of an EKT Hopf clasp with unknotted numerators | Internal result | proved | [Source](../jones-unknot/WRAPPING_TWO.md) |
-| Watson rank sixteen requires at least two length-two specials | Internal result | proved | [Source](../jones-unknot/RANK_SIXTEEN.md) |
+| Watson rank sixteen forces a side with four length-two specials | Internal result | proved | [Source](../jones-unknot/RANK_SIXTEEN.md) |
+| Both branch components are unknots through Watson rank twenty | Internal result | proved | [Source](../jones-unknot/BRANCH_FLOER.md) |
+| Link Floer dimensions, neighboring knot genera and Thurston norm | Internal result | proved | [Source](../jones-unknot/FLOER_NEIGHBORS.md) |
+| All oriented closures preserve the Conway polynomial through rank twenty | Internal result | proved | [Source](../jones-unknot/CONWAY_FILLINGS.md) |
+| Projected torsion and a matching of all elementary starts | Internal result | proved | [Source](../jones-unknot/SHORT_SPECIALS.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

@@ -2,25 +2,26 @@
 
 Suppose \(T\) is the preferred quotient of a strong inversion,
 \(S_T=0\) and \(R_T=16\). Write \(2n_i\) for the special lengths.
-Then **every special has length two or four, and at least two
-have length two**. If all special lengths are divisible by four,
+Then **every special has length two or four, and one entire side
+of the parity balance consists of four length-two specials**.
+Both components of the straight link are [unknots](BRANCH_FLOER.md).
+If all special lengths are divisible by four,
 [balance](ZERO_WATSON_EULER.md#a-knot-filling-restricts-cancellations)
 forces \(8\mid R_T\), so the first rank still open under that extra
 assumption is **24**. The argument here imposes no such conjecture.
 
 Here are the remaining pairs of partitions by homological parity,
 up to exchanging the sides. The parts are **half-lengths**.
-The last column gives the remaining reduced mod-two Khovanov ranks
-of the other component, since at least one is unknotted.
+Let \(b\) be the positive distance between the two diagonals of
+elementary starts. On each diagonal the multiset of starting Jones
+degrees must be \(\{0,1,k,k+1\}\) after a common translation.
 No existence assertion is made for any entry.
 
-| First side | Second side | Other component rank |
-| --- | --- | --- |
-| \(2+2\) | \(2+1+1\) | 7 or 9 |
-| \(2+2\) | \(1+1+1+1\) | 1, 7 or 9 |
-| \(2+1+1\) | \(2+1+1\) | 1 or 9 |
-| \(2+1+1\) | \(1+1+1+1\) | 1, 7 or 9 |
-| \(1+1+1+1\) | \(1+1+1+1\) | 1, 7 or 9 |
+| First side | Second side | \(b\) | \(k\) |
+| --- | --- | --- | --- |
+| \(2+2\) | \(1+1+1+1\) | 1 | 2 |
+| \(2+1+1\) | \(1+1+1+1\) | 1 | 2 |
+| \(1+1+1+1\) | \(1+1+1+1\) | positive odd | \(1\) or \(b+1\) |
 
 By [balance](ZERO_WATSON_EULER.md#a-knot-filling-restricts-cancellations)
 the \(n_i\) on each homological parity sum to four. A side consisting
@@ -420,6 +421,50 @@ in all four cases with a \(3\). It also rejects \(\rho=1\) for
 sides. The remaining cases in the table have not been excluded by
 these arguments.
 
+## Two diagonals and the matching of all starts
+
+We now combine the matrix conditions with the [branch component
+test](BRANCH_FLOER.md), so \(\rho=1\). This removes \(2+2\) against
+\(2+1+1\) by the preceding calculation. The arguments above that
+allow a nontrivial component give separate tests without this input.
+
+There are [exactly two diagonals](FLOER_NEIGHBORS.md#orientation-and-knot-gradings)
+for the elementary starts, separated by an odd number \(b\).
+For a fixed \(j\), the two diagonals therefore have opposite
+homological parities. By balance the multiset of \(j\)'s is identical
+on both, equal to the list on either parity side. Write \(z=xt\),
+where \(x,t\) record homological and Jones degree respectively.
+The table then gives the full stable dimension polynomial up to a
+monomial,
+\[
+                   (1+x^b)(1+z)(1+z^k)(1+z^3).
+\]
+In particular a mixture of lengths forces the stable dimensions of
+[the formal model \(Y_2\)](ZERO_WATSON_EULER.md#formal-cancellation-before-geometric-realization).
+The model itself has four length-four specials and cannot realize
+these dimensions geometrically. The factorization only concerns
+dimensions.
+
+Here are the additional tests giving the table. Use all the mixed
+conditions above at \(\rho=1\) for the other four pairs of partitions.
+Require \(j-u\) of each start to be zero or an unknown odd integer
+\(\delta\), using the translation of the first start to zero.
+Then \(b=|\delta|\). Enumerate perfect matchings of the eight starts
+by pairing the first available entry with each possible other
+entry and recursing on the remainder. Require one such matching
+in which each pair admits a direction with
+\(\Delta u<0,\ \Delta(u-2j)=1\), by the
+[projected torsion argument](SHORT_SPECIALS.md#a-perfect-matching-for-two-unknotted-components).
+
+The checker finds no solution with \(2+1+1\) on both sides.
+For each remaining pair it excludes the negation of the corresponding
+last two columns. To test a proposed \(k\), take the disjunction
+over all permutations of the four starting levels on the first
+parity side of equality with \((a,a+1,a+k,a+k+1)\), using the first
+permuted entry as \(a\). This includes repeated levels when \(k=1\).
+The positive controls use \((b,k)=(1,2)\) for both mixed cases and
+\((1,1),(3,4)\) for all shorts.
+
 ## Checks and scope
 
 Run [the checker](verify_rank_sixteen.py) from the repository root
@@ -433,7 +478,8 @@ Internal replay gave the four three-special outcomes above, rejected
 \(c=0,4\) and excluded every \(c=1\) case outside (5), with a positive
 control for (5). The mixed calculation gave the ten exclusions above
 and a positive control at \(2+2\) against \(2+1+1\) with \(\rho=7\).
-The positive controls satisfy only the stated constraints.
+All four tests with the two diagonals also gave the stated exclusions
+and passed the indicated positive controls. The controls satisfy only the stated constraints.
 These computations rely on Z3's
 satisfiability decisions for Boolean combinations of linear integer
 constraints. There is no search cutoff on any grading. No independent

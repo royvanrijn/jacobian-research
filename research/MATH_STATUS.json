@@ -99372,21 +99372,93 @@
         },
         {
           "id": "JONES-RANK-SIXTEEN-SPECIALS",
-          "title": "Watson rank sixteen requires at least two length-two specials",
+          "title": "Watson rank sixteen forces a side with four length-two specials",
           "state": "proved",
-          "scope": "At R=16 with zero integer Watson Euler polynomial, only lengths two and four occur, including at least two of length two. Five pairs of partitions by homological parity remain, with component ranks as in the table. If all special lengths are divisible by four, then positive rank requires R≥24.",
+          "scope": "For vanishing integer Euler polynomial at Watson rank sixteen, only three pairs of partitions remain. One side consists of four length-two specials and the other uses lengths two or four. The possible stable dimension polynomials are given by the opening table, with the dimensions of Y₂ forced for mixed lengths. If all lengths are divisible by four, then positive rank requires R≥24.",
           "canonical_source": "jones-unknot/RANK_SIXTEEN.md",
           "checker": "jones-unknot/verify_rank_sixteen.py",
-          "artifact_hash": "sha256:eacd248fd0ae35078ddd5808ecdeac57e537999fb07f234562c5819f531cbad0",
+          "artifact_hash": "sha256:d1b2598492a8c3adffc936cc613bad4f13ca26862cfddb2650771c52fc0536ee",
           "evidence": [],
           "proof_type": "written with exact finite enumeration and integer constraints",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal CPython 3.12.3 and z3-solver 5.5.0.0 replay. Includes positive controls and unbounded integer degrees. Relies on Z3 decisions without an independently checked certificate.",
+          "verification_note": "Internal Python 3.12.3 and z3-solver 5.5.0.0 replay of the initial exclusions and four further tests with the two diagonals and perfect matching. Positive controls include mixed lengths and two all-short placements. Relies on Z3 decisions without an independently checked certificate.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "At R=16 with zero integer Watson Euler polynomial, only lengths two and four occur, including at least two of length two. Five pairs of partitions by homological parity remain, with component ranks as in the table. If all special lengths are divisible by four, then positive rank requires R≥24."
+          "graph_scope_note": "For vanishing integer Euler polynomial at Watson rank sixteen, only three pairs of partitions remain. One side consists of four length-two specials and the other uses lengths two or four. The possible stable dimension polynomials are given by the opening table, with the dimensions of Y₂ forced for mixed lengths. If all lengths are divisible by four, then positive rank requires R≥24."
+        },
+        {
+          "id": "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+          "title": "Both branch components are unknots through Watson rank twenty",
+          "state": "proved",
+          "scope": "At positive Watson rank R≤20 with vanishing integer stable Euler polynomial both straight components are unknots. More generally a nontrivial component with a₂=0 and reduced mod-two Khovanov rank at most nine requires the Floer parameter N≥24 and thus R≥24.",
+          "canonical_source": "jones-unknot/BRANCH_FLOER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Uses two graded skein sequences, the link Floer square decomposition and the seven-dimensional Maslov grading. Independent of the matrix computation.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At positive Watson rank R≤20 with vanishing integer stable Euler polynomial both straight components are unknots. More generally a nontrivial component with a₂=0 and reduced mod-two Khovanov rank at most nine requires the Floer parameter N≥24 and thus R≥24."
+        },
+        {
+          "id": "JONES-FLOER-TWO-DIAGONALS",
+          "title": "Link Floer dimensions, neighboring knot genera and Thurston norm",
+          "state": "proved",
+          "scope": "At Watson rank 16 or 20 with vanishing integer Euler polynomial the straight link has zero multivariable Alexander polynomial, link Floer dimensions (1) on two square arrays with a possible central pair and Thurston norm |a|+|b|. The one-crossing knots have genera one and two, and both full-twist knots have genus two. At rank sixteen the elementary starts lie on two diagonals of multiplicity four separated by an odd gap.",
+          "canonical_source": "jones-unknot/FLOER_NEIGHBORS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the two deletion filtrations, the first-differential relations and the orientation-preserving replacement bound of Eftekhary v1. The dimension formula does not split the filtered complex.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At Watson rank 16 or 20 with vanishing integer Euler polynomial the straight link has zero multivariable Alexander polynomial, link Floer dimensions (1) on two square arrays with a possible central pair and Thurston norm |a|+|b|. The one-crossing knots have genera one and two, and both full-twist knots have genus two. At rank sixteen the elementary starts lie on two diagonals of multiplicity four separated by an odd gap."
+        },
+        {
+          "id": "JONES-CONWAY-CLOSURES",
+          "title": "All oriented closures preserve the Conway polynomial through rank twenty",
+          "state": "proved",
+          "scope": "If the Watson rank is positive and at most twenty with vanishing integer stable Euler polynomial, replacing the preferred quotient by straight strands preserves the one-variable Conway polynomial in every oriented closure. This also holds for N=16 with both straight components unknotted.",
+          "canonical_source": "jones-unknot/CONWAY_FILLINGS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal unsigned and signed dimension comparison followed by the exterior skein reduction. Does not require the stronger rectangle exclusion.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "If the Watson rank is positive and at most twenty with vanishing integer stable Euler polynomial, replacing the preferred quotient by straight strands preserves the one-variable Conway polynomial in every oriented closure. This also holds for N=16 with both straight components unknotted."
+        },
+        {
+          "id": "JONES-PROJECTED-TORSION",
+          "title": "Projected torsion and a matching of all elementary starts",
+          "state": "proved",
+          "scope": "At every positive Watson rank R with zero Euler polynomial the tensor product of the reduced branch Bar–Natan complexes has torsion dimension in total degree k bounded by the number of elementary starts with u−2j=k+1. Each component torsion exponent is at most R/4. Two unknot components require a perfect matching of starts with Δu<0 and Δ(u−2j)=1.",
+          "canonical_source": "jones-unknot/SHORT_SPECIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof by recovering the cap subspace from the reduced cone and filtering by reverse order. No special length divisibility hypothesis.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At every positive Watson rank R with zero Euler polynomial the tensor product of the reduced branch Bar–Natan complexes has torsion dimension in total degree k bounded by the number of elementary starts with u−2j=k+1. Each component torsion exponent is at most R/4. Two unknot components require a perfect matching of starts with Δu<0 and Δ(u−2j)=1."
         },
         {
           "id": "JONES-EKT-BAND-EXCLUSION",
@@ -392036,7 +392108,7 @@
         "sources": [
           {
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
-            "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+            "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
             "locator": "Reflection and the rank of the double, equation (2)"
           }
         ]
@@ -392053,7 +392125,7 @@
         "sources": [
           {
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
-            "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+            "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
             "locator": "A two-generator factor for arbitrary special lengths, equation (3)"
           }
         ]
@@ -392070,7 +392142,7 @@
         "sources": [
           {
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
-            "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+            "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
             "locator": "A knot filling restricts cancellations, normal form at the +1 filling"
           }
         ]
@@ -392087,7 +392159,7 @@
         "sources": [
           {
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
-            "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+            "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
             "locator": "Finite matrix check"
           },
           {
@@ -392160,7 +392232,7 @@
         "sources": [
           {
             "path": "jones-unknot/WATSON_ENDPOINTS.md",
-            "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+            "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
             "locator": "Two tests on the same endpoint space, equations (1) to (3)"
           }
         ]
@@ -392233,8 +392305,59 @@
         "sources": [
           {
             "path": "jones-unknot/RANK_SIXTEEN.md",
-            "sha256": "83f7f18319cc11835f081505c0b49cabc7bfb7583b1385c918d8e1afbf50d84b",
+            "sha256": "fff1d2b4694b31dfedf0a47d7c02676b3c192b4cf6f3e2cbae26bb2b31ed66cf",
             "locator": "A second comparison for length four, (3) and (4)"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FLOER-LINK-SQUARES",
+        "kind": "source",
+        "title": "A signed square decomposition of link Floer dimensions",
+        "scope": "At positive Watson rank with zero integer Euler polynomial, the straight link Floer dimensions consist of N/2 unit squares, each on one diagonal, and a central pair if the Floer slope is zero. Opposite centers have the same multiplicities at each diagonal and every row and column balances in Euler sign.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/HFL_SQUARES.md",
+            "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+            "locator": "The graded squares and Centering, signs and row sums"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FLOER-EIGHT-SQUARES",
+        "kind": "source",
+        "title": "Eight squares and two unknotted components",
+        "scope": "When the filling parameter N=16 and both straight components are unknots, the Conway polynomial vanishes in either orientation. The absolute Floer slope is 0 or 4. The only possible nonzero two-variable Alexander polynomial at this step is (3).",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/HFL_SQUARES.md",
+            "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+            "locator": "The mixed moment, Eight squares and The rectangle when the Alexander polynomial vanishes"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FLOER-CENTRAL-PAIR",
+        "kind": "source",
+        "title": "Absolute grading and coordinate bound for the straight link",
+        "scope": "At zero Floer slope the exceptional pair has Maslov degrees 0 and −1. At all slopes each component has positive knot Floer support covered by at most N/8 adjacent pairs of Alexander indices. If no pair uses zero the central class is unique in Maslov degree zero.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/BRANCH_FLOER.md",
+            "sha256": "e86c2f6202cc1ff787ee4201d7aa89b10c1042b03d79d472f11102bd584006f9",
+            "locator": "The exceptional pair has fixed grading and How many Alexander coordinates can occur"
           }
         ]
       },
@@ -497346,7 +497469,7 @@
         "id": "GAP-JONES-ZERO-WATSON-EULER",
         "kind": "gap",
         "title": "Realization of zero Watson Euler polynomial with nonzero stable space",
-        "scope": "Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. Rank is at least sixteen. At equality only five pairs of partitions remain, each requiring length-two specials. If all lengths are divisible by four the rank is at least 24.",
+        "scope": "Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. At ranks sixteen and twenty both straight components are unknots and every closure has the Conway polynomial obtained by substituting straight strands. At sixteen only three partition pairs remain, all with at least four length-two specials. If all lengths are divisible by four the rank is at least 24.",
         "status": "open",
         "topic": "meridional-rank",
         "origin": "internal",
@@ -497354,7 +497477,7 @@
         "sources": [
           {
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
-            "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+            "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
             "locator": "What remains open"
           },
           {
@@ -497364,7 +497487,7 @@
           },
           {
             "path": "jones-unknot/WATSON_ENDPOINTS.md",
-            "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+            "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
             "locator": "Remaining realization problem"
           },
           {
@@ -497394,8 +497517,33 @@
           },
           {
             "path": "jones-unknot/RANK_SIXTEEN.md",
-            "sha256": "83f7f18319cc11835f081505c0b49cabc7bfb7583b1385c918d8e1afbf50d84b",
-            "locator": "Mixed lengths and opening table"
+            "sha256": "fff1d2b4694b31dfedf0a47d7c02676b3c192b4cf6f3e2cbae26bb2b31ed66cf",
+            "locator": "Two diagonals and the matching of all starts, opening table"
+          },
+          {
+            "path": "jones-unknot/HFL_SQUARES.md",
+            "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+            "locator": "Eight squares"
+          },
+          {
+            "path": "jones-unknot/BRANCH_FLOER.md",
+            "sha256": "e86c2f6202cc1ff787ee4201d7aa89b10c1042b03d79d472f11102bd584006f9",
+            "locator": "The sparse cases"
+          },
+          {
+            "path": "jones-unknot/FLOER_NEIGHBORS.md",
+            "sha256": "45f06bc91652835e2f79bca43322ed13f9c582aad07ce1eddd315667882efdfd",
+            "locator": "Orientation and knot gradings"
+          },
+          {
+            "path": "jones-unknot/CONWAY_FILLINGS.md",
+            "sha256": "654621a5ee136fe3415d40b7323c9ac32e95a7b4ad57980080e2fe708ced8705",
+            "locator": "Arbitrary complements"
+          },
+          {
+            "path": "jones-unknot/SHORT_SPECIALS.md",
+            "sha256": "7b3c290e00db6ac423cad1a514a3c12cb42d2908b53acef277f87b4a547d06cd",
+            "locator": "A perfect matching for two unknotted components"
           }
         ],
         "gap_kind": "mathematical",
@@ -717855,7 +718003,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
-          "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+          "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
           "locator": "Reflection and the rank of the double, iteration and equivalence"
         },
         "dependency_coverage": "partial"
@@ -717870,7 +718018,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
-          "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+          "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
           "locator": "A knot filling restricts cancellations, signed balance and isolated vertices"
         },
         "dependency_coverage": "partial"
@@ -717884,7 +718032,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
-          "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+          "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
           "locator": "Formal cancellation before geometric realization, homotopy and cone splitting"
         },
         "dependency_coverage": "partial"
@@ -717900,7 +718048,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
-          "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+          "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
           "locator": "Exact growth under concatenation, equations (5) and (6), using the end-column homotopy from Formal cancellation before geometric realization"
         },
         "dependency_coverage": "partial"
@@ -717993,7 +718141,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "Two tests on the same endpoint space, the flag, normalized idempotent state and disjoint minors"
         },
         "dependency_coverage": "partial"
@@ -718008,7 +718156,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "When one special supplies half the rank, equations (4) to (6)"
         },
         "dependency_coverage": "partial"
@@ -718025,7 +718173,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "Rank eight at arbitrary span, multiset intersection and scalar block ranks"
         },
         "dependency_coverage": "partial"
@@ -718042,7 +718190,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "The component knots, equations (7) and (8) and the determinant congruence"
         },
         "dependency_coverage": "partial"
@@ -718058,7 +718206,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "Alexander polynomials at small rank, coefficient budget and next-to-top degree"
         },
         "dependency_coverage": "partial"
@@ -718102,7 +718250,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "A Floer bound at every Watson rank, equations (9) and (10)"
         },
         "dependency_coverage": "partial"
@@ -718120,7 +718268,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "locator": "What changes at small rank, component identification and span"
         },
         "dependency_coverage": "partial"
@@ -718293,7 +718441,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/RANK_SIXTEEN.md",
-          "sha256": "83f7f18319cc11835f081505c0b49cabc7bfb7583b1385c918d8e1afbf50d84b",
+          "sha256": "fff1d2b4694b31dfedf0a47d7c02676b3c192b4cf6f3e2cbae26bb2b31ed66cf",
           "locator": "The two leading maps and Eliminating the cap and comparing the specializations"
         },
         "dependency_coverage": "partial"
@@ -718308,14 +718456,137 @@
           "JONES-GEOMETRIC-WATSON-SPAN",
           "JONES-SPLIT-COMPONENT-RANKS",
           "JONES-WATSON-MODEL-EXCLUSION",
-          "JONES-FLOER-SPARSE-SEVEN"
+          "JONES-FLOER-SPARSE-SEVEN",
+          "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+          "JONES-FLOER-TWO-DIAGONALS",
+          "JONES-PROJECTED-TORSION"
         ],
         "conclusion": "JONES-RANK-SIXTEEN-SPECIALS",
         "status": "proved",
         "proof": {
           "path": "jones-unknot/RANK_SIXTEEN.md",
-          "sha256": "83f7f18319cc11835f081505c0b49cabc7bfb7583b1385c918d8e1afbf50d84b",
-          "locator": "The component test at rank seven, Three special components, Four special components and Mixed lengths"
+          "sha256": "fff1d2b4694b31dfedf0a47d7c02676b3c192b4cf6f3e2cbae26bb2b31ed66cf",
+          "locator": "The component test at rank seven through Two diagonals and the matching of all starts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FLOER-LINK-SQUARES",
+        "premises": [
+          "JONES-FLOER-FILLING-RANKS"
+        ],
+        "conclusion": "JONES-FLOER-LINK-SQUARES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/HFL_SQUARES.md",
+          "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+          "locator": "The graded squares and Centering, signs and row sums, (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FLOER-EIGHT-SQUARES",
+        "premises": [
+          "JONES-FLOER-LINK-SQUARES",
+          "JONES-STRONG-INVERSION-CRITERION",
+          "JONES-BAND-FLOER-RANK"
+        ],
+        "conclusion": "JONES-FLOER-EIGHT-SQUARES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/HFL_SQUARES.md",
+          "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+          "locator": "The mixed moment for two unknotted components through the rectangle argument, (2)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FLOER-CENTRAL-PAIR",
+        "premises": [
+          "JONES-FLOER-LINK-SQUARES",
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-BAND-LINEAR-DIFFERENTIAL"
+        ],
+        "conclusion": "JONES-FLOER-CENTRAL-PAIR",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/BRANCH_FLOER.md",
+          "sha256": "e86c2f6202cc1ff787ee4201d7aa89b10c1042b03d79d472f11102bd584006f9",
+          "locator": "The exceptional pair has fixed grading and How many Alexander coordinates can occur, (1)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+        "premises": [
+          "JONES-FLOER-CENTRAL-PAIR",
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-WATSON-SMALL-COMPONENTS",
+          "JONES-WATSON-COMPONENT-ALEXANDER",
+          "JONES-FLOER-TRIVIAL-ALEXANDER",
+          "JONES-FLOER-SPARSE-SEVEN"
+        ],
+        "conclusion": "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/BRANCH_FLOER.md",
+          "sha256": "e86c2f6202cc1ff787ee4201d7aa89b10c1042b03d79d472f11102bd584006f9",
+          "locator": "How many Alexander coordinates can occur and The sparse cases"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FLOER-TWO-DIAGONALS",
+        "premises": [
+          "JONES-FLOER-EIGHT-SQUARES",
+          "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+          "JONES-FLOER-CENTRAL-PAIR",
+          "JONES-BAND-FLOER-RANK",
+          "JONES-WATSON-RANK-SIXTEEN",
+          "JONES-FLOER-FILLING-RANKS"
+        ],
+        "conclusion": "JONES-FLOER-TWO-DIAGONALS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FLOER_NEIGHBORS.md",
+          "sha256": "45f06bc91652835e2f79bca43322ed13f9c582aad07ce1eddd315667882efdfd",
+          "locator": "First differentials through Orientation and knot gradings, (1)–(5), and Surfaces in the link exterior"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-CONWAY-CLOSURES",
+        "premises": [
+          "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY",
+          "JONES-FLOER-EIGHT-SQUARES",
+          "JONES-BAND-FLOER-RANK",
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-UNKNOT-BAND-SKEIN-TRANSFER"
+        ],
+        "conclusion": "JONES-CONWAY-CLOSURES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/CONWAY_FILLINGS.md",
+          "sha256": "654621a5ee136fe3415d40b7323c9ac32e95a7b4ad57980080e2fe708ced8705",
+          "locator": "The two one-crossing knots, The unsigned sum and Arbitrary complements"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-PROJECTED-TORSION",
+        "premises": [
+          "JONES-VERTICAL-SPECIAL-PAIRING",
+          "JONES-WATSON-ENDPOINT-MATCHING",
+          "JONES-CURVED-SPLITTING",
+          "JONES-SPLIT-FIRST-DIFFERENTIAL",
+          "JONES-WATSON-CANCELLATION-BOUNDS"
+        ],
+        "conclusion": "JONES-PROJECTED-TORSION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/SHORT_SPECIALS.md",
+          "sha256": "7b3c290e00db6ac423cad1a514a3c12cb42d2908b53acef277f87b4a547d06cd",
+          "locator": "The projection through A perfect matching for two unknotted components, (1)–(5)"
         },
         "dependency_coverage": "partial"
       },
@@ -884175,7 +884446,7 @@
             "status": "proved",
             "proof": {
               "path": "jones-unknot/ZERO_WATSON_EULER.md",
-              "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+              "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
               "locator": "Reflection and the rank of the double. Reflection doubling preserves the unit through coefficient and forces slope zero with positive rank"
             },
             "dependency_coverage": "partial"
@@ -884191,7 +884462,7 @@
             "status": "proved",
             "proof": {
               "path": "jones-unknot/ZERO_WATSON_EULER.md",
-              "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+              "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
               "locator": "Reflection and the rank of the double. Equation (1) gives slope zero and through coefficient one, hence the full strong inversion criterion"
             },
             "dependency_coverage": "partial"
@@ -945154,7 +945425,8 @@
           "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:1910.14584v2, Theorem 1.9 and Example 6.6 and Propositions 3.6 and 3.8.",
           "urls": [
             "https://arxiv.org/pdf/1910.14584",
-            "https://arxiv.org/pdf/1910.14584#page=22"
+            "https://arxiv.org/pdf/1910.14584#page=22",
+            "https://arxiv.org/pdf/1910.14584v1"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -945184,10 +945456,18 @@
                 "JONES-SPLIT-FIRST-DIFFERENTIAL",
                 "JONES-WATSON-MODEL-EXCLUSION"
               ]
+            },
+            {
+              "path": "jones-unknot/SHORT_SPECIALS.md",
+              "locator": "The reverse terms and torsion, v1 Proposition 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-PROJECTED-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the bigraded pairing up to shifts and the rational-tangle curve description. Checked the reduced normal form over a field, homological and quantum degrees and single free generator for knots. Rechecked the field normal form and the homological degree of the tower."
+          "verification_basis": "Checked the bigraded pairing up to shifts and the rational-tangle curve description. Checked the reduced normal form over a field, homological and quantum degrees and single free generator for knots. Rechecked the field normal form and the homological degree of the tower. Checked the v1 normal form with a single free tower for a knot."
         },
         {
           "id": "REF-JONES-KRCATOVICH",
@@ -945311,7 +945591,8 @@
             "https://arxiv.org/pdf/2602.23442#page=14",
             "https://arxiv.org/pdf/2602.23442#page=18",
             "https://arxiv.org/pdf/2602.23442#page=19",
-            "https://arxiv.org/pdf/2602.23442#page=35"
+            "https://arxiv.org/pdf/2602.23442#page=35",
+            "https://arxiv.org/pdf/2602.23442v1"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -945364,10 +945645,18 @@
                 "JONES-ENCIRCLING-RANK",
                 "JONES-CLASP-RANK"
               ]
+            },
+            {
+              "path": "jones-unknot/SHORT_SPECIALS.md",
+              "locator": "The projection, proof of Proposition 3.24",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-PROJECTED-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the algebra, graded cone convention and special row diagram, the two-complex pairing including its rank factor, mirror and twist actions, rational components and the half-turn signs in characteristic two. Checked the marked endpoint dot and neck cutting with the parameter G still present. Checked the normalized homological degree in §2.2 and bigraded gluing with the crossingless cap in Proposition 2.37. Checked equation (1), Theorem 2.8 and the dot at the straight vertex. Checked the doubling convention in Proposition 2.37, individual curve classification in Theorem 3.19 and the per-curve calculation in the proof of Lemma 6.4."
+          "verification_basis": "Read the algebra, graded cone convention and special row diagram, the two-complex pairing including its rank factor, mirror and twist actions, rational components and the half-turn signs in characteristic two. Checked the marked endpoint dot and neck cutting with the parameter G still present. Checked the normalized homological degree in §2.2 and bigraded gluing with the crossingless cap in Proposition 2.37. Checked equation (1), Theorem 2.8 and the dot at the straight vertex. Checked the doubling convention in Proposition 2.37, individual curve classification in Theorem 3.19 and the per-curve calculation in the proof of Lemma 6.4. Uses the unmarked strand dot on a separated straight strand."
         },
         {
           "id": "REF-JONES-BATSON-SEED",
@@ -945408,7 +945697,8 @@
           "title_status": "source_title",
           "citation": "Onkar Singh Gujral and Adam Simon Levine, arXiv:2009.03406v2, §§3.1–3.4, Theorem 4.1, Lemma 6.2 and Remark 6.3.",
           "urls": [
-            "https://arxiv.org/pdf/2009.03406"
+            "https://arxiv.org/pdf/2009.03406",
+            "https://arxiv.org/pdf/2009.03406v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -945429,10 +945719,18 @@
               "nodes": [
                 "JONES-SPLIT-FIRST-DIFFERENTIAL"
               ]
+            },
+            {
+              "path": "jones-unknot/SHORT_SPECIALS.md",
+              "locator": "The projection, undotted splitting maps and shifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-PROJECTED-TORSION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the local tangle construction, curvature, Reidemeister homotopies and invertible-weight crossing changes. The split equivalence is used at G=0. For the stronger split calculation checked the undotted category and its relations before applying the marked G-dependent functor."
+          "verification_basis": "Checked the local tangle construction, curvature, Reidemeister homotopies and invertible-weight crossing changes. The split equivalence is used at G=0. For the stronger split calculation checked the undotted category and its relations before applying the marked G-dependent functor. Used before applying the second projection."
         },
         {
           "id": "REF-JONES-KRONHEIMER-MROWKA",
@@ -945760,10 +946058,18 @@
               "nodes": [
                 "JONES-FLOER-SPARSE-SEVEN"
               ]
+            },
+            {
+              "path": "jones-unknot/BRANCH_FLOER.md",
+              "locator": "The exceptional pair has fixed grading, Proposition 4.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-CENTRAL-PAIR"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the torsion annihilator after setting the first variable to zero and the bound on unknotting number."
+          "verification_basis": "Checked the torsion annihilator after setting the first variable to zero and the bound on unknotting number. Checked the specialized variable and the crossing-change estimate for the full twists."
         },
         {
           "id": "REF-JONES-BIGELOW-SIX",
@@ -945822,7 +946128,8 @@
           "title_status": "source_title",
           "citation": "Eaman Eftekhary, arXiv:2203.09319v1, Definition 1.1, Theorems 1.2 and 2.2, §4 and Proposition 4.1.",
           "urls": [
-            "https://arxiv.org/pdf/2203.09319v1"
+            "https://arxiv.org/pdf/2203.09319v1",
+            "https://arxiv.org/pdf/2203.09319v1#page=6"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -945836,10 +946143,18 @@
                 "JONES-BAND-LINEAR-DIFFERENTIAL",
                 "JONES-BAND-FLOER-RANK"
               ]
+            },
+            {
+              "path": "jones-unknot/FLOER_NEIGHBORS.md",
+              "locator": "First differentials in two directions, (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-TWO-DIAGONALS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the distinction between RR and PRR, the primed specialization, the homology maps and the marking multiplicity in the torsion formula."
+          "verification_basis": "Read the distinction between RR and PRR, the primed specialization, the homology maps and the marking multiplicity in the torsion formula. Checked unprimed maps for an orientation-preserving replacement away from both markings, and the two-marked unknot value."
         },
         {
           "id": "REF-JONES-KWZ-THIN",
@@ -945849,7 +946164,8 @@
           "urls": [
             "https://arxiv.org/pdf/2105.06308v3#page=14",
             "https://arxiv.org/pdf/2105.06308v3",
-            "https://arxiv.org/pdf/2105.06308#page=32"
+            "https://arxiv.org/pdf/2105.06308#page=32",
+            "https://arxiv.org/pdf/2105.06308"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -945870,10 +946186,18 @@
               "nodes": [
                 "JONES-CLASP-RANK"
               ]
+            },
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The graded squares, common diagonal for pairings of distinct slopes",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-LINK-SQUARES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the torus lift in Figure 6, the two-dimensional factor for knot fillings, the special conjugation theorem, connectivity, mirroring and the diagonal support in the two theories."
+          "verification_basis": "Checked the torus lift in Figure 6, the two-dimensional factor for knot fillings, the special conjugation theorem, connectivity, mirroring and the diagonal support in the two theories. Also used Definition/Lemma 4.17 for each individual square."
         },
         {
           "id": "REF-JONES-OS-SKEIN",
@@ -945894,10 +946218,239 @@
               "nodes": [
                 "JONES-FLOER-FILLING-RANKS"
               ]
+            },
+            {
+              "path": "jones-unknot/BRANCH_FLOER.md",
+              "locator": "The exceptional pair has fixed grading, two Maslov shifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-CENTRAL-PAIR"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the same-component triangle, adding the Alexander gradings, integer Maslov shift, and the mapping cone proof."
+          "verification_basis": "Checked the same-component triangle, adding the Alexander gradings, integer Maslov shift, and the mapping cone proof. Rechecked the first case of Theorem 1.1 in the integral Maslov convention."
+        },
+        {
+          "id": "REF-JONES-OS-LINK",
+          "title": "Holomorphic disks, link invariants, and the multi-variable Alexander polynomial",
+          "title_status": "source_title",
+          "citation": "Peter Ozsváth and Zoltán Szabó, arXiv:math/0512286v2, equation (1), §1, Lemmas 3.11 and 3.13, Proposition 7.1 and §8.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0512286#page=2",
+            "https://arxiv.org/pdf/math/0512286",
+            "https://arxiv.org/pdf/math/0512286v2",
+            "https://arxiv.org/pdf/math/0512286v2#page=46"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The graded squares and Centering, signs and row sums",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-LINK-SQUARES"
+              ]
+            },
+            {
+              "path": "jones-unknot/BRANCH_FLOER.md",
+              "locator": "How many Alexander coordinates can occur, deletion shifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-CENTRAL-PAIR",
+                "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY"
+              ]
+            },
+            {
+              "path": "jones-unknot/FLOER_NEIGHBORS.md",
+              "locator": "First differentials and Orientation and knot gradings",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-TWO-DIAGONALS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked Alexander normalization, conjugation, the extra pair for the unlink, Chern class shift and the two Maslov degrees of the forgetful tensor factor."
+        },
+        {
+          "id": "REF-JONES-ZIBROWIUS-PECULIAR",
+          "title": "Peculiar modules for 4-ended tangles",
+          "title_status": "source_title",
+          "citation": "Claudius Zibrowius, arXiv:1712.05050v3, Theorems 3.7 and 5.9, §5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1712.05050#page=63"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The graded squares, separate Alexander coordinates and zero tensor exponent",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-LINK-SQUARES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the gluing statements with two output components and the Alexander gradings of the pairing."
+        },
+        {
+          "id": "REF-JONES-LMZ",
+          "title": "L-space knots have no essential Conway spheres",
+          "title_status": "source_title",
+          "citation": "Tye Lidman, Allison H. Moore and Claudius Zibrowius, arXiv:2006.03521v2, Lemma 3.23, proof of Lemma 5.3 and Figure 11(a).",
+          "urls": [
+            "https://arxiv.org/pdf/2006.03521#page=20"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The graded squares, bigons over the two distinct punctures",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-LINK-SQUARES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the individual bigons and endpoints before removal of any two-dimensional tensor factor or passage to a single variable."
+        },
+        {
+          "id": "REF-JONES-SUCIU-TORRES",
+          "title": "Cohomology jump loci of 3-manifolds",
+          "title_status": "source_title",
+          "citation": "Alexander I. Suciu, arXiv:1901.01419v2, equation (10.5), statement of the Torres formula.",
+          "urls": [
+            "https://arxiv.org/pdf/1901.01419#page=28"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "Centering, signs and row sums, linking number zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-LINK-SQUARES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the stated two-component specialization at either variable equal to one."
+        },
+        {
+          "id": "REF-JONES-CIMASONI-CONWAY",
+          "title": "The Conway potential function of a graph link",
+          "title_status": "source_title",
+          "citation": "David Cimasoni, arXiv:math/0406177v1, §2, equation (2.1) and the displayed definition of the Conway polynomial.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0406177#page=2"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The mixed moment for two unknotted components and Eight squares",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-EIGHT-SQUARES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the general multi-component potential formula and its one-variable specialization before the graph link hypothesis."
+        },
+        {
+          "id": "REF-JONES-BINNS-DEY",
+          "title": "Floer homology, clasp-braids and detection results",
+          "title_status": "source_title",
+          "citation": "Fraser Binns and Subhankar Dey, arXiv:2405.11224v1, Corollaries 5.4, 5.10 and 5.14, equations (5) and (6).",
+          "urls": [
+            "https://arxiv.org/pdf/2405.11224#page=25",
+            "https://arxiv.org/pdf/2405.11224#page=29"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "Eight squares, rank four on an extreme slice for an unknot component",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-EIGHT-SQUARES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the nonsplit and braid alternatives and both clasp profiles for two components with unknotted axis."
+        },
+        {
+          "id": "REF-JONES-OS-THURSTON",
+          "title": "Link Floer homology and the Thurston norm",
+          "title_status": "source_title",
+          "citation": "Peter Ozsváth and Zoltán Szabó, arXiv:math/0601618v3, Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0601618#page=3"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/HFL_SQUARES.md",
+              "locator": "The rectangle when the Alexander polynomial vanishes",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-EIGHT-SQUARES"
+              ]
+            },
+            {
+              "path": "jones-unknot/FLOER_NEIGHBORS.md",
+              "locator": "Surfaces in the link exterior",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-TWO-DIAGONALS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the hypothesis excluding split trivial components, the meridian correction and the maximum absolute evaluation in the support."
+        },
+        {
+          "id": "REF-JONES-ZEMKE-LINK",
+          "title": "Link cobordisms and functoriality in link Floer homology",
+          "title_status": "source_title",
+          "citation": "Ian Zemke, arXiv:1610.05207v3, equation (2), Lemmas 3.4 and 4.7.",
+          "urls": [
+            "https://arxiv.org/pdf/1610.05207v3#page=13"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FLOER_NEIGHBORS.md",
+              "locator": "First differentials in two directions, (2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FLOER-TWO-DIAGONALS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the coefficient weights and cancellation of the two curvature terms when each component has one basepoint pair."
         },
         {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
@@ -1219908,7 +1220461,7 @@
         },
         {
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
-          "sha256": "406aac1f78533abc4f8777056b74a22be8da7cff47f01d12595228f8de672039",
+          "sha256": "a9763f51e9535154d9b44c25d6eff7cf233a8c6579267f015db22ea875b6e570",
           "role": "proof",
           "explanation": "Reflection equivalence, matching bounds, formal complexes and a rank formula for horizontal concatenation.",
           "claims": [
@@ -1219947,7 +1220500,7 @@
         },
         {
           "path": "jones-unknot/WATSON_ENDPOINTS.md",
-          "sha256": "301cc68cb6b843ecc41ef6daa833bd711e3a786760b9d6e97327b3229b93e1b0",
+          "sha256": "eb6cf17ab61a5d984aef2944eeff830579e6971d2c05160545869e31250e830b",
           "role": "proof",
           "explanation": "Endpoint matching, stable rank, Alexander and Floer restrictions, and two unknotted components at rank twelve.",
           "claims": [
@@ -1220072,9 +1220625,9 @@
         },
         {
           "path": "jones-unknot/RANK_SIXTEEN.md",
-          "sha256": "83f7f18319cc11835f081505c0b49cabc7bfb7583b1385c918d8e1afbf50d84b",
+          "sha256": "fff1d2b4694b31dfedf0a47d7c02676b3c192b4cf6f3e2cbae26bb2b31ed66cf",
           "role": "proof",
-          "explanation": "Two specializations through second order, rank-seven moments and the remaining five pairs of partitions at rank sixteen.",
+          "explanation": "Second-order comparison of specializations, rank-seven moments and three remaining partition pairs with their possible stable dimensions at rank sixteen.",
           "claims": [
             "JONES-SPLIT-SECOND-COMPARISON",
             "JONES-RANK-SIXTEEN-SPECIALS"
@@ -1220086,14 +1220639,81 @@
         },
         {
           "path": "jones-unknot/verify_rank_sixteen.py",
-          "sha256": "eacd248fd0ae35078ddd5808ecdeac57e537999fb07f234562c5819f531cbad0",
+          "sha256": "d1b2598492a8c3adffc936cc613bad4f13ca26862cfddb2650771c52fc0536ee",
           "role": "evidence",
-          "explanation": "Three-special moment enumeration and Boolean matrix tests over unbounded integer gradings for four and mixed special lengths.",
+          "explanation": "Moment enumeration, mixed length matrices, perfect matching and diagonal tests on unbounded integer gradings.",
           "claims": [
             "JONES-RANK-SIXTEEN-SPECIALS"
           ],
           "dependencies": [],
           "gaps": []
+        },
+        {
+          "path": "jones-unknot/HFL_SQUARES.md",
+          "sha256": "8c202bc228deea6dfb9c7512cbf97fb0215682ae8f0e04f08f22a5d09bb9b016",
+          "role": "proof",
+          "explanation": "Multigraded Floer pairing, signed center constraints and the eight-square alternatives.",
+          "claims": [
+            "JONES-FLOER-LINK-SQUARES",
+            "JONES-FLOER-EIGHT-SQUARES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/BRANCH_FLOER.md",
+          "sha256": "e86c2f6202cc1ff787ee4201d7aa89b10c1042b03d79d472f11102bd584006f9",
+          "role": "proof",
+          "explanation": "Exceptional gradings and component Alexander support obstruction through rank twenty.",
+          "claims": [
+            "JONES-FLOER-CENTRAL-PAIR",
+            "JONES-WATSON-TWO-UNKNOTS-THROUGH-TWENTY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/FLOER_NEIGHBORS.md",
+          "sha256": "45f06bc91652835e2f79bca43322ed13f9c582aad07ce1eddd315667882efdfd",
+          "role": "proof",
+          "explanation": "Two filtrations and actual link Floer dimensions, knot genera and the norm of the straight exterior.",
+          "claims": [
+            "JONES-FLOER-TWO-DIAGONALS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/CONWAY_FILLINGS.md",
+          "sha256": "654621a5ee136fe3415d40b7323c9ac32e95a7b4ad57980080e2fe708ced8705",
+          "role": "proof",
+          "explanation": "Conway skein substitution in arbitrary oriented exteriors.",
+          "claims": [
+            "JONES-CONWAY-CLOSURES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/SHORT_SPECIALS.md",
+          "sha256": "7b3c290e00db6ac423cad1a514a3c12cb42d2908b53acef277f87b4a547d06cd",
+          "role": "proof",
+          "explanation": "Recovering torsion of the ordinary projection and matching elementary starts.",
+          "claims": [
+            "JONES-PROJECTED-TORSION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
         },
         {
           "path": "jones-unknot/jones_fifth_orbits.cpp",

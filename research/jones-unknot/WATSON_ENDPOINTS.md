@@ -16,9 +16,9 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
   alone leaves three multisets at rank twelve. The [one-crossing
   filling bound](BAND_FLOER.md#the-two-neighboring-knots) excludes
   all three without a divisibility conjecture on special lengths.
-  At rank sixteen the [five remaining pairs of partitions](RANK_SIXTEEN.md)
-  use only length two and length four, with at least two length-two
-  specials. If every length is divisible by four, \(R_T\ge24\).
+  At rank sixteen the [three remaining pairs of partitions](RANK_SIXTEEN.md)
+  use only length two and length four, with four length-two specials
+  on one side. If every length is divisible by four, \(R_T\ge24\).
 * If one special contributes half the stable rank, all others have
   forced relative shifts up to reversal. At most one can have length
   two, and then only at a particular interior position. In particular
@@ -26,8 +26,8 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
   [the rank-sixteen exclusions](RANK_SIXTEEN.md) raise this to twenty.
 * For **\(R_T\le28\)** at least one component of the zero-surgery
   branch link is an unknot. The other has determinant one and zero
-  quadratic Conway coefficient. Through rank twenty a nontrivial component must be
-  prime and fibered with one of the [three sparse Alexander polynomials](#alexander-polynomials-at-small-rank).
+  quadratic Conway coefficient. Through rank twenty the [link Floer
+  argument](BRANCH_FLOER.md) forces both components to be unknots.
 * The [Floer bound](#a-floer-bound-at-every-watson-rank) applies at
   every rank. The [graded obstruction](GRADED_WATSON.md) excludes
   the full formal complexes \(Y_n\) for all \(n\ge2\).
@@ -501,7 +501,7 @@ are lower bounds, with no assertion of sharpness.
   cost at least two and the odd middle at least three. Both exceed
   five. In particular at rank twelve \(\operatorname{rank} C=N\).
   The link itself would still have to be nonsplit.
-* **Through rank twenty**, or whenever \(\rho_1\rho_2\le9\), a
+* **By the endpoint test alone**, through rank twenty or whenever \(\rho_1\rho_2\le9\), a
   nontrivial component must have one of the three **nonconstant**
   forms in the table. It must be prime. Indeed over the field of
   two elements the reduced complexes of two summands tensor since
@@ -543,12 +543,12 @@ option. The [span obstruction](GEOMETRIC_SPLITTING.md#excluding-all-stable-spans
 already excludes \(Y_1\). These tests leave open other Bar–Natan
 complexes, including ones whose stable dimensions agree with a
 formal model. Rank twelve has been excluded by
-[the band argument](BAND_FLOER.md). At rank sixteen every diagonal
-must contain an even number of elementary blocks. At ranks sixteen
-and twenty the [straight link Floer rank](FILLING_TRIANGLES.md)
-is either 32 or 34. When both components
-are unknotted, the [disk obstruction](WRAPPING_TWO.md) requires at
-least four punctures in either direction at this rank.
+[the band argument](BAND_FLOER.md). At rank sixteen there are exactly
+[two diagonals with four starts each](FLOER_NEIGHBORS.md).
+At ranks sixteen and twenty both components are unknots,
+the [disk obstruction](WRAPPING_TWO.md) requires at least four
+punctures in either direction, and [every closure](CONWAY_FILLINGS.md)
+preserves the Conway polynomial of the corresponding straight filling.
 The [seven-strand construction](Y2_TANGLES.md) gives actual bands
 passing both Alexander tests but fails at a single Jones evaluation.
 
