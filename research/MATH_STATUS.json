@@ -185081,6 +185081,87 @@
           "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight."
         },
         {
+          "id": "ARITH-BUZZARD-FIELD-PROPORTIONS",
+          "title": "Positive proportions of unramified and ramified local fields in level one",
+          "state": "proved",
+          "scope": "For n≥1, δ=0,1 take r₁=1, rᵢ₊₁=rᵢ+2^(2rᵢ+δ), r=rₙ, D=2^(2r+δ). At k=4(3r+2−2e+2h₀+Du)+2e with e=0,1, u positive odd and 0≤h₀<D adding to 3r without binary carries, the liminf proportion of normalized forms with simple a₂, full degree 2^n, residue degree 2^(n−δ) and ramification index 2^δ is ≥(2^n/D)(1−4·2^(−2D)/(1−2^(−4D))). The classes for each n,δ have density 1/(2·4^n) among even weights. The leading loss bound for translated candidates is sharp.",
+          "canonical_source": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "checker": "arithmetic/check_buzzard_field_density.py",
+          "artifact_hash": "sha256:32a6b8aa94f7b4d9fb4d0f4038bca71cac4f1d0898902e270c4d8930404c8e19",
+          "evidence": [
+            "arithmetic/check_buzzard_field_density.py",
+            "arithmetic/check_buzzard_fields.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+              "locator": "QF4, (11)–(14), Forming the translated blocks through Counting later absorptions, (17)–(23)"
+            }
+          ],
+          "verification_note": "Internal exact controls include 176474 candidate pairs, six isolated factors modulo 16, three invalid factors and the reflected prefixes at the third ramified step. The general orbit and density statements use the written proof."
+        },
+        {
+          "id": "ARITH-BUZZARD-UNIT-RESIDUES",
+          "title": "Residual factors of normalized T₂ eigenvalues and sharp first weights",
+          "state": "proved",
+          "scope": "For every even level-one weight k≥12 the reduction of each slope-normalized T₂ eigenvalue has degree b=2^j and minimal polynomial the j-fold binary Q-transform of X+1. The first weight with b≥2^n is 4(3rₙ+2^(2rₙ))+2 for the QF3 sequence. No equality with the full residue degree in general is asserted.",
+          "canonical_source": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "checker": "arithmetic/check_buzzard_field_density.py",
+          "artifact_hash": "sha256:32a6b8aa94f7b4d9fb4d0f4038bca71cac4f1d0898902e270c4d8930404c8e19",
+          "evidence": [
+            "arithmetic/check_buzzard_field_density.py",
+            "arithmetic/check_buzzard_fields.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+              "locator": "QF5, (14)–(16), block history and the minimal span recursion"
+            }
+          ],
+          "verification_note": "Full classical Fourier matrices through weight 320 tested the residual recursion. Higher degrees use the written proof and the irreducibility argument of QF3."
+        },
+        {
+          "id": "ARITH-BUZZARD-FIELD-DISTRIBUTIONS",
+          "title": "Degree tails, dyadic limits and the averaged residue law",
+          "state": "proved",
+          "scope": "Over normalized level-one cusp forms at even k=4K+2e, d>0, the full degree g has no common limiting law and P(g≥m)≤(K/d)(m+1/2)4^(1−m) for m≥2. The normalized a₂ residue degree b admits continuous dyadic limiting laws at each fixed e and an averaged Haar mixture of unbounded support for equal weights or pooled forms. For the unramified sequence the limsup over weights of P(b≥2^n) is asymptotic to 2^n/Dₙ as n grows. Averaged limits for g remain open.",
+          "canonical_source": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "checker": "arithmetic/check_buzzard_field_density.py",
+          "artifact_hash": "sha256:32a6b8aa94f7b4d9fb4d0f4038bca71cac4f1d0898902e270c4d8930404c8e19",
+          "evidence": [
+            "arithmetic/check_buzzard_field_density.py",
+            "arithmetic/check_buzzard_fields.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+              "locator": "QF6, (24)–(27), periodic truncation, tails and minimum-span count"
+            }
+          ],
+          "verification_note": "Written proof. The finite hull and Fourier tests concern the input block statistics and do not certify convergence."
+        },
+        {
           "id": "ARITH-KRW-TWO-FINITENESS",
           "title": "Strong eigenform finiteness at two in level one",
           "state": "proved",
@@ -188927,6 +189008,30 @@
           "kind": "verification",
           "question": "Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.",
           "source": "arithmetic/SIX_PRYM.md"
+        },
+        {
+          "node": "GAP-ARITH-BUZZARD-RESIDUE-DEGREE",
+          "kind": "mathematical",
+          "question": "Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting.",
+          "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
+        },
+        {
+          "node": "GAP-ARITH-BUZZARD-RAMIFICATION",
+          "kind": "mathematical",
+          "question": "Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.",
+          "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
+        },
+        {
+          "node": "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
+          "kind": "mathematical",
+          "question": "Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.",
+          "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
+        },
+        {
+          "node": "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
+          "kind": "mathematical",
+          "question": "Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.",
+          "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
         }
       ],
       "scope_notes": [
@@ -189242,6 +189347,7 @@
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
+        "QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
@@ -189769,7 +189875,11 @@
         "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
         "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS",
         "GOAL-ARITH-SIX-PRYM",
-        "VERIFY-ARITH-SIX-PRYM"
+        "VERIFY-ARITH-SIX-PRYM",
+        "GAP-ARITH-BUZZARD-RESIDUE-DEGREE",
+        "GAP-ARITH-BUZZARD-RAMIFICATION",
+        "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
+        "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -559262,6 +559372,78 @@
             "locator": "Replay and open construction"
           }
         ]
+      },
+      {
+        "id": "GAP-ARITH-BUZZARD-RESIDUE-DEGREE",
+        "title": "Full local residue degrees in level one",
+        "scope": "Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+            "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+            "locator": "Remaining questions"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "GAP-ARITH-BUZZARD-RAMIFICATION",
+        "title": "Unbounded ramification at two in level one",
+        "scope": "Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+            "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+            "locator": "Remaining questions"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
+        "title": "Growth of the largest local degree at two",
+        "scope": "Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+            "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+            "locator": "Remaining questions"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
+        "title": "Limiting laws for the full local degree",
+        "scope": "Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+            "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+            "locator": "Remaining questions"
+          }
+        ],
+        "gap_kind": "mathematical"
       }
     ],
     "implications": [
@@ -860062,6 +860244,61 @@
         }
       },
       {
+        "id": "RULE-ARITH-BUZZARD-FIELD-PROPORTIONS",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "ARITH-BUZZARD-UNIT-RESIDUES"
+        ],
+        "conclusion": "ARITH-BUZZARD-FIELD-PROPORTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+          "locator": "QF4, (11)–(14), Forming the translated blocks through Counting later absorptions, (17)–(23)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-UNIT-RESIDUES",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+        ],
+        "conclusion": "ARITH-BUZZARD-UNIT-RESIDUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+          "locator": "QF5, (14)–(16), block history and the minimal span recursion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-FIELD-DISTRIBUTIONS",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "ARITH-BUZZARD-FIELD-PROPORTIONS",
+          "ARITH-BUZZARD-UNIT-RESIDUES",
+          "ARITH-MAEDA-DYADIC-SLOPES"
+        ],
+        "conclusion": "ARITH-BUZZARD-FIELD-DISTRIBUTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+          "locator": "QF6, (24)–(27), periodic truncation, tails and minimum-span count"
+        }
+      },
+      {
         "id": "RULE-ARITH-KRW-TWO-INTERPOLATION",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION"
@@ -1008587,6 +1008824,14 @@
                 "ARITH-BUZZARD-QUARTIC",
                 "ARITH-BUZZARD-UNBOUNDED-DEGREES"
               ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "locator": "QF4, Corollaries 1–2 on distinct slopes in weight zero.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-FIELD-PROPORTIONS"
+              ]
             }
           ]
         },
@@ -1008616,7 +1008861,8 @@
           "title": "On certain finiteness questions in the arithmetic of modular forms",
           "citation": "I. Kiming, N. Rustom and G. Wiese, arXiv:1408.3249v4, §§1.1–1.2, Definition 1 and Conjecture 1.",
           "urls": [
-            "https://arxiv.org/pdf/1408.3249#page=3"
+            "https://arxiv.org/pdf/1408.3249#page=3",
+            "https://arxiv.org/pdf/1408.3249#page=8"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1008628,6 +1008874,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-KRW-TWO-FINITENESS"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "locator": "QF4, distinction between residue degrees and the Hecke order in §§2.2–2.4.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-FIELD-PROPORTIONS",
+                "ARITH-BUZZARD-UNIT-RESIDUES"
               ]
             }
           ]
@@ -1008899,6 +1009154,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-GOUVEA-MAZUR-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+              "locator": "QF4, comparison with Questions 4.3–4.4 on coefficient field degrees.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-FIELD-PROPORTIONS"
               ]
             }
           ]
@@ -1384906,6 +1385169,76 @@
           "gaps": [],
           "statements": [],
           "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only."
+        },
+        {
+          "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
+          "sha256": "d1922e4c46b08909f57f094fc4ec3302ac88574805bfca2e36f42f7e569ac01f",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-FIELD-PROPORTIONS",
+            "ARITH-BUZZARD-UNIT-RESIDUES",
+            "ARITH-BUZZARD-FIELD-DISTRIBUTIONS"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-MAEDA-DYADIC-SLOPES"
+          ],
+          "gaps": [
+            "GAP-ARITH-BUZZARD-RESIDUE-DEGREE",
+            "GAP-ARITH-BUZZARD-RAMIFICATION",
+            "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
+            "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem QF4 (Positive proportions in progressions).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem QF4 (Positive proportions in progressions).",
+              "nodes": [
+                "ARITH-BUZZARD-FIELD-PROPORTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QF5 (Residual factors and their first weights).",
+              "kind": "theorem",
+              "line": 118,
+              "title": "Theorem QF5 (Residual factors and their first weights).",
+              "nodes": [
+                "ARITH-BUZZARD-UNIT-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QF6 (Tails and limits).",
+              "kind": "theorem",
+              "line": 454,
+              "title": "Theorem QF6 (Tails and limits).",
+              "nodes": [
+                "ARITH-BUZZARD-FIELD-DISTRIBUTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "QF4–QF6. Translated families, reduction modulo four, sharp first weights, counting and limiting laws."
+        },
+        {
+          "path": "arithmetic/check_buzzard_field_density.py",
+          "sha256": "32a6b8aa94f7b4d9fb4d0f4038bca71cac4f1d0898902e270c4d8930404c8e19",
+          "role": "evidence",
+          "claims": [
+            "ARITH-BUZZARD-FIELD-PROPORTIONS",
+            "ARITH-BUZZARD-UNIT-RESIDUES",
+            "ARITH-BUZZARD-FIELD-DISTRIBUTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite Fourier, hull, isolated factor and reflected prefix controls. Uses the pinned QF2 routines."
         },
         {
           "path": "arithmetic/KRW_TWO.md",

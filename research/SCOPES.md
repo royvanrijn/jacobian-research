@@ -70183,7 +70183,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 408 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 412 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70808,6 +70808,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 
 **Authored scope assessment:** QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+
+**Authored scope assessment:** QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
@@ -123525,6 +123527,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight.
 
+### ARITH-BUZZARD-FIELD-PROPORTIONS
+
+[Positive proportions of unramified and ramified local fields in level one](arithmetic/BUZZARD_FIELD_DENSITY.md)
+
+**Exact scope:** For n≥1, δ=0,1 take r₁=1, rᵢ₊₁=rᵢ+2^(2rᵢ+δ), r=rₙ, D=2^(2r+δ). At k=4(3r+2−2e+2h₀+Du)+2e with e=0,1, u positive odd and 0≤h₀<D adding to 3r without binary carries, the liminf proportion of normalized forms with simple a₂, full degree 2^n, residue degree 2^(n−δ) and ramification index 2^δ is ≥(2^n/D)(1−4·2^(−2D)/(1−2^(−4D))). The classes for each n,δ have density 1/(2·4^n) among even weights. The leading loss bound for translated candidates is sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact controls include 176474 candidate pairs, six isolated factors modulo 16, three invalid factors and the reflected prefixes at the third ramified step. The general orbit and density statements use the written proof.
+
+### ARITH-BUZZARD-UNIT-RESIDUES
+
+[Residual factors of normalized T₂ eigenvalues and sharp first weights](arithmetic/BUZZARD_FIELD_DENSITY.md)
+
+**Exact scope:** For every even level-one weight k≥12 the reduction of each slope-normalized T₂ eigenvalue has degree b=2^j and minimal polynomial the j-fold binary Q-transform of X+1. The first weight with b≥2^n is 4(3rₙ+2^(2rₙ))+2 for the QF3 sequence. No equality with the full residue degree in general is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Full classical Fourier matrices through weight 320 tested the residual recursion. Higher degrees use the written proof and the irreducibility argument of QF3.
+
+### ARITH-BUZZARD-FIELD-DISTRIBUTIONS
+
+[Degree tails, dyadic limits and the averaged residue law](arithmetic/BUZZARD_FIELD_DENSITY.md)
+
+**Exact scope:** Over normalized level-one cusp forms at even k=4K+2e, d>0, the full degree g has no common limiting law and P(g≥m)≤(K/d)(m+1/2)4^(1−m) for m≥2. The normalized a₂ residue degree b admits continuous dyadic limiting laws at each fixed e and an averaged Haar mixture of unbounded support for equal weights or pooled forms. For the unramified sequence the limsup over weights of P(b≥2^n) is asymptotic to 2^n/Dₙ as n grows. Averaged limits for g remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The finite hull and Fourier tests concern the input block statistics and do not certify convergence.
+
 ### ARITH-KRW-TWO-FINITENESS
 
 [Strong eigenform finiteness at two in level one](arithmetic/KRW_TWO.md)
@@ -127936,6 +127980,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS** (verification; open): Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.
 - **GOAL-ARITH-SIX-PRYM** (mathematical; open): Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.
 - **VERIFY-ARITH-SIX-PRYM** (verification; open): Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.
+- **GAP-ARITH-BUZZARD-RESIDUE-DEGREE** (mathematical; open): Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting.
+- **GAP-ARITH-BUZZARD-RAMIFICATION** (mathematical; open): Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.
+- **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE** (mathematical; open): Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.
+- **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW** (mathematical; open): Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.
 
 Tracked obligations from the catalogue:
 
@@ -128273,6 +128321,10 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS — verification; open.** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](arithmetic/TERMINAL_CUBIC_RELATIONS.md)
 - **GOAL-ARITH-SIX-PRYM — mathematical; open.** [Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.](arithmetic/SIX_PRYM.md)
 - **VERIFY-ARITH-SIX-PRYM — verification; open.** [Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.](arithmetic/SIX_PRYM.md)
+- **GAP-ARITH-BUZZARD-RESIDUE-DEGREE — mathematical; open.** [Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting.](arithmetic/BUZZARD_FIELD_DENSITY.md)
+- **GAP-ARITH-BUZZARD-RAMIFICATION — mathematical; open.** [Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
+- **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE — mathematical; open.** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](arithmetic/BUZZARD_FIELD_DENSITY.md)
+- **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW — mathematical; open.** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 
 ## Combinatorics
 

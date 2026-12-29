@@ -3761,6 +3761,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | First slope multiplicities through ten and their local factors | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | Unbounded unramified coefficient degrees in level one | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
+| Positive proportions of unramified and ramified local fields in level one | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
+| Residual factors of normalized T₂ eigenvalues and sharp first weights | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
+| Degree tails, dyadic limits and the averaged residue law | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
 | Strong eigenform finiteness at two in level one | Internal result | proved | [Source](KRW_TWO.md) |
 | First full residue digits of both odd generators in QF3 | Internal result | proved | [Source](KRW_TWO.md) |
 | Prime-to-two systems modulo 512 and sharp weight bounds | Internal result | proved | [Source](KRW_TWO.md) |
@@ -3815,7 +3818,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 410 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 414 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4132,6 +4135,7 @@ Scope limits:
 - A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 - BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 - QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+- QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
 - KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 - GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
@@ -4477,5 +4481,9 @@ Tracked obligations (computed states):
 - **verification / open:** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](TERMINAL_CUBIC_RELATIONS.md) — VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS
 - **mathematical / open:** [Construct a ramified double cover of a positive-rank elliptic T over Q whose Prym contains six copies of some elliptic E up to Q-isogeny.](SIX_PRYM.md) — GOAL-ARITH-SIX-PRYM
 - **verification / open:** [Independently audit SP1–SP4, including the corrected ramification differences, enlarged lattice, rational product splitting, ternary equality, reciprocal-root matching and rational ratio enumeration.](SIX_PRYM.md) — VERIFY-ARITH-SIX-PRYM
+- **mathematical / open:** [Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-RESIDUE-DEGREE
+- **mathematical / open:** [Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-RAMIFICATION
+- **mathematical / open:** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-MAXIMUM-DEGREE
+- **mathematical / open:** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

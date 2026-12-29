@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23975 claim/source nodes, 18995 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 952; proved: 22707.
+The graph contains 23982 claim/source nodes, 18998 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 956; proved: 22710.
 
-The complete endpoint inventory contains 1156 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1160 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 630 | 151 | 2 | 477 | 67 | 291 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 634 | 151 | 2 | 481 | 67 | 295 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1156 | 313 | 29 | 814 | 154 | 460 |
+| **Distinct endpoints** | 1160 | 313 | 29 | 818 | 154 | 464 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9005,7 +9005,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 408 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 412 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9630,6 +9630,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 
 **Authored scope assessment:** QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+
+**Authored scope assessment:** QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
@@ -13402,6 +13404,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-BUZZARD-QUARTIC](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
 | [ARITH-BUZZARD-SLOPE-FACTORS](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
 | [ARITH-BUZZARD-UNBOUNDED-DEGREES](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-FIELD-PROPORTIONS](arithmetic/BUZZARD_FIELD_DENSITY.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-UNIT-RESIDUES](arithmetic/BUZZARD_FIELD_DENSITY.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-FIELD-DISTRIBUTIONS](arithmetic/BUZZARD_FIELD_DENSITY.md) | proved | partial | none in declared routes |
 | [ARITH-KRW-TWO-FINITENESS](arithmetic/KRW_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-KRW-TWO-QF3-DIGITS](arithmetic/KRW_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-KRW-TWO-512](arithmetic/KRW_TWO.md) | proved | partial | none in declared routes |
@@ -13498,6 +13503,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ABC-ZENG-ARITHMETIC-APPLICATION | verification | open | partial | Obtain review outside the project of the arithmetic hypotheses and proof of the FullOC collision inequalities and their application to the 7/12 counting bound. The scoped internal arithmetic review and finite exact replays are recorded. | GAP-ARITH-ABC-ZENG-ARITHMETIC-APPLICATION (open) |
 | GAP-ARITH-AMBIENT-LOCAL-GLOBAL-CONSTANTS | mathematical | open | partial | Refine the sharp-order results G(B),L(B)=Theta(B^3) in actual rational target height to leading asymptotics; the boundary-plane contribution alone need not equal either full count. | GAP-ARITH-AMBIENT-LOCAL-GLOBAL-CONSTANTS (open) |
 | GAP-ARITH-AMBIENT-TARGET-COUNT | mathematical | open | partial | Determine the sharp order or leading asymptotic of the ambient rational Hasse-target count A(B). Current proven bounds are Cphi B^2/logB from below and O(B^3) from above; all-target local solubility has sharp order B^3. | GAP-ARITH-AMBIENT-TARGET-COUNT (open) |
+| GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW | mathematical | open | partial | Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree. | GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW (open) |
+| GAP-ARITH-BUZZARD-MAXIMUM-DEGREE | mathematical | open | partial | Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue. | GAP-ARITH-BUZZARD-MAXIMUM-DEGREE (open) |
+| GAP-ARITH-BUZZARD-RAMIFICATION | mathematical | open | partial | Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree. | GAP-ARITH-BUZZARD-RAMIFICATION (open) |
+| GAP-ARITH-BUZZARD-RESIDUE-DEGREE | mathematical | open | partial | Must every full dyadic residue degree be a power of two? QF5 proves this for the residue of the normalized T₂ eigenvalue. Repeated factors can require further lifting. | GAP-ARITH-BUZZARD-RESIDUE-DEGREE (open) |
 | GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES | mathematical | open | partial | With xi_X=b-D_X from CK.7 at the fixed outer scale and H=floor(lambda sqrt(log X)/K), prove sum_{1<=u<v<H}(H-v) sum_{X<n<=2X} xi_X(n)xi_X(n+u)xi_X(n+v)=o_lambda(X). Under the pair inputs this is equivalent to the third factorial limit. Equivalently prove the restricted integral criterion (7). The clean local anchor weights cancel by (13), while the grouped quadratic statistic with actual centered endpoint values still requires joint cancellation. The bounded Palm discrepancy (14) has its record-measurable part controlled by (15), and the iterated second-order estimate in (22) suffices for the triple. On the split progression the model and mixed terms have relative estimates (23)-(24), and (25) handles logarithmic moduli. The pointwise two-actual comparison for subexponential moduli remains open. The averaged absolute estimate (27) holds over product moduli at divisibility at a tested endpoint. Affine edge weights admit pathwise CRT replacement, but growing-order congruence collisions obstruct a uniform independent product bound. The raw exclusive laws and masks separate after fixing shared labels and averaging the union. The affine signed root bound holds for bounded total external labels and low external rank, while the untruncated many-bank operator fails by (37). The affine comparison for small external moduli with bounded labels follows by (38)-(40), including coarse interval cancellation of the multiplicative-dilation statistic. Absolute Fourier summation still loses after clipping by (41). The sector (42) has signed cancellation with bounded anchor entropy and crossing rank. The signed clipped many-bank comparison and fine-scale four-centered variance saving remain open. | GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES (open) |
 | GAP-ARITH-COMPACT-DELTA-INVARIANTS | mathematical | open | partial | Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)? | GAP-ARITH-COMPACT-DELTA-INVARIANTS (open) |
 | GAP-ARITH-COUPLED-MIXED-SIFTED-LOWER | mathematical | open | partial | For the unweighted mixed route, a sufficient lower assertion is the following. For some c>0 and all sufficiently small fixed epsilon>0, the whole sifted count T_z at z=N^(1/2-epsilon) is at least c*epsilon^(1/2)*N J_12(N)/(log N)^(3/2) for every sufficiently large N=2 modulo 12, with c independent of epsilon. A positive-power absolute remainder against the bare Haar model cannot establish this. The desired lower count is open. | GAP-ARITH-COUPLED-MIXED-SIFTED-LOWER (open) |
@@ -14528,7 +14537,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8979 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8986 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
