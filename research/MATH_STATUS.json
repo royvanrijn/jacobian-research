@@ -185169,6 +185169,64 @@
           "verification_note": "Internal span argument from QF5 and LF1–LF2. A finite check of the eligible faces gives first weights 62 and 12350 for degrees at least two and four."
         },
         {
+          "id": "ARITH-CONTI-GRAF-TWO",
+          "title": "Conti–Gräf twins at two for single and double valuations",
+          "state": "proved",
+          "scope": "CG2. For trivial-character level-two newforms of weight k>2 with L=−v₂(ℒ_f)>floor(log₂(k−2))+5 of multiplicity one or two within the sign, there is exactly one opposite-sign newform satisfying the predicted cancellation and Hecke congruence modulo 2^(L+1). No splitting hypothesis needed. Also covers simple unit residues in larger groups by CG2.1.",
+          "canonical_source": "arithmetic/CONTI_GRAF_TWO.md",
+          "checker": "arithmetic/check_conti_graf_two.py",
+          "artifact_hash": "sha256:da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "evidence": [
+            "arithmetic/check_conti_graf_two.py",
+            "arithmetic/check_krw_two.py",
+            "arithmetic/check_l_invariants_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CONTI_GRAF_TWO.md",
+              "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+              "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
+            }
+          ],
+          "verification_note": "Internal proof. The checker replays the T₃ finite differences, both signed polynomials at 50 with precision bounds, full splitting at 50 and the two degree-17 polynomials with the exact difference count at 398. No independent review."
+        },
+        {
+          "id": "ARITH-CONTI-GRAF-TWO-WEIGHTS",
+          "title": "Conti–Gräf at two below 794 and in two infinite weight sequences",
+          "state": "proved",
+          "scope": "CG2.3. All admissible lines for 2<k<794 and k=4·2^R+2e with R≥2 and e=0,1. All Hecke fields split completely at two in the latter sequences and at 50. At 50 the unique admissible pair has sum valuation −4 and a₃≡4420 modulo 8192. At 398 each sign has 11 rational local lines out of 17 and a single global orbit, so complete splitting fails.",
+          "canonical_source": "arithmetic/CONTI_GRAF_TWO.md",
+          "checker": "arithmetic/check_conti_graf_two.py",
+          "artifact_hash": "sha256:da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "evidence": [
+            "arithmetic/check_conti_graf_two.py",
+            "arithmetic/check_krw_two.py",
+            "arithmetic/check_l_invariants_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CONTI_GRAF_TWO.md",
+              "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+              "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
+            }
+          ],
+          "verification_note": "Internal proof. The checker replays the T₃ finite differences, both signed polynomials at 50 with precision bounds, full splitting at 50 and the two degree-17 polynomials with the exact difference count at 398. No independent review."
+        },
+        {
           "id": "ARITH-BUZZARD-QUARTIC",
           "title": "An unramified quartic in level one at weight 4158",
           "state": "proved",
@@ -189100,6 +189158,18 @@
           "source": "arithmetic/L_INVARIANT_FIELDS.md"
         },
         {
+          "node": "VERIFY-ARITH-CONTI-GRAF-TWO",
+          "kind": "verification",
+          "question": "Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398.",
+          "source": "arithmetic/CONTI_GRAF_TWO.md"
+        },
+        {
+          "node": "GAP-ARITH-CONTI-GRAF-TWO-REPEATED",
+          "kind": "mathematical",
+          "question": "Resolve Conti–Gräf Conjecture 1 at two for the remaining admissible groups of at least three lines per sign with multiple unit residue under complete splitting. Control the loss from the derivative of the signed polynomial and exclude other partners.",
+          "source": "arithmetic/CONTI_GRAF_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -189626,6 +189696,7 @@
         "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
         "EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
+        "CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
@@ -190131,6 +190202,8 @@
         "VERIFY-ARITH-EIGENCURVE-LOOPS",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-L-INVARIANT-FIELDS",
+        "VERIFY-ARITH-CONTI-GRAF-TWO",
+        "GAP-ARITH-CONTI-GRAF-TWO-REPEATED",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -556728,6 +556801,124 @@
         "next_action": "Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations."
       },
       {
+        "id": "ARITH-CONTI-GRAF-TWO-BRANCH",
+        "title": "Matching opposite signs by varying the spectral coordinate",
+        "scope": "CG2.1. At a level-two admissible valuation −P−2, w=P−floor(log₂ K), derivative loss δ with 2δ<w gives a unique opposite unit coordinate within valuation distance >δ, sum valuation ≥−floor(log₂ K)−1−δ and odd Hecke precision ≥P+5−δ.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_TWO.md",
+            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-TWO-BLOCK",
+        "title": "Two digits of the signed determinant on a repeated block",
+        "scope": "CG2.2. At an admissible dyadic depth the two signed polynomials satisfy (8) modulo four. For two lines per sign the unit roots are either residually simple or differ by valuation 1 or 3/2.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_TWO.md",
+            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EVIDENCE-ARITH-CONTI-GRAF-TWO",
+        "title": "Weight 50 and 398 splitting and comparison checks",
+        "scope": "Exact U₂ restrictions and T₃ tests. At 50 all five roots lift over Q₂, with scaled deep invariants 44401 and 38287 modulo 65536. At 398 both degree-17 polynomials are irreducible modulo 421 with eleven rational roots over Q₂ each. There are exactly two cross differences of valuation ≥72, both of valuation 79.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_TWO.md",
+            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "locator": "Weight 50 and exact controls and the degree-17 difference resultant at 398"
+          },
+          {
+            "path": "arithmetic/check_conti_graf_two.py",
+            "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+            "locator": "polynomials, split, signed_units and double"
+          },
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
+            "locator": "T₃ matrix and differences"
+          },
+          {
+            "path": "arithmetic/check_l_invariants_two.py",
+            "sha256": "906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
+            "locator": "characteristic"
+          },
+          {
+            "path": "arithmetic/check_ghost_two.py",
+            "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+            "locator": "entry, ghost, slopes"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "GAP-ARITH-CONTI-GRAF-TWO-REPEATED",
+        "title": "Higher multiplicities in the dyadic twin conjecture",
+        "scope": "Resolve Conti–Gräf Conjecture 1 at two for the remaining admissible groups of at least three lines per sign with multiple unit residue under complete splitting. Control the loss from the derivative of the signed polynomial and exclude other partners.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_TWO.md",
+            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "locator": "Remaining scope and CG2.1"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Resolve Conti–Gräf Conjecture 1 at two for the remaining admissible groups of at least three lines per sign with multiple unit residue under complete splitting. Control the loss from the derivative of the signed polynomial and exclude other partners."
+      },
+      {
+        "id": "VERIFY-ARITH-CONTI-GRAF-TWO",
+        "title": "Review the dyadic Conti–Gräf proof and controls",
+        "scope": "Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_TWO.md",
+            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "locator": "CG2 and CG2.1–CG2.3"
+          },
+          {
+            "path": "arithmetic/check_conti_graf_two.py",
+            "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+            "locator": "All controls"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398."
+      },
+      {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
         "title": "A finite test for prescribed local projector denominators",
         "scope": "For a Z_p-order in a commutative étale Q_p-algebra, p odd, e,h≥1, the reductions modulo p^h of p^e times rank-s projectors of exact denominator p^e are precisely the primitive reductions obtained from (42) at precision 2e+h. The exact support cutoff uses the totally real Hecke trace form.",
@@ -861048,6 +861239,87 @@
         }
       },
       {
+        "id": "RULE-ARITH-CONTI-GRAF-TWO-BRANCH",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+          "ARITH-L-INVARIANTS-TWO-DEPTHS",
+          "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+          "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+          "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-KRW-TWO-SPLITTING"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-TWO-BRANCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_TWO.md",
+          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-TWO-BLOCK",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-DEPTHS",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-UNIT-RESIDUES",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "ARITH-CONTI-GRAF-TWO-BRANCH"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-TWO-BLOCK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_TWO.md",
+          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-TWO",
+        "premises": [
+          "ARITH-CONTI-GRAF-TWO-BRANCH",
+          "ARITH-CONTI-GRAF-TWO-BLOCK",
+          "ARITH-KRW-TWO-SPLITTING",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+          "ARITH-L-INVARIANTS-TWO-RESIDUES",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_TWO.md",
+          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-TWO-WEIGHTS",
+        "premises": [
+          "ARITH-CONTI-GRAF-TWO",
+          "ARITH-CONTI-GRAF-TWO-BRANCH",
+          "ARITH-CONTI-GRAF-TWO-BLOCK",
+          "EVIDENCE-ARITH-CONTI-GRAF-TWO",
+          "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "ARITH-BUZZARD-UNIT-RESIDUES"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-TWO-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_TWO.md",
+          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
+        }
+      },
+      {
         "id": "RULE-ARITH-BUZZARD-QUARTIC",
         "premises": [
           "EVIDENCE-ARITH-BUZZARD-QUARTIC"
@@ -979294,7 +979566,8 @@
             "arxiv": "2602.15211"
           },
           "urls": [
-            "https://arxiv.org/abs/2602.15211"
+            "https://arxiv.org/abs/2602.15211",
+            "https://arxiv.org/pdf/2602.15211#page=2"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -979304,10 +979577,20 @@
               "locator": "What was run, and what is open",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/CONTI_GRAF_TWO.md",
+              "locator": "CG2 and CG2.3, Conjecture 1 and §1.3–1.4 with the splitting and admissibility hypotheses",
+              "role": "context",
+              "nodes": [
+                "ARITH-CONTI-GRAF-TWO",
+                "ARITH-CONTI-GRAF-TWO-WEIGHTS",
+                "GAP-ARITH-CONTI-GRAF-TWO-REPEATED"
+              ]
             }
           ],
-          "verification": "citation_only",
-          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "verification": "source_read",
+          "verification_basis": "Read v1 Conjecture 1 on page 2 and Definition 1.6, Theorem 1.7, Assumption 1.8, Conjecture 1.9 and §2.2. Target and comparison only. The earlier slice profile citation is for context.",
           "local_sources": []
         },
         {
@@ -1386424,6 +1386707,100 @@
             }
           ],
           "explanation": "Deep signed residues from the linear term at a reflected merger, unbounded unramified degrees and sharp first weights in the deep range."
+        },
+        {
+          "path": "arithmetic/CONTI_GRAF_TWO.md",
+          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "role": "proof",
+          "claims": [
+            "ARITH-CONTI-GRAF-TWO",
+            "ARITH-CONTI-GRAF-TWO-BRANCH",
+            "ARITH-CONTI-GRAF-TWO-BLOCK",
+            "ARITH-CONTI-GRAF-TWO-WEIGHTS"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-BUZZARD-UNIT-RESIDUES",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "ARITH-KRW-TWO-SPLITTING",
+            "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+            "ARITH-L-INVARIANTS-TWO-DEPTHS",
+            "ARITH-L-INVARIANTS-TWO-RESIDUES",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+            "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+            "EVIDENCE-ARITH-CONTI-GRAF-TWO"
+          ],
+          "gaps": [
+            "GAP-ARITH-CONTI-GRAF-TWO-REPEATED",
+            "VERIFY-ARITH-CONTI-GRAF-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem CG2 (Isolated and double valuations).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem CG2 (Isolated and double valuations).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma CG2.1 (Precision on a branch).",
+              "kind": "lemma",
+              "line": 154,
+              "title": "Lemma CG2.1 (Precision on a branch).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-TWO-BRANCH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma CG2.2 (Two digits on the left block).",
+              "kind": "lemma",
+              "line": 340,
+              "title": "Lemma CG2.2 (Two digits on the left block).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-TWO-BLOCK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary CG2.3 (A range and two infinite sequences).",
+              "kind": "corollary",
+              "line": 574,
+              "title": "Corollary CG2.3 (A range and two infinite sequences).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-TWO-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Opposite signs from a single analytic branch, two-row separation, weight ranges and splitting certificates."
+        },
+        {
+          "path": "arithmetic/check_conti_graf_two.py",
+          "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-CONTI-GRAF-TWO",
+            "ARITH-CONTI-GRAF-TWO-WEIGHTS"
+          ],
+          "dependencies": [
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "ARITH-GHOST-TWO-FREDHOLM"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-TWO"
+          ],
+          "statements": [],
+          "explanation": "T₃ difference rows, signed weight-50 valuations and unit roots, Hensel checks and the weight-398 cross resultant."
         },
         {
           "path": "arithmetic/BUZZARD_FIELDS.md",
