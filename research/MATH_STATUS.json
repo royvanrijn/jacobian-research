@@ -185098,6 +185098,163 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-TRACE-SEPARATION",
+          "title": "A single trace distinguishes every dyadic subset",
+          "scope": "At level one k=2^a, a≥4, different subsets of the T₂ lines have trace difference of valuation the first differing slope. A subset projector is rational exactly when its T₂ trace is rational. For k=4K≥12, fixing choices at nonsingleton slopes leaves at most one continuation at the singleton slopes for the specified binary precision.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+              "locator": "M27, (53), digit recovery, descent and repeated slopes"
+            }
+          ],
+          "verification_note": "Written argument using M18 for the dyadic family and BC1 for the multiplicities in other weights."
+        },
+        {
+          "id": "ARITH-MAEDA-TRACE-SIEVE",
+          "title": "An odd denominator bound using one trace vector at every prime",
+          "scope": "At level one k=2^a, a≥4, d≥2, a rational projector of rank 1≤r≤d/2 and last index m has odd denominator at most V in (54), bounded by the corresponding M26 product. For fixed odd trace records with modulus Q≥2^((1/6+ε)k), 0<ε<1/3, and h₂≥β_d+1, at most 2^(d−εk/4+O(log k)) dyadic choices at any rank pass the T₂ interval.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+              "locator": "M28, (52), (54)–(56) and Excluding entire dyadic tails with a smaller odd modulus"
+            }
+          ],
+          "verification_note": "The count holds for a fixed odd tuple. No uniform exponent saving or infinite sequence of irreducible weights is proved.",
+          "bounds": [
+            {
+              "quantity": "odd-rational-Hecke-projector-denominator",
+              "domain": "Level one k=2^a with a≥4, d≥2, rational projector of rank 1≤r≤d/2 and last index m, all M26 candidate primes and the trace lists of M28.",
+              "sense": "upper",
+              "expression": "V_{m,r} ≤ U_{m,r} from (54)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-TRACE-GLUING",
+          "title": "An exact positivity test for gluing local trace records",
+          "scope": "For the level-one power-of-two family, prescribed rank r, denominator M, support ending at m and local traces of projectors of the specified exponents, the integral vector test (58) is necessary and sufficient when H>Mr(d−r)/d. The shorter version requires the scaled support congruences and all reconstructed traces integral.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+              "locator": "M29, (57)–(59) and the shorter trace test"
+            }
+          ],
+          "verification_note": "The criterion concerns trace residues and exponents. Individual local choices need separating precision."
+        },
+        {
+          "id": "ARITH-MAEDA-TRACE-RECOVERY",
+          "title": "Recovering the full vector from the odd denominator and binary digits",
+          "scope": "At sufficiently large power-of-two weights a fixed tuple at odd denominator primes to their denominator precisions determines at most one dyadic subset under (50). Under (17) an additional c+k binary trace digits suffice for unique recovery through m. Among 2^s orientations of s split quadratic blocks with all other odd choices fixed, at most one survives the full reconstruction and one extra odd digit per block.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+              "locator": "M30, recovery at h₂=c+k and the split quadratic orientations"
+            }
+          ],
+          "verification_note": "The bound on orientations does not reduce an exponent if one orientation still survives."
+        },
+        {
+          "id": "ARITH-MAEDA-TRACE-128",
+          "title": "A joint trace exclusion at weight 128 with every local rank available",
+          "scope": "Level one k=128, m=d=10, ranks 1–5. At 2,3,7 the T₂ test at (38,17,9) leaves one of 27,084,133 tuples and lowers the maximum contribution 3^13·7² to 3^11·7². One more digit at 7 excludes all. At 2,3,7,17,19 with (38,13,4,4,5), T₃ removes the sole T₂ survivor among 1,449,732,948,157 tuples. Each proper sublist of places passes the two-coordinate test.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "checker": "arithmetic/check_maeda_trace_sieve.py",
+          "artifact_hash": "sha256:1a12563d39fc147724e5dce4b2536143dee93e4a238e152285d9f0488843a179",
+          "evidence": [
+            "arithmetic/check_maeda_trace_sieve.py",
+            "arithmetic/check_maeda_projectors.py",
+            "arithmetic/check_maeda_square_zero.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+              "locator": "M31, all five local lists, circular interval search and the two witnesses"
+            },
+            {
+              "path": "arithmetic/check_maeda_trace_sieve.py",
+              "sha256": "1a12563d39fc147724e5dce4b2536143dee93e4a238e152285d9f0488843a179",
+              "locator": "roots, line, local, join, controls and sieve"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "forms and hecke for the integral Fourier matrices, gram"
+            },
+            {
+              "path": "arithmetic/check_maeda_square_zero.py",
+              "sha256": "39717e4bcc87239e5dda8f5067549d260bedca3fa862e17ff88aabb009e1111e",
+              "locator": "smith and val for the local caps"
+            }
+          ],
+          "verification_note": "Internal exact replay with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Checked projector ranks, square-zero and Smith tests, residue tables, pair and deletion controls, the switch at 19 and exhaustive small joins. Overlaps M9 without using it.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            },
+            {
+              "path": "arithmetic/check_maeda_square_zero.py",
+              "sha256": "39717e4bcc87239e5dda8f5067549d260bedca3fa862e17ff88aabb009e1111e"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -188167,6 +188324,12 @@
           "source": "arithmetic/MAEDA_SQUARE_ZERO.md"
         },
         {
+          "node": "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
+          "kind": "verification",
+          "question": "Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.",
+          "source": "arithmetic/MAEDA_TRACE_SIEVE.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -188637,7 +188800,8 @@
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
-        "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open."
+        "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
+        "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -189134,6 +189298,7 @@
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
+        "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -554454,11 +554619,16 @@
             "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
             "sha256": "c8cb3906c2698e3484e983787b8a1c347b8c7c253b6b507b3c17adbcf2c64d2f",
             "locator": "M26, (50)–(51) and the open global upper estimate"
+          },
+          {
+            "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+            "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+            "locator": "M28, (54)–(56), Replay and remaining estimate"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "For k=2^a bound the odd product (51) or the part realized by rational projectors. M25 forces linear support and M26 raises the sufficient limsup threshold to 1/2 on the k log k scale. Control the sum over split quadratic blocks in (43) and the surviving higher coranks. Alternatively bound the short vectors of M4 globally."
+        "next_action": "For k=2^a bound the maximum (54) over common trace vectors, or just its rationally realized part. To beat M26 on an infinite sequence, show that every vector loses enough prime powers in (56). The M30 orientation count alone does not force any exponent loss."
       },
       {
         "id": "VERIFY-ARITH-MAEDA-PERIOD-ORDERS",
@@ -555044,6 +555214,54 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the rank argument before and after the row restriction in (46)–(49). Independently replay the weight-64 data, the split and nonsplit lifts and the mod-two ranks."
+      },
+      {
+        "id": "EXT-ARITH-MAEDA-DELIGNE",
+        "title": "Deligne's prime bound in level one",
+        "scope": "Weil I, Théorème 8.2, at N=1 and integral k≥2 for normalized primitive holomorphic cuspidal eigenforms. Both roots of X²−a_p X+p^(k−1) have modulus p^((k−1)/2) at every prime for every conjugate.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/deligne-weil-I.pdf",
+            "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
+            "locator": "Théorème 8.2, printed p. 302, level one"
+          },
+          {
+            "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+            "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+            "locator": "(52), normalization, prime powers and multiplicativity"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
+        "title": "Review the simultaneous trace sieve",
+        "scope": "Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+            "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+            "locator": "M27–M31, Replay and remaining estimate"
+          },
+          {
+            "path": "arithmetic/check_maeda_trace_sieve.py",
+            "sha256": "1a12563d39fc147724e5dce4b2536143dee93e4a238e152285d9f0488843a179",
+            "locator": "local, join, controls and sieve"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions."
       },
       {
         "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
@@ -858789,6 +859007,94 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-TRACE-SEPARATION",
+        "premises": [
+          "ARITH-MAEDA-TWIST-FUNCTIONALS",
+          "ARITH-MAEDA-DYADIC-SLOPES",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "locator": "M27, (53), digit recovery, descent and repeated slopes"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TRACE-SIEVE",
+        "premises": [
+          "ARITH-MAEDA-TRACE-SEPARATION",
+          "EXT-ARITH-MAEDA-DELIGNE",
+          "ARITH-MAEDA-ODD-PROJECTOR-THRESHOLD",
+          "ARITH-MAEDA-LOCAL-LIFT",
+          "ARITH-MAEDA-SMITH-TRANSLATES",
+          "ARITH-MAEDA-QUADRATIC-FACTOR",
+          "ARITH-MAEDA-LINEAR-SUPPORT"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-SIEVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "locator": "M28, (52), (54)–(56) and Excluding entire dyadic tails with a smaller odd modulus"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TRACE-GLUING",
+        "premises": [
+          "ARITH-MAEDA-TRACE-TEST",
+          "ARITH-MAEDA-TWIST-FUNCTIONALS"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-GLUING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "locator": "M29, (57)–(59) and the shorter trace test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TRACE-RECOVERY",
+        "premises": [
+          "ARITH-MAEDA-TRACE-SEPARATION",
+          "ARITH-MAEDA-TRACE-SIEVE",
+          "ARITH-MAEDA-TRACE-GLUING",
+          "ARITH-MAEDA-ODD-PROJECTOR-THRESHOLD",
+          "ARITH-MAEDA-PROJECTOR-HEIGHT",
+          "ARITH-MAEDA-DYADIC-EXPONENT",
+          "ARITH-MAEDA-QUADRATIC-FACTOR"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-RECOVERY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "locator": "M30, recovery at h₂=c+k and the split quadratic orientations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TRACE-128",
+        "premises": [
+          "ARITH-MAEDA-TRACE-SIEVE",
+          "ARITH-MAEDA-SMITH-TRANSLATES",
+          "ARITH-MAEDA-LOCAL-LIFT",
+          "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-128",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "locator": "M31, all five local lists, circular interval search and the two witnesses"
+        }
+      },
+      {
         "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "premises": [
           "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
@@ -891648,6 +891954,15 @@
               "nodes": [
                 "EXT-HK-BRAUER-RANK-TWO-COMPARISON",
                 "ARITH-HK-BRAUER-RANK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "locator": "M28, (52), Théorème 8.2 at level one and the Hecke recurrence",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-DELIGNE",
+                "ARITH-MAEDA-TRACE-SIEVE"
               ]
             }
           ],
@@ -1007201,6 +1007516,37 @@
               "nodes": [
                 "GAP-ARITH-MAEDA-ONE-ORBIT"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "locator": "Comparison after M27 with §3 and the scope of Conjecture 1.1 after M31",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-SEPARATION",
+                "ARITH-MAEDA-TRACE-128",
+                "GAP-ARITH-MAEDA-ONE-ORBIT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-VAN-HOEIJ-TRACES",
+          "title": "Factoring polynomials and the knapsack problem",
+          "citation": "M. van Hoeij, Lemmas 2.1–2.2, author PDF, pp. 5–6.",
+          "urls": [
+            "https://www.math.fsu.edu/~hoeij/knapsack/paper/May16_2001/knapsack.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the characteristic-zero monic factor criterion and its proof by Newton sums and passage to the complement. M27 instead uses distinct valuations to separate every subset by the first sum.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+              "locator": "After M27, comparison with Lemma 2.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-SEPARATION"
+              ]
             }
           ]
         },
@@ -1066301,7 +1066647,8 @@
           "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
           "claims": [
             "EXT-D8-SPECTRAL-CLASSICAL-INPUTS",
-            "EXT-D7-CLASSICAL-QUATERNION-INPUTS"
+            "EXT-D7-CLASSICAL-QUATERNION-INPUTS",
+            "EXT-ARITH-MAEDA-DELIGNE"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1382580,6 +1382927,110 @@
           ],
           "statements": [],
           "explanation": "Rectangular Smith forms, the rank-one class at 13, exhaustive quadratic lifts and the two binary ranks at D=3072."
+        },
+        {
+          "path": "arithmetic/MAEDA_TRACE_SIEVE.md",
+          "sha256": "bc13c9acc0653161ab675394d33cd972bea97470574956c8a754c8b7d3c6cf0c",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TRACE-SEPARATION",
+            "ARITH-MAEDA-TRACE-SIEVE",
+            "ARITH-MAEDA-TRACE-GLUING",
+            "ARITH-MAEDA-TRACE-RECOVERY",
+            "ARITH-MAEDA-TRACE-128"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-FUNCTIONALS",
+            "ARITH-MAEDA-DYADIC-SLOPES",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "EXT-ARITH-MAEDA-DELIGNE",
+            "ARITH-MAEDA-ODD-PROJECTOR-THRESHOLD",
+            "ARITH-MAEDA-LOCAL-LIFT",
+            "ARITH-MAEDA-SMITH-TRANSLATES",
+            "ARITH-MAEDA-QUADRATIC-FACTOR",
+            "ARITH-MAEDA-LINEAR-SUPPORT",
+            "ARITH-MAEDA-TRACE-TEST",
+            "ARITH-MAEDA-PROJECTOR-HEIGHT",
+            "ARITH-MAEDA-DYADIC-EXPONENT",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-ONE-ORBIT",
+            "VERIFY-ARITH-MAEDA-TRACE-SIEVE"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition M27 (Reading the subset from a trace).",
+              "kind": "proposition",
+              "line": 46,
+              "title": "Proposition M27 (Reading the subset from a trace).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M28 (Simultaneous upper bound).",
+              "kind": "theorem",
+              "line": 129,
+              "title": "Theorem M28 (Simultaneous upper bound).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-SIEVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M29 (A finite criterion for a common projector).",
+              "kind": "theorem",
+              "line": 216,
+              "title": "Theorem M29 (A finite criterion for a common projector).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M30 (One bounded vector per odd choice).",
+              "kind": "corollary",
+              "line": 268,
+              "title": "Corollary M30 (One bounded vector per odd choice).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-RECOVERY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M31 (Two simultaneous exclusions).",
+              "kind": "proposition",
+              "line": 316,
+              "title": "Proposition M31 (Two simultaneous exclusions).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-128"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Dyadic subset separation, simultaneous upper product, exact positivity criterion, finite recovery and weight-128 exclusions."
+        },
+        {
+          "path": "arithmetic/check_maeda_trace_sieve.py",
+          "sha256": "1a12563d39fc147724e5dce4b2536143dee93e4a238e152285d9f0488843a179",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-TRACE-128"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TRACE-SIEVE",
+            "ARITH-MAEDA-SMITH-TRANSLATES",
+            "ARITH-MAEDA-LOCAL-LIFT",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES",
+            "EXT-ARITH-MAEDA-DELIGNE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TRACE-SIEVE"
+          ],
+          "statements": [],
+          "explanation": "Exact local projector construction, denominator tests, joint circular search and controls for M31."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

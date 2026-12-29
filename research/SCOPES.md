@@ -70183,7 +70183,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 401 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 402 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70812,6 +70812,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
+
+**Authored scope assessment:** For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -123513,6 +123515,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deduction. No asymptotic upper estimate, eventual irreducibility or symmetric-group theorem is claimed.
 
+### ARITH-MAEDA-TRACE-SEPARATION
+
+[A single trace distinguishes every dyadic subset](arithmetic/MAEDA_TRACE_SIEVE.md)
+
+**Exact scope:** At level one k=2^a, a≥4, different subsets of the T₂ lines have trace difference of valuation the first differing slope. A subset projector is rational exactly when its T₂ trace is rational. For k=4K≥12, fixing choices at nonsingleton slopes leaves at most one continuation at the singleton slopes for the specified binary precision.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using M18 for the dyadic family and BC1 for the multiplicities in other weights.
+
+### ARITH-MAEDA-TRACE-SIEVE
+
+[An odd denominator bound using one trace vector at every prime](arithmetic/MAEDA_TRACE_SIEVE.md)
+
+**Exact scope:** At level one k=2^a, a≥4, d≥2, a rational projector of rank 1≤r≤d/2 and last index m has odd denominator at most V in (54), bounded by the corresponding M26 product. For fixed odd trace records with modulus Q≥2^((1/6+ε)k), 0<ε<1/3, and h₂≥β_d+1, at most 2^(d−εk/4+O(log k)) dyadic choices at any rank pass the T₂ interval.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The count holds for a fixed odd tuple. No uniform exponent saving or infinite sequence of irreducible weights is proved.
+
+### ARITH-MAEDA-TRACE-GLUING
+
+[An exact positivity test for gluing local trace records](arithmetic/MAEDA_TRACE_SIEVE.md)
+
+**Exact scope:** For the level-one power-of-two family, prescribed rank r, denominator M, support ending at m and local traces of projectors of the specified exponents, the integral vector test (58) is necessary and sufficient when H>Mr(d−r)/d. The shorter version requires the scaled support congruences and all reconstructed traces integral.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The criterion concerns trace residues and exponents. Individual local choices need separating precision.
+
+### ARITH-MAEDA-TRACE-RECOVERY
+
+[Recovering the full vector from the odd denominator and binary digits](arithmetic/MAEDA_TRACE_SIEVE.md)
+
+**Exact scope:** At sufficiently large power-of-two weights a fixed tuple at odd denominator primes to their denominator precisions determines at most one dyadic subset under (50). Under (17) an additional c+k binary trace digits suffice for unique recovery through m. Among 2^s orientations of s split quadratic blocks with all other odd choices fixed, at most one survives the full reconstruction and one extra odd digit per block.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The bound on orientations does not reduce an exponent if one orientation still survives.
+
+### ARITH-MAEDA-TRACE-128
+
+[A joint trace exclusion at weight 128 with every local rank available](arithmetic/MAEDA_TRACE_SIEVE.md)
+
+**Exact scope:** Level one k=128, m=d=10, ranks 1–5. At 2,3,7 the T₂ test at (38,17,9) leaves one of 27,084,133 tuples and lowers the maximum contribution 3^13·7² to 3^11·7². One more digit at 7 excludes all. At 2,3,7,17,19 with (38,13,4,4,5), T₃ removes the sole T₂ survivor among 1,449,732,948,157 tuples. Each proper sublist of places passes the two-coordinate test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Checked projector ranks, square-zero and Smith tests, residue tables, pair and deletion controls, the switch at 19 and exhaustive small joins. Overlaps M9 without using it.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -127638,6 +127710,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL** (verification; open): Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.
 - **VERIFY-ARITH-GHOST-TWO** (verification; open): Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.
 - **VERIFY-ARITH-MAEDA-SQUARE-ZERO** (verification; open): Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.
+- **VERIFY-ARITH-MAEDA-TRACE-SIEVE** (verification; open): Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -127959,6 +128032,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL — verification; open.** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](arithmetic/BUZZARD_SLOPES.md)
 - **VERIFY-ARITH-GHOST-TWO — verification; open.** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](arithmetic/GHOST_TWO.md)
 - **VERIFY-ARITH-MAEDA-SQUARE-ZERO — verification; open.** [Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.](arithmetic/MAEDA_SQUARE_ZERO.md)
+- **VERIFY-ARITH-MAEDA-TRACE-SIEVE — verification; open.** [Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.](arithmetic/MAEDA_TRACE_SIEVE.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
