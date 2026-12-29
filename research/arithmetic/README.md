@@ -3785,8 +3785,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Incidences of the split branch across E8 decompositions | Internal result | proved | [Source](LEHMER_E8_INCIDENCES.md) |
 | Fourteen bits from a branch count and two D4 moments | Internal result | proved | [Source](LEHMER_E8_INCIDENCES.md) |
 | Sharp limit for the branch and two angular measurements | Internal result | proved | [Source](LEHMER_E8_INCIDENCES.md) |
+| Degree bounds for a terminal signed cubic relation | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
+| Local obstruction for the invariant sign of a reciprocal quartic | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
+| Two joint gains from a genus-one seed and failure at the ninth power | Internal result | proved | [Source](TERMINAL_CUBIC_RELATIONS.md) |
 
-**Computed obligations:** 399 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 401 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4428,5 +4431,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.](WEIL_ROOT_IMAGES.md) — VERIFY-ARITH-WEIL-ROOT-IMAGES
 - **mathematical / open:** [Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?](WEIL_HURWITZ.md) — GAP-ARITH-WEIL-HURWITZ-DIVISOR
 - **verification / open:** [Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.](WEIL_HURWITZ.md) — VERIFY-ARITH-WEIL-HURWITZ
+- **mathematical / open:** [For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.](TERMINAL_CUBIC_RELATIONS.md) — GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS
+- **verification / open:** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](TERMINAL_CUBIC_RELATIONS.md) — VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -4761,7 +4761,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 399 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 401 unresolved; 107 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8542,6 +8542,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Incidences of the split branch across E8 decompositions](arithmetic/LEHMER_E8_INCIDENCES.md) | proved | proved | For primes p ≡ 3 mod 4, the branch subset of size 72K_p occurs in 105 or zero splittings per vector. The two types modulo 4E8 have 2160K_p and 240(1+p³)−2160K_p vectors. The labelled glue and valuation patterns of E3 have joint counts determined by p and K_p. |
 | [Fourteen bits from a branch count and two D4 moments](arithmetic/LEHMER_E8_INCIDENCES.md) | proved | proved | For primes p ≡ −1 mod 2^14, write u=(p+1)/2^14, v=K_p/128, t=τ(p)/2^14, c=C_p/2^13 and d=D_p/2^13 for the degree-six and degree-eight sums of E1. Then 4t ≡ 372u−144v−605pc+137d mod 65536. This excludes 63/64 of B1 survivors in the progression −1 modulo 691·2^14 in relative natural density. |
 | [Sharp limit for the branch and two angular measurements](arithmetic/LEHMER_E8_INCIDENCES.md) | proved | proved | In any reduced prime progression refining −1 modulo 2^14 with fixed dyadic conditions of positive density on v, c_p and d_p, each j-bit block immediately after the first fourteen bits of t is uniform in relative natural density. The first fourteen bits may also be fixed compatibly. |
+| [Degree bounds for a terminal signed cubic relation](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | For F squarefree over Q of degree 2d ≥ 4 with nonzero square constant and leading coefficients, on y²=F(z^M), M=3^n, n≥1, g=dM−1, divisibility of either marked signed difference by three is equivalent to (1) with degrees (3g+3,2g+2,2g+1). The common-factor test (2) also suffices and is necessary for existence within its caps. No height bound. |
+| [Local obstruction for the invariant sign of a reciprocal quartic](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | Over Q₃, for every squarefree quartic (x²−a₀x+D⁹)²−4b₀x² with D b₀ nonzero, the sum of the two differences with the markings of (3) has no rational third at M=9 or any higher power of three. The opposite sign is outside this exclusion. |
+| [Two joint gains from a genus-one seed and failure at the ninth power](arithmetic/TERMINAL_CUBIC_RELATIONS.md) | proved | proved | For F=(x²+398x+1)(x²+898x+1) over Q the first two cubings of the same pair with scale one give two independent classes with simultaneous zero valuation loss on their span. At M=9 neither joint sign survives. No upper bound on the full rank. |
 
 Tracked obligations (computed states):
 
@@ -8868,6 +8871,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.](arithmetic/WEIL_ROOT_IMAGES.md) — VERIFY-ARITH-WEIL-ROOT-IMAGES
 - **mathematical / open:** [Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?](arithmetic/WEIL_HURWITZ.md) — GAP-ARITH-WEIL-HURWITZ-DIVISOR
 - **verification / open:** [Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.](arithmetic/WEIL_HURWITZ.md) — VERIFY-ARITH-WEIL-HURWITZ
+- **mathematical / open:** [For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.](arithmetic/TERMINAL_CUBIC_RELATIONS.md) — GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS
+- **verification / open:** [Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.](arithmetic/TERMINAL_CUBIC_RELATIONS.md) — VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS
 
 ## Combinatorics
 

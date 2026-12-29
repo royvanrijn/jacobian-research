@@ -185889,6 +185889,88 @@
             }
           ],
           "verification_note": "Written trace-distribution proof. Fixed residue data do not include exact integer sizes, and the result gives no zero."
+        },
+        {
+          "id": "ARITH-TERMINAL-CUBIC-CERTIFICATE",
+          "title": "Degree bounds for a terminal signed cubic relation",
+          "state": "proved",
+          "scope": "For F squarefree over Q of degree 2d ≥ 4 with nonzero square constant and leading coefficients, on y²=F(z^M), M=3^n, n≥1, g=dM−1, divisibility of either marked signed difference by three is equivalent to (1) with degrees (3g+3,2g+2,2g+1). The common-factor test (2) also suffices and is necessary for existence within its caps. No height bound.",
+          "canonical_source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written divisor and Riemann–Roch argument. The bounded systems need rational solutions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+              "locator": "TC1, equations (1) and (2) and the two endpoint tests"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+          "title": "Local obstruction for the invariant sign of a reciprocal quartic",
+          "state": "proved",
+          "scope": "Over Q₃, for every squarefree quartic (x²−a₀x+D⁹)²−4b₀x² with D b₀ nonzero, the sum of the two differences with the markings of (3) has no rational third at M=9 or any higher power of three. The opposite sign is outside this exclusion.",
+          "canonical_source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "checker": "arithmetic/verify_terminal_cubic_relations.py",
+          "artifact_hash": "sha256:95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written local proof with internal SageMath 10.9 checks of the coefficient equations, normalized cubic, local polynomials, determinant and trace.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+              "locator": "TC2, genus-two quotient, coefficient identities (4)–(8) and local norm exclusions (9)–(10)"
+            },
+            {
+              "path": "arithmetic/verify_terminal_cubic_relations.py",
+              "sha256": "95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+              "locator": "TC2 symbolic identities and local equations"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-TERMINAL-CUBIC-QUARTIC-EXAMPLE",
+          "title": "Two joint gains from a genus-one seed and failure at the ninth power",
+          "state": "proved",
+          "scope": "For F=(x²+398x+1)(x²+898x+1) over Q the first two cubings of the same pair with scale one give two independent classes with simultaneous zero valuation loss on their span. At M=9 neither joint sign survives. No upper bound on the full rank.",
+          "canonical_source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "checker": "arithmetic/verify_terminal_cubic_relations.py",
+          "artifact_hash": "sha256:95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 check of the quartic, squarefreeness, norm, coprimality and leading terms. The gains and stopping argument use JR1, TC2 and NS1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+              "locator": "TC3, explicit polynomial identity, leading coefficients and both signs at M=9"
+            },
+            {
+              "path": "arithmetic/verify_terminal_cubic_relations.py",
+              "sha256": "95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+              "locator": "TC3 polynomial and endpoint checks"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -187829,6 +187911,18 @@
           "kind": "verification",
           "question": "Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.",
           "source": "arithmetic/WEIL_HURWITZ.md"
+        },
+        {
+          "node": "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
+          "kind": "mathematical",
+          "question": "For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.",
+          "source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS",
+          "kind": "verification",
+          "question": "Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.",
+          "source": "arithmetic/TERMINAL_CUBIC_RELATIONS.md"
         }
       ],
       "scope_notes": [
@@ -188650,7 +188744,9 @@
         "VERIFY-ARITH-WEIL-SEVEN-DESCENT",
         "VERIFY-ARITH-WEIL-ROOT-IMAGES",
         "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
-        "VERIFY-ARITH-WEIL-HURWITZ"
+        "VERIFY-ARITH-WEIL-HURWITZ",
+        "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
+        "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -557031,6 +557127,69 @@
             "locator": "Lemma E5, (7)–(8) and the commutator computation"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-TERMINAL-CURVE-RIEMANN-ROCH",
+        "title": "Riemann–Roch for terminal divisor representatives",
+        "scope": "Stacks Project, Lemma 53.5.2. On smooth projective geometrically connected curves over Q or Q₃ and their scalar extensions, a line bundle of degree m has h⁰≥m+1−g, with equality for m>2g−2 by duality.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+            "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+            "locator": "TC1, Riemann–Roch and the dual term, also used in TC2 for an effective divisor of degree two"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
+        "title": "Terminal cubic relations with varying positive-genus seeds",
+        "scope": "For unbounded n, construct a squarefree F over Q of degree 2d ≥ 4, with nonzero square constant and leading coefficients, such that one signed joint relation holds on y²=F(z^(3^n)) at zero and infinity. Both d and F may vary.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+            "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+            "locator": "TC1 and remaining search after TC3"
+          }
+        ],
+        "next_action": "At M=9 try (2) with degree caps 27,9,17 for quartics outside TC2 or the opposite sign. A depth-three relation would require M=27, and arbitrary depths remain open."
+      },
+      {
+        "id": "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS",
+        "title": "Audit the terminal certificate and the local norm obstruction",
+        "scope": "Audit the two degree bounds, the passage from a rational third to a cubic norm, repeated roots in the quadratic algebra, both 3-adic cases and the quartic example. Replay TC2–TC3 independently.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+            "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+            "locator": "TC1–TC3 and coefficient check"
+          },
+          {
+            "path": "arithmetic/verify_terminal_cubic_relations.py",
+            "sha256": "95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+            "locator": "Finite coefficient checks"
+          }
+        ],
+        "next_action": "Check specialization of (6) on each local open set and the two valuations after normalization. Recompute the polynomial and determinant identities independently."
       }
     ],
     "implications": [
@@ -859451,6 +859610,66 @@
           "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
           "locator": "Uniformity on the full affine lattice, translation in the last coordinate and Chebotarev in finite quotients"
         }
+      },
+      {
+        "id": "RULE-TERMINAL-CUBIC-CERTIFICATE",
+        "premises": [
+          "EXT-ARITH-TERMINAL-CURVE-RIEMANN-ROCH"
+        ],
+        "conclusion": "ARITH-TERMINAL-CUBIC-CERTIFICATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+          "locator": "TC1, equations (1) and (2) and the two endpoint tests"
+        }
+      },
+      {
+        "id": "RULE-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+        "premises": [
+          "EXT-ARITH-TERMINAL-CURVE-RIEMANN-ROCH",
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST"
+        ],
+        "conclusion": "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+          "locator": "TC2, genus-two quotient, coefficient identities (4)–(8) and local norm exclusions (9)–(10)"
+        }
+      },
+      {
+        "id": "RULE-TERMINAL-CUBIC-QUARTIC-EXAMPLE",
+        "premises": [
+          "ARITH-JOINT-CUBIC-NORMS",
+          "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+          "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY"
+        ],
+        "conclusion": "ARITH-TERMINAL-CUBIC-QUARTIC-EXAMPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+          "locator": "TC3, explicit polynomial identity, leading coefficients and both signs at M=9"
+        }
+      },
+      {
+        "id": "RULE-TERMINAL-CUBIC-VARYING-SEEDS-TO-GROWTH",
+        "premises": [
+          "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
+          "ARITH-JOINT-CUBIC-NORMS"
+        ],
+        "conclusion": "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+          "locator": "After (2), JR1 yields at least n simultaneous virtual directions without fixing the seed"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -946212,6 +946431,14 @@
                 "ARITH-POLYNOMIAL-DUPLICATED-THREE-CYCLE-GEOMETRIC-IRREDUCIBILITY",
                 "ARITH-POLYNOMIAL-DUPLICATED-THREE-CYCLE-GROUPS-AND-SIZES"
               ]
+            },
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "locator": "TC2, §2 Remark 1(3), comparison with exact torsion at infinity over C",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION"
+              ]
             }
           ]
         },
@@ -952102,6 +952329,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN"
+              ]
+            },
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "locator": "After (2), Theorem 9 and its proof, comparison with the degree-thirty example",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERMINAL-CUBIC-CERTIFICATE"
               ]
             }
           ],
@@ -970863,6 +971098,16 @@
               "nodes": [
                 "JAC-PLANE-COUPLED-PENCIL-GENUS",
                 "JAC-PLANE-SIX-SHEET-EXCLUSION"
+              ]
+            },
+            {
+              "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+              "locator": "TC1 and TC2, Lemma 53.5.2 over the ground field and over its algebraic closure",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-TERMINAL-CURVE-RIEMANN-ROCH",
+                "ARITH-TERMINAL-CUBIC-CERTIFICATE",
+                "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION"
               ]
             }
           ],
@@ -1382940,6 +1383185,76 @@
           "gaps": [],
           "statements": [],
           "explanation": "Angular sums, projected Sturm tables and four exact calibration rows with the spanning determinant."
+        },
+        {
+          "path": "arithmetic/TERMINAL_CUBIC_RELATIONS.md",
+          "sha256": "f8533f387f0a31b378823443b5c4655862ef3b6926a6db4df4c14de1b0c24732",
+          "role": "proof",
+          "claims": [
+            "ARITH-TERMINAL-CUBIC-CERTIFICATE",
+            "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+            "ARITH-TERMINAL-CUBIC-QUARTIC-EXAMPLE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-TERMINAL-CURVE-RIEMANN-ROCH",
+            "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+            "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+            "ARITH-JOINT-CUBIC-NORMS",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
+            "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS",
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition TC1 (terminal certificate).",
+              "kind": "proposition",
+              "line": 32,
+              "title": "Proposition TC1 (terminal certificate).",
+              "nodes": [
+                "ARITH-TERMINAL-CUBIC-CERTIFICATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem TC2 (invariant sign obstruction).",
+              "kind": "theorem",
+              "line": 118,
+              "title": "Theorem TC2 (invariant sign obstruction).",
+              "nodes": [
+                "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition TC3 (two joint gains).",
+              "kind": "proposition",
+              "line": 352,
+              "title": "Proposition TC3 (two joint gains).",
+              "nodes": [
+                "ARITH-TERMINAL-CUBIC-QUARTIC-EXAMPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Bounded norm tests, an invariant-sign exclusion over Q₃ for (3) and a genus-one example with two gains. Unbounded terminal depth on varying seeds is open."
+        },
+        {
+          "path": "arithmetic/verify_terminal_cubic_relations.py",
+          "sha256": "95d8216f46e47dc0258e02b83108af3ad5c3e53f9e42401e8d5943ede63216ed",
+          "role": "evidence",
+          "claims": [
+            "ARITH-TERMINAL-CUBIC-RECIPROCAL-OBSTRUCTION",
+            "ARITH-TERMINAL-CUBIC-QUARTIC-EXAMPLE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS"
+          ],
+          "statements": [],
+          "explanation": "Exact coefficient, norm determinant, trace and example checks. Local divisibility and the two gains use written arguments."
         }
       ]
     },
