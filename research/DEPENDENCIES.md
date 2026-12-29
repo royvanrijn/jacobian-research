@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23922 claim/source nodes, 18964 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 945; proved: 22661.
+The graph contains 23927 claim/source nodes, 18967 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 945; proved: 22666.
 
 The complete endpoint inventory contains 1149 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9629,6 +9629,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 
+**Authored scope assessment:** QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+
 **Authored scope assessment:** BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
@@ -13381,6 +13383,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-BUZZARD-CALEGARI-DISTRIBUTION](arithmetic/BUZZARD_SLOPES.md) | proved | partial | none in declared routes |
 | [ARITH-BUZZARD-CALEGARI-LEVEL-TWO](arithmetic/BUZZARD_SLOPES.md) | proved | partial | none in declared routes |
 | [ARITH-GHOST-TWO](arithmetic/GHOST_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-QUARTIC](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-SLOPE-FACTORS](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
+| [ARITH-BUZZARD-UNBOUNDED-DEGREES](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-SMITH-TRANSLATES](arithmetic/MAEDA_SQUARE_ZERO.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-QUADRATIC-FACTOR](arithmetic/MAEDA_SQUARE_ZERO.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-LINEAR-SUPPORT](arithmetic/MAEDA_SQUARE_ZERO.md) | proved | partial | none in declared routes |
@@ -14486,7 +14491,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8926 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8931 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

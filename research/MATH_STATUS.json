@@ -184896,6 +184896,82 @@
           "verification_note": "Internal written proof using the Gauss estimates before the classical restriction in BC1. A polynomial chart comparison through 16 rows and 32 columns and 13 exact slope checks with tail bounds passed, including both ten-index mergers. Separate review of G2 is open."
         },
         {
+          "id": "ARITH-BUZZARD-QUARTIC",
+          "title": "An unramified quartic in level one at weight 4158",
+          "state": "proved",
+          "scope": "At weight 4158 the level-one T₂ polynomial has a simple slope-30 factor over ℚ₂ of degree four. Its normalized roots reduce to the primitive fifth roots of unity. The full local coefficient field of the corresponding normalized forms is unramified quartic. This negative answer to Buzzard 4.3 is independent of BC1.",
+          "canonical_source": "arithmetic/BUZZARD_FIELDS.md",
+          "checker": "arithmetic/audit_buzzard_quartic.py",
+          "artifact_hash": "sha256:7e99787b401ab4d367667554c449f269d8b5dd542081c57f244f43b7599118c2",
+          "evidence": [
+            "arithmetic/audit_buzzard_quartic.py"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "locator": "Eigenvalues and fields and QF1, (1)–(3), full Fourier action and Hensel lifting"
+            }
+          ],
+          "verification_note": "Full 346-column Fourier calculation modulo 2^2768 passed, including every row bound, the leading 14-square characteristic coefficients and a corrupted tail control. The finite proof uses classical Hecke theory."
+        },
+        {
+          "id": "ARITH-BUZZARD-SLOPE-FACTORS",
+          "title": "First slope multiplicities through ten and their local factors",
+          "state": "proved",
+          "scope": "The least level-one weights with 2-adic slope multiplicities 2 through 10 are 30, 154, 1062, 4146, 4158, 131146, 524374, 2097250 and 2097262. QF2 factors these slopes and two additional examples. Weight 2097268 at slope 57 has six simple rational roots and one quartic of ramification index and residue degree two. No least counterexample assertion.",
+          "canonical_source": "arithmetic/BUZZARD_FIELDS.md",
+          "checker": "arithmetic/check_buzzard_fields.py",
+          "artifact_hash": "sha256:6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+          "evidence": [
+            "arithmetic/check_buzzard_fields.py"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "locator": "Isolating the actual slope polynomial, (4), QF2 and Replay and scope"
+            }
+          ],
+          "verification_note": "The eleven 96-bit isolations and 48-bit root certificates passed. Repeated quadratic rejected. Extra precision and principal-submatrix trace controls at 4158 and 2097268 passed. Minimality uses the written BC1 bounds."
+        },
+        {
+          "id": "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "title": "Unbounded unramified coefficient degrees in level one",
+          "state": "proved",
+          "scope": "For r₁=1, rₙ₊₁=rₙ+2^(2rₙ), r=rₙ, e=0 or 1 and every positive odd u, level one at weight 4(3r+2−2e+2^(2r)u)+2e has slope 6r+3−3e of multiplicity r+1. A simple T₂ eigenvalue there generates the full unramified local coefficient field of degree 2^n. This gives a negative answer to Buzzard 4.4 for (N,p)=(1,2).",
+          "canonical_source": "arithmetic/BUZZARD_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "locator": "Eigenvalues and fields, (1) and QF3, (5)–(10), translated intervals, residue matrix and trace induction"
+            }
+          ],
+          "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight."
+        },
+        {
           "id": "ARITH-MAEDA-SMITH-TRANSLATES",
           "title": "Support and rank restrictions on the trace Smith factors",
           "scope": "Level one, k=4K≥12. The least denominator of a proper nonzero rational projector of last index m divides the (jm−j+1)-st Smith factor of R_{jm} for every j≤d/m. At each odd denominator prime of residual rank q, twice the denominator valuation is at most every paired sum in (41) among the last 2q trace valuations.",
@@ -188559,6 +188635,7 @@
         "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
+        "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open."
       ],
@@ -554697,6 +554774,42 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "EVIDENCE-ARITH-BUZZARD-QUARTIC",
+        "title": "Classical Fourier certificate at weight 4158",
+        "scope": "Using the entire level-one Fourier action at weight 4158 modulo 2^2768, (2) holds on all 346 rows and the normalized leading 14-square minimum is −80 exactly at 4,5,9,10.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/audit_buzzard_quartic.py",
+            "sha256": "7e99787b401ab4d367667554c449f269d8b5dd542081c57f244f43b7599118c2",
+            "locator": "matrix, check_rows and main"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS",
+        "title": "Exact slope factor certificates for eleven classical inputs",
+        "scope": "The eleven fourier_square calculations, slope isolations and certified factor residues in QF2, including both ten-index cases, and the 32 starting residues for the span-nine bound.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_buzzard_fields.py",
+            "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+            "locator": "slope_factor, linear_roots, split and mergers"
+          }
+        ]
+      },
+      {
         "id": "VERIFY-ARITH-BUZZARD-CALEGARI",
         "title": "Internal proof audit and exact cross-checks of BC1",
         "scope": "A separate AI reviewer reconstructed BC1, checked (8) at the upper boundary, (9), (12)–(17), the later rows and specialization through 2d, and rechecked the corrected argument for exterior cuts. The reviewer and author each ran the original checker, polynomial minors and PARI comparisons.",
@@ -858528,6 +858641,53 @@
         }
       },
       {
+        "id": "RULE-ARITH-BUZZARD-QUARTIC",
+        "premises": [
+          "EVIDENCE-ARITH-BUZZARD-QUARTIC"
+        ],
+        "conclusion": "ARITH-BUZZARD-QUARTIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELDS.md",
+          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "locator": "Eigenvalues and fields and QF1, (1)–(3), full Fourier action and Hensel lifting"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-SLOPE-FACTORS",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS"
+        ],
+        "conclusion": "ARITH-BUZZARD-SLOPE-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELDS.md",
+          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "locator": "Isolating the actual slope polynomial, (4), QF2 and Replay and scope"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-UNBOUNDED-DEGREES",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+        ],
+        "conclusion": "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_FIELDS.md",
+          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "locator": "Eigenvalues and fields, (1) and QF3, (5)–(10), translated intervals, residue matrix and trace induction"
+        }
+      },
+      {
         "id": "RULE-ARITH-MAEDA-SMITH-TRANSLATES",
         "premises": [
           "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1006658,7 +1006818,8 @@
           "title": "Slopes of overconvergent 2-adic modular forms",
           "citation": "K. Buzzard and F. Calegari, arXiv:math/0311364v1, §2, Lemma 1.",
           "urls": [
-            "https://arxiv.org/pdf/math/0311364"
+            "https://arxiv.org/pdf/math/0311364",
+            "https://arxiv.org/pdf/math/0311364#page=3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1006706,6 +1006867,36 @@
               "role": "context",
               "nodes": [
                 "ARITH-GHOST-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "locator": "Introduction, Corollaries 1–2 on weight-zero overconvergent forms and simple slopes.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-QUARTIC",
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MEYN-GOETZ",
+          "title": "Self-reciprocal Polynomials Over Finite Fields",
+          "citation": "Helmut Meyn and Werner Götz, Theorem 5, pp. 5–6.",
+          "urls": [
+            "https://www.mat.univie.ac.at/~slc/s/s21meyn.pdf#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "locator": "QF3, Doubling a simple factor, binary Q-transform criterion. The trace argument is supplied in full.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
               ]
             }
           ]
@@ -1006804,13 +1006995,14 @@
         {
           "id": "REF-ARITH-BC-BUZZARD",
           "title": "Questions about slopes of modular forms",
-          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.9–4.10, pp. 13–14.",
+          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.3–4.4 and 4.9–4.10, pp. 12–14.",
           "urls": [
-            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14"
+            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14",
+            "https://www.numdam.org/item/AST_2005__298__1_0.pdf#page=13"
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes.",
+          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes. Checked Questions 4.3 and 4.4 on the full local coefficient field.",
           "local_sources": [],
           "uses": [
             {
@@ -1006821,6 +1007013,15 @@
                 "ARITH-BUZZARD-CALEGARI-MAXIMUM",
                 "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
                 "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_FIELDS.md",
+              "locator": "Opening and QF1, QF3, the degree-two question and the bound at fixed level and prime.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-QUARTIC",
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
               ]
             }
           ]
@@ -1382184,6 +1382385,84 @@
           ],
           "statements": [],
           "explanation": "Polynomial change of basis and exact quadratic-field slope controls at 13 inputs with explicit bounds for omitted minors."
+        },
+        {
+          "path": "arithmetic/BUZZARD_FIELDS.md",
+          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-QUARTIC",
+            "ARITH-BUZZARD-SLOPE-FACTORS",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "EVIDENCE-ARITH-BUZZARD-QUARTIC",
+            "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem QF1 (A counterexample in weight 4158).",
+              "kind": "theorem",
+              "line": 63,
+              "title": "Theorem QF1 (A counterexample in weight 4158).",
+              "nodes": [
+                "ARITH-BUZZARD-QUARTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QF2 (First weights and local factors).",
+              "kind": "proposition",
+              "line": 207,
+              "title": "Proposition QF2 (First weights and local factors).",
+              "nodes": [
+                "ARITH-BUZZARD-SLOPE-FACTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QF3 (Unbounded unramified degrees).",
+              "kind": "theorem",
+              "line": 259,
+              "title": "Theorem QF3 (Unbounded unramified degrees).",
+              "nodes": [
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Standalone classical counterexample, high precision isolation, first weights and the iterated reflection giving simple unramified factors."
+        },
+        {
+          "path": "arithmetic/audit_buzzard_quartic.py",
+          "sha256": "7e99787b401ab4d367667554c449f269d8b5dd542081c57f244f43b7599118c2",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-BUZZARD-QUARTIC",
+            "ARITH-BUZZARD-QUARTIC"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Entire triangular Fourier action and principal-minor estimates for QF1 without BC1."
+        },
+        {
+          "path": "arithmetic/check_buzzard_fields.py",
+          "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS",
+            "ARITH-BUZZARD-SLOPE-FACTORS",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",

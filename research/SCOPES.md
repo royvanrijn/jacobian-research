@@ -70807,6 +70807,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 
+**Authored scope assessment:** QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
+
 **Authored scope assessment:** BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
@@ -123412,6 +123414,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof using the Gauss estimates before the classical restriction in BC1. A polynomial chart comparison through 16 rows and 32 columns and 13 exact slope checks with tail bounds passed, including both ten-index mergers. Separate review of G2 is open.
+
+### ARITH-BUZZARD-QUARTIC
+
+[An unramified quartic in level one at weight 4158](arithmetic/BUZZARD_FIELDS.md)
+
+**Exact scope:** At weight 4158 the level-one T₂ polynomial has a simple slope-30 factor over ℚ₂ of degree four. Its normalized roots reduce to the primitive fifth roots of unity. The full local coefficient field of the corresponding normalized forms is unramified quartic. This negative answer to Buzzard 4.3 is independent of BC1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Full 346-column Fourier calculation modulo 2^2768 passed, including every row bound, the leading 14-square characteristic coefficients and a corrupted tail control. The finite proof uses classical Hecke theory.
+
+### ARITH-BUZZARD-SLOPE-FACTORS
+
+[First slope multiplicities through ten and their local factors](arithmetic/BUZZARD_FIELDS.md)
+
+**Exact scope:** The least level-one weights with 2-adic slope multiplicities 2 through 10 are 30, 154, 1062, 4146, 4158, 131146, 524374, 2097250 and 2097262. QF2 factors these slopes and two additional examples. Weight 2097268 at slope 57 has six simple rational roots and one quartic of ramification index and residue degree two. No least counterexample assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The eleven 96-bit isolations and 48-bit root certificates passed. Repeated quadratic rejected. Extra precision and principal-submatrix trace controls at 4158 and 2097268 passed. Minimality uses the written BC1 bounds.
+
+### ARITH-BUZZARD-UNBOUNDED-DEGREES
+
+[Unbounded unramified coefficient degrees in level one](arithmetic/BUZZARD_FIELDS.md)
+
+**Exact scope:** For r₁=1, rₙ₊₁=rₙ+2^(2rₙ), r=rₙ, e=0 or 1 and every positive odd u, level one at weight 4(3r+2−2e+2^(2r)u)+2e has slope 6r+3−3e of multiplicity r+1. A simple T₂ eigenvalue there generates the full unramified local coefficient field of degree 2^n. This gives a negative answer to Buzzard 4.4 for (N,p)=(1,2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight.
 
 ### ARITH-MAEDA-SMITH-TRANSLATES
 

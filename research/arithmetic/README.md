@@ -3754,6 +3754,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Quantitative dyadic slope distribution and sharp multiplicity growth | Internal result | proved | [Source](BUZZARD_SLOPES.md) |
 | Classical level-two spectrum and the moving central atom | Internal result | proved | [Source](BUZZARD_SLOPES.md) |
 | The ghost polygon on the even 2-adic weight disc | Internal result | proved | [Source](GHOST_TWO.md) |
+| An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
+| First slope multiplicities through ten and their local factors | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
+| Unbounded unramified coefficient degrees in level one | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | Support and rank restrictions on the trace Smith factors | Internal result | proved | [Source](MAEDA_SQUARE_ZERO.md) |
 | Odd trace corank one and a prime excluded at weight 64 | Internal result | proved | [Source](MAEDA_SQUARE_ZERO.md) |
 | Linear support for every two-adic projector in power-of-two weights | Internal result | proved | [Source](MAEDA_SQUARE_ZERO.md) |
@@ -4110,6 +4113,7 @@ Scope limits:
 - A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.
 - A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 - BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
+- QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 - G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 
