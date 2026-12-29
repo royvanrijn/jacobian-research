@@ -185362,10 +185362,10 @@
           "id": "ARITH-EIGENCURVE-MONODROMY",
           "title": "Full symmetric monodromy on finite pieces of the eigencurve at two",
           "state": "proved",
-          "scope": "EM2. Over C₂ at p=2, tame level one on even weights, for every N=2^m (m≥1) or N=2^m−1 (m≥2) the first N cuspidal slopes give a connected degree-N finite étale spectral cover of the explicit affinoid Ω_N in (2), with geometric monodromy S_N. Its Hecke inverse image is isomorphic to it. No arithmetic specialization claim.",
+          "scope": "EM2. Over C₂ at p=2, tame level one on even weights, for every N=2^m (m≥1) or N=2^m−1 (m≥2) the first N cuspidal slopes give a connected degree-N finite étale spectral cover of the explicit affinoid Ω_N in (2), with geometric monodromy S_N. Its Hecke inverse image is isomorphic to it. The original domains omit all integral weights. EM3 extends them.",
           "canonical_source": "arithmetic/EIGENCURVE_MONODROMY.md",
           "checker": "arithmetic/check_eigencurve_monodromy.py",
-          "artifact_hash": "sha256:6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
+          "artifact_hash": "sha256:1ad141e789ab7f037ede6c5db01c5043ef54da9396297fe8c56759fe108bb1ee",
           "evidence": [
             "arithmetic/check_eigencurve_monodromy.py",
             "arithmetic/check_spectral_two.py"
@@ -185379,11 +185379,39 @@
           "sources": [
             {
               "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-              "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+              "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
               "locator": "Theorem EM2, EM2.1–EM2.3 and Transport to one labelled fibre, (10) and the two group arguments"
             }
           ],
           "verification_note": "Internal written proof using G2.1, the BC1 rational factors and finite étale fibre functors. Internal controls cover the cuts and proposed generators for 13 degrees through 128 and all 14 paired faces at the integral contacts in degree eight. Separate review remains open."
+        },
+        {
+          "id": "ARITH-EIGENCURVE-CLASSICAL",
+          "title": "Classical fibres with full geometric monodromy and a dyadic inertia transposition",
+          "state": "proved",
+          "scope": "EM3. For M=2^m, e=0 or 1 and N=M−e≥2, the EM2 cover extends over Ω_N⁺ of (11)–(12), finite étale with geometric group S_N and the same Hecke comparison. At k=12N+4+6e it selects exactly all N low level-one stabilizations. For m≥2 the squarefree T₂ polynomial has 2−e linear factors, one ramified quadratic and M/2−2 unramified quadratics over Q₂. Inertia swaps only ranks M/2−e and M/2−e+1. Both roots at weight 28 split locally. The first N ranks persist with the same local counts on adding 16M l for integers l≥0. Global primitivity remains open in general.",
+          "canonical_source": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "checker": "arithmetic/check_eigencurve_monodromy.py",
+          "artifact_hash": "sha256:1ad141e789ab7f037ede6c5db01c5043ef54da9396297fe8c56759fe108bb1ee",
+          "evidence": [
+            "arithmetic/check_eigencurve_monodromy.py",
+            "arithmetic/check_spectral_two.py",
+            "arithmetic/check_buzzard_fields.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+              "locator": "Theorem EM3, (11)–(12), The classical specialization (19)–(20) and Which permutation specializes"
+            }
+          ],
+          "verification_note": "Internal written proof from EM2, BC1, G2.1 and BC2–BC4. Exact tests of classical T₂ coefficients and ghost cuts for the 13 degrees through 128, discriminants through degree 16 and order-24 Fredholm calculations for degrees 2,3,4,7,8. The finite checks do not prove the uniform claim. Separate review remains open."
         },
         {
           "id": "ARITH-BERGDALL-POLLACK-TWO",
@@ -189981,7 +190009,13 @@
         {
           "node": "VERIFY-ARITH-EIGENCURVE-MONODROMY",
           "kind": "verification",
-          "question": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families.",
+          "question": "Audit EM2 and EM3, especially the deleted discs, long jumps, common splitting, étale transport, the moving tent, the modulo-four Fredholm comparison, both branch values and the classical inertia action. Replay both degree families.",
+          "source": "arithmetic/EIGENCURVE_MONODROMY.md"
+        },
+        {
+          "node": "GAP-ARITH-MAEDA-INERTIA-ORBIT",
+          "kind": "mathematical",
+          "question": "For m≥2, M=2^m, e=0 or 1, N=M−e and k=12N+4+6e, is the graph of global Galois conjugates of the inertia transposition in EM3 connected on all level-one T₂ roots? Equivalently, is the action primitive?",
           "source": "arithmetic/EIGENCURVE_MONODROMY.md"
         },
         {
@@ -190550,7 +190584,8 @@
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
         "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
         "EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.",
-        "EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. These domains exclude classical integral weights.",
+        "EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. The original domains exclude classical integral weights.",
+        "EM3 extends these same covers to k=12N+4 for N=2^m and k=12N+10 for N=2^m−1. The last selected and next slopes there are 4N+e and 6N+1+3e respectively, with e=2^m−N. For m≥2 the only two branch values on the added annulus are excluded by one open disc. Classical inertia realizes the single swap σₑ,ₘ. Realizing enough arithmetic conjugates for Maeda remains open.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.",
         "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
@@ -191064,6 +191099,7 @@
         "VERIFY-ARITH-SPECTRAL-TWO",
         "VERIFY-ARITH-EIGENCURVE-LOOPS",
         "VERIFY-ARITH-EIGENCURVE-MONODROMY",
+        "GAP-ARITH-MAEDA-INERTIA-ORBIT",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-L-INVARIANT-FIELDS",
         "VERIFY-ARITH-CONTI-GRAF-TWO",
@@ -558496,7 +558532,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
             "locator": "EM2.3, local division, finite morphisms and gluing over the reduced weight affinoids"
           }
         ],
@@ -558514,7 +558550,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
             "locator": "Proof of EM2, transport on connected Vₑ and the finite étale action in (10)"
           }
         ],
@@ -558532,7 +558568,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
             "locator": "Two paths and a common affinoid and EM2.1, (1)–(6) and the bounds at all jump lengths"
           }
         ],
@@ -558550,7 +558586,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
             "locator": "EM2.2, reductions (7)–(9), the principal minors and lifting over one quadratic field"
           }
         ],
@@ -558568,16 +558604,52 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
             "locator": "EM2.3, strict cuts on Ω_N and Vₑ, local Fredholm division and the cyclic vector argument"
           }
         ],
         "evidence_type": "written_proof"
       },
       {
-        "id": "VERIFY-ARITH-EIGENCURVE-MONODROMY",
-        "title": "Review the finite covers and their geometric monodromy",
-        "scope": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families.",
+        "id": "ARITH-EIGENCURVE-CLASSICAL-CUT",
+        "title": "The rank cut and Fredholm coefficients toward a classical weight",
+        "scope": "EM3.1. In (11) the Nth slope is 4N+e and the next at least 4N+e+2 throughout r>0. On the specified annulus the actual coefficient heights through N are H_j+rT_j. At depth m+1 the normalized coefficients have the monomial reductions (15) and for m≥2 the two ratios satisfy (16) modulo four.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+            "locator": "EM3.1, The cut and the moving slopes and The middle coefficient modulo four, (13)–(17)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-CLASSICAL-BRANCH",
+        "title": "Two simple branch values at the last pair",
+        "scope": "EM3.2. For m≥2 there are exactly two collisions in the prefix on the annulus in (11)–(12) before the second deletion, both simple branch values of ranks M/2−e and M/2−e+1 at v(V−1)=1/2 and v(V²+1)≥2. The normalized discriminant satisfies (18) on the unit circle. There are none for M=2.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+            "locator": "EM3.2, The two branch weights, Laurent division and (18)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-INERTIA-ORBIT",
+        "title": "Arithmetic conjugates of the dyadic inertia transposition",
+        "scope": "For m≥2, M=2^m, e=0 or 1, N=M−e and k=12N+4+6e, is the graph of global Galois conjugates of the inertia transposition in EM3 connected on all level-one T₂ roots? Equivalently, is the action primitive?",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -558586,23 +558658,48 @@
         "sources": [
           {
             "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
-            "locator": "EM2 and Exact controls and review scope"
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+            "locator": "Which permutation specializes, the global conjugate graph after (20)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Establish transitivity and exclude nontrivial block systems on the classical roots. The geometric generators alone do not provide arithmetic conjugates."
+      },
+      {
+        "id": "VERIFY-ARITH-EIGENCURVE-MONODROMY",
+        "title": "Review the finite covers and their geometric monodromy",
+        "scope": "Audit EM2 and EM3, especially the deleted discs, long jumps, common splitting, étale transport, the moving tent, the modulo-four Fredholm comparison, both branch values and the classical inertia action. Replay both degree families.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+            "locator": "EM2, EM3 and Exact controls and review scope"
           },
           {
             "path": "arithmetic/check_eigencurve_monodromy.py",
-            "sha256": "6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
-            "locator": "cuts, generators and faces for EM2"
+            "sha256": "1ad141e789ab7f037ede6c5db01c5043ef54da9396297fe8c56759fe108bb1ee",
+            "locator": "cuts, generators and faces for EM2 and extension for EM3"
           },
           {
             "path": "arithmetic/check_spectral_two.py",
             "sha256": "32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
             "locator": "ghost, support, determinant and initial shared by the EM2 controls"
+          },
+          {
+            "path": "arithmetic/check_buzzard_fields.py",
+            "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+            "locator": "fourier_square for the full classical matrix with precision k"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families."
+        "next_action": "Audit EM2 and EM3, especially the deleted discs, long jumps, common splitting, étale transport, the moving tent, the modulo-four Fredholm comparison, both branch values and the classical inertia action. Replay both degree families."
       },
       {
         "id": "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
@@ -863928,7 +864025,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
           "locator": "Two paths and a common affinoid and EM2.1, (1)–(6) and the bounds at all jump lengths"
         }
       },
@@ -863945,7 +864042,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
           "locator": "EM2.2, reductions (7)–(9), the principal minors and lifting over one quadratic field"
         }
       },
@@ -863963,7 +864060,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
           "locator": "EM2.3, strict cuts on Ω_N and Vₑ, local Fredholm division and the cyclic vector argument"
         }
       },
@@ -863979,8 +864076,63 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
           "locator": "Theorem EM2, EM2.1–EM2.3 and Transport to one labelled fibre, (10) and the two group arguments"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-CLASSICAL-CUT",
+        "premises": [
+          "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+          "ARITH-EIGENCURVE-MONODROMY-FACES",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "ARITH-GHOST-TWO-SPECIALIZATION"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-CLASSICAL-CUT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+          "locator": "EM3.1, The cut and the moving slopes and The middle coefficient modulo four, (13)–(17)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-CLASSICAL-BRANCH",
+        "premises": [
+          "ARITH-EIGENCURVE-CLASSICAL-CUT",
+          "ARITH-GHOST-TWO-FREDHOLM"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-CLASSICAL-BRANCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+          "locator": "EM3.2, The two branch weights, Laurent division and (18)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-CLASSICAL",
+        "premises": [
+          "ARITH-EIGENCURVE-MONODROMY",
+          "ARITH-EIGENCURVE-MONODROMY-COVER",
+          "ARITH-EIGENCURVE-CLASSICAL-CUT",
+          "ARITH-EIGENCURVE-CLASSICAL-BRANCH",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-CLASSICAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
+          "locator": "Theorem EM3, (11)–(12), The classical specialization (19)–(20) and Which permutation specializes"
         }
       },
       {
@@ -1014440,6 +1014592,15 @@
               "nodes": [
                 "ARITH-BUZZARD-FIELD-PROPORTIONS"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM3 comparison, Conjecture 1 for even k≥12 and Theorem 1 at weight zero.",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-CLASSICAL",
+                "ARITH-EIGENCURVE-CLASSICAL-CUT"
+              ]
             }
           ]
         },
@@ -1015181,6 +1015342,15 @@
                 "EXT-ARITH-SPECTRAL-TWO-RATIOS",
                 "ARITH-SPECTRAL-TWO-ADJACENT"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM3 comparison, Definition 2.1 and Conjecture 2.5 at two in tame level one.",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-CLASSICAL",
+                "ARITH-EIGENCURVE-CLASSICAL-CUT"
+              ]
             }
           ]
         },
@@ -1015725,10 +1015895,12 @@
             },
             {
               "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-              "locator": "EM2 introduction, Conjecture 1.1 over Q and the specialization distinction",
+              "locator": "EM2 introduction and Which permutation specializes, Conjecture 1.1 and the separable reduction hypothesis of Lemma 2.1",
               "role": "context",
               "nodes": [
-                "ARITH-EIGENCURVE-MONODROMY"
+                "ARITH-EIGENCURVE-MONODROMY",
+                "ARITH-EIGENCURVE-CLASSICAL",
+                "GAP-ARITH-MAEDA-INERTIA-ORBIT"
               ]
             }
           ]
@@ -1391783,13 +1391955,16 @@
         },
         {
           "path": "arithmetic/EIGENCURVE_MONODROMY.md",
-          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "sha256": "c7e7ee2cc356ad9a0e789e4a41c8203bb0c6e3f5d53078651b84afe50be324f1",
           "role": "proof",
           "claims": [
             "ARITH-EIGENCURVE-MONODROMY",
             "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
             "ARITH-EIGENCURVE-MONODROMY-FACES",
-            "ARITH-EIGENCURVE-MONODROMY-COVER"
+            "ARITH-EIGENCURVE-MONODROMY-COVER",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-EIGENCURVE-CLASSICAL-CUT",
+            "ARITH-EIGENCURVE-CLASSICAL-BRANCH"
           ],
           "dependencies": [
             "ARITH-GHOST-TWO-FREDHOLM",
@@ -1391798,10 +1391973,15 @@
             "EXT-ARITH-SPECTRAL-TWO-HECKE",
             "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
             "EXT-ARITH-EIGENCURVE-MONODROMY-AFFINOIDS",
-            "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT"
+            "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-GHOST-TWO-SPECIALIZATION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
           ],
           "gaps": [
-            "VERIFY-ARITH-EIGENCURVE-MONODROMY"
+            "VERIFY-ARITH-EIGENCURVE-MONODROMY",
+            "GAP-ARITH-MAEDA-INERTIA-ORBIT"
           ],
           "statements": [
             {
@@ -1391817,7 +1391997,7 @@
             {
               "locator": "Lemma EM2.1 (Pivots and triangular entries).",
               "kind": "lemma",
-              "line": 108,
+              "line": 113,
               "title": "Lemma EM2.1 (Pivots and triangular entries).",
               "nodes": [
                 "ARITH-EIGENCURVE-MONODROMY-PIVOTS"
@@ -1391827,7 +1392007,7 @@
             {
               "locator": "Lemma EM2.2 (The two quadratics).",
               "kind": "lemma",
-              "line": 201,
+              "line": 206,
               "title": "Lemma EM2.2 (The two quadratics).",
               "nodes": [
                 "ARITH-EIGENCURVE-MONODROMY-FACES"
@@ -1391837,31 +1392017,64 @@
             {
               "locator": "Proposition EM2.3 (A common cut).",
               "kind": "proposition",
-              "line": 313,
+              "line": 318,
               "title": "Proposition EM2.3 (A common cut).",
               "nodes": [
                 "ARITH-EIGENCURVE-MONODROMY-COVER"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem EM3 (Classical fibres and inertia).",
+              "kind": "theorem",
+              "line": 470,
+              "title": "Theorem EM3 (Classical fibres and inertia).",
+              "nodes": [
+                "ARITH-EIGENCURVE-CLASSICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EM3.1 (One varying tent).",
+              "kind": "lemma",
+              "line": 548,
+              "title": "Lemma EM3.1 (One varying tent).",
+              "nodes": [
+                "ARITH-EIGENCURVE-CLASSICAL-CUT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition EM3.2 (Collisions on the annulus).",
+              "kind": "proposition",
+              "line": 722,
+              "title": "Proposition EM3.2 (Collisions on the annulus).",
+              "nodes": [
+                "ARITH-EIGENCURVE-CLASSICAL-BRANCH"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "The two dyadic paths, matrix reductions, construction of finite étale pieces and transport of simultaneous swaps to a common fibre."
+          "explanation": "The two dyadic paths, matrix reductions, construction of finite étale pieces and transport of simultaneous swaps to a common fibre. The extra annulus, modulo-four discriminant, classical stabilizations and arithmetic inertia."
         },
         {
           "path": "arithmetic/check_eigencurve_monodromy.py",
-          "sha256": "6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
+          "sha256": "1ad141e789ab7f037ede6c5db01c5043ef54da9396297fe8c56759fe108bb1ee",
           "role": "evidence",
           "claims": [
             "ARITH-EIGENCURVE-MONODROMY",
             "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
-            "ARITH-EIGENCURVE-MONODROMY-FACES"
+            "ARITH-EIGENCURVE-MONODROMY-FACES",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-EIGENCURVE-CLASSICAL-CUT",
+            "ARITH-EIGENCURVE-CLASSICAL-BRANCH"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-EIGENCURVE-MONODROMY"
           ],
           "statements": [],
-          "explanation": "Finite controls of the cuts and generator orbits through degree 128, plus 14 actual Fredholm faces in both charts with tail margins."
+          "explanation": "Finite controls of the cuts and generator orbits through degree 128, plus 14 actual Fredholm faces in both charts with tail margins. EM3 adds exact classical coefficients, small discriminants and Laurent coefficient checks."
         },
         {
           "path": "arithmetic/L_INVARIANTS_TWO.md",
@@ -1392768,12 +1392981,13 @@
           "claims": [
             "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS",
             "ARITH-BUZZARD-SLOPE-FACTORS",
-            "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-EIGENCURVE-CLASSICAL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only."
+          "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only. EM3 uses the full Fourier square at the classical weights."
         },
         {
           "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",

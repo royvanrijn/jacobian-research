@@ -40,8 +40,11 @@ leave the permutation group undetermined even for a connected finite
 piece. [Ghitza–McAndrew, Conjecture 1.1](https://arxiv.org/pdf/1207.3480)
 state Maeda's prediction for classical Hecke polynomials over
 \(\mathbb Q\). EM2 concerns geometric monodromy of a varying \(U_2\)
-spectrum. It gives no specialization theorem. In fact the particular
-affinoids below avoid all integral classical weights.
+spectrum. The affinoids (2) avoid all integral classical weights.
+[EM3](#reaching-classical-weights) extends the same covers to
+\(k=12N+4\) for \(N=2^m\) and \(k=12N+10\) for \(N=2^m-1\).
+There it realizes a single arithmetic transposition for \(m\ge2\).
+Full arithmetic monodromy remains a separate question.
 
 ## Two paths and a common affinoid
 
@@ -75,8 +78,10 @@ Set \((S_0,S_1)=(m,m+1)\) for \(N=2^m\) and \((m,m)\) for
        \quad(a\in\mathbb Z,\ a\equiv e\bmod 2,\ e=0,1).
                                                                \tag{2}
 \]
-One representative per class modulo \(2^{1+S_e}\) of the indicated
-parity suffices by the ultrametric inequality. Thus we remove finitely
+One representative per class modulo \(2^{2+S_e}\) of the indicated
+parity suffices by the ultrametric inequality. The extra digit
+matters because the deleted discs are open. At the cap, centres
+differing by \(2^{1+S_e}\) give distinct discs. Thus we remove finitely
 many open discs, obtaining a strict affinoid. It contains both paths
 to depth \(S_e\). Indeed at \(x_e(s)\) the distances in its parity
 are truncated at \(1+s\) and distances in the other parity have
@@ -461,6 +466,433 @@ interval. Conjugating \((i\ k)\) by \(\sigma\) gives
 interval. Induction proves \(G=S_N\) also in these degrees.
 Transitivity implies connectedness by finite étale duality. \(\square\)
 
+## Reaching classical weights
+
+**Theorem EM3 (Classical fibres and inertia).**
+For either degree of EM2 write
+\[
+ M=2^m,\quad N=M-e\ge2,\quad e\in\{0,1\},\qquad
+ k_*=12N+4+6e .
+\]
+There is a connected strict affinoid \(\Omega_N^+\supset\Omega_N\)
+containing \(k_*\) on which the first \(N\) cuspidal slopes remain
+separated from the rest. The degree-\(N\) finite étale cover of EM2
+extends there, still isomorphic to its Hecke inverse image, still
+with geometric group \(S_N\). At \(k_*\) its sheets are precisely the
+smaller-slope stabilizations of **all** the level-one cusp eigenforms.
+In particular for \(N=2^m\) the last selected slope is \(4N\) and
+the first omitted one at \(12N+4\) is \(6N+1\).
+
+For \(m\ge2\) the classical \(T_2\) polynomial is squarefree. Over
+\(\mathbb Q_2\) it has \(2-e\) linear factors, one ramified quadratic
+and \(M/2-2\) unramified quadratics. Inertia at two acts by a single
+transposition on its roots. For \(N=2\) both roots are rational over
+\(\mathbb Q_2\).
+
+The extension also contains \(k_*+16M l\) for every integer \(l\ge0\).
+There it selects the smaller-slope stabilizations for the first \(N\)
+level-one ranks. The same local factor counts apply to these ranks.
+For \(l>0\) the level-one dimension is larger.
+
+For \(m\ge2\) three events must be distinguished. At the end of one of the
+paths, one last pair acquires equal slopes. Moving another binary
+digit makes its two normalized eigenvalues equal **in reduction**.
+The actual double roots occur at two nonintegral weights. We locate
+them to sufficient precision to retain every rational unit in the
+last coordinate.
+
+For comparison, [Buzzard–Calegari, Conjecture 1 and Theorem 1](https://arxiv.org/pdf/math/0311364)
+give a level-one polygon prediction for even \(k\ge12\) and a
+weight-zero theorem, respectively.
+[Bergdall–Pollack, Definition 2.1 and Conjecture 2.5](https://arxiv.org/pdf/1611.03804)
+give the tent multiplicities and predict the cuspidal polygon also
+at two in tame level one. Even the full polygon leaves the two
+roots on a repeated slope to be separated. Here the internal block
+bounds of BC1 give the extra precision for the Fredholm determinant.
+
+### The enlarged affinoid
+
+Use chart \(e\) corresponding to the degree above, so \(S_e=m\).
+Put
+\[
+ t=c_e+M,\qquad K=c_e+3M=3N+1+e,\qquad
+ U=(Z-t)/M,\quad V=U/2,\quad r=v(U).                          \tag{11}
+\]
+Then \(k_*=4K+2e\) corresponds to \(V=1\). At \(x_e(m)\) both
+\(Z-c_e\) and \(Z-t\) have valuation \(m\). The direction \(r>0\)
+at this point is the deleted open disc about \(2t+e\) in \(Y\).
+In (2) drop just the conditions with
+\(a\equiv 2t+e\bmod 2^{m+2}\) in this parity. Their union of
+excluded discs is precisely \(r>0\). All other conditions hold there
+by the ultrametric inequality. In their place impose
+\[
+                     r\le1,\qquad v(V^2+1)\le1 .               \tag{12}
+\]
+This defines \(\Omega_N^+\). Both inequalities already hold on
+\(\Omega_N\). The extra domain before the second deletion, including
+its outer boundary where it meets \(\Omega_N\), is
+\[
+             \mathcal A:\quad 0\le r\le1,\quad v(Z-c_e)=m .
+\]
+At \(r=0\) these are exactly the directions with both distances
+truncated at depth \(m\), as in (3). For \(r>0\) the second equality
+is automatic. The second deletion in (12) is one open disc over
+\(\mathbb C_2\). Indeed for \(\iota^2=-1\), \(v(2\iota)=1\) gives
+\(v(V^2+1)>1\) exactly when \(v(V-\iota)>1/2\).
+Consequently both the enlarged domain and its chart obtained as for
+\(V_e\) are strict affinoids and connected by the increasing-radius
+argument after (2). All odd rational integers \(V=1+2l\) satisfy
+\(v(V^2+1)=1\).
+
+### The cut and the moving slopes
+
+**Lemma EM3.1 (One varying tent).**
+At \(x_e(m)\) write \(H_j=\sum_{i=1}^j\lambda_i\), \(H_0=0\).
+Let \(f_j=[X^j]P\). On \(\mathcal A\), for \(0\le j\le N\),
+\[
+ \begin{split}
+ v(f_j)&=H_j+rT_j,\\
+ d&=\lfloor(t-e)/3\rfloor,\qquad
+ T_j=\max(0,\min(j-d,t-1-d-j)).
+ \end{split}                                                   \tag{13}
+\]
+The lower polygon has singletons at \(N\) and also at \(1\) if
+\(e=0\). Its other blocks through \(N\) are precisely
+\([i,i+1]\) for \(1\le i<N,\ i\equiv e\bmod2\). The slope of any
+block is the mean of the corresponding increments in (13).
+Throughout the **whole** direction \(r>0\), even beyond (12),
+\[
+         s_N=4N+e,\qquad s_{N+1}\ge4N+e+2                     \tag{14}
+\]
+for the ordered Fredholm slopes.
+
+**Proof.**
+At depth \(m\) all these pairs have met by (4). The next gap is
+two by (6) at \(h=N\). The gap at each opposite-parity cut is
+at least four. In (5) the constant is four, each positive list
+has an odd offset, and the negative cost is two. EM2.2 gives
+\(v(f_j)=H_j\) here even at pair interiors by the nonzero trace.
+
+Take the Gauss valuation about \(t\) at depth \(m+r\),
+\(0\le r\le1\). By [BC1 (11)](BUZZARD_CALEGARI.md#refining-the-weight-disc)
+the only possible variable offset through rank \(N\) is \(t\).
+Indeed the offsets are positive, at most \(3N+e-1<K\), and
+variation requires congruence to \(t\bmod 2M\). The preceding
+representative \(t-2M\) is negative and the next is \(K\).
+The multiplicity in the partial product is \(T_j\) by
+[G2 (21)–(22)](GHOST_TWO.md#matching-the-ghost-ratios), or by
+counting the positive and negative occurrences in BC1 (11).
+Thus the **pivot** heights are \(H_j+rT_j\). All later partial
+sums are at least \(H_j\), since every offset has nonnegative
+multiplicity in a partial product by the same count.
+
+Here \(T_N=T_{N-1}=0\). The last pivot has the same valuation
+as at \(K\), since the only changing factor in this range is at
+distance of valuation \(m+1\) from \(K\). In
+[BC2 (20)](BUZZARD_SLOPES.md#from-factorials-to-digit-sums)
+take \(i=N,\ x=1,\ n=M,\ b=M+1\). The digit sums give
+\(\lambda_N=4N+e\), as \(\sigma(3M+1)=3\).
+
+For \(m\ge2\) set
+\[
+                       h=M/2-e,\qquad t=2h+1 .
+\]
+Then \(d<h\), and \(d\) has parity opposite to \(e\)
+(use \(M\equiv 2,4\bmod6\)). The same parity holds at \(2h-d\).
+Thus the added increments are \(+r\) on \(d<i\le h\),
+\(-r\) on \(h<i\le 2h-d\), and zero elsewhere. Every old pair
+translates together except \([h,h+1]\), whose increments now
+lie \(r\) above and below their mean \(\mu=\lambda_h\).
+Hence these blocks satisfy the initial-sum inequalities and
+consecutive means differ by at least \(4-2r\ge2\), including
+at the outside cuts within the prefix. The tail stays above the
+line from rank \(N\) of slope \(4N+e+2\). This proves the claimed
+grouping of the Gauss pivots. For \(M=2,\ e=0\) the tent vanishes
+and both ranks are singletons.
+
+We need the **actual coefficients** at depth \(m+1\), including
+the middle one of the exceptional pair. Write \(w_*\) for this Gauss
+valuation, with residue variable \(\bar V\), and \(A_j=H_j+T_j\).
+We prove
+\[
+       w_*(f_j)=A_j,\qquad
+       \overline{2^{-A_j} f_j}=\bar V^{T_j}\quad(0\le j\le N). \tag{15}
+\]
+For \(m\ge2\) we also prove, in Gauss valuation,
+\[
+ \frac{f_h}{2^\mu f_{h-1}}\equiv 2V,\qquad
+ \frac{f_{h+1}}{2^{2\mu} f_{h-1}}\equiv -1\pmod4 .            \tag{16}
+\]
+
+### The middle coefficient modulo four
+
+Use [BC1 (12)](BUZZARD_CALEGARI.md#refining-the-weight-disc)
+at \(w_*\), on leading squares ending at block ends past \(N\).
+As in [S2.3](SPECTRAL_TWO.md#the-quadratic-over-the-residue-function-field),
+conjugation leaves \(\operatorname{diag}(B_I)W\), where
+\(B_I=L_{II}D_I R_{II}\) and \(W=\mathcal R\mathcal L\) is the
+product of the exterior unit block triangular matrices. All entries
+are rational functions over \(\mathbb Q_2\) at an integral depth,
+so strict off-block positivity in BC1 gives divisibility by two.
+In particular
+\[
+           W\equiv 1\bmod 2,\qquad W_{II}\equiv 1_I\bmod4 .
+\]
+A return to the same block requires two off-block entries.
+Each \(B_I\) has entry valuations at least its mean and determinant
+valuation exactly its size times the mean.
+
+At a block end \(j\le N\), the leading principal minor alone
+contributes in reduction after division by \(2^{A_j}\).
+Its reduction is that of \(\prod_{i\le j}D_i/2^{A_j}\), namely
+\(\bar V^{T_j}\). Indeed the only nonconstant normalized linear
+factor in this product is \(Z-t=2M V\), with the multiplicity just
+counted. All rational unit constants reduce to one.
+
+For a pair \(I=[i,i+1]\) let \(t_i=2i+1,\ E=1+v(i+e)\).
+Here \(i+e\) is even and \(i>d_{t_i}=\lfloor(t_i-e)/3\rfloor\).
+We use the following expansion, with \(J\) the two by two reversal,
+\[
+ \frac{B_I}{D_i}=\frac{\gamma_i}{Z-t_i}J+
+                   \begin{pmatrix}1&0\\0&0\end{pmatrix}+R_i,
+ \qquad v(\gamma_i)=E,\qquad w_*(R_i)\ge1 .                  \tag{17}
+\]
+To see this, [BC1 (7)–(10)](BUZZARD_CALEGARI.md#what-survives-at-a-pole)
+give a scalar times \(J\) for \(B_I(t_i)\) and a simple zero
+of \(D_i\). The cost in (7) there is \(E\) since the three integers
+are \(i+e-1,i+e,i+e+1\). The only possible integral poles of
+\(B_I/D_i\) come from the two adjacent entries and \(D_{i+1}/D_i\),
+so are among \(t_i,t_i\pm1\) by BC1 (5), (13). After subtracting
+the displayed polar term the remainder is regular on
+\(v(Z-t_i)>E-1\). At depth \(E-1\) about \(t_i\) the two triangular
+entries have valuation at least one, and the pivot ratio has valuation
+two by EM2.1, since this Gauss point is \(x_e(E-1)\). The polar
+term also has valuation one. The bottom right entry of the quotient
+is the product of those entries plus the pivot ratio. These bounds
+give the assertion for \(R_i\) at depth \(E-1\) and hence at \(w_*\),
+since \(v(t-t_i)\ge E\). This is the pair calculation behind
+[QF4 (18)](BUZZARD_FIELD_DENSITY.md#a-repeated-factor-that-forces-ramification)
+with the depth allowed to vary.
+
+For \(i\ne h\), \(E<m\) and \(v(t-t_i)=E\). Thus (17) reduces
+to \(J+\operatorname{diag}(1,0)\), of trace one. At size \(i\)
+the terms of minimum row cost include all earlier rows and one
+of the two rows in \(I\). Their sum in reduction uses this trace
+times the normalized \(D_i\) and the earlier block determinants.
+This proves (15) at the ordinary pair interiors.
+
+For \(i=h\) we have \(E=m\). The first pivot has valuation
+\(\mu+1\) and \(D_h/2^{\mu+1}\) reduces to \(\bar V\), by the
+increment \(T_h-T_{h-1}=1\). Consequently
+\[
+  2^{-\mu}B_I\equiv aJ+\operatorname{diag}(2V,0)\pmod4,\qquad
+  a=\frac{D_h}{2^{\mu+1}}\frac{\gamma_h}{M V}\equiv1\bmod2 .
+\]
+The trace is \(2V\bmod4\) and the determinant is \(-1\bmod4\)
+since \(a^2\equiv1\bmod4\).
+
+For each size \(h-1,h,h+1\), divide by the power of two of exponent
+\(A_{h-1}+(j-h+1)\mu\) at size \(j\). Any index set missing an
+earlier row or taking a later row loses at least two by the gaps
+between block means. In the remaining determinants, after removal
+of the row powers, a permutation using an off-block entry uses at
+least two, so vanishes modulo four. On a diagonal block the factor
+\(W_{II}\) can be replaced by the identity even for the one-row
+choice. The common earlier determinant is a unit. Cancelling it
+gives (16) with the middle sign immaterial modulo four. This also
+proves (15) at \(h\) since \(A_h=A_{h-1}+\mu+1\).
+All congruences pass to the Fredholm coefficients by uniform convergence
+in G2.1. The earlier determinants used for cancellation are independent
+of the size of the truncation.
+
+Finally expand \(f_j(t+M U)\) in \(U\), suppressing the weight
+coordinate change. At the unit Gauss norm all term valuations are
+at least \(H_j\). With \(U=2V\), (15) says the unique minimum term
+has exponent \(T_j\) and value \(H_j+T_j\). Thus the same term
+attains \(H_j\) at the outer Gauss point, and is uniquely minimal
+for every \(0<r\le1\) by linear interpolation of term valuations.
+This gives (13) pointwise, with \(r=0\) covered by EM2.2.
+For \(j=N-1,N\) the winning term is constant, so the assertion
+persists for all \(r>0\). Every other coefficient retains at least
+the bound \(H_j\) from the outer Gauss point. The two supporting
+lines at \(N\) there now prove (14), including strict separation
+from the preceding rank since \(N\) was a singleton. \(\square\)
+
+### The two branch weights
+
+**Proposition EM3.2 (Collisions on the annulus).**
+For \(m\ge2\) there are exactly two weights of \(\mathcal A\)
+where any of the first \(N\) roots coincide. Each is a simple
+branch value of the pair \([h,h+1]\). Both have
+\(v(V)=0,\ v(V-1)=1/2,\ v(V^2+1)\ge2\). For \(N=2\) there are
+no collisions there.
+
+**Proof.**
+Singletons pose no problem. For every pair other than the exceptional
+one, the middle coefficient stays on the face by (13). Scaling
+to unit roots and removing the monomial gives a quadratic with
+nonzero linear coefficient in characteristic two. Its roots are
+simple and lift as in EM2.2.
+
+For the exceptional pair put \(x=U_2/2^\mu\) and consider
+\[
+ F(x)=\frac{x^{h+1}P(w,2^{-\mu}/x)}{2^{-(h-1)\mu} f_{h-1}}
+      =x^2+b x+c+\text{other powers}.
+\]
+On the unit circle in \(x\), all other terms have valuation at
+least two by the adjoining gaps and the tail bound. Here
+\(v(b)=r,\ v(c)=0\). At \(r=1\) work simultaneously on the
+circle \(|V|=1\) over \(\mathbb Q_2\). In the integral Laurent
+algebra \(\mathbb Z_2\langle V,V^{-1}\rangle\) we have
+\(b\equiv2V,\ c\equiv-1\bmod4\) by (16). Indeed the normalized
+denominator is a unit by its monomial reduction (15), and the
+Laurent norm equals the Gauss norm. The Fredholm tail converges
+uniformly by G2.1.
+
+We record the elementary preparation used here. If a Laurent
+series in \(x\) differs from a monic quadratic \(Q\) with bounded
+coefficients and unit constant of norm and inverse norm one by
+an error of norm \(\epsilon<1\), it is a unit times a monic
+quadratic differing from \(Q\) by at most \(\epsilon\). This works
+over the complete valued field of a weight or over the coefficient
+algebra of the circle above, with coefficients of \(Q\) of norm
+at most one. Divide each Laurent monomial by \(Q\) with remainder
+of degree below two and quotient a Laurent polynomial. Positive
+powers reduce by the leading coefficient, negative powers by the
+constant, so both operations have norm at most one and extend by
+convergence. For error \(Q B+R\), divide the series by \(1+B\)
+and use the new quadratic \(Q+R\). The remaining error has norm
+at most \(\epsilon^2\). Iterating proves the assertion and the
+unit converges with distance less than one from 1. Both roots of
+the polynomial are units in every fibre.
+
+Thus for \(r<1\) the actual monic quadratic \(x^2-\tau x+\delta\)
+has \(v(\tau)=r,\ v(\delta)=0\). Its discriminant has valuation
+\(2r<2\). For \(r=1\) preparation preserves (16) modulo four,
+so on the whole circle
+\[
+          D(V)=\frac{\tau^2-4\delta}{4}
+              =V^2+1+4L(V),\qquad
+             L\in\mathbb Z_2\langle V,V^{-1}\rangle .          \tag{18}
+\]
+In fact \(\tau/2\equiv V\bmod2\), which can be squared modulo
+four. Applying the same preparation to (18) in \(V\) gives a
+monic quadratic congruent to \(V^2+1\bmod4\) times a unit.
+It has two roots counting multiplicity, both units. They are simple
+since \(v(2V+4L'(V))=1\) there. Each satisfies \(v(V^2+1)\ge2\),
+which forces \(v(V-1)=1/2\) by expanding about 1. Locally the
+cover is \((x-\tau/2)^2=D(V)\), so a simple zero gives ramification
+index two. Both branch values are excluded by (12). \(\square\)
+
+### The classical specialization
+
+**Proof of EM3.**
+By EM3.1–EM3.2 and EM2.3 there is a strict cut after \(N\)
+throughout \(\Omega_N^+\) and all selected geometric roots are
+simple and of positive slope. The Fredholm division and cyclic
+vector proof of EM2.3 applies verbatim to this prefix. On the
+original domain the restriction is exactly the EM2 cover, since
+both select the same roots. On a common geometric fibre the
+permutation image over the larger domain therefore contains
+\(S_N\) by functoriality. This gives full geometric monodromy and
+connectedness. The old pair and singleton subcovers extend on
+the enlarged chart \(e\) by the same strict cuts between blocks.
+
+We identify the sheets without a density assertion about classical
+points. Put \(K'=K+4M l,\ k=4K'+2e,\ d'=\lfloor(K'-e)/3\rfloor\).
+Thus \(V=1+2l,\ d'\ge N\), with equality just for \(l=0\).
+The leading \(K'-1\) square of G2.1 is the classical level-two
+cuspidal matrix and the entries below it in those columns vanish,
+by [BC1 (2)](BUZZARD_CALEGARI.md#the-matrix-and-its-reflected-boundary)
+and the [BC4 basis](BUZZARD_SLOPES.md#the-dimension-and-the-two-degeneracy-maps).
+The full determinant therefore has that classical factor. The
+complementary square on indices \(\ge K'\) has entries of valuation
+at least \(2i+2j-1\) by integrality of the binomials at \(K'\).
+Its limiting determinant has all slopes at least \(4K'-1\)
+by the principal-minor expansion.
+
+By [BC4 (26)](BUZZARD_SLOPES.md#the-full-level-two-spectrum)
+the first \(d'\) ranks are the low roots \(\alpha\) of
+\[
+           \alpha^2-a_2\alpha+2^{k-1}=0,\qquad
+           v(\alpha)=v(a_2)<(k-2)/2 .                         \tag{19}
+\]
+Indeed the other old roots are above \((k-2)/2\) and the new
+quotient is at that slope. This uses the two old copies and the
+last-slope bound in BC2. For \(l=0\) the new quotient has dimension
+\(K-1-2N=N+e>0\). Thus the first omitted slope at \(k_*\) is
+\(6N+1+3e\). On the two copies of a normalized level-one form \(f\)
+the low eigenline is generated by
+\(f(q)-(2^{k-1}/\alpha)f(q^2)\), by the Fourier formulas of BC4.
+Equivalently the simple low roots give simple \(T_2\) eigenlines
+by (19), preserved by the commuting Hecke operators. Their nonzero
+eigenvectors normalize since the first coefficient of \(T_n f\)
+is the \(n\)-th of \(f\). The odd Hecke eigenvalues are unchanged
+on stabilization by their Fourier formulas.
+
+The local Galois action on the selected \(\alpha\)'s is identical
+to that on the selected \(a_2\)'s. The inverse map is
+\(a_2=\alpha+2^{k-1}/\alpha\), and the low root in (19) is unique.
+At the rational weight every singleton gives a \(\mathbb Q_2\)
+root. Each ordinary pair has integral slope and, on scaling by
+that power of two, residual polynomial \(x^2+x+1\) over
+\(\mathbb F_2\) by (13). It gives an unramified quadratic by
+simple-root lifting. For the exceptional pair (18) gives
+\(D(1+2l)\equiv2\bmod4\), of valuation one. The two normalized
+roots are \(\tau/2\pm\sqrt D\), so they form a ramified quadratic
+and their difference has valuation \(3/2\). There are \(M/2-1\)
+pairs when \(m\ge2\). This proves the counts. \(\square\)
+
+There is also an exact check on the classical discriminant. Write
+\(P_*(X)=\det(X-T_2\mid S_{k_*})\), with ordered slopes \(s_i\).
+Then
+\[
+ v(\operatorname{disc}P_*)=2\sum_{i=1}^{N-1}(N-i)s_i+
+                                3\mathbf1_{m\ge2}.              \tag{20}
+\]
+Indeed (19) preserves difference valuations between low roots
+since \(1-2^{k_*-1}/(\alpha_i\alpha_j)\) is a unit. Distinct
+slopes give the smaller valuation, and the same rule holds at
+equal slopes with distinct normalized residues. The exceptional
+pair alone adds \(3/2\) before squaring.
+
+For example, at \(k_*=100\) the eight slopes are
+\(3,9,9,17,17,26,26,32\), followed by \(49\). The slope-17
+pair gives the ramified factor and the discriminant valuation is
+637. The two slope-9 roots and the two slope-26 roots split over the
+same unramified quadratic. For
+\(M=2\), the two slopes at weight 28 are \(3,8\).
+
+### Which permutation specializes
+
+In [Ghitza–McAndrew, Lemma 2.1](https://arxiv.org/pdf/1207.3480)
+the reduction must be separable to read off a Frobenius permutation.
+Here the whole polynomial reduces to \(X^N\) at two. Instead, at
+\(k_*\) with \(m\ge2\), restrict inertia at two to the splitting
+field of the rational \(T_2\) polynomial. It fixes the unramified
+roots and surjects on the ramified quadratic group, since that
+quadratic is disjoint from the maximal unramified extension.
+Label the classical fibre by transport **inside the enlarged chart**
+to the fibre over \(o\). The subcovers force the inertia image to be
+generated by
+\[
+                   (h\ \ h+1)=\sigma_{e,m}.
+\]
+Indeed \(i+e=M/2\) is the only index value with valuation \(m-1\)
+in (10) on this chart. This identifies permutations after transport.
+The arithmetic action comes from (18)–(19), independently of the
+choice of geometric transport. A lift of residue Frobenius fixing
+the ramified pair swaps all ordinary pairs simultaneously.
+
+It follows that for these weights, primitivity of the global
+action on the \(T_2\) roots would suffice for the full symmetric
+group. The graph of the global conjugates of this one transposition
+has invariant connected components. Primitivity forces a single
+component, and edge swaps in a connected graph generate the symmetric
+group. Arithmetic transitivity and exclusion of nontrivial systems
+of blocks remain open in general. In particular the other generators
+of (10) have not thereby been realized over \(\mathbb Q\).
+
 ## Exact controls and review scope
 
 Run [the finite checks](check_eigencurve_monodromy.py) with
@@ -492,9 +924,34 @@ All 14 faces passed internally, with minimum omitted-minor margin
 \(203/4\) by [the EL2 tail bound](EIGENCURVE_LOOPS.md#exact-checks-and-review-scope).
 These computations supply finite controls only.
 
+For EM3 the same 13 degrees passed the tent, block and supporting
+line tests at \(r=0,1/2,1\). The checker forms the full level-one
+\(T_2\) matrix at each \(k_*\) using
+[the Fourier routine](check_buzzard_fields.py) with the full
+\(2^{k_*-1}\) correction. It compares all coefficient heights of
+\(\det(1-XT_2)\) with (13) at \(r=1\). At the exceptional slope
+it checks that only the three central terms matter modulo four
+after normalization, the two outside terms cancel at 1 modulo four,
+and reversing one sign fails. In degrees through 16 it also takes
+the resultant with the derivative. The valuations in degrees
+\(2,3,4,7,8,15,16\) are \(6,39,75,469,637,4579,5299\) as in
+(20). These are finite checks on the classical polynomials.
+
+For \(N=2,3,4,7,8\) it also checks (15) and, when applicable, (16)
+directly on the order-24 determinant in \(V\). For each \(1\le j\le N\)
+it subtracts \(A_j\) from the omitted-minor lower bound
+\((15/4)(j(j-1)/2+25)-(1-e)j\) of
+[G2](GHOST_TWO.md#a-collision-and-exact-controls), valid at depth
+at least two. The minimum margin was \(207/4\). It rejects the
+opposite determinant sign in (16). These checks do not certify
+the argument for arbitrary \(m\).
+
 Separate review should check (3) at the boundary, the longer jumps
 in EM2.1, the common quadratic extension and Fredholm limit in EM2.2,
 the analytic and Hecke identifications in EM2.3 and naturality in
-(10). The underlying operator and factorization retain their review
+(10). For EM3 check the extra digit in the deleted discs, (13)–(17)
+at both Gauss points, isolation modulo four, Laurent preparation,
+the two simple branch values, and the classical and inertia actions.
+The underlying operator and factorization retain their review
 obligations. No independent replay, formal verification, external
 review or priority claim is made.
