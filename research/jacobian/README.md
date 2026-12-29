@@ -611,8 +611,15 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Excluding the line equation even over the geometric generic fibre | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
 | Descent of geometric roots with discriminant degree below the shear degree | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
 | Global exactness with independent punctures on rational affine surfaces | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
+| Positive genus in every nontrivial intermediate target coordinate slice | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Growth of all finite nonproper values on a moving target line | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Rational poles and critical values in each intermediate cover | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| A plane Keller pair with one rational component is invertible | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Splitting of the parameter equation at infinity | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Geometric selection descends for rational members of bounded degree | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Rational families selected by linear source coordinates and plane inversion | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
 
-**Computed obligations:** 34 unresolved; 18 resolved within their exact scope.
+**Computed obligations:** 35 unresolved; 18 resolved within their exact scope.
 
 
 Scope limits:
@@ -657,6 +664,7 @@ Scope limits:
 - After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.
 - A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 - On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
+- Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 
 Tracked obligations (computed states):
 
@@ -680,5 +688,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](monodromy-theory/GGV_FREE_BOUNDARY.md) — GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING
 - **mathematical / open:** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) — GAP-JAC-PLANE-BOUNDARY-RAMIFICATION
 - **mathematical / open:** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) — GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT
+- **mathematical / open:** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) — GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -63226,6 +63226,125 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "title": "Positive genus in every nontrivial intermediate target coordinate slice",
+          "scope": "For a complex plane Keller pair (A,B), any field strictly above C(A,B) inside C(x,y), including the full source field when nontrivial, has geometrically integral positive genus slice over C(B). This excludes A=h(B,s) for s in the source field and rational h of degree greater than one in s, in every polynomial target frame.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-CRITICAL-SCALE",
+          "title": "Growth of all finite nonproper values on a moving target line",
+          "scope": "For a complex plane Keller pair the nonproper values form a finite union of polynomially parametrized curves finite over B. At large |B| their |A| are uniformly comparable to |B| raised to deg A / deg B. For sheet degree greater than one a triangular change of A makes the exponent nonintegral.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SLICE-POLES",
+          "title": "Rational poles and critical values in each intermediate cover",
+          "scope": "For every intermediate field of a complex plane Keller pair, the slice over C(B) is geometrically integral, each pole of A is rational over that field and on a general complex level all finite critical values of A belong to the nonproper set on that level.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-ONE-RATIONAL-COMPONENT",
+          "title": "A plane Keller pair with one rational component is invertible",
+          "scope": "For a complex polynomial plane Keller map a rational general fibre of one coordinate implies inversion without hypotheses on irreducibility of special fibres. On every nontrivial intermediate cover of degree n the finite ramification sum on a general target coordinate slice is at least n+r for r poles.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-PARAMETER-AT-INFINITY",
+          "title": "Splitting of the parameter equation at infinity",
+          "scope": "For any irreducible family admitting a rational selection in a complex plane Keller map the top parameter forms in (5) split over the field of directions for the indicated weights. This includes ordinary homogeneous directions and excludes the conic family (6) and the displayed rational examples in every degree and order at least two.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+          "title": "Geometric selection descends for rational members of bounded degree",
+          "scope": "For an irreducible family of geometrically integral rational general members of total target degree d and parameter order n>1, a root on the geometric generic fibre of A−f(B) descends to the source field and n divides N for a complex Keller pair of degree N when deg f > max(6d,(2N−2)d).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+          "title": "Rational families selected by linear source coordinates and plane inversion",
+          "scope": "Complex JC2 is equivalent to excluding selections of order greater than one for all geometrically integral rational general members of degree at least two. It suffices to handle the stated polynomial parametrizations selected by a linear source coordinate and passing both necessary tests. This exclusion remains open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -63348,6 +63467,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md",
           "node": "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT"
+        },
+        {
+          "question": "For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "node": "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
         }
       ],
       "scope_notes": [
@@ -63390,7 +63515,8 @@
         "In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.",
         "After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.",
         "A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.",
-        "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open."
+        "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.",
+        "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -63444,7 +63570,8 @@
         "GAP-JAC-PLANE-GGV-REMAINING-INDICES",
         "GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING",
         "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
-        "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT"
+        "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
+        "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
       ]
     },
     {
@@ -554271,6 +554398,160 @@
         ],
         "gap_kind": "verification",
         "next_action": "Reconstruct the eight-coordinate action on all coefficient modules, the saturations at 7 and the degree calculation over the generic point of a fourfold."
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-POSITIVE-SLICE-GENUS",
+        "title": "Evidence for positive genus in every nontrivial intermediate target coordinate slice",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair (A,B), any field strictly above C(A,B) inside C(x,y), including the full source field when nontrivial, has geometrically integral positive genus slice over C(B). This excludes A=h(B,s) for s in the source field and rational h of degree greater than one in s, in every polynomial target frame.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Theorem PlanePositiveSliceGenus."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CRITICAL-SCALE",
+        "title": "Evidence for growth of all finite nonproper values on a moving target line",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair the nonproper values form a finite union of polynomially parametrized curves finite over B. At large |B| their |A| are uniformly comparable to |B| raised to deg A / deg B. For sheet degree greater than one a triangular change of A makes the exponent nonintegral.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Lemma PlaneCriticalScale."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SLICE-POLES",
+        "title": "Evidence for rational poles and critical values in each intermediate cover",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every intermediate field of a complex plane Keller pair, the slice over C(B) is geometrically integral, each pole of A is rational over that field and on a general complex level all finite critical values of A belong to the nonproper set on that level.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Lemma PlaneSlicePoles."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-ONE-RATIONAL-COMPONENT",
+        "title": "Evidence for a plane Keller pair with one rational component is invertible",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex polynomial plane Keller map a rational general fibre of one coordinate implies inversion without hypotheses on irreducibility of special fibres. On every nontrivial intermediate cover of degree n the finite ramification sum on a general target coordinate slice is at least n+r for r poles.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Corollary PlaneOneRationalComponent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARAMETER-AT-INFINITY",
+        "title": "Evidence for splitting of the parameter equation at infinity",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any irreducible family admitting a rational selection in a complex plane Keller map the top parameter forms in (5) split over the field of directions for the indicated weights. This includes ordinary homogeneous directions and excludes the conic family (6) and the displayed rational examples in every degree and order at least two.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Proposition PlaneParameterAtInfinity."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+        "title": "Evidence for geometric selection descends for rational members of bounded degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For an irreducible family of geometrically integral rational general members of total target degree d and parameter order n>1, a root on the geometric generic fibre of A−f(B) descends to the source field and n divides N for a complex Keller pair of degree N when deg f > max(6d,(2N−2)d).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Theorem PlaneRationalMemberDescent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+        "title": "Evidence for rational families selected by linear source coordinates and plane inversion",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Complex JC2 is equivalent to excluding selections of order greater than one for all geometrically integral rational general members of degree at least two. It suffices to handle the stated polynomial parametrizations selected by a linear source coordinate and passing both necessary tests. This exclusion remains open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Corollary PlaneRationalMemberReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
+        "title": "Exclude rational target curve families passing both slice and direction tests",
+        "scope": "For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+            "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+            "locator": "Open question PlaneRationalMemberSelection."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "For the implicit equation of the images of general linear source fibres, compare the moving branches at infinity with the genus of the slices in independent polynomial target coordinates. The sphere argument requires genus zero in a target slice."
       }
     ],
     "implications": [
@@ -855465,6 +855746,114 @@
           "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
           "locator": "W17 (23)–(24), existence by (22), reduced images, Hilbert components and conjugating the Eisenstein action"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-POSITIVE-SLICE-GENUS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-POSITIVE-SLICE-GENUS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Theorem PlanePositiveSliceGenus."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CRITICAL-SCALE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-CRITICAL-SCALE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Lemma PlaneCriticalScale."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SLICE-POLES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-SLICE-POLES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Lemma PlaneSlicePoles."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-ONE-RATIONAL-COMPONENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-ONE-RATIONAL-COMPONENT",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-ONE-RATIONAL-COMPONENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Corollary PlaneOneRationalComponent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARAMETER-AT-INFINITY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARAMETER-AT-INFINITY",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-PARAMETER-AT-INFINITY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Proposition PlaneParameterAtInfinity."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+          "JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-GEOMETRIC-ROOT-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Theorem PlaneRationalMemberDescent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "JAC-PLANE-PARAMETER-AT-INFINITY"
+        ],
+        "conclusion": "JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "locator": "Corollary PlaneRationalMemberReduction."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -855490,7 +855879,8 @@
           "JAC-PLANE-TWISTED-VOLUME-NONVANISHING",
           "JAC-PLANE-COMPANION-PENCIL-AUGMENTATION",
           "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
-          "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT"
+          "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
+          "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
         ],
         "directions": [
           {
@@ -856077,6 +856467,36 @@
               "path": "jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md",
               "sha256": "977dc2e534f135c853dba1e5af7ca2c817d4c53f76f970ad23378d2eb82fa542",
               "locator": "Corollary PlaneFiniteOrbitReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "JC2-TO-PLANE-RATIONAL-MEMBER-SELECTION",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-PLANE-RATIONAL-MEMBER-REDUCTION"
+            ],
+            "conclusion": "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+              "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+              "locator": "Corollary PlaneRationalMemberReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "PLANE-RATIONAL-MEMBER-SELECTION-TO-JC2",
+            "premises": [
+              "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
+              "JAC-PLANE-RATIONAL-MEMBER-REDUCTION"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+              "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+              "locator": "Corollary PlaneRationalMemberReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -939458,6 +939878,15 @@
                 "DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-RESIDUE-PERMUTATION-LIFTING",
                 "EXT-CHAU-COMPONENT"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+              "locator": "What the pole count detects, Theorems 1–4 and section 5 of the comparison",
+              "nodes": [
+                "JAC-PLANE-POSITIVE-SLICE-GENUS",
+                "JAC-PLANE-ONE-RATIONAL-COMPONENT"
+              ],
+              "role": "context"
             }
           ],
           "identifiers": {},
@@ -1002285,6 +1002714,29 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Inspected the finite fibre and irreducible rational pencil hypotheses. The line equation is a different condition and no implication from that theorem is used."
+        },
+        {
+          "id": "EXT-JC2-CHAU-NONPROPER-PARAMETRIZATION",
+          "title": "Note on the Jacobian condition and the non-proper value set",
+          "citation": "Nguyen Van Chau, Annales Polonici Mathematici 84 (2004), 203–210, Theorem 1 and §§3–5.",
+          "identifiers": {},
+          "urls": [
+            "https://www.impan.pl/shop/en/publication/transaction/download/product/85283"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+              "locator": "The scale of the nonproper values, comparison preceding PlaneCriticalScale",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-CRITICAL-SCALE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Theorem 1 with the two leading y-degree assumptions and the Puiseux calculation in the proof, including the degree ratios in §5. The needed ratio and bounds are derived here directly using nearest roots."
         }
       ],
       "internal_citations": [
@@ -1376997,6 +1377449,88 @@
           ],
           "statements": [],
           "explanation": "Finite word and orbit checks, separation residues and exact modular span of iterated brackets. No geometric or cycle test."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
+          "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SLICE-POLES",
+            "JAC-PLANE-ONE-RATIONAL-COMPONENT",
+            "JAC-PLANE-PARAMETER-AT-INFINITY",
+            "JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+            "JAC-PLANE-RATIONAL-MEMBER-REDUCTION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SLICE-POLES",
+            "EVIDENCE-JAC-PLANE-CRITICAL-SCALE",
+            "EVIDENCE-JAC-PLANE-SLICE-POLES",
+            "EVIDENCE-JAC-PLANE-ONE-RATIONAL-COMPONENT",
+            "JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "EVIDENCE-JAC-PLANE-PARAMETER-AT-INFINITY",
+            "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-DESCENT",
+            "JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+            "EVIDENCE-JAC-PLANE-RATIONAL-MEMBER-REDUCTION",
+            "JAC-PLANE-PARAMETER-AT-INFINITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanePositiveSliceGenus.",
+              "nodes": [
+                "JAC-PLANE-POSITIVE-SLICE-GENUS"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneCriticalScale.",
+              "nodes": [
+                "JAC-PLANE-CRITICAL-SCALE"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneSlicePoles.",
+              "nodes": [
+                "JAC-PLANE-SLICE-POLES"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneOneRationalComponent.",
+              "nodes": [
+                "JAC-PLANE-ONE-RATIONAL-COMPONENT"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneParameterAtInfinity.",
+              "nodes": [
+                "JAC-PLANE-PARAMETER-AT-INFINITY"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneRationalMemberDescent.",
+              "nodes": [
+                "JAC-PLANE-RATIONAL-MEMBER-DESCENT"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneRationalMemberReduction.",
+              "nodes": [
+                "JAC-PLANE-RATIONAL-MEMBER-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Open question PlaneRationalMemberSelection.",
+              "nodes": [
+                "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
+          ],
+          "explanation": "The nonproper value growth estimate and markings of poles control all intermediate rational slices. The three pole cases exclude genus zero. Weighted limits and geometric descent also test families whose members are rational. Excluding all such families remains open."
         }
       ]
     },

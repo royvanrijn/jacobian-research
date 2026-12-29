@@ -34211,7 +34211,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 33 open; 18 proved / discharged.
+**Computed obligation progress:** 1 conditional; 34 open; 18 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34292,6 +34292,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 
 **Authored scope assessment:** On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
+
+**Authored scope assessment:** Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 
 ### JACOBIAN-MONODROMY
 
@@ -42735,6 +42737,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument and internal proof audit.
 
+### JAC-PLANE-POSITIVE-SLICE-GENUS
+
+[Positive genus in every nontrivial intermediate target coordinate slice](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For a complex plane Keller pair (A,B), any field strictly above C(A,B) inside C(x,y), including the full source field when nontrivial, has geometrically integral positive genus slice over C(B). This excludes A=h(B,s) for s in the source field and rational h of degree greater than one in s, in every polynomial target frame.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-CRITICAL-SCALE
+
+[Growth of all finite nonproper values on a moving target line](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For a complex plane Keller pair the nonproper values form a finite union of polynomially parametrized curves finite over B. At large |B| their |A| are uniformly comparable to |B| raised to deg A / deg B. For sheet degree greater than one a triangular change of A makes the exponent nonintegral.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SLICE-POLES
+
+[Rational poles and critical values in each intermediate cover](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For every intermediate field of a complex plane Keller pair, the slice over C(B) is geometrically integral, each pole of A is rational over that field and on a general complex level all finite critical values of A belong to the nonproper set on that level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-ONE-RATIONAL-COMPONENT
+
+[A plane Keller pair with one rational component is invertible](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For a complex polynomial plane Keller map a rational general fibre of one coordinate implies inversion without hypotheses on irreducibility of special fibres. On every nontrivial intermediate cover of degree n the finite ramification sum on a general target coordinate slice is at least n+r for r poles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-PARAMETER-AT-INFINITY
+
+[Splitting of the parameter equation at infinity](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For any irreducible family admitting a rational selection in a complex plane Keller map the top parameter forms in (5) split over the field of directions for the indicated weights. This includes ordinary homogeneous directions and excludes the conic family (6) and the displayed rational examples in every degree and order at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-RATIONAL-MEMBER-DESCENT
+
+[Geometric selection descends for rational members of bounded degree](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** For an irreducible family of geometrically integral rational general members of total target degree d and parameter order n>1, a root on the geometric generic fibre of A−f(B) descends to the source field and n divides N for a complex Keller pair of degree N when deg f > max(6d,(2N−2)d).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-RATIONAL-MEMBER-REDUCTION
+
+[Rational families selected by linear source coordinates and plane inversion](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
+
+**Exact scope:** Complex JC2 is equivalent to excluding selections of order greater than one for all geometrically integral rational general members of degree at least two. It suffices to handle the stated polynomial parametrizations selected by a linear source coordinate and passing both necessary tests. This exclusion remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43328,6 +43428,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING** (mathematical; open): In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.
 - **GAP-JAC-PLANE-BOUNDARY-RAMIFICATION** (mathematical; open): For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.
 - **GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT** (mathematical; open): For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.
+- **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION** (mathematical; open): For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).
 
 Tracked obligations from the catalogue:
 
@@ -43351,6 +43452,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING — mathematical; open.** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
 - **GAP-JAC-PLANE-BOUNDARY-RAMIFICATION — mathematical; open.** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
 - **GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT — mathematical; open.** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md)
+- **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION — mathematical; open.** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
 
 ## Hessian and Schur reductions
 
