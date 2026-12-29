@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 369 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 371 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70187,6 +70187,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
+
+**Authored scope assessment:** An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -122202,6 +122204,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The standalone seven-mark proof uses the stable compactification and the two fibre tests. Corollary G7 gives a second route via G1. The dimension computation is separate. Independent review remains open.
 
+### ARITH-LEHMER-HODGE
+
+[Odd-prime indivisibility of the penultimate Hodge class](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+
+**Exact scope:** For every even g=2m≥2 and every odd ℓ, an integral ℓ-adic test on degree 2g−2 Betti cohomology modulo torsion on full level three takes λ_(g−1) to (−2)^(m−1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using a Lagrangian family in characteristic two and smooth base change. No lifting of the family is asserted.
+
+### ARITH-LEHMER-INTEGRAL
+
+[A geometric divisibility obstruction for elliptic cycles](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+
+**Exact scope:** For even g≥2 a tautological integral sum of all-map elliptic classes in rational cohomology forces divisibility (2). In genus six Z_d is non-tautological if 691 does not divide σ₁₁(d), including every prime outside −1 mod 691.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Independent of cusp coefficients. The arithmetic exclusion is classical. The all-prime statement remains open.
+
+### ARITH-LEHMER-BOUNDARY
+
+[The genus-six separating boundary and the Gorenstein defect](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+
+**Exact scope:** On complex compact-type genus-six curves the kernel of RH¹⁰(X) → H¹⁰(B) for the full separating boundary is the plane of λ₅ and the Torelli defect. A nine-cycle bounding on both opens gives the test (8), and the missing primitive cancellation is (9).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Imports genus-six nonvanishing and pairing ranks, with the notebook normalization. The Mayer–Vietoris test is existential. No signed intersection bound for all primes.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -123044,6 +123088,7 @@ Tracked obligations from the catalogue:
 | ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS | claim | proved / partial | MP6: for imaginary quadratic K≠Q(sqrt(-3)), d=rk_3 Cl(K), marked primes l_i and 3-powers e_i≥1 killing their 3-primary ideal classes, impose Frob_(l_i)^(e_i)=1. Set b_i=e_i when e_i>1 and b_i=2 when e_i=1. If 1−dt+dt^3+sum_i t^(b_i)<0 for some 0<t<1, the quotient is infinite with the entire abelianization Cl(K)_(3) unchanged. If each marked class has exact order e_i, its decomposition group is C_(e_i). Conjugation-stable marked prime/exponent pairs give an extension Galois over Q. | [arithmetic/MIXED_THREE_POWER_CLASS_GROUPS_FROM_TWO_PRIME_FIBRES.md](arithmetic/MIXED_THREE_POWER_CLASS_GROUPS_FROM_TWO_PRIME_FIBRES.md): Lemma MP6, presentation, lifted cuts, closed commutator kernel, decomposition and symmetry proof |
 | ARITH-ERDOS937-MATCH-CURVE | claim | proved / complete | Under (12), for two prescribed first entries and an index i=1,2,3, all pairs of ith entries with equal squarefree parts lie on a nonzero polynomial of bounded degree and integral coefficients of polynomial height in Z. | [arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md): Matching squarefree parts, Matches; [../unpublished/powerful-progressions/refinement.tex](../unpublished/powerful-progressions/refinement.tex): Section 2.3, sixteen matches and specialization |
 | ARITH-JOINT-RADICAL-FIXED-BINARY-FORM | claim | proved / partial | For a fixed squarefree integral binary form F of degree r≥3, fixed m≥1 and ε>0, at reduced finite rational points t_i=x_i/y_i with y_i>0 and nonzero F_i=F(x_i,y_i), rad(\|∏ F_i\|) ≫ (∏ H(t_i))^(r−2−ε) outside one fixed nonzero polynomial in the coordinates. For m=1 absorb finite exceptions in the constant. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Joint radicals of a fixed binary form, (7) and the pullback of the three marks |
+| ARITH-LEHMER-DECOMPOSABLE | claim | proved / partial | For the reduced decomposable locus R in complex A₆, H⁹(R)=Q(−7) and H¹⁰ restricts injectively to the ordered binary products. Z₁ and λ₅ vanish on R and lift uniquely in weight ≤10 relative to R. | [arithmetic/LEHMER_ELLIPTIC_CYCLES.md](arithmetic/LEHMER_ELLIPTIC_CYCLES.md): L4, (6) |
 | ARITH-QUADRATIC-TEN-TORSION-SELMER | claim | proved / partial | For the specified 2025 curve E of Voznyy, D=2740223761 and K=Q(√D), the 2-Selmer dimensions on E/Q, its twist by D over Q and E/K are 4, 3, 7. The 2-primary coranks are 3, 2, 5. Over K the torsion is C2 × C10 and the 64-Selmer group is C64^5 ⊕ C2^2. No finiteness input. | [arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md](arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md): The rational calculation through Coranks, finite levels and rational points |
 | ARITH-ERDOS943-FIVE-POSITION-THRESHOLD | claim | proved / partial | For lines as in (7a), five positions imply max Q/G <= (2X rad(G))^O(1). Four do not suffice even with both coordinates square-full, positive weights and G=1. | [arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md): Only one input bounded, moving divisor argument and four-position example |
 | ARITH-ABC-FIELD-UNIFORM-TRIPLES | claim | proved / partial | For each eta>0, h_E(x)<=(1+eta)R_E(x)+C_eta f(1+Delta_E) for every number field E and x other than zero and one, with f the absolute degree and Delta_E the log root discriminant. | [arithmetic/ERDOS_977_FULL_ORDERS.md](arithmetic/ERDOS_977_FULL_ORDERS.md): Two field inputs, (V) from the tuple estimate |
@@ -123950,6 +123995,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-FIXED-PRIME-DEPTH | claim | proved / partial | Under the hypotheses of (1), for each fixed p and D the vector commutator over the spin field contains K_p(h(p,D)), including p=2 and primes dividing the primitive degree. | [arithmetic/K3_UNIFORM_IMAGE.md](arithmetic/K3_UNIFORM_IMAGE.md): Lemma (Uniform depth at a fixed prime). |
 | ARITH-K3-RESIDUAL-IMAGE | claim | proved / partial | Under the hypotheses of (1), the vector image over the spin field contains Ω modulo every ℓ above (3). Its closed local commutator is the whole integral preimage of Ω. | [arithmetic/K3_UNIFORM_IMAGE.md](arithmetic/K3_UNIFORM_IMAGE.md): Connected subgroups and the finite image through (4). |
 | ARITH-K3-SHORT-HODGE-MAP | claim | proved / partial | Two K3 surfaces admitting models of degrees ≤D and isomorphic rational Hodge structures have a full-rank integral Hodge map of norm ≤M in (6) for the chosen bounded ample metrics. If the isomorphism is compatible over a common K of degree ≤D, the short map may be taken compatible over K. | [arithmetic/K3_FREY_MAZUR.md](arithmetic/K3_FREY_MAZUR.md): Short spin maps and Lemma (A bounded Hodge map). |
+| ARITH-LEHMER-DEGREE | claim | proved / partial | In ordinary rational cohomology the defect of Z_d is τ(d)D, that of the embedded P_p is (τ(p)−p−1)D, and D is nonzero. Nonvanishing of every τ(n) reduces to primes. | [arithmetic/LEHMER_ELLIPTIC_CYCLES.md](arithmetic/LEHMER_ELLIPTIC_CYCLES.md): The exact cancellation to exclude, (5) and the prime-power argument |
 | ARITH-QUADRATIC-TEN-TRANSGRESSION | claim | proved / partial | For K=Q(√2740223761) and the given degree-ten quotient, a dual two-isogeny Selmer representative z with rational point class δ₂(P)=Nz has transgression πP modulo traces on A. The trace image on E modulo doubling is generated by T and P3. The obstruction coordinates are v₂(Nz)+v₂₃(Nz) and v₅(Nz)+v₂₃(Nz) modulo two. | [arithmetic/QUADRATIC_TEN_MODELS.md](arithmetic/QUADRATIC_TEN_MODELS.md): Evaluating the transgression, equations (5)–(7) |
 | ARITH-QUADRATIC-TEN-ISOGENY-COUNT | claim | proved / partial | With the stated number-field finiteness input, the same degree-ten quotient over K has regulator multiplied by 100,000 and Tate–Shafarevich order multiplied by 250,000. At rank five alone the 234,360 classes and 360 invariant classes of exact period ten are exact counts. They count torsors with their action. No absolute order of Sha(E/K) is asserted. | [arithmetic/QUADRATIC_TEN_ISOGENY.md](arithmetic/QUADRATIC_TEN_ISOGENY.md): Points, torsors and the trace through The numerical balance |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY | gap | open / partial | Solve the four equations in HG23e over Q on the stated chart with a smooth septic and three independent marked order-three classes. Extra torsion and split Jacobians are allowed. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, applications and the remaining genus-three problem; [arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md](arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md): HG23e, equations (8) and (9), retain smoothness and independence; [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): ML1–ML2, finite fibers and the necessary exclusion at five |
@@ -124195,6 +124241,7 @@ Tracked obligations from the catalogue:
 | ARITH-ZHENG-RESIDUAL | claim | proved / partial | Any separated pair in ZQ2 has nonisomorphic full residual Galois modules over any number field K at every prime above the K3 recognition cutoff C([K:Q]). | [arithmetic/ZHENG_QUARTIC.md](arithmetic/ZHENG_QUARTIC.md): Separating the transcendental Hodge structures, uniform lifting consequence |
 | ARITH-K3-FINITE-MT-MODELS | claim | proved / partial | For bounded field degree there are finitely many rational paired E-spaces and period orbits, finitely many integral local models at each fixed prime and standard unramified models away from one finite set. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): Finitely many groups and local lattices |
 | ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-COUNTS | claim | proved / partial | For D≤X the original degree-ten LY2 and degree-thirty LY4 slices give respectively ≫ X^(1/5) and ≫ X^(1/15) pairs with ranks at least (3,4) and (4,5) and mirrors of discriminant −3D. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Other discriminant and tower counts, the original two parameter slices; [arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md](arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md): LY2–LY5, local congruences and rank thresholds |
+| ARITH-LEHMER-MODULI | claim | proved / partial | Given any fixed M≥1, on a set of primes of positive density both prime-degree classes and both projections are in M times the lattice generated by Z₁ and λ₅ in rational cohomology. | [arithmetic/LEHMER_ELLIPTIC_CYCLES.md](arithmetic/LEHMER_ELLIPTIC_CYCLES.md): L3 |
 | ARITH-QUADRATIC-TEN-MODELS | claim | proved / partial | For the specified A over K=Q(√2740223761), the locally trivial norm obstruction has basis πP1, πP2. At rank five exactly 72 of 360 fixed classes of exact period ten in Sha(A/K) descend in H¹, giving 36 of 180 K-curves, each with four rational models and explicit nonempty local failure sets. At rank four the counts are 168 of 744 classes and 84 of 372 curves, each with two models. The note gives equations and treats the additional negative sign separately. No finiteness assumption. | [arithmetic/QUADRATIC_TEN_MODELS.md](arithmetic/QUADRATIC_TEN_MODELS.md): Equations and the test through Forgetting the action and counting all models |
 | ARITH-SERRE-SPLIT-TAME | claim | proved / partial | For the threefold tensor over Q at q>7 different from p, order n on W equal to 7, 8 or 12 and q≡1 modulo n imply p≤(2q)^φ(n). | [arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md): Frobenius when the tame action splits |
 | ARITH-SERRE-WEIGHTED-DISCRIMINANT | claim | proved / partial | For an unbounded sequence of exceptional tensor primes over Q and fixed additive support, after passage to a subsequence the log root discriminant is bounded below by the real term plus the sum of weights divided by ramification indices in (3). The stronger row assumes ERH. Inverse tame action in order above two gives residue degree two. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): Retaining the local weights |
@@ -125771,6 +125818,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN** (verification; open): Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.
+- **GOAL-ARITH-LEHMER-NONVANISHING** (mathematical; open): For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).
+- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.
 
 Tracked obligations from the catalogue:
 
@@ -126068,6 +126117,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN — verification; open.** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md)
+- **GOAL-ARITH-LEHMER-NONVANISHING — mathematical; open.** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 
 ## Combinatorics
 

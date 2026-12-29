@@ -3712,8 +3712,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The cohomological threshold and the genus-seven coefficient line | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | Speculation 53 P2 in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_GORENSTEIN_KERNEL.md) |
 | Gorenstein classification for curves of compact type | Unpublished; independent review pending | proved | [Source](../../unpublished/compact-type-gorenstein/README.md) |
+| Odd-prime indivisibility of the penultimate Hodge class | Internal result | proved | [Source](LEHMER_ELLIPTIC_CYCLES.md) |
+| A geometric divisibility obstruction for elliptic cycles | Internal result | proved | [Source](LEHMER_ELLIPTIC_CYCLES.md) |
+| The genus-six separating boundary and the Gorenstein defect | Internal result | proved | [Source](LEHMER_ELLIPTIC_CYCLES.md) |
 
-**Computed obligations:** 371 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 373 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4015,6 +4018,7 @@ Scope limits:
 - For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 - In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 - For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
+- An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
 
 Tracked obligations (computed states):
 
@@ -4312,5 +4316,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](UNIVERSAL_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 - **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2
 - **verification / open:** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../../unpublished/compact-type-gorenstein/README.md) — VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN
+- **mathematical / open:** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](LEHMER_ELLIPTIC_CYCLES.md) — GOAL-ARITH-LEHMER-NONVANISHING
+- **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

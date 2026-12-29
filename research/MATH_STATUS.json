@@ -182730,6 +182730,78 @@
               "locator": "Corollary G7"
             }
           ]
+        },
+        {
+          "id": "ARITH-LEHMER-HODGE",
+          "title": "Odd-prime indivisibility of the penultimate Hodge class",
+          "state": "proved",
+          "scope": "For every even g=2m≥2 and every odd ℓ, an integral ℓ-adic test on degree 2g−2 Betti cohomology modulo torsion on full level three takes λ_(g−1) to (−2)^(m−1).",
+          "canonical_source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+              "locator": "L1, (1), polarized quotient, unit intersection and specialization"
+            }
+          ],
+          "verification_note": "Internal written proof using a Lagrangian family in characteristic two and smooth base change. No lifting of the family is asserted."
+        },
+        {
+          "id": "ARITH-LEHMER-INTEGRAL",
+          "title": "A geometric divisibility obstruction for elliptic cycles",
+          "state": "proved",
+          "scope": "For even g≥2 a tautological integral sum of all-map elliptic classes in rational cohomology forces divisibility (2). In genus six Z_d is non-tautological if 691 does not divide σ₁₁(d), including every prime outside −1 mod 691.",
+          "canonical_source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+              "locator": "L2, (2)–(4)"
+            }
+          ],
+          "verification_note": "Independent of cusp coefficients. The arithmetic exclusion is classical. The all-prime statement remains open."
+        },
+        {
+          "id": "ARITH-LEHMER-BOUNDARY",
+          "title": "The genus-six separating boundary and the Gorenstein defect",
+          "state": "proved",
+          "scope": "On complex compact-type genus-six curves the kernel of RH¹⁰(X) → H¹⁰(B) for the full separating boundary is the plane of λ₅ and the Torelli defect. A nine-cycle bounding on both opens gives the test (8), and the missing primitive cancellation is (9).",
+          "canonical_source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+              "locator": "L5, (7)–(9)"
+            }
+          ],
+          "verification_note": "Imports genus-six nonvanishing and pairing ranks, with the notebook normalization. The Mayer–Vietoris test is existential. No signed intersection bound for all primes."
         }
       ],
       "open_questions": [
@@ -184496,6 +184568,18 @@
           "kind": "verification",
           "question": "Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.",
           "source": "../unpublished/compact-type-gorenstein/README.md"
+        },
+        {
+          "node": "GOAL-ARITH-LEHMER-NONVANISHING",
+          "kind": "mathematical",
+          "question": "For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).",
+          "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
+          "kind": "verification",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.",
+          "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         }
       ],
       "scope_notes": [
@@ -184795,7 +184879,8 @@
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
-        "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open."
+        "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
+        "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -185275,7 +185360,9 @@
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
-        "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN"
+        "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
+        "GOAL-ARITH-LEHMER-NONVANISHING",
+        "VERIFY-ARITH-LEHMER-GEOMETRY"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -550412,6 +550499,367 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check Lemmas 2–3 and Proposition 4 against the cited hypotheses and reconstruct the coefficient table in Proposition 5."
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-POL",
+        "title": "Polarizations and Weil pairings",
+        "scope": "A polarization over a field descends uniquely along an isogeny exactly for kernel contained in the polarization kernel and isotropic. The family step is proved in L1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L1, The polarized quotient — BookAV, Chapter XI, Proposition 11.25 and its proof."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-LIE",
+        "title": "Moret-Bailly families and non-liftable schemes",
+        "scope": "For a smooth family in characteristic two and a restricted Lie subbundle, use the height-one quotient and the four-term Lie sequence ending in the Frobenius twist.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L1, A unit intersection — Rössler–Schröer, revision of 5 July 2021, §1, Proposition 1.1 and Theorem 1.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-MODULI",
+        "title": "Compactifications of moduli of abelian varieties, an introduction",
+        "scope": "The principal polarization moduli stack is smooth over Z and choosing a basis on three-torsion gives a finite étale cover by a scheme over Z[1/3].",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L1, specialization — M. Olsson, Theorem 2.1.11 and its proof, full level n≥3."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-INVARIANCE",
+        "title": "Applications of smooth base change",
+        "scope": "Invariance of finite coefficient cohomology under extension of separably closed fields in characteristic zero for the quasi-projective level scheme.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L1, specialization — Stacks Project, Tag 0F0A, Lemma 59.90.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-SMOOTH",
+        "title": "Smooth base change",
+        "scope": "Base change along a smooth morphism for a quasi-compact quasi-separated morphism and torsion sheaves of order invertible on the base, applied to the geometric generic point.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L1, specialization — Stacks Project, Tag 0EYU, Theorem 59.89.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-PROJECTION",
+        "title": "Projection of elliptic homomorphisms",
+        "scope": "For g≥2 the tautological projection for all degree-d elliptic maps is g σ_(2g−1)(d) λ_(g−1)/(6|B_(2g)|). Primitive embeddings omit the source isogeny sum.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L2, (2)–(4) — Iribar López, arXiv:2411.09910v2, Theorem 3, Corollary 4, §3.1 and (9)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-DELIGNE",
+        "title": "Frobenius characteristic polynomial of the discriminant form",
+        "scope": "The two-dimensional ℓ-adic representation of Δ has trace τ(p) and determinant p^11 at arithmetic Frobenius away from ℓ.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L3, simultaneous reduction — P. Deligne, Séminaire Bourbaki, Exp. 355, §4 and (5.7), k=10."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-SERRE",
+        "title": "Divisibilité de certaines fonctions arithmétiques",
+        "scope": "Chebotarev gives positive density for a nonempty conjugacy class in a finite Galois extension. Use complex conjugation simultaneously in all residual factors.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L3, simultaneous reduction — J.-P. Serre, Séminaire Delange–Pisot–Poitou 1974–75, §§1, 4.6–4.7."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-PRODUCT",
+        "title": "Product loci and separating pullbacks",
+        "scope": "Product maps are finite and the degree-one class pulls back to zero on every binary product by excess. The degree-one Torelli defect is tautological and in the pairing kernel. Use 2730/691 as checked against the definition and notebook.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L4–L5 — Canning–Oprea–Pandharipande v3, §§2.2–2.3, (14), (16), Theorems 3–5 and §§3.3, 6.2 with the normalization in §1.6."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-MHS",
+        "title": "Théorie de Hodge III",
+        "scope": "The spectral sequence by simplicial degree carries mixed Hodge structures for the simplicial complex algebraic variety with the stated augmentation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L4, (6) — P. Deligne, Théorie de Hodge III, (8.1.22) and §8.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-HAIN",
+        "title": "The rational cohomology ring of the moduli space of abelian 3-folds",
+        "scope": "A₂ has degrees 0 and 2, A₃ has degrees 0, 2, 4, 6 with weight-six line λ₁³ and weight-twelve quotient in H⁶.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L4, (6) — R. Hain, Theorem 1 and §6.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-JI",
+        "title": "The rational cohomology of A₄ and A₅",
+        "scope": "Ordinary rational cohomology of the complex level-one stacks A₄ and A₅ is tautological in degrees through nine.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L4, (6) — C. Ji and S. Payne, arXiv:2612.28902v1, Theorems 1.1–1.2 and §6, (3)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-KERNEL",
+        "title": "Compact-type pairing in genus six",
+        "scope": "For Mct(6,0) Chow and cohomological tautological rings agree and the λ₆ pairing has rank 71 with one-dimensional kernel in codimension five.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L5, (7) — Canning–Larson–Schmitt v2, Theorem 7, Proposition 28, Table 2 and §6.4."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-LOO",
+        "title": "On the tautological ring of M_g",
+        "scope": "R⁵ vanishes on smooth genus-six curves and R⁴ has dimension at most one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L5, (7) — E. Looijenga, Theorem 1.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-FABER",
+        "title": "Hodge integrals and Gromov-Witten theory",
+        "scope": "The integral of λ₅ cubed on the stable genus-six moduli stack is nonzero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L5, (7) — C. Faber and R. Pandharipande, Theorem 4 and §4.3."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LEHMER-DEGREE",
+        "title": "Full and primitive genus-six multipliers",
+        "scope": "In ordinary rational cohomology the defect of Z_d is τ(d)D, that of the embedded P_p is (τ(p)−p−1)D, and D is nonzero. Nonvanishing of every τ(n) reduces to primes.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "The exact cancellation to exclude, (5) and the prime-power argument"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-MODULI",
+        "title": "Fixed congruence tests for the two prime-degree classes",
+        "scope": "Given any fixed M≥1, on a set of primes of positive density both prime-degree classes and both projections are in M times the lattice generated by Z₁ and λ₅ in rational cohomology.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L3"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-DECOMPOSABLE",
+        "title": "Cohomology of the whole decomposable locus in genus six",
+        "scope": "For the reduced decomposable locus R in complex A₆, H⁹(R)=Q(−7) and H¹⁰ restricts injectively to the ordered binary products. Z₁ and λ₅ vanish on R and lift uniquely in weight ≤10 relative to R.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "L4, (6)"
+          }
+        ]
+      },
+      {
+        "id": "GOAL-ARITH-LEHMER-NONVANISHING",
+        "title": "Lehmer nonvanishing in the remaining progression",
+        "scope": "For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "A test across the boundary and Verification scope"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Construct explicit fillings in (8) and bound the signed primitive contribution including reducible curves without using τ(p)."
+      },
+      {
+        "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
+        "title": "Review the integral and separating-boundary tests",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+            "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+            "locator": "A test across the boundary and Verification scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type."
       }
     ],
     "implications": [
@@ -850266,6 +850714,109 @@
           "sha256": "c87f292119bb33b519ac88178ff6721bb153c3790ea2d0d7cebc2feac643a70b",
           "locator": "Corollary G7, empty sum at n=7 and CLS v2 Theorems 1 and 2"
         }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-HODGE",
+        "premises": [
+          "EXT-ARITH-LEHMER-POL",
+          "EXT-ARITH-LEHMER-LIE",
+          "EXT-ARITH-LEHMER-MODULI",
+          "EXT-ARITH-LEHMER-SMOOTH",
+          "EXT-ARITH-LEHMER-INVARIANCE"
+        ],
+        "conclusion": "ARITH-LEHMER-HODGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "L1, polarized quotient, Lie sequence, Schubert intersection and specialization"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-INTEGRAL",
+        "premises": [
+          "ARITH-LEHMER-HODGE",
+          "EXT-ARITH-LEHMER-PROJECTION",
+          "EXT-ARITH-HODGE-CMOP"
+        ],
+        "conclusion": "ARITH-LEHMER-INTEGRAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "L2, specialization of the projected class, (2)–(4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-DEGREE",
+        "premises": [
+          "ARITH-LEHMER-INTEGRAL",
+          "EXT-ARITH-G8-MODULARITY"
+        ],
+        "conclusion": "ARITH-LEHMER-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "(3)–(5), cusp dimension and the prime-power recursion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-MODULI",
+        "premises": [
+          "ARITH-LEHMER-DEGREE",
+          "EXT-ARITH-LEHMER-DELIGNE",
+          "EXT-ARITH-LEHMER-SERRE"
+        ],
+        "conclusion": "ARITH-LEHMER-MODULI",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "L3, the conjugacy class in the compositum with roots of unity of order 691M"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-DECOMPOSABLE",
+        "premises": [
+          "EXT-ARITH-LEHMER-PRODUCT",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-LEHMER-MHS",
+          "EXT-ARITH-LEHMER-HAIN",
+          "EXT-ARITH-LEHMER-JI"
+        ],
+        "conclusion": "ARITH-LEHMER-DECOMPOSABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "L4, resolution by strict chains, degrees nine and ten, excess and relative lifting"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BOUNDARY",
+        "premises": [
+          "ARITH-LEHMER-DECOMPOSABLE",
+          "ARITH-LEHMER-DEGREE",
+          "EXT-ARITH-LEHMER-PRODUCT",
+          "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+          "EXT-ARITH-LEHMER-KERNEL",
+          "EXT-ARITH-LEHMER-LOO",
+          "EXT-ARITH-LEHMER-FABER"
+        ],
+        "conclusion": "ARITH-LEHMER-BOUNDARY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "locator": "L5, (7)–(9), the socle pairing and the Mayer–Vietoris sequence"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -877617,6 +878168,14 @@
                 "ARITH-MIXED-HODGE-FLAG-PERIODS",
                 "ARITH-NORMALIZED-ELLIPTIC-LOGARITHMS"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L4, (6) — P. Deligne, Théorie de Hodge III, (8.1.22) and §8.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-MHS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -880692,6 +881251,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-D23-SPLIT-TARGET-GCD-ESTIMATE"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L3, simultaneous reduction — P. Deligne, Séminaire Bourbaki, Exp. 355, §4 and (5.7), k=10.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-DELIGNE"
               ]
             }
           ],
@@ -994657,6 +995224,14 @@
                 "EXT-ARITH-HODGE-CMOP",
                 "ARITH-EVEN-NL-DIMENSION"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L2 and L4, CMOP Theorems 1 and 3, Definition 4, perfect pairing and boundary vanishing.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP"
+              ]
             }
           ]
         },
@@ -994699,6 +995274,14 @@
               "nodes": [
                 "EXT-ARITH-HODGE-IRIBAR",
                 "ARITH-OBERDIECK-RANKS"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L2, (2)–(4) — Iribar López, arXiv:2411.09910v2, Theorem 3, Corollary 4, §3.1 and (9).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-PROJECTION"
               ]
             }
           ]
@@ -994797,6 +995380,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-PRODUCT"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L5, (7), Canning et al. v3, §6.4 and Theorem 52(iii), nonzero Δ(6,0).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-COMPACT-DELTA-PRODUCT"
               ]
             }
           ]
@@ -994978,6 +995569,14 @@
               "nodes": [
                 "ARITH-HOMOMORPHISM-THETA-PERIOD"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "The exact cancellation to exclude, García–Greer–Iribar López v1, Theorem A with (2) and (5), applied in genus six.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY"
+              ]
             }
           ]
         },
@@ -995097,6 +995696,14 @@
               "nodes": [
                 "EXT-ARITH-COMPACT-TYPE-CLS"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L5, (7) — Canning–Larson–Schmitt v2, Theorem 7, Proposition 28, Table 2 and §6.4.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-KERNEL"
+              ]
             }
           ]
         },
@@ -995125,6 +995732,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-DELTA-EXCESS"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L4–L5 — Canning–Oprea–Pandharipande v3, §§2.2–2.3, (14), (16), Theorems 3–5 and §§3.3, 6.2 with the normalization in §1.6.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-PRODUCT"
               ]
             }
           ]
@@ -995592,6 +996207,258 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-TYPE-STABLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-POL",
+          "title": "Polarizations and Weil pairings",
+          "citation": "BookAV, Chapter XI, Proposition 11.25 and its proof.",
+          "urls": [
+            "https://www.math.ru.nl/~bmoonen/BookAV/PolWp.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "book-chapter",
+          "verification_basis": "A polarization over a field descends uniquely along an isogeny exactly for kernel contained in the polarization kernel and isotropic. The family step is proved in L1.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L1, The polarized quotient — BookAV, Chapter XI, Proposition 11.25 and its proof.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-POL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-LIE",
+          "title": "Moret-Bailly families and non-liftable schemes",
+          "citation": "Rössler–Schröer, revision of 5 July 2021, §1, Proposition 1.1 and Theorem 1.2.",
+          "urls": [
+            "https://people.maths.ox.ac.uk/rossler/mypage/pdf-files/MoretBaillyFamilies.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For a smooth family in characteristic two and a restricted Lie subbundle, use the height-one quotient and the four-term Lie sequence ending in the Frobenius twist.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L1, A unit intersection — Rössler–Schröer, revision of 5 July 2021, §1, Proposition 1.1 and Theorem 1.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-LIE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-MODULI",
+          "title": "Compactifications of moduli of abelian varieties, an introduction",
+          "citation": "M. Olsson, Theorem 2.1.11 and its proof, full level n≥3.",
+          "urls": [
+            "https://library.slmath.org/books/Book59/files/65olsson.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The principal polarization moduli stack is smooth over Z and choosing a basis on three-torsion gives a finite étale cover by a scheme over Z[1/3].",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L1, specialization — M. Olsson, Theorem 2.1.11 and its proof, full level n≥3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-MODULI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-INVARIANCE",
+          "title": "Applications of smooth base change",
+          "citation": "Stacks Project, Tag 0F0A, Lemma 59.90.2.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0F0A"
+          ],
+          "verification": "source_read",
+          "resource_type": "reference",
+          "verification_basis": "Invariance of finite coefficient cohomology under extension of separably closed fields in characteristic zero for the quasi-projective level scheme.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L1, specialization — Stacks Project, Tag 0F0A, Lemma 59.90.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-INVARIANCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-SMOOTH",
+          "title": "Smooth base change",
+          "citation": "Stacks Project, Tag 0EYU, Theorem 59.89.2.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0EYU"
+          ],
+          "verification": "source_read",
+          "resource_type": "reference",
+          "verification_basis": "Base change along a smooth morphism for a quasi-compact quasi-separated morphism and torsion sheaves of order invertible on the base, applied to the geometric generic point.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L1, specialization — Stacks Project, Tag 0EYU, Theorem 59.89.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-SMOOTH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-SERRE",
+          "title": "Divisibilité de certaines fonctions arithmétiques",
+          "citation": "J.-P. Serre, Séminaire Delange–Pisot–Poitou 1974–75, §§1, 4.6–4.7.",
+          "urls": [
+            "https://www.numdam.org/item/SDPP_1974-1975__16_1_A15_0.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Chebotarev gives positive density for a nonempty conjugacy class in a finite Galois extension. Use complex conjugation simultaneously in all residual factors.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L3, simultaneous reduction — J.-P. Serre, Séminaire Delange–Pisot–Poitou 1974–75, §§1, 4.6–4.7.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-SERRE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-HAIN",
+          "title": "The rational cohomology ring of the moduli space of abelian 3-folds",
+          "citation": "R. Hain, Theorem 1 and §6.1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0203057"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "A₂ has degrees 0 and 2, A₃ has degrees 0, 2, 4, 6 with weight-six line λ₁³ and weight-twelve quotient in H⁶.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L4, (6) — R. Hain, Theorem 1 and §6.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-HAIN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-JI",
+          "title": "The rational cohomology of A₄ and A₅",
+          "citation": "C. Ji and S. Payne, arXiv:2612.28902v1, Theorems 1.1–1.2 and §6, (3).",
+          "urls": [
+            "https://arxiv.org/pdf/2612.28902"
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "verification_basis": "Ordinary rational cohomology of the complex level-one stacks A₄ and A₅ is tautological in degrees through nine.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L4, (6) — C. Ji and S. Payne, arXiv:2612.28902v1, Theorems 1.1–1.2 and §6, (3).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-JI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-NOTEBOOK",
+          "title": "Delta6 notebook",
+          "citation": "S. Canning, D. Oprea and R. Pandharipande, Delta6.ipynb, Git blob 71231ebd76943c5a1ee8de0bc917025c2758bbdc.",
+          "urls": [
+            "https://github.com/src2165/abelian/blob/main/Delta6.ipynb"
+          ],
+          "verification": "source_read",
+          "resource_type": "software",
+          "verification_basis": "The definition of Delta6 in the inspected notebook uses 2730/691. No execution or inference from rank alone.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "S. Canning, D. Oprea and R. Pandharipande, Delta6.ipynb, Git blob 71231ebd76943c5a1ee8de0bc917025c2758bbdc.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-BOUNDARY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-LOO",
+          "title": "On the tautological ring of M_g",
+          "citation": "E. Looijenga, Theorem 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9501010"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "R⁵ vanishes on smooth genus-six curves and R⁴ has dimension at most one.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L5, (7) — E. Looijenga, Theorem 1.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-LOO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-FABER",
+          "title": "Hodge integrals and Gromov-Witten theory",
+          "citation": "C. Faber and R. Pandharipande, Theorem 4 and §4.3.",
+          "urls": [
+            "https://arxiv.org/pdf/math/9810173"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The integral of λ₅ cubed on the stable genus-six moduli stack is nonzero.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "L5, (7) — C. Faber and R. Pandharipande, Theorem 4 and §4.3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-FABER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-ORDINARY",
+          "title": "A positive proportion of primes are ordinary for Ramanujan’s discriminant",
+          "citation": "H. Wang, S. Yi and B. Zhang, arXiv:2612.16169, Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.16169"
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "verification_basis": "Positive lower relative density of ordinary primes, used only for context.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+              "locator": "H. Wang, S. Yi and B. Zhang, arXiv:2612.16169, Theorem 1.1.",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
               ]
             }
           ]
@@ -1368623,6 +1369490,106 @@
           ],
           "explanation": "Exact arithmetic for the configuration formulas, without geometric or pairing verification.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
+          "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-HODGE",
+            "ARITH-LEHMER-INTEGRAL",
+            "ARITH-LEHMER-DEGREE",
+            "ARITH-LEHMER-MODULI",
+            "ARITH-LEHMER-DECOMPOSABLE",
+            "ARITH-LEHMER-BOUNDARY"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-POL",
+            "EXT-ARITH-LEHMER-LIE",
+            "EXT-ARITH-LEHMER-MODULI",
+            "EXT-ARITH-LEHMER-INVARIANCE",
+            "EXT-ARITH-LEHMER-SMOOTH",
+            "EXT-ARITH-LEHMER-PROJECTION",
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-LEHMER-DELIGNE",
+            "EXT-ARITH-LEHMER-SERRE",
+            "EXT-ARITH-LEHMER-PRODUCT",
+            "EXT-ARITH-LEHMER-MHS",
+            "EXT-ARITH-LEHMER-HAIN",
+            "EXT-ARITH-LEHMER-JI",
+            "EXT-ARITH-COMPACT-DELTA-PRODUCT",
+            "EXT-ARITH-LEHMER-KERNEL",
+            "EXT-ARITH-LEHMER-LOO",
+            "EXT-ARITH-LEHMER-FABER"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem L1 (Hodge class on full level three).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem L1 (Hodge class on full level three).",
+              "nodes": [
+                "ARITH-LEHMER-HODGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary L2 (A geometric exclusion).",
+              "kind": "corollary",
+              "line": 153,
+              "title": "Corollary L2 (A geometric exclusion).",
+              "nodes": [
+                "ARITH-LEHMER-INTEGRAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition L3 (Obstruction to fixed congruence tests).",
+              "kind": "proposition",
+              "line": 247,
+              "title": "Proposition L3 (Obstruction to fixed congruence tests).",
+              "nodes": [
+                "ARITH-LEHMER-MODULI"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition L4 (Restriction and relative lifting).",
+              "kind": "proposition",
+              "line": 279,
+              "title": "Proposition L4 (Restriction and relative lifting).",
+              "nodes": [
+                "ARITH-LEHMER-DECOMPOSABLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem L5 (The kernel on the separating boundary).",
+              "kind": "theorem",
+              "line": 378,
+              "title": "Theorem L5 (The kernel on the separating boundary).",
+              "nodes": [
+                "ARITH-LEHMER-BOUNDARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (prime-degree cancellation).",
+              "kind": "open question",
+              "line": 444,
+              "title": "Open question (prime-degree cancellation).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Integral Hodge class test, prime-degree cancellation, simultaneous congruences and the full boundary calculation on compact type."
         }
       ]
     },
