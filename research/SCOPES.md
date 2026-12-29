@@ -34299,7 +34299,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
-**Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open.
+**Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 
 ### JACOBIAN-MONODROMY
 
@@ -43126,6 +43126,48 @@ Tracked obligations from the catalogue:
 [Genus and discriminant restrictions at the first excess sheet](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
 
 **Exact scope:** At N=2p+1 for a complex plane Keller pair of coprime total degree ratio p/q, p>q≥2, the two lists in (26) exhaust the possibilities. Both require q deg W(b,0)=p−g_B>0. The single group has g_B=(q−1)/2 and the model (27) with (29) or (30). Two groups require q=2 and odd g_B≤p−2. Realization and unconditional exclusion remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-CONTRACTED-SHEET
+
+[The ramified missing points on a contracted sheet](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
+
+**Exact scope:** Over ℂ under (19)–(21), a contracted line in the finite normalization loses exactly the marked intersections (31). For m>0 the ramified loss is the single pole λβ of the residue, of order one or two. For m=0 use the full quadratic Qβ. All additional punctures lie on unramified omitted primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-CONTRACTED-POLE-TEST
+
+[Source poles and the quadratic contact at a contracted puncture](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
+
+**Exact scope:** Under (19)–(21) a root of W₀ of order m forces m≤n at its ramified puncture of cyclic quotient order n. At a smooth point the index is two and the target orders are k,k+1. A simple coordinate pole there or at a singular forced point with m>0 requires (35) and a nonzero inverse-square term after shear. No missing branch supplies the nonzero inverse-linear shift. A finite pole reduction decides a specified branch. Local examples alone do not decide global existence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-SINGLE-GROUP-BOUNDARY
+
+[Omitted primes and forced normal indices in the single group](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
+
+**Exact scope:** In (27) the number of omitted primes equals the number of distinct roots of W₀, omitting β* from the count in (30). A root of order m forces quotient order and normal index (m,m+1), replaced at a root β* in (30) by (2m+1,2m+3). Such a root β* requires two other simple roots on one index-two prime and k≥7. The ordinary centres (38) give primitive target orders (j,mj−1) after a shear, j≥2. At k=3 the unique prime has index two. No exclusion of the whole single group follows.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

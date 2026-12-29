@@ -639,6 +639,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | The vertical Jacobian factor for one extra simple pole | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
 | A component degree bound on the sheet count below three times the larger degree | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
 | Genus and discriminant restrictions at the first excess sheet | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| The ramified missing points on a contracted sheet | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| Source poles and the quadratic contact at a contracted puncture | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| Omitted primes and forced normal indices in the single group | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
 
 **Computed obligations:** 35 unresolved; 19 resolved within their exact scope.
 
@@ -688,7 +691,7 @@ Scope limits:
 - Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 - Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 - In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
-- Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open.
+- Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 
 Tracked obligations (computed states):
 

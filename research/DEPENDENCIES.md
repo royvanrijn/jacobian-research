@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24039 claim/source nodes, 19031 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 963; proved: 22760.
+The graph contains 24045 claim/source nodes, 19034 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 963; proved: 22766.
 
 The complete endpoint inventory contains 1167 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3331,7 +3331,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
-**Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open.
+**Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3966,6 +3966,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-FIRST-EXCESS-PENCILS](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-CONTRACTED-SHEET](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-CONTRACTED-POLE-TEST](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SINGLE-GROUP-BOUNDARY](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4510,7 +4513,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1742 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1748 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

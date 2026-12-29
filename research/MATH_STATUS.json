@@ -63737,6 +63737,57 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-CONTRACTED-SHEET",
+          "title": "The ramified missing points on a contracted sheet",
+          "scope": "Over ℂ under (19)–(21), a contracted line in the finite normalization loses exactly the marked intersections (31). For m>0 the ramified loss is the single pole λβ of the residue, of order one or two. For m=0 use the full quadratic Qβ. All additional punctures lie on unramified omitted primes.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-CONTRACTED-POLE-TEST",
+          "title": "Source poles and the quadratic contact at a contracted puncture",
+          "scope": "Under (19)–(21) a root of W₀ of order m forces m≤n at its ramified puncture of cyclic quotient order n. At a smooth point the index is two and the target orders are k,k+1. A simple coordinate pole there or at a singular forced point with m>0 requires (35) and a nonzero inverse-square term after shear. No missing branch supplies the nonzero inverse-linear shift. A finite pole reduction decides a specified branch. Local examples alone do not decide global existence.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+          "title": "Omitted primes and forced normal indices in the single group",
+          "scope": "In (27) the number of omitted primes equals the number of distinct roots of W₀, omitting β* from the count in (30). A root of order m forces quotient order and normal index (m,m+1), replaced at a root β* in (30) by (2m+1,2m+3). Such a root β* requires two other simple roots on one index-two prime and k≥7. The ordinary centres (38) give primitive target orders (j,mj−1) after a shear, j≥2. At k=3 the unique prime has index two. No exclusion of the whole single group follows.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
         }
       ],
       "open_questions": [
@@ -63911,7 +63962,7 @@
         "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
         "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
         "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.",
-        "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open."
+        "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -560829,7 +560880,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
             "locator": "Lemma PlaneDoublePencilContraction."
           }
         ],
@@ -560848,7 +560899,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
             "locator": "Theorem PlaneExceptionalDoublePencil."
           }
         ],
@@ -560867,7 +560918,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
             "locator": "Theorem PlaneDoublePencilBelowTripleBound."
           }
         ],
@@ -560886,8 +560937,65 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
             "locator": "Theorem PlaneFirstExcessPencils."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CONTRACTED-SHEET",
+        "title": "Evidence for The ramified missing points on a contracted sheet",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over ℂ under (19)–(21), a contracted line in the finite normalization loses exactly the marked intersections (31). For m>0 the ramified loss is the single pole λβ of the residue, of order one or two. For m=0 use the full quadratic Qβ. All additional punctures lie on unramified omitted primes.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "locator": "Theorem PlaneContractedSheet."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CONTRACTED-POLE-TEST",
+        "title": "Evidence for Source poles and the quadratic contact at a contracted puncture",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under (19)–(21) a root of W₀ of order m forces m≤n at its ramified puncture of cyclic quotient order n. At a smooth point the index is two and the target orders are k,k+1. A simple coordinate pole there or at a singular forced point with m>0 requires (35) and a nonzero inverse-square term after shear. No missing branch supplies the nonzero inverse-linear shift. A finite pole reduction decides a specified branch. Local examples alone do not decide global existence.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "locator": "Theorem PlaneContractedPoleTest."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+        "title": "Evidence for Omitted primes and forced normal indices in the single group",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In (27) the number of omitted primes equals the number of distinct roots of W₀, omitting β* from the count in (30). A root of order m forces quotient order and normal index (m,m+1), replaced at a root β* in (30) by (2m+1,2m+3). Such a root β* requires two other simple roots on one index-two prime and k≥7. The ordinary centres (38) give primitive target orders (j,mj−1) after a shear, j≥2. At k=3 the unique prime has index two. No exclusion of the whole single group follows.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "locator": "Corollary PlaneSingleGroupBoundary."
           }
         ],
         "dependency_coverage": "complete",
@@ -560908,14 +561016,14 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
             "locator": "Open question PlaneFirstExcessExclusion."
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Exclude the split and ramified plane forms (29) and (30) for the single group. For two groups rule out the vertical factors (21) with q=2 and deg W₀=k−c or force a larger lower bound for g_B."
+        "next_action": "In (29)–(30) compare the forced indices (38)–(39) with the degrees and contacts of the omitted primes, starting with the unique index-two prime at k=3. In the two-group case test the singular centres against (32)–(37). A simple source pole on the level cannot give the nonzero shift."
       }
     ],
     "implications": [
@@ -864723,7 +864831,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
           "locator": "Lemma PlaneDoublePencilContraction."
         },
         "dependency_coverage": "complete"
@@ -864741,7 +864849,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
           "locator": "Theorem PlaneExceptionalDoublePencil."
         },
         "dependency_coverage": "complete"
@@ -864763,7 +864871,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
           "locator": "Theorem PlaneDoublePencilBelowTripleBound."
         },
         "dependency_coverage": "complete"
@@ -864785,8 +864893,68 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
           "locator": "Theorem PlaneFirstExcessPencils."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CONTRACTED-SHEET",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CONTRACTED-SHEET",
+          "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
+          "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
+          "JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES"
+        ],
+        "conclusion": "JAC-PLANE-CONTRACTED-SHEET",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "locator": "Theorem PlaneContractedSheet."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CONTRACTED-POLE-TEST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CONTRACTED-POLE-TEST",
+          "JAC-PLANE-CONTRACTED-SHEET",
+          "JAC-PLANE-CRITICAL-RESIDUE",
+          "JAC-PLANE-SIMPLE-POLAR-PRIME",
+          "JAC-PLANE-HYPERBOLA-INVERSION",
+          "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION",
+          "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
+          "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
+          "JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES"
+        ],
+        "conclusion": "JAC-PLANE-CONTRACTED-POLE-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "locator": "Theorem PlaneContractedPoleTest."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+          "JAC-PLANE-FIRST-EXCESS-PENCILS",
+          "JAC-PLANE-CONTRACTED-SHEET",
+          "JAC-PLANE-CONTRACTED-POLE-TEST",
+          "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
+          "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN"
+        ],
+        "conclusion": "JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "locator": "Corollary PlaneSingleGroupBoundary."
         },
         "dependency_coverage": "complete"
       }
@@ -926695,6 +926863,17 @@
                 "JAC-PLANE-DISJOINT-BLOCK-MERIDIANS",
                 "JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+              "locator": "A quadratic on the finite normalization and the counts (38)–(39), Lemma 2.1(a)–(c).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
+                "JAC-PLANE-CONTRACTED-SHEET",
+                "JAC-PLANE-CONTRACTED-POLE-TEST",
+                "JAC-PLANE-SINGLE-GROUP-BOUNDARY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -948060,6 +948239,17 @@
                 "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
                 "JAC-OREVKOV-LOCAL-EXCESS-BOUND"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+              "locator": "Contact and source coordinates, Propositions 6.2–6.3 and the cyclic chart at the end of the chain.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
+                "JAC-PLANE-CONTRACTED-SHEET",
+                "JAC-PLANE-CONTRACTED-POLE-TEST",
+                "JAC-PLANE-SINGLE-GROUP-BOUNDARY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -952749,6 +952939,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-TWO-DEGREE-135-SHAPES"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+              "locator": "Deciding the simple-pole question on a specified branch, Division Lemma in §§2–3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION",
+                "JAC-PLANE-CONTRACTED-POLE-TEST"
               ]
             }
           ],
@@ -1390981,13 +1391180,16 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
           "role": "proof",
           "claims": [
             "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
             "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
             "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
-            "JAC-PLANE-FIRST-EXCESS-PENCILS"
+            "JAC-PLANE-FIRST-EXCESS-PENCILS",
+            "JAC-PLANE-CONTRACTED-SHEET",
+            "JAC-PLANE-CONTRACTED-POLE-TEST",
+            "JAC-PLANE-SINGLE-GROUP-BOUNDARY"
           ],
           "dependencies": [
             "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
@@ -1391006,7 +1391208,20 @@
             "EVIDENCE-JAC-PLANE-FIRST-EXCESS-PENCILS",
             "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
             "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
-            "JAC-PLANE-COUPLED-SLICE-ROTATION"
+            "JAC-PLANE-COUPLED-SLICE-ROTATION",
+            "EVIDENCE-JAC-PLANE-CONTRACTED-SHEET",
+            "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
+            "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
+            "JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES",
+            "EVIDENCE-JAC-PLANE-CONTRACTED-POLE-TEST",
+            "JAC-PLANE-CONTRACTED-SHEET",
+            "JAC-PLANE-CRITICAL-RESIDUE",
+            "JAC-PLANE-SIMPLE-POLAR-PRIME",
+            "JAC-PLANE-HYPERBOLA-INVERSION",
+            "EXT-CHAU-JUNG-PLANE-COMPONENT-DEGREE-DIVISION",
+            "EVIDENCE-JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+            "JAC-PLANE-FIRST-EXCESS-PENCILS",
+            "JAC-PLANE-CONTRACTED-POLE-TEST"
           ],
           "statements": [
             {
@@ -1391034,6 +1391249,24 @@
               ]
             },
             {
+              "locator": "Theorem PlaneContractedSheet.",
+              "nodes": [
+                "JAC-PLANE-CONTRACTED-SHEET"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneContractedPoleTest.",
+              "nodes": [
+                "JAC-PLANE-CONTRACTED-POLE-TEST"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSingleGroupBoundary.",
+              "nodes": [
+                "JAC-PLANE-SINGLE-GROUP-BOUNDARY"
+              ]
+            },
+            {
               "locator": "Open question PlaneFirstExcessExclusion.",
               "nodes": [
                 "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
@@ -1391043,7 +1391276,7 @@
           "gaps": [
             "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
           ],
-          "explanation": "The finite double cover detects contractions. At one extra simple pole a primitive quadratic identifies the lost factors. Contour cancellations give the pencil throughout the interval, and a higher polynomial part determines the single-group genus."
+          "explanation": "The finite double cover detects contractions. At one extra simple pole a primitive quadratic identifies the lost factors. Contour cancellations give the pencil throughout the interval, and a higher polynomial part determines the single-group genus. The complementary factor on the marked component detects ramification. Local cyclic covers and divisor classes constrain the omitted primes."
         }
       ]
     },
