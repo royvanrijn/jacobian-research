@@ -808,12 +808,151 @@ unramified trace disk otherwise. The same compact modules give
 a lower bound on the size of the starting component and a
 finite test at the end of propagation.
 
+### From classical vectors to the integral action
+
+**Lemma (Integral product comparison).**
+
+Use the completed forms of FM Proposition 4.1 over a totally
+real field of even degree split at two, with the [inverse
+cyclotomic determinant](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison).
+Assume the one-place classical completion statements in
+the proof of FM Proposition 4.2, pp. 27–28, and the indicated
+results of Paškūnas–Tung (PT). Then the residual summand
+belongs to the product of the specified blocks. The identities
+(Act) and (Prod) below hold integrally. This gives the part
+of Proposition 4.2 needed at both ends of propagation.
+
+Shrink tame level to remove tame characters. With trivial
+centre the function model and its Hecke operators extend by
+scalars. Start with the unramified \(O\) of
+the spherical calculation, splitting the residual blocks.
+
+Write \(W\) for the integral forms in a residual Hecke
+summand, \(M\) for the Pontryagin dual of \(W[1/2]/W\)
+and \(\mathbb T\) for its Hecke algebra. At \(v\mid2\) take the full projective
+generator \(P_v\), with \(E_v=\operatorname{End}(P_v)\).
+For the local pseudo-ring \(R_v\) with determinant
+\(\varepsilon\) use the map \(R_v\to Z(E_v)\) of PT
+Theorem 1.2, (1). Its restriction to \(P'\) gives (CH)
+by PT Corollary 6.4 and Proposition 6.6. For \(g\) in
+the local Galois group our assertion on \(M\) is
+\[
+           T_v^{\rm ps}(g)=\varepsilon(g)T_{\rm glob}(g),
+                                                               \tag{Act}
+\]
+where the right side uses the Hecke trace of FM Proposition 4.1.
+This includes the scalar block with its character.
+
+Here is the classical input. Use the dense span of FM
+Proposition 4.1(2)–(3), with inverse smooth inertia characters
+of order four at each place, and the one-place unitary
+completions in the proof of FM Proposition 4.2, pp. 27–28.
+For a packet with parameter \(\rho\), the nonordinary
+completion has modified parameter \(\rho_v\otimes\varepsilon\)
+as in the spherical calculation. In the ordinary case with
+characters \(\eta_h,\eta_l\) of higher and lower exponents,
+the inducing pair is \((\eta_l\varepsilon,\eta_h)\).
+In PT Proposition 6.9(1) the second inducing character is
+\(\psi_2\varepsilon^{-1}\), so here \(\psi_2=\eta_h\varepsilon\).
+Thus Proposition 6.9 gives the trace of
+\(\rho_v\otimes\varepsilon\) in both cases. It allows a finite
+coefficient extension with the original block centre acting. The
+residual semisimplification selects our block.
+
+A classical map extends from this completion. Scale it to
+send a stable lattice into the integral forms and take
+\(O\)-linear coordinates in the coefficient extension.
+Thus we have bounded maps \(f:\Theta\to W\) intertwining
+the source action on the left of (Act) with the target action
+on the right. Indeed the scalar identity holds on the dense
+classical subspace of the completion before taking coordinates.
+The reductions of \(\Theta\) are locally finite in this block
+by PT §6.2, (19).
+
+The images need not span \(W\) integrally. Given \(y\in W\)
+and \(n>0\), density gives a finite direct sum of these maps
+and a common denominator \(2^r\) with
+\[
+             2^r y\equiv f(x)\pmod {2^{n+r}W}.
+\]
+Here one may project any finite extension back onto \(O\)
+fixing 1, which is primitive. Inside \(W/2^{n+r}W\), the
+cyclic span of this class at \(v\) is a quotient of the finite-length span of \(x\) modulo
+\(2^{n+r}\). It belongs to the block and the actions agree
+on it by naturality. Multiplication by \(2^r\)
+embeds \(W/2^nW\) in that larger quotient. This proves both
+assertions at every depth, hence on the compact dual. No
+choice of a common lattice for the classical packets is needed.
+
+#### One place at a time
+Let \(R,E_{\rm loc},P\) denote the completed products over
+\(O\) of \(R_v,E_v,P_v\). We claim
+\[
+ M\simeq L\widehat\otimes_{E_{\rm loc}}P,\qquad
+ L\text{ finite over }R\text{ and finite faithful over }\mathbb T .
+                                                               \tag{Prod}
+\]
+Use the integral equivalence of PT §4.1 and the paragraph
+before Corollary 6.7. It takes the compact dual of a
+locally finite object to a compact right \(E_v\)-module
+by \(\operatorname{Hom}(P_v,-)\). Its inverse tensors with
+\(P_v\). Let \(L\) be the result of applying these Hom
+functors to \(M\) successively.
+
+To iterate, work first on smooth duals. A vector generates
+a quotient of the tensor of its one-place cyclic spans,
+by commutation of the actions. Filtering these spans gives
+only tensors of split simples as factors, by right exactness.
+Such tensors are simple. Indeed the orbit span of a tuple
+of independent vectors of a split simple is the whole
+direct sum, since any proper submodule would give a scalar
+linear relation. This lets us isolate a pure tensor.
+
+On smooth duals the equivalence is exact and preserves
+filtered unions. It sends a simple tensor to the tensor of
+the remaining factors, since the basic generator sends the
+one-place simple to a line and the other factors are unions
+of finite vector spaces.
+Thus each finite-length filtration above gives one for the
+remaining factors. Their actions stay smooth by taking the union of
+their open-subgroup invariants before applying the functor.
+The same argument with open ideals preserves continuity of
+the earlier algebra actions. Conversely, in
+\(X\widehat\otimes_{E_v}P_v\) a continuous functional
+factors through a finite \(O\)-quotient in the second variable.
+Evaluation at lifts of its generators embeds the span under
+the remaining groups into finitely many copies of \(X^\vee\).
+Thus the inverse also preserves the required local finiteness
+and blocks. The unit and counit respect commuting actions by
+naturality. This proves the product equivalence and the
+isomorphism in (Prod). Regrouping the tensors with any
+\(P_v\) last shows that (Act) acts on \(L\) by the same
+central element, by balancing. Indeed either grouping represents
+the same continuous balanced multilinear maps.
+
+There are finitely many residual simples, each of finite
+multiplicity in the smooth socle by admissibility. A map
+from a simple is detected on one compact-fixed generator.
+Thus the maximal semisimple quotient of \(L\) is finite. Indeed
+modulo the sum of the local radicals the algebra is a product
+of copies of \(k_0\), and that sum is nilpotent in every
+finite continuous quotient, since the ideals commute and
+each has nilpotent image. Compact Nakayama gives finiteness
+over \(E_{\rm loc}\), hence over \(R\) by PT Corollary 6.4.
+Restricting the global pseudocharacter and twisting by
+\(\varepsilon\) gives \(R\to\mathbb T\). With determinant fixed,
+traces generate, so (Act) identifies the two \(R\)-actions on
+\(L\). The same generators suffice over \(\mathbb T\), and
+faithfulness follows from the equivalence. In particular
+\(\mathbb T\) is finite over \(R\) inside
+\(\operatorname{End}_R(L)\).
+
 ### The size of a Hecke component
 
 **Lemma (Growth on a Hecke component).**
 
-Use the completed forms and integral block comparison of FM
-Propositions 4.1 and 4.2 over a totally real field of even
+Use the integral product comparison above and FM Proposition
+4.1 over a totally real field of even
 degree \(d_A\) split at two, in the blocks of the spherical
 calculation. For the ring \(D\) of each irreducible component
 of the residual Hecke summand over the coefficient DVR \(O\)
@@ -854,22 +993,16 @@ by its last two levels, one vertex from each. The kernel of
 the cokernel is generated by two elements over \(k[X]/X^b\).
 Take the union and use \(u^{2^{n-1}}\in H_n\), whose
 difference from the identity is \(X^{2^{n-1}}\).
-After splitting the simples, those of the product block are
-tensor products by FM Proposition 4.2 and its proof. For
-\(d_A\) factors this gives \(O(2^{nd_A})\) on every finite-length
-object by left exactness.
+For \(d_A\) factors the tensor description above gives
+\(O(2^{nd_A})\) on every finite-length object by left exactness.
 
-Let \(M\) be the compact dual of our summand. We use FM
-Propositions 4.1 and 4.2. It embeds as a summand of a finite free
+By FM Proposition 4.1(1), \(M\) is a summand of a finite free
 module over \(O[[H_c^{d_A}]]\) for \(c\) sufficiently large.
-Modulo the Hecke maximal ideal it has finite length in the
-product block by the exact equivalence and finiteness of
-the corresponding module over the Hecke ring. Indeed the
-finite presentation of the maximal ideal permits one to take
-the quotient before or after applying the projective generator.
-The resulting module is finite-dimensional over the residue
-field. Its composition series gives the finite filtration in
-the compact category.
+Modulo the Hecke maximal ideal \(M\) has finite length in
+the product block. Indeed exactness takes the quotient by
+its finitely many generators to the same quotient of \(L\),
+finite-dimensional by (Prod).
+
 Choose a Hecke element vanishing on all other components
 and nonzero on ours by reducedness and prime avoidance. Its action is
 nonzero by faithfulness. If the operator is \(\Theta\), choose
@@ -932,26 +1065,9 @@ representation-theoretic inputs.
 We detect support at finite level, letting the dyadic
 parameters vary independently. Compare [Unrestricted pro-modularity at the prime two, Lemmas 3.3–3.6](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf).
 
-Use FM Propositions 4.1--4.2 with the [inverse cyclotomic
-determinant](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison). Shrink tame level to remove any tame character.
-With trivial centre the function model and Hecke operators
-extend by scalars, so we may start over the unramified
-\(O\) of the compact calculation, with residue field \(k_0\)
-splitting the simples.
-
-For the full generator \(P_v\) put \(E_v=\operatorname{End}(P_v)\).
-FM p.~27 takes the integral map \(R_v\to Z(E_v)\) of PT Theorem 1.2,
-(1), from the local block pseudo-ring. On p.~28 FM identifies its
-action with that of \(\rho\otimes\varepsilon\).
-Restriction to \(P'\) gives precisely the action in (CH)
-by PT Corollary 6.4 and Proposition 6.6. No surjectivity onto
-the centre is needed. The twist disappears in characteristic two.
-
-Write \(R,E_{\rm loc},P\) for the completed tensor products
-of \(R_v,E_v,P_v\) over \(O\). In the residual Hecke summand
-\(\mathbb T\) with compact dual \(M\) of completed forms, the
-right \(E_{\rm loc}\)-module \(L=\operatorname{Hom}(P,M)\) is
-finite over \(R\) and finite and faithful over \(\mathbb T\).
+Use (Act) and (Prod) on the final field, where two again
+splits completely. The cyclotomic twist in (Act) disappears
+in characteristic two.
 
 **Lemma (Independent trace disks).**
 At each dyadic place take a disk \(R_v\twoheadrightarrow
@@ -980,8 +1096,7 @@ Write \(U,C\) for the tensor products of \(U_v,C_v\) over
                  M_{\mathcal I}\otimes_R\Omega\simeq
                          N\otimes_U C .                         \tag{Sph}
 \]
-Indeed \(M=L\widehat\otimes_{E_{\rm loc}}P\) by the product
-block equivalence in FM Proposition 4.2. Each \(E_v\) is
+Start with (Prod) over the integral rings. Each \(E_v\) is
 finite over \(R_v\) by PT Corollary 6.4. Modulo the maximal
 ideal of \(R_v\) the generator thus has finite length, with
 admissible smooth dual. Compact Nakayama gives finiteness of
@@ -999,7 +1114,8 @@ of the local radicals extended to \(U\) is nilpotent and the
 quotient is a product of matrix algebras over \(\Omega\).
 
 First suppose the residue is scalar and \(s_v=0\). By the
-same presentation argument and PT (20) the test on a simple
+same presentation argument and the integral equivalence
+before PT Corollary 6.7, the test on a simple
 gives the coinvariants of the corresponding compact simple,
 extended from \(k_0\) to \(\Omega\). These are the duals of
 the invariants in the trivial and Steinberg representations.
@@ -1018,7 +1134,7 @@ Put \(D=E_v\otimes_{R_v}A_v\). We claim
 \]
 For \(j\ge1\) take the right module \(D/(DeD+s_v^jD)\).
 Its compact object has finite length with only trivial factors
-by PT §4.1 and (20). The perfect group \(\mathrm{SL}_2(\mathbf Q_2)\)
+by PT §4.1 and the same integral equivalence. The perfect group \(\mathrm{SL}_2(\mathbf Q_2)\)
 acts trivially, since its image lies in the group of upper
 unitriangular matrices. By determinant and the trivial central
 character, the action factors through
@@ -1057,7 +1173,7 @@ the local traces factor through the indicated disks,
 giving a map from \(B\) to the normalized curve ring. At a
 geometric generic point, support gives a Hecke eigensystem
 with this restricted trace. The two maps agree on \(R\)
-by FM Proposition 4.2, so the trace takes values in a finite
+by (Act), so the trace takes values in a finite
 field by the lemma. Yet restriction preserves variation. A fixed
 positive power of every group element belongs to the subgroup,
 and in determinant one the trace of that power is a monic

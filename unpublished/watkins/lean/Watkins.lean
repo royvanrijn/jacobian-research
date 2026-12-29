@@ -561,6 +561,29 @@ theorem diagonalCut {k : Type*} [Field k] (a b : k) (V : Matrix (Fin 2) (Fin 2) 
   simp [Matrix.det_fin_two, Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h
   linear_combination h
 
+/-- A common denominator may vary with the vector and depth.
+If the two integral actions agree on the test submodule, their
+difference vanishes to each depth on the whole lattice. -/
+theorem depthDescent {R W : Type*} [CommRing R] [AddCommGroup W] [Module R W]
+    (p : R) (cancel : Function.Injective (fun w : W => p • w))
+    (S : Submodule R W) (A B : Module.End R W)
+    (test : ∀ x ∈ S, A x = B x)
+    (approx : ∀ (y : W) (n : ℕ), ∃ (r : ℕ) (x : S) (z : W),
+      p^r • y = x.val + p^(r+n) • z) (y : W) (n : ℕ) :
+    ∃ z : W, A y - B y = p^n • z := by
+  have inj (r : ℕ) : Function.Injective (fun w : W => p^r • w) := by
+    induction r with
+    | zero => simp [Function.Injective]
+    | succ r ih =>
+      rw [pow_succ']
+      exact fun _ _ h => ih (cancel (by simpa only [mul_smul] using h))
+  obtain ⟨r, x, z, h⟩ := approx y n
+  refine ⟨A z - B z, inj r ?_⟩
+  change p^r • (A y - B y) = p^r • p^n • (A z - B z)
+  rw [smul_sub, ← A.map_smul, ← B.map_smul, h, map_add, map_add, test x x.property,
+    add_sub_add_left_eq_sub, map_smul, map_smul, ← smul_sub, pow_add, mul_smul]
+
+
 /-- In a finite part of a branch, the last two levels generate
 modulo the translation difference X. Bound the fixed vectors of
 a higher translation by applying successive powers to this sum. -/
@@ -689,6 +712,7 @@ end Homology
 #print axioms commutatorCut
 #print axioms jordanCut
 #print axioms diagonalCut
+#print axioms depthDescent
 #print axioms branchKernel
 #print axioms crossingCount
 #print axioms fourTorsionSign

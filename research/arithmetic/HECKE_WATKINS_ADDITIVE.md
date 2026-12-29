@@ -189,7 +189,11 @@ congruence subgroups have three generators per place, whereas
 on each branch of the tree the last two levels generate
 the finite truncation under one translation. This supplies
 the dimension for the initial supported curve using FM
-Propositions 4.1 and 4.2.
+Proposition 4.1 and the [integral product comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
+The latter uses the classical completions on pp. 27–28 of FM.
+If a sum of integral images needs a denominator of order
+\(r\), compare actions at depth \(n+r\) before returning
+to depth \(n\).
 
 Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
 for finding curves to which FM Theorem 5.1 applies. Let \(L\) be
@@ -251,7 +255,7 @@ is supported on completed forms of fixed tame level. It stays
 nonconstant by the monic trace-of-a-power identity.
 
 The exclusions are local at two. Constant dyadic pseudo
-contradicts FM Proposition 4.2. For ordinary and supersingular
+contradicts finiteness in (Prod). For ordinary and supersingular
 reduction use the [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
 with the unramified trace disk and the crystalline disk respectively.
 Only the local pseudo enters. No odd local condition is needed
