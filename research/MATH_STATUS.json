@@ -70620,7 +70620,23 @@
           "formal_verification": false,
           "independent_replay": false,
           "dependency_coverage": "partial",
-          "graph_scope_note": "The real-exponent failure and the ordinary approximation results leave unrestricted Strong Factorial open."
+          "graph_scope_note": "The integer-height theorem settles both specified families at orders 2,3,4. The real-exponent failure and the ordinary approximation results leave unrestricted Strong Factorial open."
+        },
+        {
+          "id": "FACTORIAL-TERNARY-INTEGER-HEIGHTS",
+          "title": "Exclusion of every integer height in two ternary families",
+          "state": "proved",
+          "scope": "For the three columns of (10,10,8), (h+g,h-g,h) and (h-g,h+g,h), with integer h>=g>=1, the common complex zero of factorial moments of orders 2,3,4 is trivial. The same holds after inserting the fixed pair (10,8,9), (8,10,9). A sufficient prime divisor obstruction persists with extra rows contributing units and equal pure factors for the first two columns.",
+          "canonical_source": "factorial/image-rigidity/SFC_TERNARY_INTEGER_HEIGHTS.md",
+          "checker": "factorial/image-rigidity/verify_sfc_ternary_integer_heights.py",
+          "artifact_hash": "sha256:d176ea162f66a69b1e5aaa1a4ab3cc62f80bf0dabdd4c21f024e9371bd11c3d6",
+          "evidence": [],
+          "proof_type": "written with exact computation",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Two independently varying pairs and other starting orders are outside this result."
         },
         {
           "id": "FACTORIAL-MULTIVARIATE-JOINT-CURVATURE-PROFILE-CLOSURE",
@@ -379090,6 +379106,28 @@
         ]
       },
       {
+        "id": "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS",
+        "kind": "claim",
+        "title": "Integer-height tests and interval enclosures for two ternary families",
+        "scope": "Both families have strict consecutive integer brackets for gaps 1 through 16. For all larger gaps the interval bounds confine possible zeros to the stated ranges for g²/h. Exact integer tests reject every gap from 17 up to but excluding 10,000,000 and 500,000,000 respectively. Endpoint inequalities check the constants in the prime estimates.",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/verify_sfc_ternary_integer_heights.py",
+            "sha256": "d176ea162f66a69b1e5aaa1a4ab3cc62f80bf0dabdd4c21f024e9371bd11c3d6",
+            "locator": "large, medium, polynomials, errors, strip, integer_test and prime_constants"
+          },
+          {
+            "path": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
+            "sha256": "7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
+            "locator": "Imported definitions of the pair and base tables, moment expansion and next_height polynomial test"
+          }
+        ]
+      },
+      {
         "id": "FACT-FACTORIAL-PHYSICAL-ROW-MERGER-ARITHMETIC-OBSTRUCTIONS-CHECKS",
         "kind": "claim",
         "title": "Arithmetic of the interior Gaussian collision certificate",
@@ -683951,8 +683989,22 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
-          "sha256": "c0c1d59341ca679e490d0ecb1b123d995e7c3be9f495ae30cba9fb3d871e3e17",
+          "sha256": "ba1f267e4ce8981287f39306ca5c59c1bc16db267720d2f6d26094067dc49aba",
           "locator": "Integer heights, the growing gap, integer incidence and simultaneous local divisibility. The symmetry and pole arguments are proved directly."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-TERNARY-INTEGER-HEIGHTS",
+        "premises": [
+          "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS"
+        ],
+        "conclusion": "FACTORIAL-TERNARY-INTEGER-HEIGHTS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_TERNARY_INTEGER_HEIGHTS.md",
+          "sha256": "31dc1eda6347f81275c6e3c4e4a2969108add42f04af040b497548a3c6dcdd4f",
+          "locator": "Common-root test, localization by interval bounds, finite integer check, prime obstruction and explicit prime estimates."
         },
         "dependency_coverage": "partial"
       },
@@ -1114554,8 +1114606,35 @@
           "explanation": "The shifted noncollinear cubic gate requires v3(A^2/B)=1/2 and a bounded centered clock interval or odd-order resonance. Exact ternary digit criteria exclude whole window families. Simultaneous initial-form zeros at all three orders exist at starts 12 times a positive power of three, without an exact lift."
         },
         {
+          "path": "factorial/image-rigidity/SFC_TERNARY_INTEGER_HEIGHTS.md",
+          "sha256": "31dc1eda6347f81275c6e3c4e4a2969108add42f04af040b497548a3c6dcdd4f",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-TERNARY-INTEGER-HEIGHTS"
+          ],
+          "dependencies": [
+            "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS"
+          ],
+          "gaps": [
+            "FACTORIAL-GENERAL-SFC"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** For either matrix, every solution of",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem.** For either matrix, every solution of",
+              "nodes": [
+                "FACTORIAL-TERNARY-INTEGER-HEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "For the three columns of (10,10,8), (h+g,h-g,h) and (h-g,h+g,h), with integer h>=g>=1, the common complex zero of factorial moments of orders 2,3,4 is trivial. The same holds after inserting the fixed pair (10,8,9), (8,10,9). A sufficient prime divisor obstruction persists with extra rows contributing units and equal pure factors for the first two columns."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
-          "sha256": "c0c1d59341ca679e490d0ecb1b123d995e7c3be9f495ae30cba9fb3d871e3e17",
+          "sha256": "ba1f267e4ce8981287f39306ca5c59c1bc16db267720d2f6d26094067dc49aba",
           "role": "proof",
           "claims": [
             "FACTORIAL-TERNARY-NEAR-ZEROS"
@@ -1134622,12 +1134701,26 @@
           "statements": []
         },
         {
+          "path": "factorial/image-rigidity/verify_sfc_ternary_integer_heights.py",
+          "sha256": "d176ea162f66a69b1e5aaa1a4ab3cc62f80bf0dabdd4c21f024e9371bd11c3d6",
+          "role": "evidence",
+          "claims": [
+            "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS",
+            "FACTORIAL-TERNARY-INTEGER-HEIGHTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Both families have strict consecutive integer brackets for gaps 1 through 16. For all larger gaps the interval bounds confine possible zeros to the stated ranges for g²/h. Exact integer tests reject every gap from 17 up to but excluding 10,000,000 and 500,000,000 respectively. Endpoint inequalities check the constants in the prime estimates."
+        },
+        {
           "path": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
           "sha256": "7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
           "role": "evidence",
           "claims": [
             "FACT-TERNARY-NEAR-ZEROS-CHECKS",
-            "FACTORIAL-TERNARY-NEAR-ZEROS"
+            "FACTORIAL-TERNARY-NEAR-ZEROS",
+            "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS"
           ],
           "dependencies": [],
           "gaps": [],

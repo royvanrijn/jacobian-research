@@ -15,9 +15,11 @@ There is an exact failure if one allows real exponents and replaces
 factorials by Gamma values. In a simple three-variable family the
 first such height lies between \(8.9999\) and \(8.99999\). The
 ordinary integer-height problem is different. We exclude every
-height for gaps 1 through 16 in this family, and show that the set
-of gaps admitting any failing integer height has density zero.
-The exceptional gaps, if any, remain to be decided.
+height for gaps 1 through 16 in this family, and give a density
+argument for the remaining gaps. The
+[integer-height theorem](SFC_TERNARY_INTEGER_HEIGHTS.md) now
+excludes all gaps, also after fixing the first pair at height
+9 and gap 1 and allowing a second arbitrary pair.
 
 [Edo and van den Essen, Definition 2.7 and Conjecture 2.8](https://arxiv.org/pdf/1304.3956)
 specify the actual term count. Their Theorem 3.2 concerns two
@@ -402,10 +404,10 @@ and with 1 to within \(10^{-40}\) over the reals. The infinite conclusions
 use the arguments above. No independent replay or formal
 verification is claimed.
 
-The outstanding test for one pair is whether the unique crossing
-at large gap can ever be integral, together with the intervening
-finite gaps beyond 16 and below the unevaluated asymptotic
-threshold. For multiple pairs, exact cancellation at an integer
-height remains possible outside the certified prefixes. Neither
-small real residuals nor arbitrarily precise local divisibility
-settle the ordinary Strong Factorial Conjecture.
+The [integer-height theorem](SFC_TERNARY_INTEGER_HEIGHTS.md)
+settles the one-pair question at orders 2, 3 and 4 and also
+excludes finishing with an arbitrary pair after the first
+rounding to height 9. Two independently varying pairs remain
+an open test. Neither small real residuals nor arbitrarily
+precise local divisibility settle the ordinary Strong
+Factorial Conjecture.
