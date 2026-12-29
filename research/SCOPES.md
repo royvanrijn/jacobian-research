@@ -34211,7 +34211,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 35 open; 19 proved / discharged.
+**Computed obligation progress:** 36 open; 19 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34300,6 +34300,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
 **Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
+
+**Authored scope assessment:** A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
 
 ### JACOBIAN-MONODROMY
 
@@ -43177,6 +43179,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. No external review or formal verification.
 
+### JAC-PLANE-PUNCTURED-ENDS
+
+[Two places of a degree-one punctured line in a plane Keller fibre](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
+
+**Exact scope:** For a complex plane Keller pair with B-fibre component ℂ* of A-degree one, the A-pole separates its conjugates through d−2, d≥2, in every polynomial coordinate of pole order d there. In the separated sporadic frame this end has jumping number one and separation at the finite end fails through f+3. In a straightened good-asymptote frame separation through f+2 gives a disjoint affine line. Here d,f are the two pole orders of the projection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-PUNCTURED-GRAPH
+
+[Disjoint line and two graph forms under the local area condition](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
+
+**Exact scope:** For a complex plane Keller fibre component ℂ* of opposite degree one, a smooth transverse chart at the finite missing value with regular outputs and area vanishing to order one gives a disjoint affine line. After straightening any disjoint line the embedding becomes x=1/t and y a polynomial of degree ℓ+2≥3 with zero of order two at zero, ℓ the cofactor exponent. All these graphs pass the restricted differential and residue tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-SINGLE-PRIME-GRAPHS
+
+[The two possible graph types in a single group with one omitted prime](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
+
+**Exact scope:** At N=2p+1 in the single group (27) of a reduced complex plane Keller pair p>q≥2 with exactly one omitted prime, mℓ=2. Only k=3 and 5 remain with quartic and cubic graphs and partial degrees (4p,4q) and (6p,6q) respectively. The k=3 case requires j=(q−1)/2≥8 and 3∤j, excluding the single group at nine sheets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS
+
+[Polynomial systems equivalent to the two single-prime cases](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
+
+**Exact scope:** For each j≥1 and q=2j+1 in the single group with one omitted prime, existence over ℂ at k=3 is equivalent to the GGV form (11), and at k=5 to the square determinant (12) with D(0)=1. The stated weights and endpoints are required. The reconstructed Keller maps have total degree gcds 16 and 21 respectively, N=2p+1 and one omitted prime. At k=5 the index j=1 is excluded. Solvability at the remaining indices is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43772,6 +43830,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT** (mathematical; open): For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.
 - **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION** (mathematical; open): For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION** (mathematical; open): Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.
+- **GAP-JAC-PLANE-PUNCTURED-EXCLUSION** (mathematical; open): Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.
 
 Tracked obligations from the catalogue:
 
@@ -43796,6 +43855,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT — mathematical; open.** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md)
 - **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION — mathematical; open.** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION — mathematical; open.** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
+- **GAP-JAC-PLANE-PUNCTURED-EXCLUSION — mathematical; open.** [Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
 
 ## Hessian and Schur reductions
 

@@ -847,8 +847,10 @@ two simple roots must meet the same index-two omitted prime.
 Thus (30) with \(W_0(\beta_*)=0\) requires \(k\ge7\).
 In either form, when there is only one omitted prime, every
 contracted component with \(m>0\) is a once-punctured affine line.
-For instance in the single group at nine sheets the prime is unique,
-has index two, and the component at the root of \(W_0\) has one puncture.
+At nine sheets these tests would force a unique prime of index
+two and one puncture on the component at the root of \(W_0\).
+The [punctured-line test](PLANE_PUNCTURED_LINE_COMPONENTS.md#the-single-omitted-prime)
+rules out that single group.
 In (30) with \(W_0(\beta_*)\ne0\) the extra contraction at
 \(\beta_*\) uses the \(m=0\) rule of (31).
 
@@ -987,11 +989,13 @@ Can one exclude \(N=2p+1\) for every reduced ratio \(p/q\) with
 
 At seven sheets only the two-group row with \(p=3,c=1\)
 survives these tests, with \(g=1\) and \(W_0\) linear.
-At nine sheets the single-group case \(p=4,q=k=3\) also
-forces \(g=1\) and \(W_0\) linear. In that single group (30)
-requires the sole
-root to differ from \(\beta_*\). In either form the sole omitted prime
-has index two by (38). For two groups one must still
+For the single group with a single omitted prime,
+[PlaneSinglePrimeGraphs](PLANE_PUNCTURED_LINE_COMPONENTS.md#the-single-omitted-prime)
+and [PlanePuncturedReciprocalForms](PLANE_PUNCTURED_LINE_COMPONENTS.md#exact-remaining-polynomial-problems)
+leave only \(k=3\) with \(j=(q-1)/2\ge8,\ 3\nmid j\), or
+\(k=5\) with \(j\ge2\). In particular the single group at nine
+sheets is excluded. The derivation of (26)–(40) uses none of
+these further tests. For two groups one must still
 allow singular centres of the double surface. The restrictions on
 a simple source pole do not prove that one exists globally, and even
 such a pole misses the nonzero shift. These checks do not assert

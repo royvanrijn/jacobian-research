@@ -63788,6 +63788,74 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-PUNCTURED-ENDS",
+          "title": "Two places of a degree-one punctured line in a plane Keller fibre",
+          "scope": "For a complex plane Keller pair with B-fibre component ℂ* of A-degree one, the A-pole separates its conjugates through d−2, d≥2, in every polynomial coordinate of pole order d there. In the separated sporadic frame this end has jumping number one and separation at the finite end fails through f+3. In a straightened good-asymptote frame separation through f+2 gives a disjoint affine line. Here d,f are the two pole orders of the projection.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-PUNCTURED-GRAPH",
+          "title": "Disjoint line and two graph forms under the local area condition",
+          "scope": "For a complex plane Keller fibre component ℂ* of opposite degree one, a smooth transverse chart at the finite missing value with regular outputs and area vanishing to order one gives a disjoint affine line. After straightening any disjoint line the embedding becomes x=1/t and y a polynomial of degree ℓ+2≥3 with zero of order two at zero, ℓ the cofactor exponent. All these graphs pass the restricted differential and residue tests.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-SINGLE-PRIME-GRAPHS",
+          "title": "The two possible graph types in a single group with one omitted prime",
+          "scope": "At N=2p+1 in the single group (27) of a reduced complex plane Keller pair p>q≥2 with exactly one omitted prime, mℓ=2. Only k=3 and 5 remain with quartic and cubic graphs and partial degrees (4p,4q) and (6p,6q) respectively. The k=3 case requires j=(q−1)/2≥8 and 3∤j, excluding the single group at nine sheets.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+          "title": "Polynomial systems equivalent to the two single-prime cases",
+          "scope": "For each j≥1 and q=2j+1 in the single group with one omitted prime, existence over ℂ at k=3 is equivalent to the GGV form (11), and at k=5 to the square determinant (12) with D(0)=1. The stated weights and endpoints are required. The reconstructed Keller maps have total degree gcds 16 and 21 respectively, N=2p+1 and one omitted prime. At k=5 the index j=1 is excluded. Solvability at the remaining indices is open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
         }
       ],
       "open_questions": [
@@ -63916,6 +63984,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
           "node": "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
+        },
+        {
+          "question": "Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "node": "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
         }
       ],
       "scope_notes": [
@@ -63962,7 +64036,8 @@
         "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
         "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
         "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.",
-        "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general."
+        "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.",
+        "A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -64018,7 +64093,8 @@
         "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
         "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
         "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
-        "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
+        "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION",
+        "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
       ]
     },
     {
@@ -562172,7 +562248,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Lemma PlaneDoublePencilContraction."
           }
         ],
@@ -562191,7 +562267,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Theorem PlaneExceptionalDoublePencil."
           }
         ],
@@ -562210,7 +562286,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Theorem PlaneDoublePencilBelowTripleBound."
           }
         ],
@@ -562229,7 +562305,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Theorem PlaneFirstExcessPencils."
           }
         ],
@@ -562248,7 +562324,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Theorem PlaneContractedSheet."
           }
         ],
@@ -562267,7 +562343,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Theorem PlaneContractedPoleTest."
           }
         ],
@@ -562286,7 +562362,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Corollary PlaneSingleGroupBoundary."
           }
         ],
@@ -562308,14 +562384,128 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-            "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+            "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
             "locator": "Open question PlaneFirstExcessExclusion."
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "In (29)–(30) compare the forced indices (38)–(39) with the degrees and contacts of the omitted primes, starting with the unique index-two prime at k=3. In the two-group case test the singular centres against (32)–(37). A simple source pole on the level cannot give the nonzero shift."
+        "next_action": "In the single group with one omitted prime exclude (11) and (12)–(13) of PlanePuncturedReciprocalForms. With several primes compare (38)–(39) with degrees and contacts. In the two-group case test the singular centres against (32)–(37)."
+      },
+      {
+        "id": "EXT-KORAS-PALKA-RUSSELL-SPORADIC-EMBEDDINGS",
+        "title": "Separated branches and self-intersection for sporadic punctured lines",
+        "scope": "A closed embedding of ℂ* in the complex affine plane with intersection number at least two with every embedded affine line admits coordinates separating the ends with jumping numbers 1 and j, 2≤j≤6. On the minimal log resolution with the line at infinity the proper transform has square between −5 and −2 in those coordinates.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/sources/koras-palka-russell-1405.6872v1.pdf",
+            "sha256": "c0dcc5dcd6d643a4b9b815a30eed5fece1f1431017f7d9b3e95bdc089fbaae9f",
+            "locator": "Definition 1.1 and jumping number on printed page 1, Theorem 1.3 on page 2"
+          }
+        ],
+        "topic": "jacobian",
+        "origin": "external",
+        "kind": "source",
+        "status": "proved",
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PUNCTURED-ENDS",
+        "title": "Evidence for Two places of a degree-one punctured line in a plane Keller fibre",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair with B-fibre component ℂ* of A-degree one, the A-pole separates its conjugates through d−2, d≥2, in every polynomial coordinate of pole order d there. In the separated sporadic frame this end has jumping number one and separation at the finite end fails through f+3. In a straightened good-asymptote frame separation through f+2 gives a disjoint affine line. Here d,f are the two pole orders of the projection.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+            "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+            "locator": "Theorem PlanePuncturedEnds."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PUNCTURED-GRAPH",
+        "title": "Evidence for Disjoint line and two graph forms under the local area condition",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller fibre component ℂ* of opposite degree one, a smooth transverse chart at the finite missing value with regular outputs and area vanishing to order one gives a disjoint affine line. After straightening any disjoint line the embedding becomes x=1/t and y a polynomial of degree ℓ+2≥3 with zero of order two at zero, ℓ the cofactor exponent. All these graphs pass the restricted differential and residue tests.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+            "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+            "locator": "Theorem PlanePuncturedGraph."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SINGLE-PRIME-GRAPHS",
+        "title": "Evidence for The two possible graph types in a single group with one omitted prime",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At N=2p+1 in the single group (27) of a reduced complex plane Keller pair p>q≥2 with exactly one omitted prime, mℓ=2. Only k=3 and 5 remain with quartic and cubic graphs and partial degrees (4p,4q) and (6p,6q) respectively. The k=3 case requires j=(q−1)/2≥8 and 3∤j, excluding the single group at nine sheets.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+            "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+            "locator": "Corollary PlaneSinglePrimeGraphs."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+        "title": "Evidence for Polynomial systems equivalent to the two single-prime cases",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For each j≥1 and q=2j+1 in the single group with one omitted prime, existence over ℂ at k=3 is equivalent to the GGV form (11), and at k=5 to the square determinant (12) with D(0)=1. The stated weights and endpoints are required. The reconstructed Keller maps have total degree gcds 16 and 21 respectively, N=2p+1 and one omitted prime. At k=5 the index j=1 is excluded. Solvability at the remaining indices is open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+            "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+            "locator": "Theorem PlanePuncturedReciprocalForms."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-PUNCTURED-EXCLUSION",
+        "title": "Exclude a punctured line of opposite degree one in a plane Keller fibre",
+        "scope": "Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+            "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+            "locator": "Open question PlanePuncturedExclusion."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Determine how the finite boundary can fail (7) in the two embedding classes. Even under (7) with cofactor exponent one or two the graph cases require new constraints, including exclusion of the polynomial systems (11) and (12)–(13)."
       }
     ],
     "implications": [
@@ -866536,7 +866726,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Lemma PlaneDoublePencilContraction."
         },
         "dependency_coverage": "complete"
@@ -866554,7 +866744,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Theorem PlaneExceptionalDoublePencil."
         },
         "dependency_coverage": "complete"
@@ -866576,7 +866766,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Theorem PlaneDoublePencilBelowTripleBound."
         },
         "dependency_coverage": "complete"
@@ -866598,7 +866788,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Theorem PlaneFirstExcessPencils."
         },
         "dependency_coverage": "complete"
@@ -866617,7 +866807,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Theorem PlaneContractedSheet."
         },
         "dependency_coverage": "complete"
@@ -866639,7 +866829,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Theorem PlaneContractedPoleTest."
         },
         "dependency_coverage": "complete"
@@ -866658,8 +866848,117 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "locator": "Corollary PlaneSingleGroupBoundary."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PUNCTURED-ENDS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PUNCTURED-ENDS",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-CRITICAL-RESIDUE",
+          "EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY",
+          "EXT-KORAS-PALKA-RUSSELL-SPORADIC-EMBEDDINGS"
+        ],
+        "conclusion": "JAC-PLANE-PUNCTURED-ENDS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Theorem PlanePuncturedEnds."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PUNCTURED-GRAPH",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PUNCTURED-GRAPH",
+          "JAC-PLANE-PUNCTURED-ENDS",
+          "EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY"
+        ],
+        "conclusion": "JAC-PLANE-PUNCTURED-GRAPH",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Theorem PlanePuncturedGraph."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SINGLE-PRIME-GRAPHS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SINGLE-PRIME-GRAPHS",
+          "JAC-PLANE-PUNCTURED-GRAPH",
+          "JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+          "JAC-PLANE-FIRST-EXCESS-PENCILS",
+          "JAC-PLANE-CONTRACTED-SHEET",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SINGLE-PRIME-GRAPHS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Corollary PlaneSinglePrimeGraphs."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+          "JAC-PLANE-SINGLE-PRIME-GRAPHS",
+          "SRC-GGV-FIBRE-EXACTNESS",
+          "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+          "JAC-PLANE-FIRST-EXCESS-PENCILS",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-TOTAL-DEGREE-149"
+        ],
+        "conclusion": "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Theorem PlanePuncturedReciprocalForms."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-GGV-REMAINING-FROM-PUNCTURED",
+        "premises": [
+          "GAP-JAC-PLANE-PUNCTURED-EXCLUSION",
+          "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS"
+        ],
+        "conclusion": "GAP-JAC-PLANE-GGV-REMAINING-INDICES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Recovering the quartic graph and Checking the number of sheets and the entire boundary"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-GGV-REMAINING-FROM-FIRST-EXCESS",
+        "premises": [
+          "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION",
+          "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS"
+        ],
+        "conclusion": "GAP-JAC-PLANE-GGV-REMAINING-INDICES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "locator": "Recovering the quartic graph and Checking the number of sheets and the entire boundary"
         },
         "dependency_coverage": "complete"
       }
@@ -960993,6 +961292,16 @@
                 "EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY",
                 "JAC-SEXTIC-TANGENT-CONIC-TWELVE-SIX-EXCLUSION"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+              "locator": "Theorem 6.9 for straightening a good asymptote and a disjoint line",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY",
+                "JAC-PLANE-PUNCTURED-ENDS",
+                "JAC-PLANE-PUNCTURED-GRAPH"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -1016243,6 +1016552,66 @@
           "verification": "source_read",
           "verification_basis": "Inspected Theorem 1.2, injectivity for elliptic base, not an image criterion.",
           "local_sources": []
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1405-6872",
+          "title": "The geometry of sporadic C*‑embeddings into C²",
+          "citation": "Mariusz Koras, Karol Palka and Peter Russell, arXiv:1405.6872v1.",
+          "identifiers": {
+            "arxiv": "1405.6872"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1405.6872v1",
+            "https://arxiv.org/pdf/1405.6872v1"
+          ],
+          "local_sources": [
+            {
+              "path": "jacobian/monodromy-theory/sources/koras-palka-russell-1405.6872v1.pdf",
+              "sha256": "c0dcc5dcd6d643a4b9b815a30eed5fece1f1431017f7d9b3e95bdc089fbaae9f",
+              "locator": "Definition 1.1 and jumping number on printed page 1, Theorem 1.3 on page 2"
+            }
+          ],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+              "locator": "Definition 1.1 and jumping number on printed page 1, Theorem 1.3 on page 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KORAS-PALKA-RUSSELL-SPORADIC-EMBEDDINGS",
+                "JAC-PLANE-PUNCTURED-ENDS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the definition of a good asymptote, jumping numbers and Theorem 1.3 in the pinned preprint. The two numerical bounds apply simultaneously after the specified change of coordinates."
+        },
+        {
+          "id": "EXT-PAPER-CASSOU-NOGUES-KORAS-RUSSELL-2009",
+          "title": "Closed embeddings of C* in C². I",
+          "citation": "Pierrette Cassou-Noguès, Mariusz Koras and Peter Russell, Journal of Algebra 322 (2009), 2950–3002.",
+          "identifiers": {
+            "doi": "10.1016/j.jalgebra.2008.11.013"
+          },
+          "urls": [
+            "https://doi.org/10.1016/j.jalgebra.2008.11.013"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+              "locator": "Background on the case of a good asymptote",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-PUNCTURED-ENDS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "verification_basis": "Classification context from the abstract and Koras–Palka–Russell, p. 1. The proof uses the defining intersection condition directly."
         }
       ],
       "internal_citations": [
@@ -1394427,7 +1394796,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
-          "sha256": "c387fbe3455cc61ed5f325c7cc02cde45c6f7fa6f905b3d11e203f40cc570ab3",
+          "sha256": "0ed2b50a6cd4da79e8736862851f316981704fbf1ff76a980181be855d4ccf07",
           "role": "proof",
           "claims": [
             "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
@@ -1394524,6 +1394893,90 @@
             "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
           ],
           "explanation": "The finite double cover detects contractions. At one extra simple pole a primitive quadratic identifies the lost factors. Contour cancellations give the pencil throughout the interval, and a higher polynomial part determines the single-group genus. The complementary factor on the marked component detects ramification. Local cyclic covers and divisor classes constrain the omitted primes."
+        },
+        {
+          "path": "jacobian/monodromy-theory/sources/koras-palka-russell-1405.6872v1.pdf",
+          "sha256": "c0dcc5dcd6d643a4b9b815a30eed5fece1f1431017f7d9b3e95bdc089fbaae9f",
+          "role": "evidence",
+          "claims": [
+            "EXT-KORAS-PALKA-RUSSELL-SPORADIC-EMBEDDINGS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Primary statement and proof of the sporadic embedding restrictions in the chosen coordinates.",
+          "statements": []
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
+          "sha256": "0fc1ee29c961812057df9d26c471900e8747c0d6be4a1c13233c0d3d5f63c960",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-PUNCTURED-ENDS",
+            "JAC-PLANE-PUNCTURED-GRAPH",
+            "JAC-PLANE-SINGLE-PRIME-GRAPHS",
+            "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-PUNCTURED-ENDS",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SLICE-POLES",
+            "JAC-PLANE-CRITICAL-RESIDUE",
+            "EXT-ABHYANKAR-MOH-EMBEDDED-LINE-DEGREE-DIVISIBILITY",
+            "EXT-KORAS-PALKA-RUSSELL-SPORADIC-EMBEDDINGS",
+            "EVIDENCE-JAC-PLANE-PUNCTURED-GRAPH",
+            "JAC-PLANE-PUNCTURED-ENDS",
+            "EVIDENCE-JAC-PLANE-SINGLE-PRIME-GRAPHS",
+            "JAC-PLANE-PUNCTURED-GRAPH",
+            "JAC-PLANE-SINGLE-GROUP-BOUNDARY",
+            "JAC-PLANE-FIRST-EXCESS-PENCILS",
+            "JAC-PLANE-CONTRACTED-SHEET",
+            "JAC-PLANE-PAIRED-POLE-GROUPS",
+            "JAC-PLANE-COUPLED-SLICE-ROTATION",
+            "JAC-PLANE-PARTIAL-GCD-FOUR-NORMAL-FORM",
+            "JAC-PLANE-GGV-DIFFERENTIAL-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS",
+            "JAC-PLANE-SINGLE-PRIME-GRAPHS",
+            "SRC-GGV-FIBRE-EXACTNESS",
+            "JAC-PLANE-TOTAL-DEGREE-149",
+            "GAP-JAC-PLANE-PUNCTURED-EXCLUSION",
+            "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanePuncturedEnds.",
+              "nodes": [
+                "JAC-PLANE-PUNCTURED-ENDS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanePuncturedGraph.",
+              "nodes": [
+                "JAC-PLANE-PUNCTURED-GRAPH"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneSinglePrimeGraphs.",
+              "nodes": [
+                "JAC-PLANE-SINGLE-PRIME-GRAPHS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanePuncturedReciprocalForms.",
+              "nodes": [
+                "JAC-PLANE-PUNCTURED-RECIPROCAL-FORMS"
+              ]
+            },
+            {
+              "locator": "Open question PlanePuncturedExclusion.",
+              "nodes": [
+                "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
+          ],
+          "explanation": "A moving rational pencil tests conjugate separation at the two ends. The cofactor differential determines graph forms in the transverse chart. Reciprocal substitutions with polynomial descent give both implications for the two single-prime systems. Either global exclusion or first-excess exclusion would eliminate the remaining GGV indices."
         }
       ]
     },
