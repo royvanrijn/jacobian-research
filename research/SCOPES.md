@@ -69611,6 +69611,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof.
 
+### JONES-STRONG-INVERSION-CRITERION
+
+[An Alexander and stable Khovanov criterion for the unknot band](jones-unknot/STRONG_INVERSION_JONES.md)
+
+**Exact scope:** For a strong inversion of J, its zero-surgery branch link has the unlink Jones polynomial exactly when Δ″_J(1)=0 and the relative Euler polynomial S of Watson’s invariant equals (1+t+t²)(1−(−t)^d)/(1+t) up to a signed monomial, where d is the absolute value of S(−1). A nontrivial lift requires stable rank greater than d. Concatenation of preferred quotient tangles passes exactly when every factor passes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal derivation using the neighboring full twist and the graded multicurve pairing. Realization by a nontrivial lift remains open.
+
+### JONES-PRIME-LIFTS-THROUGH-NINE
+
+[No prime lift through nine crossings for the unknot band](jones-unknot/STRONG_INVERSION_JONES.md)
+
+**Exact scope:** No strong inversion on a nontrivial prime knot J of at most nine crossings in the cited tables gives the unlink Jones polynomial at zero surgery. The bound is on the lift J.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 replay. Of 84 braid closures, nine pass the Alexander test. All 15 remaining inversion grids fail. The published Khovanov complexes were not recomputed.
+
 ### JONES-EKT-BAND-EXCLUSION
 
 [Homology obstruction to unknot bands in the EKT families](jones-unknot/EKT_BAND_HOMOLOGY.md)
@@ -70022,6 +70050,7 @@ Tracked obligations from the catalogue:
 | MRC-TERNARY-AFFINE-PANEL-BOUND | claim | open / partial | For the original16 PDs,the stated full GL3(F3) rank-one base enumeration yields only principal admissible affine lifts; this excludes the specified27-point/homogeneous4 architecture,not larger fields/dimensions or actual cover ranks. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Complete ternary affine bases and new cover quotients |
 | MRC-THIRTEEN-POINT-HOMOLOGY-REPORT | claim | open / partial | The16 inequivalent point/dual covers have the stated integral homologies and maximal Betti gain4 away from13; direct characteristic13 cocycle dimension14 is below25.No exhaustion of every index13 subgroup or actual cover-rank bound follows. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Exact thirteen-point homology and characteristic-thirteen boundary |
 | MRC-WHITEHEAD-TORUS-APPLICATION | claim | open / partial | For the cited fixed untwisted Whitehead pattern and coprime2<=p<q,the companion torus peripheral family meets the preprint iterable-branch criterion and gives ar=mr=b=p*2^N on Wh^N(T(p,q)); not a new retained-panel knot equality. | [meridional-rank/representations/LITERATURE.tex](meridional-rank/representations/LITERATURE.tex): Actual peripheral curves for torus Whitehead iterates |
+| GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
 | GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
 | MRC-HYPERBOLIC-FIXED-TRIPLE-GENERATES-ALL-LARGE-CONE-ORDERS | claim | open / partial | For a fixed triple of positive meridians in the same hyperbolic classical knot group, its image generates G/⟪μ^n⟫ for every sufficiently large integer n. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Other cone orders and finite-index subgroups, separability criterion for all sufficiently large orders |
 | MRC-HYPERBOLIC-FIXED-TRIPLE-GENERATES-ALL-LARGE-FACTORIAL-CONE-ORDERS | claim | open / partial | For a fixed triple of positive meridians in the same hyperbolic classical knot group, its image generates G/⟪μ^(n!)⟫ for every sufficiently large n. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Other cone orders and finite-index subgroups, separability criterion for sufficiently large factorial orders |

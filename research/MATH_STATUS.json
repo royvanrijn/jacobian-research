@@ -98320,6 +98320,42 @@
           "graph_scope_note": "A nonsplit oriented two-component link with the unlink Jones polynomial admitting an oriented band to the unknot gives a Jones counterexample of unknotting number one and infinitely many distinct unit-Jones full-twist bandings. Its double branched cover is zero surgery on a knot in S³. Conversely, a counterexample of unknotting number one has such a nonsplit smoothing."
         },
         {
+          "id": "JONES-STRONG-INVERSION-CRITERION",
+          "title": "An Alexander and stable Khovanov criterion for the unknot band",
+          "state": "proved",
+          "scope": "For a strong inversion of J, its zero-surgery branch link has the unlink Jones polynomial exactly when Δ″_J(1)=0 and the relative Euler polynomial S of Watson’s invariant equals (1+t+t²)(1−(−t)^d)/(1+t) up to a signed monomial, where d is the absolute value of S(−1). A nontrivial lift requires stable rank greater than d. Concatenation of preferred quotient tangles passes exactly when every factor passes.",
+          "canonical_source": "jones-unknot/STRONG_INVERSION_JONES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal derivation using the neighboring full twist and the graded multicurve pairing. Realization by a nontrivial lift remains open.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a strong inversion of J, its zero-surgery branch link has the unlink Jones polynomial exactly when Δ″_J(1)=0 and the relative Euler polynomial S of Watson’s invariant equals (1+t+t²)(1−(−t)^d)/(1+t) up to a signed monomial, where d is the absolute value of S(−1). A nontrivial lift requires stable rank greater than d. Concatenation of preferred quotient tangles passes exactly when every factor passes."
+        },
+        {
+          "id": "JONES-PRIME-LIFTS-THROUGH-NINE",
+          "title": "No prime lift through nine crossings for the unknot band",
+          "state": "proved",
+          "scope": "No strong inversion on a nontrivial prime knot J of at most nine crossings in the cited tables gives the unlink Jones polynomial at zero surgery. The bound is on the lift J.",
+          "canonical_source": "jones-unknot/STRONG_INVERSION_JONES.md",
+          "checker": "jones-unknot/verify_strong_inversions.py",
+          "artifact_hash": "sha256:f90c16cd88cbbcb26426f57bebd305fd00a571cf096186373fe87f8400101379",
+          "evidence": [],
+          "proof_type": "exact Taylor arithmetic and Euler sums from published grading tables",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 replay. Of 84 braid closures, nine pass the Alexander test. All 15 remaining inversion grids fail. The published Khovanov complexes were not recomputed.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "No strong inversion on a nontrivial prime knot J of at most nine crossings in the cited tables gives the unlink Jones polynomial at zero surgery. The bound is on the lift J."
+        },
+        {
           "id": "JONES-EKT-BAND-EXCLUSION",
           "title": "Homology obstruction to unknot bands in the EKT families",
           "state": "proved",
@@ -389798,6 +389834,79 @@
         ]
       },
       {
+        "id": "JONES-NEIGHBOR-CASSON-JET",
+        "kind": "source",
+        "title": "Casson derivative of the neighboring band knot",
+        "scope": "In the preferred framing, the normalized through coefficient a has a(−1)=1 and a′(−1)=0. The absolute value of a″(−1) is twelve times the absolute value of Δ″_J(1).",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+            "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+            "locator": "The lift and the normalization and Casson information at the neighboring knot"
+          }
+        ]
+      },
+      {
+        "id": "JONES-STABLE-EULER-FORMULA",
+        "kind": "source",
+        "title": "Stable Euler polynomial from the normalized tangle bracket",
+        "scope": "With k the signed rational slope, S equals (1+t+t²)(a−(−t)^k)/(1+t) up to a signed monomial. The absolute evaluation at −1 is the absolute slope.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+            "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+            "locator": "Extracting the relative Euler polynomial, equations (5) and (6)"
+          }
+        ]
+      },
+      {
+        "id": "JONES-STABLE-RANK-OBSTRUCTION",
+        "kind": "source",
+        "title": "Stable rank when the Alexander coefficient vanishes",
+        "scope": "For a nontrivial strongly invertible J with Δ″_J(1)=0, no nonzero integral surgery is an L-space and the stable rank exceeds the absolute rational slope.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+            "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+            "locator": "What nonzero stable homology would have to do"
+          }
+        ]
+      },
+      {
+        "id": "JONES-PRIME-LIFT-GRIDS",
+        "kind": "source",
+        "title": "Burau and KWZ computations for prime lifts through nine crossings",
+        "scope": "The 84 retained words give nine zero quadratic Conway coefficients and the associated 15 KWZ grading grids give nonzero Euler spans exceeding the absolute slopes plus one.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+            "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+            "locator": "Finite search and replay"
+          },
+          {
+            "path": "jones-unknot/verify_strong_inversions.py",
+            "sha256": "f90c16cd88cbbcb26426f57bebd305fd00a571cf096186373fe87f8400101379",
+            "locator": "BRAIDS and GRIDS, a2, euler and main"
+          }
+        ]
+      },
+      {
         "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
         "kind": "claim",
         "title": "Counterexample to exceptional clasp collapse",
@@ -494793,6 +494902,26 @@
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
             "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "PrimeBasisDichotomy at L=12"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-JONES-STRONG-INVERSION-REALIZATION",
+        "kind": "gap",
+        "title": "Realization of the stable Euler cancellation by a nontrivial lift",
+        "scope": "Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0.",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+            "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+            "locator": "Remaining question"
           }
         ],
         "gap_kind": "mathematical",
@@ -712933,6 +713062,37 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-JONES-STRONG-INVERSION-CRITERION",
+        "premises": [
+          "JONES-NEIGHBOR-CASSON-JET",
+          "JONES-STABLE-EULER-FORMULA",
+          "JONES-STABLE-RANK-OBSTRUCTION"
+        ],
+        "conclusion": "JONES-STRONG-INVERSION-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+          "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+          "locator": "Recovering the shift and proving the criterion through Concatenation cannot hide a failing factor"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-PRIME-LIFTS-THROUGH-NINE",
+        "premises": [
+          "JONES-STRONG-INVERSION-CRITERION",
+          "JONES-PRIME-LIFT-GRIDS"
+        ],
+        "conclusion": "JONES-PRIME-LIFTS-THROUGH-NINE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+          "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+          "locator": "Finite search and replay, required versus observed spans"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-JONES-EKT-BAND-EXCLUSION",
         "premises": [
           "JONES-UNKNOT-BAND-SKEIN-TRANSFER",
@@ -877083,7 +877243,8 @@
         "id": "JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND",
         "members": [
           "GAP-JONES-UNKNOTTING-NUMBER-ONE",
-          "GAP-JONES-NONSPLIT-UNKNOT-BAND"
+          "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+          "GAP-JONES-STRONG-INVERSION-REALIZATION"
         ],
         "directions": [
           {
@@ -877113,6 +877274,38 @@
               "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
               "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
               "locator": "From an oriented band to a Jones counterexample, oriented smoothing and the split-band theorem"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "BAND-TO-STRONG-LIFT",
+            "premises": [
+              "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+              "JONES-STRONG-INVERSION-CRITERION",
+              "JONES-UNKNOT-BAND-SKEIN-TRANSFER"
+            ],
+            "conclusion": "GAP-JONES-STRONG-INVERSION-REALIZATION",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+              "locator": "The lift and the normalization and Recovering the shift and proving the criterion. Take the branched cover of the band exterior and apply the forward criterion"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "STRONG-LIFT-TO-BAND",
+            "premises": [
+              "GAP-JONES-STRONG-INVERSION-REALIZATION",
+              "JONES-STRONG-INVERSION-CRITERION",
+              "JONES-UNKNOT-BAND-SKEIN-TRANSFER"
+            ],
+            "conclusion": "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+              "locator": "The lift and the normalization and Recovering the shift and proving the criterion. Use the converse criterion and the splitting disk obstruction for a nontrivial lift"
             },
             "dependency_coverage": "partial"
           }
@@ -937771,6 +937964,251 @@
           "verification_basis": "Read the theorem and hypotheses for length 41 and three negative full twists. No computation from that proof is assumed."
         },
         {
+          "id": "REF-JONES-GREENE-WATSON",
+          "title": "Turaev torsion, definite 4-manifolds, and quasi-alternating knots",
+          "title_status": "source_title",
+          "citation": "Joshua Evan Greene and Liam Watson, arXiv:1106.5559v1, Theorem 13 quoting Mullins, Theorem 5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1106.5559#page=6"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Casson information at the neighboring knot",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-NEIGHBOR-CASSON-JET"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the Walker normalization and the nonzero determinant hypothesis at the neighboring knot."
+        },
+        {
+          "id": "REF-JONES-NI-ZHANG",
+          "title": "Finite Dehn surgeries on knots in S³",
+          "title_status": "source_title",
+          "citation": "Yi Ni and Xingru Zhang, arXiv:1607.05685v1, equation (6.2).",
+          "urls": [
+            "https://arxiv.org/pdf/1607.05685#page=22"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Casson information at the neighboring knot",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-NEIGHBOR-CASSON-JET"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the general surgery formula with symmetric Alexander polynomial, numerator one and denominator of absolute value two."
+        },
+        {
+          "id": "REF-JONES-RAVELOMANANA",
+          "title": "Exceptional cosmetic surgeries on S³",
+          "title_status": "source_title",
+          "citation": "Huygens C. Ravelomanana, arXiv:1505.00238v1, proof of Corollary 5.9.",
+          "urls": [
+            "https://arxiv.org/pdf/1505.00238#page=21"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Casson information at the neighboring knot",
+              "role": "context",
+              "nodes": [
+                "JONES-NEIGHBOR-CASSON-JET"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The displayed computation is for unit surgery. The rational slope uses Ni and Zhang instead."
+        },
+        {
+          "id": "REF-JONES-WATSON-KAPPA",
+          "title": "Khovanov homology and the symmetry group of a knot",
+          "title_status": "source_title",
+          "citation": "Liam Watson, arXiv:1311.1085v4, Theorem 1, Proposition 9, §§1–3 and Lemma 13.",
+          "urls": [
+            "https://arxiv.org/pdf/1311.1085"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "The lift and the normalization and Extracting the relative Euler polynomial",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-STABLE-EULER-FORMULA",
+                "JONES-STRONG-INVERSION-CRITERION",
+                "GAP-JONES-STRONG-INVERSION-REALIZATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the quotient correspondence, the degree shifts of the positive resolutions and the vanishing criterion for the vector space."
+        },
+        {
+          "id": "REF-JONES-KWZ-INVERSIONS",
+          "title": "Khovanov homology and strong inversions",
+          "title_status": "source_title",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, Open Book Series 5 (2022), §1, Example 2.2, Theorems 3.1–3.2, Lemma 3.6, Table 1 and §4.",
+          "urls": [
+            "https://msp.org/obs/2022/5-1/obs-v5-n1-p10-p.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Extracting the relative Euler polynomial and Finite search and replay",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-STABLE-EULER-FORMULA",
+                "JONES-PRIME-LIFT-GRIDS",
+                "JONES-STRONG-INVERSION-CRITERION",
+                "JONES-STABLE-RANK-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the decomposition, resolution maps and rank formula. Inspected Table 1 and the 15 survivor grids from the published paper. No recomputation of curve complexes."
+        },
+        {
+          "id": "REF-JONES-KWZ-PAIRING",
+          "title": "Immersed curves in Khovanov homology",
+          "title_status": "source_title",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:1910.14584v2, Theorem 1.9 and Example 6.6.",
+          "urls": [
+            "https://arxiv.org/pdf/1910.14584"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Extracting the relative Euler polynomial",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-STABLE-EULER-FORMULA"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the bigraded pairing up to shifts and the rational-tangle curve description."
+        },
+        {
+          "id": "REF-JONES-KRCATOVICH",
+          "title": "A restriction on the Alexander polynomials of L-space knots",
+          "title_status": "source_title",
+          "citation": "David Krcatovich, arXiv:1408.3886v1, Corollary 1.2, Remark 1.3 and (5).",
+          "urls": [
+            "https://arxiv.org/pdf/1408.3886"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "What nonzero stable homology would have to do",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-STABLE-RANK-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked alternating nonzero coefficients, the mirror case and the top exponent equal to genus."
+        },
+        {
+          "id": "REF-JONES-OS-BRANCHED",
+          "title": "On the Heegaard Floer homology of branched double-covers",
+          "title_status": "source_title",
+          "citation": "Peter Ozsváth and Zoltán Szabó, arXiv:math/0309170v1, Corollary 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0309170"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "What nonzero stable homology would have to do",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-STABLE-RANK-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the determinant, hat Floer rank and reduced Khovanov rank inequalities over the field of two elements."
+        },
+        {
+          "id": "REF-JONES-KOHLI-BURAU",
+          "title": "On the Links-Gould invariant and the square of the Alexander polynomial",
+          "title_status": "source_title",
+          "citation": "Ben-Michael Kohli, arXiv:1506.05912v2, Definitions 1.1–1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1506.05912"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Finite search and replay, Alexander screen",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-PRIME-LIFT-GRIDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the unreduced generator, quotient by the invariant line and determinant normalization."
+        },
+        {
+          "id": "REF-JONES-KNOTINFO",
+          "title": "KnotInfo: Table of Knots",
+          "title_status": "source_title",
+          "citation": "Charles Livingston and Allison H. Moore, KnotInfo, complete data workbook, columns A, AS and BU, prime entries through nine crossings.",
+          "urls": [
+            "https://knotinfo.org/homelinks/database_download.php"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "database",
+          "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "Finite search and replay, Alexander screen",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-PRIME-LIFT-GRIDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the records directly. The checker retains the braid words and expected coefficients. The note records the digest of the workbook."
+        },
+        {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
           "title": "State models and the Jones polynomial",
           "title_status": "source_title",
@@ -937782,6 +938220,15 @@
           "identifiers": {},
           "resource_type": "paper",
           "uses": [
+            {
+              "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+              "locator": "The lift and the normalization, equation (2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-NEIGHBOR-CASSON-JET",
+                "JONES-STABLE-EULER-FORMULA"
+              ]
+            },
             {
               "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
               "locator": "A necessary trace equation, normalized bracket",
@@ -1210040,6 +1210487,24 @@
           ]
         },
         {
+          "path": "jones-unknot/STRONG_INVERSION_JONES.md",
+          "sha256": "675686ea17522dfdc9bb477f6f2b6a147d9094b10a789bdde0267f524888871a",
+          "role": "proof",
+          "explanation": "Surgery and stable Euler criterion, rank and product obstructions and a search of prime lifts through nine crossings.",
+          "claims": [
+            "JONES-STRONG-INVERSION-CRITERION",
+            "JONES-NEIGHBOR-CASSON-JET",
+            "JONES-STABLE-EULER-FORMULA",
+            "JONES-STABLE-RANK-OBSTRUCTION",
+            "JONES-PRIME-LIFTS-THROUGH-NINE",
+            "JONES-PRIME-LIFT-GRIDS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-STRONG-INVERSION-REALIZATION"
+          ]
+        },
+        {
           "path": "jones-unknot/jones_fifth_orbits.cpp",
           "sha256": "1801399d7daf065cc0a64f7f2e7841c8303793a54870b37057a32bee6089a26f",
           "role": "evidence",
@@ -1210079,6 +1210544,18 @@
           "explanation": "Planar closure trace verification and finite Hermitian frame and direction counts.",
           "claims": [
             "JONES-FIFTH-HEIGHT-REDUCTION"
+          ],
+          "dependencies": [],
+          "gaps": []
+        },
+        {
+          "path": "jones-unknot/verify_strong_inversions.py",
+          "sha256": "f90c16cd88cbbcb26426f57bebd305fd00a571cf096186373fe87f8400101379",
+          "role": "evidence",
+          "explanation": "Closure words and grading grids with exact Burau coefficients and signed Euler supports.",
+          "claims": [
+            "JONES-PRIME-LIFT-GRIDS",
+            "JONES-PRIME-LIFTS-THROUGH-NINE"
           ],
           "dependencies": [],
           "gaps": []
