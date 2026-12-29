@@ -63345,6 +63345,91 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SLICE-GENUS-BOUNDS",
+          "title": "Genus bounds for intermediate plane Keller slices by rotation at infinity",
+          "scope": "In a complex plane Keller pair with reduced degree ratio deg A / deg B = p/q, q≥2, each nontrivial intermediate slice over C(B) has q≤4g+2 and (q−1)(r−2)≤2g for genus g and r poles. For r≥2 one has q≤4g. For q>g+1 all q m_i / gcd(p,m_i) coincide and satisfy the corresponding bound. Genus one requires a reducible finite B-fibre, two to four poles and some order below p/q.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+          "title": "Five necessary elliptic pole profiles in the full plane field",
+          "scope": "For a complex plane Keller pair with N>1 sheets, after reducing deg A / deg B = p/q to a nonintegral ratio, a genus-one B-slice of C(x,y) requires q=2 or 3 and one of the five pole profiles in PlaneEllipticPoleProfiles, with the exact coefficient degrees there. In particular N≥7 in genus one. At N=6 every full target coordinate slice has genus at least two and finite ramification sum at least nine.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+          "title": "Degree bounds for expansions of slice differentials at every pole",
+          "scope": "In the setting of PlaneSliceGenusBounds a simultaneous basis of holomorphic differentials on the intermediate slice has the form U dA with U polynomial on the affine plane. At A=z_i^(-m_i) its nonzero coefficients of z_i^(k−1) dz_i are polynomials in B of degree strictly below pk/(q m_i), with the residue relations (4).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SLICE-ROTATION",
+          "title": "Cyclic actions on capped surfaces in a moving target coordinate slice",
+          "scope": "For the intermediate slices of PlaneSliceGenusBounds, rotation of the critical value groups gives the capped surfaces, pole multipliers, opposite pole permutation and genus formula (7)–(8). The action need not extend to an automorphism of the original compact slice.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SMALL-POLE-COMPANIONS",
+          "title": "Companion poles forced by a small pole of a plane Keller component",
+          "scope": "In the full field of a complex plane Keller pair with reduced nonintegral degree ratio p/q, every pole of A on a general B-slice of order below p/q belongs to a disjoint group (9) with orders pθ/s and j copies of pθ, where s divides p, s>qθ and 1+sj=qk. The opposite slice has pk/s corresponding poles of order qθ.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -63516,7 +63601,8 @@
         "After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.",
         "A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.",
         "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.",
-        "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity."
+        "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
+        "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -555223,7 +555309,7 @@
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "For the implicit equation of the images of general linear source fibres, compare the moving branches at infinity with the genus of the slices in independent polynomial target coordinates. The sphere argument requires genus zero in a target slice."
+        "next_action": "In the source-line case apply the bounds of PlaneSliceGenusBounds and the five necessary full elliptic profiles. In higher genus control horizontal zeros of the polynomial multipliers U in PlaneSliceDifferentialJets or the surfaces over the deleted disks in PlaneSliceRotation."
       },
       {
         "id": "EXT-ARITH-LEHMER-LEVEL-EIGHT",
@@ -555432,6 +555518,101 @@
         ],
         "gap_kind": "verification",
         "next_action": "Reconstruct the integral coefficient inclusion and the two directions of (33), then verify the Chern class and general sections arguments, including the passage to a family."
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
+        "title": "Evidence for genus bounds for intermediate plane Keller slices by rotation at infinity",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In a complex plane Keller pair with reduced degree ratio deg A / deg B = p/q, q≥2, each nontrivial intermediate slice over C(B) has q≤4g+2 and (q−1)(r−2)≤2g for genus g and r poles. For r≥2 one has q≤4g. For q>g+1 all q m_i / gcd(p,m_i) coincide and satisfy the corresponding bound. Genus one requires a reducible finite B-fibre, two to four poles and some order below p/q.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "locator": "Theorem PlaneSliceGenusBounds."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+        "title": "Evidence for five necessary elliptic pole profiles in the full plane field",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair with N>1 sheets, after reducing deg A / deg B = p/q to a nonintegral ratio, a genus-one B-slice of C(x,y) requires q=2 or 3 and one of the five pole profiles in PlaneEllipticPoleProfiles, with the exact coefficient degrees there. In particular N≥7 in genus one. At N=6 every full target coordinate slice has genus at least two and finite ramification sum at least nine.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "locator": "Theorem PlaneEllipticPoleProfiles."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+        "title": "Evidence for degree bounds for expansions of slice differentials at every pole",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the setting of PlaneSliceGenusBounds a simultaneous basis of holomorphic differentials on the intermediate slice has the form U dA with U polynomial on the affine plane. At A=z_i^(-m_i) its nonzero coefficients of z_i^(k−1) dz_i are polynomials in B of degree strictly below pk/(q m_i), with the residue relations (4).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "locator": "Proposition PlaneSliceDifferentialJets."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SLICE-ROTATION",
+        "title": "Evidence for cyclic actions on capped surfaces in a moving target coordinate slice",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the intermediate slices of PlaneSliceGenusBounds, rotation of the critical value groups gives the capped surfaces, pole multipliers, opposite pole permutation and genus formula (7)–(8). The action need not extend to an automorphism of the original compact slice.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "locator": "Lemma PlaneSliceRotation."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SMALL-POLE-COMPANIONS",
+        "title": "Evidence for companion poles forced by a small pole of a plane Keller component",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the full field of a complex plane Keller pair with reduced nonintegral degree ratio p/q, every pole of A on a general B-slice of order below p/q belongs to a disjoint group (9) with orders pθ/s and j copies of pθ, where s divides p, s>qθ and 1+sj=qk. The opposite slice has pk/s corresponding poles of order qθ.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "locator": "Lemma PlaneSmallPoleCompanions."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -857104,6 +857285,87 @@
           "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
           "locator": "W22 (40), preserving the exceptional component, generation by two label differences and relative smooth input"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SLICE-GENUS-BOUNDS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+          "JAC-PLANE-SLICE-ROTATION"
+        ],
+        "conclusion": "JAC-PLANE-SLICE-GENUS-BOUNDS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "locator": "Theorem PlaneSliceGenusBounds."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+          "JAC-PLANE-SLICE-GENUS-BOUNDS",
+          "JAC-PLANE-SMALL-POLE-COMPANIONS",
+          "JAC-PLANE-SLICE-ROTATION"
+        ],
+        "conclusion": "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "locator": "Theorem PlaneEllipticPoleProfiles."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "locator": "Proposition PlaneSliceDifferentialJets."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SLICE-ROTATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SLICE-ROTATION",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-SLICE-ROTATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "locator": "Lemma PlaneSliceRotation."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SMALL-POLE-COMPANIONS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SMALL-POLE-COMPANIONS",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-SMALL-POLE-COMPANIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "locator": "Lemma PlaneSmallPoleCompanions."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -934765,6 +935027,14 @@
               "nodes": [
                 "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+              "locator": "The other poles forced by a small pole, comparison with Proposition 3.13(2) and Lemma 3.14",
+              "nodes": [
+                "JAC-PLANE-SMALL-POLE-COMPANIONS"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -1004152,6 +1004422,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-JC2-KULKARNI-WIMAN-1991",
+          "title": "A note on Wiman and Accola–Maclachlan surfaces",
+          "citation": "Ravi S. Kulkarni, Annales Academiae Scientiarum Fennicae, Series A I Mathematica 16 (1991), 83–94, §1.",
+          "identifiers": {},
+          "urls": [
+            "https://www.acadsci.fi/mathematica/Vol16/vol16pp083-094.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+              "locator": "Genus and fixed points, comparison with the cyclic order bound recalled in §1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SLICE-GENUS-BOUNDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the statement of the classical Wiman bound for genus at least two in the introduction. The fixed point estimates needed here, including genus one and the improvement for two fixed points, are proved in the note."
         }
       ],
       "internal_citations": [
@@ -1379369,6 +1379662,66 @@
           ],
           "statements": [],
           "explanation": "Closure in Eisenstein coordinates and exact tests of the orbit, ramification counts and trace matrix. No geometric or cycle test."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
+          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SLICE-GENUS-BOUNDS",
+            "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+            "JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+            "JAC-PLANE-SLICE-ROTATION",
+            "JAC-PLANE-SMALL-POLE-COMPANIONS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
+            "JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+            "JAC-PLANE-SLICE-ROTATION",
+            "EVIDENCE-JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+            "JAC-PLANE-SLICE-GENUS-BOUNDS",
+            "JAC-PLANE-SMALL-POLE-COMPANIONS",
+            "EVIDENCE-JAC-PLANE-SLICE-DIFFERENTIAL-JETS",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SLICE-POLES",
+            "EVIDENCE-JAC-PLANE-SLICE-ROTATION",
+            "EVIDENCE-JAC-PLANE-SMALL-POLE-COMPANIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneSliceGenusBounds.",
+              "nodes": [
+                "JAC-PLANE-SLICE-GENUS-BOUNDS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneEllipticPoleProfiles.",
+              "nodes": [
+                "JAC-PLANE-ELLIPTIC-POLE-PROFILES"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneSliceDifferentialJets.",
+              "nodes": [
+                "JAC-PLANE-SLICE-DIFFERENTIAL-JETS"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneSliceRotation.",
+              "nodes": [
+                "JAC-PLANE-SLICE-ROTATION"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneSmallPoleCompanions.",
+              "nodes": [
+                "JAC-PLANE-SMALL-POLE-COMPANIONS"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Adjunction, coefficient estimates and a cyclic action on capped surfaces give genus bounds for all intermediate slices. An additional Puiseux orbit calculation restricts the elliptic case for the full source. The application to rational members leaves unrestricted selection open."
         }
       ]
     },

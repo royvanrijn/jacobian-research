@@ -34295,6 +34295,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 
+**Authored scope assessment:** Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
+
 ### JACOBIAN-MONODROMY
 
 [Generic monodromy and affine inertia](jacobian/monodromy-theory/THEORY.md)
@@ -42826,6 +42828,76 @@ Tracked obligations from the catalogue:
 [Rational families selected by linear source coordinates and plane inversion](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
 
 **Exact scope:** Complex JC2 is equivalent to excluding selections of order greater than one for all geometrically integral rational general members of degree at least two. It suffices to handle the stated polynomial parametrizations selected by a linear source coordinate and passing both necessary tests. This exclusion remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SLICE-GENUS-BOUNDS
+
+[Genus bounds for intermediate plane Keller slices by rotation at infinity](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md)
+
+**Exact scope:** In a complex plane Keller pair with reduced degree ratio deg A / deg B = p/q, q≥2, each nontrivial intermediate slice over C(B) has q≤4g+2 and (q−1)(r−2)≤2g for genus g and r poles. For r≥2 one has q≤4g. For q>g+1 all q m_i / gcd(p,m_i) coincide and satisfy the corresponding bound. Genus one requires a reducible finite B-fibre, two to four poles and some order below p/q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-ELLIPTIC-POLE-PROFILES
+
+[Five necessary elliptic pole profiles in the full plane field](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md)
+
+**Exact scope:** For a complex plane Keller pair with N>1 sheets, after reducing deg A / deg B = p/q to a nonintegral ratio, a genus-one B-slice of C(x,y) requires q=2 or 3 and one of the five pole profiles in PlaneEllipticPoleProfiles, with the exact coefficient degrees there. In particular N≥7 in genus one. At N=6 every full target coordinate slice has genus at least two and finite ramification sum at least nine.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SLICE-DIFFERENTIAL-JETS
+
+[Degree bounds for expansions of slice differentials at every pole](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md)
+
+**Exact scope:** In the setting of PlaneSliceGenusBounds a simultaneous basis of holomorphic differentials on the intermediate slice has the form U dA with U polynomial on the affine plane. At A=z_i^(-m_i) its nonzero coefficients of z_i^(k−1) dz_i are polynomials in B of degree strictly below pk/(q m_i), with the residue relations (4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SLICE-ROTATION
+
+[Cyclic actions on capped surfaces in a moving target coordinate slice](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md)
+
+**Exact scope:** For the intermediate slices of PlaneSliceGenusBounds, rotation of the critical value groups gives the capped surfaces, pole multipliers, opposite pole permutation and genus formula (7)–(8). The action need not extend to an automorphism of the original compact slice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SMALL-POLE-COMPANIONS
+
+[Companion poles forced by a small pole of a plane Keller component](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md)
+
+**Exact scope:** In the full field of a complex plane Keller pair with reduced nonintegral degree ratio p/q, every pole of A on a general B-slice of order below p/q belongs to a disjoint group (9) with orders pθ/s and j copies of pθ, where s divides p, s>qθ and 1+sj=qk. The opposite slice has pk/s corresponding poles of order qθ.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

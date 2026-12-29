@@ -618,6 +618,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Splitting of the parameter equation at infinity | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
 | Geometric selection descends for rational members of bounded degree | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
 | Rational families selected by linear source coordinates and plane inversion | Internal result | proved | [Source](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) |
+| Genus bounds for intermediate plane Keller slices by rotation at infinity | Internal result | proved | [Source](monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) |
+| Five necessary elliptic pole profiles in the full plane field | Internal result | proved | [Source](monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) |
+| Degree bounds for expansions of slice differentials at every pole | Internal result | proved | [Source](monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) |
+| Cyclic actions on capped surfaces in a moving target coordinate slice | Internal result | proved | [Source](monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) |
+| Companion poles forced by a small pole of a plane Keller component | Internal result | proved | [Source](monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) |
 
 **Computed obligations:** 35 unresolved; 18 resolved within their exact scope.
 
@@ -665,6 +670,7 @@ Scope limits:
 - A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 - On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
 - Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
+- Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 
 Tracked obligations (computed states):
 

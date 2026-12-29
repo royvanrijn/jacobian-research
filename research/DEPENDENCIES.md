@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23824 claim/source nodes, 18900 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 935; proved: 22565.
+The graph contains 23834 claim/source nodes, 18905 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 935; proved: 22575.
 
 The complete endpoint inventory contains 1139 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3327,6 +3327,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 
+**Authored scope assessment:** Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [JACOBIAN-MONODROMY](jacobian/monodromy-theory/THEORY.md) | proved | partial | none in declared routes |
@@ -3939,6 +3941,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-PARAMETER-AT-INFINITY](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-RATIONAL-MEMBER-DESCENT](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-RATIONAL-MEMBER-REDUCTION](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SLICE-GENUS-BOUNDS](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-ELLIPTIC-POLE-PROFILES](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SLICE-DIFFERENTIAL-JETS](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SLICE-ROTATION](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SMALL-POLE-COMPANIONS](jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4482,7 +4489,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1699 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1709 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
