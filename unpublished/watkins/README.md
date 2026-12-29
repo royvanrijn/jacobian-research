@@ -2,7 +2,7 @@
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Review record](metadata.json) · [Table generator](verification/verify.py) · [Lean](lean/Watkins.lean)
 
-This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. For rational two-torsion [Theorems 14.2 and 14.3](watkins.pdf#page=102) adapt [Tang's method](https://hexagonmath.org/pdf/2611.00285v1) at all conductors. The rank corollary no longer assumes Tang's rank theorem. The mathematical review is incomplete. No external review or independent replay has been recorded.
+This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. For rational two-torsion [Theorems 14.2 and 14.3](watkins.pdf#page=106) adapt [Tang's method](https://hexagonmath.org/pdf/2611.00285v1) at all conductors. The rank corollary no longer assumes Tang's rank theorem. The mathematical review is incomplete. No external review or independent replay has been recorded.
 
 ## Comparison with Patrick Allen
 
@@ -134,13 +134,21 @@ Three details matter for review. In the type-one model the uniformizer generates
 | Induced from a quadratic field | Use arithmetic Frobenius and the principal ray relation. [Hecke–Shimura](https://arxiv.org/pdf/math/0511228v5#page=3) gives the weight-two form and the weight-three form from the square of the same ideal character. Compare Kato (13.13.1) at geometric Frobenius before taking the dual in the adjoint. |
 | Absolutely irreducible at two, outside the induced case | Apply Lemma 11.4 to the component through the point. In (Prod) take a simple **quotient** on compact modules. A lattice map containing a fixed multiple of its target lets a nonzero tensor of smooth vectors give a nonzero eigenfunction. |
 | Nonsplit extension at two, outside the induced case | Use the same component and compact quotient as at irreducible points. The wrong inducing order would give an invariant complementary eigenline by [(Line)](watkins.pdf#page=91). This covers the noncrystalline multiplicative points. |
-| Direct sum at two, outside the induced case | Both eigenlines are already invariant. Only here invoke [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3) on the dual, which is ordinary and potentially crystalline. |
+| Direct sum at two, outside the induced case | Both lines pass (Line) at the point. Apply it on a [truncated curve](watkins.pdf#page=93) to force a simultaneous smooth quotient. This replaces the appeal to an ordinary modularity theorem. |
 
 ### How to check the subline
 
 The [subline argument](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#modularity-at-the-coefficient-points) starts with one lower disk in the second induction in [PT Corollary 6.10](https://arxiv.org/pdf/2104.08948v2#page=29). On [p. 90](watkins.pdf#page=90) correct the sum on each fine orbit by changing just one value. The size of the correction tends to zero because the ratio of orbit lengths is a growing power of two. Apply the integral projection to the unit part of \(U\) after this correction.
 
-On [p. 91](watkins.pdf#page=91) a unit eigenvalue \(u\) gives the **second** character of the lower Borel the value \(u/2\). This slope makes the corresponding Weil line admissible in (Order). On the untwisted global parameter this gives the subcharacter on inertia. The four terms after (Line) preserve the integral lattice, so the trace identity passes to the limit even though the character varies. The test only excludes the unwanted order when the extension is nonsplit.
+On [p. 91](watkins.pdf#page=91) a unit eigenvalue \(u\) gives the **second** character of the lower Borel the value \(u/2\). This slope makes the corresponding Weil line admissible in (Order). On the untwisted global parameter this gives the subcharacter on inertia. The four terms after (Line) preserve the integral lattice, so the trace identity passes to the limit even though the character varies. At a nonsplit point this excludes the unwanted order immediately.
+
+### Why one more power matters
+
+At a split point use [pp. 91–94](watkins.pdf#page=91). Choose a Hecke curve with irreducible generic restriction at each dyadic place. Diagonalize inertia over \(K[[u]]\) and let \(k\) be the least order of an upper right entry. The second line is invariant modulo \(u^k\). It fails to lift modulo \(u^{k+1}\), but the lower diagonal entry still defines a character since the lower left entries vanish at the point.
+
+The two actions in (Arrows) have the same trace. The compact lattice could still have a nonzero upper arrow modulo \(u\). Its row would give a quotient by this character modulo \(u^{k+1}\). The [proof of Paškūnas–Tung Proposition 6.9 on p. 28](https://arxiv.org/pdf/2104.08948v2#page=28) reads the second inducing character times the cyclotomic character. Check that order on the compact dual, then check it on truncated measures. This lets (Line) force the impossible lift. Thus the upper arrows vanish at the point and the simultaneous first sign is a quotient. The proof needs just one such quotient.
+
+For independent review, check that the noncharacter idempotent generates by [strong approximation](https://jvoight.github.io/quat-book.pdf#page=493), that the passage from scalar specializations to measures keeps the full character and that evaluation at the identity of the other local algebra detects every scalar after passing back through (Prod).
 
 For principal series the formula \(\max(0,j+1-c(\alpha)-c(\beta))\) in Section 9 gives both Hom counts. Run the finite check with
 
@@ -175,9 +183,9 @@ Among 29,338 curves, 2,014 have \(u\) above rank. The 484 with \(u=n-1\) above r
 
 ## Rational two-torsion at nonsquarefree level
 
-[Theorem 14.3](watkins.pdf#page=105) gives rank divisibility for all targets with rational two-torsion and \(u\le v_2(m_E)\) when \(L(E,1)=0\) or at least two odd primes are additive. The real sign in the two descents restricts the twists to positive discriminants. A real self-twist would give a nonzero anti-invariant real endomorphism. The sum of the forms gains one factor of two per dimension of the twist space.
+[Theorem 14.3](watkins.pdf#page=109) gives rank divisibility for all targets with rational two-torsion and \(u\le v_2(m_E)\) when \(L(E,1)=0\) or at least two odd primes are additive. The real sign in the two descents restricts the twists to positive discriminants. A real self-twist would give a nonzero anti-invariant real endomorphism. The sum of the forms gains one factor of two per dimension of the twist space.
 
-[Section 14.6](watkins.pdf#page=108) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
+[Section 14.6](watkins.pdf#page=111) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
 
 ~~~sh
 python3 -B verification/nonsquarefree.py
@@ -367,7 +375,7 @@ On [p. 81](watkins.pdf#page=81) `tameMinors` checks the determinant and commutat
 
 The next calculation on [p. 83](watkins.pdf#page=83) uses `inertiaTraceIdeal`. Over a commutative ring, if the matrices \(B_j\) span the matrix algebra, the ideal generated by \(\operatorname{tr}(AB_j)\) equals the ideal of the entries of \(A\). At each auxiliary inertia element take \(A=r(\tau)-1\). This checks recovery of the unramified equations including nilpotents. The paper proves that four lifted matrices span.
 
-For (Line) the lemma `lineTrace` expands the trace of the product with the two scalar differences over any commutative ring. The lemma `inertiaEigenspace` takes as input this trace identity against a spanning family, the conjugacy equations and distinct scalars. It proves stability of the first eigenspace in any finite dimension. The dimension-two eigenspace calculation and the analytic argument giving the identities remain in the paper.
+For (Line) the lemma `lineTrace` expands the trace of the product with the two scalar differences over any commutative ring. The lemma `inertiaEigenspace` takes as input this trace identity against a spanning family, the conjugacy equations and two scalars whose difference is a unit. This allows the truncated rings in (Arrows). It proves stability of the first eigenspace in any finite dimension. The dimension-two eigenspace calculation and the analytic argument giving the identities remain in the paper.
 
 For Section 13 the two differences of parameters are assumed to form a regular sequence. Lean proves every anti-invariant vanishing on their common zero scheme is a difference. It then proves that two anti-invariants agreeing there add to a difference. The construction of the cover and the duality argument remain outside Lean.
 
@@ -382,7 +390,7 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 ## Review priorities
 
-1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially the finite inputs and uniform length estimates in Lemma 11.4, the uniform division, the approximation at a nonsplit point in Section 12.2, the application of Thorne’s theorem at direct sums and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
+1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially the finite inputs and uniform length estimates in Lemma 11.4, the uniform division, the approximation at a nonsplit point in Section 12.2, the passage through the truncated induction at direct sums and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
 3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review (Cpt) and the exceptional prime in Theorem 14.2, check (Des), the two descent arguments and (Man) in Theorem 14.3 and arrange an independent replay of the finite comparison.
 

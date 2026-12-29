@@ -68,8 +68,8 @@ distinct prime divisors. Additive reduction away from two is allowed.
 \begin{theorem}\label{main}
 Assume the support and base change inputs of
 Section~\ref{finite}, the local correspondence and deformation results
-specified in Sections~\ref{good}--\ref{quat}, and the split ordinary
-modularity and adjoint vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
+specified in Sections~\ref{good}--\ref{quat}, and the
+adjoint vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
 \[
                          v(m_E)\ \ge\ s(E).
 \]
@@ -114,7 +114,7 @@ Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
 as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
 recovers the required lengths or parity from these numbers.
 For passage to modular forms we use
-Thorne's theorem at split ordinary points, Saito's local compatibility and
+Saito's local compatibility and
 adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
 \v Cesnavičius--Neururer--Saha. We give the precise versions
@@ -136,7 +136,9 @@ Section~\ref{weighttwo} proves modularity at the weight-two
 points. At two, a trace can forget which character is the
 subline. Identity (Line) recovers it from smooth vectors if
 the extension is nonsplit, even at multiplicative reduction.
-Only for direct sums do we use \cite[Theorem D]{ThrOrd}.
+At a direct sum both lines pass the test. On a curve through
+that point we can see where the unwanted line stops lifting, and
+(Arrows) turns this information into a smooth vector.
 
 \subsection{The argument in one calculation}
 Let \(f_E\) be the normalized newform and \(e_E\) its projector.
@@ -6664,11 +6666,10 @@ is odd, finitely ramified, de Rham of weights \(0,1\).
 
 \subsection{Modularity in weight two}\label{weighttwo}
 We adapt FM \S\S7--8 \cite{r2846}. One unrestricted component
-will suffice both at irreducible local points and at nonsplit
-extensions. The key is to approximate one vector in the
-space of definite forms. The approximation can change its
-character on units while retaining an integral test for
-the subline.
+suffices. We approximate an ordinary vector by smooth ones,
+allowing their characters on units to vary. A single bounded
+operator remembers the subline through this limit. At a direct
+sum we apply it to a whole infinitesimal neighbourhood.
 
 Write \(V\) for the absolutely irreducible global representation
 in our Tate convention. For definite forms use
@@ -6742,14 +6743,7 @@ The slope-one line is the filtration step of index one by
 strictness. The complementary slope-zero part then splits
 the filtered module, compatibly with descent.
 
-Only if \(r_2\) is a direct sum do we now use Thorne
-\cite[Theorem D and \S1.1]{ThrOrd}. Both characters are
-potentially crystalline. The displayed order gives his
-ordinary filtration with \(\operatorname{HT}(\varepsilon)=-1\),
-and \(r\) is irreducible, odd and finitely ramified.
-This proves modularity in the split case.
-
-\paragraph{One component for both remaining cases.}
+\paragraph{One component for all local cases.}
 Use \(A,B\) of Section~\ref{finite}. Over \(A\) take the
 unrestricted framed chart in an integral basis at our point,
 fixing determinant and imposing trace zero at infinity.
@@ -6820,7 +6814,7 @@ the locally algebraic vectors are nonzero and smooth,
 since the jumps are \(-1,0\). This settles that case.
 
 \paragraph{Which line occurs?}
-Suppose \(r_2\) is nonsplit reducible. At every dyadic place
+Suppose \(r_2\) is reducible. At every dyadic place
 the two characters for \(V_v\) are
 \(\lambda\varepsilon,\lambda^{-1}\). Use geometric
 reciprocity as in (Order). PT Corollary 6.10 gives two
@@ -6833,9 +6827,13 @@ possible orders in continuous upper unnormalised induction,
 When \(\lambda^2=1\) the first is replaced by its character
 and continuous Steinberg constituents, twisted by
 \(\lambda\circ\det\). These have smooth vectors, as does
-the first induction. The second order would put the quotient
-character on the subline. We prove this using just one
-inertia element and its conjugates.
+the first induction. The second order would force a
+\(\mu\)-subline. We use a form of the ordinary trace
+relation in Pan \cite[Definition 5.3.2 and Lemma 5.3.3]{PanOrd}.
+Compare \cite[Definition 2.5(3)]{CSOrd} and the dyadic
+subcharacter argument in \cite[Lemma 3.1 and Proposition 3.3]{DieOrd}.
+We give the operator argument since we need it with
+nilpotent coefficients.
 
 At a place with the second order, take in that induction
 the function supported on \(B l(\Z_2)\) and equal to one
@@ -6851,7 +6849,9 @@ we have \(tf=\mu(5)f\) and \(Uf=\mu(2)f\), the latter by
 subdivision as in FM \S8.2. Both eigenvalues are units.
 
 \paragraph{An integral approximation.}
-We claim that \(f\) is a uniform limit of smooth lower
+In fact let \(f\) be \emph{any} lower invariant vector
+in \(W[1/2]\) with \(U^{m!}f\to f\). We claim it is
+a uniform limit of smooth lower
 invariant vectors in the unit part of \(U\) with all
 \(t\)-characters of order greater than two.
 
@@ -6934,7 +6934,10 @@ first. On the full space the single operator
 therefore kills every approximation, by expanding (Line).
 The traces commute with \(t\) and all four terms preserve
 the lattice. No bound on projections to individual unit
-characters is needed. The operator kills \(f\), so (Line)
+characters is needed. By continuity the operator kills \(f\).
+
+\paragraph{The nonsplit case.}
+Return to the vector from the second order. Now (Line)
 holds for \(r\) with \(\mu(5)\) in place of \(\chi(5)\).
 
 By absolute irreducibility over the chosen field and
@@ -6943,8 +6946,267 @@ factors vanishes. The roots \(\lambda(5),\mu(5)\) are
 distinct since only the former has finite order. Thus
 the \(\mu(5)\)-eigenline of every \(r(h)\) is that of
 \(r(\tau)\). This line is locally invariant, splitting
-the extension, a contradiction. All factors therefore
+the extension. Thus for a nonsplit extension all factors
 have smooth vectors and the descent test applies.
+
+\paragraph{What can a split point remember?}
+Now let \(x\) be our point with \(r_2=\lambda\oplus\mu\).
+Both lines pass (Line). We will test the second order at
+the first power where its line fails to lift.
+This requires a curve, a lattice on it, and the same operator
+on a short quotient of that lattice.
+
+First choose a map
+\[
+           \mathbb T\longrightarrow D=K[[u]]
+\]
+through \(x\), for some finite extension \(K\) of its coefficient
+field, such that the global representation \(r_D\) has absolutely
+irreducible generic restriction at every dyadic place. Here and
+below we may enlarge coefficients. To see the choice, repeat
+the density argument after (Eight) with the sign of
+\(\mathrm{GL}_2(\mathbf F_2)\) at each place. The multiplier
+is everywhere nonzero. No smooth principal series contains
+this compact type, by Iwasawa decomposition since \(n(1)\)
+has sign \(-1\). Taking the type is exact in characteristic
+zero, so the smooth factors are supercuspidal. Thus their
+Weil parameters are absolutely irreducible. The comparison
+\cite[Corollary 1.2]{LGC} suffices, since any Galois line would
+give a Weil line by exactness on de Rham representations.
+
+These packets detect every nonzero Hecke operator, hence meet
+each component away from the others by prime avoidance and
+reducedness. On a component through \(x\) choose a product
+of local determinants (Gram) nonzero at such a packet.
+It survives on some branch of the completed local ring by
+faithful flatness. This branch has positive dimension since
+the product vanishes at \(x\). Take a Noether
+normalization by power series and a line in the base
+avoiding the zero set of a nonzero element of the contracted
+principal ideal. Such an element exists by integrality, and
+the initial form suffices to choose the direction. Lift by
+lying over and normalize the resulting curve. This gives
+\(D\). Lift matrix units as after (G). Absolute
+irreducibility at \(x\) supplies a global basis and the trace
+of the product of the opposite corners stays a unit. This
+gives \(r_D\). All specializations modulo \(u^n\) are
+continuous for the coefficient topology. Indeed the images
+of the finitely many local power series variables of
+\(\mathbb T\) are small modulo the nilpotent ideal, hence
+topologically nilpotent. Their monomials tend uniformly to
+zero, so substitution agrees even algebraically by Taylor
+expansion at their constant terms through degree \(n-1\).
+
+\paragraph{Keeping the noncharacter summands.}
+Write \(e_v\) for the idempotent selecting \(P'_v\) in
+\(P_v\), and \(e=\prod e_v\). No simple quotient of the
+fibre \(L_x\) has a character at any \(v\). Indeed the
+pairing above would give a nonzero continuous eigenfunction
+invariant under \(\mathrm{SL}_2\) there. Strong approximation
+for the norm-one group away from \(v\) and infinity
+\cite[Main Theorem 28.5.3]{Voi} makes it invariant by all
+finite norm-one elements. At any adelic argument approximate
+the conjugated translation away from \(v\) by rational
+norm-one elements and absorb the \(v\)-components by invariance.
+The square of a good double coset then acts by \((q+1)^2\),
+since every product of representatives differs from a central
+element by a norm-one element. Chebotarev gives
+\[
+        (\operatorname{tr} r)^2=(1+\det r)^2 .
+\]
+On connected monodromy the sign is positive by evaluation
+at the identity. This contradicts absolute irreducibility
+on every open subgroup by Brauer--Nesbitt.
+
+Thus \(L_x\) is generated by \(L_x e\), since otherwise the
+quotient by its span under the algebra has a simple quotient
+killed by \(e\). Set
+\[
+ H=(L\otimes_{\mathbb T}D)/(\text{\(D\)-torsion}),\qquad N=He .
+\]
+Finiteness and faithfulness in (Prod) give \(H\ne0\) by
+localizing at the kernel of the arc. It is free over \(D\)
+and generated by \(N\) by Nakayama. In particular \(N\)
+is nonzero and free.
+
+We will lift quotients from an idempotent \(p\) back to the
+whole algebra. For a finite-dimensional algebra \(C\), suppose
+\(Y=YpC\) and every composition factor of \(X\) survives \(p\).
+Then any surjection \(Yp\to Xp\) over \(pCp\) extends uniquely
+to a surjection \(Y\to X\). Indeed
+\[
+ X\longrightarrow \operatorname{Hom}_{pCp}(Cp,Xp)
+\]
+has kernel and cokernel killed by \(p\), so is injective.
+The adjoint map from \(Y\) lands in \(X\) by generation
+and surjects by the condition on its factors. We use the
+joint image algebra on source and target including coefficient
+scalars. This works also for just one place and \(p=e_v\).
+
+\paragraph{Two arrows.}
+By (Act) and (CH) the right corner action on \(N\) at \(v\)
+is a left Galois action with the trace relations of
+\(V_D=r_D\varepsilon\) there. Indeed \(d=1\) since the residual
+semisimplification is reducible. The actions commute across
+places. On simple factors the corner reads the modified Colmez
+character. This follows by tensoring with the rank-one free
+module of PT \S4.4 and Proposition 4.18, as in (CH).
+To check the order, PT Lemma 4.4 uses \(\bar B\) for
+the lower Borel. Proposition 6.9 uses \(B\), with geometric
+reciprocity in \S4.4 and the Schikhof dual in \S4.5.
+For upper induction of \((\psi_1,\psi_2\varepsilon^{-1})\)
+the \emph{proof} on p.~28 of \cite{r2847} gives \(\check V(\Pi)=\psi_2\).
+The central trace alone would be symmetric. Thus the two
+orders give respectively
+\[
+              +:\ \lambda\varepsilon,\qquad
+              -:\ \mu\varepsilon .
+\]
+In the exceptional first order it is the Steinberg quotient
+that survives, since the character is killed.
+
+Diagonalize \(V_D(\tau)\) in this order by lifting its
+distinct roots. Split \(N=N_+\oplus N_-\) by the corresponding
+projectors at \(v\). Write
+\[
+ V_D(g)=\begin{pmatrix}a_g&b_g\\c_g&d_g\end{pmatrix},
+ \qquad
+ g|_N=\begin{pmatrix}a_g&B_g\\C_g&d_g\end{pmatrix}
+ \quad(g\in G_v).
+\]
+To see the scalar diagonals, write \(z_+,z_-\) for
+the roots at \(\tau\). Subtract \(z_-\) times the relation
+\(g+\det(V_D(g))g^{-1}=\operatorname{tr} V_D(g)\)
+from the relation for \(\tau g\) on the plus corner.
+The inverse terms cancel, leaving \((z_+-z_-)a_g\)
+on the right. Interchange signs for the other corner.
+Multiplication now gives
+\[
+          B_g C_h=b_g c_h,\qquad C_h B_g=c_h b_g .          \tag{Arrows}
+\]
+Both scalar off-diagonals vanish at \(x\), and neither
+vanishes identically by our choice of curve. Thus all joint
+sign summands of \(N\) have the same positive rank. Over the
+fraction field the two arrows for suitable \(g,h\) are inverse
+up to a scalar and commute with the other places.
+
+We claim \(B_g=0\bmod u\) for every \(g\). Otherwise put
+\[
+      k=\min_g\operatorname{ord}_u b_g,\qquad
+      A=D/u^{k+1},\qquad \delta(g)=d_g\bmod u^{k+1}.
+\]
+Here \(1\le k<\infty\). Since \(c_h\in uD\), the map
+\(\delta\) is a character. A row of a \(B_g\) nonzero
+modulo \(u\) maps \(N_-\) onto \(A\) and kills every
+\(C_h\) by (Arrows). Extend by zero on \(N_+\) and project
+by the other idempotents first. This gives a quotient of
+\((H\otimes_D A)e_v\) with Galois action \(\delta\).
+
+\paragraph{Testing the extra power.}
+For clarity we justify the passage from this quotient to
+functions with coefficients in \(A\). Take
+\[
+ \Pi_A=\operatorname{Ind}^{\rm cont}_B
+          (\varepsilon\delta^{-1},\delta\varepsilon^{-1})
+\]
+with \(A\)-values, viewed over \(K\), and let \(X\) be its
+right module as in (Prod). In the compact picture reduction
+is exact and the \(u\)-filtration has only the simple second
+order as factors. Hence \(Xe_v\) is free of rank one over
+\(A\) by exactness and reduction modulo \(u\). We need its
+action even on nilpotents.
+
+Lift \(\delta\) to a character over \(O_K[[s]]\) by lifting
+its values at \(2,5\) as polynomials, with \(s\) mapping to
+a rescaled uniformizer of the arc. We may replace \(u\) by
+\(u/\pi_K^m\) to make all coefficients integral. The value
+at \(-1\) is constant and that at \(5\) belongs to one plus
+the maximal ideal, giving continuity. Form the module of
+\(O_K[[s]]\)-valued measures dual to this induction in the
+compact picture, with contragredient action. It is the inverse
+limit of the compact duals at finite coefficient depth, using
+the finite coefficient rings' linear duals for the functions.
+Indeed on a clopen trivialization of the two charts of
+\(\mathbf P^1\) measures are compatible sums on finite
+partitions. All finite depths lie in the same block by
+filtration. Reduction at \(s=a\in\pi_K O_K\) or modulo
+\(s^{k+1}\) gives the corresponding measures surjectively.
+Indeed on successively finer partitions one lifts the masses
+of all but one child of each part and uses the prescribed
+sum for the last. In the truncated case the
+coefficient of \(s^k\) gives a perfect pairing, so these
+are precisely the compact duals used for \(X\) after
+inverting two.
+
+Apply \(\operatorname{Hom}(P'_v,-)\). For all sufficiently
+small \(a\) the inducing characters are distinct already
+at \(5\), since \(\delta(\tau)^2\ne25\) at \(u=0\).
+The action on this corner at \(s=a\) is the specialized
+character by the proof of PT Proposition 6.9, even integrally
+by torsion freeness. These evaluations separate measures by evaluation
+on clopens and the power series identity principle. Thus the
+same identity holds on the Hom into measures, hence on
+\(Xe_v\) by projectivity. By surjectivity in (CH) our row
+therefore gives a corner map to \(Xe_v\). The lifting argument
+gives an \(A\)-linear surjection
+\(\varphi:H\otimes_D A\to X\) at \(v\).
+
+It remains to retain the other places in (Prod).
+Let \(J\) be the finite-dimensional \(K\)-algebra they
+generate on \(H\otimes_D A\). Replace \(\varphi\) by
+\[
+           y\longmapsto [j\mapsto\varphi(yj)]
+                      \ \in X\otimes_K J^* .
+\]
+With right action on \(J^*\) dual to left multiplication
+this respects every place. On restriction to \(L\) no
+nonzero scalar of \(A\) kills its image, since \(L\) spans
+over \(A\) and evaluation at \(1\) recovers the surjection.
+All actions here are continuous by finiteness in (Prod)
+and continuity on the truncated curve. Choose stable
+lattices by compactness, scaling the map into them. The
+inverse equivalence in (Prod) gives a map on compact modules
+with the same scalar annihilator after inverting two.
+Indeed it is faithful and respects the action of each
+scalar after clearing denominators. On tensors it acts
+place by place. Dualizing therefore tests the map by pairing
+\(\Pi_A\) with arbitrary vectors of the Banach dual at the
+other places. Pure tensors separate the compact tensor
+product, as torsion-free compact lattices are products of
+copies of \(O_K\). Global traces on the resulting functions
+act through the scalars \(\operatorname{tr}r_D(g)\bmod u^{k+1}\)
+on the input.
+
+Use the same disk vector and all its \(A\)-multiples. Here
+\(t\) acts by \(\delta(\tau)/5\) and \(U\) by a unit with
+unit constant term, whose factorial powers tend to one by
+Jordan form. Our bounded operator therefore kills the
+images. After replacing \(t\) by its scalar, the resulting
+scalar expression kills the images of every translate as
+well by equivariance. These translates span densely with
+\(A\)-coefficients by subdivision of the two charts. Hence
+the scalar is zero in \(A\). By the perfect global pairing,
+with a basis lifting one at \(x\), this says
+\[
+ (r_D(\tau)-\delta(\tau)/5)
+ (r_D(h)-\delta(\tau)^{-1})=0\quad\text{over }A
+\]
+for every local conjugate \(h\) of \(\tau\).
+The roots differ by a unit. Thus every local translate of
+the second line is that line over \(A\), forcing every
+\(b_g\) to vanish modulo \(u^{k+1}\). This contradicts
+the definition of \(k\).
+
+\paragraph{Back at the point.}
+All the upper arrows now vanish modulo \(u\) at every
+place. Projection onto the simultaneous plus summand of
+\(N/uN\) is therefore a quotient, nonzero by (Arrows).
+Any nonzero linear functional on it gives the tensor of
+the corners for the first order by (CH). Lift with \(p=e\) to the
+tensor of the corresponding simple modules, using Steinberg
+where necessary. Since \(H/uH\) is a quotient of the original
+fibre, the pairing gives a nonzero smooth eigenfunction.
+This completes the descent test.
 
 \subsection{Recovering the level}
 Use local compatibility over \(\Q\) at every finite place,
@@ -8894,7 +9156,8 @@ it checks the determinant pairing, denominator cancellation
 in (Act), the kernel bound given two generators modulo \(X\),
 the line tests, the inequalities from (C), the inner derivation
 test, (Min) and inversion given (Edge). It also checks the
-fixed-scheme and projector identities.
+fixed-scheme and projector identities and the implication
+from (Line) to invariance when the roots differ by a unit.
 The geometry, modularity inputs and passage from deformation
 rings to modular degree remain written arguments.
 
@@ -8988,9 +9251,14 @@ Appendix B.
 \bibitem{SchCM} Matthias Sch\"utt,
 \href{https://arxiv.org/abs/math/0511228v5}{\emph{CM newforms with rational coefficients}},
 Theorem 1.4.
-\bibitem{ThrOrd} Jack A. Thorne,
-\href{https://arxiv.org/abs/2608.07186v1}{\emph{Towards the Fontaine--Mazur conjecture for \(\mathrm{GL}_2\)}},
-Theorem D.
+\bibitem{PanOrd} Lue Pan,
+\href{https://arxiv.org/abs/1901.07166v2}{\emph{The Fontaine--Mazur conjecture in the residually reducible case}}.
+\bibitem{CSOrd} Frank Calegari and Joel Specter,
+\href{https://msp.org/ant/2019/13-7/ant-v13-n7-p02-s.pdf}{\emph{Pseudorepresentations of weight one are unramified}}.
+\bibitem{DieOrd} Luis V. Dieulefait,
+\href{https://hexagonmath.org/pdf/2611.00067v1}{\emph{On the Fontaine--Mazur conjecture for 2-adic representations}}.
+\bibitem{Voi} John Voight,
+\href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion Algebras}}, Main Theorem 28.5.3.
 \bibitem{r2846} OpenAI, preprint of 6 October 2026, revision 4eaee875,
 \href{https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf}{\emph{Fontaine--Mazur modularity at the prime 2}}.
 \bibitem{PM} OpenAI, preprint of 6 October 2026, revision 4eaee875,

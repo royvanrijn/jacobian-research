@@ -1390,7 +1390,13 @@ with subcharacter \(\lambda\) finite on inertia and quotient
 factors obtained from (Prod) at this point, the local order
 \((\lambda\varepsilon,\mu)\) is impossible.
 
-*Proof.* Use geometric reciprocity. The two orders in
+*Proof.* The four traces below are a specialization of the
+ordinary trace relation in [Pan, Definition 5.3.2 and Lemma 5.3.3](https://arxiv.org/pdf/1901.07166v2#page=75).
+Compare [Calegari–Specter, Definition 2.5(3)](https://msp.org/ant/2019/13-7/ant-v13-n7-p02-s.pdf#page=7)
+and [Dieulefait, Lemma 3.1 and Proposition 3.3](https://hexagonmath.org/pdf/2611.00067v1#page=4).
+We need the relation as a bounded operator on lower invariants
+fixed in the limit by the factorial powers of \(U\).
+Use geometric reciprocity. The two orders in
 [Paškūnas–Tung, Corollary 6.10](https://arxiv.org/pdf/2104.08948v2#page=29)
 apply to \(r\varepsilon\), with the character and continuous
 Steinberg possibilities when \(\lambda^2=1\).
@@ -1440,6 +1446,63 @@ by [lineTrace and inertiaEigenspace](../../unpublished/watkins/lean/Watkins.lean
 The analytic approximation and local correspondence are
 written arguments. \(\square\)
 
+**Lemma (The direct sum at two).**
+In the same definite support suppose \(r\) stays absolutely
+irreducible on open subgroups and at every dyadic place is
+\(\lambda\oplus\mu\) with the characters above. There is a
+simple quotient of the compact Hom fibre whose Banach factors
+all have nonzero smooth vectors.
+
+*Proof.* See [§12.2, pp. 91–94](../../unpublished/watkins/watkins.pdf#page=91)
+for the construction. Repeat the density argument for (Eight)
+with the sign of \(\mathrm{GL}_2(\mathbf F_2)\) at each place.
+A principal series has no such compact type. Thus the packets
+have irreducible Weil parameters and absolutely irreducible
+dyadic restrictions by [local-global compatibility II, Corollary 1.2](https://arxiv.org/abs/1105.2242v1).
+A product of their local trace determinants cuts a proper
+closed set on the chosen component. A curve through our point
+escaping that set gives \(r_D\) over \(D=K[[u]]\) by the
+global matrix units. Remove \(D\)-torsion from the pullback
+of \(L\) in (Prod). Its special fibre has no simple quotient
+with a character at any place. Such a quotient would give
+invariance by all norm-one elements by [Voight, Main Theorem 28.5.3](https://jvoight.github.io/quat-book.pdf#page=493).
+The squared good Hecke relation would contradict absolute
+irreducibility on the connected monodromy subgroup. Thus
+the noncharacter corner generates, also on the curve.
+
+For \(r_D\varepsilon\) use the eigenlines of \(\tau\) ordered
+by \(\lambda\varepsilon,\mu\varepsilon\) at the point. Write
+\(b_g,c_g\) for the off-diagonal entries and \(B_g,C_g\) for
+the corresponding maps in the noncharacter corner. By (CH),
+\(B_g C_h=b_gc_h\) and \(C_h B_g=c_hb_g\). All joint sign
+summands have equal positive rank by inverting \(u\). If a
+\(B_g\) survives modulo \(u\), put \(k=\min_g v_u(b_g)\).
+A primitive row maps onto \(D/u^{k+1}\) and kills every
+\(C_h\) there since \(c_h\in uD\). It gives a quotient by
+the lower diagonal character \(\delta\) to this depth.
+
+The [proof of PT Proposition 6.9](https://arxiv.org/pdf/2104.08948v2#page=28)
+reads the **second** character times \(\varepsilon\) in upper
+unnormalised induction on the modified Colmez module. Lift
+\(\delta\) on \(2,5\) to one power series variable. Evaluate
+on dual measures of the induction at scalars tending to zero.
+These evaluations separate measures and projectivity passes
+the equality to the truncation. Thus the quotient comes from
+the induction of \((\varepsilon\delta^{-1},\delta\varepsilon^{-1})\).
+The idempotent lifting and the dual regular representation
+of the other places in §12.2 give a pairing detecting every
+scalar. Apply the preceding bounded operator to disk vectors
+and their scalar multiples. It forces the second line to be
+invariant over \(D/u^{k+1}\), impossible by minimality of
+\(k\). The root difference is a unit, the precise condition
+in [inertiaEigenspace](../../unpublished/watkins/lean/Watkins.lean).
+
+Consequently every upper arrow vanishes on the special fibre.
+The simultaneous first sign is a nonzero quotient. Lift it
+back from the corner, taking the continuous Steinberg factor
+when \(\lambda^2=1\). These factors have smooth vectors.
+\(\square\)
+
 **Lemma (Modularity at the coefficient points).**
 Take an absolutely irreducible coefficient point of the transitive
 problems in the paper. Its odd finitely ramified representation
@@ -1448,7 +1511,7 @@ convention, comes from a weight-two newform of trivial character,
 conditional on the stated inputs.
 
 *Proof.* See [§12.2](../../unpublished/watkins/watkins.pdf#page=88)
-for the argument adapting FM §§7–8. Here are the three cases.
+for the argument adapting FM §§7–8.
 
 - If two lines are permuted, use the ideal character of the inducing
   line. [Conrad, Appendix B](https://math.stanford.edu/~conrad/papers/locchar.pdf)
@@ -1457,11 +1520,8 @@ for the argument adapting FM §§7–8. Here are the three cases.
   embedding and zero on the other. The unit test forces imaginary
   quadratic induction. [Hecke–Shimura, in Schütt, Theorem 1.4](https://arxiv.org/pdf/math/0511228v5#page=3)
   gives both this form and the weight-three form from the square.
-- Otherwise restrictions stay absolutely irreducible. If the
-  dyadic representation is a direct sum it is potentially
-  crystalline and the dual has the ordinary filtration required
-  by [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3).
-- In all other cases use an unrestricted framed component over
+- Otherwise restrictions stay absolutely irreducible.
+  Use an unrestricted framed component over
   the first field of §11.1. Forgetting the basis costs at most
   three dimensions on the finite type matrix scheme. There is
   enough room for the four trace tests. Join the resulting
@@ -1472,7 +1532,8 @@ for the argument adapting FM §§7–8. Here are the three cases.
   If locally irreducible these exist by PT Proposition 6.11 and
   Colmez Theorem 0.20. For a nonsplit extension the subline lemma
   leaves only the smooth inducing order or its character and
-  Steinberg constituents. Apply solvable descent as in §11.1.
+  Steinberg constituents. At a direct sum use the simultaneous
+  quotient in the preceding lemma. Apply solvable descent as in §11.1.
   \(\square\)
 
 ### Finiteness and generic comparison

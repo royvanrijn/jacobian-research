@@ -1006,10 +1006,10 @@ theorem lineTrace (A H B : Matrix n n R) (a b : R) :
 
 /-- If all conjugates H s of inertia A satisfy the trace test against
 a spanning family B, the a-eigenspace is invariant under the local action P.
-The hypotheses include neither simultaneous triangularity nor a chosen basis. -/
-theorem inertiaEigenspace {k : Type*} [Field k]
+A unit difference of roots permits the truncated coefficient rings in (Arrows). -/
+theorem inertiaEigenspace {k : Type*} [CommRing k]
     (A : Matrix n n k) (B : ι → Matrix n n k) (H P : σ → Matrix n n k)
-    (a b : k) (sep : a ≠ b)
+    (a b : k) (sep : IsUnit (a - b))
     (conj : ∀ s, H s * P s = P s * A)
     (full : ∀ X, X ∈ Submodule.span k (Set.range B))
     (test : ∀ s j, ((A * H s) * B j).trace - b * (A * B j).trace -
@@ -1031,7 +1031,10 @@ theorem inertiaEigenspace {k : Type*} [Field k]
   dsimp only [D] at z
   rw [← mulVec_mulVec, sub_mulVec (H s), ev, smul_mulVec, one_mulVec,
     ← sub_smul, mulVec_smul, sub_mulVec, smul_mulVec, one_mulVec] at z
-  exact sub_eq_zero.mp ((smul_eq_zero.mp z).resolve_left (sub_ne_zero.mpr sep))
+  obtain ⟨c, hc⟩ := isUnit_iff_exists_inv'.mp sep
+  have cancel := congrArg (fun w : n → k => c • w) z
+  simp only [← mul_smul, hc, one_smul, smul_zero] at cancel
+  exact sub_eq_zero.mp cancel
 
 end OrdinaryLine
 

@@ -117876,7 +117876,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Under the indicated inputs, correct finite orbit sums and project to the unit part at one place. A single integral four-term trace operator detects the subline. Lean covers trace expansion and eigenspace invariance under the stated spanning and conjugacy hypotheses. This does not distinguish the two lines of a local direct sum.
+**Verification limits:** Under the indicated inputs, correct finite orbit sums and project to the unit part at one place. A single integral four-term trace operator detects the subline. Lean covers trace expansion and eigenspace invariance under the stated spanning and conjugacy hypotheses. At a direct sum both lines pass the test at the point. The split lemma works over a truncated curve.
+
+### ARITH-HECKE-WATKINS-SPLIT-SUBLINE
+
+[The simultaneous smooth quotient at a split dyadic point](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** At a point of the definite support remaining absolutely irreducible on open subgroups, with λ and ε⁻¹λ⁻¹ as split dyadic characters and λ finite on inertia, the compact Hom fibre has a simple quotient whose Banach factors all have smooth vectors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Under the indicated inputs use the sign type to choose a curve. An integral row of an upper arrow would detect the first failure of the second line to lift. The bounded operator on the truncated induction forces that lift. This is a written argument. Lean checks the eigenspace implication over commutative rings with unit root difference. Independent verification of the measure and lattice comparison is outstanding.
 
 ### ARITH-HECKE-WATKINS-WEIGHT-TWO
 
@@ -117890,7 +117904,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Section 12.2 handles induced points by theta series. Outside those points only direct sums at two use Thorne. Local irreducibility and nonsplit reducibility share the unrestricted component, the simple compact quotient and solvable descent. In the latter case use (Line) to force smooth vectors, including at multiplicative reduction.
+**Verification limits:** Section 12.2 handles induced points by theta series. All remaining cases use an unrestricted component, the compact quotient and solvable descent. In the split case pass to a truncated curve before applying (Line).
 
 ### ARITH-HECKE-WATKINS-FULL-GERM
 
@@ -118372,7 +118386,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including Thorne’s ordinary modularity theorem for direct sums at two, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
