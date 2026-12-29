@@ -2116,6 +2116,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two independent cubic gains with zero valuation loss | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
 | A persistent local obstruction to lifting through the cubic deck operator | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
 | Every normalized cubic word on an infinite genus-two family | Internal result | proved | [Source](NORMALIZED_CUBIC_SWITCH.md) |
+| Norms from one surviving joint relation give simultaneous virtual classes | Internal result | proved | [Source](JOINT_CUBIC_BRANCH_RELATIONS.md) |
+| Uniform valuation loss and finite branching for successive joint gains | Internal result | proved | [Source](JOINT_CUBIC_BRANCH_RELATIONS.md) |
+| A second joint gain on a split conic is an order-nine condition | Internal result | proved | [Source](JOINT_CUBIC_BRANCH_RELATIONS.md) |
+| A fixed pair on a split conic has at most two steps with deck-fixed gains | Internal result | proved | [Source](JOINT_CUBIC_BRANCH_RELATIONS.md) |
+| Two joint gains with zero loss and exact stabilization on the conic seed | Internal result | proved | [Source](JOINT_CUBIC_BRANCH_RELATIONS.md) |
 | Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | A fixed rational function on the marked cubic cover cannot give a fifth virtual class on a positive proportion | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | Virtuality imposes exact power valuations on the binary forms of the divisor fibers | Internal result | proved | [Source](QUADRATIC_VIRTUALITY_BINARY_FORM_POWER_OBSTRUCTIONS.md) |
@@ -3763,7 +3768,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Eight bits of the supersingular difference from one branch count | Internal result | proved | [Source](LEHMER_BRANCH_PRECISION.md) |
 | Independent variation beyond the eighth bit | Internal result | proved | [Source](LEHMER_BRANCH_PRECISION.md) |
 
-**Computed obligations:** 390 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 392 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4075,6 +4080,7 @@ Scope limits:
 - QR1–QR9 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least eight. General later steps and specialization jumps remain open.
 - Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
 - A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.
+- A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 
 Tracked obligations (computed states):
 
@@ -4392,5 +4398,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.](WEIL_SYLOW.md) — VERIFY-ARITH-WEIL-EIGHT-SYLOW
 - **verification / open:** [Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.](NORMALIZED_CUBIC_SWITCH.md) — VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH
 - **verification / open:** [Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.](WEIL_DESCENT.md) — VERIFY-ARITH-WEIL-SEVEN-DESCENT
+- **verification / open:** [Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.](JOINT_CUBIC_BRANCH_RELATIONS.md) — VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS
+- **mathematical / open:** [Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.](JOINT_CUBIC_BRANCH_RELATIONS.md) — GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

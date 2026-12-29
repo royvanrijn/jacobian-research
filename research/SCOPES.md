@@ -69942,7 +69942,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 388 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 390 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70557,6 +70557,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
 
 **Authored scope assessment:** A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.
+
+**Authored scope assessment:** A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -100074,6 +100076,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 check of the identities, elliptic evaluation, finite reductions at 13, 17, 41 and the local inputs at 31, 229. The uniformity over words and parameters is a written argument.
 
+### ARITH-JOINT-CUBIC-NORMS
+
+[Norms from one surviving joint relation give simultaneous virtual classes](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+
+**Exact scope:** At depth n for a fixed split pair, a signed joint relation yields n independent rational three-torsion directions with simultaneous zero valuation loss on their span. The next step adds one with loss at most one on the enlarged span. For moving labels M bounds from below the number of steps internal to a single component of the terminal signed relation graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written norm, leading term and evaluation argument. Extra unmarked directions may contribute to the full loss.
+
+### ARITH-JOINT-CUBIC-UNIFORM-LOSS
+
+[Uniform valuation loss and finite branching for successive joint gains](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+
+**Exact scope:** From a fixed double cover of genus at least two, every path of successive joint gains at two split rational fibres has bounded full valuation loss depending only on the initial cover, after choosing the terminal scale if finite. Arbitrarily long paths imply an infinite path. For a fixed pair the same argument applies from any genus.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using proper smooth models away from finitely many primes, normalized scales and finite branching. Existence of an infinite path is open.
+
+### ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN
+
+[A second joint gain on a split conic is an order-nine condition](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+
+**Exact scope:** On y²=x²+b x+1 with b²≠4 and x=d u³, the plus difference is divisible by three on the first cubic cover exactly for d a rational cube and b−2 as in (1). For the minus sign replace b by −b. The first two deck-fixed gains are then two and one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written Tate normal form argument with internal exact checks of the flex and coordinate identities.
+
+### ARITH-JOINT-CUBIC-CONIC-CEILING
+
+[A fixed pair on a split conic has at most two steps with deck-fixed gains](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+
+**Exact scope:** For every split conic and fixed pair of split values the two differences after the second cubic step are independent modulo three, for all nonzero rational scales. Every later deck-fixed gain at that pair vanishes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 two-descent on the auxiliary cubic, point counts over the first four extensions of F5 and independent factors of orders nine and 27. The scale reduction is a written argument.
+
+### ARITH-JOINT-CUBIC-ZERO-LOSS-SEED
+
+[Two joint gains with zero loss and exact stabilization on the conic seed](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+
+**Exact scope:** For m=7^r with r≥0 and y²=x^(2m)−23326 x^m+1, the first two unscaled cubings give deck-fixed gains two and one with full valuation loss zero. The only split continuations have no further deck-fixed gains. For m=1 the full rational three-ranks are 0,2,3 then 3 at every later depth, even allowing arbitrary later scales.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 rank-zero descent, division polynomial and tangent evaluations. The full rank ceiling uses the written local calculation at two and deck filtration, and is restricted to m=1.
+
 ### ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER
 
 [Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility](arithmetic/MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md)
@@ -126742,6 +126814,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK** (mathematical; open): Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.
 - **VERIFY-ARITH-MOVING-CUBIC-FIBRES** (verification; open): Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.
 - **GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS** (mathematical; open): Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.
+- **GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH** (mathematical; open): Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.
+- **VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS** (verification; open): Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.
 - **VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH** (verification; open): Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.
 - **GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK** (mathematical; open): Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?
 - **VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS** (verification; open): Independently check the ramified local conditions including at two, the nonsplit inertia argument, the constant three in (7) and both directions of the mean comparison.
@@ -127201,6 +127275,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-WEIL-EIGHT-SYLOW — verification; open.** [Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.](arithmetic/WEIL_SYLOW.md)
 - **VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH — verification; open.** [Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.](arithmetic/NORMALIZED_CUBIC_SWITCH.md)
 - **VERIFY-ARITH-WEIL-SEVEN-DESCENT — verification; open.** [Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.](arithmetic/WEIL_DESCENT.md)
+- **VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS — verification; open.** [Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
+- **GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH — mathematical; open.** [Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md)
 
 ## Combinatorics
 

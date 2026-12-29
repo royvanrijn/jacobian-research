@@ -141285,6 +141285,141 @@
           ]
         },
         {
+          "id": "ARITH-JOINT-CUBIC-NORMS",
+          "title": "Norms from one surviving joint relation give simultaneous virtual classes",
+          "state": "proved",
+          "scope": "At depth n for a fixed split pair, a signed joint relation yields n independent rational three-torsion directions with simultaneous zero valuation loss on their span. The next step adds one with loss at most one on the enlarged span. For moving labels M bounds from below the number of steps internal to a single component of the terminal signed relation graph.",
+          "canonical_source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written norm, leading term and evaluation argument. Extra unmarked directions may contribute to the full loss.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+              "locator": "JR1 and the moving version"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-JOINT-CUBIC-UNIFORM-LOSS",
+          "title": "Uniform valuation loss and finite branching for successive joint gains",
+          "state": "proved",
+          "scope": "From a fixed double cover of genus at least two, every path of successive joint gains at two split rational fibres has bounded full valuation loss depending only on the initial cover, after choosing the terminal scale if finite. Arbitrarily long paths imply an infinite path. For a fixed pair the same argument applies from any genus.",
+          "canonical_source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using proper smooth models away from finitely many primes, normalized scales and finite branching. Existence of an infinite path is open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+              "locator": "JR2 and its fixed-pair consequence"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN",
+          "title": "A second joint gain on a split conic is an order-nine condition",
+          "state": "proved",
+          "scope": "On y²=x²+b x+1 with b²≠4 and x=d u³, the plus difference is divisible by three on the first cubic cover exactly for d a rational cube and b−2 as in (1). For the minus sign replace b by −b. The first two deck-fixed gains are then two and one.",
+          "canonical_source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "checker": "arithmetic/verify_joint_cubic_branch_relations.py",
+          "artifact_hash": "sha256:bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written Tate normal form argument with internal exact checks of the flex and coordinate identities.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+              "locator": "JR3, elliptic quotient and formula (1)"
+            },
+            {
+              "path": "arithmetic/verify_joint_cubic_branch_relations.py",
+              "sha256": "bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+              "locator": "Map identities, evaluation coefficients and exact reduction inputs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-JOINT-CUBIC-CONIC-CEILING",
+          "title": "A fixed pair on a split conic has at most two steps with deck-fixed gains",
+          "state": "proved",
+          "scope": "For every split conic and fixed pair of split values the two differences after the second cubic step are independent modulo three, for all nonzero rational scales. Every later deck-fixed gain at that pair vanishes.",
+          "canonical_source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "checker": "arithmetic/verify_joint_cubic_branch_relations.py",
+          "artifact_hash": "sha256:bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 two-descent on the auxiliary cubic, point counts over the first four extensions of F5 and independent factors of orders nine and 27. The scale reduction is a written argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+              "locator": "JR4, equation (2) and the genus-four reduction at 5"
+            },
+            {
+              "path": "arithmetic/verify_joint_cubic_branch_relations.py",
+              "sha256": "bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+              "locator": "Map identities, evaluation coefficients and exact reduction inputs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-JOINT-CUBIC-ZERO-LOSS-SEED",
+          "title": "Two joint gains with zero loss and exact stabilization on the conic seed",
+          "state": "proved",
+          "scope": "For m=7^r with r≥0 and y²=x^(2m)−23326 x^m+1, the first two unscaled cubings give deck-fixed gains two and one with full valuation loss zero. The only split continuations have no further deck-fixed gains. For m=1 the full rational three-ranks are 0,2,3 then 3 at every later depth, even allowing arbitrary later scales.",
+          "canonical_source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "checker": "arithmetic/verify_joint_cubic_branch_relations.py",
+          "artifact_hash": "sha256:bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 rank-zero descent, division polynomial and tangent evaluations. The full rank ceiling uses the written local calculation at two and deck filtration, and is restricted to m=1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+              "locator": "JR5, complementary elliptic quotients and stabilization over Q(ζ₃)"
+            },
+            {
+              "path": "arithmetic/verify_joint_cubic_branch_relations.py",
+              "sha256": "bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+              "locator": "Map identities, evaluation coefficients and exact reduction inputs"
+            }
+          ]
+        },
+        {
           "id": "ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER",
           "title": "Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility",
           "state": "proved",
@@ -186683,6 +186818,18 @@
           "kind": "verification",
           "question": "Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.",
           "source": "arithmetic/WEIL_DESCENT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS",
+          "kind": "verification",
+          "question": "Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.",
+          "source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md"
+        },
+        {
+          "node": "GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH",
+          "kind": "mathematical",
+          "question": "Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.",
+          "source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md"
         }
       ],
       "scope_notes": [
@@ -186992,7 +187139,8 @@
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR9 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least eight. General later steps and specialization jumps remain open.",
         "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.",
-        "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open."
+        "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
+        "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -187350,6 +187498,8 @@
         "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
         "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
         "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+        "GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH",
+        "VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS",
         "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH",
         "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
         "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
@@ -537693,9 +537843,14 @@
             "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
             "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
             "locator": "NS2 and NS4, two gains with zero loss and their ceiling for the specified seeds"
+          },
+          {
+            "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+            "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+            "locator": "JR1, norm descent gives M at least the surviving depth even with varying initial curve"
           }
         ],
-        "next_action": "Seek simultaneous split differences or non-fixed lifts outside NS4, or a different family. NS2 gives two gains with no local loss. Neither increasing the initial genus there nor the fixed constructions in T2 and T3 establish unbounded growth."
+        "next_action": "Look for a surviving joint relation at unbounded fixed-pair depth on varying positive-genus covers, or for non-fixed lifts. JR1 suffices without a common seed. JR4 excludes split conics with the same pair throughout."
       },
       {
         "id": "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
@@ -537743,9 +537898,59 @@
             "path": "arithmetic/NORMALIZED_CUBIC_SWITCH.md",
             "sha256": "b8882cf9d20ed527b37163b70e98d27d2a9f210431bcd20dfaa9f6e177c0f082",
             "locator": "NS1–NS4, obstruction to reuse and complete classification for the specified seeds"
+          },
+          {
+            "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+            "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+            "locator": "JR2, reduction to arbitrarily long paths of joint gains from a fixed seed"
           }
         ],
-        "next_action": "Test joint split relations or non-fixed lifts through τ*−1 on another seed. NS1 prevents indefinite individual deck-fixed gains with a Weierstrass branch. NS4 bounds every word for its family."
+        "next_action": "Seek unbounded joint depth from one positive-genus seed as in JR2, or use non-fixed lifts. JR4 closes the fixed conic pair for joint gains. JR5 and NS4 bound all classes for their particular seeds."
+      },
+      {
+        "id": "GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH",
+        "title": "Unbounded depth of joint split relations from one cover",
+        "scope": "Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+            "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+            "locator": "JR1–JR2 and remaining question"
+          }
+        ],
+        "next_action": "Test simultaneous signed relations on a connected set of surviving split labels on a positive-genus seed. For a fixed pair test a depth-two relation outside the conic obstruction of JR4."
+      },
+      {
+        "id": "VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS",
+        "title": "Audit joint relations and the split conic bound",
+        "scope": "Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+            "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+            "locator": "JR1–JR5"
+          },
+          {
+            "path": "arithmetic/verify_joint_cubic_branch_relations.py",
+            "sha256": "bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+            "locator": "Symbolic and finite inputs for JR3–JR5"
+          }
+        ],
+        "next_action": "Check the scale restriction on nonterminal steps, the two complementary quotient actions and the evaluation on the unramified cubic lift at two."
       },
       {
         "id": "VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH",
@@ -842119,6 +842324,102 @@
         }
       },
       {
+        "id": "RULE-JOINT-CUBIC-DEPTH-TO-BOUNDED-LOSS",
+        "premises": [
+          "GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH",
+          "ARITH-JOINT-CUBIC-UNIFORM-LOSS"
+        ],
+        "conclusion": "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR2, an infinite path with uniformly bounded loss"
+        }
+      },
+      {
+        "id": "RULE-JOINT-CUBIC-ZERO-LOSS-SEED",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-JOINT-CUBIC-UNIFORM-LOSS",
+          "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN",
+          "ARITH-JOINT-CUBIC-CONIC-CEILING",
+          "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+          "ARITH-THREE-POWER-COVER-STABILIZATION"
+        ],
+        "conclusion": "ARITH-JOINT-CUBIC-ZERO-LOSS-SEED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR5, two joint gains, zero rows, local exclusion and all-depth filtration"
+        }
+      },
+      {
+        "id": "RULE-JOINT-CUBIC-CONIC-CEILING",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN"
+        ],
+        "conclusion": "ARITH-JOINT-CUBIC-CONIC-CEILING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR4, the parameter cubic and reduction of the last candidate"
+        }
+      },
+      {
+        "id": "RULE-JOINT-CUBIC-CONIC-SECOND-GAIN",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY"
+        ],
+        "conclusion": "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR3, the order-nine criterion and both signs"
+        }
+      },
+      {
+        "id": "RULE-JOINT-CUBIC-UNIFORM-LOSS",
+        "premises": [
+          "ARITH-JOINT-CUBIC-NORMS",
+          "EXT-FALTINGS-SATZ7",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+        ],
+        "conclusion": "ARITH-JOINT-CUBIC-UNIFORM-LOSS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR2, good reduction and finite branching for a fixed seed"
+        }
+      },
+      {
+        "id": "RULE-JOINT-CUBIC-NORMS",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+        ],
+        "conclusion": "ARITH-JOINT-CUBIC-NORMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "locator": "JR1, norm descent and simultaneous evaluations"
+        }
+      },
+      {
         "id": "RULE-NORMALIZED-CUBIC-ALL-WORDS",
         "premises": [
           "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
@@ -885083,6 +885384,15 @@
               "nodes": [
                 "EXT-FALTINGS-SATZ7",
                 "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY"
+              ]
+            },
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "locator": "JR2, finiteness of the initial list of split fibres",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-SATZ7",
+                "ARITH-JOINT-CUBIC-UNIFORM-LOSS"
               ]
             }
           ],
@@ -948696,6 +949006,14 @@
                 "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
                 "ARITH-LYW-THREE-POWER-COVER-RANK-FIVE"
               ]
+            },
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "locator": "JR3, genus-two sextic in the proof of Theorem 9, page 13",
+              "role": "context",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -950372,6 +950690,29 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the quotient definition and semiconjugacy."
+        },
+        {
+          "id": "REF-ARITH-BENNETT-INGRAM-TATE-NINE",
+          "title": "Torsion subgroups of elliptic curves in short Weierstrass form",
+          "citation": "Michael A. Bennett and Patrick Ingram, Transactions of the American Mathematical Society 357 (2005), 3325–3337, proof of Proposition 3.",
+          "identifiers": {},
+          "urls": [
+            "https://personal.math.ubc.ca/~bennett/BI.pdf#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+              "locator": "JR3, comparison with the order-nine parametrization in the proof of Proposition 3",
+              "role": "context",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the proof of Proposition 3 for the Tate normal form and the order-nine parametrization. JR3 derives the needed identities."
         },
         {
           "id": "REF-FREY-SELMER-TWISTS-1988",
@@ -1377977,6 +1378318,101 @@
           "gaps": [],
           "statements": [],
           "explanation": "Weight-four and weight-twelve coefficient checks, small sieve controls, triple sums for the two calibration primes and the positive divisor sum at 407568383."
+        },
+        {
+          "path": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md",
+          "sha256": "94dc29f2398d45f719713d7b7a5fb4c5f64195de618e07aadafe375b40cff19b",
+          "role": "proof",
+          "claims": [
+            "ARITH-JOINT-CUBIC-NORMS",
+            "ARITH-JOINT-CUBIC-UNIFORM-LOSS",
+            "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN",
+            "ARITH-JOINT-CUBIC-CONIC-CEILING",
+            "ARITH-JOINT-CUBIC-ZERO-LOSS-SEED"
+          ],
+          "dependencies": [
+            "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+            "ARITH-CUBIC-SPLIT-FIBRE-NONDIVISIBILITY",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+            "EXT-FALTINGS-SATZ7",
+            "ARITH-CUBIC-PERSISTENT-LOCAL-EVALUATION",
+            "ARITH-THREE-POWER-COVER-STABILIZATION"
+          ],
+          "gaps": [
+            "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+            "GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH",
+            "VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem JR1 (norms along a joint relation).",
+              "kind": "theorem",
+              "line": 59,
+              "title": "Theorem JR1 (norms along a joint relation).",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-NORMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem JR2 (bounded loss from a fixed starting curve).",
+              "kind": "theorem",
+              "line": 111,
+              "title": "Theorem JR2 (bounded loss from a fixed starting curve).",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-UNIFORM-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem JR3 (the second joint gain).",
+              "kind": "theorem",
+              "line": 204,
+              "title": "Theorem JR3 (the second joint gain).",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem JR4 (sharp bound for a fixed pair on a conic).",
+              "kind": "theorem",
+              "line": 281,
+              "title": "Theorem JR4 (sharp bound for a fixed pair on a conic).",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-CONIC-CEILING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem JR5 (two gains, then stabilization for the seed).",
+              "kind": "theorem",
+              "line": 361,
+              "title": "Theorem JR5 (two gains, then stabilization for the seed).",
+              "nodes": [
+                "ARITH-JOINT-CUBIC-ZERO-LOSS-SEED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Norms and simultaneous evaluations, bounded loss, a sharp conic classification and exact stabilization for the seed."
+        },
+        {
+          "path": "arithmetic/verify_joint_cubic_branch_relations.py",
+          "sha256": "bb20c06834bbfadd94fbc100b814b9e8a74a438336c8a6f35327e94c4bf3c5ac",
+          "role": "evidence",
+          "claims": [
+            "ARITH-JOINT-CUBIC-CONIC-SECOND-GAIN",
+            "ARITH-JOINT-CUBIC-CONIC-CEILING",
+            "ARITH-JOINT-CUBIC-ZERO-LOSS-SEED"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS"
+          ],
+          "statements": [],
+          "explanation": "Finite inputs for the second-gain test, genus-four obstruction and full rank calculation."
         }
       ]
     },
