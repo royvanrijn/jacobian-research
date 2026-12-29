@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23793 claim/source nodes, 18878 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 931; proved: 22538.
+The graph contains 23802 claim/source nodes, 18884 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 931; proved: 22547.
 
 The complete endpoint inventory contains 1135 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9586,7 +9586,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 
-**Authored scope assessment:** In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 7/8 of primes left by 691 and 2^14 in relative natural density. Every fixed precision still leaves positive density. Lehmer nonvanishing remains open.
+**Authored scope assessment:** In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 255/256 of primes left by 691 and 2^14 in relative natural density. The proof uses the comparison with τ(p). Subsequent bits vary independently of the count at each fixed dyadic precision. Lehmer nonvanishing remains open.
 
 **Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately.
 
@@ -13354,6 +13354,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-LEHMER-PRECISION](arithmetic/LEHMER_TANGENT_DIRECTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-WEIL-SEVEN-CORRESPONDENCE](arithmetic/WEIL_DESCENT.md) | proved | partial | none in declared routes |
 | [ARITH-WEIL-SEVEN-IMAGE-DEGREE](arithmetic/WEIL_DESCENT.md) | proved | partial | none in declared routes |
+| [ARITH-LEHMER-EIGHT-BITS](arithmetic/LEHMER_BRANCH_PRECISION.md) | proved | partial | none in declared routes |
+| [ARITH-LEHMER-BRANCH-INDEPENDENCE](arithmetic/LEHMER_BRANCH_PRECISION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -13637,7 +13639,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-K3-UNIFORM-BRAUER | verification | open | partial | Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests. | VERIFY-ARITH-K3-UNIFORM-BRAUER (open) |
 | VERIFY-ARITH-K3-UNIFORM-DEGREE | verification | open | partial | Independently review the level-three Clifford lift, regular trace comparison, invariant chamber descent and distinct counting inputs for Goel 7.1 and 8.3. | VERIFY-ARITH-K3-UNIFORM-DEGREE (open) |
 | VERIFY-ARITH-K3-UNIFORM-IMAGE | verification | open | partial | Independently audit the spin realization, torsion tests, connected subgroup classification, bounded-index reduction, compactness at bad primes and adelic independence and index. | VERIFY-ARITH-K3-UNIFORM-IMAGE (open) |
-| VERIFY-ARITH-LEHMER-GEOMETRY | verification | open | partial | Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. | VERIFY-ARITH-LEHMER-GEOMETRY (open) |
+| VERIFY-ARITH-LEHMER-GEOMETRY | verification | open | partial | Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. | VERIFY-ARITH-LEHMER-GEOMETRY (open) |
 | VERIFY-ARITH-LOMBARDO-VERZOBIO | verification | open | partial | Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families. | VERIFY-ARITH-LOMBARDO-VERZOBIO (open) |
 | VERIFY-ARITH-LONG-TWO-BRANCHES | verification | open | partial | Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15. | VERIFY-ARITH-LONG-TWO-BRANCHES (open) |
 | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE | verification | open | partial | Specialist review of LY1–LY6: source transcription, bad-prime infinity inequalities, all good-prime valuations, four and five specialized character tests, leading cube normalization c=-2a, mirror Kummer descent, Stewart–Top in degrees10 and30, and abelianization-preserving tower cuts at the stated primes. Broader literature review is required before any priority or current-record claim. | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE (open) |
@@ -14406,7 +14408,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8832 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8841 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

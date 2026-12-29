@@ -184742,6 +184742,61 @@
             }
           ],
           "verification_note": "Internal proof only. The checker verifies the finite inputs to W15 and W16. It does not check the geometric action, very general invariance, integral pairing or existence of a sharp fourfold of positive degree valuation."
+        },
+        {
+          "id": "ARITH-LEHMER-EIGHT-BITS",
+          "title": "Eight bits of the supersingular difference from one branch count",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 2^14, put u=(p+1)/2^14 and v=K_p/128. Then T_p/2^14 ≡ 75u+169v mod 256. The branch count uses one exceptional direction and the proof uses the comparison with τ(p). The prime 407568383 passes D2 but has valuation 18.",
+          "canonical_source": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "checker": "arithmetic/check_lehmer_branch_precision.cpp",
+          "artifact_hash": "sha256:e89e6314e49ef581d5b3e965b8c623d762a2f32e27a092bdbef5dfd941989443",
+          "evidence": [
+            "arithmetic/check_lehmer_branch_precision.cpp"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+              "locator": "B1, (1)–(6) and the calibration"
+            },
+            {
+              "path": "arithmetic/check_lehmer_branch_precision.cpp",
+              "sha256": "e89e6314e49ef581d5b3e965b8c623d762a2f32e27a092bdbef5dfd941989443",
+              "locator": "small, triple, trace_congruence, pairs, calibrate and main"
+            }
+          ],
+          "verification_note": "Internal arithmetic checks through both Sturm bounds, direct small pair controls, two calibrations at 8191 and 73727 and one further exclusion. The group argument requires written review. The relative densities follow separately from D3 or B2."
+        },
+        {
+          "id": "ARITH-LEHMER-BRANCH-INDEPENDENCE",
+          "title": "Independent variation beyond the eighth bit",
+          "state": "proved",
+          "scope": "In each reduced progression modulo 2^b m with b≥22 and m odd refining −1 modulo 2^14, the pairs (T_p/2^14,K_p/128) modulo 2^k, k≥8, have relative natural density 2^(8−2k) each when compatible with B1. The count excludes a further 31/32 of D2 survivors in −1 modulo 691·2^14.",
+          "canonical_source": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+              "locator": "B2, B4 and Counting in finite quotients"
+            }
+          ],
+          "verification_note": "Direct group argument using the product J_1 J_2 J_3 and separate variation. No restriction on an individual prime beyond the stated congruence, and no conclusion about exact cancellation among survivors."
         }
       ],
       "open_questions": [
@@ -186554,7 +186609,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -186931,7 +186986,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 7/8 of primes left by 691 and 2^14 in relative natural density. Every fixed precision still leaves positive density. Lehmer nonvanishing remains open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 255/256 of primes left by 691 and 2^14 in relative natural density. The proof uses the comparison with τ(p). Subsequent bits vary independently of the count at each fixed dyadic precision. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -553532,16 +553587,21 @@
             "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
             "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
             "locator": "D1–D3, (1) and the remaining uniformity question"
+          },
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "B1–B2 and the question on further geometric information"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "After L2 and D2 restrict to primes p ≡ −1 mod (691·2^14) passing (1). Exclude exact uniformity in D1 via the actual maps inside an exceptional direction. D3 rules out bounded precision of the difference alone."
+        "next_action": "After L2, D2 and B1 restrict to primes p ≡ −1 mod (691·2^14) with 75u_p+169v_p ≡ 0 mod 256. Seek additional data on the embedded maps that obstruct exact uniformity in D1. B2 excludes predicting the ninth bit by further fixed dyadic residues of p and K_p."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -553562,11 +553622,16 @@
             "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
             "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
             "locator": "D1–D3 and the checks"
+          },
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "B1–B4 and the arithmetic checks"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -554552,6 +554617,128 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "For the implicit equation of the images of general linear source fibres, compare the moving branches at infinity with the genus of the slices in independent polynomial target coordinates. The sphere argument requires genus zero in a target slice."
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-LEVEL-EIGHT",
+        "title": "Modular Forms, a Computational Approach",
+        "scope": "Level-one valence bound, Eisenstein differences at weight two, and Sturm at two applied to the integral weight-four projections onto odd classes modulo four, with bound eight at level 16, and the weight-twelve projection with bound 96 at level 64.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "The second trace — W. Stein, Theorems 2.10, 5.8, 9.18 and §9.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-NEWFORMS",
+        "title": "Galois representations and Modular forms",
+        "scope": "Continuous 2-adic representations over the coefficient fields of the normalized newforms of weights 4 and 12 and levels 8 and 1, unramified outside two with the stated arithmetic Frobenius traces and determinants.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "A common group with two matrix representations — B. Edixhoven, Luxembourg lectures, 3 July 2018, Theorem 1 (Deligne)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-CHEBOTAREV",
+        "title": "Divisibilité de certaines fonctions arithmétiques",
+        "scope": "In a finite Galois extension a conjugation-stable set has natural prime density equal to its relative size. Use this on finite joint quotients and their composita with odd cyclotomic fields.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "A common group with two matrix representations and Counting in finite quotients — J.-P. Serre, §§1, 4.6–4.7."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LEHMER-BRANCH-FORM",
+        "title": "The weight-four trace for the count of embedded maps",
+        "scope": "The series h is the normalized newform of weight four and level eight with trivial character. Its odd coefficients give (2) for the count g_n.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "The second trace and (2)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-BRANCH-GROUP",
+        "title": "Coordinates for the two representations on the cyclotomic kernel",
+        "scope": "In the joint pro-2 image the commutators J_i generate the cyclotomic kernel. The two representations have the integral rings and coordinates of (3)–(4) with r equal to 9 and 6.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "A common group with two matrix representations through (4)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-BRANCH-COORDINATE",
+        "title": "Agreement of the last coordinate through eight bits",
+        "scope": "For every element of the common cyclotomic kernel, the R coordinates agree modulo 256 in the respective bases of (4).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "Lemma B3"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-BRANCH-KERNEL",
+        "title": "Fixing either representation while varying the other",
+        "scope": "In the common cyclotomic kernel either representation can be fixed at the identity while the other is I+256R modulo 512 in its integral ring.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+            "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+            "locator": "Lemma B4, (7)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -855854,6 +856041,102 @@
           "locator": "Corollary PlaneRationalMemberReduction."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCH-FORM",
+        "premises": [
+          "ARITH-LEHMER-DIRECTIONS",
+          "ARITH-LEHMER-BRANCHES",
+          "EXT-ARITH-LEHMER-LEVEL-EIGHT"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCH-FORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "Weight-four cusp constants, valence over cosets and the projected identities through eight"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCH-GROUP",
+        "premises": [
+          "ARITH-LEHMER-BRANCH-FORM",
+          "EXT-ARITH-LEHMER-NEWFORMS",
+          "EXT-ARITH-LEHMER-CHEBOTAREV",
+          "ARITH-LEHMER-BRANCHES",
+          "ARITH-LEHMER-DEGREE",
+          "EXT-ARITH-LEHMER-LEVEL-EIGHT"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCH-GROUP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "Projected Sturm congruence, generators by the quadratic discriminant formula, the two valuations at three and the multiplication table"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCH-COORDINATE",
+        "premises": [
+          "ARITH-LEHMER-BRANCH-GROUP"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCH-COORDINATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "B3, contraction of the determinant identity on triples of positions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-EIGHT-BITS",
+        "premises": [
+          "ARITH-LEHMER-BRANCH-COORDINATE",
+          "ARITH-LEHMER-BRANCH-FORM",
+          "ARITH-LEHMER-BRANCHES",
+          "ARITH-LEHMER-DEGREE"
+        ],
+        "conclusion": "ARITH-LEHMER-EIGHT-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "B1, trace expansion (5), elimination (6), the two calibration rows and division by two"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCH-KERNEL",
+        "premises": [
+          "ARITH-LEHMER-BRANCH-GROUP"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCH-KERNEL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "B4, two commutators and converging corrections in the two rings"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCH-INDEPENDENCE",
+        "premises": [
+          "ARITH-LEHMER-EIGHT-BITS",
+          "ARITH-LEHMER-BRANCH-KERNEL",
+          "EXT-ARITH-LEHMER-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCH-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "locator": "B2, joint trace variations, the first eight bits, independent lifts thereafter and odd cyclotomic disjointness"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1001902,6 +1002185,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-SERRE"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "locator": "A common group with two matrix representations and Counting in finite quotients — J.-P. Serre, §§1, 4.6–4.7.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-CHEBOTAREV"
+              ]
             }
           ]
         },
@@ -1002616,6 +1002907,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-STURM"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "locator": "The second trace — W. Stein, Theorems 2.10, 5.8, 9.18 and §9.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-LEVEL-EIGHT"
+              ]
             }
           ]
         },
@@ -1002636,6 +1002935,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-IMAGE"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "locator": "Following B2, Swinnerton-Dyer (2) and (35). The needed congruence is checked directly by Sturm.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-BRANCH-GROUP"
               ]
             }
           ]
@@ -1002737,6 +1003044,49 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Inspected Theorem 1 with the two leading y-degree assumptions and the Puiseux calculation in the proof, including the degree ratios in §5. The needed ratio and bounds are derived here directly using nearest roots."
+        },
+        {
+          "id": "REF-ARITH-LEHMER-PAIRS",
+          "title": "Images of adelic Galois representations for modular forms",
+          "citation": "D. Loeffler, Proposition 3.3.2 and Theorem 3.4.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1411.1789"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Openness for non-CM pairs outside the Galois-conjugate twist case in the specified group. Does not specify the first free trace bit. B1–B4 use a direct calculation.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "locator": "Following B2, Proposition 3.3.2 and Theorem 3.4.1.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-EIGHT-BITS",
+                "ARITH-LEHMER-BRANCH-INDEPENDENCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-NEWFORMS",
+          "title": "Galois representations and Modular forms",
+          "citation": "B. Edixhoven, Luxembourg lectures, 3 July 2018, Theorem 1 (Deligne).",
+          "urls": [
+            "https://math.uni.lu/nt/summerschool2018/bas.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "lecture_notes",
+          "verification_basis": "Continuous 2-adic representations over the coefficient fields of the normalized newforms of weights 4 and 12 and levels 8 and 1, unramified outside two with the stated arithmetic Frobenius traces and determinants.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+              "locator": "A common group with two matrix representations — B. Edixhoven, Luxembourg lectures, 3 July 2018, Theorem 1 (Deligne).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-NEWFORMS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1377531,6 +1377881,102 @@
             "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
           ],
           "explanation": "The nonproper value growth estimate and markings of poles control all intermediate rational slices. The three pole cases exclude genus zero. Weighted limits and geometric descent also test families whose members are rational. Excluding all such families remains open."
+        },
+        {
+          "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
+          "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-EIGHT-BITS",
+            "ARITH-LEHMER-BRANCH-INDEPENDENCE",
+            "ARITH-LEHMER-BRANCH-COORDINATE",
+            "ARITH-LEHMER-BRANCH-KERNEL",
+            "ARITH-LEHMER-BRANCH-FORM",
+            "ARITH-LEHMER-BRANCH-GROUP"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-LEVEL-EIGHT",
+            "EXT-ARITH-LEHMER-NEWFORMS",
+            "EXT-ARITH-LEHMER-CHEBOTAREV",
+            "ARITH-LEHMER-BINARY",
+            "ARITH-LEHMER-DIRECTIONS",
+            "ARITH-LEHMER-BRANCHES",
+            "ARITH-LEHMER-PRECISION",
+            "ARITH-LEHMER-DEGREE"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem B1 (Precision of the branch count).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem B1 (Precision of the branch count).",
+              "nodes": [
+                "ARITH-LEHMER-EIGHT-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem B2 (Independence of all subsequent bits).",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem B2 (Independence of all subsequent bits).",
+              "nodes": [
+                "ARITH-LEHMER-BRANCH-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma B3 (Common coordinate).",
+              "kind": "lemma",
+              "line": 270,
+              "title": "Lemma B3 (Common coordinate).",
+              "nodes": [
+                "ARITH-LEHMER-BRANCH-COORDINATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma B4 (Separate variation).",
+              "kind": "lemma",
+              "line": 367,
+              "title": "Lemma B4 (Separate variation).",
+              "nodes": [
+                "ARITH-LEHMER-BRANCH-KERNEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (next geometric information).",
+              "kind": "open question",
+              "line": 541,
+              "title": "Open question (next geometric information).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The weight-four form for one split branch count, its common matrix coordinate with the discriminant form, a sharp eight-bit congruence and the joint distribution on progressions."
+        },
+        {
+          "path": "arithmetic/check_lehmer_branch_precision.cpp",
+          "sha256": "e89e6314e49ef581d5b3e965b8c623d762a2f32e27a092bdbef5dfd941989443",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-EIGHT-BITS",
+            "ARITH-LEHMER-BRANCH-FORM",
+            "ARITH-LEHMER-BRANCH-GROUP"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-BRANCHES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Weight-four and weight-twelve coefficient checks, small sieve controls, triple sums for the two calibration primes and the positive divisor sum at 407568383."
         }
       ]
     },
