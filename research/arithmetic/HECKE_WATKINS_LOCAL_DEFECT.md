@@ -537,7 +537,7 @@ marked identities. In particular its Frobenius trace is
 
 **Getting into completed forms.** Take \(V_2(E)^\vee\) of
 inverse cyclotomic determinant for the weight-two seed, as in
-[§11.1](../../unpublished/watkins/main.tex). It is odd,
+[§11.1](../../results/watkins/main.tex). It is odd,
 regular crystalline at 2, irreducible by its residue and
 modular. Include all bad primes of the curve and 11 in the
 allowed set. Use the cyclic totally real field
@@ -557,7 +557,7 @@ with non-virtually-solvable generic image and finite images at
 the allowed odd places.
 
 Here is the unmarked argument of
-[Lemma 11.1](../../unpublished/watkins/main.tex) in brief.
+[Lemma 11.1](../../results/watkins/main.tex) in brief.
 Use the unrestricted fixed-determinant framed representation
 scheme in characteristic two. Its residual fibre is a single
 conjugacy orbit, so the two curves can be framed at the same
@@ -572,7 +572,7 @@ irreducible by the residue. Contract to the finite-type scheme
 before forgetting the frame. The trace image loses at most
 three dimensions, leaving at least \(2d-1-u>d\) after cutting
 the odd Frobenius traces. Thus we can choose another such curve
-in the closed trace image of each intersection. [Lemma 11.4](../../unpublished/watkins/main.tex)
+in the closed trace image of each intersection. [Lemma 11.4](../../results/watkins/main.tex)
 applied first to the component containing the seed and then to
 each successive closed irreducible trace image gives potential
 pro-modularity throughout. Contraction of minimal primes along

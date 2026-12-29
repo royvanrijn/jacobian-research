@@ -35,7 +35,7 @@ additive primes. The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
 gives this last bound also at split defect eight. Together these
 results give \(s(E)+\ell-1\) for every cyclic cubic image with
 the stated inputs, using the fixed-determinant comparison in
-[Appendix A](../../unpublished/watkins/watkins.pdf#page=126).
+[Appendix A](../../results/watkins/watkins.pdf#page=126).
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
@@ -338,7 +338,7 @@ prescribed totally real solvable extension split at two and take
 the new field Galois over the rationals.
 
 *Proof.* Use the [definite forms and interpolation](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action)
-and [§11.4, (Gram)](../../unpublished/watkins/main.tex). Choose
+and [§11.4, (Gram)](../../results/watkins/main.tex). Choose
 four elements of the new Galois subgroup whose matrices span at
 the generic point by absolute irreducibility. The determinant
 of the matrix of traces of their pairwise products is nonzero
@@ -925,7 +925,7 @@ for a common bound.
 
 For large \(q\) choose \(n\) large enough for the asserted layers.
 We claim that \(\ell_H(M_n/\mathfrak m^q M_n)\gg q^e\) uniformly
-for these \(n\). This is (Len) in [Lemma 11.4](../../unpublished/watkins/main.tex).
+for these \(n\). This is (Len) in [Lemma 11.4](../../results/watkins/main.tex).
 
 There is one constant \(c\ge1\) for all these layers.
 For any extension \(P\subset W\) with quotient a sum of
@@ -1116,7 +1116,7 @@ conclusion holds for every irreducible closed locus containing
 the curve, including one meeting characteristic zero.
 
 *Proof.* The complete argument is in
-[Lemma 11.4, pp. 78–88](../../unpublished/watkins/watkins.pdf#page=78).
+[Lemma 11.4, pp. 78–88](../../results/watkins/watkins.pdf#page=78).
 Here are the changes relative to the general proposition below.
 Use [transfer at the curve](#transfer-at-a-supported-curve)
 and (G) over the graph. The estimate (Len) detects any sequence
@@ -1401,7 +1401,7 @@ Use geometric reciprocity. The two orders in
 [Paškūnas–Tung, Corollary 6.10](https://arxiv.org/pdf/2104.08948v2#page=29)
 apply to \(r\varepsilon\), with the character and continuous
 Steinberg possibilities when \(\lambda^2=1\).
-See [§12.2, pp. 90–92](../../unpublished/watkins/watkins.pdf#page=90)
+See [§12.2, pp. 90–92](../../results/watkins/watkins.pdf#page=90)
 for the lattice direction. The excluded order would give a
 nonzero eigenfunction \(f\) fixed by lower integral unipotents,
 with \(t=\operatorname{diag}(1,5)\) acting by \(\mu(5)\)
@@ -1443,7 +1443,7 @@ The global matrices span, so the first two factors multiply
 to zero. Every local conjugate of the \(a\)-eigenline is
 then that eigenline, since \(a\ne b\). This contradicts
 nonsplitting. The algebra of these last steps is checked
-by [lineTrace and inertiaEigenspace](../../unpublished/watkins/lean/Watkins.lean).
+by [lineTrace and inertiaEigenspace](../../results/watkins/lean/Watkins.lean).
 The analytic approximation and local correspondence are
 written arguments. \(\square\)
 
@@ -1454,7 +1454,7 @@ irreducible on open subgroups and at every dyadic place is
 simple quotient of the compact Hom fibre whose Banach factors
 all have nonzero smooth vectors.
 
-*Proof.* See [§12.2, pp. 92–95](../../unpublished/watkins/watkins.pdf#page=92)
+*Proof.* See [§12.2, pp. 92–95](../../results/watkins/watkins.pdf#page=92)
 for the construction. Repeat the density argument for (Eight)
 with the sign of \(\mathrm{GL}_2(\mathbf F_2)\) at each place.
 A principal series has no such compact type. Thus the packets
@@ -1496,7 +1496,7 @@ scalar multiples. Here \(t\) acts by \(\delta(\tau)^{-1}\).
 The roots of \(r_D(\tau)\) are \(\delta(\tau)^{-1},\delta(\tau)/5\)
 in that order. Their difference is a unit. Thus the first line
 is invariant over \(A\), forcing every \(c_g\) to vanish,
-a contradiction. See [truncatedLowerEntry](../../unpublished/watkins/lean/Watkins.lean)
+a contradiction. See [truncatedLowerEntry](../../results/watkins/lean/Watkins.lean)
 for the matrix step.
 
 Consequently every upper arrow vanishes on the special fibre.
@@ -1512,7 +1512,7 @@ problems in the paper. Its odd finitely ramified representation
 convention, comes from a weight-two newform of trivial character,
 conditional on the stated inputs.
 
-*Proof.* See [§12.2](../../unpublished/watkins/watkins.pdf#page=89)
+*Proof.* See [§12.2](../../results/watkins/watkins.pdf#page=89)
 for the argument adapting FM §§7–8.
 
 - If two lines are permuted, use the ideal character of the inducing
@@ -1593,7 +1593,7 @@ dual Tate module stays absolutely irreducible over the totally
 real base by [Faltings, Sätze 3–4](https://doi.org/10.1007/BF01388432)
 since endomorphisms defined over a real field are integral scalars.
 Thus [BLGGT, Lemma 2.2.2](https://arxiv.org/pdf/1010.2561v4#page=35)
-applies as in [§11.1](../../unpublished/watkins/main.tex).
+applies as in [§11.1](../../results/watkins/main.tex).
 The direct argument uses [transfer at the curve](#transfer-at-a-supported-curve)
 and requires no separate target.
 
@@ -1643,7 +1643,7 @@ If a sum of integral images needs a denominator of order
 \(r\), compare actions at depth \(n+r\) before returning
 to depth \(n\).
 
-Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
+Here is the test in [Lemma 11.1](../../results/watkins/main.tex)
 for finding curves to which [vertical propagation](#propagation-at-finite-level) applies. Let \(L\) be
 one of our totally real abelian two-extensions of degree \(d\).
 In the characteristic-two trace space of determinant one prescribe
@@ -1975,7 +1975,7 @@ also explain the use of (2) for the lattice of \(F\).
 give the degree in terms of the squared Petersson norm, differential
 and Manin constant. Lemma 2.2 alone gives an inequality with a
 possible loss of one. Use the direct unfolding in
-[§14.2](../../unpublished/watkins/main.tex), comparing
+[§14.2](../../results/watkins/main.tex), comparing
 [Tang, Proposition 5.4, (5.7)–(5.8)](https://hexagonmath.org/pdf/2611.00285v1#page=25).
 The area contribution to the ratio of
 \(m/c^2\) is \(|\Delta_E/\Delta_F|^{1/6}\), by the weights of
@@ -2457,7 +2457,7 @@ squarefree, \(L(E,1)=0\), or at least two odd primes are additive, then
 \]
 
 This follows from the [all-conductor Selmer bound](HECKE_WATKINS_UNIVERSAL_SELMER.md)
-of [Theorem 14.3](../../unpublished/watkins/watkins.pdf#page=109).
+of [Theorem 14.3](../../results/watkins/watkins.pdf#page=109).
 The argument in §§14.4–14.6 adapts [Tang §§2–8](https://hexagonmath.org/pdf/2611.00285v1).
 For [squarefree level](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion)
 use four-torsion for the last parity test. Otherwise the real sign
@@ -2479,7 +2479,7 @@ The model comparison uses Agashe–Ribet–Stein §5.2 and Raynaud’s
 identification of the connected Picard scheme. Neither transitive-image
 argument enters the proof.
 
-The [nonsquarefree test](../../unpublished/watkins/verification/nonsquarefree.py)
+The [nonsquarefree test](../../results/watkins/verification/nonsquarefree.py)
 checks a relaxation of (Des) on 71,310 pinned models, taking all
 odd additive primes in the twist space. It finds no violation of
 the adjusted inequality, including in the rank-zero cases with

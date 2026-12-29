@@ -1,4 +1,4 @@
-# Modular degree and two-Selmer groups
+# Modular degree and two-Selmer groups · Technical companion
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Review record](metadata.json) · [Table generator](verification/verify.py) · [Lean](lean/Watkins.lean)
 
@@ -10,13 +10,13 @@
 \]
 The equality follows from Kummer theory with no finiteness assumption on the Tate–Shafarevich group. Watkins's rank divisibility follows immediately. Theorem 1.1 states the transitive estimate directly. Its proof in §14 uses the local calculations, support, base change and adjoint vanishing detailed below. With rational two-torsion [Theorem 14.3](watkins.pdf#page=109) gives the adjusted bound at every conductor independently of the transitive argument. The proof adapts [Tang's method](https://hexagonmath.org/pdf/2611.00285v1). His rank theorem is not a premise.
 
-This is a draft awaiting specialist review. The [universal Selmer review](../../research/arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md#internal-adversarial-review) remains open under `VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER`. No independent replay or external mathematical review has been recorded.
+The submitted manuscript awaits specialist review. The [universal Selmer review](../../research/arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md#internal-adversarial-review) remains open under `VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER`. No independent replay or external mathematical review has been recorded.
 
 ## Hexagon submission
 
-[Source ZIP](watkins-hexagon-source.zip) · [Copy-ready form](HEXAGON.txt) · [Structured fields](hexagon-metadata.json) · [Deposit terms](https://hexagonmath.org/about)
+[Source ZIP](watkins-hexagon-source.zip) · [Submission sheet](HEXAGON.txt) · [Structured fields](hexagon-metadata.json) · [Deposit terms](https://hexagonmath.org/about)
 
-The archive is prepared locally. Its root contains the pdfLaTeX entry point main.tex and style.tex, with ten table inputs in verification/. Only the ZIP goes in the source field. The submission sheet records the contributor's answers on human understanding and license. No declarations have been made on the site.
+The author reports a pending submission under `hexagon:2612.11038v1`. The local archive contains the pdfLaTeX entry point main.tex and style.tex, with ten table inputs in verification/. The sheet and JSON preserve the locally prepared fields. The hashes identify the local files.
 
 The archived supplement under anc/ contains the original programs, the auxiliary Lean source and the pinned Lake project. To keep the chosen CC BY 4.0 upload separate from the [LMFDB data](https://www.lmfdb.org/api/options), it supplies the query definitions and six-field digests. It reconstructs the test records from the nine pinned ecdata inputs and compares the SHA-256 digests with those of the original queries. This comparison makes no live LMFDB requests. The stored responses remain available for the repository checks below.
 

@@ -33,8 +33,8 @@ For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 This is a proposed internal proof. It depends on the earlier proofs,
 the stated local and global compatibility, deformation and duality inputs,
 the [lengths needed for the rank bound](#lengths-needed-for-the-rank-bound),
-Kato's CM case and the two-isogeny argument. The [standalone paper](../../unpublished/watkins/watkins.pdf#page=2)
-uses these results within the proof. Its [dependency inventory](../../unpublished/watkins/README.md#theorem-obligations)
+Kato's CM case and the two-isogeny argument. The [standalone paper](../../results/watkins/watkins.pdf#page=2)
+uses these results within the proof. Its [dependency inventory](../../results/watkins/VERIFICATION.md#theorem-obligations)
 separates that argument from the stronger multiplicity assumptions
 in the older calculations below. There has been no independent review.
 [Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf#page=2)
@@ -164,7 +164,7 @@ with the modular seed of \(E\) proves finiteness over \(O\).
 Allow 11 before choosing the fields. On a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
 matrix basis argument. The unmarked intersection count and
-[Lemma 11.4](../../unpublished/watkins/watkins.pdf#page=78)
+[Lemma 11.4](../../results/watkins/watkins.pdf#page=78)
 give support after solvable totally real base change split at 2.
 Use (Prod) for constant dyadic pseudo and the
 [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
@@ -196,7 +196,7 @@ zero finite Selmer group over the coefficient field by restriction
 to \(K\) and class field theory (the finite condition on a trivial
 character is unramified). Since \(\psi\psi^c=\chi_{\rm cyc}|_K\),
 the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The square of the ideal
-character in [§12.2](../../unpublished/watkins/watkins.pdf#page=89)
+character in [§12.2](../../results/watkins/watkins.pdf#page=89)
 gives the weight-three CM form by Hecke–Shimura. Its polynomial
 at good primes is that of \(\operatorname{Ind}\psi^2\) at arithmetic
 Frobenius, and its two lines have distinct weights zero and two.
@@ -540,17 +540,17 @@ Together with \(h=1\) this suffices at the smooth point too.
 
 ### Lengths needed for the rank bound
 
-For five and seven use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=126)
+For five and seven use (Pair) in [Appendix A](../../results/watkins/watkins.pdf#page=126)
 at the actual framed point. The whole fixed-determinant cycles are
 twice and four times the exponent-three cycle respectively. The two
 signs have equal reductions at each exponent. Cancel two and transport
 to six by twisting in the quaternionic case. At eight the common cone
 has length divisible by two for defect eight and by four for defect
-four, by the normalized matrices of [§9.3](../../unpublished/watkins/watkins.pdf#page=57).
+four, by the normalized matrices of [§9.3](../../results/watkins/watkins.pdf#page=57).
 These are all the length conclusions used by the paper.
 
 The numerical and geometric arguments below remain conditional on
-the [stronger inputs](../../unpublished/watkins/README.md#why-the-old-multiplicity-input-is-dispensable).
+the [stronger inputs](../../results/watkins/VERIFICATION.md#why-the-old-multiplicity-input-is-dispensable).
 In particular the exact total length at eight does not follow from the
 divisibility calculation.
 
@@ -573,7 +573,7 @@ of the following conclusions at fixed determinant.
   before sign selection is \(2b\) for compact class
   \(a\mathbf1+b\mathrm{St}\).
 
-**Proof.** Here is the calculation of [§§9–10](../../unpublished/watkins/watkins.pdf#page=50).
+**Proof.** Here is the calculation of [§§9–10](../../results/watkins/watkins.pdf#page=50).
 Write \(e_\tau=e(A_\tau/\pi)\) in the notation of (Det) below.
 Use [Emerton–Gee, (8.3.4) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=216)
 with the inverse cyclotomic twist as below. The class for trivial
@@ -876,7 +876,7 @@ integral change of frame. Here \(c\le5\). This proves
 Here \(\xi(C)=1\) by odd discriminant valuation, so
 \(D_3/2=D_{\rm nil}\) locally. Moreover \(Z_0=0\).
 Indeed the crystalline type would give a finite flat binary
-representation by [Liu, Theorem 2.2.1](https://www.math.purdue.edu/~tongliu/pub/2BT.pdf#page=5) and [the finite flat argument](../../unpublished/watkins/watkins.pdf#page=16). After any coefficient
+representation by [Liu, Theorem 2.2.1](https://www.math.purdue.edu/~tongliu/pub/2BT.pdf#page=5) and [the finite flat argument](../../results/watkins/watkins.pdf#page=16). After any coefficient
 extension take the binary copy in the reduction modulo the uniformizer by schematic
 closure. The finite flat test there makes the extension of
 the two trivial characters a unit Kummer class, contradicting
@@ -1362,7 +1362,7 @@ one ramified prime. For rational two-torsion the
 [separate descent, twist and translation calculation](HECKE_WATKINS_UNIVERSAL_SELMER.md)
 gives \(v_2(m_E)\ge s(E)-\dim_{\mathbb F_2}E(\mathbb Q)[2]\)
 at every conductor. Together these give the adjusted bound of
-[Corollary 1.2](../../unpublished/watkins/watkins.pdf#page=2).
+[Corollary 1.2](../../results/watkins/watkins.pdf#page=2).
 The rank inequality follows by Kummer theory.
 \(\square\)
 
@@ -1375,7 +1375,7 @@ Cohen–Macaulay assertion follows from this argument.
 
 ## Keeping more Selmer classes in the twist argument
 
-[Corollary on dyadic twists in the paper](../../unpublished/watkins/main.tex)
+[Corollary on dyadic twists in the paper](../../results/watkins/main.tex)
 strengthens the transitive bound when twisting at two takes
 \(E\) from additive reduction to a base \(F\) of good,
 multiplicative or defect-three reduction. Use the odd count
@@ -1401,6 +1401,6 @@ The savings come from keeping unit classes in the ordinary and
 toric tests and comparing the unramified or supersingular Kummer
 line before and after the twist by \(-1\). The proof with the
 local coordinates and the definition of \(b\) is in the article.
-The [verification code](../../unpublished/watkins/verification/verify.py)
+The [verification code](../../results/watkins/verification/verify.py)
 checks the stronger inequality and the odd square in the norm
 formula separately. These checks are finite only.

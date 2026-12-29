@@ -5,7 +5,7 @@
 Let \(E/\mathbf Q\) have global image \(S_3\) on \(V=E[2]\), and
 potentially good reduction of semistability defect 3 or 6 at 2.
 With the inputs of the [additive argument](HECKE_WATKINS_ADDITIVE.md),
-including FM, and the integral lift in [§14.1](../../unpublished/watkins/main.tex), one has
+including FM, and the integral lift in [§14.1](../../results/watkins/main.tex), one has
 \[
                     v_2(m_E)\ge s(E)+\beta-1 .
 \]
@@ -167,7 +167,7 @@ upper unnormalised continuous induction of
 \((\theta^{-1},\theta)\) has modified Colmez character
 \(\theta^{-1}\), including the nilpotent part.
 
-*Proof.* See [(Dual), pp. 27–28](../../unpublished/watkins/watkins.pdf#page=27).
+*Proof.* See [(Dual), pp. 27–28](../../results/watkins/watkins.pdf#page=27).
 For the pair \((\psi_1,\psi_2\varepsilon^{-1})\) the
 [proof of PT Proposition 6.9](https://arxiv.org/pdf/2104.08948v2#page=28)
 prints \(\psi_2\) for the modified character. This is the
@@ -211,7 +211,7 @@ of \((\delta_2,\delta_1\varepsilon^{-1})\), where
 and \(\beta\) has smaller or equal slope, have a universal
 unitary completion of central trace \(\operatorname{tr}V\).
 
-*Proof.* See [(Order), pp. 28–29](../../unpublished/watkins/watkins.pdf#page=28).
+*Proof.* See [(Order), pp. 28–29](../../results/watkins/watkins.pdf#page=28).
 Use [Berger, Theorems II.2.6, III.2.4 and V.2.3](https://numdam.org/item/AST_2008__319__13_0.pdf)
 on **all** filtered modules, retaining the coefficient action.
 By Theorem II.1.2 and Definitions II.2.2–4 a line with
@@ -930,7 +930,7 @@ quotient of the corresponding global pseudo-ring. Regular cuspidal
 packets with distinct smooth dyadic inertia characters of order
 four give a dense span.
 
-*Proof.* See [§11.1, from the lattice through interpolation](../../unpublished/watkins/main.tex)
+*Proof.* See [§11.1, from the lattice through interpolation](../../results/watkins/main.tex)
 for the argument adapted from FM Proposition 4.1. On the finitely
 many compact orbits the projective stabilizers are finite. A small
 determinant-one subgroup acts freely with open orbits.
@@ -968,7 +968,7 @@ the locally algebraic representation has a unitary completion
 to which every classical map into completed forms extends.
 Its central trace is \({\rm tr}(V)\) in the convention of PT.
 
-*Proof.* In [§11.1](../../unpublished/watkins/main.tex) the
+*Proof.* In [§11.1](../../results/watkins/main.tex) the
 smooth inducing pair is \((\alpha,\beta|\cdot|^{-1})\)
 by removal of the half twist and conversion to upper
 unnormalised induction. The algebraic factor contributes
@@ -1203,13 +1203,13 @@ with \(I\).
 Counting monomials of degree less than \(Cb\) gives
 \(3d_A\le r+d_A\), as claimed. \(\square\)
 
-The [finite test](../../unpublished/watkins/verification/types.py)
+The [finite test](../../results/watkins/verification/types.py)
 constructs the binary matrices underlying the four adjacency
 quotients over \(\mathbf F_4\). For each depth from two through
 ten it imposes just the interior relations after killing the
 first two spheres (distances zero and one). It checks generation
 by the last two levels and takes the further quotient by
-translation differences. The [Lean lemma](../../unpublished/watkins/lean/Watkins.lean)
+translation differences. The [Lean lemma](../../results/watkins/lean/Watkins.lean)
 bounds the kernel of \(X^b\) on any finite span generated
 modulo \(X\) by two vectors. Neither check supplies the
 representation-theoretic inputs.
@@ -1321,7 +1321,7 @@ at most at the closed point. Every point of
 by finite faithfulness and Nakayama. The algebra is finite
 over \(B\), proving the assertion.
 
-Return to [the propagation argument in Section 11](../../unpublished/watkins/watkins.pdf). Since two splits completely,
+Return to [the propagation argument in Section 11](../../results/watkins/watkins.pdf). Since two splits completely,
 the local traces factor through the indicated disks,
 giving a map from \(B\) to the normalized curve ring. At a
 geometric generic point, support gives a Hecke eigensystem
@@ -1358,7 +1358,7 @@ uses the toric pairing on the target and therefore costs at most
 the target \(j\). The toric line is unchanged and the base chart
 allows the sign variation. Either real localization is allowed. The
 new dyadic test costs at most the table value on the retained
-subspace. The [integral lift](../../unpublished/watkins/main.tex)
+subspace. The [integral lift](../../results/watkins/main.tex)
 gives oddness of the base constant directly in this transitive case
 (compare [Tang v1, Proposition 2.6](https://hexagonmath.org/pdf/2611.00285v1#page=10)). Both dyadic local
 squared-coefficient series are 1. Thus the same unfolding gives

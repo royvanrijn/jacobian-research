@@ -166,12 +166,12 @@ inverting 2.
 
 ### Cycle comparison
 
-Use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=126).
+Use (Pair) in [Appendix A](../../results/watkins/watkins.pdf#page=126).
 The whole exponent-five cycle is twice the whole exponent-three
 cycle. At each exponent the two signs specialize identically
 by unramified twisting. Cancelling two gives length two on
 each component for the chosen sign. The following two other
-derivations are conditional on the [stronger inputs](../../unpublished/watkins/README.md#why-the-old-multiplicity-input-is-dispensable).
+derivations are conditional on the [stronger inputs](../../results/watkins/VERIFICATION.md#why-the-old-multiplicity-input-is-dispensable).
 
 The [numerical calculation](HECKE_WATKINS_STRICT.md#numerical-calculation)
 gives the needed comparison directly. Use [Emerton–Gee, (8.3.4) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=216).

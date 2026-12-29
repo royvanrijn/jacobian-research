@@ -5,7 +5,7 @@ argument for \(E/\mathbb Q\) of squarefree conductor \(N\) with \(2\parallel N\)
 and \(E(\mathbb Q)[2]=0\). I found a citation outside its stated range,
 with a replacement below. With the indicated imports I recover the
 inequality in (2) of the [semistable note](HECKE_WATKINS_SEMISTABLE.md).
-The [manuscript](../../unpublished/watkins/main.tex) uses the smaller
+The [manuscript](../../results/watkins/main.tex) uses the smaller
 bound from the quotient new at all bad primes. This is an AI review
 with repository context. I treated the external results, especially
 FM's patching theorem, as inputs.

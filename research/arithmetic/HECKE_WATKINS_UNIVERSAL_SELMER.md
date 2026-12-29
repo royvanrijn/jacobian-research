@@ -45,7 +45,7 @@ constrains the two-isogeny equations directly.
 
 ## Inputs and reduction
 
-The [paper](../../unpublished/watkins/watkins.pdf#page=109) now gives
+The [paper](../../results/watkins/watkins.pdf#page=109) now gives
 the whole proof of Theorem 14.3 in §§14.5–14.7. For the argument
 below use only Theorem 14.2, the part under (AtZero), and the
 independently proved estimates (Cpt), (Des), (H), (Tr), (S), (Man)
@@ -469,21 +469,21 @@ For every elliptic curve over \(\mathbb Q\),
  \dim_{\mathbb F_2}E(\mathbb Q)[2].}
 \]
 
-Indeed [Theorem 1.1 of the paper](../../unpublished/watkins/main.tex) gives
+Indeed [Theorem 1.1 of the paper](../../results/watkins/main.tex) gives
 exactly the needed lower bound or better for trivial rational
 two-torsion. Apply the theorem above in every other case.
-The [dependency inventory](../../unpublished/watkins/README.md#theorem-obligations) identifies the proofs and imported results used in the transitive case. Both branches still need independent review.
+The [dependency inventory](../../results/watkins/VERIFICATION.md#theorem-obligations) identifies the proofs and imported results used in the transitive case. Both branches still need independent review.
 This combination introduces no further hypothesis on \(\mathrm{Ш}\).
 
 ## Evidence and review
 
-The [population comparison](../../unpublished/watkins/verification/nonsquarefree.py)
+The [population comparison](../../results/watkins/verification/nonsquarefree.py)
 was rerun internally with Python 3.12.3 and PARI/GP 2.15.4 from the
 repository root using the nine digest-checked ecdata files specified
-in [verify.py](../../unpublished/watkins/verification/verify.py).
+in [verify.py](../../results/watkins/verification/verify.py).
 
 ~~~sh
-python3 -B unpublished/watkins/verification/nonsquarefree.py CACHE --jobs 4
+python3 -B results/watkins/verification/nonsquarefree.py CACHE --jobs 4
 ~~~
 
 The eight table rows matched, with 71,310 nonsquarefree rational
@@ -529,7 +529,7 @@ From the repository root replace CACHE by the same input directory.
 python3 -B - CACHE <<'PYTHON'
 import sys, subprocess
 from pathlib import Path
-sys.path.append("unpublished/watkins/verification")
+sys.path.append("results/watkins/verification")
 from verify import label, prime_powers, records, require
 
 single, dyadic, tests = [], [], []

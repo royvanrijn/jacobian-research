@@ -2,7 +2,7 @@
   "venue": "Hexagon",
   "submissionUrl": "https://hexagonmath.org/submit",
   "requirementsUrl": "https://hexagonmath.org/about",
-  "status": "prepared-locally",
+  "status": "submission-pending",
   "formChecked": "2026-12-29",
   "fields": {
     "title": "Modular degree and two-Selmer groups",
@@ -125,5 +125,7 @@
     "Good-faith declarations on correctness, mathematical interest and prior citations.",
     "Rights to all submitted files under one license and agreement to the current deposit terms.",
     "Inspect the final abstract and compiled preview before submission."
-  ]
+  ],
+  "reservedIdentifier": "hexagon:2612.11038v1",
+  "recordScope": "Locally prepared fields. The contributor reported the pending identifier."
 }

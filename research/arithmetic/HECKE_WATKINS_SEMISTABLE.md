@@ -641,7 +641,7 @@ Then
  u\le n-1,\qquad v_2(m_E)\ge\max(n-2,u).
 \]
 
-The full proof is [Theorem 14.2 in the paper](../../unpublished/watkins/main.tex).
+The full proof is [Theorem 14.2 in the paper](../../results/watkins/main.tex).
 It adapts the isogeny descent and common translation kernel in
 [Tang §§2–4](https://hexagonmath.org/pdf/2611.00285v1).
 The squarefree rank result there uses positive rank to kill the
@@ -680,10 +680,10 @@ positive, integration on its reversed path kills its translation.
   the optimal target pays for the step from \(n-2\) to \(n-1\).
   The descent upper bound applies directly to the new target.
 
-The [finite checks](../../unpublished/watkins/verification/squarefree.py)
+The [finite checks](../../results/watkins/verification/squarefree.py)
 compare 29,338 curves below conductor 30,000 with the proposed bound.
-The [484 records](../../unpublished/watkins/verification/squarefree.csv)
-have \(u=n-1\) strictly above rank. The [replay instructions](../../unpublished/watkins/README.md#squarefree-conductor-with-rational-two-torsion)
+The [484 records](../../results/watkins/verification/squarefree.csv)
+have \(u=n-1\) strictly above rank. The [replay instructions](../../results/watkins/VERIFICATION.md#squarefree-conductor-with-rational-two-torsion)
 distinguish the full data from this selection. The checks supply
 no premise of the theorem.
 

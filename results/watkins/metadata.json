@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "Proposed proof of divisibility of the least modular degree by 2^(r+t) for every elliptic curve over Q, where r is its rank and t is the dimension of Ш[2]. The sharper transitive estimate recovers Patrick Allen’s exponent on his family. The rational two-torsion proof works at every conductor. Numerical comparisons cover conductors below 30,000.",
-  "status": "draft",
+  "status": "submission-pending",
   "published": false,
   "catalogued_on": "2026-12-28",
   "source": "main.tex",
@@ -137,7 +137,7 @@
     "formal_verification": false,
     "independent_replay": false,
     "obligations": {
-      "inventory": "README.md#theorem-obligations",
+      "inventory": "VERIFICATION.md#theorem-obligations",
       "scope": "Proposed proof of Theorem 1.1, Theorem 14.3 and Corollary 1.2. All classifications are internal.",
       "required": {
         "established": 12,
@@ -164,7 +164,7 @@
       "sha256": "8fc5e6888786be72df69d9e8b1d67dcef70bd94ac18a206712c3bbf06aa58dd8",
       "fields": "hexagon-metadata.json",
       "copy_sheet": "HEXAGON.txt",
-      "review": "Compared the signed-in new-work form and source instructions. No upload or submission. Contributor specified no human understanding and CC BY 4.0. Personal assertions and the final preview remain with the submitting contributor.",
+      "review": "The locally prepared fields reflect the signed-in submission form and the contributor’s choices of no human understanding and CC BY 4.0. The archive checks apply to the local package. The pending identifier was provided separately by the contributor.",
       "sample": "python3 -B anc/replay.py CACHE",
       "population": "python3 -B anc/replay.py CACHE --full --jobs 6",
       "lean": "From anc/ ran lake env lean Watkins.lean with prebuilt packages matching all nine locked revisions. 51 auxiliary checks. The main theorem is not formalized."
@@ -172,10 +172,17 @@
   },
   "next_steps": [
     "Retain VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER. Independently reconstruct §14.7, including the d=2,3 traces, common cover, comparisons at one place, level 24 and the dual composite before (10).",
-    "Specialist review of Appendix A and §9. Check the character and frame actions, central naturality under extraction, generic rank via the old fibre, cancellation over the residue field and recovery of the common line at eight. See README.md#questions-for-independent-review.",
+    "Specialist review of Appendix A and §9. Check the character and frame actions, central naturality under extraction, generic rank via the old fibre, cancellation over the residue field and recovery of the common line at eight. See VERIFICATION.md#questions-for-independent-review.",
     "Independently verify the finite-level hypotheses of Lemma 11.4 (especially the level transfer after controlling odd inertia, the common graph and lattice in (G), the derivation of the type-i domain from the normality inputs and (Min), the exact tangent count (Gen), fixed old map and ray quotient and the derivation of (Aux) from the definite lattice, classical compatibility, (Edge) and the common-uniformizer Tor calculation), the uniform length proof, the uniform division and sign ideal arguments on pp. 87–88, the compact quotient and classicality step in §12.2, the approximation and lower Jacquet order in (Line) and the truncated induction and scalar detection at direct sums on pp. 92–95, the disk measure calculation in (Dual), the exact filtered line and repeated-root completion at (Order), the normalization at (Sat), the integral passage (Act) and (Prod), the tree estimate for the seed, the count (C) and the passage from simple spherical fibres to Iwahori coinvariants on independent disks in Section 11. Review Lemma 11.2, especially the last inert prime and strict localization at the marks.",
     "Obtain specialist review of the residue and localization arguments, signed types, the primitive inducing data and the two parities of (KType), the passage from compact support to the two determinant weights and the inseparable field trace at seven, quaternionic second division, principal series and dyadic twist gains.",
     "Verify (Cpt), both cases of four-torsion parity and transport across isogenies in Theorem 14.2. Audit the CM adjoint argument and the Hecke action on the differential quotient. Check the extension to prime powers in (Cpt), both integral descents, Manin constants after unramified base change and the translation loss in (N).",
     "Arrange an independent replay of the finite tables and a human author review of all mathematical dependencies."
-  ]
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "hexagon:2612.11038v1",
+    "status": "pending",
+    "source": "Contributor report"
+  },
+  "source_bundle": "watkins-hexagon-source.zip"
 }

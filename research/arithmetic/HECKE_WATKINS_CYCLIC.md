@@ -321,9 +321,9 @@ Thus \(h^1=h^2\le\sum_{S_B} h_v^2\), with one per real place,
 at most one per odd place and one per dyadic place only in
 the marked case. Subtract three per mark as required.
 
-The [article, Lemma 11.2](../../unpublished/watkins/main.tex)
+The [article, Lemma 11.2](../../results/watkins/main.tex)
 illustrates the extra prime with curve 1849.c1. The
-[integer checks](../../unpublished/watkins/verification/fields.py)
+[integer checks](../../results/watkins/verification/fields.py)
 use the stored equation and test the Kummer element at both
 dyadic places and at the inert prime. The general argument does
 not depend on the example.
@@ -396,7 +396,7 @@ extension classes. Thus this persists under restriction, and
 transporting the line gives all marked lines as in §7.4.
 
 Here is the dimension check from
-[Lemma 11.1](../../unpublished/watkins/main.tex). Write \(d,m,u\)
+[Lemma 11.1](../../results/watkins/main.tex). Write \(d,m,u\)
 for the degree of the second field, number of marks and number
 of allowed odd places there. Take \(d>2m+u+1,\ m>u+1\) when
 marked. The residual action is trivial at a mark because a
@@ -826,7 +826,7 @@ Thus the degree exponent at \(F\) is at least
 \]
 The odd twist factors are those of (4), while the dyadic factor
 is nonnegative by the [order-six transfer](HECKE_WATKINS_TAME_TWO.md#global-comparison-and-twisting)
-using [the integral lift of §14.1](../../unpublished/watkins/main.tex). For clarity, if the twist at 2
+using [the integral lift of §14.1](../../results/watkins/main.tex). For clarity, if the twist at 2
 is unramified the factor is zero, and otherwise both squared
 coefficient series there are 1. The odd isogeny argument at the
 base uses only transitivity. Combining with the real test proves

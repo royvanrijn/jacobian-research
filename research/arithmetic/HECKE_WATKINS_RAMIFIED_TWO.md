@@ -269,7 +269,7 @@ using \(V_2(E)^\vee\) for the modular seed, 11 and all bad primes of \(E\)
 in the allowed set, and the cyclic field of FM §6.1. The seed is
 non-virtually-solvable by multiplicative inertia. The residual
 image remains absolutely irreducible, so there are no marks
-in the auxiliary chart. The intersection count and [Lemma 11.4](../../unpublished/watkins/main.tex)
+in the auxiliary chart. The intersection count and [Lemma 11.4](../../results/watkins/main.tex)
 in the linked argument make this
 family pro-modular after restriction to a totally real solvable
 extension \(F\) of even degree split completely at 2. The trace

@@ -119438,7 +119438,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-ODD-CYCLES
 
-[Fixed-determinant cycles at five and seven](../unpublished/watkins/main.tex)
+[Fixed-determinant cycles at five and seven](../results/watkins/main.tex)
 
 **Exact scope:** For the split, quadratic and tame S3 matrices and the odd types used in §9, the entire framed fixed-cyclotomic special-fibre cycle at n=5 or 7 is 2^((n−3)/2) times the one at three. Compare before selecting a sign.
 
@@ -119452,7 +119452,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-WILD-DIVISIBILITY
 
-[Wild component divisibilities for the integral functional](../unpublished/watkins/main.tex)
+[Wild component divisibilities for the integral functional](../results/watkins/main.tex)
 
 **Exact scope:** At five the one-sign length is two on both split components and on the local S3 disk, and is even at quadratic residue. Transport by twisting to six at defect eight. At seven one-sign lengths on the components present at three are four. At eight the common cone length is divisible by two for defect eight and by four for defect four.
 
@@ -119634,7 +119634,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-TRANSITIVE-SELMER
 
-[Proposed Selmer estimate for transitive two-division](../unpublished/watkins/main.tex)
+[Proposed Selmer estimate for transitive two-division](../results/watkins/main.tex)
 
 **Exact scope:** For E/Q with E(Q)[2]=0, v₂(m_E) ≥ s(E)+b−1+δ₂ ≥ s(E) with b and δ₂ as defined in Theorem 1.1. On the family of Allen Theorem 1.2 this gives s(E)+ω(N)−1.
 
@@ -119662,7 +119662,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-TORSION-QUOTIENT
 
-[Two-isogeny descent and integral twist estimates before the Fricke case split](../unpublished/watkins/main.tex)
+[Two-isogeny descent and integral twist estimates before the Fricke case split](../results/watkins/main.tex)
 
 **Exact scope:** For the specified rational two-torsion target at nonsquarefree level, the component, descent, sign, twist sum, Manin and norm estimates of §§14.4–14.6 hold independently of (AtZero). At good or multiplicative two the integral half-sum uses t(H)=0. Under (AtZero) these arguments give v₂(m_E) ≥ u(E).
 
@@ -119676,7 +119676,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-TORSION-SELMER
 
-[The adjusted two-Selmer bound with rational two-torsion at all conductors](../unpublished/watkins/main.tex)
+[The adjusted two-Selmer bound with rational two-torsion at all conductors](../results/watkins/main.tex)
 
 **Exact scope:** For each E/Q with E(Q)[2] nonzero, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2], with m_E the least modular degree to this target. Includes nonsquarefree level, L(E,1) nonzero and at most one odd additive prime.
 
@@ -119690,7 +119690,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-UNIVERSAL-SELMER
 
-[Proposed universal two-Selmer bound for the modular degree](../unpublished/watkins/main.tex)
+[Proposed universal two-Selmer bound for the modular degree](../results/watkins/main.tex)
 
 **Exact scope:** For every elliptic curve over Q, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2] = rank E(Q) + dim Ш(E/Q)[2]. The degree is taken to the specified target.
 

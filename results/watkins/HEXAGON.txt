@@ -1,8 +1,8 @@
-HEXAGON   /   NEW SUBMISSION                                      Roy van Rijn
+HEXAGON   /   SUBMISSION RECORD                                      Roy van Rijn
 https://hexagonmath.org/submit
 
-Use the single ZIP named below. Keep this sheet and the JSON metadata local.
-The form was checked on 29 December 2026. No upload or submission has been made.
+Pending submission   hexagon:2612.11038v1
+Local form fields prepared on 29 December 2026. Only the ZIP is a source file.
 
 01   THE WORK
 
@@ -73,7 +73,7 @@ License      CC BY 4.0   ·   Creative Commons Attribution 4.0
 AI provenance files   Leave empty. The optional statement above describes the work.
 The compiled PDF is for comparison. Hexagon compiles its own copy from the ZIP.
 
-BEFORE DEPOSIT   ·   personal decisions
+DEPOSIT DECLARATIONS   ·   personal decisions
 
 Only affirm the required declarations if you can do so truthfully. They cover
 whether you have reason to think the paper incorrect, its mathematical interest

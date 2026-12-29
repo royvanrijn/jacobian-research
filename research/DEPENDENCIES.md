@@ -13049,8 +13049,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-CYCLIC](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-ODD-CYCLES](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-WILD-DIVISIBILITY](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-ODD-CYCLES](../results/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-WILD-DIVISIBILITY](../results/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-WILD-LENGTHS](arithmetic/HECKE_WATKINS_STRICT.md) | open | partial | EXT-HECKE-WATKINS-NUMERICAL-BM (open); EXT-HECKE-WATKINS-GEOMETRIC-BM (open) |
 | [ARITH-HECKE-WATKINS-CLASSICAL-MONODROMY](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST](arithmetic/HECKE_WATKINS_QUATERNIONIC.md) | proved | partial | none in declared routes |
@@ -13063,11 +13063,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-WILD-S3](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-TWISTS](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-TRANSITIVE-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-TRANSITIVE-SELMER](../results/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-RANK](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-TORSION-QUOTIENT](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-TORSION-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-TORSION-QUOTIENT](../results/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-TORSION-SELMER](../results/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../results/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-FOUR-CHARACTER-CEILING](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-OCTIC-RIGIDITY](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
