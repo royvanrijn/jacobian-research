@@ -1,0 +1,1216 @@
+\documentclass[11pt,reqno]{amsart}
+\ifdefined\pdftrailerid
+  \pdftrailerid{<\pdfmdfivesum file {main.tex}><\pdfmdfivesum file {main.tex}>}
+\fi
+\usepackage[hmargin=1.15in,vmargin=1.04in]{geometry}
+\usepackage{amssymb,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Universal Binary Codes in One Modular Form},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\ur}{\mathrm{ur}}
+\newcommand{\Fr}{\mathrm{Fr}}
+\newcommand{\nr}{\operatorname{nrd}}
+\newcommand{\cok}{\operatorname{coker}}
+\newcommand{\ord}{\operatorname{ord}}
+\title{Universal Binary Codes in One Modular Form}
+\author{Roy van Rijn}
+\subjclass[2020]{11F37, 94B05, 11G05, 11R23}
+\keywords{Half-integral weight, binary linear code, strong blocking set, quadratic twist, Selmer group}
+\begin{document}
+\begin{abstract}
+One integral cusp form of weight $3/2$ and level $1724$ realizes
+the uniform distribution on every binary linear code. Each coordinate
+reads one bit of a Fourier coefficient at a squarefree index, with the
+same prime varying in every coordinate. For dimension at most $h$ the
+fixed primes can be chosen before the code or its length. For $h\ge3$
+the minimum number of fixed primes equals the shortest length of a
+minimal binary code of dimension $h$. Optimizing separately, the least
+possible maximum number of prime factors per index is
+$2\lceil3h/4\rceil$ for $h\ge2$. The coefficient bit counts perfect
+matchings modulo two. Expanding at the moving vertex gives linear
+forms in a uniformly distributed column of adjacencies.
+\end{abstract}
+\maketitle
+
+\section{One prime for a whole word}
+
+Can one read a uniformly distributed codeword from a fixed Fourier
+expansion by varying just one prime? Consider a parity check with
+three coordinates. For the form $g(z)=\sum_{n\ge1}c(n)e^{2\pi inz}$
+of Section~\ref{sec:form}, choose a prime $q\equiv3\bmod4$
+with Legendre symbol $(q/431)=-1$. The three readings are
+\[
+ \frac14\big(c(13\cdot73\cdot89q),\
+              c(13\cdot73\cdot37q),\
+              c(13\cdot73\cdot17q)\big)\pmod2 .
+\]
+The third bit is always the sum of the first two. Each possible
+word occurs with relative natural density $1/4$. For example, the
+undivided coefficients give
+\[
+\begin{array}{r@{\qquad}rrr@{\qquad}c}
+ \toprule
+ q &89&37&17&\text{word}\\ \midrule
+ 7&-32&0&-24&000\\
+ 43&60&24&-20&101\\
+ 79&-56&-4&12&011\\
+ 31&-28&4&-8&110\\ \bottomrule
+\end{array}
+\]
+The same form works for arbitrarily many simultaneous checks.
+Appendix~B details the finite computations.
+
+Let $\PP$ consist of the odd primes $p$ with $(p/431)=-1$,
+and $\PP_i$ of those in $\PP$ congruent to $i$ modulo four.
+Fix a finite pool $F\subset\PP_1$. For each coordinate choose an
+odd-cardinality subset $S\subset F$ and read
+\begin{equation}\label{eq:bit}
+ b_S(q)=2^{-(|S|+1)/2}\,c\Big(q\prod_{p\in S}p\Big)\pmod2,
+ \qquad q\in\PP_3 .
+\end{equation}
+The quotient is an integer. Repeated subsets are allowed. Each bit
+must itself be a reading, even a coordinate identically zero.
+A code means a subspace of $\F^m$ with its coordinates in the given
+order. We call $F$ universal through dimension $h$ if every such code
+of dimension at most $h$, for every finite $m$, can be obtained with
+all outputs in the code and all words equally frequent in natural
+density. The denominator for relative density counts admissible
+primes up to the same bound as the numerator.
+
+\begin{theorem}[Uniform words and optimal costs]\label{thm:main}
+For the single form $g\in S_{3/2}(\Gamma_0(1724))$ every finite
+list of readings gives the uniform law on a binary linear code.
+Conversely, universal pools exist through every dimension $h$.
+Each word of a realized dimension-$b$ code has relative density
+$2^{-b}$, also after restricting $q$ to any fixed reduced progression
+compatible with $\PP_3$.
+
+Let $N(h)$ be the minimum pool size and $L(h)$ the minimum possible
+upper bound on $|S|+1$ for universal readings, allowing any finite
+pool in the second minimum. Then
+\[
+ N(h)=m(h,2)\quad(h\ge3),\qquad
+ L(h)=2\left\lceil\frac{3h}{4}\right\rceil\quad(h\ge2),
+\]
+where $m(h,2)$ is the shortest length of a minimal binary linear
+code of dimension $h$. For $h\ge3$ one can attain $N(h)$ using
+at most $2h$ factors per index. The factor optimum for $h\ge2$ can be attained with
+at most $6h$ fixed primes and exactly $L(h)$ factors in every index.
+\end{theorem}
+
+A minimal code has no strict support inclusion between nonzero
+words. The first equality reduces one extremal problem to another.
+The costs count primes irrespective of size and are minimized
+separately. For $h=4$ the same nine primes attain both minima.
+Every coordinate then uses the test $c(n)\equiv8\bmod16$.
+
+\subsection*{Why a linear code appears}
+Think of the primes as vertices. A coefficient bit on an even set
+counts perfect matchings modulo two. Every matching uses the
+moving vertex exactly once. Choosing its partner leaves a matching
+on fixed vertices, so the bit is a linear form in the new edges.
+All patterns of these edges occur equally often. The question becomes
+which linear forms can be obtained by choosing induced subgraphs.
+Asking for a single code with all possible generator columns forces
+a whole subspace of forms. The kernels of the induced adjacency
+matrices then force a strong blocking set, even at vertices where
+those forms always have zero coordinate.
+
+The arithmetic difficulty is to identify the bit. A formula of
+Cai, Shu and Tian \cite[Theorem 1.2]{CST} relates the square of a
+coefficient to a central value. To read a bit one needs its exact
+valuation when a two-Selmer group vanishes, and strict inequality
+otherwise. We prove this comparison for the twists needed here.
+Kato's rational divisibility leaves a power of two undetermined.
+Four modular-symbol differences and a calculation over a field of
+degree twelve give matching degrees on the two sides and remove
+that ambiguity.
+
+\subsection*{Related results}
+Smith \cite[Theorems 2.1--2.2 and Table 2]{Smith} expresses parity
+formulas for congruent-number twists using determinants. That curve
+has full rational two-torsion. Here the residual image is $S_3$,
+and all the determinants are principal minors of one alternating
+matrix. The local ingredients come from Mazur--Rubin \cite{MR}
+and Klagsbrun--Mazur--Rubin \cite{KMR}. Cameron's prime example
+\cite[Sections 1.1--1.2]{Cam} realizes the random graph by quadratic
+residues. In our graph even a progression fixing residues at all
+old vertices leaves the new column uniform. On the coding side we
+use the classical connection between minimal codes and strong
+blocking sets \cite[Definition 2.6 and Theorem 2.8]{ABDN}.
+The additional problems are to recover such a set from arbitrary
+readings and to control the number of vertices used in one reading.
+
+\section{From matchings to codes}\label{sec:graph}
+
+We prove the following arithmetic statement in
+Sections~\ref{sec:form}--\ref{sec:switch} and Appendix~A.
+For an even finite $U\subset\PP$, put $P_U=\prod_{p\in U}p$ and
+\[
+ n_U=\begin{cases}P_U & P_U\equiv3\bmod4,\\
+                   3P_U & P_U\equiv1\bmod4.\end{cases}
+\]
+The prime $3$ is outside $\PP$. It is unnecessary in \eqref{eq:bit}.
+
+\begin{theorem}[Arithmetic graph]\label{thm:graph}
+There is a simple graph with binary adjacency matrix $A$ on $\PP$
+such that, for every even $U$,
+\begin{equation}\label{eq:match}
+ 2^{-|U|/2}c(n_U)\in\Z,\qquad
+ 2^{-|U|/2}c(n_U)\equiv\det A[U]\pmod2 .
+\end{equation}
+Here $A[U]$ denotes the principal submatrix, with empty determinant one.
+Given any $m$ distinct old vertices, each adjacency column to them
+has relative natural density $2^{-m}$ among new primes in either
+$\PP_i$, also in any compatible fixed reduced progression.
+\end{theorem}
+
+Compatibility means that the congruence, the indicated class modulo
+four and a nonzero nonsquare class modulo 431 can hold together.
+Successively adjoining vertices in $\PP_1$ realizes every finite
+simple graph on a pool. In the determinant, inverse permutations
+cancel except for involutions, and fixed points contribute zero.
+Thus the determinant counts perfect matchings modulo two.
+
+For $q\in\PP_3$ put $X(q)=(A_{iq})_{i\in F}$. Define $w_S\in\F^F$
+by zero outside $S$ and by
+\[
+ (w_S)_i=\det A[S\setminus\{i\}]\quad(i\in S).
+\]
+Expanding at the partner of $q$ gives $b_S(q)=w_S^{\mathsf T}X(q)$.
+This proves the forward distribution assertion, since every fibre
+over the image of a linear map has the same size. In the opening
+example the edge $13,73$ is absent. The columns of $89,37,17$ on
+these two vertices are $01,10,11$, respectively, by the pair case
+of \eqref{eq:match}. Thus the three readings are the two input
+bits and their sum.
+
+\begin{lemma}[A test using the simplex code]\label{lem:simplex}
+The row $w_S$ is nonzero precisely when $A[S]$ has nullity one.
+It then generates its kernel after restriction to $S$. A pool is
+universal through dimension $h$ exactly when the available rows
+contain every element of some $h$-dimensional subspace $W\le\F^F$,
+including zero. This also holds with prescribed allowed subset sizes.
+\end{lemma}
+\begin{proof}
+An odd alternating matrix is singular. Its adjugate vanishes at
+nullity greater than one. At nullity one the adjugate is nonzero
+and symmetric with image the kernel line, so it equals $uu^{\mathsf T}$
+for the unique nonzero kernel vector $u$. Its diagonal is $u$.
+
+Request the code with all $2^h$ binary columns of height $h$ as
+generator columns, the simplex code with a zero coordinate appended.
+The basis columns must give independent rows, since the image has
+dimension $h$. All other columns give the prescribed sums of these
+rows since every input $X$ occurs. Conversely, a basis of $W$ gives
+a uniform $h$-bit input. Pad any generator matrix of rank $b\le h$
+with zero rows to height $h$ and choose one reading for each resulting
+linear form. Every word has $2^{h-b}$ preimages.
+\end{proof}
+
+\begin{lemma}[Forced columns]\label{lem:force}
+Suppose every element of $W$ occurs among the available rows.
+Parametrize $W$ linearly and bijectively by $u\mapsto w(u)$ from
+$\F^h$. At an active vertex $i$, where $w_i$ is not identically
+zero, set $d_i(u)=w_i(u)$. Elsewhere put $d_i(u)=(A[F]w(u))_i$.
+At active vertices $(A[F]w(u))_i$ vanishes identically.
+For $u\ne0$ and $w_S=w(u)$ the columns $d_i$ at active vertices
+outside $S$ and inactive vertices inside $S$ span $u^\perp$
+in the dual space.
+\end{lemma}
+\begin{proof}
+Whenever $w_i(u)=1$, the vertex lies in $S$ and the kernel equation
+holds there. A linear functional vanishing on the affine hyperplane
+$w_i(u)=1$ vanishes everywhere. All the indicated columns annihilate
+$u$. If they also annihilate $z$, then $w(z)$ vanishes off $S$ and
+$A[F]w(z)$ vanishes on $S$. The kernel line gives
+$w(z)\in\langle w(u)\rangle$, whence $z\in\langle u\rangle$.
+Take annihilators.
+\end{proof}
+
+\section{Two extremal problems}\label{sec:cost}
+
+\subsection{The number of fixed primes}
+A binary strong blocking set in dimension $h$ is a set of nonzero
+columns meeting every hyperplane in a spanning set. Its minimum
+cardinality equals $m(h,2)$ for $h\ge2$. Indeed, evaluating on the
+columns gives a code in which the word for $z$ is supported within
+the word for $u\ne0$ precisely when $z$ annihilates all columns in
+$u^\perp$. The spanning property is therefore equivalent to
+minimality for a full-rank generator matrix. A blocking set spans
+the whole space since the hyperplanes do, and zero and repeated
+columns can be dropped in minimizing the length.
+
+The forced columns, after these deletions, give $N(h)\ge m(h,2)$.
+For the reverse inequality when $h\ge3$, choose coordinates so a
+smallest strong blocking set contains $e_1,\ldots,e_h$. Make these
+vertices independent in the graph. Use each remaining column as
+the neighbourhood of an auxiliary vertex on the first $h$.
+Edges between auxiliary vertices are arbitrary.
+
+Let $T$ be the support of $u\ne0$, of size $s$. Projecting away the
+basis columns outside $T$ shows that the auxiliary columns annihilating
+$u$ span, on $T$, the even subspace. Choose $s-1$ restricting to a
+basis. On $T$ together with their vertices the matrix is
+\[
+  \begin{pmatrix}0&D\\D^{\mathsf T}&B\end{pmatrix}.
+\]
+Independence of the columns of $D$ forces the auxiliary coordinates
+of a kernel vector to vanish. The kernel of $D^{\mathsf T}$ on $T$
+is the constant line. This realizes $u$ extended by zeros with $2s$
+factors, including $q$. Three independent-set vertices read zero.
+The simplex test proves the equality and the $2h$ bound.
+
+For perspective, $m(h,2)\le\lceil(2h-1)/\log_2(4/3)\rceil$.
+With $n$ independent uniform columns, failure requires missing
+$H\setminus K$ for a hyperplane $H$ and a hyperplane $K$ within it.
+Each such difference occupies a quarter of the space. The union
+bound $(2^h-1)(2^{h-1}-1)(3/4)^n$ is less than one at the stated
+ceiling. This is the binary probabilistic bound of
+\cite[Theorem 2.11]{ABDN}.
+
+\subsection{The lower bound on the number of factors}
+Choose a row $w(u)$ of greatest weight $s$ in $W$, with support
+$T$. Let $r$ be the rank of the active columns outside $T$.
+Any $S$ reading this row contains $T$. The active columns outside
+$S$ have rank at most $r$. By the forced columns lemma, at least
+$h-1-r$ inactive vertices belong to $S$. Consequently
+\begin{equation}\label{eq:size}
+ |S|+1\ge s+h-r .
+\end{equation}
+The columns on $T$ have rank $h$. Otherwise a nonzero row vanishing
+on $T$ could be added to increase the weight. Choose a basis of $h$
+columns on $T$ and $r$ independent active columns off $T$. Choose
+$y$ taking value one on these $r$ columns. Then $y+u$ also takes
+value one there. Their evaluations on the chosen basis are complementary.
+One row thus has weight at least $r+\lceil h/2\rceil$.
+Maximality and \eqref{eq:size} give at least $h+\lceil h/2\rceil$
+factors. Rounding up to an even integer gives $2\lceil3h/4\rceil$.
+
+\subsection{Attaining the bound with a common modulus}
+Write $h=2k+e\ge2$ with $e\in\{0,1\}$. Use $k$ disjoint triples
+with no edges within a triple and all edges between triples, and
+$e$ further isolated vertices. Let $W$ consist of the even vectors
+on each triple and an arbitrary bit on the singleton if present.
+Extend by zero on all auxiliary vertices introduced below.
+
+For each $0\ne w\in W$ choose two vertices in each triple containing
+its support there, taking the first two for an empty support.
+Include the singleton if present, giving a set $T_w$ of size $h$.
+The kernel $K_w$ of $A[T_w]$ contains $w|_{T_w}$ and has dimension
+\[
+ d=k+(k\bmod2)+e .
+\]
+Indeed, if $s_i$ is the sum on pair $i$, the equations are
+$\sum_{j\ne i}s_j=0$ for every $i$. All pair sums are zero for even
+$k$ and may be any common bit for odd $k$. Each pair also has one
+free coordinate.
+
+Add $a=\lceil5(h+d-1)/2\rceil$ independent-set vertices with
+independent uniform neighbourhoods on the old vertices.
+For fixed $w$, their restrictions give independent uniform forms
+on $K_w$. Those vanishing on $w$ must span its annihilator.
+Failure means that for some nonzero coset $z+\langle w\rangle$
+in $K_w/\langle w\rangle$ none takes the values $(0,1)$ on $(w,z)$.
+The probability of some failure, over all $w$, is at most
+\[
+ (2^h-1)(2^{d-1}-1)(3/4)^a<1
+\]
+since $(3/4)^5<1/4$. Thus one choice works simultaneously.
+The pool has size $3k+e+a\le6h$, using $d\le h$ for $h=2,3$
+and $d\le h/2+3/2$ for $h\ge4$.
+
+For $w\ne0$ adjoin $d-1$ vertices giving a basis of that annihilator.
+Write $D$ for their columns on $T_w$. Pairing the equation
+$A[T_w]x+Dy=0$ with $K_w$ forces $y=0$. Now $x\in K_w$ and
+$D^{\mathsf T}x=0$ leave precisely the desired line. For zero use
+$h+d-1\ge3$ auxiliaries alone. In both cases the number of factors
+is $h+d=2\lceil3h/4\rceil$, as seen by considering $k$ modulo two.
+The modulus for the coefficient test is $2^{1+(h+d)/2}$ throughout.
+This completes the proof of Theorem~\ref{thm:main} given
+Theorem~\ref{thm:graph}.
+
+\section{When the two optima coincide}\label{sec:small}
+
+\begin{proposition}\label{prop:small}
+Let $N_{=}(h)$ minimize pool size subject to exactly $L(h)$
+factors in each index. The first values are
+\[
+\begin{array}{c|rrrr}
+ h&1&2&3&4\\ \hline
+ N(h)&3&4&6&9\\
+ L(h)&4&4&6&6\\
+ N_{=}(h)&4&4&7&9
+\end{array}
+\]
+\end{proposition}
+\begin{proof}
+A zero reading needs at least three fixed vertices. Three isolated
+vertices give zero and a singleton gives a nonzero row. At constant
+size three we need another triple. Add a fourth vertex joined to
+one of the three. A triple with that edge and an isolated vertex
+reads a nonzero row. In dimension two, three vertices give only
+four odd subsets, and the three singletons cannot all lie in a
+plane. A star on four vertices works. The three leaves read zero,
+and the centre with two leaves reads their sum.
+
+We include the short argument for the known values $m(3,2)=6$
+and $m(4,2)=9$ (see \cite[Section 4]{CK}). In a strong blocking set
+the columns outside each hyperplane span the ambient space.
+Otherwise two nonzero words have disjoint supports, contradicting
+minimality by taking their sum. Each nonzero word therefore has
+weight at least $h$. Summing gives $2^{h-1}n\ge h(2^h-1)$ for
+$n$ columns, hence $n\ge6,8$ respectively. For $h=4,n=8$ every
+nonzero weight is four or five since each hyperplane contains at
+least three columns. The total is 64, so exactly four words have
+odd weight. A linear parity functional gives zero or eight such words.
+
+For $h=3$ take all nonzero triples except $111$. Each plane still
+contains two independent columns. At constant six factors there
+are only $\binom65=6$ readings on this pool, too few for eight rows.
+Repeat one column to form a matrix $G$ on seven positions. Pull back
+a nondegenerate alternating form from the four-dimensional quotient
+by the row space of $G$. For the word indexed by $u\ne0$, delete
+two positions whose columns span $u^\perp$. The remaining coordinate
+space intersects the row space in that word's line, hence surjects
+onto the quotient. The restricted form has exactly that kernel line.
+Deleting the repeated pair instead leaves at least two kernel
+dimensions and reads zero.
+
+For $h=4$ take two independent triples $(A_i)$ and $(B_i)$ with
+every cross edge. Add vertices $R_i$ adjacent on the triples to
+exactly $A_i,B_i$ for $1\le i\le3$. The target rows are even on
+each triple and zero elsewhere. For two nonempty pairs choose an
+index $i$ common to their index sets and take both pairs and $R_i$.
+On the pairs alone the kernel consists of vectors constant on each
+pair. The column of $R_i$ pairs nontrivially with this kernel, so
+the kernel equation forces its own coordinate to vanish and equates
+the two constants. For just one nonempty pair choose $i$ outside
+it and any pair containing $i$ on the other side. Now $R_i$ kills
+just the other constant. Five vertices from the triples alone
+have rank at most two and read zero. This supplies all sixteen rows
+and proves the remaining upper bounds.
+\end{proof}
+
+\subsection*{A Hamming code at six factors}
+In the last construction one may use
+\[
+ A=(101,257,317),\quad B=(577,557,617),\quad R=(233,421,181).
+\]
+Here $A,B,R$ denote ordered lists of primes. On each triple
+use the differences of adjacencies to $q$ of the second and third
+vertices from the first. In lexicographic order from $0000$ to
+$1111$ on these four bits, witnesses are
+\[
+ 487,131,331,103,167,43,239,191,83,7,199,499,383,79,47,31 .
+\]
+For inputs $x_1,\ldots,x_4$ take the four inputs followed by
+$x_1+x_2+x_3$, $x_1+x_2+x_4$, $x_1+x_3+x_4$. The corresponding
+parity-check matrix has all seven nonzero binary triples as columns,
+giving the $[7,4,3]$ Hamming code. Each sum specifies an even subset
+on each triple, hence a single coefficient. For example $x_1+x_2+x_3$
+uses $A_2,A_3,B_1,B_2,R_2$ and $q$. Each word has density $1/16$.
+Determining $N_{=}(h)$ in general remains a separate question.
+
+\section{The form and a ratio of central values}\label{sec:form}
+
+Use the elliptic curve
+\[
+ E_0\colon y^2+xy+y=x^3-x^2-9x-8 .
+\]
+It has discriminant $-431$, conductor 431, and $a_2=-1$, $a_3=3$,
+where $a_l=l+1-\#E_0(\mathbb F_l)$ at good primes, with
+$\mathbb F_l$ the field of $l$ elements.
+It is semistable, hence modular by \cite[Theorem 0.4]{Wiles}.
+The nonzero two-torsion abscissae are the roots of
+$4x^3-3x^2-34x-31$, given by $x=(3y^2+7y)/8$ with $y^3-y-8=0$.
+This irreducible cubic defines a field of discriminant $-431$ in
+which two splits completely. Thus $V=E_0[2]$ has image $S_3$ and
+sign field $\Q(\sqrt{-431})$. By quadratic reciprocity the primes
+in $\PP$ act by transpositions. The prime 3 acts by a three-cycle.
+
+\subsection{Quaternionic construction}
+Let $B=(-1,-431)_{\Q}$, ramified at $431,\infty$, with generators
+$i,j$ of squares $-1,-431$ and $ij=-ji$. Use the maximal order
+\[
+ O=\langle 1,i,(1+j)/2,i(1+j)/2\rangle_{\Z}
+\]
+(closed under multiplication and of reduced discriminant 431).
+For representatives $I_s$ of the right ideal classes let $O_s$
+be their left orders and $w_s=|O_s^\times|/2$.
+On functions on the classes use the Hecke operator summing over
+right subideals of relative norm $l$. Let $f=(f_s)$ be the primitive
+integral eigenfunction for $E_0$ with value 3 at the unique class
+of weight 3. Define, with $B^0$ the trace-zero space,
+\begin{equation}\label{eq:form}
+ g(z)=\frac12\sum_s\frac{f_s}{w_s}
+       \sum_{v\in(\Z+2O_s)\cap B^0}e^{2\pi i z\,\nr(v)} .
+\end{equation}
+
+We detail the finite calculation fixing this definition.
+Start with $O$ and then use primes $23\le p<200$ in increasing order.
+Modulo $p$ represent $i,j$ by
+$\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$ and
+$\left(\begin{smallmatrix}a&b\\b&-a\end{smallmatrix}\right)$
+with $a^2+b^2=-431$ modulo $p$. Take preimages of the matrices killed on the
+left by each projective row. These are right ideals of norm $p$.
+For ideals $I_s,I_t$ of norms $p_s,p_t$ use the integral norm
+\[
+ Q_{st}(x)=\nr(x)/(p_sp_t),\qquad x\in I_s\overline{I_t}.
+\]
+Indeed $x/p_t$ runs through the left multipliers taking $I_t$
+into $I_s$, by local principality. Its image has relative norm
+$Q_{st}(x)$. Thus representation of one tests equivalence. Retain
+inequivalent classes until 37 have been found. Counting norm one
+on the diagonal gives $2w_s$ and $\sum 1/w_s=430/12$, the full
+mass by \cite[Theorem 25.1.1]{Voight}. The number of representations
+of $l$ divided by $2w_t$ is the $(s,t)$ entry of the Hecke matrix,
+since generators of the same image differ by a unit.
+
+The $-1$ space at two has dimension two. Imposing eigenvalue 3 at
+three leaves dimension one. It is the required line by the
+weight-two correspondence in \cite[pp.~2526--2527]{CST}, using
+the diagonal class pairing of weights $w_s$ to pass to functions.
+Clearing denominators in a primitive generator gives
+\[
+ w_s\mid f_s,\qquad \sum_s f_s/w_s=0,\qquad c(3)=1 .
+\]
+For the last count project $2O_s$ to the pure quaternion coordinates
+and count norm three with diagonal metric $(1,431,431)$ in
+\eqref{eq:form}. An exact enumeration for a Gram matrix $G$ at
+bound $b$ uses $x_i^2\le b(G^{-1})_{ii}$ and completion of squares.
+
+The vector $\sum(f_s/w_s)[I_s]$ has degree zero. Conjugating ideals
+to use \cite[Propositions 1.10--1.11]{PT}, the map
+$x\mapsto2x-\operatorname{tr}(x)$ identifies $O_s/\Z$ with the
+lattice in \eqref{eq:form} and its norm with minus the discriminant.
+In that reference $\Omega(O_s)=1$ and $L(O_s)=431$.
+At split places a matrix of discriminant one exists and the order
+is trace self-dual. At 431 write the maximal order as $R+R\pi_B$,
+with $R$ the unramified quadratic integers and $\pi_B^2=431$
+acting by conjugation on $R$. There is an element of unit
+discriminant in $R$ and the trace dual $R+R\pi_B^{-1}$ has norm
+ideal $431^{-1}\Z_{431}$. Thus $g$ is cuspidal of weight $3/2$,
+level 1724 and trivial character. Its positive coefficients are
+integral by pairing $v,-v$.
+
+\subsection{The reference discriminant}
+For negative odd fundamental $D$ prime to 431 put $n=|D|$ and
+$E_D=E_0^{(D)}$. Use all finite Euler factors and set
+\begin{equation}\label{eq:ratio}
+ R_D=\frac{\sqrt n\, L(E_D,1)}{\sqrt3\, L(E_{-3},1)} .
+\end{equation}
+
+\begin{proposition}[Theta normalization]\label{prop:theta}
+The denominator is nonzero. If $(D/431)=-1$, then $R_D=c(n)^2$.
+\end{proposition}
+\begin{proof}
+Put $K=\Q(\sqrt D)$ and $u_D=|\mathcal O_K^\times|/2$.
+Apply \cite[Theorem 1.2]{CST} with the trivial class character
+of conductor one. No prime divides both level and discriminant,
+the exponent at 431 is one, and the nonsplit set is $431,\infty$.
+By quadratic induction its $L$-function is the product for $E_0$
+and $E_D$. The theorem makes $\sqrt n L(E_0,1)L(E_D,1)$ a fixed
+positive multiple of $|P_D/u_D|^2$, where $P_D$ is the sum of
+$f$ over the ideal classes of $K$ mapped to quaternionic classes
+using a fixed optimal embedding.
+
+We check precisely which sum occurs. A vector of norm $n$ in
+\eqref{eq:form} gives an embedding by $\sqrt D\mapsto v$.
+Writing $v=2a-\operatorname{tr}(a)$, its odd norm forces odd
+trace, so $(1+v)/2$ is integral in $O_s$. Conversely every such
+embedding gives a vector. Conjugation by $O_s^\times$ gives orbits
+of size $w_s/u_D$ since the stabilizer consists of quadratic units.
+
+There are two copies of the class group in the set of pairs of an
+ideal class and an embedding modulo these units. Indeed fix a rational
+embedding and write hats for finite adelic completions. By conjugacy
+of embeddings the pairs are parametrized by
+\[
+ K^\times\backslash
+ \{b\in\widehat B^\times:\ b^{-1}\widehat{\mathcal O}_K b
+                       \subset\widehat O\}/\widehat O^\times .
+\]
+Locally at a split quaternion place the stable lattices are fractional
+ideals of the maximal quadratic order, a single orbit under local
+quadratic multiplication. At 431 the division order is unique and
+quadratic multiplication has even quaternion valuation, giving two
+orbits. In each orbit the local stabilizers are the quadratic units,
+leaving the ordinary ideal class group. Precomposing with quadratic
+conjugation interchanges the copies, since it is implemented at 431
+by an odd-valuation element. It leaves the underlying ideal class
+unchanged. The sums of $f$ are therefore equal. The factor $1/2$
+removes this doubling and gives $c(n)=P_D/u_D$. This includes
+$u_{-3}=3$. At $D=-3$ we have $c(3)=1$ and $(-3/431)=-1$.
+Both reference values are nonzero and division proves the formula.
+\end{proof}
+
+\section{The Selmer graph and the moving prime}\label{sec:switch}
+
+The arithmetic input about valuations is the following. Write
+$\ell$ for $\Z_2$-length, assigning infinite groups infinite length,
+and $v_2(0)=+\infty$.
+
+\begin{theorem}[Ordinary comparison]\label{thm:ordinary}
+For every negative odd fundamental $D$ prime to 431,
+$R_D\in\Q$ and
+\begin{equation}\label{eq:ord}
+ v_2(R_D)=\ell\Sel_{2^\infty}(E_D/\Q)
+              +\sum_{p\mid D}\dim_{\F}V^{\Fr_p}.
+\end{equation}
+\end{theorem}
+
+We give the proof in Appendix~A. First we deduce the arithmetic
+graph theorem. The twists have canonically the same two-torsion
+module $V$, with no rational invariants. Kummer thus identifies
+$\Sel_2(E_D)$ with $\Sel_{2^\infty}(E_D)[2]$. In particular the
+two groups vanish together. At $D=-3$ the ratio is one and the
+local summand is zero. Hence $\Sel_2(E_{-3})=0$.
+
+\subsection{Changing a line}
+At 3 the local $H^1$ of $V$ is zero by local duality and Euler
+characteristic. The local Kummer conditions for $E_{-3}$ and $E_0$
+agree everywhere else by \cite[Lemma 2.10]{MR}. At two the twist is
+unramified and reduction good. At 431 the twist is unramified and
+reduction multiplicative with discriminant valuation one. The real
+discriminant is negative and all remaining primes are good and
+unramified. Thus $\Sel_2(E_0)=0$. These same comparisons apply to
+$D=-n_U$ outside $U$, including the optional factor 3.
+
+For $p\in\PP$ the local space $H^1(\Q_p,V)$ has dimension two.
+The unramified Kummer line $L_p$ identifies with
+$V/(\Fr_p-1)V$. A ramified twist gives a transverse line $M_p$
+by \cite[Lemma 2.11]{MR}. By \cite[Lemmas 5.2 and 5.4]{KMR}
+both are totally singular for the same nondegenerate quadratic
+plane. Their generators pair to one, so the sum of those generators
+is nonsingular. Thus $M_p$ is unique, independently of the unit
+part of the twisting parameter.
+
+Switch the sole local condition at $p$ from $L_p$ to $M_p$.
+The resulting Selmer group injects into $M_p$ by base vanishing.
+Its dimension is odd by \cite[Theorem 3.9]{KMR}, since the distance
+of the two Lagrangian conditions is one. Call its unique nonzero
+class $a(p)$. It is ramified at $p$ and unramified at every other
+odd good prime. For any finite $U$ these classes for $p\in U$
+are independent, and they span the group relaxed at $U$. Indeed
+subtracting them to kill each ramification leaves a base class.
+
+Use the unique nonzero generators in $L_r\oplus M_r$ and write
+\[
+ \operatorname{loc}_r a(p)=(A_{rp},\mathbf1_{r=p}).
+\]
+The diagonal of $A$ is zero. Reciprocity for the local pairings
+of $a(p),a(r)$ leaves only the terms at $p,r$, since elsewhere
+both lie in the same Kummer subspace. Thus $A_{pr}=A_{rp}$.
+For even $U$ the discriminant $-n_U$ is fundamental and inert at
+431, since $(3/431)=1$ and $(-1/431)=-1$. Imposing $M_r$ for
+$r\in U$ now gives
+\[
+ \Sel_2(E_{-n_U})\simeq\ker A[U],\qquad
+ 2v_2(c(n_U))=|U|+\ell\Sel_{2^\infty}(E_{-n_U}).
+\]
+The second equality uses \eqref{eq:ord} and the theta normalization.
+Each transposition contributes one, and 3 contributes zero.
+The length vanishes precisely for a nonsingular matrix. This proves
+\eqref{eq:match}, including the case of a zero coefficient.
+
+\subsection{Uniformity with prescribed residues}
+Take $m$ old primes and set $K_0=\Q(V)$. Restrict their cocycles
+to the absolute Galois group of $K_0$. The joint image is $V^m$.
+Indeed $H^1(S_3,V)=0$ by inflation--restriction for the normal
+group of order three, which has no invariants and order prime to two.
+A proper joint image would be killed by a nonzero equivariant map
+$V^m\to V$, since $V^m$ is a sum of simple modules.
+The centralizer of $\operatorname{GL}_2(\F)$ consists of scalars.
+Such a map would give a binary relation on restriction and hence
+globally, contrary to independence. Compare \cite[Lemma 3.5]{MR}.
+
+The cocycles together with the residual action therefore cut out
+a finite extension $H/\Q$ with group $V^m\rtimes S_3$. For every
+modulus $M$,
+\[
+ H\cap K_0(\zeta_M)=K_0 .
+\]
+Indeed the group of the intersection over $K_0$ is a quotient of
+$V^m$ on which $S_3$ acts trivially, since the cyclotomic factor
+is abelian. There is no nonzero such quotient. Take $M$ divisible
+by $4\cdot431$ and the progression modulus. Every compatible pair
+of a transposition $\sigma$ and a cyclotomic action has all $4^m$
+lifts in the compositum. The compatibility on $K_0$ is just the
+sign, since its maximal abelian subfield is $\Q(\sqrt{-431})$.
+Projection to $V/(\sigma-1)V$ in each coordinate gives each bit
+pattern $2^m$ times. Conjugation transports these coinvariants
+isomorphically and preserves each bit. At unramified new primes
+these are precisely the $L_q$ coordinates above. Chebotarev in
+natural density \cite[Theorem 3.1]{Lenstra} applied to the resulting
+unions of classes proves the asserted densities. This finishes
+Theorem~\ref{thm:graph}.
+
+\appendix
+\section{Proof of the ordinary comparison}\label{sec:appendix}
+
+Fix $D$ as in Theorem~\ref{thm:ordinary} and abbreviate $E=E_D$,
+$P=\{p:p\mid D\}$. Write
+\[
+ F_j=\Q(\zeta_{2^{j+2}})^+,\quad F_\infty=\bigcup_j F_j,\quad
+ \Gamma=\operatorname{Gal}(F_\infty/\Q),\quad
+ \Lambda=\Z_2[[\Gamma]]=\Z_2[[t]]
+\]
+with $[5]=1+t$, using brackets for the image of an odd integer
+modulo sign. For $p\in P$ set
+\[
+ g_p=[\Gamma:\overline{\langle[p]\rangle}],\qquad
+ b_p=\begin{cases}2&a_p(E_0)\text{ even},\\0&a_p(E_0)\text{ odd},\end{cases}
+ \qquad d(P)=2+\sum_{p\in P} b_pg_p .
+\]
+The bar denotes topological closure. Each index is finite since
+$p$ has infinite order modulo sign in $\Gamma\simeq\Z_2$.
+Here $b_p$ counts the multiplicity of the eigenvalue one on $V$.
+At a transposition it is two, although the invariant dimension
+in \eqref{eq:ord} is one. Let $\alpha$ be the unit root of
+$X^2-a_2(E)X+2$, where $a_2(E)=\pm1$, and put $u=v_2(1-\alpha)$.
+
+We will construct a measure and a compact module whose characteristic
+series have order $d(P)$ modulo two. For the module we use an auxiliary
+local condition with exact specialization. We compare it with the
+classical Selmer dual twice, once in the tower and once at the base.
+Only the latter comparison retains the local indices.
+
+\subsection{The analytic degree}\label{sec:analytic}
+On weight-two modular symbols for $\Gamma_0(431)$ take nonzero
+rational eigenvectors $X_\pm$ with $T_2=-1,T_3=3$ and star sign
+$\pm1$ under $r\mapsto-r$. Write $X(r)=X\{\infty,r\}$. Set
+\[
+ s_+=X_+(0),\qquad
+ s_-=\sum_{a\bmod3}\chi_{-3}(a)X_-(a/3),\qquad
+ Y_\pm=2X_\pm/s_\pm ,
+\]
+where $\chi_D$ is the primitive quadratic character of discriminant
+$D$. Here and below a symbol on a path is extended by additivity.
+The following finite computations specify the needed input.
+\begin{itemize}
+\item In the full rational space of dimension 73 the joint kernel
+of $T_2+1,T_3-3$ has dimension two, splitting into two lines under
+star. Both $s_\pm$ are nonzero.
+\item On the 432 paths with bottom rows $(0,1)$ and $(1,r)$,
+$0\le r<431$, the values of $Y_\pm$ are integral and equal modulo
+two. Use $\{\infty,0\}$, $\{0,\infty\}$ and $\{0,-1/r\}$ for
+$1\le r<431$. These rows exhaust the projective line modulo 431,
+so continued fractions give the assertion on every rational path.
+\item In order $a=1,5,9,13$ the differences
+$Y_+(a/16)-Y_+(a/8)$ are $-6,-1,-8,-1$.
+\end{itemize}
+These checks use rational kernels, star projections and path
+evaluation. Equivalently, on paths the Hecke relation uses
+$r\mapsto lr$ and $r\mapsto(r+j)/l$ for $0\le j<l$ at $l=2,3$.
+
+Define the even function
+\[
+ S_D(r)=\frac12\sum_{b\bmod n}\chi_D(b)Y_-(r+b/n),\qquad n=|D|.
+\]
+To see its scale, let $I(r)$ be the primitive of the normalized
+weight-two newform of $E_0$ from infinity, with Fourier coefficients
+$a_m(E_0)/m$. Use boundary values via vertical limits.
+Its odd part is proportional to $X_-$ by the eigenline calculation.
+Translating the whole primitive and summing with $\chi_D$ gives
+$\tau(\chi_D)I_D(r)$, where $I_D$ is the corresponding primitive
+for $E_D$ and $\tau(\chi_D)=i\sqrt n$. The odd part on the input
+takes the even part on the output since $\chi_D$ is odd.
+At $r=0$ the primitive equals the central value by Mellin integration.
+Dividing by the same calculation at $-3$ gives
+\[
+ S_D(r)=\frac{\sqrt n}{\sqrt3\,L(E_{-3},1)}
+           \frac{I_D(r)+I_D(-r)}{2},\qquad S_D(0)=R_D\in\Q .
+\]
+This derivation also holds when $L(E_D,1)=0$.
+
+On each odd class $a\bmod 2^k$, $k\ge1$, assign mass
+\[
+ \alpha^{-k}\left(S_D(a/2^k)-\alpha^{-1}S_D(a/2^{k-1})\right).
+\]
+The Hecke relation
+$\sum_{j=0}^1 S_D((r+j)/2)=a_2(E)S_D(r)-S_D(2r)$
+gives compatibility. Push to $\Gamma$, pairing opposite classes
+for $k\ge2$. The paired masses are integral by the path computation,
+giving $\mathcal L_D\in\Lambda$. Its augmentation at $k=1$ is
+\begin{equation}\label{eq:aug}
+ \mathcal L_D(0)=(1-\alpha^{-1})^2R_D .
+\end{equation}
+At a nontrivial primitive even character $\psi$ of conductor $2^k$,
+using compatible embeddings we obtain
+\[
+ \mathcal L_D(\psi^{-1})=\alpha^{-k}\tau(\psi^{-1})
+ L(E,\psi,1)\frac{\sqrt n}{\sqrt3\,L(E_{-3},1)} .
+\]
+The second term cancels by primitivity and the first follows by
+Gauss summation.
+
+For the untwisted measure use $Y_+/2$ and the unit root for $E_0$.
+The four differences above give $(1+t)+(1+t)^3=t^2+t^3$
+modulo $(2,t^4)$ since the classes are successive powers of 5.
+In the paired masses modulo two every unit character weight becomes
+one, the unit roots become one, and $Y_-$ may be replaced by $Y_+$.
+At each $p\in P$ the Hecke relation gives
+\[
+ \sum_{j=1}^{p-1}Y_+(r+j/p)
+ =a_p(E_0)Y_+(pr)-Y_+(p^2r)-Y_+(r).
+\]
+Multiplication by $p$ permutes the other sets of shifts, so iteration
+gives the sum over units modulo $n$ by the Chinese remainder theorem.
+Scaling the argument by $p$ multiplies the measure by $[p]^{-1}$.
+Thus the reduction is multiplied by
+$\prod_{p\in P}(a_p(E_0)[p]^{-1}-[p]^{-2}-1)$.
+A factor is a unit for odd trace and a unit times $([p]-1)^2$
+otherwise. Since $[p]=(1+t)^{g_p z}$ with $z\in\Z_2^\times$,
+the order of $[p]-1$ modulo two is $g_p$. We have proved
+\begin{equation}\label{eq:degree}
+ \ord_t(\mathcal L_D\bmod2)=d(P).
+\end{equation}
+
+\subsection{An auxiliary complex with exact specialization}
+Write $T=T_2E$, $A=E[2^\infty]$ in this appendix.
+The ordinary sequence $0\to T^+\to T\to T^-\to0$ is given by
+reduction \cite[pp.~14--15]{Greenberg}. The quotient is unramified
+of rank one with arithmetic Frobenius $\alpha$. Use superscripts
+$\pm$ also after reduction or tensoring with $\Q_2/\Z_2$.
+The twist is unramified at two, so the residual formal line is
+unchanged. At 431 Tate uniformization gives primitive unipotent
+inertia since the minimal discriminant has valuation one and the
+possible splitting character is unramified. Inertia invariants
+therefore commute with reduction modulo every power of two.
+
+Let $\Sigma$ consist of $2,431,P,\infty$ and their lifts.
+Write $G_j$ for the Galois group over $F_j$ unramified outside
+$\Sigma$ and $k_j=F_{j,2}$. For $W=T,T/2^aT$ or $V$ take the
+mapping fibre $C_j(W)$ of the map of continuous cochains
+\begin{equation}\label{eq:complex}
+ C^\bullet(G_j,W)\longrightarrow C^\bullet(k_j,W^-)
+ \ \oplus\!
+ \bigoplus_{v\mid431}
+ \frac{C^\bullet(F_{j,v},W)}{C^\bullet_{\ur}(F_{j,v},W)} .
+\end{equation}
+The fibre is the cone shifted by $-1$. The unramified subcomplex
+is inflated from the residue field on inertia invariants. We impose
+no target at $P$. Define $C_\infty(W)$ over $\Q$ by tensoring the
+coefficients with $\Lambda$ using inverse tautological action on
+the second factor, with completed tensor products.
+
+We describe the duality and control details because the residue
+characteristic is two. Use \cite[I.2, I.4.10, I.5.1]{Milne}
+and \cite[Sections 4.2 and 5.7.1.6--7]{Nek} for finite modules
+of order invertible outside $\Sigma$.
+\begin{itemize}
+\item Global invariants vanish also for the Cartier duals at finite
+coefficients. The residual image still contains a three-cycle over
+a two-extension and the Weil pairing identifies the duals.
+At a real place complex conjugation is a transposition on $V$.
+A vector and its conjugate giving a basis modulo two lift to a
+permutation basis of $T$, so higher and Tate cohomology vanish.
+Global cohomology above degree two is detected at real places.
+In degree two Poitou--Tate gives surjectivity onto the finite local
+terms. These in turn surject onto degree two of both targets by
+local and residue cohomological dimensions two and one. Consequently
+$H^0(C_j)=0$ and $H^i(C_j)=0$ for $i>2$.
+\item For $V$ the global and dyadic Euler characteristics in
+dimensions both equal $-[F_j:\Q]$, using real invariant dimension
+one and $\dim V^-=1$. Each odd quotient has Euler characteristic
+zero. Thus the fibre has equal dimensions in degrees one and two.
+\item Put $\omega_j=(1+t)^{2^j}-1$. Modulo $\omega_j$ the coefficient
+module over $\Q$ is induced from $F_j$. Shapiro gives \eqref{eq:complex}
+up to quasi-isomorphism, with corestriction as transition, also
+on the unramified terms since the tower is unramified at 431.
+The cochains are inverse limits of their finite versions, first in
+the tower and then over powers of two. Quotient maps have continuous
+set sections, and finite cohomology groups satisfy Mittag--Leffler.
+Hence cohomology commutes with these limits, in particular in degree
+three. Multiplication by $\omega_j$, and by two for the integral
+module, gives the exact cochain sequences, using the inertia calculation
+at 431. The resulting cohomology modules are compact and finitely
+generated over their completed group rings by compact Nakayama
+(their residual coinvariants inject into or are quotients of
+finite-layer groups).
+\end{itemize}
+In particular, writing $M=H^2(C_\infty(T))$ and
+$N_P=H^2(C_\infty(V))$, we have
+\begin{equation}\label{eq:spec}
+ H^2(C_\infty(W))/\omega_j=H^2(C_j(W)),\qquad M/2=N_P .
+\end{equation}
+
+\subsection{The quartic layer and the residual degree}
+Let $B_j(P)$ be the classes in $H^1(F_j,V)$ unramified at
+all odd primes outside $P$ whose dyadic projection to
+$H^1(k_j,V^-)$ is zero. At 431 the target quotient has zero
+$H^0$ and tests unramifiedness in degree one. The dyadic target
+has invariant dimension one. Hence
+\begin{equation}\label{eq:B}
+ \dim_{\F}N_P/t^{2^j}=\dim H^1(C_j(V))=1+\dim B_j(P).
+\end{equation}
+
+First set $P=\varnothing$ in the residual complex, which is
+independent of the twist apart from $P$. Take
+$F=F_2=\Q(\pi)$ with $\pi=\zeta_{16}+\zeta_{16}^{-1}$,
+$\pi^4-4\pi^2+2=0$, and $L=F(y)$ with $y^3-y-8=0$.
+The permutation module on the roots is the sum of the constants
+and the even-sum plane $V$. Shapiro and Kummer identify the classes
+before the dyadic test with the norm kernel on squareclasses of
+$L$ having even valuations away from two. Indeed restriction to
+inertia splits over its orbits, each testing the corresponding
+quadratic character on inertia in the extension. At odd residue
+characteristic this tests even valuation, including above 431.
+
+Here are the exact field computations and how they determine the
+dimension. Form the degree-twelve compositum of the two indicated
+polynomials. Its signature is $(4,4)$, its class group cyclic of
+order four, and one of the three dyadic prime classes has odd
+coordinate in this group. These checks use a certified class group
+and the classes of the primes above two. Thus after inverting two
+the class group vanishes, and that of $F$ has trivial two-part by
+extension and norm of odd degree. Consequently the squareclasses
+are represented by units away from two, of dimensions $4+4+3=11$
+and $4+1=5$ modulo squares. Inclusion splits norm, so its kernel
+has dimension six.
+
+All three dyadic completions of $L$ identify with $k_2$. The unique
+root with $y\equiv13\bmod32$ has $v_2((3y^2+7y)/8)<0$, so labels
+the formal point. Call that place $f$. In the even-sum plane the
+corresponding nonzero point has zero at $f$ and ones elsewhere.
+The projection to the \'etale quotient is therefore coordinate $f$.
+Project a two-unit $z$ to the norm kernel by $z\mapsto zN_{L/F}z$.
+Its $f$ coordinate modulo squares is the product of its other two
+coordinates. The class of $f$ is
+trivial and those of the other primes are generators of the cyclic
+group of order four. A principal ideal supported above two therefore
+has valuations of the same parity at those other primes. The product
+has even valuation, so the image lies in the five-dimensional unit
+subspace of $k_2^\times/k_2^{\times2}$, of total dimension
+$[k_2:\Q_2]+2=6$.
+
+Here are witnesses for the reverse bound. Put $\beta=(y^2-y)/2$,
+integral since two splits completely in the cubic field. Let
+$[a,b,c,d]=a+b\pi+c\pi^2+d\pi^3$. Take the five elements
+$y,\beta,\beta-\pi^2y,z_4,z_5$, where
+\begin{align*}
+ z_4&=[-4,23,1,-7]+[-9,7,3,-2]y+[-7,3,2,-1]\beta,\\
+ z_5&=[17,20,-6,-5]+[13,19,-5,-5]y+[11,8,-4,-2]\beta .
+\end{align*}
+Their norms to $\Q$ are $4096,4096,1024,-4,2$, so all are two-units.
+Pair the five projected coordinates by quadratic Hilbert symbols
+against $\pi,1+\pi,1+\pi^3,1+\pi^5,1+\pi^7$ in that order.
+Equivalently, multiply the two Hilbert symbols of the original
+element against each test at the places other than $f$.
+Writing $-1$ as one, with tests indexing rows, gives
+\[
+ \begin{pmatrix}
+ 1&0&1&0&1\\0&1&1&0&0\\0&0&1&0&1\\
+ 0&0&0&0&1\\0&0&0&1&1
+ \end{pmatrix}.
+\]
+This is invertible. Thus $\dim B_2(\varnothing)=6-5=1$.
+
+It follows that $\dim N_\varnothing/t^4=2$. A free summand or an
+elementary divisor of length at least four would contribute four.
+Thus $N_\varnothing$ has length two over $\F[[t]]$, and
+$B_j(\varnothing)$ has dimension one for every $j\ge2$.
+Restriction from $F_2$ is injective by absence of residual invariants.
+It preserves the conditions, so all these classes descend from $F_2$.
+
+\subsection{Relaxing the odd primes}
+The old conditions are self-annihilating under local duality.
+At two the residual module splits and the condition is the summand
+$H^1(k_j,V^+)$. At odd primes unramified classes pair trivially by
+residue field cohomological dimension one and have half the dimension
+by local duality and Euler characteristic. Finite Poitou--Tate gives
+exactness at the middle terms of
+\[
+ 0\longrightarrow B_j(\varnothing)\longrightarrow B_j(P)
+ \longrightarrow\bigoplus_{v\mid P}
+  H^1(F_{j,v},V)/H^1_{\ur}(F_{j,v},V)
+ \longrightarrow B_j(\varnothing)^\vee .
+\]
+Here $\vee$ denotes Pontryagin duality. Indeed the global localization
+image is its own annihilator in the sum of local spaces. Allowing
+adjustment by the old local subspaces leaves precisely the tests by
+global classes satisfying those conditions.
+
+Eventually the last arrow is zero. The old classes descend from
+$F_2$ and are unramified above $P$. The residue degrees eventually
+double at every step. For Frobenius of order three the unramified
+space is zero. For order one or two the sum of Frobenius powers
+over an extension of degree divisible by four kills the class.
+At high levels there are $g_p$ primes above $p$, and the displayed
+local quotient at each has dimension $b_p$, since the high two-power
+of Frobenius is either the identity or still of order three.
+By \eqref{eq:B} the dimensions of $N_P/t^{2^j}$ stabilize at $d(P)$.
+Thus $N_P$ has length $d(P)$.
+
+Now $H^1(C_\infty(V))$ has no $t$-torsion since $H^0(C_0(V))=0$.
+Its quotients modulo $t^{2^j}$ inject into $H^1(C_j(V))$, of
+bounded dimension. It is therefore zero. The reduction sequence
+gives $M[2]=0$, and $M/2=N_P$ is finite. Lifts of an $\F$-basis
+generate over $\Z_2$ by compactness, so
+\begin{equation}\label{eq:free}
+             M\text{ is free of rank }d(P)\text{ over }\Z_2 .
+\end{equation}
+
+\subsection{Comparison with the classical dual}\label{sec:local}
+Let $X_j=\Sel_{2^\infty}(E/F_j)^\vee$ and $X=\varprojlim X_j$,
+with transition dual to restriction. This is the dual of the direct
+limit of the classical Selmer groups. At level $j$ put $k=k_j$ and
+\[
+ J_j=H^1(k,T)/E(k)^{\wedge}_2,\quad J'_j=H^1(k,T^-),\quad
+ Z_j=\ker\Big(H^2(G_j,T)\to\bigoplus_{v\in\Sigma_f}H^2(F_{j,v},T)\Big),
+\]
+where the completion maps by Kummer. Let $Z'_j$ test degree two
+only at 431 and on $T^-$ at two. We compare
+\begin{align}
+ 0\to \cok(H^1(G_j,T)\to J_j)&\longrightarrow X_j
+          \longrightarrow Z_j\to0,\label{eq:PT}\\
+ 0\to \cok(H^1(G_j,T)\to J'_j)&\longrightarrow H^2(C_j(T))
+          \longrightarrow Z'_j\to0 .\label{eq:PTprime}
+\end{align}
+
+For \eqref{eq:PT} take inverse limits in finite Poitou--Tate with
+self-dual Kummer conditions, using local Tate duality
+\cite[I.3.2 and I.4.10]{Milne}. Equivalently quotient the local
+terms by the annihilators of the discrete Kummer images.
+At odd finite places $E(F_{j,v})\otimes\Q_2/\Z_2=0$, so the compact
+annihilator is everything. Outside $\Sigma$ unramified classes for
+$A$ vanish locally, since Frobenius minus one is surjective with
+finite kernel at good odd primes. Real cohomology vanishes as above.
+The dyadic quotient $J_j$ is free by Kummer, being a Tate module
+of $H^1(k,E)$.
+
+For \eqref{eq:PTprime} use the cohomology sequence of
+\eqref{eq:complex}. The odd quotient at 431 has zero $H^1$ on $T$.
+Indeed tame monodromy gives $H^1(I_v,T)=T_{I_v}(-1)$, free of
+rank one by primitivity. Frobenius acts by the unramified splitting
+sign divided by the residue cardinality and has no invariants there.
+Degree two of this quotient is all of local degree two.
+
+\subsubsection*{Local indices}
+Put $e=\ell H^0(k,A)$ and $m=\ell H^0(k,A^+)$.
+Total ramification gives $\ell H^0(k,A^-)=u$ and $0\le e-m\le u$.
+\begin{itemize}
+\item $U_j=(J'_j)_{\rm tors}$ has length $u$ by the rational
+line sequence for $T^-$. It is the unramified subgroup
+$T^-/(\alpha-1)T^-$. The image of $E(k)^{\wedge}_2$ is all of
+$U_j$. Reducing division points projects the Kummer cocycle to
+that of the reduction. Reduction on points is onto and over the
+residue field the connecting map on $H^0(A^-)$ identifies the
+completed group with this unramified cohomology.
+\item The cokernel of $H^1(k,T)\to J'_j$ is the kernel of
+$H^2(k,T^+)\to H^2(k,T)$. Its length is $u-(e-m)$ since the dual
+map is $H^0(k,A)\to H^0(k,A^-)$, by the Weil pairing.
+Thus $J_j\to J'_j/U_j$ has that same finite cokernel and is
+injective. Both free ranks are $[k:\Q_2]$ by local Euler
+characteristic and the local point rank.
+\item By surjectivity of global degree-two localization,
+\[
+ \ell(Z'_j/Z_j)=e-m+\sum_{v\mid P}\ell H^0(F_{j,v},A).
+\]
+The dyadic kernel on $H^2$ has length $e-m$ by the previous
+duality calculation. At $v\mid P$, inertia acts by a ramified
+quadratic character on the original good representation, so
+$A^{I_v}=V$. There are at most $g_p$ places above each $p$.
+\end{itemize}
+
+\subsubsection*{Why the errors disappear in the tower}
+Denote the two left cokernels by $L_j,L'_j$, and put
+$C^0_j=\cok(H^1(G_j,T)\to J'_j/U_j)$. The injection from $J_j$
+carries the global image onto the global image since both arise
+by the same localization. We obtain
+\[
+ L_j\hookrightarrow C^0_j,\qquad L'_j\twoheadrightarrow C^0_j,
+ \qquad Z_j\hookrightarrow Z'_j .
+\]
+The respective error lengths are $u-(e-m)$, at most $u$, and at most
+$u+2\sum_{p\in P}g_p$. These bounds are independent of $j$.
+
+All maps commute with corestriction, summing over places above
+each lower place. Localization has this property by the double
+coset formula, Kummer classes map by point norm, and projection to
+$T^-$ respects traces. For \eqref{eq:PTprime} the coefficient
+projection under Shapiro is corestriction, including on the
+unramified terms. For \eqref{eq:PT} apply finite duality to the
+induced module from a higher layer and its trace to the original
+module. The dual map is diagonal. Under Shapiro these are
+corestriction and restriction, with local pairings summed by the
+cup product projection formula and
+$\operatorname{inv}_v\circ\operatorname{cor}_{w/v}=\operatorname{inv}_w$.
+Thus the transition on $X_j$ is exactly dual restriction.
+See \cite[Lemma 8.1.5 and Section 9.2.2]{Nek}.
+
+Inverse limits preserve these exact sequences by compactness.
+For a compatible element the nonempty compact fibres have compatible
+lifts on any finite set of levels by lifting at the highest level.
+A tower of groups of uniformly bounded order has finite limit since
+any finite collection of distinct sequences is distinguished at one
+common level. A bound on exponents alone would allow an infinite limit.
+Thus the left terms compare up to finite groups through $\lim C^0_j$,
+as do the right terms. Since $M$ is finite free over $\Z_2$,
+the two sequences give finite generation of $X$ over $\Z_2$.
+Finite modules disappear at height one in $\Lambda$. Additivity
+of lengths at each such prime now gives
+\begin{equation}\label{eq:char}
+       \operatorname{char}_\Lambda X=\operatorname{char}_\Lambda M .
+\end{equation}
+
+\subsubsection*{What remains at the base}
+At $j=0$ the two middle groups are finite together. When finite,
+$H^1(G_0,T)$ is free of rank one. Its torsion vanishes by
+$H^0(G_0,A)=0$, its degree-two group is finite by \eqref{eq:PT}
+and local duality, and global Euler characteristic gives the rank.
+Its map to the rank-one $J_0$ has finite cokernel and hence zero
+kernel. Its image in $J'_0$ therefore meets $U_0$ trivially.
+Subtract the lengths in \eqref{eq:PT} from those in
+\eqref{eq:PTprime} and use \eqref{eq:spec} to obtain
+\begin{align}
+ \ell(M/tM)-\ell X_0
+ &=u+\big(u-(e-m)\big)+(e-m)+\sum_{p\in P}\dim_{\F}V^{\Fr_p}
+ \notag\\
+ &=2u+\sum_{p\in P}\dim_{\F}V^{\Fr_p}.\label{eq:local}
+\end{align}
+
+\subsection{Rational divisibility and the integral conclusion}
+Let $f_M(t)$ be the characteristic polynomial of $t$ acting on
+the free $\Z_2$-module $M$. The presentation by $tI$ minus the
+action matrix shows that it generates the characteristic ideal.
+It is distinguished of degree $d(P)$ since $t$ acts nilpotently
+modulo two. Its constant term has valuation $\ell(M/tM)$, with
+both sides infinite when the determinant vanishes.
+
+Apply \cite[Theorem 17.4(1)--(2)]{Kato} to the weight-two newform
+of $E$, a quadratic twist of the form of $E_0$, good ordinary
+at two. We use divisibility only at height-one primes away from
+two. The hypothesis $p\ne2$ of part (3) precludes its use here. To specify the comparison, take the
+lattice $T_2E(-1)$ and $r=1$ in \cite[Sections 14.1 and 17.3]{Kato}.
+The full cyclotomic Selmer dual there is the classical dual twisted
+by $+1$. Untwist and take the real component after inverting two.
+This gives $X[1/2]$. Between the full and real layers the composites
+of restriction and corestriction are multiplication by two and the
+norm, and these maps preserve the local point conditions.
+
+More explicitly, on the full cyclotomic group ring over $\Z_2$
+with two inverted use the map
+\[
+ \Phi([a])=\kappa(a)[\bar a],\qquad
+ \bar a\in\Gamma=\Z_2^\times/\{\pm1\},
+\]
+where $\kappa$ is the cyclotomic character. This picks the odd
+component before untwisting and the even component afterwards.
+If $\mathcal L_{\mathrm K}$ denotes Kato's series, the resulting statements are
+\[
+ \operatorname{char}_{\Lambda[1/2]}(X[1/2])\ \supseteq\
+ (\Phi(\mathcal L_{\mathrm K})),\qquad
+ \Phi(\mathcal L_{\mathrm K})(\psi^{-1})=\mathcal L_{\mathrm K}(\kappa\psi^{-1})
+                 =C_D\,\mathcal L_D(\psi^{-1})
+\]
+with a fixed nonzero scalar $C_D$. Indeed in \cite[Theorem 16.2]{Kato}
+the sign $(-1)^{k-r-1}\psi(-1)$ is $+1$ at weight $k=2$, $r=1$
+for all even characters including the trivial one. At conductor
+$2^a>1$ one has $2^a/\tau(\psi)=\tau(\psi^{-1})$, and the trivial
+specialization has both ordinary factors as in \eqref{eq:aug}.
+Use compatible
+roots of unity and rational differential and Betti choices with
+both sign projections nonzero. The scalar can be taken from any
+nonzero specialization, which exists by \eqref{eq:degree} and
+Weierstrass preparation. The interpolation ratios are algebraic
+by the rational symbols. Bounded series agreeing at all finite
+characters agree identically by the same preparation theorem.
+The scalar is a unit after inverting two.
+
+Consequently \eqref{eq:char} gives $f_M\mid\mathcal L_D$ over
+$\Lambda[1/2]$. Both series have order zero at the prime $(2)$,
+so divisibility holds over $\Lambda$ by factoriality. Their orders
+modulo two agree by \eqref{eq:degree} and \eqref{eq:free}, hence
+the quotient is a unit. At augmentation \eqref{eq:aug} gives
+$2u+v_2(R_D)=\ell(M/tM)$. If this is infinite the simultaneous
+finiteness criterion gives \eqref{eq:ord}. Otherwise cancel $2u$
+in \eqref{eq:local}. This proves Theorem~\ref{thm:ordinary}.
+
+\section{Reproducing the finite checks}\label{sec:verification}
+The accompanying source archive includes \texttt{symbols.gp}
+(PARI/GP) for the symbols and quartic calculation and
+\texttt{verify.py} (SageMath) for the ideal classes, theta
+coefficients and binary matrices. The former also checks the
+projection on a full set of eleven two-unit generators using
+the five displayed tests and $1+\pi^8$. The field step uses
+\texttt{bnfcertify} before using the class group and two-units.
+The ideal enumeration uses integral bases and unimodular reductions.
+For efficient exact counts let the ternary Gram matrix have first
+row $(a,b,c)$, with lower block $G_0$. Write
+\[
+ \begin{pmatrix}A&B\\B&C\end{pmatrix}
+  =\frac{aG_0-(b,c)^{\mathsf T}(b,c)}{431}.
+\]
+On every contributing lattice this matrix is integral,
+$AC-B^2=4a$ and $431\nmid a$. A vector of norm $n$ satisfies
+\[
+  l^2+431(Ay^2+2Byz+Cz^2)=an,\qquad l=ax+by+cz .
+\]
+For the tested $n$ take one of the opposite nonzero roots of $an$
+modulo 431 and enumerate $|l|\le\sqrt{an}$ in that class. This
+counts one of each opposite pair. With $m=(an-l^2)/431$, test
+$|y|\le\sqrt{Cm/(4a)}$ and $(Cz+By)^2=Cm-4ay^2$ for both possible
+roots, counting zero once and retaining integral $z,x$.
+
+The script compares nine exact symbol ratios with squared lattice
+counts. The opening table uses direct counts. For the nine-prime example the
+script counts the 300 pair coefficients on the 25 primes, checks
+the required edges, and evaluates all sixteen rows at all sixteen
+witnesses by six-vertex determinants using \eqref{eq:match}.
+The general density and the passage to six-factor coefficients
+are proved in the text.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{99}
+\bibitem{ABDN} N. Alon, A. Bishnoi, S. Das and A. Neri,
+Strong blocking sets and minimal codes from expander graphs,
+\href{https://arxiv.org/abs/2305.15297v1}{arXiv:2305.15297v1}.
+\bibitem{CST} L. Cai, J. Shu and Y. Tian,
+\href{https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf}{Explicit Gross--Zagier and Waldspurger formulae},
+\emph{Algebra Number Theory} \textbf{8} (2014), 2523--2572.
+\bibitem{Cam} P. J. Cameron, The random graph, \href{https://arxiv.org/abs/1301.7544}{arXiv:1301.7544}.
+\bibitem{CK} V. Chubenko and S. Kurz, Divisible minimal codes,
+\href{https://arxiv.org/abs/2312.00885v3}{arXiv:2312.00885v3}.
+\bibitem{Greenberg} R. Greenberg, Iwasawa theory for elliptic curves,
+\href{https://arxiv.org/abs/math/9809206}{arXiv:math/9809206}.
+\bibitem{Kato} K. Kato, \href{https://www.numdam.org/item/AST_2004__295__117_0/}{$p$-adic Hodge theory and values of zeta
+functions of modular forms}, \emph{Ast\'erisque} \textbf{295}
+(2004), 117--290.
+\bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
+Disparity in Selmer ranks of quadratic twists of elliptic curves,
+\href{https://arxiv.org/abs/1111.2321v4}{arXiv:1111.2321v4}.
+\bibitem{Lenstra} H. Lenstra, \emph{\href{https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf}{The Chebotarev Density Theorem}},
+lecture notes, Theorem 3.1.
+\bibitem{MR} B. Mazur and K. Rubin,
+Ranks of twists of elliptic curves and Hilbert's tenth problem,
+\href{https://arxiv.org/abs/0904.3709v3}{arXiv:0904.3709v3}.
+\bibitem{Milne} J. S. Milne, \emph{\href{https://www.jmilne.org/math/Books/ADTnot.pdf}{Arithmetic Duality Theorems}},
+second edition, BookSurge, 2006.
+\bibitem{Nek} J. Nekov\'a\v r, \emph{\href{https://www.numdam.org/item/AST_2006__310__R1_0/}{Selmer complexes}},
+Ast\'erisque \textbf{310} (2006).
+\bibitem{PT} A. Pacetti and G. Tornar\'ia, Shimura correspondence
+for level $p^2$ and the central values of $L$-series,
+\href{https://arxiv.org/abs/math/0606578}{arXiv:math/0606578}.
+\bibitem{Smith} A. Smith, The congruent numbers have positive natural
+density, \href{https://arxiv.org/abs/1603.08479v2}{arXiv:1603.08479v2}.
+\bibitem{Voight} J. Voight, \emph{\href{https://jvoight.github.io/quat-book.pdf}{Quaternion Algebras}}, Springer,
+2021, author's edition 1.0.7u.
+\bibitem{Wiles} A. Wiles, \href{https://annals.math.princeton.edu/1995/141-3/p01}{Modular elliptic curves and Fermat's Last
+Theorem}, \emph{Ann. of Math.} \textbf{141} (1995), 443--551.
+\end{thebibliography}
+\end{document}

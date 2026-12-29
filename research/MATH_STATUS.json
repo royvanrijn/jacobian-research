@@ -192907,6 +192907,11 @@
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
               "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
               "locator": "Section 3, minimum pool theorem and systematic construction"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+              "locator": "Section 3.1, systematic strong blocking set"
             }
           ],
           "additional_checkers": [
@@ -192981,6 +192986,11 @@
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
               "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
               "locator": "Section 4, minimum factor count, maximum weight and paired triples"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+              "locator": "Sections 3.2 and 3.3, factor bound"
             }
           ],
           "additional_checkers": [
@@ -193055,6 +193065,11 @@
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
               "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
               "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+              "locator": "prop:small"
             }
           ],
           "additional_checkers": [
@@ -565190,6 +565205,11 @@
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
             "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
             "locator": "Section 1, simplex test, matching row and adjugate"
+          },
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "lem:simplex"
           }
         ]
       },
@@ -565207,6 +565227,11 @@
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
             "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
             "locator": "Section 2, active vertices and annihilators"
+          },
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "lem:force"
           }
         ]
       },
@@ -565573,6 +565598,120 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "For a pencil with no finite cohomology orbits, test whether the image of J(P,−) contains a nonconstant G whose Hamiltonian derivation kills both generators after at most deg G+1 iterations, as in (5). Dependence of powers with coefficients in the level field does not suffice."
+      },
+      {
+        "id": "EXT-UBC-EICHLER-MASS",
+        "title": "Eichler mass of a definite maximal order over the rationals",
+        "scope": "Voight, Theorem 25.1.1. For a definite quaternion algebra over Q of discriminant D and a maximal order, the sum of the reciprocal left order unit weights over right ideal classes is phi(D)/12. A weight counts units modulo sign.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/voight-quaternion-algebras-author.pdf",
+            "sha256": "a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0",
+            "locator": "Theorem 25.1.1, maximal orders over Q"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CERT-UBC-431-FINITE",
+        "title": "Exact arithmetic inputs and coefficient checks for the universal code paper",
+        "scope": "The 431 symbol and degree data, five specified two-units with invertible pairing matrix, 37 inequivalent ideals of mass 430/12, the primitive Hecke line, c(3)=1 and nine ratio comparisons. The examples use twelve direct table entries, 300 pair counts and 256 determinants. Internal finite checks only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/symbols.gp",
+            "sha256": "48a1c240772d6efd28553ce0cd0d5e31f5710e152189e400da0d166f4c7d439a",
+            "locator": "Manin paths, certified degree-twelve field, dyadic classes, explicit Hilbert matrix and nine ratios"
+          },
+          {
+            "path": "../unpublished/universal-binary-codes/verify.py",
+            "sha256": "46cd15c2cbba7d0f84445795f6f1ff4098502c4864fc680785d52ab0c7822a83",
+            "locator": "Exact short vector enumeration, ideal classes, coefficient counts and binary determinants"
+          },
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "Sections 5 and A.1, A.3 and Appendix B"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "ARITH-UBC-THETA-RATIO",
+        "title": "Theta squares from the twist ratio at minus three",
+        "scope": "For the primitive integral level-1724 form in (4) and odd negative fundamental D inert at 431, c(|D|)^2 equals the ratio of square-root-scaled twist values to the reference at −3. The quadratic unit index at −3 is included.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "prop:theta, Section 5"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-UBC-ORDINARY-RATIO",
+        "title": "Ordinary comparison with a common negative reference",
+        "scope": "For negative odd fundamental D prime to 431, v2 of the reference ratio in (5) equals the 2-primary Selmer length plus the sum of the residual Frobenius invariant dimensions over p dividing D, allowing simultaneous infinities.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "thm:ordinary, equation (6) and Appendix A"
+          }
+        ]
+      },
+      {
+        "id": "COMB-UBC-MATCHINGS",
+        "title": "Matching law with the auxiliary prime three",
+        "scope": "On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "thm:graph, Sections 2 and 6"
+          }
+        ]
+      },
+      {
+        "id": "COMB-UBC-UNIVERSAL",
+        "title": "Universal Binary Codes in One Modular Form",
+        "scope": "A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+            "locator": "thm:main, Sections 1–3"
+          }
+        ]
       }
     ],
     "implications": [
@@ -871313,6 +871452,79 @@
           "locator": "Corollary PlaneCoordinateWeightReduction."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "RULE-ARITH-UBC-THETA-RATIO",
+        "premises": [
+          "CERT-UBC-431-FINITE",
+          "EXT-UBC-EICHLER-MASS",
+          "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+          "EXT-COMB-PACETTI-TORNARIA-THETA",
+          "EXT-HECKE-PRIME-WALDSPURGER"
+        ],
+        "conclusion": "ARITH-UBC-THETA-RATIO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+          "locator": "prop:theta, Section 5"
+        },
+        "assessment": "The two packets and their stabilizers give the class sum divided by the unit index. Taking the ratio removes both the absolute normalization and the common norm."
+      },
+      {
+        "id": "RULE-ARITH-UBC-ORDINARY-RATIO",
+        "premises": [
+          "CERT-UBC-431-FINITE",
+          "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
+          "EXT-HECKE-431-KATO-ORDINARY",
+          "EXT-HECKE-431-TOWER-DUALITY",
+          "EXT-HECKE-ORDINARY-REDUCTION"
+        ],
+        "conclusion": "ARITH-UBC-ORDINARY-RATIO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+          "locator": "thm:ordinary, equation (6) and Appendix A"
+        },
+        "assessment": "The translated symbols are normalized at −3. Matching degrees remove the missing integral factor in rational divisibility. Local errors are bounded in order in the tower and retained in (16) at augmentation. This route needs no small-conductor absolute BSD calculation."
+      },
+      {
+        "id": "RULE-COMB-UBC-MATCHINGS",
+        "premises": [
+          "ARITH-UBC-THETA-RATIO",
+          "ARITH-UBC-ORDINARY-RATIO",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-UBC-MATCHINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+          "locator": "thm:graph, Sections 2 and 6"
+        },
+        "assessment": "The reference at −3 supplies base vanishing. Transposition lines give one alternating matrix, and the cocycle image over the residual field supplies uniform lifts after adjoining roots of unity."
+      },
+      {
+        "id": "RULE-COMB-UBC-UNIVERSAL",
+        "premises": [
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-UNIVERSAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+          "locator": "thm:main, Sections 1–3"
+        },
+        "assessment": "Standalone argument in Sections 2–3. The matching expansion forces a full subspace of rows, hence a strong blocking set. The maximum weight bound and paired triples attain the separate factor optimum. The auxiliary prime is absent from the model readings."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -906263,6 +906475,14 @@
                 "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
                 "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Milne I.2–5, Euler characteristics and duality",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-ORDINARY-RATIO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -909078,6 +909298,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Lenstra Theorem 3.1, natural densities",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
               ]
             }
           ],
@@ -912510,6 +912738,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-HIGHER-EMBEDDINGS"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Voight Theorem 25.1.1, mass",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UBC-EICHLER-MASS"
               ]
             }
           ],
@@ -941149,6 +941385,14 @@
                 "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
                 "ARITH-HECKE-RADO-FAMILY-ORDINARY"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Wiles Theorem 0.4, modularity at conductor 431",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-SEMISTABLE-MODULARITY"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -964889,6 +965133,14 @@
                 "EXT-HECKE-PRIME-WALDSPURGER",
                 "COMB-CODE-THETA-FORM"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem CST Theorem 1.2, two orientations and the class sum",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-THETA-RATIO"
+              ]
             }
           ]
         },
@@ -965842,7 +966094,8 @@
             "https://arxiv.org/abs/0904.3709",
             "https://arxiv.org/pdf/0904.3709#page=9",
             "https://arxiv.org/pdf/0904.3709#page=7",
-            "https://arxiv.org/pdf/0904.3709#page=8"
+            "https://arxiv.org/pdf/0904.3709#page=8",
+            "https://arxiv.org/abs/0904.3709v3"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -966144,6 +966397,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-PLANE-SURVIVAL"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem MR Lemmas 2.10, 2.11 and 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
               ]
             }
           ],
@@ -993844,6 +994105,14 @@
               "nodes": [
                 "EXT-ARITH-KRW-TWO-NEWFORM"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Kato Sections 14.1, 16.2, 17.3–4 and 17.13, rational ordinary divisibility",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-ORDINARY-RATIO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -993866,7 +994135,8 @@
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=16",
             "https://arxiv.org/pdf/1111.2321#page=7",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=14",
-            "https://arxiv.org/pdf/1111.2321#page=14"
+            "https://arxiv.org/pdf/1111.2321#page=14",
+            "https://arxiv.org/abs/1111.2321v4"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -994142,6 +994412,14 @@
               "nodes": [
                 "EXT-ARITH-KMR-THREE-KUMMER",
                 "ARITH-HECKE-THREE-SELMER-RAMIFIED-FORMULA"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem KMR Theorem 3.9, Lemmas 5.2 and 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
               ]
             }
           ],
@@ -994617,6 +994895,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-ORDINARY-PARITY-ALL-PRIMES"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Nek Sections 4.2, 5.7.1.6–7, 8.1.5 and 9.2.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-ORDINARY-RATIO"
               ]
             }
           ],
@@ -999369,7 +999655,8 @@
             "arxiv": "math/0606578"
           },
           "urls": [
-            "https://arxiv.org/pdf/math/0606578#page=6"
+            "https://arxiv.org/pdf/math/0606578#page=6",
+            "https://arxiv.org/abs/math/0606578"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -999385,6 +999672,14 @@
                 "EXT-COMB-PACETTI-TORNARIA-THETA",
                 "COMB-CODE-THETA-FORM"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem PT Propositions 1.10–1.11, theta map",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-THETA-RATIO"
+              ]
             }
           ]
         },
@@ -999396,7 +999691,8 @@
             "arxiv": "2305.15297"
           },
           "urls": [
-            "https://arxiv.org/pdf/2305.15297#page=5"
+            "https://arxiv.org/pdf/2305.15297#page=5",
+            "https://arxiv.org/abs/2305.15297v1"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -999415,6 +999711,14 @@
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
               "locator": "Section 3, Definition 2.6 and Theorems 2.8–2.11 on page 5, interpretation of the finite geometry extremum",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-MINIMUM-POOL"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem ABDN Definition 2.6, Theorems 2.8 and 2.11",
               "role": "context",
               "nodes": [
                 "COMB-THETA-MINIMUM-POOL"
@@ -1006486,7 +1006790,8 @@
             "arxiv": "1301.7544"
           },
           "urls": [
-            "https://arxiv.org/pdf/1301.7544"
+            "https://arxiv.org/pdf/1301.7544",
+            "https://arxiv.org/abs/1301.7544"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1006516,6 +1006821,14 @@
               "role": "context",
               "nodes": [
                 "COMB-THETA-RADO"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Cam Sections 1.1–1.2, prime model",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
               ]
             }
           ]
@@ -1007087,7 +1007400,8 @@
           "citation": "Ralph Greenberg, arXiv:math/9809206v1.",
           "urls": [
             "https://arxiv.org/pdf/math/9809206#page=8",
-            "https://arxiv.org/pdf/math/9809206#page=14"
+            "https://arxiv.org/pdf/math/9809206#page=14",
+            "https://arxiv.org/abs/math/9809206"
           ],
           "local_sources": [],
           "uses": [
@@ -1007106,6 +1007420,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-ORDINARY-REDUCTION"
+              ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Greenberg pp. 14–15, ordinary sequence",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-ORDINARY-RATIO"
               ]
             }
           ],
@@ -1022440,6 +1022762,60 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "The primitive complex plane hypothesis and Theorem 1 were inspected. The parity argument for two ends is given directly."
+        },
+        {
+          "id": "REF-UBC-CHUBENKO-KURZ",
+          "title": "Divisible minimal codes",
+          "citation": "Vladimir Chubenko and Sascha Kurz, arXiv:2312.00885v3 (2025).",
+          "identifiers": {
+            "arxiv": "2312.00885"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2312.00885",
+            "https://arxiv.org/abs/2312.00885v3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Section 4 and Table 2 on small binary minimal lengths. The paper also gives its own elementary proofs for three and four.",
+          "uses": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem CK Section 4, minimum lengths",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-SMALL-OPTIMA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-UBC-SMITH-CONGRUENT",
+          "title": "The congruent numbers have positive natural density",
+          "citation": "Alexander Smith, arXiv:1603.08479v2 (2016).",
+          "identifiers": {
+            "arxiv": "1603.08479"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1603.08479",
+            "https://arxiv.org/abs/1603.08479v2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorems 2.1–2.2, Table 2 and the proof of Theorem 1.2 on determinant parity formulas for congruent-number twists. Comparison only.",
+          "uses": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "locator": "bibitem Smith Theorems 2.1–2.2 and Table 2",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1041030,14 +1041406,15 @@
             "ARITH-CONTI-GRAF-LOCAL",
             "ARITH-FROBENIUS-TRACE-DENSITY",
             "COMB-PETERSEN-52",
-            "COMB-PETERSEN-FOLDS"
+            "COMB-PETERSEN-FOLDS",
+            "COMB-UBC-UNIVERSAL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "b78f139dea6747da5cf43c14ff80935ddaf9643be8ac11f986bd3a3dd7c30027",
+          "sha256": "eebe8d97be37d3317dff99b0766aefd7415284f1bfd0954ac07c15529b5426f2",
           "unmapped_statements": []
         },
         {
@@ -1402377,6 +1402754,208 @@
             "GAP-JAC-PLANE-COORDINATE-WEIGHT"
           ],
           "explanation": "Graph contacts detect Laurent coefficients of the time density. Source lines control unbounded coordinate weights. A projective condition on locally nilpotent brackets preserves the obstruction on a normalized pencil."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "9d606ab5811ceef2334c13239b12cd0ec0181d08ec94e28bf0aa05ca365ea754",
+          "claims": [
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-SIMPLEX-TEST",
+            "COMB-THETA-FORCED-COLUMNS",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-THETA-MINIMUM-FACTORS",
+            "COMB-THETA-SMALL-OPTIMA",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO"
+          ],
+          "dependencies": [
+            "CERT-UBC-431-FINITE",
+            "EXT-UBC-EICHLER-MASS"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-COMMON-WIDTH-POOL"
+          ],
+          "statements": [
+            {
+              "locator": "thm:main",
+              "kind": "theorem",
+              "line": 90,
+              "title": "Uniform words and optimal costs",
+              "nodes": [
+                "COMB-UBC-UNIVERSAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:graph",
+              "kind": "theorem",
+              "line": 165,
+              "title": "Arithmetic graph",
+              "nodes": [
+                "COMB-UBC-MATCHINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:simplex",
+              "kind": "lemma",
+              "line": 198,
+              "title": "A test using the simplex code",
+              "nodes": [
+                "COMB-THETA-SIMPLEX-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:force",
+              "kind": "lemma",
+              "line": 221,
+              "title": "Forced columns",
+              "nodes": [
+                "COMB-THETA-FORCED-COLUMNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:small",
+              "kind": "proposition",
+              "line": 345,
+              "title": "prop:small",
+              "nodes": [
+                "COMB-THETA-SMALL-OPTIMA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:theta",
+              "kind": "proposition",
+              "line": 514,
+              "title": "Theta normalization",
+              "nodes": [
+                "ARITH-UBC-THETA-RATIO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:ordinary",
+              "kind": "theorem",
+              "line": 564,
+              "title": "Ordinary comparison",
+              "nodes": [
+                "ARITH-UBC-ORDINARY-RATIO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "manuscript",
+          "explanation": "Standalone argument for uniform words and separately sharp costs, including the negative-reference Selmer comparison."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/paper.pdf",
+          "sha256": "5f63303166daf57f8837a2b0fb502f381d500b27b69f55f68f2beb52e2fc11da",
+          "claims": [
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-SIMPLEX-TEST",
+            "COMB-THETA-FORCED-COLUMNS",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-THETA-MINIMUM-FACTORS",
+            "COMB-THETA-SMALL-OPTIMA",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO"
+          ],
+          "dependencies": [
+            "CERT-UBC-431-FINITE",
+            "EXT-UBC-EICHLER-MASS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "manuscript",
+          "explanation": "Compiled manuscript with the same statements as the source."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/source.zip",
+          "sha256": "d480f33bc5f904cc47a25066f49769e5b4c20c1780d46ec82b356e04d34424d8",
+          "claims": [
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-SIMPLEX-TEST",
+            "COMB-THETA-FORCED-COLUMNS",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-THETA-MINIMUM-FACTORS",
+            "COMB-THETA-SMALL-OPTIMA",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO"
+          ],
+          "dependencies": [
+            "CERT-UBC-431-FINITE",
+            "EXT-UBC-EICHLER-MASS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Clean-build source archive with both computation scripts and reproduction notes."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/verify.py",
+          "sha256": "46cd15c2cbba7d0f84445795f6f1ff4098502c4864fc680785d52ab0c7822a83",
+          "claims": [
+            "CERT-UBC-431-FINITE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Independent of project imports. Enumerates ideals, ternary counts and finite examples, invoking the GP companion."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/metadata.json",
+          "sha256": "7c5a3e34e57548671d867687b45f5864bf9ea8533892a0ebe315258dff32beb7",
+          "claims": [],
+          "dependencies": [
+            "COMB-UBC-UNIVERSAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "documentation",
+          "explanation": "Current paper metadata and checksums."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/README.md",
+          "sha256": "7a2c55bee203781aa4571ee6e2cda2305d8f07bbf875843a54b63a42b941d6af",
+          "claims": [],
+          "dependencies": [
+            "COMB-UBC-UNIVERSAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "documentation",
+          "explanation": "Review scope, isolated reader report and limits."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+          "sha256": "b98f844419c9ebe57857e0e74576dc8fdfca9cd07911a1be30580643e367a61f",
+          "claims": [],
+          "dependencies": [
+            "COMB-UBC-UNIVERSAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Comparison with the closest arithmetic and coding statements and checked hypotheses."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/REPRODUCE.md",
+          "sha256": "9166b48dc7f5017d7c3c92478acb3fb3010b492f211bae17f55e2782db497656",
+          "claims": [],
+          "dependencies": [
+            "COMB-UBC-UNIVERSAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "documentation",
+          "explanation": "Clean build, dependencies and expected finite results."
         }
       ]
     },
