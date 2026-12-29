@@ -112,6 +112,15 @@ endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_
 
 ## A test over the whole open interval
 
+[Angular heat loss AHL1–AHL3](THREE_CELL_ANGULAR_HEAT_LOSS.md)
+express the exact angular loss at every rate using the same positive
+measures on time, radius and angular rank. Higher correlations
+consume an initial part of these measures. Inequality (9) retains
+a joint radial and angular gradient cost on the remainder.
+It excludes a worst ratio at .9613 within mean TV distance
+\(5\cdot10^{-8}\) of the refined obstruction. A sufficient
+bound on the remainder for all profiles is open.
+
 [Weighted angular prices WAP1–WAP5](THREE_CELL_WEIGHTED_ANGULAR_PRICES.md)
 test one angular deficit over a continuum of noise levels. For
 \(.961\le r\le s\le .97\), a worst ratio at \(r\) forces the

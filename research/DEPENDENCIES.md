@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24214 claim/source nodes, 19131 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 978; proved: 22919.
+The graph contains 24217 claim/source nodes, 19134 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 978; proved: 22922.
 
 The complete endpoint inventory contains 1184 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -435,6 +435,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 **Authored scope assessment:** Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.
 
 **Authored scope assessment:** For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.
+
+**Authored scope assessment:** AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3245,7 +3247,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 88 routes (6096 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 88 routes (6099 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

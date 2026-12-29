@@ -51435,7 +51435,8 @@
         "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.",
         "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.",
         "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.",
-        "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open."
+        "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.",
+        "AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -441866,7 +441867,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -443108,6 +443109,11 @@
             "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
             "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
             "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
           }
         ],
         "gap_kind": "mathematical",
@@ -448561,7 +448567,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -449803,6 +449809,11 @@
             "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
             "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
             "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
           }
         ],
         "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
@@ -488688,7 +488699,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -488980,10 +488991,15 @@
             "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
             "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
             "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -564994,6 +565010,57 @@
             "path": "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
             "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
             "locator": "survival, single_label_mass and order"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+        "title": "One positive angular heat measure at all noise levels",
+        "kind": "claim",
+        "scope": "For any measurable planar three-colouring, sorting the three smoothed scores separately gives positive measures (1) with exact angular cost (3) and the linear identity (2) against arbitrary bounded nonnegative centred circularly decreasing terminal scores.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL1 (1)–(3)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+        "title": "Coupled radial and angular gradient losses for three heat scores",
+        "kind": "claim",
+        "scope": "On regular ranks the heat measure has density (4). The weighted total dominates (5)–(6) using the common-angle coupling and both derivative sums. The minimum may lose information across circles and times.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL2 (4)–(6)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+        "title": "A nested angular loss test on the full worst-ratio interval",
+        "kind": "claim",
+        "scope": "All higher correlations use prefixes of one allocation of angular loss by time and source radius in (7)–(8). Any worst ratio satisfies (9). At .9613 this excludes the full mean TV neighbourhood of radius 5e-8 about the refined profile. The global sign is open.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+            "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+            "locator": "AHL3 (7)–(9) and benchmark"
           }
         ]
       }
@@ -807081,7 +807148,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -807096,7 +807163,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -870427,6 +870494,52 @@
           "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
           "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
           "locator": "WAP5 (13)–(16), evidence and limits"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+        "premises": [
+          "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+          "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+          "locator": "AHL1 (1)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+          "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+          "locator": "AHL2 (4)–(6)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+          "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+          "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+          "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+          "locator": "AHL3 (7)–(9) and benchmark"
         },
         "dependency_coverage": "partial"
       }
@@ -971664,6 +971777,16 @@
                 "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
                 "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+              "locator": "AHL1, layer cake for the sorted convolution at two times",
+              "role": "mathematical_input",
+              "application_locator": "arXiv:1808.08368v2, Theorem 1.1, p. 2, (1.1)",
+              "nodes": [
+                "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+                "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1021140,6 +1021263,29 @@
           "resource_type": "paper",
           "verification": "source_read",
           "verification_basis": "Inspected Proposition 4.1, Section 4.2 and support margins. Used only for comparison."
+        },
+        {
+          "id": "REF-PIS-LANGFORD-CAP-NEUMANN",
+          "title": "Symmetrization of Poisson’s equation with Neumann boundary conditions",
+          "title_status": "source_title",
+          "citation": "Jeffrey J. Langford, Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) XIV (2015), 1025–1063.",
+          "identifiers": {},
+          "urls": [
+            "https://journals.sns.it/index.php/annaliscienze/article/download/400/390/619"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+              "locator": "Introduction, planar cap comparison on annuli in Theorems 2.21 and 2.22, p. 1038. Context for the direct heat argument.",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE"
+              ]
+            }
+          ],
+          "verification": "source_read"
         }
       ],
       "internal_citations": [
@@ -1317302,7 +1317448,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
+          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1317865,7 +1318011,9 @@
             "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
             "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES",
             "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
-            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
+            "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+            "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1400890,6 +1401038,29 @@
           "gaps": [],
           "statements": [],
           "explanation": "Check the reference gains, curvature and shared moment bounds for WAP5 using the two retained inputs."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
+          "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+            "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+            "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST"
+          ],
+          "dependencies": [
+            "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "Continuous heat representation, coupled gradient cost and higher-rate test at a putative worst ratio."
         }
       ]
     },
