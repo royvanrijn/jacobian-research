@@ -170675,7 +170675,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "squarefree"
             }
           ]
@@ -173255,7 +173255,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+              "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
               "locator": "Theorem (Tame cubic inertia and its twists)."
             }
           ]
@@ -173284,7 +173284,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "fields (Lemma 11.2), the two layers and strict local conditions for the cyclic component argument"
             }
           ]
@@ -173536,12 +173536,12 @@
           ]
         },
         {
-          "id": "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
-          "title": "Spherical coinvariants over the full characteristic-two trace disk",
-          "scope": "On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.",
+          "id": "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+          "title": "Simple modules on the dyadic trace disks",
+          "scope": "For the projective summand omitting character simples and the KW or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.",
           "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
           "proof_type": "written",
-          "verification_note": "Uses the projective block and the spherical calculation. The Steinberg dual tensored with the regular representation of the square classes proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient before inversion. Lean checks the matrix kernel and ideal identities with the stated hypotheses.",
+          "verification_note": "The argument needs the PT block inputs and the spherical computation. Lean checks the simultaneous kernel for any family of commuting square-zero operators. The Galois action, disk and integral comparison remain written proofs.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -173554,13 +173554,37 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
-              "locator": "Lemma (Spherical quotient)."
+              "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
+              "locator": "Lemma (Simple spherical fibres)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "spherical"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+          "title": "Spherical coinvariants over the full characteristic-two trace disk",
+          "scope": "On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "proof_type": "written",
+          "verification_note": "Stronger calculation retained separately from the compact-open test. The square-class twist of the Steinberg dual proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient. Lean checks the matrix kernel and ideal identities with the stated hypotheses.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
+              "locator": "Lemma (Spherical quotient)."
             }
           ]
         },
@@ -173570,7 +173594,7 @@
           "scope": "In the split dyadic setting of FM Proposition 4.2 with inverse cyclotomic determinant, take a KW or unramified special-fibre disk at each place as in Lemma 6.1. On their completed product the compact generator module and the Iwahori coinvariants of completed forms have the same support. The restricted Hecke algebra is finite-dimensional, even with nilpotents.",
           "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
           "proof_type": "written",
-          "verification_note": "Internal proof conditional on the FM and Paškūnas–Tung inputs. The integral block action restricts to the action of Section 6. The regular spherical quotient detects simples away from the closed scalar point. There the Iwahori subgroup fixes a nonconstant indicator modulo constants as well as the trivial line. Lean checks the alternating pairing and determinant twist only.",
+          "verification_note": "Conditional on FM and PT. On the character quotient of the scalar block, the square of the central Frobenius trace kills every Artin truncation by naturality on the square-class algebra. This gives fullness off the closed point. At that point use both Iwahori tests. No sharp inertia exponent or description of the entire closed algebra is needed.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -173583,12 +173607,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+              "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
               "locator": "Lemma (Independent trace disks)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "independent"
             }
           ]
@@ -174054,7 +174078,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "A parity test for both supercuspidal cases"
             }
           ]
@@ -174179,27 +174203,27 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -535881,7 +535905,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Theorem (Tame cubic inertia and its twists)."
           },
           {
@@ -537033,7 +537057,7 @@
       {
         "id": "SRC-HECKE-WATKINS-TAME-TWO",
         "title": "Proof of Watkins for S3 image at dyadic defects three and six",
-        "scope": "Internal proof of the spherical branch calculation and identification of trace disks from one elliptic point per residual block using Kisin smoothness. Uses FM, PT, KW, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The local quotient over the full special fibre and the single compact-open test are used for characteristic-two support in the article.",
+        "scope": "Internal proof of the spherical branch calculation and identification of trace disks from one elliptic point per residual block using Kisin smoothness. Uses FM, PT, KW, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The article uses simple modules on each spherical fibre and one compact-open test. The sharper algebra calculation is separate.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -537043,43 +537067,43 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "The two compact types"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Spherical calculation"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "From the compact modules to trace disks"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Varying the framed lattice"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Saturation and Kummer conditions"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Global comparison and twisting"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
-            "locator": "Lemma (Spherical quotient)."
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
+            "locator": "A single compact-open test"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
-            "locator": "A single compact-open test"
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
+            "locator": "Lemma (Simple spherical fibres)."
           }
         ]
       },
@@ -537096,7 +537120,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+            "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
             "locator": "Global comparison and twisting"
           }
         ]
@@ -831601,7 +831625,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+          "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
           "locator": "squarefree"
         }
       },
@@ -833973,7 +833997,6 @@
           "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
           "ARITH-HECKE-WATKINS-DYADIC-TRIPLES",
           "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT",
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
           "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-TAME-TWO",
@@ -833981,7 +834004,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+          "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
           "locator": "Theorem (Tame cubic inertia and its twists)."
         }
       },
@@ -834237,7 +834260,7 @@
         }
       },
       {
-        "id": "RULE-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+        "id": "RULE-HECKE-WATKINS-SIMPLE-FIBRES",
         "premises": [
           "SRC-HECKE-WATKINS-TAME-TWO",
           "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
@@ -834245,19 +834268,38 @@
           "EXT-HECKE-WATKINS-PT-BLOCK",
           "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC"
         ],
+        "conclusion": "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
+          "locator": "Lemma (Simple spherical fibres)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+        "premises": [
+          "SRC-HECKE-WATKINS-TAME-TWO",
+          "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
+          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+          "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
+        ],
         "conclusion": "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+          "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
           "locator": "Lemma (Spherical quotient)."
         }
       },
       {
         "id": "RULE-HECKE-WATKINS-INDEPENDENT-DISKS",
         "premises": [
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+          "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
           "SRC-HECKE-WATKINS-TAME-TWO",
           "EXT-HECKE-WATKINS-FM-PROPAGATION",
           "EXT-HECKE-WATKINS-PT-BLOCK"
@@ -834267,7 +834309,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+          "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
           "locator": "Lemma (Independent trace disks)."
         }
       },
@@ -837085,7 +837127,6 @@
           "EXT-HECKE-WATKINS-CONNECTEDNESS",
           "EXT-HECKE-GENERIC-ADJOINT",
           "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
           "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
@@ -837246,7 +837287,6 @@
           "SRC-HECKE-WATKINS-LOCAL-DEFECT",
           "SRC-HECKE-WATKINS-RAMIFIED-TWO",
           "ARITH-HECKE-SCALAR-RAISES",
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
           "ARITH-HECKE-WATKINS-EVEN-PLANE",
           "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
         ],
@@ -837268,7 +837308,6 @@
           "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
           "EXT-HECKE-WATKINS-TANG-RANK",
           "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-          "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
           "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
           "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION",
           "EXT-HECKE-WATKINS-CDT"
@@ -973700,7 +973739,7 @@
               "locator": "A single compact-open test",
               "role": "context",
               "nodes": [
-                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+                "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ]
             },
             {
@@ -973708,8 +973747,8 @@
               "locator": "bibitem PM",
               "role": "context",
               "nodes": [
-                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
-                "ARITH-HECKE-WATKINS-RANK"
+                "ARITH-HECKE-WATKINS-RANK",
+                "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ]
             },
             {
@@ -973929,7 +973968,9 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TAME-TWO",
-                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+                "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+                "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ]
             },
             {
@@ -973954,7 +973995,8 @@
               "role": "application_unverified",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK",
-                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+                "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+                "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ]
             }
           ],
@@ -992338,7 +992380,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+              "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -998553,7 +998595,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "654ca2e6a819307d4207638c2d48d5e9be5dac300b4c1376f550eda8739f2c7b",
+          "sha256": "0f6db04653c0ce5e6c4b36bb29514a4a1f1457d8b3902980a8e853bcbc6e5ab1",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998567,7 +998609,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "29cf99c91a69c92326203a66376be8c57b7bf567d0b136650544949fea6ca7dc",
+          "sha256": "08498fbcbf9810c2b30b0cdd1be7dd1ba97acf5bf02aaba831c9a247cb9671e5",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998581,7 +998623,7 @@
         },
         {
           "path": "../unpublished/watkins/lean/Watkins.lean",
-          "sha256": "32f4943f0c78663a08f9c7fc8c0defdc3f8b883c092fd75149aa69782819a46f",
+          "sha256": "4488b861ba507fc0425b7d32e033f3087f6561d0850690cf7f23277d76c6b405",
           "role": "formal-support",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
@@ -998594,14 +998636,15 @@
             "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
             "ARITH-HECKE-WATKINS-EVEN-PLANE",
             "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
-            "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION"
+            "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION",
+            "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
             "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
-          "explanation": "Thirty-four auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel and cubic inertia products, quadratic twist parity, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, dimension inequalities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
+          "explanation": "Thirty-five auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel, common kernel of commuting square-zero maps and cubic inertia products, quadratic twist parity, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, dimension inequalities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
           "statements": [
             {
               "locator": "detOfRank",
@@ -998650,6 +998693,12 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS",
                 "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+              ]
+            },
+            {
+              "locator": "inertiaFixed",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
               ]
             },
             {
@@ -998814,7 +998863,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "14f44cb4229c053cc01e3792b00b6d7c55733e28df960045e3a9c4220c836491",
+          "sha256": "6593cc193f0e5c90a371244136875a30cb4ce5533d1697ddb11fd45b700db5ef",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -998823,7 +998872,7 @@
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
             "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
+            "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
             "ARITH-HECKE-WATKINS-EVEN-PLANE",
             "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
             "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION"
@@ -998849,7 +998898,7 @@
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
             "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
-          "explanation": "Conditional Selmer estimate and rank corollary. A separate two-isogeny argument includes rank zero at squarefree level. Tang supplies the remaining rank case. Signed trace disks, fixed-determinant cycle comparison, integral scalar tangents and the half-trace differential, characteristic-two component argument, four seed traces, strict Selmer bounds at cubic characters, and the spherical quotient over the whole mod-two disk. Independent trace disks at Iwahori level with one integral block convention. One Hecke operator for the Néron lattice via restriction to the fixed scheme. Allen comparison, exact projectors and a marked example.",
+          "explanation": "Conditional Selmer estimate and rank corollary. A separate two-isogeny argument includes rank zero at squarefree level. Tang supplies the remaining rank case. Signed trace disks, fixed-determinant cycle comparison, integral scalar tangents and the half-trace differential, characteristic-two component argument, four seed traces, strict Selmer bounds at cubic characters, and the simple module test over every geometric point of the mod-two disks. Independent trace disks at Iwahori level with one integral block convention. One Hecke operator for the Néron lattice via restriction to the fixed scheme. Allen comparison, exact projectors and a marked example.",
           "statements": [
             {
               "locator": "main",
@@ -998876,7 +998925,7 @@
             {
               "locator": "spherical",
               "nodes": [
-                "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
+                "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
               ]
             },
             {
@@ -998924,7 +998973,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "dde63c94ba5e0aed93ad124952bfb7e9e98ff90e1cfd0d3bcfd6e97c225f825d",
+          "sha256": "a058e9ef25e3bcbfe6dcba4429c791c821f97fdf5e4fb329e0ebddae78f14e87",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999277,7 +999326,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "3a76548c80779c43bbc1e596837006140c68e21a08243cafe0cfc6193f7efe44",
+          "sha256": "5ff5a3e896ab0fcb08606253f64c6f0291c5af5271b9bb3cff0d88c09a31ebbb",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -999286,8 +999335,10 @@
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
             "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL",
             "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
-            "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
-            "ARITH-HECKE-WATKINS-EVEN-PLANE"
+            "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+            "ARITH-HECKE-WATKINS-EVEN-PLANE",
+            "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
+            "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -999300,10 +999351,15 @@
             "EXT-HECKE-GENERIC-ADJOINT",
             "EXT-HECKE-WATKINS-SAITO-CLASSICAL",
             "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
-            "EXT-HECKE-WATKINS-GLOBAL-DUALITY"
+            "EXT-HECKE-WATKINS-GLOBAL-DUALITY",
+            "EXT-HECKE-WATKINS-COMPACT-TYPES",
+            "EXT-HECKE-WATKINS-SIMPLE-SUPERCUSPIDAL",
+            "EXT-HECKE-WATKINS-ORDINARY-CHARTS",
+            "EXT-HECKE-WATKINS-CDT"
           ],
           "gaps": [
-            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
+            "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
+            "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
           "explanation": "Standalone conditional article and finite comparison at conductors below 30000.",
           "statements": []
@@ -1344267,14 +1344323,15 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "b74dd459140e8da9c6a42b7b6c6e581dd916afb365066a220f278f294d61b235",
+          "sha256": "b865eb0ff7771c8be6fd549d2e95f2769671712f71902a6f99421676044523cc",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-TAME-TWO",
             "SRC-HECKE-WATKINS-TAME-TWO",
             "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT",
             "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
-            "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
+            "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
+            "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
           ],
           "dependencies": [
             "ARITH-HECKE-WATKINS-DYADIC-TEST",
@@ -1344307,12 +1344364,22 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Simple spherical fibres).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
+              ],
+              "kind": "lemma",
+              "line": 365,
+              "title": "Lemma (Simple spherical fibres).",
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (Spherical quotient).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
               ],
               "kind": "lemma",
-              "line": 365,
+              "line": 407,
               "title": "Lemma (Spherical quotient).",
               "mapping_kind": "exact-statement"
             },
@@ -1344322,7 +1344389,7 @@
                 "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ],
               "kind": "lemma",
-              "line": 796,
+              "line": 834,
               "title": "Lemma (Independent trace disks).",
               "mapping_kind": "exact-statement"
             }
@@ -1364134,13 +1364201,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 4339",
+          "locator": "proof of vertical; reference fields at line 4270",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4240",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4171",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]
@@ -1364148,13 +1364215,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 4616",
+          "locator": "proof of vertical; reference fields at line 4547",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4240",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4171",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]

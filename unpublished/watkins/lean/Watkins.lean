@@ -186,6 +186,30 @@ theorem matrixKernel (j : A → A) (a b x : A)
   have h := congrArg (fun z => z * x) norm
   simpa [mul_assoc, zero] using h.symm
 
+/-- No finiteness assumption on the family of inertia differences.
+A minimal nonzero stable subspace lies in every kernel. -/
+theorem inertiaFixed {k V ι : Type*} [Field k] [AddCommGroup V] [Module k V]
+    [FiniteDimensional k V] [Nontrivial V] (N : ι → V →ₗ[k] V)
+    (sq : ∀ i x, N i (N i x) = 0)
+    (comm : ∀ i j x, N i (N j x) = N j (N i x)) :
+    ∃ x : V, x ≠ 0 ∧ ∀ i, N i x = 0 := by
+  let T : Set (Submodule k V) := {W | (∃ x ∈ W, x ≠ 0) ∧
+    ∀ i x, x ∈ W → N i x ∈ W}
+  obtain ⟨v, hv⟩ := exists_ne (0 : V)
+  have ht : (⊤ : Submodule k V) ∈ T := ⟨⟨v, by simp, hv⟩, by simp⟩
+  obtain ⟨W, ⟨⟨x, hx, ne⟩, stable⟩, minimal⟩ :=
+    (InvImage.wf (fun U : Submodule k V => Module.finrank k U) wellFounded_lt).has_min T ⟨⊤, ht⟩
+  refine ⟨x, ne, fun i => ?_⟩
+  by_contra hn
+  apply minimal (W ⊓ LinearMap.ker (N i))
+  · refine ⟨⟨N i x, ⟨stable i x hx, LinearMap.mem_ker.mpr (sq i x)⟩, hn⟩, ?_⟩
+    rintro j y ⟨hy, hz⟩
+    exact ⟨stable j y hy, LinearMap.mem_ker.mpr (by
+      rw [comm, LinearMap.mem_ker.mp hz, map_zero])⟩
+  · apply Submodule.finrank_lt_finrank_of_lt
+    exact lt_of_le_not_ge inf_le_left (fun h => hn (LinearMap.mem_ker.mp (h hx).2))
+
+
 /-- Subtract the equations for Fi and F, with i its own inverse. -/
 theorem inertiaCrossing (F G i : A) (two : (2 : A) = 0)
     (tr : F * i + i * G = F + G) : F * (i-1) = (i-1) * G := by
@@ -604,6 +628,7 @@ end Homology
 #print axioms strictCount
 #print axioms cyclicCount
 #print axioms matrixKernel
+#print axioms inertiaFixed
 #print axioms inertiaCrossing
 #print axioms inertiaTrace
 #print axioms moveAcross

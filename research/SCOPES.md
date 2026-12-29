@@ -117654,6 +117654,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The norm from vertex invariants is bijective onto unoriented edge invariants by a finite-length pushout. The scalar block uses the Steinberg corner.
 
+### ARITH-HECKE-WATKINS-SIMPLE-FIBRES
+
+[Simple modules on the dyadic trace disks](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** For the projective summand omitting character simples and the KW or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The argument needs the PT block inputs and the spherical computation. Lean checks the simultaneous kernel for any family of commuting square-zero operators. The Galois action, disk and integral comparison remain written proofs.
+
 ### ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT
 
 [Spherical coinvariants over the full characteristic-two trace disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
@@ -117666,7 +117680,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the projective block and the spherical calculation. The Steinberg dual tensored with the regular representation of the square classes proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient before inversion. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
+**Verification limits:** Stronger calculation retained separately from the compact-open test. The square-class twist of the Steinberg dual proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient. Lean checks the matrix kernel and ideal identities with the stated hypotheses.
 
 ### ARITH-HECKE-WATKINS-INDEPENDENT-DISKS
 
@@ -117680,7 +117694,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof conditional on the FM and Paškūnas–Tung inputs. The integral block action restricts to the action of Section 6. The regular spherical quotient detects simples away from the closed scalar point. There the Iwahori subgroup fixes a nonconstant indicator modulo constants as well as the trivial line. Lean checks the alternating pairing and determinant twist only.
+**Verification limits:** Conditional on FM and PT. On the character quotient of the scalar block, the square of the central Frobenius trace kills every Artin truncation by naturality on the square-class algebra. This gives fullness off the closed point. At that point use both Iwahori tests. No sharp inertia exponent or description of the entire closed algebra is needed.
 
 ### ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS
 
