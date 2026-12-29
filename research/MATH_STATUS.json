@@ -185586,7 +185586,7 @@
         {
           "node": "ARITH-SQUARED-HECKE-FIXED-SHIFT",
           "kind": "mathematical",
-          "question": "Prove the prescribed-shift-one squared-Delta asymptotic. The constant, unconditional signed-divisor truncation and exact large-divisor remainder reduction are written; the combined signed remainder remains open. The weighted marked comparison only handles bounded invariant self-case factors under G and ideal inputs. Full unbounded arithmetic tails and automorphic frequency control are separate obligations.",
+          "question": "Prove the prescribed-shift-one squared-Delta asymptotic. The constant, unconditional signed-divisor truncation and exact large-divisor remainder reduction are written; the combined signed remainder remains open. The weighted marked comparison only handles bounded invariant self-case factors under G and ideal inputs. The rough mean is established. The individual prime estimate is conditional on the GLn pieces statement. Weighted tails and full comparison remain open.",
           "source": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md"
         },
         {
@@ -288067,7 +288067,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Opening mathematical status, (G1), and (H.15i)"
           }
         ],
@@ -288085,7 +288085,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition HeckePairConstant and Section3; exact local means, convergence, positivity and finite-prime model"
           }
         ],
@@ -288103,7 +288103,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Theorem HeckeTruncatedPairs and Section4; CRT expansion, double Dirichlet correction and bounded partial sums"
           }
         ],
@@ -288121,7 +288121,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition HeckeLargeDivisorReduction; exact expansion H.15 and truncated-pair theorem"
           }
         ],
@@ -288139,7 +288139,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Equation (H.15i), and the dilated coefficient and square-Mobius descriptions after (H.15)"
           }
         ],
@@ -288158,7 +288158,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition HeckePrimeInvarianceObstruction; Section6 exact n=1 argument and Hecke recurrence"
           },
           {
@@ -288208,7 +288208,7 @@
       {
         "id": "GAP-HECKE-WEIGHTED-FULL-COMPARISON",
         "title": "Unbounded arithmetic and automorphic frequency obligations for Hecke banks",
-        "scope": "OPEN: supply invariant-factor truncation with negligible weighted tails, positive actual/model bank-record envelopes, attach the conditional rough-mean calculation under explicit AUT to a complete record-preserving graph model, and prove weighted comparison-frequency control of sums lambda_Delta(p^2)eta(p)p^(it), or a sufficient integrated substitute. The marked normalization and positive bank masses do not supply these estimates. Distinct-form shared cross-masses also require a separate audit.",
+        "scope": "Bound the weighted cofactor second moment, repeated labels and invariant-factor tails, obtain positive actual/model bank-record envelopes and attach (H.18) to the complete model. The Rankin–Selberg proof supplies (H.17). The individual prime factor (H.16) is controlled under the GLn pieces assumption. Full comparison, an unconditional high-frequency argument and distinct-form shared cross-masses remain open.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -288217,13 +288217,18 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
-            "locator": "Sections6-7 remaining analytic obligations, explicit AUT contour calculation and height/conductor limitation"
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
+            "locator": "Sections 6–7, (H.16) and remaining comparison obligations"
           },
           {
             "path": "arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md",
             "sha256": "16be948ff8d4a276bc3ece965918df1ab697d5af2be81a0eb263ae04f04e3622",
             "locator": "Section4 exact prime decomposition H.3 and unproved unbounded/analytic obligations"
+          },
+          {
+            "path": "arithmetic/GLN_TRANSFER.md",
+            "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+            "locator": "Weighted primes for Delta, equation (1), the Perron shift and the high-frequency estimate"
           }
         ],
         "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
@@ -288247,27 +288252,85 @@
         "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
       },
       {
-        "id": "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
-        "title": "Explicit automorphic continuation and polynomial-growth interface for rough means",
-        "scope": "AUT as stated in equationH.17: for every primitive Dirichlet character eta of conductor q, Q_eta(s)=L(s,eta)L(s,Sym^2f tensor eta)/L(2s,eta^2) continues meromorphically to Re(s)>=3/4, with only the principal simple pole of residue R_f, and its pole-removed product is polynomially bounded in q(3+|t|) on3/4<=Re(s)<=2. Include the corresponding Dirichlet L polynomial bound and deleted Euler factors for imprimitive tests. These standard automorphic analytic inputs are explicit assumptions of the rough-mean implication; the full uniform interface has not been independently revalidated in this audit and is not derived from the Dirichlet-only ZF premise.",
+        "id": "EXT-HECKE-RANKIN-SELBERG-CONVEXITY",
+        "title": "Polynomial growth for pole-removed Rankin–Selberg products",
+        "scope": "For unitary cuspidal factors with central characters trivial on positive reals, the finite Rankin–Selberg product is holomorphic after multiplying by ((s−1)/(s+1))^δ on Re s≥0, with δ=1 for dual factors and 0 otherwise. Its size there is bounded by the analytic conductor at height t to the power max(1−σ,0)/2+ε up to a degree-, field- and ε-dependent constant. Equation (3.8) bounds that conductor by powers of the individual conductors and 1+|t|.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/harcos-thorner-rankin-selberg-2303.16889v6.pdf",
+            "sha256": "65819f03b39a4e7512c9fefe47cca8302a870c1809f583c5d7a9a4a8b5bbe761",
+            "locator": "Harcos–Thorner v6, pp. 6–9, (3.4)–(3.8) and Lemma 3.2, (3.11)–(3.13)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "HYP-GLN-INTEGRAL-PIECES",
+        "title": "Partial Euler products for pure pieces of integral representations",
+        "scope": "Assume the series and unramified Frobenius polynomial identifications of Basics and the partial-product clause of RiemannForPieces in constantterm/gln (9924a353). For pure weight-w pieces of a density-one integer-trace ambient representation as specified in the note, the unitary partial product, with the cyclotomic pole removed, is holomorphic on Re s>0 with zeros only at Re s=1/2. No uniformity in the representation is assumed.",
         "kind": "claim",
         "status": "unverified",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GLN_TRANSFER.md",
+            "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+            "locator": "The precise outside input, IntegralRep.Basics and RiemannForPieces at 9924a353"
+          }
+        ],
+        "assessment": "Statement and selected Lean proof steps inspected. The challenge and comparator input hashes match the cited report. Pending full identification and review, retained as an explicit assumption."
+      },
+      {
+        "id": "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM",
+        "title": "Weighted prime sums for Delta at polynomial height",
+        "scope": "Conditional on the GLn pieces input, for P≥3 and P,q,3+|t|≤X^B the sharp sum over any interval in [P,2P] of |λΔ(p)|² η(p) p^(it), η mod q, equals the principal integral plus O_B(√P log^4 X). The λΔ(p²) term has no main term. This gives the individual smooth prime factor needed in the weighted fixed-shift comparison.",
+        "kind": "claim",
+        "status": "proved",
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
-            "locator": "Section7 explicit analytic interface AUT, equationH.17 and imprimitive convention in Section6"
+            "path": "arithmetic/GLN_TRANSFER.md",
+            "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+            "locator": "Weighted primes for Delta, equation (1), the Perron shift and the high-frequency estimate"
           }
         ],
-        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted."
+        "assumptions": [
+          "HYP-GLN-INTEGRAL-PIECES"
+        ]
       },
       {
-        "id": "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT",
-        "title": "Conditional recordwise rough coefficient means under explicit AUT",
-        "scope": "Assuming AUT, for fixed full-level holomorphic f, y=exp((log X)^(2/5)), rough density kappa_y as defined in Section7, bounded periodic tests of period<=log^B X and smooth dyadic test weights with stated derivative budgets, the rough centered sum is O(T exp(-c log T/log y) log^C X), uniformly X^(2/5)<=T<=X^2. The contour proof uses the integer pole and deleted Euler factors; zeros of the symmetric-square numerator are not singularities. Exact records r<=exp(sqrt(log X)) retain a superlogarithmic margin after their crude multiplier bound. This is a conditional one-variable statement, not the prime-logarithmic-derivative frequency estimate or a full graph attachment.",
+        "id": "CM-RM-CUBIC-JOINT-SPLIT-LAW",
+        "title": "Joint split-prime Sato–Tate law for three real multiplication traces",
+        "scope": "Conditional on the GLn pieces input, an abelian threefold over any number field with full geometric endomorphism algebra a totally real cubic field F and all endomorphisms defined over the base has product Sato–Tate law for the three normalized traces at absolute degree-one primes split in F. The limiting small-value probabilities for T,D have orders u log²(1/u), u^(3/2) log²(1/u). No moving-frequency discrepancy or full ordinarity claim.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GLN_TRANSFER.md",
+            "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+            "locator": "Three real multiplication traces, joint law and limiting cofactor bounds (2)"
+          }
+        ],
+        "assumptions": [
+          "HYP-GLN-INTEGRAL-PIECES"
+        ]
+      },
+      {
+        "id": "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
+        "title": "Rankin–Selberg growth for rough Hecke means",
+        "scope": "For fixed normalized holomorphic full-level f and every primitive Dirichlet character η of conductor q, the product Bη=L(s,η)L(s,Sym²f ⊗ η) satisfies the pole-removed polynomial bound (H.17a) on 0≤Re s≤4. Dividing by L(2s,η²) gives (AUT) on Re s≥3/4 with only the principal simple pole of residue R_f and polynomial growth after pole removal on 3/4≤Re s≤2. The Dirichlet bound and the stated imprimitive Euler deletions are included.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -288276,14 +288339,29 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
+            "locator": "Section 7, proof of (AUT), (H.17a), the principal residue and imprimitive factors"
+          }
+        ],
+        "assessment": "Classical application of Harcos–Thorner Lemma 3.2. No zero hypothesis or GLn input. The variable-modulus polynomial bound does not give a prime-sum estimate."
+      },
+      {
+        "id": "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT",
+        "title": "Recordwise rough coefficient means for full-level forms",
+        "scope": "For fixed full-level holomorphic f, y=exp((log X)^(2/5)), rough density kappa_y as defined in Section7, bounded periodic tests of period<=log^B X and smooth dyadic test weights with the stated scaled derivative budgets, the rough centered sum is O(T exp(-c log T/log y) log^C X), uniformly X^(2/5)<=T<=X^2. The contour proof uses the integer pole and deleted Euler factors; zeros of the symmetric-square numerator are not singularities. Exact records r<=exp(sqrt(log X)) retain a superlogarithmic margin after their crude multiplier bound. This is a one-variable estimate. Full graph attachment and prime sums are separate.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Section7 equationsH.17-H.18, contour proof and exact-record multiplier margin"
           }
         ],
-        "assessment": "Internal written mathematical and source review with exact finite checks only in their stated domains. The full prescribed-shift asymptotic and the signed large-divisor remainder remain open. The truncated theorem is a consequence of established Hecke/Deligne/Miller input; no historical novelty is claimed. The marked graph comparison retains scoped G and ideal inputs and bounded invariant factors. No independent whole-proof replay, external human review, formal verification, numerical onset or complete frequency estimate is asserted.",
-        "assumptions": [
-          "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH"
-        ]
+        "assessment": "The explicit implication (H.17) to (H.18) now uses the Rankin–Selberg proof of (H.17). No independent replay or full graph comparison is claimed."
       },
       {
         "id": "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
@@ -454744,7 +454822,7 @@
           },
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Section 2, finite order via Gelbart–Jacquet Theorem 9.3 and Lagarias Theorem 2.1(6)"
           }
         ],
@@ -454763,7 +454841,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Section 2, equation (H.5)"
           }
         ],
@@ -454782,7 +454860,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Theorem HeckeOneTruncatedEndpoint and (H.15a)"
           }
         ],
@@ -454801,7 +454879,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "A linear upper bound for the full coefficients, (H.15b)"
           }
         ],
@@ -455525,7 +455603,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition HeckeAveragedProgressions, (AP1)–(AP5), including the logarithmic cutoff"
           }
         ],
@@ -455544,7 +455622,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Averaged progression errors reach the square-root cutoff; consequences of (AP1) and the near-root logarithmic estimate"
           }
         ],
@@ -455563,7 +455641,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Theorem HeckeHyperbolicTruncation (H.15c), product boxes and the two small-divisor corners"
           }
         ],
@@ -455582,7 +455660,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Equations (H.15d)–(H.15h), zero frequency, sharp gates and Pascadi exponents"
           }
         ],
@@ -455601,7 +455679,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Equation (H.15i), combining the near-root mixed estimates and product sector"
           }
         ],
@@ -455620,7 +455698,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition HeckeRemainderSecondMoment, the prime times small integer sector and squared lcm identity"
           }
         ],
@@ -455639,7 +455717,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-            "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+            "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
             "locator": "Proposition DeltaPairGaussianLowerBound and (G1)"
           }
         ],
@@ -608733,7 +608811,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Proof of Proposition HeckePairConstant: Hecke local series, normalized Euler product and positivity"
         }
       },
@@ -608749,7 +608827,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Theorem HeckeTruncatedPairs, (H.11)–(H.14), including the rectangular cutoff"
         }
       },
@@ -608764,7 +608842,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Proposition HeckeLargeDivisorReduction, exact expansion at Z=X^(2/15)"
         }
       },
@@ -608779,7 +608857,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Equation (H.15i), restricted residual equivalence"
         }
       },
@@ -608793,7 +608871,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Proof of Proposition HeckePrimeInvarianceObstruction: integer-square parity at n=1 and the prime-power recurrence"
         }
       },
@@ -764138,7 +764216,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Section 2, degree-three estimate, square-Mobius convolution and partial summation in (H.5)"
         }
       },
@@ -764154,7 +764232,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Section 5, rectangular CRT mean and complementary-divisor summation by additive characters"
         }
       },
@@ -764170,7 +764248,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Equation (H.15b), corrected Henriot upper sieve and harmonic prime masses"
         }
       },
@@ -764824,7 +764902,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Equations (AP2)–(AP5), primitive conductors, hybrid square means and logarithmic weight truncation"
         }
       },
@@ -764840,7 +764918,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Section 5, use the unit residues for the truncated endpoint, rectangular constant and (H.11)"
         }
       },
@@ -764856,8 +764934,69 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Poisson and the coprime Euler correction followed by Pascadi (4.11), with the near-root aspect ratio"
+        }
+      },
+      {
+        "id": "HECKE-GROWTH-FROM-RANKIN-SELBERG",
+        "conclusion": "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
+        "premises": [
+          "EXT-HECKE-RANKIN-SELBERG-CONVEXITY",
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
+          "locator": "Section 7, proof of (AUT), (H.17a), the principal residue and imprimitive factors"
+        }
+      },
+      {
+        "id": "HECKE-ROUGH-MEANS-FROM-GROWTH",
+        "conclusion": "ARITH-HECKE-ROUGH-MEANS-UNDER-AUT",
+        "premises": [
+          "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
+          "locator": "Section 7, Mellin shift to 1−1/log y and residue cancellation in (H.18)"
+        }
+      },
+      {
+        "id": "HECKE-WEIGHTED-PRIMES-FROM-ZEROS-AND-GROWTH",
+        "conclusion": "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM",
+        "premises": [
+          "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
+          "EXT-ARITH-LEHMER-DELIGNE",
+          "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GLN_TRANSFER.md",
+          "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+          "locator": "Weighted primes for Delta, equation (1), the Perron shift and the high-frequency estimate"
+        }
+      },
+      {
+        "id": "CM-RM-JOINT-LAW-FROM-PIECES-AND-MONODROMY",
+        "conclusion": "CM-RM-CUBIC-JOINT-SPLIT-LAW",
+        "premises": [
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+          "EXT-WIENER-IKEHARA-STIELTJES-BOUNDARY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GLN_TRANSFER.md",
+          "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+          "locator": "Three real multiplication traces, joint law and limiting cofactor bounds (2)"
         }
       },
       {
@@ -764873,7 +765012,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Product sector, mixed estimates and the Mellin-hybrid small-divisor corners"
         }
       },
@@ -764888,7 +765027,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Equation (H.15i), shrinking the surviving region after the sharp product gate"
         }
       },
@@ -764905,7 +765044,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Section 5, (L2) and the matching upper bound by the shifted local Euler factors"
         }
       },
@@ -764920,7 +765059,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "locator": "Equation (G1); admissibility, assumption (A), and a fixed box in the joint unsigned normal law"
         }
       },
@@ -887955,6 +888094,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-DELIGNE"
               ]
+            },
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "Weight-11 representation of Delta, §§4–5 with arithmetic Frobenius convention",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM"
+              ]
             }
           ],
           "verification": "source_read",
@@ -903576,6 +903723,15 @@
                 "ARITH-HECKE-TWIST-LOG-HISTORIES",
                 "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
+            },
+            {
+              "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
+              "locator": "Harcos–Thorner v6, pp. 6–9, (3.4)–(3.8) and Lemma 3.2, (3.11)–(3.13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RANKIN-SELBERG-CONVEXITY",
+                "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -907738,6 +907894,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-WIENER-IKEHARA-STIELTJES-BOUNDARY"
+              ]
+            },
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "Theorem 5.1 applied to the nonnegative prime coefficients C+h_v",
+              "role": "mathematical_input",
+              "nodes": [
+                "CM-RM-CUBIC-JOINT-SPLIT-LAW"
               ]
             }
           ],
@@ -930110,6 +930274,14 @@
                 "ARITH-SERRE-JOINT-RM"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "Theorem 1.4 after passage to the compositum with the normal closure of F",
+              "role": "mathematical_input",
+              "nodes": [
+                "CM-RM-CUBIC-JOINT-SPLIT-LAW"
+              ]
             }
           ],
           "verification_basis": "Checked the subfield argument and quadratic graph step of Lemmas 4.18–4.21 and the ramification and height hypotheses of Theorem 4.22 in v3. Inspected PDF SHA-256 7dfc9ab76772db6b778aca036381f93029fdb68e9d9dfa1ec86fa08d70196372."
@@ -961221,6 +961393,74 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Read Section 2 for the Tate-module cokernel and Theorem 1 for the distinct isogeny-class group classification."
+        },
+        {
+          "id": "REF-GLN-LEAN-CHALLENGE",
+          "title": "GLn over number fields, Lean challenge and solution",
+          "citation": "constantterm/gln, anonymous, revision 9924a353b78b2920c20fdf585ae0e302d6206451. Challenge.lean SHA-256 7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d and comparator.json SHA-256 ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e.",
+          "urls": [
+            "https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37643-L37645",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18431-L18597",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18669-L18678",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/comparator.json",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Clauses/IntegralRepresentations/Main.lean",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Clauses/IntegralRepresentations/Assembly.lean#L33-L52",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Clauses/IntegralRepresentations/RiemannHypothesis.lean#L171-L180",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35722-L35790",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L29493-L29501",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22706-L22714",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22044-L22065"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "The precise outside input, IntegralRep.Basics and RiemannForPieces at 9924a353",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-GLN-INTEGRAL-PIECES",
+                "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM",
+                "CM-RM-CUBIC-JOINT-SPLIT-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "Other possible transfers and the limiting exponent of (H.15h)",
+              "role": "context",
+              "nodes": [
+                "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL",
+                "ARITH-SQUARED-HECKE-FIXED-SHIFT",
+                "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "webpage",
+          "verification_basis": "Inspected the integral trace, weight, cofinite omission and zero conditions, selected assembly steps and adjacent challenge statements. No local kernel replay or acceptance of the full library."
+        },
+        {
+          "id": "REF-GLN-SUTHERLAND-VERIFICATION",
+          "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+          "citation": "Andrew V. Sutherland, MIT, report dated 29 December 2026 at 06:34 UTC.",
+          "urls": [
+            "https://math.mit.edu/~drew/gln/"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GLN_TRANSFER.md",
+              "locator": "The precise outside input, scope of reported checks and input hashes",
+              "role": "context",
+              "nodes": [
+                "HYP-GLN-INTEGRAL-PIECES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "webpage",
+          "verification_basis": "Compared both input hashes and read the reported checks and build adjustments. No assessment of statement equivalence to classical formulations follows from kernel acceptance alone."
         },
         {
           "id": "REF-AXIOM-RAMANUJAN-PETERSSON-PINNED",
@@ -1055557,8 +1055797,52 @@
           "explanation": "Canonical Goldbach theory for fixed abelian subgroup cores: explicit strong binary law, classical higher-fold leading counts, joint congruence criterion, finite bad profiles and exact finite-group basis orders; assurance and input routes kept separate."
         },
         {
+          "path": "arithmetic/GLN_TRANSFER.md",
+          "sha256": "b08118f6ee2717e81a3fee73bd28f0bb58c32f6b9983f0a11e907735077bef77",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM",
+            "CM-RM-CUBIC-JOINT-SPLIT-LAW"
+          ],
+          "dependencies": [
+            "HYP-GLN-INTEGRAL-PIECES",
+            "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
+            "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
+            "EXT-ARITH-LEHMER-DELIGNE",
+            "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+            "EXT-WIENER-IKEHARA-STIELTJES-BOUNDARY"
+          ],
+          "gaps": [
+            "GAP-HECKE-WEIGHTED-FULL-COMPARISON",
+            "ARITH-SQUARED-HECKE-FIXED-SHIFT",
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
+            "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (Delta prime sums conditional on the pieces statement).",
+              "kind": "proposition",
+              "title": "Proposition (Delta prime sums conditional on the pieces statement).",
+              "nodes": [
+                "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Joint law conditional on the pieces statement).",
+              "kind": "proposition",
+              "title": "Proposition (Joint law conditional on the pieces statement).",
+              "nodes": [
+                "CM-RM-CUBIC-JOINT-SPLIT-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two conditional deductions from the integral-representation clauses, and scope comparisons for Selberg, p-curvature, sections, Artin and angular characters. The unrestricted endpoints retain their previous states."
+        },
+        {
           "path": "arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md",
-          "sha256": "3bc9a5a4f8c25ec163bdbbe55a019c1c1cdf6fb607df719912a4ed2798b42f6f",
+          "sha256": "3e1a750654f72495509e8d41c57cfdec23223c64c4781e452e7bad87bd6ce185",
           "role": "proof",
           "claims": [
             "ARITH-SQUARED-HECKE-FIXED-SHIFT",
@@ -1055576,7 +1055860,8 @@
             "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR",
             "ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-REDUCTION",
             "ARITH-HECKE-REMAINDER-SECOND-MOMENT",
-            "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER"
+            "ARITH-HECKE-DELTA-FULL-PAIR-GAUSSIAN-LOWER",
+            "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH"
           ],
           "dependencies": [
             "EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS",
@@ -1055590,12 +1055875,13 @@
             "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
             "EXT-HECKE-GALLAGHER-HYBRID-LARGE-SIEVE",
             "EXT-HECKE-JIANG-LU-RANKIN-SELBERG-PROGRESSION",
-            "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW"
+            "EXT-HECKE-KLURMAN-MANGEREL-JOINT-NORMAL-LAW",
+            "EXT-HECKE-RANKIN-SELBERG-CONVEXITY",
+            "ARITH-HECKE-DELTA-WEIGHTED-PRIME-SUM"
           ],
           "gaps": [
             "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
-            "GAP-HECKE-WEIGHTED-FULL-COMPARISON",
-            "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH"
+            "GAP-HECKE-WEIGHTED-FULL-COMPARISON"
           ],
           "statements": [
             {
@@ -1055686,7 +1055972,7 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Level-one local identities, exact main constant, near-square-root mixed estimates, hyperbolic truncation, bounds for the full pair and the remaining coupled product tail."
+          "explanation": "Level-one local identities, exact main constant, near-square-root mixed estimates, hyperbolic truncation, bounds for the full pair and the remaining coupled product tail. Section 7 proves (AUT) by Rankin–Selberg convexity. The conditional individual prime sum is recorded separately."
         },
         {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
@@ -1062439,7 +1062725,8 @@
           "role": "reference",
           "claims": [],
           "dependencies": [
-            "EXT-HECKE-HARCOS-THORNER-SIEGEL-WALFISZ"
+            "EXT-HECKE-HARCOS-THORNER-SIEGEL-WALFISZ",
+            "EXT-HECKE-RANKIN-SELBERG-CONVEXITY"
           ],
           "gaps": [],
           "statements": [],

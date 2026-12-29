@@ -1262,12 +1262,15 @@ density carry \(1/\Gamma(1-j)=0\) for \(j\ge1\); its
 principal rough density is therefore constant. Zeros of the entire
 symmetric-square numerator do not obstruct a coefficient-mean contour
 shift. The prime estimate instead concerns a logarithmic derivative,
-where those zeros matter. Bounds uniform in the required twists and
-heights still have to be proved in either application.
+where those zeros matter. Section 7 proves the growth bound for
+the mean. The [conditional prime estimate](GLN_TRANSFER.md#weighted-primes-for-delta)
+gives the individual prime sums in (H.16) at polynomial height under a
+separate hypothesis on zeros. Its use of the Rankin–Selberg product
+keeps the principal term intact.
 
 The current obligations are weighted tails for the unbounded invariant
-factors, a positive bank-record envelope, the required weighted frequency
-estimate, and attachment of the rough-mean calculation below to the full
+factors, a positive bank-record envelope, the full weighted frequency
+comparison, and attachment of the rough-mean calculation below to the full
 record-preserving graph model. The marked
 normalization and the arithmetic constant do not imply those estimates.
 The general \(f,g\) case also needs a separate audit of shared
@@ -1293,18 +1296,54 @@ and satisfies, for some fixed \(C_f\),
  \quad(3/4\le\Re s\le2).                              \tag{H.17}
 \]
 Use the corresponding polynomial bound for \(L(s,\eta)\).
-These are the standard automorphic continuation and growth inputs;
-Kim's proof of Lemma 3.7 uses the associated twisted convexity bound.
-The implication proved here retains (AUT) explicitly, rather than treating
-it as part of the imported Dirichlet-only ZF assertion.
+
+**Proof of (AUT).** Let \(\pi\) be the unitary representation of the
+fixed full-level form and let \(\eta\) be primitive of conductor \(q\).
+Use the Rankin–Selberg function with its archimedean factors omitted
+\[
+ B_\eta(s)=L(s,\pi\times(\pi\otimes\eta))
+          =L(s,\eta)L(s,\operatorname{sym}^2 f\otimes\eta).
+\]
+At \(p\nmid q\) the four roots are \(\eta(p)\) times
+\(\alpha_p^2,1,1,\beta_p^2\). At \(p\mid q\) the unramified
+tensor parameter twisted by a ramified scalar has no inertia
+invariants. This gives the identity by Euler products on \(\Re s>1\).
+Both cuspidal factors have central character trivial on the positive
+reals. Since \(\pi\) is self-dual, the only pole occurs at one for
+\(\eta=1\). Indeed a primitive nontrivial twist is ramified at some
+finite place where \(\pi\) is spherical. In the principal case (H.3)
+gives the simple residue \(\zeta(2)R_f\).
+
+Use [Harcos–Thorner, §§3.1–3.2 and Lemma 3.2](sources/harcos-thorner-rankin-selberg-2303.16889v6.pdf),
+in particular (3.8) and (3.11)–(3.13) with derivative order zero.
+For \(\delta=\mathbf1_{\eta=1}\) and \(0\le\sigma\le 4\) these give
+\[
+ \left|\left(\frac{s-1}{s+1}\right)^\delta B_\eta(s)\right|
+ \ll_f (q(3+|\Im s|))^{C_f},\qquad \sigma=\Re s .       \tag{H.17a}
+\]
+Indeed \(\pi\otimes\eta\) has finite conductor \(q^2\) by twisting
+the two unramified characters at each ramified prime. Its infinity
+type has just the two parity choices. Thus (3.8) bounds the analytic
+conductor of the pair by \(O_f(q^4(3+|\Im s|)^4)\). The same lemma
+applies to the pair \(1,\eta\) on \(\mathrm{GL}_1\), giving the
+Dirichlet estimate. On the required strip the extra factor
+\((s+1)^\delta\) costs at most a polynomial. The absolutely convergent
+inverse of \(L(2s,\eta^2)\) is bounded by \(\zeta(3/2)\) there,
+with the Euler factors at primes of \(q\) omitted. This proves
+(H.17), including its residue. For a character induced to modulus
+\(Q\), the additional inverse local factors in (AP2) are each bounded
+by \((1+p^{-3/4})^4/(1-p^{-3/2})\). Their product is polynomial in
+\(Q\), and they multiply the principal residue by their values at
+one. The Dirichlet deletions obey the same polynomial bound.
+This proof uses no zero-free hypothesis.
 
 Put \(L=\log X\), \(y=e^{L^{2/5}}\),
 \(V_y=\prod_{p\le y}(1-1/p)\),
 \(\rho_y=R_f\prod_{p\le y}F_{a_f,p}(1)^{-1}\), and
 \(\kappa_y=\rho_y/V_y\). For a bounded periodic test \(b\)
 of period at most \(L^B\), and a smooth weight \(W\) supported
-on \([T,2T]\), with fixed derivative budgets bounded by powers of
-\(L\), (AUT) implies, uniformly for \(X^{2/5}\le T\le X^2\),
+on \([T,2T]\), with \(T^j\|W^{(j)}\|_\infty\) bounded by fixed powers of
+\(L\) for sufficiently many fixed orders, (AUT) gives, uniformly for \(X^{2/5}\le T\le X^2\),
 \[
  \sum_{\substack{n\ge1\\(n,\prod_{p\le y}p)=1}}
        (a_f(n)-\kappa_y)b(n)W(n)

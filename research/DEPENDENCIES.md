@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23834 claim/source nodes, 18905 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 935; proved: 22575.
+The graph contains 23838 claim/source nodes, 18909 implication rules and 154 documented equivalence components. conditional: 275; falsified: 50; open: 935; proved: 22578.
 
 The complete endpoint inventory contains 1139 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -13555,7 +13555,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | mathematical | open | partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION (open) |
 | GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER | mathematical | open | partial | Check whether arXiv:2607.06398v1 Propositions 5.1 and 6.1 and Lemma 6.2 can be adapted to the ordered survivor collisions at cell-width exponent 11/105. The packed products use P_(h-i)(n+i) and P_(h+i)(n) with P_a(T)=T(T+a), h=n′−n and i=±1. The source fixes a separable quadratic. The shifts, polynomials and discriminants here vary. A viable application must account for square-product encoding or its substitute, common middle factors and opposite shifts, and save enough after summing over h to meet the box exponent 142/525. | GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER (open) |
 | GAP-ERDOS675-HR-NUMERICAL-CHOICE | verification | open | partial | The exact numerical R_r formula quoted in the retained Price proof is attributed there to Halberstam-Richert1974 Theorem10.11, printedpp310-311. The original book pages were not inspected in this audit. This is a source-verification limitation, not a required premise of the independently reconstructed qualitative theorem. | GAP-ERDOS675-HR-NUMERICAL-CHOICE (open) |
-| GAP-HECKE-WEIGHTED-FULL-COMPARISON | mathematical | open | partial | OPEN: supply invariant-factor truncation with negligible weighted tails, positive actual/model bank-record envelopes, attach the conditional rough-mean calculation under explicit AUT to a complete record-preserving graph model, and prove weighted comparison-frequency control of sums lambda_Delta(p^2)eta(p)p^(it), or a sufficient integrated substitute. The marked normalization and positive bank masses do not supply these estimates. Distinct-form shared cross-masses also require a separate audit. | GAP-HECKE-WEIGHTED-FULL-COMPARISON (open) |
+| GAP-HECKE-WEIGHTED-FULL-COMPARISON | mathematical | open | partial | Bound the weighted cofactor second moment, repeated labels and invariant-factor tails, obtain positive actual/model bank-record envelopes and attach (H.18) to the complete model. The Rankin–Selberg proof supplies (H.17). The individual prime factor (H.16) is controlled under the GLn pieces assumption. Full comparison, an unconditional high-frequency argument and distinct-form shared cross-masses remain open. | GAP-HECKE-WEIGHTED-FULL-COMPARISON (open) |
 | GAP-HEIMRATH-MIXED-FIELD-HIGHER-BOXES | mathematical | open | partial | For one label per distinct quadratic field, every fixed k>=3 and family of bounded windows disjoint within each label, prove the signed mixed box estimate (6). Lower orders on the current route are supplied by Bernays and the mixed pair theorem using ZF and G. | GAP-HEIMRATH-MIXED-FIELD-HIGHER-BOXES (open) |
 | GAP-HEIMRATH-U-ALL-ORDERS | mathematical | open | partial | For every fixed negative discriminant, its genus R, each fixed k>=3 and C0>0, max \|rho_k/rho^k-S_R\| over distinct shifts in (0,C0 sqrt(log x)] tends to zero. | GAP-HEIMRATH-U-ALL-ORDERS (open) |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | mathematical | open | partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS (open) |
@@ -14433,7 +14433,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8863 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8866 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -16011,7 +16011,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (1025 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (1026 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
