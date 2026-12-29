@@ -24,7 +24,7 @@ applied to the residual field, and \(a(p)\ge1\).
 We give up the \(\sum_{Q\cup R}m_p\) in the earlier \(\beta\).
 This permits a single cut with new signs at every multiplicative prime.
 
-**Corollary (Watkins with the stated inputs).**
+**Corollary (Watkins rank divisibility).**
 
 For every elliptic curve over \(\mathbf Q\),
 \(2^{\operatorname{rank} E(\mathbf Q)}\mid m_E\).
@@ -33,9 +33,10 @@ For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 This is a proposed internal proof. It depends on the earlier proofs,
 the stated local and global compatibility, deformation and duality inputs,
 the [lengths needed for the rank bound](#lengths-needed-for-the-rank-bound),
-Kato's CM case and the two-isogeny argument. The conclusion
-is conditional on these inputs and the validity of the arguments
-here and in the linked notes. There has been no independent review.
+Kato's CM case and the two-isogeny argument. The [standalone paper](../../unpublished/watkins/watkins.pdf#page=2)
+uses these results within the proof. Its [dependency inventory](../../unpublished/watkins/README.md#theorem-obligations)
+separates that argument from the stronger multiplicity assumptions
+in the older calculations below. There has been no independent review.
 [Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf#page=2)
 requires \(2\parallel N_E\) and odd depth at all multiplicative primes.
 [Tang, Theorem 1.1](https://hexagonmath.org/pdf/2611.00285v1#page=1)

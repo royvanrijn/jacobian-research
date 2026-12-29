@@ -8,9 +8,25 @@
  =\dim_{\mathbf F_2}\operatorname{Sel}_2(E/\mathbf Q)-\dim_{\mathbf F_2}E(\mathbf Q)[2]
  =\operatorname{rank}E(\mathbf Q)+\dim_{\mathbf F_2}\mathrm{Ш}(E/\mathbf Q)[2].
 \]
-The equality follows from Kummer theory with no finiteness assumption on the Tate–Shafarevich group. Watkins's rank divisibility follows immediately. The universal claim is **conditional on the transitive inputs of Theorem 1.1**. With rational two-torsion [Theorem 14.3](watkins.pdf#page=109) gives the adjusted bound at every conductor independently of those inputs. The proof adapts [Tang's method](https://hexagonmath.org/pdf/2611.00285v1). His rank theorem is not a premise.
+The equality follows from Kummer theory with no finiteness assumption on the Tate–Shafarevich group. Watkins's rank divisibility follows immediately. Theorem 1.1 states the transitive estimate directly. Its proof in §14 uses the local calculations, support, base change and adjoint vanishing detailed below. With rational two-torsion [Theorem 14.3](watkins.pdf#page=109) gives the adjusted bound at every conductor independently of the transitive argument. The proof adapts [Tang's method](https://hexagonmath.org/pdf/2611.00285v1). His rank theorem is not a premise.
 
 This is a draft awaiting specialist review. The [universal Selmer review](../../research/arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md#internal-adversarial-review) remains open under `VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER`. No independent replay or external mathematical review has been recorded.
+
+## Hexagon submission
+
+[Source ZIP](watkins-hexagon-source.zip) · [Copy-ready form](HEXAGON.txt) · [Structured fields](hexagon-metadata.json) · [Deposit terms](https://hexagonmath.org/about)
+
+The archive is prepared locally. Its root contains the pdfLaTeX entry point main.tex and style.tex, with ten table inputs in verification/. Only the ZIP goes in the source field. The submission sheet records the contributor's answers on human understanding and license. No declarations have been made on the site.
+
+The archived supplement under anc/ contains the original programs, the auxiliary Lean source and the pinned Lake project. To keep the chosen CC BY 4.0 upload separate from the [LMFDB data](https://www.lmfdb.org/api/options), it supplies the query definitions and six-field digests. It reconstructs the test records from the nine pinned ecdata inputs and compares the SHA-256 digests with those of the original queries. This comparison makes no live LMFDB requests. The stored responses remain available for the repository checks below.
+
+From the extracted archive root, use Python 3.12 with PARI/GP 2.15.4 on PATH. The first run downloads missing inputs. Use an empty cache to recompute the descents. The optional all-degree numerical run adds --degrees to the second command.
+
+~~~sh
+python3 -B anc/replay.py CACHE
+python3 -B anc/replay.py CACHE --full --jobs 4
+(cd anc && lake exe cache get && lake env lean Watkins.lean)
+~~~
 
 ## Comparison with Patrick Allen
 
@@ -422,7 +438,9 @@ This is the dependency inventory for Theorem 1.1 and Corollary 1.2 in the [curre
 | C | Conditional. A needed result is still an assumption. | 0 |
 | G | Gap. An inference is unsupported or invalid. | 0 |
 
-The count is for the current route only. X1–X3 record two problems in an external argument and the resulting reservation about a stronger input, all bypassed. No independent review is implied. The paper retains the theorem's stated hypotheses. This is a proposed proof for external review.
+The count is for the current route only. X1–X3 record two problems in an external argument and the resulting reservation about a stronger input, all bypassed. No independent review is implied. This is a proposed proof for external review. The change to a direct statement of Theorem 1.1 does not certify the underlying arguments.
+
+**Why Theorem 1.1 is stated directly.** The previous statement grouped three parts of the proof into a general assumption. Sections 4–10 use E2–E4 and E8 for local deformation theory and correspondence and derive the requisite estimates in L1–L8 and B1–B7. In the table on [page 102](watkins.pdf#page=102), follow L1–L4 for the cubic and ordinary calculations, L5–L6 for the split and quadratic points, L7 and B1–B7 for multiplicities, and L8 for the second division at split quaternionic points. In §11 the solvable base change uses E5 with absolute irreducibility on restriction. Lemma 11.4 establishes the finite-level propagation used in 11.1 and §12.2. Lemma 11.3 excludes the varying trace. See F1–F5, P1–P5 and C1–C4. In §12 the finite adjoint condition uses E2, then E7 gives Newton–Thorne at non-CM points and Kato for the weight-three CM summand. A1–A3 explain the restriction to the Hecke order. D1–D4 complete the argument. Independent review of the applicability and compatibility of these results remains open.
 
 **How to read the dependencies.** D4 gives Theorem 1.1. R12 combines it with Theorem 14.3 for the adjusted Selmer bound and hence the rank corollary. R1–R6 cover the squarefree and (AtZero) cases, R7–R11 the remaining translation. The vertical argument uses the trace disks before the wild multiplicities enter the volume calculation. Appendix A uses the early local comparison, the one-tree growth bound, the finite-level identities through (Edge), and the elementary lattice step in C2. It never uses the global conclusion of C2, the propagation conclusion P5, or D4. In the other direction the fixed-determinant cycle comparison feeds L7 and then L8. One can cancel the equal signs in (Pair) directly. In particular at seven each component present at three has length four per sign. The calculation in §9 using only weighted sums also suffices.
 

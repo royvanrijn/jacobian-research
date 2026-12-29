@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23516 claim/source nodes, 18729 implication rules and 154 documented equivalence components. conditional: 277; falsified: 50; open: 892; proved: 22297.
+The graph contains 23516 claim/source nodes, 18729 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 892; proved: 22300.
 
 The complete endpoint inventory contains 1095 records. Curated topic obligation lists omit 153 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9453,9 +9453,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
+**Authored scope assessment:** The proposed Watkins proof gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
 
-**Authored scope assessment:** The universal Selmer bound uses the same transitive inputs. With rational two-torsion the proposed proof gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
+**Authored scope assessment:** The universal Selmer bound combines Theorem 1.1 with the rational two-torsion argument and gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
 
 **Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
@@ -13051,11 +13051,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-WILD-S3](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-TWISTS](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-TRANSITIVE-SELMER](../unpublished/watkins/main.tex) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
-| [ARITH-HECKE-WATKINS-RANK](arithmetic/HECKE_WATKINS_STRICT.md) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-HECKE-WATKINS-TRANSITIVE-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-RANK](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-QUOTIENT](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../unpublished/watkins/main.tex) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-FOUR-CHARACTER-CEILING](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-OCTIC-RIGIDITY](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |

@@ -461,21 +461,18 @@ valuation. This finishes the rational two-torsion argument. \(\square\)
 
 ## Universal consequence
 
-**Corollary (Universal Selmer bound with the transitive inputs).**
-Assume the support and base change, local correspondence, deformation
-and adjoint vanishing inputs of [Theorem 1.1 in the draft](../../unpublished/watkins/main.tex)
-for the curves with \(E(\mathbb Q)[2]=0\). Then for every elliptic
-curve over \(\mathbb Q\),
+**Corollary (Universal Selmer bound).**
+For every elliptic curve over \(\mathbb Q\),
 \[
  \boxed{\displaystyle v_2(m_E)\ge
  \dim_{\mathbb F_2}\operatorname{Sel}_2(E/\mathbb Q)-
  \dim_{\mathbb F_2}E(\mathbb Q)[2].}
 \]
 
-Indeed the [transitive estimate](HECKE_WATKINS_STRICT.md) gives
+Indeed [Theorem 1.1 of the paper](../../unpublished/watkins/main.tex) gives
 exactly the needed lower bound or better for trivial rational
 two-torsion. Apply the theorem above in every other case.
-The conditional transitive proof and its inputs still need review.
+The [dependency inventory](../../unpublished/watkins/README.md#theorem-obligations) identifies the proofs and imported results used in the transitive case. Both branches still need independent review.
 This combination introduces no further hypothesis on \(\mathrm{Ш}\).
 
 ## Evidence and review

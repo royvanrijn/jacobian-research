@@ -70081,9 +70081,9 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
+**Authored scope assessment:** The proposed Watkins proof gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
 
-**Authored scope assessment:** The universal Selmer bound uses the same transitive inputs. With rational two-torsion the proposed proof gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
+**Authored scope assessment:** The universal Selmer bound combines Theorem 1.1 with the rational two-torsion argument and gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
 
 **Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
 
@@ -119607,35 +119607,31 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-TRANSITIVE-SELMER
 
-[Conditional Selmer estimate for transitive two-division](../unpublished/watkins/main.tex)
+[Proposed Selmer estimate for transitive two-division](../unpublished/watkins/main.tex)
 
-**Exact scope:** For E/Q with E(Q)[2]=0, under the inputs of Theorem 1.1, v₂(m_E) ≥ s(E) and v₂(m_E) ≥ s(E)+b−1+δ₂ with b and δ₂ as defined there. On the family of Allen Theorem 1.2 this gives s(E)+ω(N)−1.
+**Exact scope:** For E/Q with E(Q)[2]=0, v₂(m_E) ≥ s(E)+b−1+δ₂ ≥ s(E) with b and δ₂ as defined in Theorem 1.1. On the family of Allen Theorem 1.2 this gives s(E)+ω(N)−1.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion.
-
-**Verification limits:** Internal conditional deduction for S₃ or cyclic cubic image. The transitive hypotheses and proofs require independent review. This estimate uses no rational two-torsion conclusion.
+**Verification limits:** Internal written argument. Local deformation and correspondence in §§4–10 and Appendix A, base change and support in §11, and adjoint vanishing in §12 are steps of the proof assembled in §14. Externally unreviewed. Check Lemma 11.4, §12.2, the CM twist and the integral comparisons. The full multiplicity formulas in the earlier notes are outside this route.
 
 ### ARITH-HECKE-WATKINS-RANK
 
-[Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
+[Proposed Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including the local and global comparisons, the fixed-determinant comparison in Appendix A and §9 and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** For every elliptic curve over Q, v₂(m_E) ≥ rank E(Q). For E(Q)[2]=0 the lower bound is at least the binary Selmer dimension.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion.
-
-**Verification limits:** Deduction from Corollary 1.2 by nonnegativity of dim Ш[2]. The conditional transitive estimate and the rational two-torsion argument require independent review.
+**Verification limits:** Immediate consequence of the proposed proof of Corollary 1.2. Both branches await independent mathematical review.
 
 ### ARITH-HECKE-WATKINS-TORSION-QUOTIENT
 
@@ -119667,19 +119663,17 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-WATKINS-UNIVERSAL-SELMER
 
-[Universal two-Selmer bound for the modular degree, conditional](../unpublished/watkins/main.tex)
+[Proposed universal two-Selmer bound for the modular degree](../unpublished/watkins/main.tex)
 
-**Exact scope:** For every elliptic curve over Q, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2] under the transitive inputs of Theorem 1.1. The right side equals rank plus dim Ш(E/Q)[2].
+**Exact scope:** For every elliptic curve over Q, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2] = rank E(Q) + dim Ш(E/Q)[2]. The degree is taken to the specified target.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion.
-
-**Verification limits:** Combines the rational two-torsion proof with the conditional transitive estimate. No new BSD assumption. No independent review, formal verification or independent replay.
+**Verification limits:** Corollary 1.2 combines the two independent cases by Kummer theory. Proposed proof without assuming finiteness of Ш. No independent review, formal verification or independent replay.
 
 ### ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT
 
