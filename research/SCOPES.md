@@ -117920,6 +117920,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The two transitive images have Selmer bounds using FM. The rational two-torsion branch uses Tang v1 Theorem 1.1 only for rank. Independent review remains open.
 
+### ARITH-HECKE-WATKINS-WILD-LENGTHS
+
+[Component lengths and parity for wild types at two](arithmetic/HECKE_WATKINS_STRICT.md)
+
+**Exact scope:** For the indicated dyadic triples, the one-sign lengths at exponent five are two on both split components and on the local S3 disk, and even at quadratic residue. Transport to six for defect eight. At seven the cone length is even and any other odd length can be handled by the tangent cost or inseparability. At eight the total length is twice the plane multiplicity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The paper uses only numerical Breuil–Mézard. Compact coinvariants give trace support, the inertia relation bounds the components, and a quadratic determinant cover gives their weights. The geometric comparison in the note also suffices. Lean checks the two implications over the natural numbers. The finite Hilbert functions test degrees zero through ten.
+
 ### ARITH-HECKE-WATKINS-QUATERNIONIC-FORM
 
 [A weight-zero canonical form at split quaternionic two](arithmetic/HECKE_WATKINS_QUATERNIONIC.md)
@@ -117932,7 +117946,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the cycle form of geometric Breuil–Mézard and the ramified self-twist. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
+**Verification limits:** Uses the two component weights from numerical Breuil–Mézard and the ramified self-twist. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
 
 ### ARITH-HECKE-WATKINS-CYCLIC-BOUND
 
@@ -117946,7 +117960,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof using the stated FM preprint, geometric Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
+**Verification limits:** Internal proof using the stated FM preprint, numerical Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
 
 ### ARITH-HECKE-WATKINS-EVEN-PLANE
 
@@ -118022,7 +118036,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, geometric Breuil–Mézard, Kato and Tang v1 for nonsquarefree conductor with rational two-torsion, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, numerical Breuil–Mézard, Kato and Tang v1 for nonsquarefree conductor with rational two-torsion, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -123000,7 +123014,7 @@ Tracked obligations from the catalogue:
 | ARITH-MARKED-OCTIC-LOG-FREE-CONDUCTOR-COUNT | claim | proved / partial | At least ≫ Z^(1/24) distinct triples (28D²,252D²,126D²) of conductors with largest entry ≤Z arise on MO3, all three twists of positive rank. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Other discriminant and tower counts, MO4 conductor scaling; [arithmetic/QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md](arithmetic/QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md): MO3 and MO4, the three conductor identities |
 | ARITH-MARKED-OCTIC-LOG-FREE-SPLIT-TOWERS | claim | proved / partial | On MO3 there are ≫ X^(1/12) distinct imaginary mirrors of absolute discriminant ≤X with infinite unramified pro-3 extensions Galois over Q, retaining full three-primary abelianization and split above three and five. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Other discriminant and tower counts, MO4a and rescaling; [arithmetic/QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md](arithmetic/QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md): MO4a, the two ramified primes and the split quotient |
 | ARITH-ABC-BIVARIATE-TAYLOR-EXACT-CONGRUENCE-ERROR | claim | proved / partial | In a first determinant with wider degree M, v=K z^(-q)+p^e u expands at a shallow z record into integral vectors of weights b i+e j for 0≤j≤M. Distinct pairs in the determinant give a strip-average precision and aggregate by joint concavity across unequal depths. No separate record of u is charged. | [arithmetic/ABC_TAYLOR_PRECISION_SATURATION.md](arithmetic/ABC_TAYLOR_PRECISION_SATURATION.md): Expanding the exact congruence error as a second variable |
-| GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE | gap | proved / partial | For cyclic cubic two-division split at two with defect 8 and n₂=5,6, Watkins divisibility holds with the stated modularity and deformation inputs, including geometric Breuil–Mézard. | [arithmetic/HECKE_WATKINS_QUATERNIONIC.md](arithmetic/HECKE_WATKINS_QUATERNIONIC.md): Theorem (Cyclic cubic bound). |
+| GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE | gap | proved / partial | For cyclic cubic two-division split at two with defect 8 and n₂=5,6, Watkins divisibility holds with the stated modularity and deformation inputs, including numerical Breuil–Mézard. | [arithmetic/HECKE_WATKINS_QUATERNIONIC.md](arithmetic/HECKE_WATKINS_QUATERNIONIC.md): Theorem (Cyclic cubic bound). |
 | GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO | gap | proved / partial | For global S3 at e=4,8 and at e=24 with nontrivial quadratic local image, v₂(m_E)≥s(E) under the inputs of the strict comparison. | [arithmetic/HECKE_WATKINS_STRICT.md](arithmetic/HECKE_WATKINS_STRICT.md): Theorem (Wild bound for global S3). |
 | ARITH-DICKSON-CYCLOTOMIC-TRACE-VALUATION-RECOVERS-FREE-DEPTH | claim | proved / partial | In Q_3(zeta_3), a norm-one unit gamma=zeta_3^j eta^b with j nonzero modulo three and b nonzero has v3(Tr(gamma)-2)=1 and v3(Tr(gamma)+1)=v3(b)+2. Conversely the cyclotomic quadratic squareclass, first valuation and non-torsion trace recover the nonzero torsion component and this free depth. This is a written all-unit valuation identity, not a finite classification test. | [arithmetic/DICKSON_LOCALLY_CYCLIC_GALOIS_REALIZATIONS.md](arithmetic/DICKSON_LOCALLY_CYCLIC_GALOIS_REALIZATIONS.md): Lemma IG3a |
 | ARITH-ABC-FIFTH-REFLECTION-NEAR-LINEAR-MOMENTS | claim | proved / partial | For fixed a>=1, nu>0 and either sign, the sum of \|Cl(Q(zeta_(5^a),sqrt(kappa)))[5]\|^nu over squarefree 1<=\|kappa\|<=X is O_(a,nu,epsilon)(X^(1+epsilon)). | [arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md](arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md): The twisted moment from pointwise torsion |

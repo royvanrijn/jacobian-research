@@ -33,8 +33,7 @@ to the identity.
 
 This is an internal argument. It uses the same FM preprint,
 local Langlands, Hecke and differential comparisons as (J), and
-uses the **cycle** statement of geometric Breuil–Mézard at 2 in
-the form specified below. Independent review of these inputs and
+uses numerical Breuil–Mézard at 2 with varying determinant. Independent review of these inputs and
 of the argument is outstanding.
 
 There are two different quadratic operations. The **ramified
@@ -88,7 +87,15 @@ inverting 2.
 
 ### Cycle comparison
 
-Apply the [fixed-determinant cycle calculation](HECKE_WATKINS_STRICT.md#multiplicities-at-five-seven-and-eight)
+The [numerical calculation](HECKE_WATKINS_STRICT.md#numerical-calculation)
+gives the needed comparison directly. Use [Emerton–Gee, (8.3.4) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=216).
+The support is confined to the two reduced components at three.
+Their weights under the determinant cover are eight and six.
+The two signs cancel the degree of the cover. At five the
+compact class doubles, so the two one-sign lengths satisfy
+\(8r+6s=2(8+6)\), forcing \(r=s=2\).
+
+Alternatively apply the [fixed-determinant cycle calculation](HECKE_WATKINS_STRICT.md#the-geometric-comparison)
 at the trivial representation. It uses [Emerton–Gee, (8.3.2) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=218)
 with [Tung v3](sources/tung-1908.06174v3.pdf) for the last numerical
 cases. The common quadratic cover preserves all linear relations
@@ -193,20 +200,25 @@ by applying the involution and using torsion freeness. This
 also identifies the fixed subring. Everything respects diagonal
 conjugation weights.
 
-At each generic point of \(P/2\) the residue field is the same
+For evenness alone this argument works also at quadratic
+residue at five. Use an upper triangular residual frame so
+\(B_{11}\) remains a unit. At each generic point of \(P/2\)
+the residue field is the same
 as that upstairs. The possible extension is purely inseparable
 of degree at most two. On the common nilpotent cone \(C-I\)
 recovers the common line. On the distinct locus the common line
 is a Frobenius eigenline, hence separable over the lower field
 (use the normalized Frobenius). It is defined upstairs by the
-nontrivial inertia, so descends. Knowing the line recovers
-\(x\) since \(B\) acts by 1 there. Consequently (1) and freeness
-in (3) give length **one** at every generic point of \(P/2\).
-Indeed over each lower prime the quadratic equation is purely
+nontrivial inertia, so descends. Trivial inertia would leave
+only Frobenius, giving dimension at most three. Knowing the
+line recovers \(x\) since \(B\) acts by 1 there.
+Over each lower prime the quadratic equation is purely
 inseparable, so there is just one upper prime. Localizing gives
 a free rank-two extension of Artin rings. With identical residue
-fields the upper length is twice the lower length, and the
-upper length is two by the cycle comparison.
+fields the upper length is twice the lower length.
+
+Return to split residue. The upper length is two by (1).
+Thus every generic point of \(P/2\) has length **one**.
 The vertical height-one rings of \(P\) are DVRs with uniformizer 2.
 
 ### Which generator detects a scalar tangent?

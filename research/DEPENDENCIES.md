@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23304 claim/source nodes, 18582 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22101.
+The graph contains 23306 claim/source nodes, 18584 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22103.
 
 The complete endpoint inventory contains 1086 records. Curated topic obligation lists omit 152 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12930,6 +12930,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-CYCLIC](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-WILD-LENGTHS](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-QUATERNIONIC-FORM](arithmetic/HECKE_WATKINS_QUATERNIONIC.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-CYCLIC-BOUND](arithmetic/HECKE_WATKINS_QUATERNIONIC.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-EVEN-PLANE](arithmetic/HECKE_WATKINS_STRICT.md) | proved | partial | none in declared routes |
@@ -13608,7 +13609,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ERDOS943-OUTWARD-CONTINUATION-RESIDUAL | mathematical | proved / discharged | partial | For exactly the matching-ratio residual of the critical coefficient-shaped graph in (H), require all outward products L_i^- L_(i+2)^+>(2 n^(11/51))^(14/33). On the singular branch retain g_*<8 n^(2749/4590)/(kappa_1 kappa_2). Prove the uniform pointwise O_epsilon(n^(26/51+epsilon)) bound for the resulting actual selected simple six-cycles. | none in declared routes |
 | GAP-ARITH-ERDOS943-MATCHING-RATIO-RESIDUAL | mathematical | proved / discharged | partial | In the critical coefficient-shaped graph and coefficient gate of (H), bound the joint-continuation residual after removing the budget-sized matching-ratio sectors pointwise by O_epsilon(n^(26/51+epsilon)). The canonical removal uses either matching of height at most n^(11/136) and the cube-ratio tests at the stated general and prime target cutoffs; any further budget-sized subpower family of squareclass tests can also be removed. If Sigma(n)>=n^(40/51), the proper-power full ratios and one specified squareclass of full ratios can also be removed. | none in declared routes |
 | GAP-ARITH-MARKED-OCTIC-MARKED-SPACE-AVOIDS-UNIT-LINE | mathematical | open | partial | For infinitely many distinct MO3 real quadratic fields prove W intersect U=0. MO7 then gives real class 3-rank at least four without adding a fifth direction. Neither the existing residue matrix nor virtuality alone proves this condition. | GAP-ARITH-MARKED-OCTIC-FUNDAMENTAL-UNIT-NONCUBE-AT-THREE (open) |
-| GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE | mathematical | proved / discharged | partial | For cyclic cubic two-division split at two with defect 8 and n₂=5,6, Watkins divisibility holds with the stated modularity and deformation inputs, including geometric Breuil–Mézard. | none in declared routes |
+| GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE | mathematical | proved / discharged | partial | For cyclic cubic two-division split at two with defect 8 and n₂=5,6, Watkins divisibility holds with the stated modularity and deformation inputs, including numerical Breuil–Mézard. | none in declared routes |
 | GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO | mathematical | proved / discharged | partial | For global S3 at e=4,8 and at e=24 with nontrivial quadratic local image, v₂(m_E)≥s(E) under the inputs of the strict comparison. | none in declared routes |
 | GAP-ARITH-ERDOS943-JOINT-CONTINUATION-RESIDUAL | mathematical | proved / discharged | partial | In exactly the critical coefficient-shaped graph and coefficient gate of (H), bound the previous residual E'_kappa(n) by O_epsilon(n^(26/51+epsilon)) after retaining only cycles that fail both oriented joint continuation product tests, with singular g_*<16n^(2539/4080). | none in declared routes |
 | GAP-ARITH-LYW-DEGREE-THIRTY-MARKED-SPACE-AVOIDS-UNIT-LINE | mathematical | open | partial | For infinitely many distinct LY4 fields prove W intersect U=0, for their five-dimensional marked virtual space W and one-dimensional unit space U. LY7 then gives real class3-rank at least five. Local noncubeness of a fundamental unit is sufficient but not necessary for this intersection condition. | GAP-ARITH-LYW-DEGREE-THIRTY-UNIT-NONCUBE-AT-THREE (open) |
@@ -14082,7 +14083,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8481 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8483 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

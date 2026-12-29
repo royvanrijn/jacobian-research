@@ -1,4 +1,4 @@
-"""Finite check of the two Hom dimensions in Section 9, Defect four.
+"""Finite checks of the two Hilbert functions and Hom dimensions in Section 9.
 
 Use the actual action of the upper triangular group on projective lines
 in the induced module. All character values in this test are signs.
@@ -6,6 +6,8 @@ No local Langlands or Breuil–Mézard assertion is tested here.
 """
 
 from collections import deque
+from itertools import combinations_with_replacement
+from math import comb
 
 
 def quadratic(x, at_minus_one):
@@ -55,7 +57,62 @@ def hom_counts(j, at_minus_one):
     return tuple(total)
 
 
+def monomials(degree):
+    """Monomials in the seven coordinates a,b,c,d,y,p,q, encoded base 16."""
+    return [sum(1 << (4 * i) for i in indices)
+            for indices in combinations_with_replacement(range(7), degree)]
+
+
+def ordinary_dimension(j):
+    """Degree j in the varying-determinant chart before adjoining the square root."""
+    a, b, c, d, y, p, q = monomials(1)
+    equations = ((2*y, p+q), (a+y, d+y, b+q, c+p))
+    columns = {m: i for i, m in enumerate(monomials(j))}
+    pivots = {}
+    if j >= 2:
+        for m in monomials(j - 2):
+            for equation in equations:
+                row = sum(1 << columns[m + term] for term in equation)
+                while row:
+                    pivot = row.bit_length() - 1
+                    if pivot not in pivots:
+                        pivots[pivot] = row
+                        break
+                    row ^= pivots[pivot]
+    return len(columns) - len(pivots)
+
+
+def check_weights():
+    # A cone monomial records the powers of the three amplitudes
+    # and the first line coordinate. The two line powers sum to 2j.
+    cone = {(0, 0, 0, 0)}
+    ordinary_values, cone_values = [], []
+    for j in range(11):
+        observed = ordinary_dimension(j), len(cone)
+        expected = (comb(j + 6, 6) - 2*comb(j + 4, 6) + comb(j + 2, 6),
+                    (2*j + 1) * comb(j + 2, 2))
+        if observed != expected:
+            raise ArithmeticError((j, observed, expected))
+        ordinary_values.append(observed[0])
+        cone_values.append(observed[1])
+        cone = {(a + (i == 0), b + (i == 1), c + (i == 2), e + u)
+                for a, b, c, e in cone for i in range(3) for u in range(3)}
+
+    def difference(values, order):
+        for _ in range(order):
+            values = [b - a for a, b in zip(values, values[1:])]
+        return set(values)
+
+    if difference(ordinary_values, 4) != {4} or difference(cone_values, 3) != {6}:
+        raise ArithmeticError((ordinary_values, cone_values))
+    print("Hilbert functions for j = 0,...,10")
+    print("Two quadrics", ordinary_values)
+    print("Common cone ", cone_values)
+
+
+
 def main():
+    check_weights()
     print(" j   lines    first   second")
     for j in range(3, 13):
         for sign in (-1, 1):

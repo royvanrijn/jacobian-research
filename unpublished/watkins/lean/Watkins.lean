@@ -210,6 +210,16 @@ theorem inertiaFixed {k V ι : Type*} [Field k] [AddCommGroup V] [Module k V]
     exact lt_of_le_not_ge inf_le_left (fun h => hn (LinearMap.mem_ker.mp (h hx).2))
 
 
+/-- The two component weights with varying determinant force the
+generic lengths of the one-sign exponent-five fibre. -/
+theorem splitLengths (r s : ℕ) (mult : 8*r + 6*s = 28) : r = 2 ∧ s = 2 := by
+  omega
+
+/-- At seven the same comparison only needs to force evenness on the cone. -/
+theorem coneParity (r s : ℕ) (mult : 2*r + s = 12) : 2 ∣ s := by
+  omega
+
+
 /-- Subtract the equations for Fi and F, with i its own inverse. -/
 theorem inertiaCrossing (F G i : A) (two : (2 : A) = 0)
     (tr : F * i + i * G = F + G) : F * (i-1) = (i-1) * G := by
@@ -629,6 +639,8 @@ end Homology
 #print axioms cyclicCount
 #print axioms matrixKernel
 #print axioms inertiaFixed
+#print axioms splitLengths
+#print axioms coneParity
 #print axioms inertiaCrossing
 #print axioms inertiaTrace
 #print axioms moveAcross
