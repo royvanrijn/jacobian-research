@@ -175042,7 +175042,7 @@
           "scope": "For E/Q with E(Q)[2] nonzero, v₂(m_E)≥rank E(Q). The bound is at least dim Sel₂(E)−dim E(Q)[2] for squarefree level, central vanishing or at least two odd additive primes.",
           "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
           "proof_type": "written",
-          "verification_note": "Internal argument adapting Tang §§2–8. The positive twist space excludes self-twists. Review the quotient at two, the diamond translations after base change and the use of (Man) in (N). The rank-zero extension beyond the stated cases is only a finite observation.",
+          "verification_note": "Internal argument adapting Tang §§2–8. The positive twist space excludes self-twists. Review the quotient at two, the diamond translations after base change and the use of (Man) in (N). The separate all-conductor Selmer argument is recorded in ARITH-HECKE-WATKINS-TORSION-SELMER.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -175111,6 +175111,64 @@
               "path": "../unpublished/watkins/main.tex",
               "sha256": "801fd41115d07d8dcb0ea6bccecc65ccf96be3d0911cf1ec07e47bd8c08d7bbf",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-TORSION-SELMER",
+          "title": "The adjusted two-Selmer bound with rational two-torsion at all conductors",
+          "scope": "For each E/Q with E(Q)[2] nonzero, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2], with m_E the least modular degree to this target. Includes nonsquarefree level, L(E,1) nonzero and at most one odd additive prime.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. The translations are controlled by an omitted prime in the fixed point argument, a quadratic trace, the twist norm or a local descent restriction at two. The numerical comparison is separate. Review of the new and inherited arguments remains open.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "locator": "Theorem (Rational two-torsion at every conductor)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "801fd41115d07d8dcb0ea6bccecc65ccf96be3d0911cf1ec07e47bd8c08d7bbf",
+              "locator": "§§14.4–14.6, (Cpt), (Des), (H), (S), (Man) and (N)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
+          "title": "Universal two-Selmer bound for the modular degree, conditional",
+          "scope": "For every elliptic curve over Q, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2] under the transitive inputs of Theorem 1.1. The right side equals rank plus dim Ш(E/Q)[2].",
+          "canonical_source": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+          "proof_type": "written",
+          "verification_note": "Combines the rational two-torsion proof with the conditional transitive estimate. No new BSD assumption. No independent review, formal verification or independent replay.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "801fd41115d07d8dcb0ea6bccecc65ccf96be3d0911cf1ec07e47bd8c08d7bbf",
+              "locator": "Theorem 1.1, transitive two-division and hypotheses"
             }
           ]
         },
@@ -180249,6 +180307,12 @@
           "source": "arithmetic/HECKE_WATKINS_ADDITIVE.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
+          "kind": "verification",
+          "question": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+          "source": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
           "kind": "verification",
           "question": "Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.",
@@ -180815,6 +180879,7 @@
         "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
         "The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.",
+        "The universal Selmer bound uses the same transitive inputs. With rational two-torsion the proposed proof gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.",
         "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
         "For arbitrary elliptic curves over a number field, near-companionship at 2^h and one bounded logarithmic Selmer size difference on all common quadratic twists both detect Galois isomorphism at 2^(h+1). For [K:Q]≤d and h≥floor(log_4((ad)^a)), a=ack(6,11), both detect odd-degree K-isogeny. The written proofs await independent review.",
@@ -181254,6 +181319,7 @@
         "GAP-ARITH-SERRE-ONE-ADDITIVE",
         "VERIFY-ARITH-SERRE-TENSOR-TESTS",
         "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
+        "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
         "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
         "VERIFY-ARITH-ZHENG-INTEGRAL",
         "VERIFY-ARITH-ABELIAN-TORSION-GROWTH",
@@ -537261,6 +537327,25 @@
         "next_action": "Independently check the sign coinvariant calculation and integral lattices, FM marked propagation, reducible-point homotopy, residue normalization, Kummer tests and twist costs. Verify the corner at both signs and the local calculations at conductor 88. Check (H), (W), the scaled trace arc and (O) independently. Replay the conductor-88 and 64 local controls. Check (A), (V), (T), (U) and (G) and replay the chart and first-jet checks. Check (I) at all cusps, transversality for the marked special-fibre curve, the weight-zero representative (L1) and the sign and orbit factors in (L2). Check (1)–(9) of the quaternionic proof, particularly the generic vertical lengths, the mod-four scalar calculation and the canonical cocycle without a depth assumption on the framed ring. Check the nonzero residual completions, the Kummer test on the smooth germ, the compact characters and cycle multiplicities, the trace divisions, the CM argument, the variable middle cusp and the two isogeny branches acting on the resolution quotient."
       },
       {
+        "id": "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
+        "title": "Independent review of the universal Selmer bound",
+        "scope": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+            "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+            "locator": "Evidence and review"
+          }
+        ],
+        "next_action": "Check the proof on the specified target. Verify transport of the marked p-line, the quadratic residue sum as a morphism, the two-adic quartic and the use of (10). Audit the transitive hypotheses separately."
+      },
+      {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
         "title": "Review the shared-order and zero-region proofs",
         "scope": "Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.",
@@ -538451,6 +538536,24 @@
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
             "sha256": "7d101f5bab7bbe6e5f794c96ab6d22e800ffa899a71de7708132c4a2e81342a9",
             "locator": "Global comparison and twisting"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-TANG-ISOGENY",
+        "title": "Incoming isogenies and norm changes for the rational torsion case",
+        "scope": "Tang v1 Proposition 2.5 for isogenies with unit global differential into the optimal curve, the initial segment argument of Proposition 3.7 and the twist formula of Proposition 5.4 for one odd semistable prime. Local component and sign calculations are in §§2 and 5.1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+            "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+            "locator": "When twisting lowers the conductor"
           }
         ]
       },
@@ -839592,6 +839695,45 @@
         }
       },
       {
+        "id": "RULE-HECKE-WATKINS-TORSION-SELMER",
+        "premises": [
+          "ARITH-HECKE-WATKINS-TORSION-TWISTS",
+          "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION",
+          "EXT-HECKE-WATKINS-TORSION-INTEGRAL",
+          "EXT-HECKE-WATKINS-ORDINARY-CHARTS",
+          "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT",
+          "EXT-HECKE-WATKINS-TANG-ISOGENY",
+          "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-TORSION-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "locator": "Theorem (Rational two-torsion at every conductor)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-UNIVERSAL-SELMER",
+        "premises": [
+          "ARITH-HECKE-WATKINS-TORSION-SELMER",
+          "ARITH-HECKE-WATKINS-RANK"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
+        },
+        "assumptions": [
+          "The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion"
+        ]
+      },
+      {
         "id": "RULE-HECKE-WATKINS-ADDITIVE-TWO-GAP",
         "premises": [
           "ARITH-HECKE-WATKINS-WILD-S3"
@@ -875400,6 +875542,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "locator": "Inputs and reduction, Theorem 4.19 at two",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORSION-SELMER"
               ]
             }
           ],
@@ -962493,6 +962643,14 @@
               "nodes": [
                 "EXT-HECKE-ELLIPTIC-ALTERNATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "locator": "Inputs and reduction, §1 and Theorem 8 for the polarization by the origin",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORSION-SELMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -963511,6 +963669,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-ALLEN-BASE-CHANGE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "locator": "Theorem 1.2, comparison with the universal consequence",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
               ]
             }
           ]
@@ -977638,6 +977804,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "locator": "Lemmas 1.2 and 2.1–2.4, Propositions 2.5–2.6, proof of Proposition 3.7, §5.1 and Proposition 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORSION-SELMER",
+                "EXT-HECKE-WATKINS-TANG-ISOGENY"
               ]
             }
           ],
@@ -995997,6 +996172,48 @@
               "path": "../unpublished/watkins/main.tex",
               "sha256": "801fd41115d07d8dcb0ea6bccecc65ccf96be3d0911cf1ec07e47bd8c08d7bbf",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-WATKINS-UNIVERSAL-SELMER",
+          "title": "The two-Selmer correction with rational two-torsion",
+          "nodes": [
+            "ARITH-HECKE-WATKINS-TORSION-SELMER",
+            "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
+          ],
+          "relation": "classical_method",
+          "application": "Use isogeny descent and a twist norm. The quadratic trace applies to the actual translations when the conductor is unchanged.",
+          "inspection_scope": "Read the two theorem statements, Tang (1.2), the component and differential arguments in §2, the isogeny chain in §3.6 and the sign and norm formulas in §5. Compared the squarefree argument with the treatment of nonzero Fricke translation.",
+          "novelty_limit": "Tang proves rank divisibility. Allen uses trivial rational two-torsion and conductor restrictions. This comparison makes no priority claim.",
+          "remaining_obligation": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-TANG-WATKINS-2611-00285",
+              "locator": "Theorem 1.1, (1.2), Propositions 2.5, 3.7 and 5.4",
+              "statement": "Rank divisibility for rational two-torsion, the identity component constraint for unit differential, and the degree change under an odd twist at semistable primes."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-ALLEN-WATKINS",
+              "locator": "Theorem 1.2",
+              "statement": "Selmer dimension plus ω(N) − 1 for 2 exactly dividing N, no rational two-torsion and odd multiplicative depths."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "locator": "Theorem (Rational two-torsion at every conductor)."
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "801fd41115d07d8dcb0ea6bccecc65ccf96be3d0911cf1ec07e47bd8c08d7bbf",
+              "locator": "§§14.4–14.6, (Cpt), (Des), (H), (S), (Man) and (N)"
             }
           ]
         },
@@ -1352081,6 +1352298,52 @@
               "title": "Lemma (Hecke action on the differential quotient).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-HECKE-DIFFERENTIAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-WATKINS-TORSION-SELMER",
+            "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
+            "EXT-HECKE-WATKINS-TANG-ISOGENY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-WATKINS-TORSION-TWISTS",
+            "ARITH-HECKE-WATKINS-SQUAREFREE-TORSION",
+            "EXT-HECKE-WATKINS-TORSION-INTEGRAL",
+            "EXT-HECKE-WATKINS-ORDINARY-CHARTS",
+            "EXT-HECKE-WATKINS-TANG-ODD-CONSTANT",
+            "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "ARITH-HECKE-WATKINS-RANK"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
+          ],
+          "explanation": "Internal written argument. The translations are controlled by an omitted prime in the fixed point argument, a quadratic trace, the twist norm or a local descent restriction at two. The numerical comparison is separate. Review of the new and inherited arguments remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Rational two-torsion at every conductor).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Rational two-torsion at every conductor).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORSION-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Universal Selmer bound with the transitive inputs).",
+              "kind": "corollary",
+              "line": 459,
+              "title": "Corollary (Universal Selmer bound with the transitive inputs).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
               ],
               "mapping_kind": "exact-statement"
             }
