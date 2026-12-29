@@ -183477,6 +183477,85 @@
             }
           ],
           "verification_note": "Internal argument. The finite rank calculation tests W9 only. The cyclic pairing, contractions, specialized lattice and arbitrary powers need independent review."
+        },
+        {
+          "id": "ARITH-LEHMER-SHELLS",
+          "title": "Supersingular intersections with all odd-degree elliptic maps",
+          "state": "proved",
+          "scope": "For g=2m and a Hermitian self-dual graph code over F₄, the characteristic-two test of a positive odd-degree all-map class equals (−2)^(m−1) times its norm-2d column count divided by 24.",
+          "canonical_source": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+              "locator": "The families and S1, (1)–(5)"
+            }
+          ],
+          "verification_note": "Written proof via prime-to-two markings, specialization of a resolution, deformations over Artin bases and excess. The degree and characteristic hypotheses are essential to this proof."
+        },
+        {
+          "id": "ARITH-LEHMER-DYADIC",
+          "title": "A geometric dyadic test for the genus-six elliptic defect",
+          "state": "proved",
+          "scope": "For odd primes p with t=v₂(p+1)<9 the normalized intersection of Z_p has valuation t. Thus the class is non-tautological. The proof uses finite divisor identities and no cusp coefficient input.",
+          "canonical_source": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+              "locator": "S3, (8)–(9)"
+            }
+          ],
+          "verification_note": "The exclusion is weaker than classical arithmetic congruences. No unrestricted nonvanishing conclusion."
+        },
+        {
+          "id": "ARITH-LEHMER-EXAMPLE",
+          "title": "Cancellation beyond the two fixed congruences",
+          "state": "proved",
+          "scope": "At the prime 22642687 the two terms in (10) both have valuation 15 and their difference has valuation 16. Testing the valuations separately misses this nonzero intersection.",
+          "canonical_source": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "checker": "arithmetic/check_lehmer_shells.cpp",
+          "artifact_hash": "sha256:206d2947a1a9dde4dc4a17fda56ae30402cdcdc7d13dd69bad32fc8a1b1ae6a8",
+          "evidence": [
+            "arithmetic/check_lehmer_shells.cpp"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+              "locator": "S5, the three residues and cancellation depth"
+            },
+            {
+              "path": "arithmetic/check_lehmer_shells.cpp",
+              "sha256": "206d2947a1a9dde4dc4a17fda56ae30402cdcdc7d13dd69bad32fc8a1b1ae6a8",
+              "locator": "joint_survivor and small_counts"
+            }
+          ],
+          "verification_note": "Internal exact C++ replay at one prime and comparison of counts through degree 63 odd. Does not verify the geometry or the universal formulas."
         }
       ],
       "open_questions": [
@@ -185277,7 +185356,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -185622,7 +185701,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.",
+        "In genus six two supersingular families give a normalized geometric intersection for odd-degree elliptic maps. The direct dyadic test and the denominator test leave p ≡ −1 mod 353792. The separating boundary misses the defect. The signed equality in S4 and Lehmer nonvanishing remain open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -551887,16 +551966,21 @@
             "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
             "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
             "locator": "A test across the boundary and Verification scope"
+          },
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S3–S5 and the uniform inequality"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Construct explicit fillings in (8) and bound the signed primitive contribution including reducible curves without using τ(p)."
+        "next_action": "After L2 and S3 it suffices to handle p ≡ −1 mod 353792. Exclude L_p = 480J_p in S4 with precision varying with p or by an inequality. S5 shows the valuations can match."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -551907,11 +551991,16 @@
             "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
             "sha256": "a040500f73a1ac3f84ba1b456c914b8134f39117ed9cf9cf50daffdd55eb09cb",
             "locator": "A test across the boundary and Verification scope"
+          },
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S1–S5 and the final review scope"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -552204,6 +552293,76 @@
         ],
         "gap_kind": "verification",
         "next_action": "Replay the two finite calculations for the twist maps and reconstruct (8) on the modified cyclic quotient. Audit specialization and all uses of exterior powers over a DVR."
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-RIEMANN-ROCH",
+        "title": "Le théorème de Riemann-Roch",
+        "scope": "Riemann–Roch in rational Chow for a proper morphism of smooth quasi-projective varieties over an algebraically closed field, component by component. Use the leading term for the finite map in characteristic zero and for the regular inclusion in characteristic two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S1, The normal bundle and the class that specializes, and Excess on each branch — A. Borel and J.-P. Serre, Bull. Soc. Math. France 86 (1958), §7, p. 113."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-DIVISORS",
+        "title": "Elementary Evaluation of Certain Convolution Sums Involving Divisor Functions",
+        "scope": "For every positive n use the unrestricted σ₁ and σ₃ self-convolutions, the mixed-scale σ₁ convolution at 1 and 2, and the σ₁ sum on odd first arguments at 2n. Nonintegral arguments give zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S3, divisor identities (8) — J. G. Huard, Z. M. Ou, B. K. Spearman and K. S. Williams, (3.10), (3.17), Theorem 2 and Corollary 1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LEHMER-DIFFERENCE",
+        "title": "A normalized genus-six test by two code families",
+        "scope": "The split and hexacode tests agree on Hodge polynomials. Their difference divided by 96 takes Z₁ to one and has the independent count (7) for positive odd degrees.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S2, (6) and (7)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-BINARY",
+        "title": "Binary divisor sums for the remaining cancellation",
+        "scope": "For every positive odd n, 135 times the normalized difference on Z_n equals L_n−480J_n as in (10). A prime zero with v₂(p+1)≥5 requires (11) at every precision.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+            "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+            "locator": "S4, (10)–(11) and the displayed elimination"
+          }
+        ]
       }
     ],
     "implications": [
@@ -852605,6 +852764,81 @@
           "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
           "locator": "W6, local hyperbolic markings, relative Hilbert schemes, labelled theta coefficients and integral tensor generation on powers"
         }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-SHELLS",
+        "premises": [
+          "ARITH-LEHMER-HODGE",
+          "EXT-ARITH-LEHMER-POL",
+          "EXT-ARITH-LEHMER-MODULI",
+          "EXT-ARITH-LEHMER-RIEMANN-ROCH"
+        ],
+        "conclusion": "ARITH-LEHMER-SHELLS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "locator": "S1, the marked model, normal bundle, specialized Chern character, actual incidence and excess"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-DIFFERENCE",
+        "premises": [
+          "ARITH-LEHMER-SHELLS"
+        ],
+        "conclusion": "ARITH-LEHMER-DIFFERENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "locator": "S2, the two weight enumerators, the order-24 action and degree-one count"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-DYADIC",
+        "premises": [
+          "ARITH-LEHMER-DIFFERENCE",
+          "EXT-ARITH-LEHMER-DIVISORS"
+        ],
+        "conclusion": "ARITH-LEHMER-DYADIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "locator": "S3, formal count identities, support modulo two and reduction modulo 512"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BINARY",
+        "premises": [
+          "ARITH-LEHMER-DIFFERENCE",
+          "EXT-ARITH-LEHMER-DIVISORS"
+        ],
+        "conclusion": "ARITH-LEHMER-BINARY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "locator": "S4, applying (8) to the even and odd parts and eliminating the cubic terms"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-EXAMPLE",
+        "premises": [
+          "ARITH-LEHMER-BINARY"
+        ],
+        "conclusion": "ARITH-LEHMER-EXAMPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "locator": "S5, trial division and complete sieve with the pinned checker"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -997539,6 +997773,14 @@
               "nodes": [
                 "EXT-ARITH-G8-MODULARITY"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "Introduction, García–Greer–Iribar López, §4, Proposition 4.4 and (38)–(39), comparison with the complex Hecke stratification.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-SHELLS"
+              ]
             }
           ]
         },
@@ -998268,6 +998510,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-POL"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "The families and S1, BookAV, Proposition 11.25, descent across the coordinate quotients and across a marked subgroup.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-POL"
+              ]
             }
           ]
         },
@@ -998306,6 +998556,14 @@
             {
               "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
               "locator": "L1, specialization — M. Olsson, Theorem 2.1.11 and its proof, full level n≥3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-MODULI"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "S1, Olsson, Theorem 2.1.11 and proof, smoothness and finite level on both product factors and target.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-MODULI"
@@ -998862,6 +999120,70 @@
               "nodes": [
                 "ARITH-WEIL-CYCLIC-PERIOD",
                 "ARITH-WEIL-DETERMINANT-TRANSFER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-RIEMANN-ROCH",
+          "title": "Le théorème de Riemann-Roch",
+          "citation": "A. Borel and J.-P. Serre, Bull. Soc. Math. France 86 (1958), §7, p. 113.",
+          "urls": [
+            "https://www.numdam.org/article/BSMF_1958__86__97_0.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Riemann–Roch in rational Chow for a proper morphism of smooth quasi-projective varieties over an algebraically closed field, component by component. Use the leading term for the finite map in characteristic zero and for the regular inclusion in characteristic two.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "S1, The normal bundle and the class that specializes, and Excess on each branch — A. Borel and J.-P. Serre, Bull. Soc. Math. France 86 (1958), §7, p. 113.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-RIEMANN-ROCH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-DIVISORS",
+          "title": "Elementary Evaluation of Certain Convolution Sums Involving Divisor Functions",
+          "citation": "J. G. Huard, Z. M. Ou, B. K. Spearman and K. S. Williams, (3.10), (3.17), Theorem 2 and Corollary 1.",
+          "urls": [
+            "https://people.math.carleton.ca/~williams/papers/pdf/249.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For every positive n use the unrestricted σ₁ and σ₃ self-convolutions, the mixed-scale σ₁ convolution at 1 and 2, and the σ₁ sum on odd first arguments at 2n. Nonintegral arguments give zero.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "S3, divisor identities (8) — J. G. Huard, Z. M. Ou, B. K. Spearman and K. S. Williams, (3.10), (3.17), Theorem 2 and Corollary 1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-DIVISORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-DYADIC",
+          "title": "Odd values of the Ramanujan tau function",
+          "citation": "M. A. Bennett, A. Gherga, V. Patel and S. Siksek, Math. Ann. 382 (2022), §2, (11).",
+          "urls": [
+            "https://personal.math.ubc.ca/~bennett/BeGhPaSi-MathAnn-2022.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The recorded congruence for n equal to seven modulo eight is τ(n) ≡ 705 σ₁₁(n) modulo 2^14. Comparison only. No input to S1–S5.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+              "locator": "Relation to the prime problem, §2 (11), stronger classical congruence.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-DYADIC",
+                "ARITH-LEHMER-EXAMPLE"
               ]
             }
           ]
@@ -1372614,6 +1372936,110 @@
           ],
           "statements": [],
           "explanation": "Finite Gram matrix and rank certificate for the doubled twists including a direct cocycle calculation. No geometric or cycle verification."
+        },
+        {
+          "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
+          "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-SHELLS",
+            "ARITH-LEHMER-DIFFERENCE",
+            "ARITH-LEHMER-DYADIC",
+            "ARITH-LEHMER-BINARY",
+            "ARITH-LEHMER-EXAMPLE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-POL",
+            "EXT-ARITH-LEHMER-MODULI",
+            "EXT-ARITH-LEHMER-RIEMANN-ROCH",
+            "EXT-ARITH-LEHMER-DIVISORS",
+            "ARITH-LEHMER-HODGE",
+            "ARITH-LEHMER-INTEGRAL",
+            "ARITH-LEHMER-DEGREE",
+            "ARITH-LEHMER-MODULI"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem S1 (Odd-degree intersections).",
+              "kind": "theorem",
+              "line": 99,
+              "title": "Theorem S1 (Odd-degree intersections).",
+              "nodes": [
+                "ARITH-LEHMER-SHELLS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S2 (A normalized difference).",
+              "kind": "theorem",
+              "line": 370,
+              "title": "Theorem S2 (A normalized difference).",
+              "nodes": [
+                "ARITH-LEHMER-DIFFERENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary S3 (Direct dyadic exclusion).",
+              "kind": "corollary",
+              "line": 425,
+              "title": "Corollary S3 (Direct dyadic exclusion).",
+              "nodes": [
+                "ARITH-LEHMER-DYADIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S4 (An exact test at variable precision).",
+              "kind": "proposition",
+              "line": 474,
+              "title": "Proposition S4 (An exact test at variable precision).",
+              "nodes": [
+                "ARITH-LEHMER-BINARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S5 (A finite check).",
+              "kind": "proposition",
+              "line": 513,
+              "title": "Proposition S5 (A finite check).",
+              "nodes": [
+                "ARITH-LEHMER-EXAMPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (uniform inequality).",
+              "kind": "open question",
+              "line": 567,
+              "title": "Open question (uniform inequality).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The odd-degree scheme and excess calculation, a normalized difference, the dyadic obstruction and a remaining equality of divisor sums."
+        },
+        {
+          "path": "arithmetic/check_lehmer_shells.cpp",
+          "sha256": "206d2947a1a9dde4dc4a17fda56ae30402cdcdc7d13dd69bad32fc8a1b1ae6a8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-EXAMPLE"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-DIFFERENCE",
+            "ARITH-LEHMER-BINARY"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Both code weight enumerators, odd degrees 1 through 63 and a finite sieve verifying cancellation depth at 22642687."
         }
       ]
     },

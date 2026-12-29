@@ -70278,7 +70278,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 
-**Authored scope assessment:** An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
+**Authored scope assessment:** In genus six two supersingular families give a normalized geometric intersection for odd-degree elliptic maps. The direct dyadic test and the denominator test leave p ≡ −1 mod 353792. The separating boundary misses the defect. The signed equality in S4 and Lehmer nonvanishing remain open.
 
 **Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.
 
@@ -122582,6 +122582,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument. The finite rank calculation tests W9 only. The cyclic pairing, contractions, specialized lattice and arbitrary powers need independent review.
 
+### ARITH-LEHMER-SHELLS
+
+[Supersingular intersections with all odd-degree elliptic maps](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md)
+
+**Exact scope:** For g=2m and a Hermitian self-dual graph code over F₄, the characteristic-two test of a positive odd-degree all-map class equals (−2)^(m−1) times its norm-2d column count divided by 24.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof via prime-to-two markings, specialization of a resolution, deformations over Artin bases and excess. The degree and characteristic hypotheses are essential to this proof.
+
+### ARITH-LEHMER-DYADIC
+
+[A geometric dyadic test for the genus-six elliptic defect](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md)
+
+**Exact scope:** For odd primes p with t=v₂(p+1)<9 the normalized intersection of Z_p has valuation t. Thus the class is non-tautological. The proof uses finite divisor identities and no cusp coefficient input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exclusion is weaker than classical arithmetic congruences. No unrestricted nonvanishing conclusion.
+
+### ARITH-LEHMER-EXAMPLE
+
+[Cancellation beyond the two fixed congruences](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md)
+
+**Exact scope:** At the prime 22642687 the two terms in (10) both have valuation 15 and their difference has valuation 16. Testing the valuations separately misses this nonzero intersection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact C++ replay at one prime and comparison of counts through degree 63 odd. Does not verify the geometry or the universal formulas.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -124337,6 +124379,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-RESIDUAL-IMAGE | claim | proved / partial | Under the hypotheses of (1), the vector image over the spin field contains Ω modulo every ℓ above (3). Its closed local commutator is the whole integral preimage of Ω. | [arithmetic/K3_UNIFORM_IMAGE.md](arithmetic/K3_UNIFORM_IMAGE.md): Connected subgroups and the finite image through (4). |
 | ARITH-K3-SHORT-HODGE-MAP | claim | proved / partial | Two K3 surfaces admitting models of degrees ≤D and isomorphic rational Hodge structures have a full-rank integral Hodge map of norm ≤M in (6) for the chosen bounded ample metrics. If the isomorphism is compatible over a common K of degree ≤D, the short map may be taken compatible over K. | [arithmetic/K3_FREY_MAZUR.md](arithmetic/K3_FREY_MAZUR.md): Short spin maps and Lemma (A bounded Hodge map). |
 | ARITH-LEHMER-DEGREE | claim | proved / partial | In ordinary rational cohomology the defect of Z_d is τ(d)D, that of the embedded P_p is (τ(p)−p−1)D, and D is nonzero. Nonvanishing of every τ(n) reduces to primes. | [arithmetic/LEHMER_ELLIPTIC_CYCLES.md](arithmetic/LEHMER_ELLIPTIC_CYCLES.md): The exact cancellation to exclude, (5) and the prime-power argument |
+| ARITH-LEHMER-DIFFERENCE | claim | proved / partial | The split and hexacode tests agree on Hodge polynomials. Their difference divided by 96 takes Z₁ to one and has the independent count (7) for positive odd degrees. | [arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md): S2, (6) and (7) |
 | ARITH-QUADRATIC-TEN-TRANSGRESSION | claim | proved / partial | For K=Q(√2740223761) and the given degree-ten quotient, a dual two-isogeny Selmer representative z with rational point class δ₂(P)=Nz has transgression πP modulo traces on A. The trace image on E modulo doubling is generated by T and P3. The obstruction coordinates are v₂(Nz)+v₂₃(Nz) and v₅(Nz)+v₂₃(Nz) modulo two. | [arithmetic/QUADRATIC_TEN_MODELS.md](arithmetic/QUADRATIC_TEN_MODELS.md): Evaluating the transgression, equations (5)–(7) |
 | ARITH-QUADRATIC-TEN-ISOGENY-COUNT | claim | proved / partial | With the stated number-field finiteness input, the same degree-ten quotient over K has regulator multiplied by 100,000 and Tate–Shafarevich order multiplied by 250,000. At rank five alone the 234,360 classes and 360 invariant classes of exact period ten are exact counts. They count torsors with their action. No absolute order of Sha(E/K) is asserted. | [arithmetic/QUADRATIC_TEN_ISOGENY.md](arithmetic/QUADRATIC_TEN_ISOGENY.md): Points, torsors and the trace through The numerical balance |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY | gap | open / partial | Solve the four equations in HG23e over Q on the stated chart with a smooth septic and three independent marked order-three classes. Extra torsion and split Jacobians are allowed. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Corollary W4, applications and the remaining genus-three problem; [arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md](arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md): HG23e, equations (8) and (9), retain smoothness and independence; [arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md](arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md): ML1–ML2, finite fibers and the necessary exclusion at five |
@@ -124584,6 +124627,7 @@ Tracked obligations from the catalogue:
 | ARITH-K3-FINITE-MT-MODELS | claim | proved / partial | For bounded field degree there are finitely many rational paired E-spaces and period orbits, finitely many integral local models at each fixed prime and standard unramified models away from one finite set. | [arithmetic/K3_MUMFORD_TATE.md](arithmetic/K3_MUMFORD_TATE.md): Finitely many groups and local lattices |
 | ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-COUNTS | claim | proved / partial | For D≤X the original degree-ten LY2 and degree-thirty LY4 slices give respectively ≫ X^(1/5) and ≫ X^(1/15) pairs with ranks at least (3,4) and (4,5) and mirrors of discriminant −3D. | [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Other discriminant and tower counts, the original two parameter slices; [arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md](arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md): LY2–LY5, local congruences and rank thresholds |
 | ARITH-LEHMER-MODULI | claim | proved / partial | Given any fixed M≥1, on a set of primes of positive density both prime-degree classes and both projections are in M times the lattice generated by Z₁ and λ₅ in rational cohomology. | [arithmetic/LEHMER_ELLIPTIC_CYCLES.md](arithmetic/LEHMER_ELLIPTIC_CYCLES.md): L3 |
+| ARITH-LEHMER-BINARY | claim | proved / partial | For every positive odd n, 135 times the normalized difference on Z_n equals L_n−480J_n as in (10). A prime zero with v₂(p+1)≥5 requires (11) at every precision. | [arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md): S4, (10)–(11) and the displayed elimination |
 | ARITH-QUADRATIC-TEN-MODELS | claim | proved / partial | For the specified A over K=Q(√2740223761), the locally trivial norm obstruction has basis πP1, πP2. At rank five exactly 72 of 360 fixed classes of exact period ten in Sha(A/K) descend in H¹, giving 36 of 180 K-curves, each with four rational models and explicit nonempty local failure sets. At rank four the counts are 168 of 744 classes and 84 of 372 curves, each with two models. The note gives equations and treats the additional negative sign separately. No finiteness assumption. | [arithmetic/QUADRATIC_TEN_MODELS.md](arithmetic/QUADRATIC_TEN_MODELS.md): Equations and the test through Forgetting the action and counting all models |
 | ARITH-SERRE-SPLIT-TAME | claim | proved / partial | For the threefold tensor over Q at q>7 different from p, order n on W equal to 7, 8 or 12 and q≡1 modulo n imply p≤(2q)^φ(n). | [arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md): Frobenius when the tame action splits |
 | ARITH-SERRE-WEIGHTED-DISCRIMINANT | claim | proved / partial | For an unbounded sequence of exceptional tensor primes over Q and fixed additive support, after passage to a subsequence the log root discriminant is bounded below by the real term plus the sum of weights divided by ramification indices in (3). The stronger row assumes ERH. Inverse tame action in order above two gives residue degree two. | [arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md): Retaining the local weights |
@@ -126169,7 +126213,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN** (verification; open): Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.
 - **GOAL-ARITH-LEHMER-NONVANISHING** (mathematical; open): For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).
-- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.
+- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL** (mathematical; open): For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?
 - **VERIFY-ARITH-WEIL-PRYM** (verification; open): Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.
 - **VERIFY-ARITH-WEIL-EIGHT-TRANSFER** (verification; open): Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.
@@ -126475,7 +126519,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN — verification; open.** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md)
 - **GOAL-ARITH-LEHMER-NONVANISHING — mathematical; open.** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
-- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL — mathematical; open.** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_TRANSFER.md)
 - **VERIFY-ARITH-WEIL-PRYM — verification; open.** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md)
 - **GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS — mathematical; open.** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
