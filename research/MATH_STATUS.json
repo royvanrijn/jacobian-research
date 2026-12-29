@@ -175174,7 +175174,7 @@
           "scope": "For each E/Q with E(Q)[2] nonzero, v₂(m_E) ≥ dim Sel₂(E/Q) − dim E(Q)[2], with m_E the least modular degree to this target. Includes nonsquarefree level, L(E,1) nonzero and at most one odd additive prime.",
           "canonical_source": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
           "proof_type": "written",
-          "verification_note": "Internal written argument. The translations are controlled by an omitted prime in the fixed point argument, a quadratic trace, the twist norm or a local descent restriction at two. The numerical comparison is separate. Review of the new and inherited arguments remains open.",
+          "verification_note": "Internal written proof and author review of the real fixed points, quadratic trace, dyadic translations and isogeny loss. The exceptional dual kernel gives conductor 15 or 17 by the integral order-four equation. Numerical tests include the failure of the stronger dyadic estimate at level 24. Independent review of the new and inherited arguments remains open.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -175187,7 +175187,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
               "locator": "Theorem (Rational two-torsion at every conductor)."
             },
             {
@@ -175216,7 +175216,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
               "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
             },
             {
@@ -180563,7 +180563,7 @@
         {
           "node": "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
           "kind": "verification",
-          "question": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+          "question": "Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.",
           "source": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md"
         },
         {
@@ -537683,7 +537683,7 @@
       {
         "id": "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
         "title": "Independent review of the universal Selmer bound",
-        "scope": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+        "scope": "Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -537693,11 +537693,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-            "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+            "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
             "locator": "Evidence and review"
           }
         ],
-        "next_action": "Check the proof on the specified target. Verify transport of the marked p-line, the quadratic residue sum as a morphism, the two-adic quartic and the use of (10). Audit the transitive hypotheses separately."
+        "next_action": "Check the proof on the given target. Verify transport of the marked line, descent of the quadratic residue sum, the integral quotient for trivial translation image, and the differential and specialization arguments in (8)–(10). Audit the transitive hypotheses separately."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-SHARED",
@@ -538906,7 +538906,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-            "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+            "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
             "locator": "When twisting lowers the conductor"
           }
         ]
@@ -840301,7 +840301,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
           "locator": "Theorem (Rational two-torsion at every conductor)."
         }
       },
@@ -840316,7 +840316,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
           "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
         },
         "assumptions": [
@@ -978594,6 +978594,29 @@
           "local_sources": []
         },
         {
+          "id": "REF-HECKE-BARRIOS-MINIMAL-TORSION",
+          "title": "Minimal models of rational elliptic curves with non-trivial torsion",
+          "citation": "Alexander J. Barrios, arXiv:2001.01016v3, Lemma 2.6 and Table 1.",
+          "urls": [
+            "https://arxiv.org/pdf/2001.01016v3#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
+              "locator": "When twisting lowers the conductor, (10)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TORSION-SELMER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the field-valued Tate normal form and its C4 row. The integral specialization under injective reduction of the four points is proved in the note.",
+          "local_sources": []
+        },
+        {
           "id": "REF-HECKE-BRINON-CONRAD-KUMMER",
           "title": "CMI Summer School Notes on p-adic Hodge Theory",
           "citation": "Olivier Brinon and Brian Conrad, preliminary version, Lemma 8.3.9 and Examples 9.2.8–9, Proposition 9.1.11 and Theorem 9.3.4.",
@@ -997001,9 +997024,9 @@
           ],
           "relation": "classical_method",
           "application": "Use isogeny descent and a twist norm. The quadratic trace applies to the actual translations when the conductor is unchanged.",
-          "inspection_scope": "Read the two theorem statements, Tang (1.2), the component and differential arguments in §2, the isogeny chain in §3.6 and the sign and norm formulas in §5. Compared the squarefree argument with the treatment of nonzero Fricke translation.",
+          "inspection_scope": "Compared the two theorem statements, Tang (1.2), the component and incoming isogeny arguments in §2, the isogeny chain in §3.6 and the sign and norm formulas in §5. Checked the field-valued normal form for a marked point of order four in Barrios against the direct integral calculation in (10).",
           "novelty_limit": "Tang proves rank divisibility. Allen uses trivial rational two-torsion and conductor restrictions. This comparison makes no priority claim.",
-          "remaining_obligation": "Independently review the universal Selmer argument. Check the real fixed points, the trace identity and local translations, the order-eight image at two, the optimal isogeny comparison and the squarefree parity argument without a Selmer equality assumption.",
+          "remaining_obligation": "Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.",
           "references": [
             {
               "paper_id": "REF-HECKE-TANG-WATKINS-2611-00285",
@@ -997014,17 +997037,22 @@
               "paper_id": "REF-ARITH-HECKE-ALLEN-WATKINS",
               "locator": "Theorem 1.2",
               "statement": "Selmer dimension plus ω(N) − 1 for 2 exactly dividing N, no rational two-torsion and odd multiplicative depths."
+            },
+            {
+              "paper_id": "REF-HECKE-BARRIOS-MINIMAL-TORSION",
+              "locator": "Lemma 2.6 and Table 1, C4 row",
+              "statement": "Tate normal form over a field with a marked point of order four. The extra integral unit restriction follows from reduction of the dual kernel."
             }
           ],
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
               "locator": "Theorem (Rational two-torsion at every conductor)."
             },
             {
               "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-              "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+              "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
               "locator": "Corollary (Universal Selmer bound with the transitive inputs)."
             },
             {
@@ -1353283,7 +1353311,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md",
-          "sha256": "a70f554dcfed8dee93351cd69ea9ac06b29baaec0a11443e92685c73bdc84765",
+          "sha256": "f51ae712f4e07b9c01e7bb0a0640d35fd28e501bda4f0d951d443031c6c6b749",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-TORSION-SELMER",
@@ -1353303,7 +1353331,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
           ],
-          "explanation": "Internal written argument. The translations are controlled by an omitted prime in the fixed point argument, a quadratic trace, the twist norm or a local descent restriction at two. The numerical comparison is separate. Review of the new and inherited arguments remains open.",
+          "explanation": "Internal written proof and author review of the real fixed points, quadratic trace, dyadic translations and isogeny loss. The exceptional dual kernel gives conductor 15 or 17 by the integral order-four equation. Numerical tests include the failure of the stronger dyadic estimate at level 24. Independent review of the new and inherited arguments remains open.",
           "statements": [
             {
               "locator": "Theorem (Rational two-torsion at every conductor).",
@@ -1353318,7 +1353346,7 @@
             {
               "locator": "Corollary (Universal Selmer bound with the transitive inputs).",
               "kind": "corollary",
-              "line": 459,
+              "line": 458,
               "title": "Corollary (Universal Selmer bound with the transitive inputs).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"

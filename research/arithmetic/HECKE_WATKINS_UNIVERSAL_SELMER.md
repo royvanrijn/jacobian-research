@@ -105,8 +105,8 @@ lose a coordinate. Otherwise each line imposes a unit equation and
 the sum of the two equations on the free sign and the available
 multiplicative and dyadic columns has entries \((-1/p),(q/p),(2/p)\)
 in additive notation, omitting two if \(j=0\). The vanishing of this row gives (3) by
-reciprocity. When \(u=B_0+1\) every available coordinate on both
-sides after real positivity must be free, for **every** kernel.
+reciprocity. In particular \(u=B_0+1\) forces (3). We will need
+only these congruences, with no equality assumption on a twist.
 
 For \(L(E,1)\ne0\), the integer \(u\) is even. We use this only
 to conclude \(u=0\) from \(u\le1\). By [Dokchitser–Dokchitser, Theorem 4.19](sources/dokchitser-dokchitser-2008-parity-v3.pdf#page=26),
@@ -129,7 +129,8 @@ by two by commutation with \(s\) and lie in \(E^0(\mathbb Q_2)\). Write \(C\) fo
 span, of order at most two. Put \(P=t(W_2)\). If the sign of \(W_2\)
 is positive then \(2P=0\), and otherwise \(4P=0\) since
 \((sW_2)^4=1\). Thus \(t(H)\subset C+\langle P\rangle\), of order at
-most eight. If the image has order at most two, (1) gives \(m+1\).
+most eight. Here \(\phi sW_2=\phi-P\) for negative \(W_2\), and
+the cocycle law gives the containment even for noncommuting words. If the image has order at most two, (1) gives \(m+1\).
 We must still account for images of orders four and eight.
 
 Use a global minimal equation, complete the square integrally
@@ -150,9 +151,9 @@ If \(C\ne0\), choose its generator in (4). It is nonsingular at
 two, so \(B\) is odd. This settles image order four. Order eight
 requires \(P\) of order four and \(2P\notin C\). At every odd bad
 \(q\), \(2P\) lies in the identity component by (Cpt). Thus the
-generator of \(C\) is outside it at every such \(q\). If
-\(t(W_r)\ne0\) for an odd \(r\), (Cpt) puts it inside at every
-other odd bad prime. Hence \(m\le1\), so \(u\le1\) and parity
+generator of \(C\) is outside it at every such \(q\). By the
+cocycle law some odd prime-power generator \(W_r\) must give this
+nonzero value. By (Cpt) it lies inside at every other odd bad prime. Hence \(m\le1\), so \(u\le1\) and parity
 finishes this case. One cannot uniformly replace (1) here by
 \(v(m_E)\ge m\). For instance \(X_0(24)\) has genus one, a rational
 cusp and no old elliptic factor, so its own degree is one with \(m=1\).
@@ -179,8 +180,11 @@ factor is positive for negative \(x\), and the free real sign is on
 \]
 over \(\mathbb Z_2\), with \(r,s_0\) primitive. If \(r\) is odd
 the right side is \(3\bmod4\). Otherwise \(s_0\) is odd and after
-division by four it is again \(3\bmod4\). This removes one
-dimension, so \(u\le m\), exactly what (1) supplies.
+division by four it is again \(3\bmod4\). The exceptional Kummer
+values \(1,B\) also exclude \(-1\). This rules out the vector
+with just the free sign and all valuation coordinates zero.
+Excluding this single vector makes the joint subspace proper,
+so \(u\le m\), exactly what (1) supplies.
 
 ## A single odd additive prime
 
@@ -215,16 +219,23 @@ its own cyclic kernel and preserving the distinguished line of
 order \(p\) inside the level subgroup. Thus \(d\mid b=\operatorname{tr}\alpha\)
 by Cayley–Hamilton. The endomorphism cannot be scalar since \(d\)
 is squarefree. Hence \(|b|<2\sqrt d\). For \(d\ge5\), \(b=0\).
-For \(d=2,3\) the extra possibilities are \(b=\pm d\). In all
-cases \(p\nmid b^2-4d\), including \(d=2,3\) since \(p\) is odd
-and prime to \(d\).
+For \(d=2,3\) the extra possibilities \(b=\pm d\) give
+discriminants \(-4,-3\) respectively. Thus \(p\nmid b^2-4d\)
+in all cases, since \(p\) is odd and prime to \(d\).
 
-The degree-\(e\) isogeny to the conjugate curve carries the marked
-\(p\)-line to its conjugate. Transporting the conjugate endomorphism
-back gives \(b-\alpha\), since isogeny transport preserves the
-complex differential and conjugation conjugates its scalar. This
-identification holds on \(p\)-torsion because \(e\) is prime to
-\(p\). If \(\alpha\) acts by \(\lambda\) on the line, its conjugate
+Let \(\beta:A\to\overline A\) be the degree-\(e\) isogeny
+followed by the identifying isomorphism. It takes the marked
+\(p\)-line isomorphically to its conjugate since \(p\nmid e\).
+We have an equality of actual morphisms
+\[
+               \overline\alpha\,\beta=\beta([b]-\alpha).
+\]
+Indeed the two differentials agree since the conjugate of the
+complex scalar of \(\alpha\) is its trace minus that scalar.
+Differentiation is injective on homomorphisms in characteristic
+zero. This works for any choices of the isomorphisms, including
+at elliptic points, and requires no coprimality between \(d,e\).
+If \(\alpha\) acts by \(\lambda\) on the line, its conjugate
 acts by the same integer modulo \(p\) on the conjugate line. Therefore
 \(2\lambda=b\bmod p\) and \(\lambda^2-b\lambda+d=0\bmod p\),
 contradicting the discriminant test.
@@ -237,33 +248,13 @@ it settles \(u\le B_0\) in all cases.
 
 ### The remaining dimension
 
-Assume henceforth \(u=B_0+1\), so (3) holds. We may assume \(E\)
-optimal. Indeed the preceding bound \(B_0\) works on the optimal
-curve at the same conductor, with the same central value and
-nontrivial rational two-torsion. An even minimal isogeny to the
-target adds at least one to the degree valuation. An odd isogeny
-identifies the two-Selmer groups and rational two-torsion. See
-[Tang, Lemma 1.2](https://hexagonmath.org/pdf/2611.00285v1#page=3)
-for factorization and cyclicity. The argument does not transport
-Selmer dimensions across an even isogeny.
-
-If \(t(H)=0\), (1) suffices for \(f\ge2\). For \(f\le1\) use the
-integral quotient argument of §14.6 with \(h=1\). The original form
-and the sign-matched twist by \(p\), raised by the two degeneracy maps
-if necessary, have integral half-sum by (S). The twist is orthogonal
-to the original since an isogeny to a positive quadratic twist would
-give a nonzero anti-invariant real endomorphism. The proof in §14.6
-puts the half-sum in the Néron cotangent lattice on \(X_0(N)/H\)
-using its expansions on the one or two principal components. Pullback
-by the dual of the descended map gives
-\((m_E/(2|H|c_E))\omega_E\) for the integral Manin constant \(c_E\).
-This gives \(v(m_E)\ge B_0+1\). The only use of (AtZero) for this
-step in the draft was to obtain the factorization now assumed.
-We are left with \(t(H)\ne0\).
+Assume henceforth \(u=B_0+1\), so (3) holds. We keep the given
+target \(E\). If twisting by \(p\) lowers the level, the norm
+argument below works for every translation image. First suppose
+the exponent at \(p\) remains two.
 
 ### A quadratic trace when twisting preserves the conductor
 
-Suppose twisting by \(p\) leaves the exponent at \(p\) equal to two.
 Let \(\chi\) be the quadratic character modulo \(p\) and
 \(K=\mathbb Q(\sqrt p)\), real by (3). Write \(\sigma\) for its
 nonidentity automorphism. Define a sum using the elliptic group law,
@@ -279,9 +270,16 @@ taking infinity to zero, and it satisfies
 Here are details of descent. For \(\tau_b:z\mapsto z+b/p\) and
 \(\gamma=\left(\begin{smallmatrix}A&B\\ C&D\end{smallmatrix}\right)
 \in\Gamma_0(N)\), take \(b'\equiv bD/A\bmod p\).
-Then \(\tau_b\gamma\tau_{b'}^{-1}\in\Gamma_0(N)\), since \(p^2\mid C\).
+The upper right entry of \(\tau_b\gamma\tau_{b'}^{-1}\) is
+\[
+ B+(bD-Ab')/p-bb'C/p^2.
+\]
+It is integral since \(p^2\mid C\). The diagonal entries are
+\(A+bC/p,D-Cb'/p\), and the lower left entry stays \(C\).
+Thus the product lies in \(\Gamma_0(N)\).
 The multiplier \(D/A\equiv D^2\bmod p\) preserves the set of squares.
-This proves invariance of the sum. Each summand extends at cusps on
+This proves invariance of the sum. The individual translations
+need not give maps at level \(N\). Each summand extends at cusps on
 a common finite congruence cover, for example by taking principal
 level \(Np^2\). Thus the descended complex map is algebraic. In the
 formal parameter at infinity the summands substitute
@@ -318,26 +316,44 @@ If \(g=w_d\) avoids a multiplicative prime, both terms on the right
 belong to the same local identity component by (Cpt), using both
 maps at one fixed place of \(K\). Its subgroup killed by two has
 order at most two. The terms are both zero or both nonzero, hence
-equal. This proves \(t(g)=0\). The same proof works at additive two
+equal. This compares two points at one place even if \(\sigma\)
+exchanges the places. It proves \(t(g)=0\). The same proof
+works at additive two
 if two splits in \(K\), and for \(g=s w_d\) avoiding two because
 \(Qs=-Q\).
 
-For \(f\le1\), take a negative prime-power generator \(W_q\) outside
+Suppose \(t(H)\ne0\). For \(f\le1\), take a negative prime-power generator \(W_q\) outside
 \(p\), which exists by the negative element avoiding \(p\) constructed
 above. Then \(g=w_N W_q\) is positive, uses \(p\) and avoids the
 multiplicative prime \(q\). Its translation must be nonzero since
 \(t(H)\ne0\) and the kernel is exactly the subgroup avoiding \(p\).
 This contradicts (7). For \(f\ge3\) use \(g=W_p\) or \(sW_p\),
-whichever is positive. It avoids two, which splits by (3). For
+whichever is positive. These are involutions since \(s\) commutes
+with \(W_p\). They avoid two, which splits by (3). For
 \(f=2\) and \(m>0\), choose any odd multiplicative \(q\). If
 \(W_q\) is negative take \(w_N W_q\). If positive, start with any
 positive element using \(p\) and remove \(q\) by multiplication
 by \(W_q\) if necessary. Again (7) contradicts nonvanishing.
 For \(f=2,m=0\), (2) gives \(u\le1\) and parity suffices.
 
+It remains in the unchanged-level case to consider \(t(H)=0\).
+For \(f\ge2\) use (1). For \(f\le1\) the map factors through
+\(Y=X_0(N)/H\), precisely the hypothesis needed in the first
+part of §14.6. The half-sum of the two normalized forms is integral
+at two by the coefficient rule \(a_n\mapsto\chi(n)a_n\) and
+vanishing at multiples of \(p\). Both forms have the same signs, descend to \(Y\)
+and are orthogonal by the positive-twist argument of §14.5.
+The cusp tests on the one or two principal components in §14.6
+therefore put the half-sum on \(Y\) in the Néron cotangent lattice.
+Pullback by the dual of the descended map gives
+\((m_E/(2|H|c_E))\omega_E\). Since \(c_E\) is integral at two,
+\(v(m_E)\ge B_0+1\). This uses the factorization directly, without
+assuming \(\phi(0)=0\).
+
 ### When twisting lowers the conductor
 
-Let \(F=E^{(p)}\), let \(F_0\) be its optimal curve, and put \(t=0\)
+Now suppose the exponent drops. Let \(F=E^{(p)}\), let \(F_0\) be its
+optimal curve, and put \(t=0\)
 for good reduction of \(F\) at \(p\), \(t=1\) for multiplicative.
 There are \(m+t\) odd multiplicative primes of \(F\), no odd additive
 ones and the same conductor exponent at two. Write
@@ -368,12 +384,14 @@ size \(2^{m+t+2}\) and loses at most three. Thus (8) gives at least
 Now suppose \(f\le1\) and write \(n=m+f+t=\omega(N_F)\).
 The squarefree bound gives \(v(m_{F_0})\ge n-2\). We need to
 control the differential of the isogeny to \(F\). We spell out
-the part of [Tang, proof of Proposition 3.7](https://hexagonmath.org/pdf/2611.00285v1)
+the part of [Tang, Lemma 1.2 and proof of Proposition 3.7](https://hexagonmath.org/pdf/2611.00285v1)
 needed for this semistable base. Use the cyclic minimal isogeny from
 \(F_0\), taking the two-primary part first in \(k\) steps of degree
 two. Each minimal differential multiplier is \(1\) or \(2\) up to
 sign since the dual multipliers multiply to two. The nonunit steps
-are an initial segment of length \(b\). Indeed in good ordinary
+are an initial segment of length \(b\). Good supersingular
+reduction is excluded by rational two-torsion as in §14.4.
+In good ordinary
 reduction there is only one possible connected kernel, and for
 multiplicative reduction only the squaring Tate map is nonunit.
 After a unit step its dual is that unique nonunit step and cyclicity
@@ -384,8 +402,9 @@ Since \(c_{F_0}\) is odd ([Tang, Proposition 2.6](https://hexagonmath.org/pdf/26
 \]
 
 The dual of the initial segment is an isogeny into \(F_0\) with
-unit differential at all primes. By Tang, Proposition 2.5, its
-kernel of order \(2^b\) consists of rational points in every bad
+unit differential at all primes. Each dual step has multiplier
+\(\pm1\), as both multipliers are integers with product two.
+By Tang, Proposition 2.5, its kernel of order \(2^b\) consists of rational points in every bad
 identity component of its source. This is the lifting and diamond
 argument of (Cpt) applied to the composite. The unit differential
 makes the formal kernel trivial at two by inversion. If \(f=1\)
@@ -399,61 +418,41 @@ has point count divisible by four at \(p\). Hence both \(p+1\pm a_p(F)\)
 are divisible by four and \(G_p\ge6\), sufficient again.
 Only \(f=0,b=2,t=1\) remains.
 
-In this case **all primes of \(N_F\) are \(1\bmod4\)**. Indeed
-choose the nonzero translation \(T\) on \(H\) for \(E\). It equals
-the two-primary part of \(t(W_p)\) up to sign, since all other
-translations have odd order. Thus \(T\) lies in every multiplicative
-identity component by (Cpt). It is étale at good two. Otherwise the
-dual of the quotient by \(T\) would have unit differential everywhere
-and Tang, Proposition 2.5 would put its kernel in the identity
-component at the odd additive prime \(p\), which is impossible.
-With kernel \(T\), every odd multiplicative coordinate is therefore
-on the \(E'\) side of (4) by Tate uniformization. That side at two is
-unramified by the constant kernel, as in §14.4. By equality in (2)
-each of these primes alone is an allowed positive square class,
-so is \(1\bmod4\). The prime \(p\) itself satisfies (3).
+In this last case let \(A\) be the source of the dual of the two
+initial steps. Its kernel is cyclic of order four by cyclicity
+of the original chain and duality. A generator \(P\) is rational
+and has **exact order four on the smooth reduction at every prime**.
+Indeed at two we just proved injectivity. At an odd prime \(\ell\) the
+kernel of reduction in the identity component is pro-\(\ell\),
+and at bad primes membership in that component is essential here.
 
-For clarity, the squarefree proof in §14.4 gives
+For clarity we derive the integral form. On a global minimal
+Weierstrass equation \(P\) is integral everywhere since it never
+reduces to the origin. Translate to \(P=(0,0)\), so \(a_6=0\).
+Then \(-P=(0,-a_3)\). The two reductions are distinct at every
+prime, so \(a_3=\pm1\). An integral shear in \(y\) of slope
+\(a_4/a_3\) makes the tangent \(y=0\). In the resulting equation
 \[
-           v(m_{F_0})\ge n-1\quad
-           \text{if every prime of }N_F\text{ is }1\bmod4.         \tag{10}
+             y^2+a_1xy+a_3y=x^3+a_2x^2
 \]
-This particular implication does not require equality in Selmer
-descent on \(F_0\). Here is the argument. By the component calculation
-there the positive subgroup has translation image of dimension at
-most one. Only nontrivial sign and a nonzero translation \(T_0\)
-need consideration. At most one prime detects \(T_0\) in the component
-group. For positive Fricke sign this follows from zero Fricke
-translation and complementary divisors. For negative Fricke sign
-the prime coordinates on the positive subgroup are pairwise distinct,
-and each detecting prime must read the same nonzero translation
-functional. Choose a negative involution omitting that prime if
-present, possible because its prime coordinate is nonzero on the
-positive subgroup. Let \(P_0\) be its cusp image. In descent with
-kernel \(T_0\) the \(F_0\)-side class of \(P_0\) is unramified at
-all odd primes. At the possible exception it belongs to the identity
-component, where the dual map lifts it over the unramified splitting
-field or a further unramified extension by taking a square root of a unit. At good two the valuation
-is even. Thus the class is \(\pm1\).
+the third tangent intersection \((-a_2,0)\) is \(-2P=2P\).
+Negation therefore gives \(a_3=a_1a_2\), so both factors are
+units. Reversing \(y\) if necessary gives
+\[
+ y^2+xy+dy=x^3+dx^2,\qquad d=\pm1,\qquad
+ \Delta=1-16d,\quad c_4=17-16d.                                  \tag{10}
+\]
+Compare [Barrios, Lemma 2.6 and Table 1](https://arxiv.org/pdf/2001.01016v3#page=7)
+for the field-valued Tate normal form. The unit calculation above
+is what keeps these changes integral. Both discriminants are
+squarefree, hence \(N_F=N_A\) is \(15\) or \(17\).
 
-Write \(\eta_0\) for the quotient by \(T_0\). Descend the composite
-with \(\eta_0\) through the entire positive subgroup. On the target
-the negative involution has a fixed point over \(\mathbb Q(i)\),
-since a lift of \(P_0\) through the dual doubles to \(\eta_0(P_0)\).
-The four-torsion test of [§14.4](../../unpublished/watkins/main.tex)
-makes every fixed orbit on the source even over that field. In brief,
-a lift fixed by \(w_d\) has an endomorphism squaring to \(-d\),
-nonscalar modulo two since \(d\equiv1\bmod4\). Transport by an
-isogeny of degree \(1\bmod4\) gives determinant one on four-torsion
-over \(\mathbb Q(i)\), whereas an invertible anticommuting operator
-in a cyclic basis has determinant \(-x^2-dy^2\equiv-1\bmod4\).
-The stabilizer must therefore fix \(\sqrt{-d}\), quadratic over
-\(\mathbb Q(i)\) since \(d>1\) is squarefree. The degree
-\(2m_{F_0}/2^{n-1}\) is even, proving (10).
-
-Using (10) in (9) gives \(V(F)\ge n-1-2=m-2\). Now \(G_p\ge3\)
-in (8), giving \(m+1=B_0+1\). This finishes the rational two-torsion
-argument. \(\square\)
+Since \(t=1\), \(p\mid N_F\). At conductor \(15\), \(p=3\) fails
+\(p\equiv1\bmod4\), while \(p=5\) fails \((5/3)=1\) in (3).
+At conductor \(17\) we have \(p=17\), \(m=f=0\), hence \(u\le1\)
+and parity gives \(u=0\). Alternatively (8) gives \(G_{17}=5\)
+against a loss of at most two from the nonnegative optimal degree
+valuation. This finishes the rational two-torsion argument. \(\square\)
 
 ## Universal consequence
 
@@ -491,10 +490,86 @@ zero observed failures. This comparison uses the recorded modular
 degrees and the descent output. It tests neither central nonvanishing
 nor the cusp translations. No numerical comparison is used in the proof.
 
+### Internal adversarial review
+
+This was a second pass by the author of the argument. Four
+potential shortcuts are material to the proof.
+
+* At \(d=2,3\) one cannot infer trace zero. The marked line and
+  the discriminant test handle the other traces as well.
+* The individual translates in (5) need a common cover. The
+  identity-component test in (7) uses the two conjugate maps
+  at the same place and an involution in \(H\).
+* At two the degree estimate \(v(m_E)\ge m\) can fail. The
+  level \(24\) example tests the need for the separate case
+  \(|t(H)|=8\). The quartic only needs to exclude one sign vector.
+* The norm comparison keeps \(c_F\) for the actual twist and
+  applies the unit differential argument to the **dual composite**.
+  Formula (10) uses injective reduction of its entire kernel.
+  This removes any need for a strengthened squarefree bound or
+  for transporting Selmer dimensions across an even isogeny.
+
+The following separate check uses the same pinned inputs. It tests
+\(v(m_E)\ge m+j\) on the 38,994 models with exactly one odd additive
+prime, finding nine equalities and no failures. Among these, 692
+pass the congruence and symbol tests (3) after omitting \(f=2,m=0\).
+The twist exponents at \(p\) are \(0,1,2\) on 50, 466, 176 models
+respectively. All 692 have \(v(m_E)\ge m+j+1\). This last filter does
+not test the local lines in (Des) or assert equality in descent.
+As a negative control for the two-adic case, suppressing the
+order-eight exception in \(v(m_E)\ge m\) fails on exactly \(24.a4\)
+among 22,810 models with \(f\ge3,\ a=0\). These are counts of
+models, with no computation of the action on the cusps.
+
+From the repository root replace CACHE by the same input directory.
+
+~~~sh
+python3 -B - CACHE <<'PYTHON'
+import sys, subprocess
+from pathlib import Path
+sys.path.append("unpublished/watkins/verification")
+from verify import label, prime_powers, records, require
+
+single, dyadic, tests = [], [], []
+for x in records(Path(sys.argv[1])):
+    if x["torsion"] % 2:
+        continue
+    powers = dict(prime_powers(x["conductor"]))
+    f = min(powers.pop(2, 0), 3)
+    j = (0, 1, 0, 2)[f]
+    additive = [p for p, r in powers.items() if r > 1]
+    mult = [p for p, r in powers.items() if r == 1]
+    m, d = len(mult), x["degree"]
+    v = (d & -d).bit_length() - 1
+    if not additive and f == 3:
+        dyadic.append((label(x), v - m, m))
+    if len(additive) != 1:
+        continue
+    single.append(v - m - j)
+    p = additive[0]
+    if (p % 4 == 1 and (not j or p % 8 == 1) and (f != 2 or m)
+            and all(pow(p, (q-1)//2, q) == 1 for q in mult)):
+        tests.append((x["ainvs"], p, v - m - j))
+require((len(single), min(single), single.count(0)) == (38994, 0, 9), "single")
+require(len(dyadic) == 22810, "dyadic")
+require([x for x in dyadic if x[1] < 0] == [("24.a4", -1, 1)], "control")
+code = "".join(f"print(elllocalred(elltwist(ellinit({a}),{p}),{p})[1])\n"
+               for a, p, _ in tests)
+out = subprocess.run(["gp", "-fq"], input=code, text=True,
+                     capture_output=True, check=True)
+require(not out.stderr, out.stderr)
+exponents = list(map(int, out.stdout.splitlines()))
+require(len(exponents) == len(tests) == 692, "twist count")
+require([exponents.count(i) for i in range(3)] == [50, 466, 176], "drops")
+require(min(s for _, _, s in tests) >= 1, "extra power")
+print("Degree comparisons and negative control passed")
+PYTHON
+~~~
+
 Independent review is open. Check the real orbit argument including
 \(d=2,3\), the common character and field of definition in (5)–(7),
-the order-eight case at two, the semistable isogeny loss and the use
-of (10) without an equality hypothesis. Review of the inherited
+the order-eight case at two, the semistable isogeny loss and the
+integrality and specialization in (10). Review of the inherited
 arguments, including the integral quotient in §14.6, remains separate.
 There is no independent replay, formal verification or external review
 of this proof here.
