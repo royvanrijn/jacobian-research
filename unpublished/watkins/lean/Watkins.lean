@@ -330,6 +330,26 @@ end Fibres
 
 section Types
 open Matrix
+/-- Pair the four roots of the three-division polynomial. The two
+monic quadratics have linear coefficients -t and t, constants p and q.
+The product difference detects pair exchange in (Tw). -/
+theorem pairResolvent {R : Type*} [CommRing R] (A B p q t d : R)
+    (quad : p + q - t^2 = 2*A) (lin : t*(p-q) = 4*B)
+    (constant : 3*p*q = -A^2) (root : d = 2*A - 3*(p+q)) :
+    9*(p-q)^2 = d^2 - 4*A*d + 16*A^2 ∧ d^3 = -16*(4*A^3 + 27*B^2) := by
+  have sq : 9*(p-q)^2 = d^2 - 4*A*d + 16*A^2 := by
+    rw [root]
+    linear_combination -12 * constant
+  have sum : d + 4*A = -3*t^2 := by
+    rw [root]
+    linear_combination -3 * quad
+  refine ⟨sq, ?_⟩
+  calc
+    d^3 = (d + 4*A)*(d^2 - 4*A*d + 16*A^2) - 64*A^3 := by ring
+    _ = -27*(t*(p-q))^2 - 64*A^3 := by rw [← sq, sum]; ring
+    _ = -16*(4*A^3 + 27*B^2) := by rw [lin]; ring
+
+
 /-- The order-three eigenspace in the exponent-eight supercuspidal case.
 Here U is the quadratic twist intertwiner and T is the torus unit. -/
 theorem twistParity {k n : Type*} [Field k] [CharZero k] [Fintype n] [DecidableEq n]
@@ -695,6 +715,7 @@ end Homology
 #print axioms moveAcross
 #print axioms inertiaSpan
 #print axioms inertiaCube
+#print axioms pairResolvent
 #print axioms twistParity
 #print axioms inertiaDecomposition
 #print axioms adjointModEight

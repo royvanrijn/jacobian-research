@@ -808,11 +808,10 @@ At exponent eight the formula is now simply
 since the elliptic point gives a nonempty flat closure.
 We need only that \(b\) is even.
 
-For \(e=8\) the Weil representation is induced from a
-ramified quadratic field by [DFV, Proposition 6.5.1](https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27).
-The quadratic character of that field fixes the induction.
-For supercuspidal \(e=4\), the two inverse order-four inertia
-characters are exchanged by Frobenius (DFV, Proposition 6.4.1).
+For \(e=8\) use the ramified self-twist from [the three-division calculation](HECKE_WATKINS_QUATERNIONIC.md#finding-the-ramified-self-twist).
+At \(e=4\) inertia is cyclic since its only involution is
+\(-I\). In the supercuspidal case Frobenius must exchange
+the two inverse characters of order four, by irreducibility.
 Their common square is nontrivial and Frobenius invariant,
 so extends to a quadratic character by giving a Frobenius lift
 value one. Twisting exchanges the two inertia characters.
@@ -846,10 +845,11 @@ is divisible by four. At defect eight the trace lemma therefore gives
 
 **The principal series.**
 For \(e=4\) the other possibility is the pair of unit
-characters \(\mu,\mu^{-1}\) of order four and conductor 16
-(DFV, Proposition 6.2.1). Twist by \(\mu\) on the determinant.
+characters \(\mu,\mu^{-1}\) of order four. Their equal conductor
+exponents sum to eight. Twist by \(\mu\) on the determinant.
 This preserves reduction and gives \(1,\psi\) with
-\(\psi=\mu^2\) of conductor 8. We allow any detecting type.
+\(\psi=\mu^2\) of conductor 8, since 5 generates
+\((\mathbf Z/16)^\times/\{\pm1\}\). We allow any detecting type.
 
 The compact restriction is the union by local constancy of
 \(V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d)\), \(j\ge3\),

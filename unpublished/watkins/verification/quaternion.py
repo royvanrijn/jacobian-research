@@ -32,6 +32,39 @@ def hilbert_table():
     return pairing, values
 
 
+def twist_class(ainvs):
+    """Square class in (Tw) from the three-division resolvent alone."""
+    delta, c4, *_ = invariants(ainvs)
+    v = (delta & -delta).bit_length() - 1
+    require(v >= 0 and v % 3 == 0, ("no dyadic cube root", ainvs))
+    # Multiply the quadratic form by 12^2. The arguments become
+    # 12*cuberoot(delta), -c4. Cubing fixes every odd residue mod 8.
+    x = 12 * (delta >> v) * 2**(v // 3)
+    y = -c4
+    while (x | y) % 2 == 0:
+        x //= 2
+        y //= 2
+    unit = -3*(x*x - x*y + y*y) % 8
+    require(unit in (3, 7), ("ramified unit", ainvs, unit))
+    return unit
+
+
+def twist_table(full):
+    """Count both quadratic characters at every quaternionic conductor."""
+    counts = defaultdict(int)
+    for row in full:
+        if (row["G"], row["e"]) == ("6", "8"):
+            n = int(row["n"])
+            require(n in (5, 6, 8), ("quaternionic conductor", n))
+            unit = twist_class(json.loads(row["ainvs"]))
+            counts[n, unit] += 1
+    lines = []
+    for n in (5, 6, 8):
+        i, j = counts[n, 7], counts[n, 3]
+        lines.append(f"{n} & {i} & {j} & {i+j}" + r" \\")
+    return "\n".join(lines) + "\n"
+
+
 def test_tangent(ainvs, pairing, values):
     """Use f'(root) for the three square classes, independently checking (L)."""
     _, _, _, b2, b4, b6 = invariants(ainvs)
@@ -62,6 +95,7 @@ def test_tangent(ainvs, pairing, values):
     h = ((q-p)//(2*a) * ((r-p)//a)) % 8
     units = [df(x)//power(df(x)) % 8 for x in (p, q, r)]
     z = units[2]
+    require(twist_class(ainvs) == z, ("three-division twist versus isolated root", ainvs))
     require(units == [h, (2-h) % 8, (1-2*h) % 8], (ainvs, units))
     # (2,u)_2 for odd u is negative precisely for 3 and 5 modulo eight.
     chars = tuple(sorted(int(u in (3, 5)) for u in units[:2]))
@@ -99,8 +133,10 @@ def table(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live", action="store_true", help="repeat the 24-label LMFDB query")
-    parser.add_argument("--write", action="store_true", help="regenerate the table")
-    parser.add_argument("--rows", type=Path, help="check completeness against verify.py --rows CSV")
+    parser.add_argument("--write", action="store_true",
+                        help="regenerate the split table and, with --rows, the twist counts")
+    parser.add_argument("--rows", type=Path,
+                        help="check completeness against verify.py --rows CSV and compare the twist counts")
     args = parser.parse_args()
     obj = json.loads((HERE / "quaternion.json").read_text())
     rows = batch_records(obj, 1, 24, False, 2 if args.live else None)
@@ -109,15 +145,23 @@ def main():
         with args.rows.open(newline="") as stream:
             full = list(csv.DictReader(stream))
         require(len(full) == 199530, "full population required")
-        found = [x for x in full if (x["g"], x["e"]) == ("1", "8") and x["n"] in ("5", "6")]
+        require(len(set(map(label, full))) == len(full), "unique population labels")
+        found = [x for x in full if (x["G"], x["g"], x["e"]) == ("6", "1", "8")
+                 and x["n"] in ("5", "6")]
         require(sorted(map(label, found)) == sorted(map(label, rows)), "split quaternionic coverage")
+        twists = twist_table(full)
+        path = HERE / "selftwist.tex"
+        if args.write:
+            path.write_text(twists)
+        require(path.read_text() == twists, "ramified self-twist counts")
         print("Population comparison passed")
+        print(twists, end="")
     text = table(rows)
     path = HERE / "quaternion.tex"
     if args.write:
         path.write_text(text)
     require(path.read_text() == text, "split quaternionic table")
-    print("24 curves, 72 Hensel disks, 64 Hilbert symbols and scalar constraints passed")
+    print("24 self-twists, 72 Hensel disks, 64 Hilbert symbols and scalar constraints passed")
 
 
 if __name__ == "__main__":

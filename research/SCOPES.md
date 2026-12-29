@@ -117962,6 +117962,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The paper uses only numerical Breuil–Mézard. Compact coinvariants give trace support, the inertia relation bounds the components, and a quadratic determinant cover gives their weights. The geometric comparison in the note also suffices. Lean checks the two implications over the natural numbers. The finite Hilbert functions test degrees zero through ten.
 
+### ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST
+
+[The ramified quaternionic self-twist from three-division](arithmetic/HECKE_WATKINS_QUATERNIONIC.md)
+
+**Exact scope:** For elliptic curves over Q₂ with inertia of order eight the four three-torsion lines determine a ramified unit character fixing both Weil extensions separately. For y²=x³+Ax+B its square class is −3(d²−4Ad+16A²) with d³=Δ. At split two-division it equals the isolated derivative class z.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The partition of the four lines gives a character which has to be multiplied by the permutation sign. The calculation proves the classical resolvent by coefficient comparison. Lean checks the polynomial identities. The arithmetic test compares (Tw) with z on 24 direct records and counts both characters on the 3796 defect-eight rows in the population. These tests are finite.
+
 ### ARITH-HECKE-WATKINS-QUATERNIONIC-FORM
 
 [A weight-zero canonical form at split quaternionic two](arithmetic/HECKE_WATKINS_QUATERNIONIC.md)
@@ -117974,7 +117988,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the two component weights from numerical Breuil–Mézard and the ramified self-twist. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
+**Verification limits:** Uses the two component weights from numerical Breuil–Mézard and the ramified self-twist computed from the four lines in E[3]. Kummer theory, invariant power series and a conjugation derivation give the second division with arbitrary lifts of the fixed reciprocity classes. The distinct unmarked order calculation (10) gives indices 16 and 64 in the product of elliptic image orders. No Cohen–Macaulayness of the quaternionic ring is assumed.
 
 ### ARITH-HECKE-WATKINS-CYCLIC-BOUND
 

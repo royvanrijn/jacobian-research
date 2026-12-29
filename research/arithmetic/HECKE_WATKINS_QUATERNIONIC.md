@@ -51,6 +51,85 @@ splitting off three conjugations, and work with both possible ranks
 of its plane projection. This avoids having to identify the precise
 Kummer intersection or a canonical matrix lattice over the trace base.
 
+## Finding the ramified self-twist
+
+**Lemma (Quaternionic self-twist).**
+
+For an elliptic curve over \(\mathbf Q_2\) with inertia of
+order eight, the character of (Tw) fixes each Weil extension
+with the given determinant. Its square class is a ramified
+unit. At split two-division it is the derivative class at
+the isolated root.
+
+For \(e=8\), the four lines of \(E[3]\) give a twist
+fixing each Weil extension separately. On the three-adic Tate
+module, reduction is faithful on the inertia image of order
+eight since the kernel is pro-three. On the four lines
+\(\mathrm{PGL}_2(\mathbf F_3)=S_4\), with sign given by determinant.
+Inertia has determinant one and contains \(-I\), the only
+involution in \(\mathrm{SL}_2\). Its projective image is
+therefore the four-group of double transpositions. A Frobenius
+lift is odd, so it fixes just one of these three involutions
+under conjugation. Call it \(u\). Inertia fixes it too.
+The two lifts in the inertia image differ by sign, so either
+lift \(U\) satisfies for every Weil element \(g\)
+\[
+               gUg^{-1}=\eta(g)U,\qquad \eta(g)\in\{\pm1\}.
+\]
+Thus \(U\) intertwines the twist by \(\eta\). Dualizing
+preserves the identity since \(\eta^2=1\), as does passage
+to the other extension by unramified twist.
+
+The orbits of \(u\) form two pairs. Write \(\delta\) for the
+sign of the action on the two pairs. Then
+\(\eta=\delta\,\mathrm{sgn}\). Indeed in the centralizer of
+\(u\) in \(S_4\), of order eight, the elements commuting with
+the lift modulo three come from \(\mathbf F_9^\times\), since the
+lift squares to \(-I\). Projectively these form a cyclic group
+of order four. A generator is odd and swaps the pairs.
+The other two double transpositions are even and swap them.
+This proves the identity and shows that \(\eta\) is ramified.
+
+Write \(y^2=x^3+Ax+B_0\) and let \(p,q\) be the products
+of the abscissae in the two pairs. The sum \(p+q\) belongs
+to the ground field since the partition is stable. For
+Serre's resolvent [p. 305](sources/serre-1972-galois-torsion.pdf#page=48), factor the three-division
+quartic by these pairs. The tangent condition \(x(2P)=x(P)\)
+gives
+\[
+  3(X^2-tX+p)(X^2+tX+q)
+      =3X^4+6AX^2+12B_0 X-A^2 .
+\]
+Put \(d=2A-3(p+q)\). Comparing coefficients gives
+\[
+  d+4A=-3t^2,\qquad 9(p-q)^2=d^2-4Ad+16A^2 .
+\]
+Multiplying and using \(t(p-q)=4B_0\) gives
+\(d^3=-64A^3-432B_0^2=\Delta\).
+After removing the common power of two from \(d,4A\),
+the quadratic form is odd. Thus \(p-q\ne0\) and detects \(\delta\). The permutation sign cuts out
+\(\mathbf Q_2(\sqrt{-3})\) by the Weil pairing. Thus \(\eta\) has square class
+\[
+             -3(d^2-4Ad+16A^2).                                  \tag{Tw}
+\]
+It is a ramified unit class, either \(-1\) or \(-5\), since
+5 gives the unramified quadratic extension.
+
+Use the ramified self-twist \(\eta\) of (Tw). In the split
+case it is exactly the third square class \(z\) in (L).
+Indeed at depth one we may take the cubic
+\((x+a)(x^2-1)\) with \(a\) even. Quadratic twists preserve
+the projective action and the derivative classes. Now
+\(z=a^2-1,\ A=-1-a^2/3,\ \Delta=64z^2\), so
+\(d/4\equiv1\bmod8\). Dividing (Tw) by 16 gives \(7\) or
+\(3\) modulo eight according as \(a^2\equiv0\) or \(4\),
+exactly \(z\). At quadratic residue we use only that the
+class is \(-1\) or \(-5\).
+
+This computes the character without assuming an inducing field.
+Compare [Dembélé–Freitas–Voight, Proposition 6.5.1](https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27),
+which starts with induction from a field of conductor exponent two.
+
 ## The framed ring and the two special-fibre components
 
 Use the notation of the [wild calculation](HECKE_WATKINS_WILD_TWO.md).
@@ -58,14 +137,7 @@ Take trivial local residue, fixed cyclotomic determinant and weights
 \(0,1\). Untwist exponent six locally to five throughout the local
 proof. This preserves the framed problem up to isomorphism, the
 saturated tangent in cocycle coordinates, and the conjugation action.
-By [Dembélé–Freitas–Voight, Proposition 6.5.1(a,b)](https://jvoight.github.io/articles/inertial-types-042325.pdf#page=27)
-the inducing quadratic field is \(\mathbf Q_2(\sqrt{-1})\) or
-\(\mathbf Q_2(\sqrt{-5})\). Denote its character by \(\eta\).
-It fixes each Weil extension under twisting by induction from its
-kernel. Indeed the inducing inertia character has two distinct
-conjugates, so its two lines are permuted as for that induction.
-Both extensions differ by unramified quadratic twist and are distinct
-by irreducibility on inertia.
+Use the ramified self-twist \(\eta\) of (Tw) above.
 
 Let \(R\) be the reduced flat framed closure for the extension
 of the elliptic point over a finite **unramified** coefficient DVR
@@ -267,7 +339,7 @@ The lower entry gives \(c\cup v=0\) in the same way.
 Now (2) gives (4).
 
 Thus every nonzero scalar reduction has \(v(C)\ne0\).
-For instance if the third class in (L) is 3, the first two
+If the self-twist has class \(-5\), then \(z=3\) and the first two
 have product 5, so \(b_F+c_F=1\) and there is no such direction.
 The argument applies to the saturated lattice since its elements
 are integral tangents satisfying the cocycle and determinant

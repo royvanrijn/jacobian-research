@@ -3685,6 +3685,61 @@ compact class \(a\mathbf1+b\mathrm{St}\) the numerical input is
 The quadratic chart constructs the exponent-three ring even
 without an elliptic lift of exponent three.
 
+\paragraph{Finding the ramified self-twist.}
+For \(e=8\), the four lines of \(E[3]\) give a twist
+fixing each Weil extension separately. On the three-adic Tate
+module, reduction is faithful on the inertia image of order
+eight since the kernel is pro-three. On the four lines
+\(\mathrm{PGL}_2(\F_3)=S_4\), with sign given by determinant.
+Inertia has determinant one and contains \(-I\), the only
+involution in \(\mathrm{SL}_2\). Its projective image is
+therefore the four-group of double transpositions. A Frobenius
+lift is odd, so it fixes just one of these three involutions
+under conjugation. Call it \(u\). Inertia fixes it too.
+The two lifts in the inertia image differ by sign, so either
+lift \(U\) satisfies for every Weil element \(g\)
+\[
+               gUg^{-1}=\eta(g)U,\qquad \eta(g)\in\{\pm1\}.
+\]
+Thus \(U\) intertwines the twist by \(\eta\). Dualizing
+preserves the identity since \(\eta^2=1\), as does passage
+to the other extension by unramified twist.
+
+The orbits of \(u\) form two pairs. Write \(\delta\) for the
+sign of the action on the two pairs. Then
+\(\eta=\delta\,\mathrm{sgn}\). Indeed in the centralizer of
+\(u\) in \(S_4\), of order eight, the elements commuting with
+the lift modulo three come from \(\F_9^\times\), since the
+lift squares to \(-I\). Projectively these form a cyclic group
+of order four. A generator is odd and swaps the pairs.
+The other two double transpositions are even and swap them.
+This proves the identity and shows that \(\eta\) is ramified.
+
+Write \(y^2=x^3+Ax+B_0\) and let \(p,q\) be the products
+of the abscissae in the two pairs. The sum \(p+q\) belongs
+to the ground field since the partition is stable. For
+Serre's resolvent \cite[p.~305]{Ser}, factor the three-division
+quartic by these pairs. The tangent condition \(x(2P)=x(P)\)
+gives
+\[
+  3(X^2-tX+p)(X^2+tX+q)
+      =3X^4+6AX^2+12B_0 X-A^2 .
+\]
+Put \(d=2A-3(p+q)\). Comparing coefficients gives
+\[
+  d+4A=-3t^2,\qquad 9(p-q)^2=d^2-4Ad+16A^2 .
+\]
+Multiplying and using \(t(p-q)=4B_0\) gives
+\(d^3=-64A^3-432B_0^2=\Delta\).
+After removing the common power of two from \(d,4A\),
+the quadratic form is odd. Thus \(p-q\ne0\) and detects \(\delta\). The permutation sign cuts out
+\(\Q_2(\sqrt{-3})\) by the Weil pairing. Thus \(\eta\) has square class
+\[
+             -3(d^2-4Ad+16A^2).                                  \tag{Tw}
+\]
+It is a ramified unit class, either \(-1\) or \(-5\), since
+5 gives the unramified quadratic extension.
+
 \subsection{Which components can occur?}
 
 Write \(D_3\) for the one-sign exponent-three ring. For odd
@@ -3900,11 +3955,10 @@ Here \(w_{\rm nil}=e_3=1\). By (BM) and (Det) the cycle is
 since the elliptic point gives a nonempty flat closure.
 We need only that \(b\) is even.
 
-For \(e=8\) the Weil representation is induced from a
-ramified quadratic field by DFV, Proposition 6.5.1.
-The quadratic character of that field fixes the induction.
-For supercuspidal \(e=4\), the two inverse order-four inertia
-characters are exchanged by Frobenius (DFV, Proposition 6.4.1).
+For \(e=8\) use the ramified self-twist from (Tw).
+At \(e=4\) inertia is cyclic since its only involution is
+\(-I\). In the supercuspidal case Frobenius must exchange
+the two inverse characters of order four, by irreducibility.
 Their common square is nontrivial and Frobenius invariant,
 so extends to a quadratic character by giving a Frobenius lift
 value one. Twisting exchanges the two inertia characters.
@@ -3928,10 +3982,11 @@ is divisible by four. At defect eight the trace lemma therefore gives
 
 \paragraph{The principal series.}
 For \(e=4\) the other possibility is the pair of unit
-characters \(\mu,\mu^{-1}\) of order four and conductor 16
-(DFV, Proposition 6.2.1). Twist by \(\mu\) on the determinant.
+characters \(\mu,\mu^{-1}\) of order four. Their equal conductor
+exponents sum to eight. Twist by \(\mu\) on the determinant.
 This preserves reduction and gives \(1,\psi\) with
-\(\psi=\mu^2\) of conductor 8. We allow any detecting type.
+\(\psi=\mu^2\) of conductor 8, since 5 generates
+\((\mathbf Z/16)^\times/\{\pm1\}\). We allow any detecting type.
 
 The compact restriction is the union by local constancy of
 \(V_j=\operatorname{Ind}_{K_0(2^j)}^K\psi(d)\), \(j\ge3\),
@@ -4012,14 +4067,16 @@ Take trivial local residue, fixed cyclotomic determinant and weights
 \(0,1\). Untwist exponent six locally to five throughout the local
 proof. This preserves the framed problem up to isomorphism, the
 saturated tangent in cocycle coordinates, and the conjugation action.
-By Dembélé--Freitas--Voight, Proposition 6.5.1(a,b)~\cite{r2908}
-the inducing quadratic field is \(\mathbf Q_2(\sqrt{-1})\) or
-\(\mathbf Q_2(\sqrt{-5})\). Denote its character by \(\eta\).
-It fixes each Weil extension under twisting by induction from its
-kernel. Indeed the inducing inertia character has two distinct
-conjugates, so its two lines are permuted as for that induction.
-Both extensions differ by unramified quadratic twist and are distinct
-by irreducibility on inertia.
+Use the ramified self-twist \(\eta\) of (Tw). In the split
+case it is exactly the third square class \(z\) in (L).
+Indeed at depth one we may take the cubic
+\((x+a)(x^2-1)\) with \(a\) even. Quadratic twists preserve
+the projective action and the derivative classes. Now
+\(z=a^2-1,\ A=-1-a^2/3,\ \Delta=64z^2\), so
+\(d/4\equiv1\bmod8\). Dividing (Tw) by 16 gives \(7\) or
+\(3\) modulo eight according as \(a^2\equiv0\) or \(4\),
+exactly \(z\). At quadratic residue we use only that the
+class is \(-1\) or \(-5\).
 
 Let \(R\) be the reduced flat framed closure for the extension
 of the elliptic point over a finite \emph{unramified} coefficient DVR
@@ -4123,7 +4180,7 @@ The lower entry gives \(c\cup v=0\) in the same way.
 Now (Cup) gives (Q3).
 
 Thus every nonzero scalar reduction has \(v(C)\ne0\).
-For instance if the third class in (L) is 3, the first two
+If the self-twist has class \(-5\), then \(z=3\) and the first two
 have product 5, so \(b_F+c_F=1\) and there is no such direction.
 The argument applies to the saturated lattice since its elements
 are integral tangents satisfying the cocycle and determinant
@@ -6762,9 +6819,22 @@ with its \(s\) and \(v(m)\).
 \input verification/wild.tex
 \bottomrule\end{tabular}
 \end{center}
+
+For the 3796 global \(S_3\) curves with \(e=8\), here are the square classes
+of the ramified self-twist. Use (Tw) with arguments \(12d,-c_4\)
+in place of \(d,4A\), removing their common power of two.
+Only the odd part of \(\Delta\) modulo eight is needed for
+the unit of \(d\), since cubing fixes each odd residue.
+\begin{center}\small
+\begin{tabular}{rrrr}\toprule
+\(n\)&\(-1\)&\(-5\)&Total\\\midrule
+\input verification/selftwist.tex
+\bottomrule\end{tabular}
+\end{center}
 We can test the choice of coordinates in Section~\ref{quat}
 on all 24 curves in the split column with \(e=8,\ n=5,6\).
-The third square class \(z\) in (L) already rules out a scalar
+The checker independently recovers \(z\) from the two-division
+cubic. The class \(-5\) already rules out a scalar
 direction on twelve curves. For the other twelve, (Q3) leaves
 just one candidate line. The table gives its possible generator
 \((v(B),v(C),v(F))\), normalized by \(v(C)=1\). A dash excludes
@@ -6941,13 +7011,11 @@ orbit size is two. For quaternionic inertia all three projective
 involutions act freely and the orbit size is four. Thus twice the
 ramification index at two of a quartic root field gives the defect.
 
-The supplement gives the input hashes, code and the generated tables.
-The initial 629 records suffice for an offline replay of
-the local tests and descents on these curves, the second table,
-the nine illustrated pairs and the following list of differences.
-Separate batches of 24 and 58 records reproduce the split
-quaternionic table and the cases forcing both fixed lines.
-Testing completeness requires the full population.
+The supplement includes input hashes, code and tables. Its 629
+records replay the local tests, descents, second table, nine
+pairs and degree differences. Batches of 24 and 58 cover split
+quaternionic points and the cases forcing both fixed lines.
+The twist counts and completeness require the full population.
 
 PARI's numerical \texttt{ellmoddegree} gives \(q=m/c^2\).
 In the full run \(m/q=1\) on 199,410 curves. The remaining
@@ -6959,14 +7027,14 @@ Thus \(v(q)=v(m)\) throughout the transitive sample. On all
 degrees or supply any premise of the proof.
 
 \paragraph{Scope of formal checking.}
-Lean verifies auxiliary algebra under stated hypotheses. This
-includes the maximal minor bound and final counts, the kernels
-in (P) and (K), the two length equations as integer implications
-and the calculations behind (Q3)--(Q5) and (Q7). For
-Section~\ref{finite} it checks the determinant pairing, cancellation
-of the common denominator in (Act), the kernel bound for a branch generated modulo \(X\) by two
-vectors, the common and moving line tests and the inequalities
-from (C). It also checks the fixed-scheme and projector identities.
+Lean checks auxiliary algebra under stated hypotheses. This
+includes the maximal minor bound, final counts, kernels in (P)
+and (K), identities in (Tw), length equations over the integers
+and calculations for (Q3)--(Q5) and (Q7). In Section~\ref{finite}
+it checks the determinant pairing, denominator cancellation
+in (Act), the kernel bound given two generators modulo \(X\),
+the line tests and the inequalities from (C). It also checks
+the fixed-scheme and projector identities.
 The geometry, modularity inputs and passage from deformation
 rings to modular degree remain written arguments.
 

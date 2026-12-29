@@ -109,7 +109,23 @@ python3 -B verification/disks.py
 
 This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 717 labels against the nine pinned input files. The latter downloads missing files.
 
-## The scalar tangent in Section 10
+## The ramified self-twist and the scalar tangent
+
+[Sections 9–10](watkins.pdf#page=51) determine the ramified character fixing each Weil extension from the four lines of \(E[3]\). In [Serre's resolvent](https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf#page=48), exchanging the two pairs gives one character. Multiply it by the permutation sign to obtain the self-twist. This [direct calculation](../../research/arithmetic/HECKE_WATKINS_QUATERNIONIC.md#finding-the-ramified-self-twist) replaces the use of an inducing field in this step. The general type table in Section 5 still uses Dembélé–Freitas–Voight.
+
+The [new counts](verification/selftwist.tex) use the same 3,796 global \(S_3\) curves with inertia of order eight as the wild table below conductor 30,000. Reproduce them with the population CSV generated in the population test below by running
+
+~~~sh
+python3 -B verification/quaternion.py --rows CACHE/curves.csv
+~~~
+
+| Exponent at 2 | Class −1 | Class −5 | Total |
+|---:|---:|---:|---:|
+| 5 | 1,246 | 1,262 | 2,508 |
+| 6 | 562 | 578 | 1,140 |
+| 8 | 148 | 0 | 148 |
+
+The calculation uses the discriminant and \(c_4\) alone. For split two-division the character is also the square class \(z\) of the derivative at the isolated root. The checker compares these two calculations. Class \(-5\) rules out a nonzero scalar direction in (Q3) on twelve curves. For the other twelve, one candidate line survives.
 
 The [six rows in Section 15](verification/quaternion.tex) use [24 direct records](verification/quaternion.json). The [checker](verification/quaternion.py) repeats the local classification and descent, then certifies three dyadic root disks for each curve. It checks the three derivative classes against (L) and computes the two values on Frobenius. As a second test it computes all 64 Hilbert symbols by primitive solutions of \(ax^2+by^2=z^2\) modulo 32. It verifies (Cup) and enumerates the nonzero binary characters orthogonal to the two close classes and vanishing on \(B\). On twelve curves they differ, forcing four plane directions. On the other twelve the calculation gives a candidate line only. The table selects the least degree in each row, breaking ties by label.
 
@@ -233,11 +249,11 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [thirty-nine Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), one for (K), five further inertia identities, the inertia decomposition in Section 8, two numerical implications and the determinant parity in Section 9, eight calculations in Section 10, ten in Section 11, the four-torsion sign in Section 14, two projector identities and the two final counts given their numerical premises.
+The [forty Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), one for (K), five further inertia identities, the inertia decomposition in Section 8, two numerical implications and the resolvent and determinant parity in Section 9, eight calculations in Section 10, ten in Section 11, the four-torsion sign in Section 14, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the kernel vanishes given the adjugate relations and the norm of the commutator. For (K) it proves the existence of a common nonzero vector killed by every inertia difference given commutation and square-zero. In the stronger research calculation it checks the inertia identities and the vanishing of every triple product in the two-sided ideal given the generator and commutation hypotheses. The representation theory, identification of the spherical module and sharpness argument are outside those proofs.
 
-For Section 9 the proof of twistParity assumes the two invertible matrices anticommute. It does not construct the compact type.
+In Section 9 the lemma pairResolvent verifies both polynomial identities in (Tw) from the coefficients of the paired quadratics. The proof of twistParity assumes the two invertible matrices anticommute. It does not construct the compact type.
 
 The Section 8 identity uses the assumption \(D_{12}-qD_{21}\in(4,q)\). In Section 9 Lean deduces \(r=s=2\) from \(8r+6s=28\) and even \(s\) from \(2r+s=12\) for nonnegative integers. The geometry supplying these equations is a written proof. For (Q3) Lean checks the adjoint expansion modulo eight, the divided commutator entries and the coboundary calculation given a Kummer lift. For (Q4)–(Q5) it checks constancy in the amplitude degrees under scaling and the differential dependence from the two field identities and \(dH=0\). The integral extension and the geometric action on the cone remain written proofs.
 
