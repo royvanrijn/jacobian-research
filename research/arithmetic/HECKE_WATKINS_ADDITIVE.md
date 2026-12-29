@@ -244,6 +244,176 @@ are \(2^{\dim C}\) and \(2^{\dim R'}\), as the tower formula cancels
 the same extension degree before and after squaring. This
 gives \(\dim R'\ge\dim C-3-m\). \(\square\)
 
+### Diamond operators at auxiliary level
+
+**Lemma (Diamond operators at auxiliary level).**
+Work over the even-degree totally real solvable field of
+the next proposition, split at two, after the base changes
+there. Use our residue, inverse cyclotomic determinant and
+trivial centre. At a characteristic-two curve with absolutely
+irreducible generic representation, take the enhanced
+completion of [FM Lemma 3.4](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=13) and independent frames
+at the old places. Use \(O\) containing \(i\), with uniformizer
+\(\pi\), and \(\mathcal L=\widehat{O[[z]]_{(\pi)}}\).
+At bad odd places the curve is trivial and the norm is one
+modulo four. Use \(h\) auxiliary places of norms one modulo
+\(2^n\) with distinct Frobenius eigenvalues on the curve.
+Write \(R_{i,n}^f\) for the corresponding fixed-determinant
+ring, \(R_0\) for the old special fibre with unipotent bad
+inertia, and \(H\) for a common source with fixed composite
+to \(R_0\) as in (13) of FM.
+
+Let \(N_n\) be the fixed-determinant block module of type
+\(i\) at auxiliary ratio level as in FM §5.2.
+We prove the assertions of [FM Lemma 4.5(1)–(2)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=30) needed
+here. Put \(\Delta=(\mathbf Z/2^n)^h\) with generators \(U_j=1+V_j\).
+Then \(N_n\) is finite over \(R_{i,n}^f\), flat over
+\(\mathcal L[\Delta]\), and
+\[
+  U_j^2-T(\tau_j)U_j+1=0,\qquad
+  N_n/(\pi,V_1,\ldots,V_h)N_n=C .                         \tag{Aux}
+\]
+Here \(T\) is the untwisted trace and \(\tau_j\) corresponds
+to \(U_j\) by local reciprocity. The module \(C\) consists of
+\(2^h\) copies of the old type \(1\) residue module, with its
+original \(R_0\)-action. This last assertion fixes the action
+of \(H\) independently of the auxiliary primes.
+
+*Proof.* **The integral lattice.**
+At an auxiliary place let \(I_v\subset K_v=\mathrm{GL}_2(O_v)\)
+be upper Iwahori. Use the kernel of the diagonal ratio
+\(a/d\) modulo \(\lambda\) projected to the quotient of
+order \(2^n\), with \(\lambda\) a uniformizer. At each bad odd place prescribe
+the character of this ratio taking a tame generator to \(i\).
+
+In the definite function model of FM Proposition 4.1 shrink
+the compact subgroup at two until projective stabilizers
+vanish at the coarser Iwahori levels. There are only finitely
+many to remove and a rational element scalar at two is central.
+Thus above each compact orbit the finer level gives a free
+\(\Delta\)-orbit of copies, since the ratios kill scalars.
+The same description with the bad characters trivializes
+their transformation law on each copy. In particular reduction
+identifies types \(i\) and \(1\) modulo \(\pi\).
+The compact dual is a product of copies of \(O[\Delta]\),
+hence flat by the finite ideal test, and augmentation gives
+exactly the Iwahori dual.
+
+These assertions pass to the residual summand and through
+the [exact block functor](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action) of (Prod), applied to finite
+presentations of the ideals. For (Act) and (Prod) at type
+\(i\) first take the kernel level and extend coefficients.
+On compact duals imposing the character is a quotient by
+the transformation relations, by the same orbit description.
+This needs no character idempotent. All comparisons commute
+with the Hecke operators away from the specified levels,
+hence with the interpolated traces by Chebotarev.
+
+**What a ratio detects.**
+Use the dense regular cuspidal packets of FM Proposition
+4.1(2)--(3). At odd places the comparison is
+\(\operatorname{rec}(\pi_v\otimes|\det|^{-1/2})\)
+[BLGGT, Theorem 2.1.1(2)](https://arxiv.org/pdf/1010.2561v4#page=33). Trivial centre gives the
+polarization by \(1\). In particular geometric Frobenius
+\(\phi\) has determinant \(q\), the residue size.
+
+To check inertia at either level, let \(n(x)\) denote
+upper translation, \(w\) the permutation matrix and
+\(\Pi=w\operatorname{diag}(\lambda,1)\).
+On vectors fixed by the inverse image of the upper unipotent
+group, \(\Pi\) normalizes the level and the double coset
+\(S=\sum_{x\bmod\lambda}n(x)w\) satisfies
+\[
+ S^2=q+S\sum_{b\in\kappa_v^\times}
+                  \operatorname{diag}(b,-b^{-1}).
+\]
+Indeed for unit lifts use
+\(wn(b)w=n(b^{-1})w\operatorname{diag}(b,-b^{-1})n(b^{-1})\).
+Thus \(S\) is invertible on this finite-dimensional space. Moreover
+\((S\Pi)^r\) sums \(n(x)\operatorname{diag}(\lambda^r,1)\)
+over \(x\bmod\lambda^r\). A vector zero in upper unipotent
+coinvariants is a finite sum of differences, so its average
+over \(n(\lambda^{-r}O_v)\) vanishes for large \(r\).
+Then \((S\Pi)^r\) kills it. Hence our vectors inject into
+the Jacquet module.
+
+A ratio character \(\nu\) therefore gives diagonal unit
+characters \(\nu,\nu^{-1}\) there. Take a torus character
+quotient of that direct summand over algebraically closed
+coefficients. It exists since Iwasawa decomposition makes
+the Jacquet module finitely generated over the torus from
+one finite \(K_v\)-span. By Frobenius reciprocity our representation
+embeds in the corresponding principal series. Its semisimple
+inertia thus has characters \(\nu,\nu^{-1}\), including in
+the special case [Henniart, §A.1.2](https://www.imo.universite-paris-saclay.fr/~christophe.breuil/PUBLICATIONS/multiplicite.pdf#page=74).
+This proves the first identity in (Aux) by density and
+torsion-freeness. Dualizing may invert the diamond, which
+preserves the identity. At the bad generators the trace is
+\(i+i^{-1}=0\), as required for \(R_{i,n}^f\).
+
+**Recovering the old action.**
+At one auxiliary place write \(a\) for pullback from
+vertices to oriented edges (hyperspecial to Iwahori),
+\(b\) for the sum over \(K_v/I_v\) and \(W\) for the
+action of \(\Pi\). Thus \(W^2=1\) and \(ba=c=q+1\).
+Put
+\[
+   P=(a,Wa),\qquad D=\binom b{bW},\qquad A=bWa .
+\]
+On the two vertex copies and on edges respectively we have
+\[
+ (DP-c)^2=\begin{pmatrix}0&A\\A&0\end{pmatrix}^{\!2}
+      =T(\phi)^2,\qquad (PD-c)^2=T(\phi)^2 .              \tag{Edge}
+\]
+Indeed on an unramified normalized principal series with
+parameters \(\alpha,\beta\) and \(\alpha\beta=1\),
+adjacency sums \(n(x)w\Pi\) and \(\Pi\), giving
+\(q^{1/2}(\alpha+\beta)\). Its square is \(T(\phi)^2\)
+by the comparison above. The two vertex lines span the
+two Iwahori vectors by Bruhat decomposition. Coincident
+lines would be stable under \(K_v\) and \(\Pi\), hence the
+whole group, impossible for a cuspidal packet. Now
+\((PD-c)P=P(DP-c)\). On a special factor the vertex space
+vanishes and the Frobenius ratio is \(q^{\pm1}\), so
+\(T(\phi)^2=(q+1)^2\). This exhausts the possibilities by
+the preceding calculation with \(\nu=1\).
+
+By density (Edge) holds integrally, hence on duals and
+block modules. At the enhanced curve \(T(\phi)\) is a unit
+by distinctness in characteristic two. For either composite
+\(B\) we have
+\[
+          B(B-2c)=T(\phi)^2-c^2,
+\]
+whose right side is a unit. Thus both composites are invertible without dividing by
+\(q+1\). Iteration gives \(2^h\) old copies. The trace
+comparison gives the old unramified action itself. Indeed
+at the absolutely irreducible curve FM Lemma 3.4 identifies
+the pseudo-deformations with unframed representations.
+Pulling this same action back to independent frames preserves
+the old quotient. This proves the second identity in (Aux).
+
+**Flatness at the curve.**
+Finiteness follows from (Prod) and FM Proposition 4.1(4).
+Flatness over \(A'=O[\Delta]\) survives adjoining the
+variable by products, then localization, completion and
+framing by flat base change on the commuting rings.
+For \(B'=\mathcal L[\Delta]\),
+the shared uniformizer and nilpotence of the augmentation
+ideal modulo \(\pi\) for the two-group \(\Delta\) give
+\(B'/\mathfrak m_{A'}B'=\mathcal L/\pi\), its residue field.
+A free resolution of the residue field of \(A'\)
+extends to one over \(B'\) by flatness. Thus
+\(\operatorname{Tor}_1^{B'}(N_n,-)\) vanishes on the
+residue field and hence on all finite length modules.
+For an ideal \(J'\subset B'\) the kernel of
+\(J'\otimes_{B'}N_n\to N_n\) therefore comes from
+\((J'\cap\pi^t B')\otimes_{B'}N_n\) for every \(t\), by
+testing \(B'/(J'+\pi^t B')\). It vanishes by Artin–Rees
+and separation, since the tensor is finite over the
+complete local deformation ring. Further finite extensions of
+\(\mathcal L\) preserve flatness by scalar extension. \(\square\)
+
 ### Propagation at finite level
 
 **Lemma (Finite level growth and full support).**
@@ -349,8 +519,8 @@ the special fibre containing it is potentially pro-modular.
 
 *Proof.* This concerns the direct support step. We derive
 the characteristic-two case of FM Theorem 5.1 from the
-[finite stages through (18)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=37) using
-the preceding lemma. The appeal to FM Theorem 1.1 at
+[prime and character choices of §5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33),
+using the two preceding lemmas. The appeal to FM Theorem 1.1 at
 characteristic-zero points still carries that theorem's
 proof dependencies.
 
@@ -364,13 +534,13 @@ and the entire restricted locus has unipotent inertia there.
 Write \(d\) for the new degree, \(u\) for the number of such
 places and \(s=2d+u\). Nonvirtual solvability persists.
 
-Use FM Lemma 3.4 at the restricted curve. Adjoin a variable
-mapping to a uniformizer of its normalization and complete at
-the resulting prime. The coefficient ring \(\mathcal L\) is
-a complete DVR with uniformizer \(\pi\) and Laurent series
-residue field. Allow the finite extensions there, including
-\(i^2=-1\) in the coefficients. Take independent frames at
-the \(s\) places. Let \(R_0\) be the old global ring in the
+For FM Lemma 3.4 first enlarge \(O\) to contain \(i\),
+\(i^2=-1\), and the needed residue coefficients. Let \(\pi\)
+be its uniformizer. Adjoin \(z\) mapping to a uniformizer of
+the curve normalization and complete at the graph prime.
+Then \(\mathcal L=\widehat{O[[z]]_{(\pi)}}\) is a DVR with
+the same uniformizer \(\pi\) and Laurent series residue field.
+Take independent frames at the \(s\) places. Let \(R_0\) be the old global ring in the
 special fibre with fixed determinant and unipotent bad
 inertia. This is \(R_i^f/\pi=R_1^f/\pi\) in FM, since
 \(i+i^{-1}\) and \(2\) agree there. We seek full support
@@ -396,22 +566,10 @@ old quotient. Crucially, FM Proposition 3.10(1) gives a domain
 \(H_{\rm red}\) in which \(\pi\ne0\), even though \(H\)
 itself may have nilpotents.
 
-Let \(N_n\) be the fixed-determinant block module of type
-\(i\) at auxiliary ratio level as in FM §5.2.
-Use FM Lemma 4.5(1)–(2) and (15)–(18). It is finite over
-\(R_{i,n}^f\), flat over \(\mathcal L[(\mathbf Z/2^n)^h]\) for
-the diamonds \(U_j=1+V_j\), with
-\[
-  U_j^2-T(\tau_j)U_j+1=0,\qquad
-  N_n/(\pi,V_1,\ldots,V_h)N_n=C .
-\]
-Here \(T\) is the untwisted trace, \(\tau_j\) the corresponding
-auxiliary inertia element and \(C\) the fixed sum of \(2^h\)
-copies of the old residue module. The identification respects
-the old action by FM (16), p. 37. Hence \(C\)
-is fixed as an \(H\)-module.
-Congruence of tame characters identifies this with the sum for
-type \(1\). Thus \(C\ne0\) and \(p=\dim\operatorname{Supp} C\ge
+For the fixed-determinant block module \(N_n\) at type \(i\) and
+auxiliary ratio level apply [the diamond calculation](#diamond-operators-at-auxiliary-level).
+We obtain (Aux) with \(C\) fixed as an \(H\)-module since
+the old composite is fixed. Thus \(C\ne0\) and \(p=\dim\operatorname{Supp} C\ge
 2d+4s-1\) as in (17). Indeed the old curve is supported.
 The [tree bound](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component) gives dimension at least \(2d\) on a
 special-fibre component through it. In FM Lemma 3.4 adjoining

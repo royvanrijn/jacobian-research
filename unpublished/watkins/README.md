@@ -80,14 +80,23 @@ Section 11 derives the component argument directly. Write \(d\) for the field de
 
 ### Why the special fibre suffices at a crossing
 
-[Lemma 11.4](watkins.pdf#page=73) proves the propagation rule used on p. 68. It takes the [finite levels of FM through (18)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=37) and counts lengths directly. All trace loci to which we apply the rule lie in characteristic two. Section 12 still uses FM Theorem 1.1, including its own reliance on propagation. This leaves an external input at characteristic-zero points.
+[Lemma 11.4](watkins.pdf#page=73) proves the propagation rule used on p. 68. It takes the [prime and character choices of FM §5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33), derives the integral operator assertions at trivial centre and counts lengths directly. All trace loci to which we apply the rule lie in characteristic two. Section 12 still uses FM Theorem 1.1, including its own reliance on propagation. This leaves an external input at characteristic-zero points.
 
 | Input | Where the proof needs it |
 |---|---|
 | FM Lemmas 3.4, 3.9 and 4.6 | Pass to the field where the curve has the required level, complete at its graph and descend support from that germ. |
 | [FM Proposition 3.10(1)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=19) | The entire reduced ring for type \(i\) is a domain and the uniformizer survives in it. The norm calculation would miss a vertical component if only the generic fibre were known to be irreducible. |
 | [FM Lemmas 5.2–3](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33) | The maps to the old quotient have the same composite for all depths. There are \(h\) diamond directions and \(b=h-2d+2\) twisting directions. |
-| [FM Lemma 4.5(1)–(2)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=30) and (15)–(18) | Flatness gives the polynomial layers. The old quotient carries the same Galois action at every level. Congruence of tame characters identifies the type \(i\) and type \(1\) old residue modules. The inertia identity kills the squares of the diamond differences on returning to the old special fibre. |
+| [FM Proposition 4.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=24) and (Prod) | Start with the definite lattice, its dense regular packets and the exact block functor. The level quotient comes from the diagonal ratio, so scalars act trivially. |
+| [Barnet-Lamb, Gee, Geraghty and Taylor, Theorem 2.1.1(2)](https://arxiv.org/pdf/1010.2561v4#page=33) and [Henniart, §A.1.2](https://www.imo.universite-paris-saclay.fr/~christophe.breuil/PUBLICATIONS/multiplicite.pdf#page=74) | The regular Hilbert cusp forms have trivial centre. Away from two use the inverse half-power of the determinant absolute value in normalized local Langlands. Geometric Frobenius has determinant the norm \(q\). |
+
+The [diamond calculation](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#diamond-operators-at-auxiliary-level) proves the parts of [FM Lemma 4.5(1)–(2)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=30) used in [(15)–(18)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=37) for this determinant. On [pp. 74–75](watkins.pdf#page=74) the upper unipotent average detects the ratio character and its inverse. On the old and Iwahori spaces the two composites \(B\) satisfy
+\[
+  B(B-2(q+1))=T(\phi)^2-(q+1)^2 .
+\]
+At the selected characteristic-two curve the right side is a unit. The degeneracies therefore identify two copies with their original trace action and hence the old framed action. The index \(q+1\) itself is even.
+
+For flatness on [p. 75](watkins.pdf#page=75), enlarge \(O\) to contain \(i\) **before** completing at the graph. The coefficient extension then preserves the uniformizer. This is what makes the closed fibre of \(O[\Delta]\to\mathcal L[\Delta]\) a field. Reduction from type \(i\) to type \(1\) uses the orbit description on the integral lattice.
 
 The [length lemma](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#propagation-at-finite-level) makes the quantifiers explicit. For each desired depth \(q\), choose the auxiliary level large enough that the first \(q\) layers are polynomial. The old module has dimension at least \(2d+4s-1\), where \(s=2d+u\). Counting the layers adds \(1+h+b\), giving the ambient exponent \(e=8d+4u+2h+2\). Missing support on the old quotient would give an upper bound of order \(q^{e-1}\), uniform even as the annihilator changes with the level.
 
@@ -278,7 +287,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [forty-four Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), one for (K), five further inertia identities, the inertia decomposition in Section 8, two numerical implications and the resolvent and determinant parity in Section 9, nine calculations in Section 10, thirteen in Section 11, the four-torsion sign in Section 14, two projector identities and the two final counts given their numerical premises.
+The [forty-five Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), one for (K), five further inertia identities, the inertia decomposition in Section 8, two numerical implications and the resolvent and determinant parity in Section 9, nine calculations in Section 10, fourteen in Section 11, the four-torsion sign in Section 14, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the kernel vanishes given the adjugate relations and the norm of the commutator. For (K) it proves the existence of a common nonzero vector killed by every inertia difference given commutation and square-zero. In the stronger research calculation it checks the inertia identities and the vanishing of every triple product in the two-sided ideal given the generator and commutation hypotheses. The representation theory, identification of the spherical module and sharpness argument are outside those proofs.
 
@@ -297,6 +306,8 @@ The three Lean lemmas for the [crossing on p. 68](watkins.pdf#page=68) separate 
 * `traceFrame` assumes an eigenbasis for \(z\) and a nonzero entry in each off-diagonal list. Order the two eigenvectors so the diagonal entries of the change of basis are nonzero and scale them to one. In any field containing the traces and the two distinct eigenvalues, adjoining at most three elements now suffices to recover the matrices in the original basis.
 * `squareDegree` starts with a basis of \(K'\) over its squares, viewed in \(L'\). Over \((L')^2\), adjoining \(x\) replaces a stable subspace \(V\) by \(V+xV\). Since \(x^2\) is a scalar, this space is stable under \(x\) and has at most twice the dimension.
 * `crossingDimension` combines the two arguments with the marked slopes to prove \(\dim C\le\dim R'+3+m\). Its inputs include generation over the squares by matrix entries and marks, and the two degrees given by power series normalization. The written proof supplies these inputs and the absolute irreducibility needed for the nonzero entries.
+
+For [Lemma 11.4](watkins.pdf#page=75), `edgeIsomorphism` proves both maps bijective from the two identities (Edge) and the unit condition. It allows arbitrary modules. The identification of the operators on classical packets and the flatness proof are written arguments.
 
 For Section 13 the two differences of parameters are assumed to form a regular sequence. Lean proves every anti-invariant vanishing on their common zero scheme is a difference. It then proves that two anti-invariants agreeing there add to a difference. The construction of the cover and the duality argument remain outside Lean.
 

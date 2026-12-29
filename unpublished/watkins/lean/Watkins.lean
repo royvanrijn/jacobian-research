@@ -858,6 +858,47 @@ theorem crossingCount (d m u rel n h red tr : ℤ)
 end Support
 
 
+section AuxiliaryLevel
+universe u
+variable {R : Type*} {X Y : Type u} [CommRing R] [AddCommGroup X] [Module R X]
+    [AddCommGroup Y] [Module R Y]
+
+/-- The two identities (Edge) and a single unit recover both old copies.
+No inverse to the index c or freeness of either module is assumed. -/
+theorem edgeIsomorphism (P : X →ₗ[R] Y) (D : Y →ₗ[R] X) (c t : R)
+    (hu : IsUnit (t^2 - c^2))
+    (old : ∀ x, D (P (D (P x) - c • x)) - c • (D (P x) - c • x) = t^2 • x)
+    (edge : ∀ y, P (D (P (D y) - c • y)) - c • (P (D y) - c • y) = t^2 • y) :
+    Function.Bijective P ∧ Function.Bijective D := by
+  obtain ⟨u, h⟩ := hu
+  have inv {M : Type u} [AddCommGroup M] [Module R M] (B : M →ₗ[R] M)
+      (sq : ∀ x, B (B x - c • x) - c • (B x - c • x) = t^2 • x) :
+      Function.Bijective B := by
+    have eq (x : M) : B (B x - c • x - c • x) = (u : R) • x := by
+      rw [h, sub_smul, ← sq, smul_sub, pow_two, mul_smul, map_sub, map_smul,
+          ← sub_add_eq_sub_sub, sub_add_cancel]
+    have cancel (x : M) : (↑(u⁻¹) : R) • ((u : R) • x) = x := by
+      rw [← mul_smul, Units.inv_mul, one_smul]
+    constructor
+    · intro x y he
+      have e : (u : R) • x = (u : R) • y := by
+        rw [← eq, ← eq]
+        simp only [map_sub, map_smul, he]
+      exact (cancel x).symm.trans ((congrArg (fun z : M => (↑(u⁻¹) : R) • z) e).trans
+        (cancel y))
+    · intro x
+      exact ⟨(↑(u⁻¹) : R) • (B x - c • x - c • x), by rw [map_smul, eq, cancel]⟩
+  have hx := inv (D.comp P) old
+  have hy := inv (P.comp D) edge
+  exact ⟨⟨fun _ _ h' => hx.1 (congrArg D h'), fun y => by
+            obtain ⟨z, hz⟩ := hy.2 y
+            exact ⟨D z, hz⟩⟩,
+         ⟨fun _ _ h' => hy.1 (congrArg P h'), fun x => by
+            obtain ⟨z, hz⟩ := hx.2 x
+            exact ⟨P z, hz⟩⟩⟩
+
+end AuxiliaryLevel
+
 section Parity
 open Matrix
 
@@ -954,6 +995,7 @@ end Homology
 #print axioms squareDegree
 #print axioms crossingDimension
 #print axioms crossingCount
+#print axioms edgeIsomorphism
 #print axioms fourTorsionSign
 #print axioms projectorIdentity
 #print axioms projectorDenominator

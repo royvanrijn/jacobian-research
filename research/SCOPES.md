@@ -117724,6 +117724,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The fixed quotient gives one Artin–Rees constant even on arbitrary finite sums. The determinant trick lifts an annihilator to a fixed nonzero coset on the reduced old quotient. Norms over a regular subring give a uniform bound of one lower degree for the lengths.
 
+### ARITH-HECKE-WATKINS-DIAMOND-ACTION
+
+[Integral diamond operators and recovery of the old action](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** For the transitive residues with inverse cyclotomic determinant after the indicated solvable base changes, at an absolutely irreducible enhanced curve with regular auxiliary Frobenii, the type-i module is flat over the diamond group algebra, satisfies the quadratic inertia relation and reduces at augmentation modulo the uniformizer to 2^h old type-one copies with the original framed action.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external.
+
 ### ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION
 
 [Propagation in the special fibre from finite auxiliary levels](arithmetic/HECKE_WATKINS_ADDITIVE.md)
