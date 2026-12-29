@@ -185412,7 +185412,7 @@
           "sources": [
             {
               "path": "arithmetic/BUZZARD_FIELDS.md",
-              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
               "locator": "Eigenvalues and fields and QF1, (1)–(3), full Fourier action and Hensel lifting"
             }
           ],
@@ -185438,7 +185438,7 @@
           "sources": [
             {
               "path": "arithmetic/BUZZARD_FIELDS.md",
-              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
               "locator": "Isolating the actual slope polynomial, (4), QF2 and Replay and scope"
             }
           ],
@@ -185452,7 +185452,12 @@
           "canonical_source": "arithmetic/BUZZARD_FIELDS.md",
           "checker": null,
           "artifact_hash": null,
-          "evidence": [],
+          "evidence": [
+            "arithmetic/formal/buzzard/question-4-4.tex",
+            "arithmetic/formal/buzzard/question-4-4.pdf",
+            "arithmetic/formal/buzzard/README.md",
+            "arithmetic/formal/buzzard/Buzzard.lean"
+          ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
@@ -185462,11 +185467,11 @@
           "sources": [
             {
               "path": "arithmetic/BUZZARD_FIELDS.md",
-              "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+              "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
               "locator": "Eigenvalues and fields, (1) and QF3, (5)–(10), translated intervals, residue matrix and trace induction"
             }
           ],
-          "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight."
+          "verification_note": "Written induction using BC1. Internal controls check the translated six-index reduction and 1030-term pivot prefixes in both weight classes at the third step. No full characteristic calculation at the third weight. The [short proof](arithmetic/formal/buzzard/question-4-4.pdf) takes e=u=1. The [Lean project](arithmetic/formal/buzzard/README.md) checks the degree lower bound from the residual blocks. The Hecke reduction, passage to eigenforms and exact unramified degree remain written arguments."
         },
         {
           "id": "ARITH-BUZZARD-FIELD-PROPORTIONS",
@@ -556463,6 +556468,48 @@
         ]
       },
       {
+        "id": "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES",
+        "title": "From recursive binary blocks to unbounded local degrees in Lean",
+        "scope": "Starting with X−1, at each step take the characteristic polynomial of diag([[A,I],[I,0]],D) over F₂, where A has the preceding characteristic polynomial and D is arbitrary. After n steps the polynomial has an irreducible factor of degree 2^n. For any polynomial over Z₂ reducing to this polynomial times X^j, some root z forces every finite extension of Q₂ containing 2^s z to have degree at least 2^n, for any specified s≥0. Unboundedness assumes these reductions for all n≥1. No identification with a Hecke polynomial is formalized.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/formal/buzzard/Buzzard.lean",
+            "sha256": "811d040628808ceff248ee3c1c6ace88fe19d31c7511f00523b056a0b3ea6364",
+            "locator": "Blocks.irreducible_factor, local_factor, large_root and unbounded"
+          },
+          {
+            "path": "arithmetic/formal/buzzard/Audit.lean",
+            "sha256": "7ff62ac21524791f6bcd8fab0acee1b17e3865cae51e6aade9fb751dfad00f01",
+            "locator": "Transitive axiom audit of six declarations"
+          },
+          {
+            "path": "arithmetic/formal/buzzard/lake-manifest.json",
+            "sha256": "58d9c65463efe8668dc877642527f1e39a708112e902711f41faafc5146b818e",
+            "locator": "Pinned mathlib revision and transitive dependencies"
+          },
+          {
+            "path": "arithmetic/formal/buzzard/lakefile.toml",
+            "sha256": "c5b41b01ce7530a7dd39b78f3b46a3e97f1a89369d94b4622f3ddd2340f3dc72",
+            "locator": "Lake build target and mathlib revision"
+          },
+          {
+            "path": "arithmetic/formal/buzzard/lean-toolchain",
+            "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+            "locator": "Lean 4.34.1"
+          }
+        ],
+        "formal_verification": true,
+        "independent_replay": false,
+        "external_review": false,
+        "evidence_type": "formal",
+        "verification_note": "Lean 4.34.1, lake build and lake env lean Audit.lean. Only propext, Classical.choice and Quot.sound."
+      },
+      {
         "id": "VERIFY-ARITH-BUZZARD-CALEGARI",
         "title": "Internal proof audit and exact cross-checks of BC1",
         "scope": "A separate AI reviewer reconstructed BC1, checked (8) at the upper boundary, (9), (12)–(17), the later rows and specialization through 2d, and rechecked the corrected argument for exterior cuts. The reviewer and author each ran the original checker, polynomial minors and PARI comparisons.",
@@ -556900,7 +556947,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_FIELDS.md",
-            "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+            "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
             "locator": "Isolating the actual slope polynomial, general proof of (2)"
           }
         ],
@@ -863252,7 +863299,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_FIELDS.md",
-          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
           "locator": "Eigenvalues and fields and QF1, (1)–(3), full Fourier action and Hensel lifting"
         }
       },
@@ -863269,7 +863316,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_FIELDS.md",
-          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
           "locator": "Isolating the actual slope polynomial, (4), QF2 and Replay and scope"
         }
       },
@@ -863285,7 +863332,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_FIELDS.md",
-          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
           "locator": "Eigenvalues and fields, (1) and QF3, (5)–(10), translated intervals, residue matrix and trace induction"
         }
       },
@@ -863572,7 +863619,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_FIELDS.md",
-          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
           "locator": "Isolating the actual slope polynomial, general proof of (2)"
         }
       },
@@ -1012806,6 +1012853,15 @@
               "nodes": [
                 "ARITH-BUZZARD-UNBOUNDED-DEGREES"
               ]
+            },
+            {
+              "path": "arithmetic/formal/buzzard/question-4-4.tex",
+              "locator": "[M], Theorem 5. The trace criterion for the reciprocal transform is proved directly for this iteration.",
+              "role": "context",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES",
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ]
             }
           ]
         },
@@ -1013291,6 +1013347,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-BUZZARD-CRYSTALLINE-TRACES"
+              ]
+            },
+            {
+              "path": "arithmetic/formal/buzzard/question-4-4.tex",
+              "locator": "[B], p. 12, Questions 4.3 and 4.4. The quartic answers the first. The family supplies the unboundedness needed for the second.",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-QUARTIC",
+                "ARITH-BUZZARD-UNBOUNDED-DEGREES"
               ]
             }
           ]
@@ -1390044,7 +1390109,7 @@
         },
         {
           "path": "arithmetic/BUZZARD_FIELDS.md",
-          "sha256": "3d28c7c0fecaa2a5a4853f12300f3d2cdaf90cbcda8dd15d6d63dea7ea0105e9",
+          "sha256": "60e67bc473f2249433b8d981d7de799a773e2bf344eb3546781be11a4e2e4288",
           "role": "proof",
           "claims": [
             "ARITH-BUZZARD-QUARTIC",
@@ -1390092,6 +1390157,353 @@
             }
           ],
           "explanation": "Standalone classical counterexample, high precision isolation, first weights and the iterated reflection giving simple unramified factors."
+        },
+        {
+          "path": "arithmetic/formal/buzzard/Buzzard.lean",
+          "sha256": "811d040628808ceff248ee3c1c6ace88fe19d31c7511f00523b056a0b3ea6364",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "F",
+              "kind": "abbrev",
+              "line": 26,
+              "title": "F",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "K",
+              "kind": "abbrev",
+              "line": 28,
+              "title": "K",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "trSum",
+              "kind": "def",
+              "line": 29,
+              "title": "trSum",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "trSum_add",
+              "kind": "lemma",
+              "line": 34,
+              "title": "trSum_add",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "trSum_sq",
+              "kind": "lemma",
+              "line": 38,
+              "title": "trSum_sq",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "trSum_double",
+              "kind": "lemma",
+              "line": 42,
+              "title": "trSum_double",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "trSum_AS",
+              "kind": "lemma",
+              "line": 47,
+              "title": "trSum_AS",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "degree_dvd_iff",
+              "kind": "lemma",
+              "line": 58,
+              "title": "degree_dvd_iff",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "degree_of_swap",
+              "kind": "lemma",
+              "line": 79,
+              "title": "degree_of_swap",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "exists_preimage",
+              "kind": "lemma",
+              "line": 90,
+              "title": "exists_preimage",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "swap",
+              "kind": "lemma",
+              "line": 105,
+              "title": "swap",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Stage",
+              "kind": "structure",
+              "line": 118,
+              "title": "Stage",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Stage.one",
+              "kind": "theorem",
+              "line": 125,
+              "title": "Stage.one",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Stage.next",
+              "kind": "theorem",
+              "line": 130,
+              "title": "Stage.next",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "eval_charpoly_zero_iff",
+              "kind": "lemma",
+              "line": 143,
+              "title": "eval_charpoly_zero_iff",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "outer_root",
+              "kind": "lemma",
+              "line": 152,
+              "title": "outer_root",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Blocks.monic",
+              "kind": "theorem",
+              "line": 181,
+              "title": "Blocks.monic",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Blocks.root",
+              "kind": "theorem",
+              "line": 186,
+              "title": "Blocks.root",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Blocks.irreducible_factor",
+              "kind": "theorem",
+              "line": 196,
+              "title": "Blocks.irreducible_factor",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "factor_at_root",
+              "kind": "lemma",
+              "line": 202,
+              "title": "factor_at_root",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "local_factor",
+              "kind": "theorem",
+              "line": 222,
+              "title": "local_factor",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "L",
+              "kind": "abbrev",
+              "line": 243,
+              "title": "L",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "large_root",
+              "kind": "theorem",
+              "line": 245,
+              "title": "large_root",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "unbounded",
+              "kind": "theorem",
+              "line": 275,
+              "title": "unbounded",
+              "nodes": [
+                "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "explanation": "Blocks.irreducible_factor, local_factor, large_root and unbounded"
+        },
+        {
+          "path": "arithmetic/formal/buzzard/Audit.lean",
+          "sha256": "7ff62ac21524791f6bcd8fab0acee1b17e3865cae51e6aade9fb751dfad00f01",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Transitive axiom audit of six declarations"
+        },
+        {
+          "path": "arithmetic/formal/buzzard/lake-manifest.json",
+          "sha256": "58d9c65463efe8668dc877642527f1e39a708112e902711f41faafc5146b818e",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Pinned mathlib revision and transitive dependencies"
+        },
+        {
+          "path": "arithmetic/formal/buzzard/lakefile.toml",
+          "sha256": "c5b41b01ce7530a7dd39b78f3b46a3e97f1a89369d94b4622f3ddd2340f3dc72",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Lake build target and mathlib revision"
+        },
+        {
+          "path": "arithmetic/formal/buzzard/lean-toolchain",
+          "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Lean 4.34.1"
+        },
+        {
+          "path": "arithmetic/formal/buzzard/README.md",
+          "sha256": "347cd75f11e2eb9fc1f03fb62c1d4e0292f8bf62e0a3798855f7f3c7bb9a29af",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Scope of the residual block proof, Hecke application and local replay instructions."
+        },
+        {
+          "path": "arithmetic/formal/buzzard/question-4-4.tex",
+          "sha256": "3631217117b16d728003d5c3ee062ca6501cd6887f8d99f369c9922410b0f20f",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Three-page argument for Question 4.4 using e=u=1. Pages 2–3 derive the reduction from the written BC1 estimates."
+        },
+        {
+          "path": "arithmetic/formal/buzzard/question-4-4.pdf",
+          "sha256": "2e7318440cc724bcf964ee5e4040f8a58acacd27590aba590a79ce72fb6369de",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "FORMAL-ARITH-BUZZARD-BLOCK-DEGREES"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Three-page argument for Question 4.4 using e=u=1. Pages 2–3 derive the reduction from the written BC1 estimates."
         },
         {
           "path": "arithmetic/THREE_FAMILY_LIMIT.md",

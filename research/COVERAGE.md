@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11406/11406 documents; 12841 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11414/11414 documents; 12865 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -2134,6 +2134,14 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/fixed_map_second_line_count_checks.json](arithmetic/fixed_map_second_line_count_checks.json) | evidence | 0 | ARITHMETIC-FIXED-MAP-LOCAL-EXTENSIONS | Scoped internal finite/symbolic controls and their receipt, not unrestricted theorem verification. |
 | [arithmetic/fixed_map_two_adic_refinement_checks.json](arithmetic/fixed_map_two_adic_refinement_checks.json) | evidence | 0 | ARITHMETIC-FIXED-MAP-LOCAL-EXTENSIONS | Scoped exact controls and receipt; unrestricted proofs and external imports retain separate scopes. |
 | [arithmetic/fixed_quadratic_line_rigidity_verification.json](arithmetic/fixed_quadratic_line_rigidity_verification.json) | evidence | 0 | ARITHMETIC-FIXED-MAP-LOCAL-EXTENSIONS | Scoped internal finite/symbolic controls and their receipt, not unrestricted theorem verification. |
+| [arithmetic/formal/buzzard/Audit.lean](arithmetic/formal/buzzard/Audit.lean) | formal-support | 0 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Transitive axiom audit of six declarations |
+| [arithmetic/formal/buzzard/Buzzard.lean](arithmetic/formal/buzzard/Buzzard.lean) | formal-support | 24 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Blocks.irreducible_factor, local_factor, large_root and unbounded |
+| [arithmetic/formal/buzzard/README.md](arithmetic/formal/buzzard/README.md) | formal-support | 0 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Scope of the residual block proof, Hecke application and local replay instructions. |
+| [arithmetic/formal/buzzard/lake-manifest.json](arithmetic/formal/buzzard/lake-manifest.json) | formal-support | 0 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Pinned mathlib revision and transitive dependencies |
+| [arithmetic/formal/buzzard/lakefile.toml](arithmetic/formal/buzzard/lakefile.toml) | formal-support | 0 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Lake build target and mathlib revision |
+| [arithmetic/formal/buzzard/lean-toolchain](arithmetic/formal/buzzard/lean-toolchain) | formal-support | 0 | FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Lean 4.34.1 |
+| [arithmetic/formal/buzzard/question-4-4.pdf](arithmetic/formal/buzzard/question-4-4.pdf) | proof | 0 | ARITH-BUZZARD-UNBOUNDED-DEGREES, FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Three-page argument for Question 4.4 using e=u=1. Pages 2–3 derive the reduction from the written BC1 estimates. |
+| [arithmetic/formal/buzzard/question-4-4.tex](arithmetic/formal/buzzard/question-4-4.tex) | proof | 0 | ARITH-BUZZARD-UNBOUNDED-DEGREES, FORMAL-ARITH-BUZZARD-BLOCK-DEGREES | Three-page argument for Question 4.4 using e=u=1. Pages 2–3 derive the reduction from the written BC1 estimates. |
 | [arithmetic/formal/powerful-progressions/Audit.lean](arithmetic/formal/powerful-progressions/Audit.lean) | formal-support | 0 | FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS, ARITH-ERDOS937-WEIGHT-SELECTION | Lean counting reductions using the pointwise estimate from Erdős 943. |
 | [arithmetic/formal/powerful-progressions/Counting.lean](arithmetic/formal/powerful-progressions/Counting.lean) | formal-support | 10 | FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS, ARITH-ERDOS937-WEIGHT-SELECTION | Lean counting reductions using the pointwise estimate from Erdős 943. |
 | [arithmetic/formal/powerful-progressions/README.md](arithmetic/formal/powerful-progressions/README.md) | documentation | 0 | FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS, ARITH-ERDOS937-WEIGHT-SELECTION | Lean counting reductions using the pointwise estimate from Erdős 943. |

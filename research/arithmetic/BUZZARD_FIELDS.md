@@ -514,5 +514,12 @@ six-by-six \(H_I(K)\) by rational triangular products using consecutive
 ratios from BC1 (4). In both orientations its reduction is \(J_6\)
 plus \(M_1\) in the first two positions. These controls do not
 compute the full third characteristic factor. The unrestricted
-conclusion rests on the written block argument. No independent replay,
-formal verification, external review or priority claim is recorded.
+conclusion rests on the written block argument.
+
+For Question 4.4 alone, the [three-page proof](formal/buzzard/question-4-4.pdf)
+uses the case \(e=u=1\) and only a degree lower bound. The
+[Lean proof](formal/buzzard/README.md) checks that bound over
+\(\mathbb Q_2\) from the residual block identity (8)–(9) after permuting
+coordinates. The Hecke reduction, the passage to eigenforms and the exact
+unramified degree in QF3 remain written proofs. No independent replay,
+external review or priority claim is recorded.
