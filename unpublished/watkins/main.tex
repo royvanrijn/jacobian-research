@@ -4923,21 +4923,98 @@ the local Galois group our assertion on \(M\) is
 where the right side uses the interpolated Hecke trace above.
 This includes the scalar block with its character.
 
-Here is the classical input. Use the dense span from (Eight),
-with inverse smooth inertia characters of order four at each
-place, and the one-place unitary
-completions in the proof of FM Proposition 4.2, pp.~27--28.
-For a packet with parameter \(\rho\), the nonordinary
-completion has modified parameter \(\rho_v\otimes\varepsilon\)
-as in Section~\ref{compact}. In the ordinary case with
-characters \(\eta_h,\eta_l\) of higher and lower exponents,
-the inducing pair is \((\eta_l\varepsilon,\eta_h)\).
-In PT Proposition 6.9(1) the second inducing character is
-\(\psi_2\varepsilon^{-1}\), so here \(\psi_2=\eta_h\varepsilon\).
-Thus Proposition 6.9 gives the trace of
-\(\rho_v\otimes\varepsilon\) in both cases. It allows a finite
-coefficient extension with the original block centre acting. The
-residual semisimplification selects our block.
+\paragraph{Which character gets the twist?}
+We give the one-place completion argument for (Eight),
+comparing FM pp.~27--28. Write \(x\) for the identity character
+of \(\Q_2^\times\), so \(\varepsilon=x|\cdot|\).
+For weight \(2j+2\) put \(V=\rho_v\otimes\varepsilon\),
+where \(\rho\) is the global parameter. Its filtration jumps
+are \(-j-1,j\) by \cite[Theorem 2.1.1(3)]{BLGGT}. Denote its
+Weil characters by \(\alpha,\beta\). Their product is
+\(|\cdot|\). The smooth factor is upper unnormalised induction
+of \((\alpha,\beta|\cdot|^{-1})\). Indeed going from \(V\)
+back to the smooth parameter removes \(|\cdot|^{1/2}\)
+from both characters, then the square root of the Borel
+modulus restores it on the first and removes it again on
+the second. Define
+\[
+  \delta_1=\beta x^{j+1},\qquad \delta_2=\alpha x^{-j},
+  \qquad \delta_1\delta_2=\varepsilon .                      \tag{Order}
+\]
+The locally algebraic representation is the polynomial
+subspace of the induction of
+\((\delta_2,\delta_1\varepsilon^{-1})\).
+Indeed the algebraic factor
+\(\operatorname{Sym}^{2j}\det^{-j}\) evaluates on the bottom
+row, contributing \(a^{-j}d^j\) on the diagonal. On the lower
+unipotent chart these are locally polynomials of degree at
+most \(2j\). Conversely partition into small disks and expand
+in monomials. Equivalently these are exactly the locally
+algebraic vectors in analytic induction. Translation gives
+local polynomials by nilpotence of differentiation, and the
+opposite operator \(2jz-z^2\partial_z\) forces the degree bound.
+
+By weak admissibility each Newton slope lies in
+\([-j-1,j]\), since each is at least the lower jump and
+their sum is \(-1\). If an endpoint occurs, order the lines
+so \(v_2(\beta(2))=-j-1\). This line is admissible and
+\(V^{\rm ss}=\delta_1\oplus\delta_2\) by the rank-one
+comparison \cite[\S2.4]{BB}. Both characters are unitary.
+The completion is continuous induction of the displayed pair.
+Here is the norm check. The polynomial sections are dense.
+Partition the compact picture into disks on which a section of
+norm at most one is polynomial, using the Weyl translate at
+infinity. Translation and dilation identify each piece with
+a section on \(\Z_2\) without changing the norm, since the
+inducing characters are unitary. Interpolation at
+\(0,\ldots,2j\) bounds all coefficients by one fixed constant.
+Thus the unit ball lies in a fixed multiple of the integral
+group span of the \(2j+1\) monomials supported on \(\Z_2\).
+Every equivariant map into a unitary Banach space extends.
+The inducing characters differ on units. By PT Proposition
+6.9(1) and its proof this induction is absolutely irreducible
+with central trace \(\delta_2+\delta_1\).
+
+In the interior \(V\) is absolutely irreducible. A stable
+line would have a jump equal to its slope. Now
+\[
+  0<v_2(\delta_1(2))<2j+1,\qquad
+  \kappa(\delta_1)-\kappa(\delta_2)=2j+1
+\]
+for the derivatives at one. Thus \(s=(\delta_1,\delta_2,\infty)\)
+lies in CDP's \(S_*^{\rm cris}\). Distinct smooth inertia
+excludes both special and exceptional parameters.
+By CDP Proposition 3.15 and Theorem 3.23(a), the universal
+unitary completion of precisely this polynomial space
+\(B^{\rm alg}(\delta_1,\delta_2)\) is \(\Pi(s)\).
+The classical maps are continuous on each finite-dimensional
+level of the locally algebraic source.
+
+We check its parameter without a choice of square root.
+CDP Proposition 3.3 and Theorem 1.3 give an absolutely
+irreducible crystabelian parameter with the stated jumps
+since the smooth representation is principal series.
+Cartier duality fixes this parameter by determinant
+\(\varepsilon\), as does the PT convention in
+Section~\ref{compact}. Its Robba module contains
+\(\mathcal R(\delta_1)\). For its basis vector \(e\),
+\(t^{-j-1}e\), with \(t=\log(1+X)\), has Frobenius
+\(\beta(2)\) and unit action \(\beta\).
+This is a crystalline period over a cyclotomic extension by
+\cite[Theorem 2.5.1(i)]{BB}. Indeed after inverting \(t\)
+the module is the scalar extension of the periods, and
+invariants of an open cyclotomic subgroup on
+\(\mathcal R[1/t]\) are constants by differentiation.
+The determinant gives the other line. The jumps and these
+lines determine the irreducible representation by
+\cite[Proposition 2.4.5]{BB} after twisting by \(\varepsilon^j\).
+Thus the parameter is \(V\) and PT Proposition 6.9(2) gives
+its trace.
+
+\paragraph{Returning to the lattice.}
+PT Proposition 6.9 allows a finite coefficient extension with
+the original block centre acting. The residual semisimplification
+selects our block.
 
 A classical map extends from this completion. Scale it to
 send a stable lattice into the integral forms and take
@@ -8471,6 +8548,9 @@ Appendix A to Breuil--Mézard, Duke Math. J. 115 (2002).
 J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 \bibitem{r2850} Pierre Colmez, Astérisque 330 (2010),
 \href{https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf}{\emph{Représentations de \(\mathrm{GL}_2(\Q_p)\) et (\(\varphi\), \(\Gamma\))-modules}}.
+\bibitem{BB} Laurent Berger and Christophe Breuil,
+\href{https://arxiv.org/abs/math/0601545v1}{\emph{Sur quelques représentations potentiellement cristallines de \(\mathrm{GL}_2(\Q_p)\)}},
+Theorem 2.4.1, Proposition 2.4.5 and Theorem 2.5.1(i).
 \bibitem{r2851} Pierre Colmez, Gabriel Dospinescu and Vytautas Pašk\=unas, Cambridge J. Math. 2 (2014),
 \href{https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf}{\emph{The p-adic local Langlands correspondence for \(\mathrm{GL}_2(\Q_p)\)}}.
 \bibitem{Rohr} D. Rohrlich, Compositio Math. 100 (1996), 311--349,

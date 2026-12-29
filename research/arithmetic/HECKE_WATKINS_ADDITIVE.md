@@ -1404,7 +1404,7 @@ on each branch of the tree the last two levels generate
 the finite truncation under one translation. This supplies
 the dimension for the initial supported curve using the
 definite lattice and the [integral product comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
-The latter uses the classical completions on pp. 27–28 of FM.
+The calculation (Order) derives the classical comparisons of FM pp. 27–28.
 If a sum of integral images needs a denominator of order
 \(r\), compare actions at depth \(n+r\) before returning
 to depth \(n\).

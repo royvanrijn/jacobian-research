@@ -3465,6 +3465,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Definite forms at trivial centre | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | A weight-two packet over the starting field | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Transfer of support at a characteristic-two curve | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| The inducing characters at a dyadic test | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Integral comparison of local traces with completed Hecke operators | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Length growth forces full support at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Integral diamond operators and recovery of the old action | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |

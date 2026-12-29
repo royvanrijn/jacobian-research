@@ -117738,6 +117738,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Choose four elements of the new Galois subgroup spanning the matrix algebra at the generic point. Transfer classical tests with invertible trace pairing after restriction. Multiply pullbacks of equations by the Gram determinant and cancel only on the curve.
 
+### ARITH-HECKE-WATKINS-INDUCING-CHARACTERS
+
+[The inducing characters at a dyadic test](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** For the trivial-centre classical tests of weight 2j+2 with distinct dyadic inertia of order four, the polynomial subspace in upper unnormalised induction has a unitary completion extending the classical maps. The central trace there is the global trace times the cyclotomic character.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Write α, β for the Weil characters after twisting. The inducing pair is δ₂, δ₁ε⁻¹ with δ₁ = β x^(j+1) and δ₂ = α x^(−j). At an endpoint use bounded interpolation. For interior slopes the period t^(−j−1)e recovers β in the completion. Check the determinant before passing to the PT centre.
+
 ### ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT
 
 [Integral comparison of local traces with completed Hecke operators](arithmetic/HECKE_WATKINS_TAME_TWO.md)

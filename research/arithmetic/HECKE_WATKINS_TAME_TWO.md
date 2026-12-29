@@ -891,11 +891,45 @@ traces, giving an integral determinant by the coefficient identities
 on the same tests. Its image contains the Hecke generators.
 This proves the assertion. \(\square\)
 
+**Lemma (The two inducing characters).**
+
+For the regular packets just constructed let \(V=\rho_v\varepsilon\)
+at weight \(2j+2\), with jumps \(-j-1,j\). Let \(\alpha,\beta\)
+be its two Weil characters. In upper unnormalised induction
+the locally algebraic representation has a unitary completion
+to which every classical map into completed forms extends.
+Its central trace is \({\rm tr}(V)\) in the convention of PT.
+
+*Proof.* See [§11.1, (Order)](../../unpublished/watkins/main.tex),
+comparing FM pp. 27–28. Write \(x\) for the identity character.
+The smooth pair is \((\alpha,\beta|\cdot|^{-1})\) and evaluation
+of the algebraic factor on the bottom row gives
+\[
+  (\delta_2,\delta_1\varepsilon^{-1}),\qquad
+  \delta_1=\beta x^{j+1},\quad\delta_2=\alpha x^{-j}.
+\]
+Weak admissibility bounds \(v_2(\delta_1(2))\) between zero
+and \(2j+1\). Order the lines to get zero at an endpoint.
+There \(V^{\rm ss}=\delta_1\oplus\delta_2\), both characters
+are unitary and interpolation on each translated and rescaled
+disk bounds every map by the sup norm. PT Proposition 6.9(1)
+restores the cyclotomic factor on the second character.
+
+In the interior the derivative difference is \(2j+1\), and
+distinct smooth inertia excludes special and exceptional
+parameters. Apply [Colmez–Dospinescu–Paškūnas, Proposition 3.15
+and Theorem 3.23(a)](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=25)
+to \((\delta_1,\delta_2,\infty)\). By their Theorem 1.3 the
+parameter is crystabelian. On the first Robba line division
+of the basis by \(t^{j+1}\) gives the period for \(\beta\).
+Use [Berger–Breuil, Theorem 2.5.1(i) and Proposition 2.4.5](https://arxiv.org/pdf/math/0601545v1#page=15)
+after twisting to weights \(0,2j+1\) for uniqueness.
+PT Proposition 6.9(2) now gives the same trace. \(\square\)
+
 **Lemma (Integral product comparison).**
 
 Use the completed forms and residual factors just constructed.
-Assume the one-place classical completion statements in
-the proof of FM Proposition 4.2, pp. 27–28, and the indicated
+Use the preceding completion calculation and the indicated
 results of Paškūnas–Tung (PT). Then the residual summand
 belongs to the product of the specified blocks. The identities
 (Act) and (Prod) below hold integrally. This gives the part
@@ -922,20 +956,10 @@ the local Galois group our assertion on \(M\) is
 where the right side uses the interpolated Hecke trace above.
 This includes the scalar block with its character.
 
-Here is the classical input. Use the dense span from (Eight), with inverse smooth inertia characters
-of order four at each place, and the one-place unitary
-completions in the proof of FM Proposition 4.2, pp. 27–28.
-For a packet with parameter \(\rho\), the nonordinary
-completion has modified parameter \(\rho_v\otimes\varepsilon\)
-as in the spherical calculation. In the ordinary case with
-characters \(\eta_h,\eta_l\) of higher and lower exponents,
-the inducing pair is \((\eta_l\varepsilon,\eta_h)\).
-In PT Proposition 6.9(1) the second inducing character is
-\(\psi_2\varepsilon^{-1}\), so here \(\psi_2=\eta_h\varepsilon\).
-Thus Proposition 6.9 gives the trace of
-\(\rho_v\otimes\varepsilon\) in both cases. It allows a finite
-coefficient extension with the original block centre acting. The
-residual semisimplification selects our block.
+On the dense span from (Eight) apply the preceding lemma.
+PT Proposition 6.9 allows a finite coefficient extension with
+the original block centre acting. The residual semisimplification
+selects our block.
 
 A classical map extends from this completion. Scale it to
 send a stable lattice into the integral forms and take

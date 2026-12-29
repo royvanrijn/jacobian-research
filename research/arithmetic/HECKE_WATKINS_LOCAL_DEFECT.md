@@ -500,8 +500,7 @@ The CM nonsplitting hypothesis above fails after every base change
 when \(D<0,\ D\equiv1\bmod8\). Here is a different finiteness
 argument. It uses results of the October 2026 preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
-abbreviated FM. Use the one-place classical completion input on
-pp. 27–28 and the [integral comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
+abbreviated FM. Use the [one-place completion argument and integral comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
 For propagation we use the [direct argument](HECKE_WATKINS_ADDITIVE.md#transfer-at-a-supported-curve).
 The characteristic-zero conclusion retains the dependencies
 of FM Theorem 1.1.
