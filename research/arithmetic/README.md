@@ -3769,6 +3769,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Positive proportions of unramified and ramified local fields in level one | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
 | Residual factors of normalized T₂ eigenvalues and sharp first weights | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
 | Degree tails, dyadic limits and the averaged residue law | Internal result | proved | [Source](BUZZARD_FIELD_DENSITY.md) |
+| Strong eigenform finiteness for very generic reducible local systems | Internal result | proved | [Source](KRW_VERY_GENERIC.md) |
+| Integral slope projectors at arbitrary multiplicity | Internal result | proved | [Source](KRW_VERY_GENERIC.md) |
 | Strong eigenform finiteness at two in level one | Internal result | proved | [Source](KRW_TWO.md) |
 | First full residue digits of both odd generators in QF3 | Internal result | proved | [Source](KRW_TWO.md) |
 | Prime-to-two systems modulo 512 and sharp weight bounds | Internal result | proved | [Source](KRW_TWO.md) |
@@ -3826,7 +3828,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 419 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 420 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4144,6 +4146,7 @@ Scope limits:
 - BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.
 - QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.
 - QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
+- KRG1 proves all-precision strong finiteness internally for p≥11 at fixed prime-to-p level under global absolute irreducibility and the very generic reducible local hypothesis (1). KRG2 bounds displaced blocks by 2Ms independently of slope. The unrestricted conjecture and independent review remain open.
 - KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 - KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.
 - GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
@@ -4458,6 +4461,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices.](MAEDA_PROJECTORS.md) — VERIFY-ARITH-MAEDA-PROJECTORS
 - **verification / open:** [Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.](MAEDA_DYADIC_EXPONENT.md) — VERIFY-ARITH-MAEDA-DYADIC-EXPONENT
 - **verification / open:** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](BUZZARD_SLOPES.md) — VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL
+- **verification / open:** [Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes.](KRW_VERY_GENERIC.md) — VERIFY-ARITH-KRW-VERY-GENERIC
 - **verification / open:** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](KRW_TWO.md) — VERIFY-ARITH-KRW-TWO
 - **verification / open:** [Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.](EIGENFORM_LIMIT.md) — VERIFY-ARITH-KRW-TWO-LIMIT
 - **verification / open:** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](GOUVEA_MAZUR.md) — VERIFY-ARITH-GOUVEA-MAZUR-TWO

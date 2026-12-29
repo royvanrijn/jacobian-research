@@ -185384,6 +185384,70 @@
           "verification_note": "Written proof. The finite hull and Fourier tests concern the input block statistics and do not certify convergence."
         },
         {
+          "id": "ARITH-KRW-VERY-GENERIC",
+          "title": "Strong eigenform finiteness for very generic reducible local systems",
+          "state": "proved",
+          "scope": "KRG1. For fixed p≥11, N prime to p and m≥1, full normalized Γ₁(N) cuspidal newform expansions are finite modulo the literal ideal p^m across all weights when the residual representation is absolutely irreducible globally and upper triangular at p with inertia exponents a+b+1,b and 2≤a≤p−5. Both extension types are allowed. Level seven gives unbounded finite slopes for each split p≥11 in Q(√−7).",
+          "canonical_source": "arithmetic/KRW_VERY_GENERIC.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+              "locator": "KRG1, Simultaneous approximation, The modular input, The full expansions and A fixed level for infinitely many primes"
+            }
+          ],
+          "verification_note": "Internal written proof. Independent review of the analytic transfer and modular application remains open. The bound is on approximating characters. No conclusion for the other residual cases.",
+          "bounds": [
+            {
+              "quantity": "degree of an approximating joint character over the fixed coefficient field",
+              "domain": "KRG2, integral centre in the progression, commuting integral G-endomorphisms on a finite slope prefix, total multiplicity M, literal precision m≥1",
+              "sense": "upper",
+              "expression": "4M·2^(4Mm)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-KRW-GENERIC-PROJECTORS",
+          "title": "Integral slope projectors at arbitrary multiplicity",
+          "state": "proved",
+          "scope": "KRG2. For p≥11, the compact G-module with M projective K-summands of the two weights (2), 2≤a≤p−5, has contractive finite slope cuts on the scaled Iwahori lattice at algebraic weights v(w)≥1. At displacement p^sη as in (3) the block dimension is ≤2Ms. For integral centres in the progression there are arbitrarily large common cuts with projector changes of valuation ≥s−1.",
+          "canonical_source": "arithmetic/KRW_VERY_GENERIC.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+              "locator": "KRG2, The lattice through Moving a cut, (4)–(16)"
+            }
+          ],
+          "verification_note": "Internal written proof using the primitive LTXZ all-minor estimates, projective envelopes and a choice of cuts avoiding discs. Independent mathematical review remains open.",
+          "bounds": [
+            {
+              "quantity": "dimension of a generalized finite-slope space at the displaced weight",
+              "domain": "KRG2, total K-multiplicity M, integral depth s≥2 with non-prime-field residue direction as in (3)",
+              "sense": "upper",
+              "expression": "2Ms"
+            }
+          ]
+        },
+        {
           "id": "ARITH-KRW-TWO-FINITENESS",
           "title": "Strong eigenform finiteness at two in level one",
           "state": "proved",
@@ -189110,6 +189174,12 @@
           "source": "arithmetic/BUZZARD_SLOPES.md"
         },
         {
+          "node": "VERIFY-ARITH-KRW-VERY-GENERIC",
+          "kind": "verification",
+          "question": "Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes.",
+          "source": "arithmetic/KRW_VERY_GENERIC.md"
+        },
+        {
           "node": "VERIFY-ARITH-KRW-TWO",
           "kind": "verification",
           "question": "Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.",
@@ -189688,6 +189758,7 @@
         "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.",
+        "KRG1 proves all-precision strong finiteness internally for p≥11 at fixed prime-to-p level under global absolute irreducibility and the very generic reducible local hypothesis (1). KRG2 bounds displaced blocks by 2Ms independently of slope. The unrestricted conjecture and independent review remain open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
@@ -190194,6 +190265,7 @@
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
         "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
+        "VERIFY-ARITH-KRW-VERY-GENERIC",
         "VERIFY-ARITH-KRW-TWO",
         "VERIFY-ARITH-KRW-TWO-LIMIT",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
@@ -555953,6 +556025,242 @@
         "next_action": "Have a specialist reconstruct (8)–(17), the protected cut and (18)–(28) before public announcement."
       },
       {
+        "id": "ARITH-KRW-GENERIC-MINORS",
+        "title": "Integral resolvent for a primitive module",
+        "scope": "The scaled basis realizes every normalized minor in LTXZ. The adjugate on any circle avoiding the ghost slopes has norm at most the determinant norm, uniformly in the cut. Integral G-endomorphisms have only finitely many matrix functions modulo any fixed precision.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "The lattice and From arbitrary minors to a resolvent, (4)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-GENERIC-TRANSFER",
+        "title": "Passage through the projective envelopes",
+        "scope": "For a compact G-module as in (2), a finite sum of unrestricted projective envelopes surjects onto H. The bounded Taylor coefficients of the primitive inverses act by backward shifts on sequences. This gives (7) for H and slope inclusion.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Passing to arbitrary multiplicity, (8)–(9)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-GENERIC-RANKS",
+        "title": "Ranks of the simultaneous spectral cuts",
+        "scope": "Every gap of the combined polygons yields a contraction with rank (11). The positive list has multiplicity M and the ordinary contributions are weighted separately.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Spectral cuts and their ranks, (10)–(11)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-GENERIC-SIMULTANEOUS",
+        "title": "Approximation of one joint character independently of slope",
+        "scope": "In KRG2 at an integral centre in the progression, simultaneous eigenvalues on any finite prefix for commuting integral G-endomorphisms agree modulo p^m with a single character on a displaced block. The joint degree over the fixed base is ≤4M·2^(4Mm) for that approximating character. Only finitely many reductions occur.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Simultaneous approximation, (17)–(20)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-GENERIC-MODULAR",
+        "title": "The two possible weights in localized homology",
+        "scope": "At N≥5 prime to p the full localized modular tower for (1) is K-projective with only weights (2), admits integral tame operators including the bad primes, and realizes the classical systems at Iwahori level. Finitely many such residual localizations occur.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "The modular input, items 1–3 and determinant twists"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-KRW-GENERIC-LEVEL-SEVEN",
+        "title": "Unbounded finite slopes in one residual system at level seven",
+        "scope": "For every split p≥11 in Q(√−7) the residual system of the fourth-power ideal character is absolutely irreducible globally, split locally with a=3, and supports level-seven newforms of unbounded finite Tₚ-slope. Infinitely many such primes exist.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "A fixed level for infinitely many primes, including the exclusion of slope (k−1)/2"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-GHOST",
+        "title": "Primitive local ghost theorem, all minors and vertex criteria",
+        "scope": "For p≥11 and 2≤a≤p−5, use LTXZ v4 §§2–5 on the normalized primitive module. Theorem 2.8 gives the polygon, (5.1.2), Theorem 5.2, Propositions 5.5(1), 4.7(1) bound normalized minors, and 2.11–2.22 give the degree lists, companion, vertex, dimension and spacing formulas.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "The lattice, (4)–(7), (11)–(14) and the last paragraph of the level-seven argument"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-SOCLE",
+        "title": "Simple quotients of compact induction in the interior range",
+        "scope": "For a weight of symmetric degree 2 through p−5 with central p normalized, the spherical quotient is absolutely irreducible. At zero eigenvalue it contains the second weight of (8) in Paškūnas §4. Otherwise (7) gives its principal series.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Passing to arbitrary multiplicity, spherical operator and the excluded second weight"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-ENVELOPES",
+        "title": "Unrestricted principal series envelopes and primitive specializations",
+        "scope": "CEGGPS Lemma 4.6 and Theorem 6.18 give essentiality and the unrestricted projective envelope. LTXZ §§7.14–7.16 and 7.21 give the K-projective model over two parameters after removing framing variables, with primitive specializations in the generic principal series case.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Passing to arbitrary multiplicity, construction of (8)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-COHOMOLOGY",
+        "title": "Classical Hecke actions on modular curve cohomology",
+        "scope": "Eichler–Shimura in Edixhoven §5.1 (5.1.3) and Andreatta–Iovita–Stevens Theorem 1.1 at tame and Iwahori levels. Use LTXZ §1.28 for the inverse double coset convention.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "The modular input, item 3"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-REDUCTION",
+        "title": "Residual inertia for eigenforms in weights 2 through p+1",
+        "scope": "For level prime to p, ordinarity gives inertia exponents 0,k−1 on semisimplification and nonordinarity gives irreducible local reduction in this weight range. Buzzard–Gee Theorem 1.2(2)–(3).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "The modular input, list of simple K-quotients"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-GENERIC-CM",
+        "title": "Conductor-one theta series of infinity type four",
+        "scope": "Schütt Theorem 1.4 gives a newform of weight five and level seven for the primitive fourth-power ideal character of Q(√−7).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "A fixed level for infinitely many primes, first paragraph"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-KRW-VERY-GENERIC",
+        "title": "Audit localized strong finiteness at very generic odd primes",
+        "scope": "Independently review KRG1 and KRG2. Check the normalization of all minors, projective envelopes and shift inversion, both companion counts, the rational functions on the punctured disc, joint characters and the modular tower conventions including the bad primes.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/KRW_VERY_GENERIC.md",
+            "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+            "locator": "Scope of review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (6)–(11) from the primitive inputs, then check (12)–(20) and the localized homology comparison against classical Hecke operators."
+      },
+      {
         "id": "ARITH-KRW-TWO-INTERPOLATION",
         "title": "Integral interpolation of all odd operators",
         "scope": "For both e, (3) has mixed differences bounded by (4). The operators on c₀ have (5) over unramified integral parameters and only finitely many whole functions occur at any fixed precision.",
@@ -861422,6 +861730,132 @@
         }
       },
       {
+        "id": "RULE-ARITH-KRW-GENERIC-MINORS",
+        "premises": [
+          "EXT-ARITH-KRW-GENERIC-GHOST"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-MINORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "The lattice and From arbitrary minors to a resolvent, (4)–(7)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-TRANSFER",
+        "premises": [
+          "ARITH-KRW-GENERIC-MINORS",
+          "EXT-ARITH-KRW-GENERIC-SOCLE",
+          "EXT-ARITH-KRW-GENERIC-ENVELOPES"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "Passing to arbitrary multiplicity, (8)–(9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-RANKS",
+        "premises": [
+          "ARITH-KRW-GENERIC-TRANSFER",
+          "EXT-ARITH-KRW-GENERIC-GHOST"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-RANKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "Spectral cuts and their ranks, (10)–(11)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-SIMULTANEOUS",
+        "premises": [
+          "ARITH-KRW-GENERIC-PROJECTORS",
+          "ARITH-KRW-GENERIC-MINORS"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-SIMULTANEOUS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "Simultaneous approximation, (17)–(20)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-MODULAR",
+        "premises": [
+          "EXT-ARITH-KRW-GENERIC-COHOMOLOGY",
+          "EXT-ARITH-KRW-GENERIC-REDUCTION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-MODULAR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "The modular input, items 1–3 and determinant twists"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-LEVEL-SEVEN",
+        "premises": [
+          "ARITH-KRW-GENERIC-MODULAR",
+          "ARITH-KRW-GENERIC-TRANSFER",
+          "EXT-ARITH-KRW-GENERIC-GHOST",
+          "EXT-ARITH-KRW-GENERIC-CM",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-LEVEL-SEVEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "A fixed level for infinitely many primes, including the exclusion of slope (k−1)/2"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-VERY-GENERIC",
+        "premises": [
+          "ARITH-KRW-GENERIC-SIMULTANEOUS",
+          "ARITH-KRW-GENERIC-MODULAR",
+          "ARITH-KRW-GENERIC-LEVEL-SEVEN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-KRW-VERY-GENERIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "KRG1, Simultaneous approximation, The modular input, The full expansions and A fixed level for infinitely many primes"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-GENERIC-PROJECTORS",
+        "premises": [
+          "ARITH-KRW-GENERIC-RANKS",
+          "EXT-ARITH-KRW-GENERIC-GHOST"
+        ],
+        "conclusion": "ARITH-KRW-GENERIC-PROJECTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "locator": "KRG2, The lattice through Moving a cut, (4)–(16)"
+        }
+      },
+      {
         "id": "RULE-ARITH-KRW-TWO-INTERPOLATION",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION"
@@ -1002432,6 +1002866,14 @@
                 "EXT-HECKE-WATKINS-CM-CHARACTERS",
                 "ARITH-HECKE-WATKINS-WEIGHT-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "A fixed level for infinitely many primes, Theorem 1.4 with infinity type four",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-CM"
+              ]
             }
           ]
         },
@@ -1010194,6 +1010636,117 @@
           ]
         },
         {
+          "id": "REF-ARITH-KRW-GENERIC-PASKUNAS",
+          "title": "Extensions for supersingular representations of GL2(Qp)",
+          "citation": "V. Paškūnas, arXiv:0710.1053v3, §4, Definition 4.2 and (7)–(8).",
+          "resource_type": "paper",
+          "urls": [
+            "https://arxiv.org/pdf/0710.1053#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Checked the principal series parameters and the supersingular companion weight in the nonexceptional range.",
+          "uses": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "Passing to arbitrary multiplicity, simple submodules",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-SOCLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-GENERIC-CEGGPS",
+          "title": "Patching and the p-adic Langlands program for GL2(Qp)",
+          "citation": "A. Caraiani, M. Emerton, T. Gee, D. Geraghty, V. Paškūnas and S. W. Shin, arXiv:1609.06902v2, Assumption 2.2, Lemma 4.6 and Theorem 6.18.",
+          "resource_type": "paper",
+          "urls": [
+            "https://arxiv.org/pdf/1609.06902#page=18",
+            "https://arxiv.org/pdf/1609.06902#page=34"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the essential socle lemma and the passage to the unrestricted projective envelope using the universal twist. The auxiliary extension has scalar endomorphisms and nonexceptional ratio.",
+          "uses": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "Passing to arbitrary multiplicity, construction of (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-ENVELOPES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-GENERIC-EDIXHOVEN",
+          "title": "Comparison of integral structures on spaces of modular forms of weight two, and computation of spaces of forms mod 2 of weight one",
+          "citation": "B. Edixhoven, arXiv:math/0312019v1, §5.1, (5.1.3).",
+          "resource_type": "paper",
+          "urls": [
+            "https://arxiv.org/pdf/math/0312019#page=20"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the characteristic-zero parabolic cohomology and cusp form comparison. Only the characteristic-zero comparison is used.",
+          "uses": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "The modular input, item 3, tame level",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-COHOMOLOGY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-GENERIC-AIS",
+          "title": "Overconvergent Eichler-Shimura isomorphisms",
+          "citation": "F. Andreatta, A. Iovita and G. Stevens, arXiv:1303.4878v1, Theorem 1.1.",
+          "resource_type": "paper",
+          "urls": [
+            "https://arxiv.org/pdf/1303.4878#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the classical Eichler–Shimura isomorphism at Iwahori level with the two characteristic-zero summands and the Hecke action.",
+          "uses": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "The modular input, item 3, Iwahori level",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-COHOMOLOGY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KRW-GENERIC-BUZZARD-GEE",
+          "title": "Explicit reduction modulo p of certain 2-dimensional crystalline representations",
+          "citation": "K. Buzzard and T. Gee, 20 February 2009, Theorem 1.2(2)–(3).",
+          "resource_type": "paper",
+          "urls": [
+            "https://www.ma.imperial.ac.uk/~tsg/Index_files/slopes.pdf#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Checked the ordinary and nonordinary alternatives including weight p+1 and the prime-to-p level hypothesis.",
+          "uses": [
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "The modular input, residual inertia",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-REDUCTION"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ARITH-KRW-CONJECTURE",
           "title": "On certain finiteness questions in the arithmetic of modular forms",
           "citation": "I. Kiming, N. Rustom and G. Wiese, arXiv:1408.3249v4, §§1.1–1.2, Definition 1 and Conjecture 1.",
@@ -1010220,6 +1010773,14 @@
               "nodes": [
                 "ARITH-BUZZARD-FIELD-PROPORTIONS",
                 "ARITH-BUZZARD-UNIT-RESIDUES"
+              ]
+            },
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "KRG1, Definition 1 and §§1.2–1.3, comparison of precisions and consequences",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-VERY-GENERIC"
               ]
             }
           ]
@@ -1010339,13 +1010900,17 @@
         {
           "id": "REF-ARITH-BC-LTXZ",
           "title": "Slopes of modular forms and geometry of eigencurves",
-          "citation": "R. Liu, N. X. Truong, L. Xiao and B. Zhao, arXiv:2302.07697v4, Theorem 1.3 and §6, Lemmas 6.2 and 6.4. Also Theorems 1.19 and 8.10.",
+          "citation": "R. Liu, N. X. Truong, L. Xiao and B. Zhao, arXiv:2302.07697v4, Theorem 1.3 and §6, Lemmas 6.2 and 6.4. Also Theorems 1.19 and 8.10. For KRG1–KRG2 see §1.28, §§2.2–2.22, Propositions 4.1 and 4.7, Theorem 5.2, Proposition 5.5, §§7.14–7.16, 7.21 and Example 8.4.",
           "urls": [
-            "https://arxiv.org/pdf/2302.07697"
+            "https://arxiv.org/pdf/2302.07697",
+            "https://arxiv.org/pdf/2302.07697#page=54",
+            "https://arxiv.org/pdf/2302.07697#page=90",
+            "https://arxiv.org/pdf/2302.07697#page=28",
+            "https://arxiv.org/pdf/2302.07697#page=99"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Compared the p≥11 genericity hypotheses and the Atkin–Lehner cofactor expansion. The result at two uses its own trace and residues. Checked Theorems 1.19 and 8.10 on localized stability through m−4, p≥11.",
+          "verification_basis": "Compared the p≥11 genericity hypotheses and the Atkin–Lehner cofactor expansion. The result at two uses its own trace and residues. Checked Theorems 1.19 and 8.10 on localized stability through m−4, p≥11. Inspected the primitive normalization, arbitrary row and column estimates, companion and vertex criteria, envelope and specialization statements. The transfer to H and the modular tower argument are proved separately in KRG2 and KRG1.",
           "local_sources": [],
           "uses": [
             {
@@ -1010380,6 +1010945,16 @@
                 "ARITH-SPECTRAL-TWO-ADJACENT",
                 "ARITH-SPECTRAL-TWO-FACTORS",
                 "ARITH-SPECTRAL-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/KRW_VERY_GENERIC.md",
+              "locator": "KRG2, (4)–(16), The modular input and A fixed level for infinitely many primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-GENERIC-GHOST",
+                "EXT-ARITH-KRW-GENERIC-ENVELOPES",
+                "EXT-ARITH-KRW-GENERIC-COHOMOLOGY"
               ]
             }
           ]
@@ -1387003,6 +1387578,56 @@
           "gaps": [],
           "statements": [],
           "explanation": "Finite Fourier, hull, isolated factor and reflected prefix controls. Uses the pinned QF2 routines."
+        },
+        {
+          "path": "arithmetic/KRW_VERY_GENERIC.md",
+          "sha256": "5b94805369f4402a6c858328e9341d3bc40ef4e795ee0097eb2d8609806880da",
+          "role": "proof",
+          "claims": [
+            "ARITH-KRW-VERY-GENERIC",
+            "ARITH-KRW-GENERIC-PROJECTORS",
+            "ARITH-KRW-GENERIC-MINORS",
+            "ARITH-KRW-GENERIC-TRANSFER",
+            "ARITH-KRW-GENERIC-RANKS",
+            "ARITH-KRW-GENERIC-SIMULTANEOUS",
+            "ARITH-KRW-GENERIC-MODULAR",
+            "ARITH-KRW-GENERIC-LEVEL-SEVEN"
+          ],
+          "dependencies": [
+            "EXT-ARITH-KRW-GENERIC-GHOST",
+            "EXT-ARITH-KRW-GENERIC-SOCLE",
+            "EXT-ARITH-KRW-GENERIC-ENVELOPES",
+            "EXT-ARITH-KRW-GENERIC-COHOMOLOGY",
+            "EXT-ARITH-KRW-GENERIC-REDUCTION",
+            "EXT-ARITH-KRW-GENERIC-CM",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-KRW-VERY-GENERIC"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem KRG1 (Localized strong finiteness).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem KRG1 (Localized strong finiteness).",
+              "nodes": [
+                "ARITH-KRW-VERY-GENERIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KRG2 (Integral slope projections).",
+              "kind": "theorem",
+              "line": 61,
+              "title": "Theorem KRG2 (Integral slope projections).",
+              "nodes": [
+                "ARITH-KRW-GENERIC-PROJECTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The primitive all-minor estimate controls the resolvent. Transfer and comparison of selected cuts give simultaneous approximation and the full expansions. The level-seven family tests unbounded slopes."
         },
         {
           "path": "arithmetic/KRW_TWO.md",
