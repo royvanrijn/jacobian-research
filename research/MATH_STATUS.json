@@ -99353,6 +99353,27 @@
           "graph_scope_note": "Graph conclusion is exactly the stated scoped result, including a partial formalization or proved reduction where recorded. It does not assert a full conjecture. Source proof imports remain partially expanded."
         },
         {
+          "id": "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY",
+          "title": "Universal Keller-fibre multiplicity at fixed algebra and degree",
+          "state": "proved",
+          "scope": "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization.",
+          "canonical_source": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "checker": "arithmetic/verify_universal_keller_multiplicity.py",
+          "artifact_hash": "sha256:22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+          "evidence": [
+            "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+            "arithmetic/verify_universal_keller_multiplicity.py"
+          ],
+          "proof_type": "written proof with symbolic regression checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof and exact symbolic regressions. The geometric separation is proved in the note. Section 5 corrects the archived affine residue-degree count. No priority claim or external review.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization."
+        },
+        {
           "id": "ARITHMETIC-FIXED-MAP-HASSE-FAILURES",
           "title": "Quantitative Hasse-Principle Failures in the Fibers of a Fixed Keller Map",
           "state": "proved",
@@ -190974,7 +190995,8 @@
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
-        "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim."
+        "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
+        "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -564462,6 +564484,98 @@
             "locator": "Sections 1 and 4, extra gain (11)"
           }
         ]
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+        "title": "Polynomial construction and common full-degree Keller fibres",
+        "scope": "For a characteristic-zero field and the degree N>=3 seed of Section 1 with nonzero g1, g3 and gN, all allowed corrections give determinant one, generic degree N and the same map above P=1. For nonzero P the root algebra localized at the derivative describes the fibre. A squarefree translated presentation gives the full prescribed fibre.",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+            "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+            "locator": "Section 1, monogenic presentation, Jacobian, localization and common plane"
+          },
+          {
+            "path": "arithmetic/verify_universal_keller_multiplicity.py",
+            "sha256": "22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+            "locator": "check_family, source, inverse and fixed algebra checks"
+          }
+        ],
+        "assessment": "Written proof with finite algebra checks. Standard algebraic facts are used directly."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-KELLER-MULTIPLICITY-DIVISORS",
+        "title": "Divisors with deficient geometric fibres",
+        "scope": "For the Section 1 families over an algebraic closure the divisors in the closure of targets with fewer than N points are one irreducible surface meeting all the vertical components, the planes at nonzero leading-coefficient roots, and P=0 exactly for N>=4. Identity stabilization preserves their incidences.",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+            "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+            "locator": "Section 2, characterization by simple roots and the two charts at zero"
+          },
+          {
+            "path": "arithmetic/verify_universal_keller_multiplicity.py",
+            "sha256": "22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+            "locator": "check_family, boundary substitution and repeated-root identities"
+          }
+        ],
+        "assessment": "Written proof with finite algebra checks. Standard algebraic facts are used directly."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-KELLER-MULTIPLICITY-SEQUENCES",
+        "title": "Stable separation for the cubic lifts and common power shifts",
+        "scope": "For the Section 1 families with all g_j nonzero for j>=3, the cubic lift n>=4 has n deficient divisors and the power shift m>=0 in each rank N>=4 has intrinsic normalized Newton area 2N-3+(N-2)m. These distinguish the respective parameters over the algebraic closure after stabilization.",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+            "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+            "locator": "Section 4, divisor count, normalization, relative differentials and unit lattice"
+          },
+          {
+            "path": "arithmetic/verify_universal_keller_multiplicity.py",
+            "sha256": "22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+            "locator": "check_family and check_parameters, cubic and power-shift tests"
+          }
+        ],
+        "assessment": "Written proof with finite algebra checks. Standard algebraic facts are used directly."
+      },
+      {
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "origin": "internal",
+        "kind": "claim",
+        "status": "proved",
+        "id": "ARITH-KELLER-MULTIPLICITY-RESIDUE",
+        "title": "Residual factor over the generic discriminant",
+        "scope": "For power shifts in rank N>=4 over an algebraically closed characteristic-zero constant field k, the factor remaining after the marked double root is irreducible of degree N-2 over k(P,r). The quintic zero-plane example also exhibits nonsplitting over Q(B,C).",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+            "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+            "locator": "Section 5, reciprocal Eisenstein argument and quartic and quintic examples"
+          },
+          {
+            "path": "arithmetic/verify_universal_keller_multiplicity.py",
+            "sha256": "22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+            "locator": "check_splitting, residual discriminant and zero-plane face"
+          }
+        ],
+        "assessment": "Written proof with finite algebra checks. Standard algebraic facts are used directly."
       }
     ],
     "implications": [
@@ -869700,6 +869814,69 @@
         },
         "dependency_coverage": "partial",
         "assessment": "Only conditional on the open one-sided estimate. No implication to the full asymptotic."
+      },
+      {
+        "id": "KELLER-DIVISORS-FROM-RECONSTRUCTION",
+        "premises": [
+          "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION"
+        ],
+        "conclusion": "ARITH-KELLER-MULTIPLICITY-DIVISORS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+          "locator": "Section 2, equation (1) and the missing chart at P=0"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "The inverse root scheme gives the deficient set off the exceptional planes. Direct substitution handles the remaining chart."
+      },
+      {
+        "id": "KELLER-MULTIPLICITY-FROM-THREE-PLANES",
+        "premises": [
+          "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+          "ARITH-KELLER-MULTIPLICITY-DIVISORS"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+          "locator": "Section 3, unique reducible source slice and root sum of the three vertical planes"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "The source determines the origin and the three nonzero roots fix the scale, even after adjoining identities. Counting polynomial maps gives the upper bound."
+      },
+      {
+        "id": "KELLER-SEQUENCES-FROM-DIVISORS",
+        "premises": [
+          "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+          "ARITH-KELLER-MULTIPLICITY-DIVISORS"
+        ],
+        "conclusion": "ARITH-KELLER-MULTIPLICITY-SEQUENCES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+          "locator": "Section 4, cubic count and intrinsic normalization of the nonnormal component"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "The plane is normal. The relative Fitting ideal on the other component recovers the shift without any splitting hypothesis."
+      },
+      {
+        "id": "KELLER-RESIDUE-FROM-PARAMETRIZATION",
+        "premises": [
+          "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+          "ARITH-KELLER-MULTIPLICITY-DIVISORS"
+        ],
+        "conclusion": "ARITH-KELLER-MULTIPLICITY-RESIDUE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+          "locator": "Sections 4–5, image field of (1) and reciprocal Eisenstein criterion"
+        },
+        "dependency_coverage": "partial",
+        "assessment": "The generic parameter r belongs to the discriminant function field. The residual constant coefficient has a simple pole."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -881363,6 +881540,15 @@
               "locator": "bibitem Ulam (line 33)",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+              "locator": "Section 6, coefficient specialization of Theorem 5.2, equation (10), pp. 6–7",
+              "role": "context",
+              "nodes": [
+                "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+                "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -1399923,6 +1400109,79 @@
           "statements": [],
           "role": "reference",
           "explanation": "Direct envelope comparison with the surviving fifth cell."
+        },
+        {
+          "path": "arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md",
+          "sha256": "862821193bd72e5b05d5b9551ed57ada7a52f7a4f32005d6ca7a23ae3963cce5",
+          "claims": [
+            "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY",
+            "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+            "ARITH-KELLER-MULTIPLICITY-DIVISORS",
+            "ARITH-KELLER-MULTIPLICITY-SEQUENCES",
+            "ARITH-KELLER-MULTIPLICITY-RESIDUE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (fixed algebra, maximal multiplicity).** Let $K$ be a field of",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (fixed algebra, maximal multiplicity).** Let $K$ be a field of",
+              "nodes": [
+                "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (reconstruction).** The determinant of $F$ is one and its generic",
+              "kind": "lemma",
+              "line": 57,
+              "title": "Lemma (reconstruction).** The determinant of $F$ is one and its generic",
+              "nodes": [
+                "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (deficient fibres).** Write $L(P)=[S^N]H$. The divisorial",
+              "kind": "lemma",
+              "line": 108,
+              "title": "Lemma (deficient fibres).** Write $L(P)=[S^N]H$. The divisorial",
+              "nodes": [
+                "ARITH-KELLER-MULTIPLICITY-DIVISORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (historical families).** The cubic lifts indexed by $n\\ge4$",
+              "kind": "proposition",
+              "line": 192,
+              "title": "Proposition (historical families).** The cubic lifts indexed by $n\\ge4$",
+              "nodes": [
+                "ARITH-KELLER-MULTIPLICITY-SEQUENCES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Fixed fibre and cardinality proof, original sequences and corrected splitting argument."
+        },
+        {
+          "path": "arithmetic/verify_universal_keller_multiplicity.py",
+          "sha256": "22809b147c715b436a4153d7583cc7ca4f2ff6494dc7854aa8bc2e70a12b2b11",
+          "claims": [
+            "ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY",
+            "ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION",
+            "ARITH-KELLER-MULTIPLICITY-DIVISORS",
+            "ARITH-KELLER-MULTIPLICITY-SEQUENCES",
+            "ARITH-KELLER-MULTIPLICITY-RESIDUE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact symbolic identities for representative maps, the parameter polynomial, Newton area and both nonsplitting examples."
         }
       ]
     },

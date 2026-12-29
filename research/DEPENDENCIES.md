@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24198 claim/source nodes, 19119 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 977; proved: 22904.
+The graph contains 24203 claim/source nodes, 19123 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 977; proved: 22909.
 
 The complete endpoint inventory contains 1183 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9733,9 +9733,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.
 
+**Authored scope assessment:** For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
+| [ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY](arithmetic/UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md) | proved | partial | none in declared routes |
 | [ARITHMETIC-FIXED-MAP-HASSE-FAILURES](../unpublished/fixed-map-hasse-failures/main.tex) | proved | partial | none in declared routes |
 | [ARITH-FIXED-MAP-HASSE-SUMSETS](arithmetic/FIXED_MAP_HASSE_SUMSETS.md) | proved | complete | none in declared routes |
 | [ARITH-FIXED-MAP-CONSECUTIVE-HASSE-FAILURES](arithmetic/FIXED_MAP_CONSECUTIVE_HASSE_FAILURES.md) | proved | complete | none in declared routes |
@@ -14667,7 +14670,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9124 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9129 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

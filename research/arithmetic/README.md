@@ -9,6 +9,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Current result | Evidence / publication | Graph status | Main source |
 |---|---|---|---|
 | Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber | Unpublished; independent review pending | proved | [Source](../../unpublished/common-arithmetic-fibers/README.md) |
+| Universal Keller-fibre multiplicity at fixed algebra and degree | Internal result | proved | [Source](UNIVERSAL_KELLER_FIBER_MULTIPLICITY.md) |
 | Quantitative Hasse-Principle Failures in the Fibers of a Fixed Keller Map | Unpublished; independent review pending | proved | [Source](../../unpublished/fixed-map-hasse-failures/README.md) |
 | Binary sums of Hasse-failing fibre parameters on one fixed Keller line | Internal result | proved | [Source](FIXED_MAP_HASSE_SUMSETS.md) |
 | Consecutive Hasse failures on one fixed Keller line | Internal result | proved | [Source](FIXED_MAP_CONSECUTIVE_HASSE_FAILURES.md) |
@@ -4184,6 +4185,7 @@ Scope limits:
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 - For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.
+- For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 
 Tracked obligations (computed states):
 

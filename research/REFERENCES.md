@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-327 scoped comparisons name 890 DAG nodes, including 396 of 8799 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+327 scoped comparisons name 890 DAG nodes, including 396 of 8800 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -393,7 +393,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A convex approach to minimal partitions](https://cvg.cit.tum.de/_media/spezial/bib/chambolle_et_al_siims12.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-PAIRED-POLAR-TRIANGLE |
 | [A counterexample to Plurality is Stablest for many candidates](https://hexagonmath.org/pdf/2612.05022v2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-PIS-ZHANG-YANG-MANY-LABEL-VOTING, PIS-MANY-LABEL-DETERMINISTIC-COUNTEREXAMPLES, PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES |
 | [A counterexample to the Gouvêa–Mazur conjecture](https://www.numdam.org/item/10.1016/j.crma.2004.03.016.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GOUVEA-MAZUR-TWO |
-| [A counterexample to the Jacobian conjecture](https://www.ulam.ai/research/jacobian.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 11 uses;  |
+| [A counterexample to the Jacobian conjecture](https://www.ulam.ai/research/jacobian.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 12 uses; ARITH-KELLER-MULTIPLICITY-RECONSTRUCTION, ARITH-UNIVERSAL-KELLER-FIBER-MULTIPLICITY |
 | [A counterexample to the Pellian equation conjecture of Mordell](https://arxiv.org/pdf/2402.09827) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ERDOS-364-PELL-MINIMAL-REPAIR |
 | [A Course in Arithmetic](https://doi.org/10.1007/978-1-4684-9884-4) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL, CM-RM-SPLIT-DISCRIMINANT-COFACTOR-VARYING-QUADRATIC-NORM |
 | [A criterion for the algebraic independence of values of a class of hypergeometric E-functions](https://doi.org/10.1070/SM1991v069n01ABEH002113) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-SALIKHOV-HYPERGEOMETRIC-E-FUNCTION-INDEPENDENCE, FACT-EIT-VI-SIMPLEX-MONOMIAL-INDEPENDENCE |
