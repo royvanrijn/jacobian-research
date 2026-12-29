@@ -185026,6 +185026,180 @@
             }
           ],
           "verification_note": "Direct group argument using the product J_1 J_2 J_3 and separate variation. No restriction on an individual prime beyond the stated congruence, and no conclusion about exact cancellation among survivors."
+        },
+        {
+          "id": "ARITH-WEIL-ROOT-CURVE",
+          "title": "The root quotient and exact pushforward lattices at seven",
+          "state": "proved",
+          "scope": "On a very general complex W9 cover with very general matched eightfold A, the root curve D of genus 1675 gives a quotient β of JD surjective on first homology at 7. The ℤ₇-span of dimension-d cycle pushforwards for 0≤d≤8 is precisely 7ᵈ times the divided polarization line plus 7⁸ times the Weil plane for d=4, even allowing Hodge homology on all products of intermediate Jacobians. The map D⁽⁸⁾→A has degree of valuation eight and attains the full four-cycle image.",
+          "canonical_source": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "checker": "arithmetic/check_weil_root_images.py",
+          "artifact_hash": "sha256:35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+          "evidence": [
+            "arithmetic/check_weil_root_images.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+              "locator": "W18 (25)–(30), mixed tests, the root quotient and all summands"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "Closure of the scaled root orbit, fixed counts, genus, rank and every entry of the trace matrix product"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection word evaluation and subtraction"
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+              "locator": "W13–W17, (18), (21), individual pairings and signed Hilbert transport"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+              "locator": "W6, Abel integration, local marking and the level moduli component"
+            }
+          ],
+          "verification_note": "Internal proof and finite replay. The checker verifies the W18 root orbit and trace map only. It does not check the geometry, the rank of a candidate fourfold or the optimal exponent."
+        },
+        {
+          "id": "ARITH-WEIL-HOMOLOGY-RANK",
+          "title": "An exact first homology formula for the optimal exponent at seven",
+          "state": "proved",
+          "scope": "On the very general W18 Jacobian the least e≥0 clearing the joint middle lattice by 7ᵉ at 7 everywhere on the fixed complex WT5 eightfold domain is min(ν−8+r) over irreducible fourfolds, with ν the pulled Weil pairing valuation and r the smooth-locus homology rank modulo 7 on the chosen summand. The eight cover steps each cost zero or one in valuation. The integral Hodge minimum stays eight. Whether e<8 remains open.",
+          "canonical_source": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "checker": "arithmetic/check_weil_root_images.py",
+          "artifact_hash": "sha256:35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+          "evidence": [
+            "arithmetic/check_weil_root_images.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+              "locator": "W20 (33)–(37), covering components, the lift of the adjoint and the integral index refinement"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "Closure of the scaled root orbit, fixed counts, genus, rank and every entry of the trace matrix product"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection word evaluation and subtraction"
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+              "locator": "W13–W17, (18), (21), individual pairings and signed Hilbert transport"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+              "locator": "W6, Abel integration, local marking and the level moduli component"
+            }
+          ],
+          "verification_note": "Internal proof and finite replay. The checker verifies the W18 root orbit and trace map only. It does not check the geometry, the rank of a candidate fourfold or the optimal exponent."
+        },
+        {
+          "id": "ARITH-WEIL-SMOOTH-THETA",
+          "title": "One smooth fourfold for the labelled homomorphism theta coefficients",
+          "state": "proved",
+          "scope": "At every complex period of the fixed WT5 eightfold domain one smooth irreducible fourfold gives, by the two differences of three norm-one labels in (40), a ℤ[1/6]-basis of 7ᵉ times the integral Weil plane, the full algebraic part over this ring on a very general fibre. Here e is the undetermined optimum in W20. Existence also holds for exponent eight and relatively after finite étale base change on a dense open in level moduli.",
+          "canonical_source": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "checker": "arithmetic/check_weil_root_images.py",
+          "artifact_hash": "sha256:35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+          "evidence": [
+            "arithmetic/check_weil_root_images.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+              "locator": "W22 (40), preserving the exceptional component, generation by two label differences and relative smooth input"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "Closure of the scaled root orbit, fixed counts, genus, rank and every entry of the trace matrix product"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection word evaluation and subtraction"
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+              "locator": "W13–W17, (18), (21), individual pairings and signed Hilbert transport"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+              "locator": "W6, Abel integration, local marking and the level moduli component"
+            }
+          ],
+          "verification_note": "Internal proof and finite replay. The checker verifies the W18 root orbit and trace map only. It does not check the geometry, the rank of a candidate fourfold or the optimal exponent."
         }
       ],
       "open_questions": [
@@ -186851,7 +187025,7 @@
           "node": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
           "kind": "mathematical",
           "question": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
-          "source": "arithmetic/WEIL_DESCENT.md"
+          "source": "arithmetic/WEIL_ROOT_IMAGES.md"
         },
         {
           "node": "VERIFY-ARITH-WEIL-PRYM",
@@ -186930,6 +187104,12 @@
           "kind": "mathematical",
           "question": "Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.",
           "source": "arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-ROOT-IMAGES",
+          "kind": "verification",
+          "question": "Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.",
+          "source": "arithmetic/WEIL_ROOT_IMAGES.md"
         }
       ],
       "scope_notes": [
@@ -187234,7 +187414,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 255/256 of primes left by 691 and 2^14 in relative natural density. The proof uses the comparison with τ(p). Subsequent bits vary independently of the count at each fixed dyadic precision. Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR9 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least eight. General later steps and specialization jumps remain open.",
@@ -187742,7 +187922,8 @@
         "VERIFY-ARITH-WEIL-PRYM",
         "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
         "VERIFY-ARITH-WEIL-EIGHT-SYLOW",
-        "VERIFY-ARITH-WEIL-SEVEN-DESCENT"
+        "VERIFY-ARITH-WEIL-SEVEN-DESCENT",
+        "VERIFY-ARITH-WEIL-ROOT-IMAGES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -554063,10 +554244,15 @@
             "path": "arithmetic/WEIL_DESCENT.md",
             "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
             "locator": "W13, W14 and W17 (23), obstruction and image degrees at 7"
+          },
+          {
+            "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+            "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+            "locator": "W20 (33)–(37), W22 (40) and Checks and unresolved step"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "At 7 direct Hodge correspondences cannot improve the primitive W10 input on a very general cover. Seek a sharp fourfold in J¹² for (23) of generic degree divisible by 7 onto its image. Valuation eight is equivalent to full algebraicity at 7. The questions at 2 and 3 remain."
+        "next_action": "At 7 find an irreducible fourfold in JD with ν+r<16 in W20, or prove none exists. For ν=8 this asks for a missing direction on first homology modulo 7. W21 gives sharp examples with full image. The questions at 2 and 3 remain."
       },
       {
         "id": "VERIFY-ARITH-WEIL-PRYM",
@@ -555106,6 +555292,92 @@
             "locator": "Lemma B4, (7)"
           }
         ]
+      },
+      {
+        "id": "EXT-WEIL-LOCALIZED-CHERN",
+        "title": "Localized Chern classes of a regular immersion in codimension four",
+        "scope": "For a regular closed immersion of codimension four in a smooth quasi-compact complex variety, the first three localized Chern classes of its structure sheaf on the fundamental cycle vanish and the fourth is −6 times its cycle. Pushforward gives the ambient Chern classes by Stacks tags 0FEH and 0FB1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+            "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+            "locator": "W21, Moving a codimension-four class, restricting to the regular immersion and localizing back"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-WEIL-ROOT-DEGREE",
+        "title": "The symmetric power degree test",
+        "scope": "For the very general W18 quotient q there exist irreducible fourfolds in D⁽⁸⁾ with pushed Weil valuation eight. Their reduced images satisfy both inequalities of (31), and degree valuation eight for one such fourfold is equivalent to full algebraicity at 7 throughout the fixed WT5 eightfold domain.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+            "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+            "locator": "W19 (31)–(32), tests on the reduced image and translation to the finite étale locus"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-SHARP-SMOOTH",
+        "title": "Smooth sharp fourfolds and first homology under moving",
+        "scope": "On D⁽⁸⁾ of W18 there are smooth irreducible fourfolds birational onto their images with full first homology image at 7, mixed valuation four and both Weil valuations eight, with prescribed normalized unit residues to any fixed precision. Moving upstairs as in (39) preserves a specified first homology image modulo 7 and pushforward congruence, with a smooth birational model.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+            "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+            "locator": "W21 (38)–(39), virtual bundles, general sections, connected lifts and ordered pairs"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-ROOT-IMAGES",
+        "title": "Independent review of the root curve and labelled smooth input",
+        "scope": "Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+            "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+            "locator": "Checks and unresolved step"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "Closure of the scaled root orbit, fixed counts, genus, rank and every entry of the trace matrix product"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection word evaluation and subtraction"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct the integral coefficient inclusion and the two directions of (33), then verify the Chern class and general sections arguments, including the passage to a family."
       }
     ],
     "implications": [
@@ -856664,6 +856936,97 @@
           "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
           "locator": "B2, joint trace variations, the first eight bits, independent lifts thereafter and odd cyclotomic disjointness"
         }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-ROOT-CURVE",
+        "premises": [
+          "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-SEVEN-SEPARATION",
+          "ARITH-WEIL-SEVEN-INDEX",
+          "ARITH-WEIL-REFLECTION-LOCAL",
+          "ARITH-WEIL-EIGHT-SYLOW",
+          "ARITH-WEIL-EIGHT-TRANSFER",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+          "EXT-RIEMANN-HURWITZ-CHAR0-CURVES"
+        ],
+        "conclusion": "ARITH-WEIL-ROOT-CURVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "locator": "W18 (25)–(30), mixed tests, the root quotient and all summands"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-ROOT-DEGREE",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-SEVEN-IMAGE-DEGREE",
+          "ARITH-WEIL-EIGHT-SYLOW"
+        ],
+        "conclusion": "ARITH-WEIL-ROOT-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "locator": "W19 (31)–(32), tests on the reduced image and translation to the finite étale locus"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-HOMOLOGY-RANK",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-ROOT-DEGREE",
+          "ARITH-WEIL-SEVEN-IMAGE-DEGREE"
+        ],
+        "conclusion": "ARITH-WEIL-HOMOLOGY-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "locator": "W20 (33)–(37), covering components, the lift of the adjoint and the integral index refinement"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SHARP-SMOOTH",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-HOMOLOGY-RANK",
+          "EXT-WEIL-LOCALIZED-CHERN"
+        ],
+        "conclusion": "ARITH-WEIL-SHARP-SMOOTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "locator": "W21 (38)–(39), virtual bundles, general sections, connected lifts and ordered pairs"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SMOOTH-THETA",
+        "premises": [
+          "ARITH-WEIL-SHARP-SMOOTH",
+          "ARITH-WEIL-HOMOLOGY-RANK",
+          "ARITH-WEIL-ROOT-DEGREE",
+          "ARITH-WEIL-PRYM-THETA",
+          "ARITH-WEIL-EIGHT-SYLOW",
+          "ARITH-WEIL-EIGHT-TRANSFER",
+          "EXT-WEIL-LOCALIZED-CHERN"
+        ],
+        "conclusion": "ARITH-WEIL-SMOOTH-THETA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "locator": "W22 (40), preserving the exceptional component, generation by two label differences and relative smooth input"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -882541,6 +882904,15 @@
               "role": "context",
               "nodes": [
                 "HOPF-DZ-LOG-STABLE-FIELD-RIGIDITY"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "locator": "W18, genus of the degree-756 root curve with twenty inertia permutations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-RIEMANN-HURWITZ-CHAR0-CURVES",
+                "ARITH-WEIL-ROOT-CURVE"
               ]
             }
           ],
@@ -1003204,6 +1003576,14 @@
                 "ARITH-WEIL-SEVEN-CORRESPONDENCE",
                 "ARITH-WEIL-CLUSTER-MONODROMY"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "locator": "W18, Appendix A data of W9, normalized root orbit computed here",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-ROOT-CURVE"
+              ]
             }
           ]
         },
@@ -1003668,6 +1004048,30 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-NEWFORMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-CHERN",
+          "title": "Calculating some classes and localized Chern classes",
+          "citation": "The Stacks Project Authors, Chow Homology and Chern Classes, Lemma 42.55.4 (1)–(2) and Equation 42.50.2.1.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0FEH",
+            "https://stacks.math.columbia.edu/tag/0FB1"
+          ],
+          "resource_type": "web",
+          "verification": "source_read",
+          "verification_basis": "Checked the regular immersion and quasi-compactness hypotheses, the sign and factorial, and pushforward of the localized class. Apply on the smooth open and use Chow localization in codimensions at most four.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+              "locator": "W21, Moving a codimension-four class, and W22, keeping the exceptional component fixed",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-WEIL-LOCALIZED-CHERN",
+                "ARITH-WEIL-SHARP-SMOOTH",
+                "ARITH-WEIL-SMOOTH-THETA"
               ]
             }
           ]
@@ -1377812,7 +1378216,8 @@
             "ARITH-WEIL-EIGHT-TRANSFER",
             "ARITH-WEIL-REFLECTION-LOCAL",
             "ARITH-WEIL-CLUSTER-MONODROMY",
-            "ARITH-WEIL-SEVEN-SEPARATION"
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "ARITH-WEIL-ROOT-CURVE"
           ],
           "dependencies": [],
           "gaps": [
@@ -1378153,7 +1378558,8 @@
             "ARITH-WEIL-REFLECTION-LOCAL",
             "ARITH-WEIL-EIGHT-SYLOW",
             "ARITH-WEIL-CLUSTER-MONODROMY",
-            "ARITH-WEIL-SEVEN-SEPARATION"
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "ARITH-WEIL-ROOT-CURVE"
           ],
           "dependencies": [
             "ARITH-WEIL-REFLECTION-RANK"
@@ -1378756,6 +1379162,107 @@
           ],
           "statements": [],
           "explanation": "Finite inputs for the second-gain test, genus-four obstruction and full rank calculation."
+        },
+        {
+          "path": "arithmetic/WEIL_ROOT_IMAGES.md",
+          "sha256": "4bf9da1510f11bd6a360c519ef68c60b35e01eedb5747a24c6554f5ee5e1c37a",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-ROOT-DEGREE",
+            "ARITH-WEIL-HOMOLOGY-RANK",
+            "ARITH-WEIL-SHARP-SMOOTH",
+            "ARITH-WEIL-SMOOTH-THETA"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "ARITH-WEIL-SEVEN-INDEX",
+            "ARITH-WEIL-REFLECTION-LOCAL",
+            "ARITH-WEIL-EIGHT-SYLOW",
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-REFLECTION-RANK",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+            "EXT-RIEMANN-HURWITZ-CHAR0-CURVES",
+            "ARITH-WEIL-SEVEN-IMAGE-DEGREE",
+            "EXT-WEIL-LOCALIZED-CHERN",
+            "ARITH-WEIL-PRYM-THETA"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+            "VERIFY-ARITH-WEIL-ROOT-IMAGES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W18 (Exact pushforwards from one curve).",
+              "kind": "theorem",
+              "line": 45,
+              "title": "Theorem W18 (Exact pushforwards from one curve).",
+              "nodes": [
+                "ARITH-WEIL-ROOT-CURVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W19 (Degree and polarization tests).",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition W19 (Degree and polarization tests).",
+              "nodes": [
+                "ARITH-WEIL-ROOT-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem W20 (The optimal exponent by a rank test).",
+              "kind": "theorem",
+              "line": 292,
+              "title": "Theorem W20 (The optimal exponent by a rank test).",
+              "nodes": [
+                "ARITH-WEIL-HOMOLOGY-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W21 (Sharp smooth fourfolds of degree one).",
+              "kind": "proposition",
+              "line": 389,
+              "title": "Proposition W21 (Sharp smooth fourfolds of degree one).",
+              "nodes": [
+                "ARITH-WEIL-SHARP-SMOOTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem W22 (One smooth fourfold and three labels).",
+              "kind": "theorem",
+              "line": 536,
+              "title": "Theorem W22 (One smooth fourfold and three labels).",
+              "nodes": [
+                "ARITH-WEIL-SMOOTH-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "W18–W22 give the root Jacobian lattice, degree and rank tests, and a smooth fibre input for three labels. The optimal exponent remains open."
+        },
+        {
+          "path": "arithmetic/check_weil_root_images.py",
+          "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-ROOT-CURVE"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-REFLECTION-LOCAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-ROOT-IMAGES"
+          ],
+          "statements": [],
+          "explanation": "Closure in Eisenstein coordinates and exact tests of the orbit, ramification counts and trace matrix. No geometric or cycle test."
         }
       ]
     },
