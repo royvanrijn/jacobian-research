@@ -850,11 +850,50 @@ finite test at the end of propagation.
 
 ### From classical vectors to the integral action
 
+**Lemma (Definite forms at trivial centre).**
+
+Over a totally real field of even degree split at two, take the
+[inverse cyclotomic determinant](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison).
+At any fixed tame level the compact dual of definite forms before
+localization is finite free over sufficiently small determinant-one
+congruence subgroups. The completed good Hecke algebra is reduced
+and torsion free with finitely many residual factors. Each is a
+quotient of the corresponding global pseudo-ring. Regular cuspidal
+packets with distinct smooth dyadic inertia characters of order
+four give a dense span.
+
+*Proof.* See [§11.1, from the lattice through interpolation](../../unpublished/watkins/main.tex)
+for the argument adapted from FM Proposition 4.1. On the finitely
+many compact orbits the projective stabilizers are finite. A small
+determinant-one subgroup acts freely with open orbits.
+
+Take an order-four character \(\eta\) of the dyadic units trivial
+on \(-1\) and put \(\nu=\eta^2\). Test at \(K_0(8)\) with
+\(\nu(a)\eta^{-1}(\det)\) for first diagonal entry \(a\).
+After twisting, the two operators in (Eight) have product two
+since \(\nu(5)=-1\). This injects the test into unipotent
+coinvariants, giving principal series with unit characters
+\(\eta,\eta^{-1}\) before twisting. Multiply the compact test
+by algebraic coefficients of trivial centre. The adjoint entries
+separate points modulo scalars and the compact test entries
+have no common zero. This proves density after averaging.
+Use [Badulescu–Renard, Theorem 18.1(a)](https://arxiv.org/pdf/0905.4143v1#page=44)
+in both directions. The original [Jacquet–Langlands discussion of
+Theorem 16.1](https://publications.ias.edu/sites/default/files/automorphic-forms-on-gl2_rpl_9.pdf#page=268)
+only sketches this direction. Use [BLGGT, Theorem 2.1.1](https://arxiv.org/pdf/1010.2561v4#page=33)
+and [Corollary 1.2 of their local comparison](https://arxiv.org/pdf/1105.2242v1#page=6).
+Distinct inertia suffices to upgrade the semisimplified comparison
+at two, including weight two.
+
+The completed algebra acts faithfully on this span. The closed
+graph of its Frobenius values has singleton fibres by the classical
+traces, giving an integral determinant by the coefficient identities
+on the same tests. Its image contains the Hecke generators.
+This proves the assertion. \(\square\)
+
 **Lemma (Integral product comparison).**
 
-Use the completed forms of FM Proposition 4.1 over a totally
-real field of even degree split at two, with the [inverse
-cyclotomic determinant](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison).
+Use the completed forms and residual factors just constructed.
 Assume the one-place classical completion statements in
 the proof of FM Proposition 4.2, pp. 27–28, and the indicated
 results of Paškūnas–Tung (PT). Then the residual summand
@@ -880,11 +919,10 @@ the local Galois group our assertion on \(M\) is
            T_v^{\rm ps}(g)=\varepsilon(g)T_{\rm glob}(g),
                                                                \tag{Act}
 \]
-where the right side uses the Hecke trace of FM Proposition 4.1.
+where the right side uses the interpolated Hecke trace above.
 This includes the scalar block with its character.
 
-Here is the classical input. Use the dense span of FM
-Proposition 4.1(2)–(3), with inverse smooth inertia characters
+Here is the classical input. Use the dense span from (Eight), with inverse smooth inertia characters
 of order four at each place, and the one-place unitary
 completions in the proof of FM Proposition 4.2, pp. 27–28.
 For a packet with parameter \(\rho\), the nonordinary
@@ -991,8 +1029,8 @@ faithfulness follows from the equivalence. In particular
 
 **Lemma (Growth on a Hecke component).**
 
-Use the integral product comparison above and FM Proposition
-4.1 over a totally real field of even
+Use the integral product comparison and the definite forms above
+over a totally real field of even
 degree \(d_A\) split at two, in the blocks of the spherical
 calculation. For the ring \(D\) of each irreducible component
 of the residual Hecke summand over the coefficient DVR \(O\)
@@ -1036,7 +1074,7 @@ difference from the identity is \(X^{2^{n-1}}\).
 For \(d_A\) factors the tensor description above gives
 \(O(2^{nd_A})\) on every finite-length object by left exactness.
 
-By FM Proposition 4.1(1), \(M\) is a summand of a finite free
+By freeness before localization, \(M\) is a summand of a finite free
 module over \(O[[H_c^{d_A}]]\) for \(c\) sufficiently large.
 Modulo the Hecke maximal ideal \(M\) has finite length in
 the product block. Indeed exactness takes the quotient by
@@ -1200,8 +1238,8 @@ Indeed \(Se\) is simple and nonzero by fullness,
 \(eC_v\) surjects onto the spherical coinvariants of \(P'\),
 and the last tensor is nonzero by (K1).
 
-Finally \(M_{\mathcal I}\) is finite over \(O\) by FM
-Proposition 4.1(1), since \(\mathcal I\) contains the small
+Finally \(M_{\mathcal I}\) is finite over \(O\) by freeness before
+localization, since \(\mathcal I\) contains the small
 uniform subgroups there. Its tensor with \(B\) is supported
 at most at the closed point. Every point of
 \(\mathbb T\otimes_R B\) lies over the support on the left

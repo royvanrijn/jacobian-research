@@ -265,12 +265,12 @@ nonconstant by absolute irreducibility. In the ordinary case
 the mark is determined by the matrices and in the supersingular
 case there is no mark. Apply the argument
 [getting into completed forms](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support)
-using \(V_2(E)\) for the modular seed, all bad primes of \(E\)
+using \(V_2(E)^\vee\) for the modular seed, 11 and all bad primes of \(E\)
 in the allowed set, and the cyclic field of FM §6.1. The seed is
 non-virtually-solvable by multiplicative inertia. The residual
 image remains absolutely irreducible, so there are no marks
-in the auxiliary chart. The intersection count and FM Theorem
-5.1 in the linked argument make this
+in the auxiliary chart. The intersection count and [Lemma 11.4](../../unpublished/watkins/main.tex)
+in the linked argument make this
 family pro-modular after restriction to a totally real solvable
 extension \(F\) of even degree split completely at 2. The trace
 stays nonconstant as in that proof. Use the completed forms at
@@ -291,7 +291,7 @@ residue. Use \(R_v,E_v,P_v,R,E_{\rm loc},M_F,L\) as in the
 with the corresponding local blocks at \(v\mid2\). In particular
 \(L\) is the projective-generator module for \(M_F\), finite
 and faithful over the Hecke summand and finite over \(R\).
-We use FM Propositions 4.1–2 and
+We use the [integral comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action) and
 [Paškūnas–Tung (PT)](https://arxiv.org/pdf/2104.08948v2)
 with the cyclotomic twist in FM §4.2.
 
@@ -390,11 +390,11 @@ is surjective, the fibre of the displayed tensor product is
 also nonzero.
 
 On the other hand the left side is finite over \(\mathcal O\)
-by admissibility of completed forms, FM Proposition 4.1, reducing
+by admissibility of completed forms as above, reducing
 the finite lattice modulo the uniformiser first. It cannot support
 a nonconstant characteristic-two central point. A constant
 central point is impossible by finiteness of the completed Hecke
-algebra over \(R\) in FM Proposition 4.2. This excludes the curve
+algebra over \(R\) in (Prod). This excludes the curve
 and proves finiteness of the original special fibre.
 
 ### Generic fibre and the integral order

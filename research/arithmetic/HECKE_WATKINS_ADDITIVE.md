@@ -323,6 +323,37 @@ Local restriction is injective for the same reason.
 Composita and Galois closure preserve the required splitting
 and solvability. \(\square\)
 
+### Transfer at a supported curve
+
+**Lemma (Transfer at a supported curve).**
+
+In the trivial-centre setting let a characteristic-two curve in
+the completed support have non-virtually-solvable generic image
+and finite images at the allowed odd places. After the preceding
+extension for both the source and the supplying Hecke family,
+the curve is supported at Iwahori level at those places and
+hyperspecial level elsewhere away from two. We can include any
+prescribed totally real solvable extension split at two and take
+the new field Galois over the rationals.
+
+*Proof.* Use the [definite forms and interpolation](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action)
+and [§11.4, (Gram)](../../unpublished/watkins/main.tex). Choose
+four elements of the new Galois subgroup whose matrices span at
+the generic point by absolute irreducibility. The determinant
+of the matrix of traces of their pairwise products is nonzero
+there by the perfect trace pairing. Every classical test
+where it is nonzero remains absolutely irreducible on restriction.
+Apply [BLGGT, Lemma 2.2.2](https://arxiv.org/pdf/1010.2561v4#page=35)
+to those tests with alternating pairing and inverse cyclotomic
+multiplier. The odd local comparison in Theorem 2.1.1(2) retains
+monodromy. Unipotent inertia gives the asserted Iwahori level
+also for Steinberg. Transfer back by
+[Badulescu–Renard, Theorem 18.1(a)](https://arxiv.org/pdf/0905.4143v1#page=44).
+Each equation of this new support pulls back to an element
+annihilated by the determinant, by density. Cancel only on
+the given curve. This supplies the part of FM Lemma 4.6 at
+issue here. \(\square\)
+
 ### Completion at the trace curve
 
 **Lemma (Completion at the trace curve).**
@@ -728,7 +759,7 @@ be upper Iwahori. Use the kernel of the diagonal ratio
 order \(2^n\), with \(\lambda\) a uniformizer. At each bad odd place prescribe
 the character of this ratio taking a tame generator to \(i\).
 
-In the definite function model of FM Proposition 4.1 shrink
+In the [definite function model](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action) shrink
 the compact subgroup at two until projective stabilizers
 vanish at the coarser Iwahori levels. There are only finitely
 many to remove and a rational element scalar at two is central.
@@ -752,8 +783,7 @@ with the Hecke operators away from the specified levels,
 hence with the interpolated traces by Chebotarev.
 
 **What a ratio detects.**
-Use the dense regular cuspidal packets of FM Proposition
-4.1(2)--(3). At odd places the comparison is
+Use the dense regular cuspidal packets of (Eight). At odd places the comparison is
 \(\operatorname{rec}(\pi_v\otimes|\det|^{-1/2})\)
 [BLGGT, Theorem 2.1.1(2)](https://arxiv.org/pdf/1010.2561v4#page=33). Trivial centre gives the
 polarization by \(1\). In particular geometric Frobenius
@@ -845,7 +875,7 @@ imposes unramifiedness before taking radicals, also after
 adjoining the independent frames. This proves the second identity in (Aux).
 
 **Flatness at the curve.**
-Finiteness follows from (Prod) and FM Proposition 4.1(4).
+Finiteness follows from (Prod) and trace interpolation.
 Flatness over \(A'=O[\Delta]\) survives adjoining the
 variable by products, then localization, completion and
 framing by flat base change on the commuting rings.
@@ -980,7 +1010,7 @@ Apply [simultaneous inertia control](#one-field-for-the-whole-locus) to both the
 Hecke family. Also kill the finite local images of the curve
 and include an unramified quadratic extension at each odd
 place in question. Thus the new norms are one modulo four.
-By FM Lemma 4.6 the curve is now supported at Iwahori
+By [transfer at the curve](#transfer-at-a-supported-curve) we now have support at Iwahori
 level there and hyperspecial level elsewhere away from two.
 New ramification of the field creates none in a restricted
 representation. Write \(d\) for the new degree, \(u\) for the
@@ -1020,7 +1050,7 @@ For the fixed-determinant block module \(N_n\) at type \(i\) and
 auxiliary ratio level apply [the diamond calculation](#diamond-operators-at-auxiliary-level).
 We obtain (Aux) with \(C\) fixed as an \(H\)-module since
 the old composite is fixed. Thus \(C\ne0\) and \(p=\dim\operatorname{Supp} C\ge
-2d+4s-1\) as in (17). Indeed the old curve is supported.
+2d+4s-1\) as in FM (17). Indeed the old curve is supported.
 The [tree bound](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component) gives dimension at least \(2d\) on a
 special-fibre component through it. By (G) this dimension
 persists and independent frames add \(4s-1\)
@@ -1325,8 +1355,15 @@ fibre, and take a normalized curve over a finite residue extension.
 Its trace varies by the [matrix-basis and monic mark argument](HECKE_WATKINS_SEMISTABLE.md#the-comparison-with-the-full-hecke-order).
 Begin with \(P\cup A\cup U\) in FM §§6–7. The modular form of
 \(F\) gives the **cuspidal seed** of FM §7.4 even with CM. Its
-base change stays cuspidal by regularity (FM Lemma 4.6). There
-is also a **target** in the localized propagation theorem, FM Theorem 5.1.
+dual Tate module stays absolutely irreducible over the totally
+real base by [Faltings, Sätze 3–4](https://doi.org/10.1007/BF01388432)
+since endomorphisms defined over a real field are integral scalars.
+Thus [BLGGT, Lemma 2.2.2](https://arxiv.org/pdf/1010.2561v4#page=35)
+applies as in [§11.1](../../unpublished/watkins/main.tex).
+The direct argument uses [transfer at the curve](#transfer-at-a-supported-curve)
+and requires no separate target.
+
+For comparison, there is also a **target** if invoking FM Theorem 5.1 directly.
 After Lemma 2.2 that target is assumed not virtually solvable.
 The requirement is on the determinant. The semisimple residue
 is specified separately, as also observed in the proof of
@@ -1341,7 +1378,7 @@ by reduction of a saturated lattice. At 11 the infinite unipotent
 inertia group has a unique fixed line defined over \(\mathbb Q_2\).
 A solvable identity component of algebraic monodromy would
 preserve this line, hence by normality so would the entire group.
-Use its **dual** as the FM target for propagation. This leaves
+Its **dual** works as the target on that route. This leaves
 the monodromy test unchanged and gives exponents \(0,-1\).
 In FM Table 1 and Proposition 4.2, with \(\varepsilon\) cyclotomic,
 we get
@@ -1365,8 +1402,8 @@ on each Hecke component in these blocks. The determinant-one
 congruence subgroups have three generators per place, whereas
 on each branch of the tree the last two levels generate
 the finite truncation under one translation. This supplies
-the dimension for the initial supported curve using FM
-Proposition 4.1 and the [integral product comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
+the dimension for the initial supported curve using the
+definite lattice and the [integral product comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
 The latter uses the classical completions on pp. 27–28 of FM.
 If a sum of integral images needs a denominator of order
 \(r\), compare actions at depth \(n+r\) before returning

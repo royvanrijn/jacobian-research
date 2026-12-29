@@ -500,9 +500,11 @@ The CM nonsplitting hypothesis above fails after every base change
 when \(D<0,\ D\equiv1\bmod8\). Here is a different finiteness
 argument. It uses results of the October 2026 preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
-abbreviated FM, in particular Propositions 4.1–2 and
-Theorem 5.1. We take those results as inputs. We have not
-independently verified the preprint's patching argument.
+abbreviated FM. Use the one-place classical completion input on
+pp. 27–28 and the [integral comparison](HECKE_WATKINS_TAME_TWO.md#from-classical-vectors-to-the-integral-action).
+For propagation we use the [direct argument](HECKE_WATKINS_ADDITIVE.md#transfer-at-a-supported-curve).
+The characteristic-zero conclusion retains the dependencies
+of FM Theorem 1.1.
 
 The following distinction matters. FM Theorem 1.1 gives modularity
 of characteristic-zero points. Its Theorem 7.1 on families through
@@ -534,25 +536,21 @@ unramified character of value \(\alpha\) and its inverse, by the
 marked identities. In particular its Frobenius trace is
 \(s=\alpha+\alpha^{-1}\).
 
-**Getting into completed forms.** Use the actual representation on
-\(V_2(E)\) for the residual data, determinant and seed of FM §§2,
-6 and 7. It is odd, regular crystalline at 2, irreducible by its
-residue, and modular. It is not virtually solvable. Indeed tame
-multiplicative inertia contains a nontrivial unipotent of infinite
-order. A solvable connected algebraic monodromy group containing
-such a unipotent would have a unique invariant line, hence a
-globally invariant line by normality. Include all bad primes of
-the curve in the allowed set. Use the cyclic totally real field
+**Getting into completed forms.** Take \(V_2(E)^\vee\) of
+inverse cyclotomic determinant for the weight-two seed, as in
+[§11.1](../../unpublished/watkins/main.tex). It is odd,
+regular crystalline at 2, irreducible by its residue and
+modular. Include all bad primes of the curve and 11 in the
+allowed set. Use the cyclic totally real field
 \(F_0\) of FM §6.1, split at two and totally ramified at one new
 odd prime. The allowed odd primes are inert, so their number \(u\)
 does not grow with \(d=[F_0:\mathbb Q]\). Take \(d>u+1\). The field
 is disjoint from the residual field. Forget our local marks.
-Base change and transfer as in FM §7.4 give a completed
+Base change and transfer as in §11.1 give a completed
 Hecke summand. Its components have special-fibre dimension
 at least \(2d\) by the [tree calculation](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component).
-Here the central character is \(\varepsilon^2\), obtained by
-multiplying the weight-two form by \(\varepsilon\) of reduced
-norm. Reduction and the simple blocks are unchanged. Fixing
+Here the central character is trivial. The block twist
+recovers the Tate module integrally by the Weil pairing. Fixing
 the residual Frobenius trace at each allowed odd place leaves
 \(2d-u>d\). The [curve test](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 using any one allowed odd prime gives a supported curve
@@ -575,7 +573,7 @@ irreducible by the residue. Contract to the finite-type scheme
 before forgetting the frame. The trace image loses at most
 three dimensions, leaving at least \(2d-1-u>d\) after cutting
 the odd Frobenius traces. Thus we can choose another such curve
-in the closed trace image of each intersection. FM Theorem 5.1
+in the closed trace image of each intersection. [Lemma 11.4](../../unpublished/watkins/main.tex)
 applied first to the component containing the seed and then to
 each successive closed irreducible trace image gives potential
 pro-modularity throughout. Contraction of minimal primes along
@@ -585,15 +583,15 @@ Apply this to the given characteristic-two family restricted to
 \(F_0\), which defines a point of the same framed scheme over
 \(k[[z]]\). Thus after another totally real solvable extension
 our trace belongs to the support of completed definite forms at
-one fixed tame level. We can take a Galois closure \(F\) over
-\(\mathbb Q\) by FM Lemma 4.6, still split completely at 2.
+one fixed tame level. The last propagation step supplies
+a field \(F\) Galois over \(\mathbb Q\), still split completely at 2.
 Restriction cannot make all traces constant. For \(g\in G_\mathbb Q\)
 and \(n=[F:\mathbb Q]\) the trace of \(g^n\) is a monic polynomial
 in the trace of \(g\) with constant coefficients, by the determinant.
 At each place above 2 the local trace is the same one as over
 \(\mathbb Q_2\). The normalization twist in FM is trivial modulo
 two. If \(s=0\) all these local pseudorepresentations are constant,
-and FM Proposition 4.2 (finiteness over the local pseudo-base)
+and (Prod) (finiteness over the local pseudo-base)
 makes all restricted traces constant. Consequently \(s\ne0\),
 of positive valuation. We must rule out exactly this last case.
 
@@ -715,7 +713,7 @@ fullness of the idempotent and the equivalence with its corner.
 
 **Excluding a curve by admissibility.** Put \(R=\widehat\otimes_v R_v\)
 and \(E_{\rm loc}=\widehat\otimes_v E_v\), over the coefficient
-DVR for \(v\mid2\). Use FM Proposition 4.2 with compact completed
+DVR for \(v\mid2\). Use (Prod) with compact completed
 forms \(M_F\) and \(L=m(M_F)\) for the product generator. Its
 faithfulness and finiteness over the completed Hecke summand
 give a nonzero fibre at the prime of our restricted curve by
@@ -735,8 +733,8 @@ given by their tensor product over \(B_X\) is \(m(H)\), where
 module \(K_X/B_X\) with these choices. To see the product assertion,
 start with the exterior completed tensor of the compact factors
 with independent variables. The generator functor tensors there
-by the finite-length equivalences and inverse limits (FM
-Proposition 4.2, product category). For external products one
+by the finite-length equivalences and inverse limits as in the
+proof of (Prod). For external products one
 can check this on simple tensors, then use exactness over \(k\)
 and filtrations. Quotient by the differences of the coefficient
 variables to make the value parameter common. On the smooth side
@@ -764,7 +762,7 @@ functions in the compact picture. These generating vectors are
 fixed by the product of the Iwahoris and divisible within that
 subspace by every power of the local central Frobenius trace
 \(S=X^2/(1+X)\). Their images are in a finite-dimensional space
-by admissibility (FM Proposition 4.1), since they are killed by
+by the finite free lattice before localization, since they are killed by
 the coefficient uniformiser. The central trace acts nilpotently
 on this space. For instance its dual is a finite-dimensional
 quotient of the corresponding compact coinvariants in the residual

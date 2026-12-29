@@ -3462,6 +3462,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two good curves give a parameter on the supersingular disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Simple modules on the dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Spherical coinvariants over the full characteristic-two trace disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
+| Definite forms at trivial centre | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
+| A weight-two packet over the starting field | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Transfer of support at a characteristic-two curve | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Integral comparison of local traces with completed Hecke operators | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Length growth forces full support at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Integral diamond operators and recovery of the old action | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
