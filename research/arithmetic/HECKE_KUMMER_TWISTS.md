@@ -247,8 +247,8 @@ map of the \(z\)-line to (1). This is impossible by Riemann–Hurwitz.
 Degree one already forces the source to have genus two. For a
 [cubic first parameter](HECKE_KUMMER_CUBIC.md), the only solutions are
 \(t=\pm s\), whatever the second degree. Thus both maps through \(D\)
-must have degree at least four for independence. The obstruction leaves
-open constructions of elliptic maps outside the paired gluing.
+must have degree at least four for independence, and
+[equal quartic degrees](HECKE_KUMMER_QUARTIC.md) again force \(t=\pm s\).
 
 ## The rational points of the parameter curve
 

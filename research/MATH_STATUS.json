@@ -179077,7 +179077,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-              "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+              "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
               "locator": "Theorem (Simultaneous rank and a split local factor)."
             }
           ]
@@ -179103,7 +179103,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-              "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+              "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
               "locator": "Theorem (A sufficient parameter image)."
             }
           ]
@@ -179131,6 +179131,32 @@
               "path": "arithmetic/HECKE_KUMMER_CUBIC.md",
               "sha256": "37194dc87ab99ab975243bdfb4de369bf55cc35a3e9a0c55590e54fe2baede32",
               "locator": "Theorem (Cubic rigidity for the 431 gluing)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY",
+          "title": "Two quartic parameters on the 431 gluing curve agree up to sign",
+          "state": "proved",
+          "scope": "For s,t in Q(z) with deg s = deg t = 4, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. Hence no such pair surjects onto JD². Unequal degrees starting with four are outside this result.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_quartic_431.gp",
+          "artifact_hash": "sha256:66ba091501715f510e37522892889ea3b1ad06ca9b5696e0536472c43a6e9b13",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_quartic_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal PARI/GP 2.15.4 verification of the traces, projective stabilizer, double points, biquadratics and polynomial discriminants. The incidence and genus arguments are written proofs. No independent review or replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+              "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
+              "locator": "Theorem (Equal quartic degrees on the 431 gluing)."
             }
           ]
         }
@@ -180797,6 +180823,12 @@
           "kind": "verification",
           "question": "Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.",
           "source": "arithmetic/HECKE_KUMMER_CUBIC.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC",
+          "kind": "verification",
+          "question": "Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.",
+          "source": "arithmetic/HECKE_KUMMER_QUARTIC.md"
         }
       ],
       "scope_notes": [
@@ -181086,7 +181118,7 @@
         "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.",
         "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
-        "For the 431 gluing, a cubic first parameter forces t = ±s for the second parameter. Together with the quadratic obstruction this requires both degrees at least four for a surjection to JD². The criterion for individual local density at all sufficiently large primes remains open as a construction problem."
+        "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -181548,7 +181580,8 @@
         "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
         "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
         "VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
-        "VERIFY-ARITH-HECKE-KUMMER-431-CUBIC"
+        "VERIFY-ARITH-HECKE-KUMMER-431-CUBIC",
+        "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -543118,7 +543151,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Checks and remaining question"
           },
           {
@@ -543141,7 +543174,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "The simultaneous count, final dimension-two primes"
           }
         ],
@@ -543159,7 +543192,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Proposition (A primitive pair above the elliptic base)."
           }
         ]
@@ -543176,7 +543209,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Proposition (Exclusion in degree two)."
           }
         ]
@@ -543193,7 +543226,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Lemma (Rank and a descent class on the base)."
           }
         ]
@@ -543210,7 +543243,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Checks and remaining question"
           }
         ],
@@ -543230,13 +543263,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Checks and remaining question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "For two maps to the original D, both degrees must be at least four. Classify the (4,4) odd pullbacks and test the full dual kernel. The alternative route with four direct elliptic maps remains open."
+        "next_action": "For the paired gluing route classify (4,5) and (5,5) using the branch orbits and the diagonal trace, then test the full dual kernel. The alternative route with four direct elliptic maps remains open."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
@@ -543250,7 +543283,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
             "locator": "Checks and remaining question"
           }
         ],
@@ -543300,6 +543333,49 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the diagonal trace and parity, both chart bounds (5), the fixed directions and the exhaustive parameter normalization. Repeat the finite table with the diagonal and altered-orbit controls."
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-QUARTIC",
+        "title": "Exact quartic incidence and discriminant tests for the 431 gluing",
+        "scope": "The traces at 23 are 1 and −7. At 41 the twelve marks have four projective symmetries and the double-point matrix has rank 25. Four biquadratics have separable quartic discriminants. The symmetric cubic and degree-252 residual have no projective roots modulo 5 and 19 respectively.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+            "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
+            "locator": "Verification and scope"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/kummer_quartic_431.gp",
+            "sha256": "66ba091501715f510e37522892889ea3b1ad06ca9b5696e0536472c43a6e9b13",
+            "locator": "Frobenius, double points, normalized triples, pencil and no_root tests"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC",
+        "title": "Review the quartic classification for the 431 gluing",
+        "scope": "Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+            "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
+            "locator": "Verification and scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Verify all-even fibres, the involution quotient, specialization at infinity, the row discriminants and the odd valuation argument. Check both good reductions and the exceptional parameter."
       },
       {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT",
@@ -840533,7 +840609,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "locator": "Proposition (A primitive pair above the elliptic base)."
         }
       },
@@ -840548,7 +840624,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "locator": "Proposition (Exclusion in degree two)."
         }
       },
@@ -840563,7 +840639,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "locator": "Lemma (Rank and a descent class on the base)."
         }
       },
@@ -840580,7 +840656,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "locator": "Theorem (Simultaneous rank and a split local factor)."
         }
       },
@@ -840601,7 +840677,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "locator": "Theorem (A sufficient parameter image)."
         }
       },
@@ -840619,6 +840695,23 @@
           "path": "arithmetic/HECKE_KUMMER_CUBIC.md",
           "sha256": "37194dc87ab99ab975243bdfb4de369bf55cc35a3e9a0c55590e54fe2baede32",
           "locator": "Theorem (Cubic rigidity for the 431 gluing)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-QUARTIC",
+          "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+          "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
+          "locator": "Theorem (Equal quartic degrees on the 431 gluing)."
         }
       },
       {
@@ -1353398,7 +1353491,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "45e74014a425bf152ec6d15fd58ba74453240a392bd6c9887e94a8905a7e79f9",
+          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
@@ -1353418,7 +1353511,8 @@
             "SRC-HECKE-KUMMER-431-INFINITE",
             "SRC-HECKE-KUMMER-431-ESCAPE",
             "SRC-HECKE-KUMMER-431-UNIFORM",
-            "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY"
+            "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY",
+            "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
@@ -1353623,6 +1353717,39 @@
               "title": "Theorem (Cubic rigidity for the 431 gluing).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
+          "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY",
+            "SRC-HECKE-KUMMER-431-QUARTIC"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY",
+            "ARITH-HECKE-KUMMER-431-QUADRATIC-EXCLUSION",
+            "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
+            "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC"
+          ],
+          "explanation": "A quartic incidence classification and a double discriminant exclude independent maps of degrees (4,4) to the original gluing curve.",
+          "statements": [
+            {
+              "locator": "Theorem (Equal quartic degrees on the 431 gluing).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (Equal quartic degrees on the 431 gluing).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY"
               ],
               "mapping_kind": "exact-statement"
             }
