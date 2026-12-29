@@ -1,9 +1,9 @@
-"""Exact elimination for QR8. Run from the repository root with sage -python."""
+"""Exact QR8 elimination and shared fibre equations for QR10. Run from the repository root with sage -python."""
 from collections import Counter
 from functools import lru_cache
 from itertools import combinations_with_replacement, product
 
-from sage.all import GF, QQ, NumberField, PolynomialRing, QuadraticField, gcd, matrix, prod, vector
+from sage.all import GF, QQ, ZZ, NumberField, PolynomialRing, QuadraticField, gcd, matrix, prod, vector
 from verify_long_twist_obstructions import CUBICS, D, R, x
 
 
@@ -18,7 +18,7 @@ assert vM**2 == -3 and wM**2 == -15
 assert D.monic() == prod(x**2-QQ(u.trace())*x+QQ(u.norm()) for u in OLD)
 
 
-def assignments(j):
+def assignments(j, degree=6):
     """The first old pair maps to infinity. Label 0 denotes infinity."""
     if j == 6:
         labels = [None, K(0), -112+16*w, -112-16*w]
@@ -41,7 +41,7 @@ def assignments(j):
             if sorted(conj[i] for i in pair) != list(pair):
                 continue
             sizes = [f.degree()+pair.count(i) for i, f in enumerate(factors)]
-            if sizes.count(0) <= 1 and all(n <= 6 and n % 2 == 0 for n in sizes):
+            if sizes.count(0) <= 1 and all(n <= degree and n % 2 == 0 for n in sizes):
                 yield labels, at, factors, pair
 
 
@@ -72,7 +72,7 @@ def sqrt_in_field(r):
     return s
 
 
-def kernels(edges, fixed, counts):
+def kernels(edges, fixed, counts, degree):
     """Each edge gives two systems of rational rows for the two possible signs."""
     counts['classes'] += 1
     for extra in product((0, 1), repeat=len(edges)-fixed):
@@ -81,6 +81,11 @@ def kernels(edges, fixed, counts):
         V = matrix(QQ, rows).right_kernel().basis_matrix()
         counts[V.nrows()] += 1
         if V.nrows():
+            # For QR10 use a basis integral at the two test primes.
+            if degree == 8 and gcd(V.denominator(), 11*29) != 1:
+                U = V.row_space().intersection(ZZ**V.ncols()).basis_matrix()
+                assert U.row_space().change_ring(QQ) == V.row_space()
+                V = U
             yield V
 
 
@@ -103,10 +108,17 @@ def parameter_vector(V, base=QQ):
     return t, vector(Z, Z.gens())*V.change_ring(Z)
 
 
-def rational_labels(labels, at, factors, pair, counts):
+def consistency(delta, degree):
+    """The third pure fibre agrees at the eight old points. Keep the last equation."""
+    c = delta[8]
+    assert degree in (6, 8) and delta == polynomial(D.monic(), delta.parent().gen())*c
+    return c
+
+
+def rational_labels(labels, at, factors, pair, counts, degree=6):
     """Three pure rational fibres. Use two tree edges to fix their relative signs."""
     pure = [i for i in range(4) if i not in pair]
-    sizes = [4-f.degree()//2 if i in pure else 0 for i, f in enumerate(factors)]
+    sizes = [degree//2+1-f.degree()//2 if i in pure else 0 for i, f in enumerate(factors)]
     start = [sum(sizes[:i]) for i in range(4)]
 
     def evaluation(i, t):
@@ -126,7 +138,7 @@ def rational_labels(labels, at, factors, pair, counts):
     def choose(pos, c, tree, extra):
         if pos == len(edges):
             assert len(tree) == 2 and len(c) == 3
-            for V in kernels(tree+extra, 2, counts):
+            for V in kernels(tree+extra, 2, counts, degree):
                 X, z = parameter_vector(V)
                 H = {}
                 for i in pure:
@@ -135,8 +147,7 @@ def rational_labels(labels, at, factors, pair, counts):
                 h, k, l = pure
                 Q = H[h] if not h else (H[k]-H[h])*(1/(labels[h]-labels[k]))
                 P = H[k]+labels[k]*Q
-                assert H[l] == P-labels[l]*Q
-                yield P, Q
+                yield P, Q, consistency(H[l]-P+labels[l]*Q, degree)
             return
         h, k, t, r = edges[pos]
         if h not in c:
@@ -162,12 +173,13 @@ def parts(H):
     return [T([Z({m:c[j] for m, c in g.dict().items()}) for g in H]) for j in (0, 1)]
 
 
-def conjugate_fibres(labels, at, factors, pair, counts):
+def conjugate_fibres(labels, at, factors, pair, counts, degree=6):
     """New pair at one rational label of E_6. The other rational fibre is pure."""
     h = 1-pair[0]
     assert pair[0] == pair[1] and h in (0, 1)
     assert factors[2].degree() == factors[3].degree() == 2
-    n = 4-factors[h].degree()//2
+    n = degree//2+1-factors[h].degree()//2
+    m = degree//2
     roots = factors[3].roots(multiplicities=False)
     assert len(roots) == 2
     t = roots[0]
@@ -182,14 +194,14 @@ def conjugate_fibres(labels, at, factors, pair, counts):
             f = sum(coefficient(K(b))*t**m for m, b in enumerate(factors[l]))
             return coefficient(value(labels, l, i)/scales[l])/f
         def ev(l):
-            row = vector(B, n+6)
+            row = vector(B, n+2*m)
             if l == h:
-                for m in range(n):
-                    row[m] = t**m
+                for k in range(n):
+                    row[k] = t**k
             else:
-                for m in range(3):
-                    row[n+m] = t**m
-                    row[n+3+m] = (1 if l == 2 else -1)*coefficient(w)*t**m
+                for k in range(m):
+                    row[n+k] = t**k
+                    row[n+m+k] = (1 if l == 2 else -1)*coefficient(w)*t**k
             return row
         s = sqrt_in_field(weight(k)/weight(j))
         if s is not None:
@@ -204,16 +216,16 @@ def conjugate_fibres(labels, at, factors, pair, counts):
     edges.append(constraint(2, 3, 0, vM/3) if h == 0 else constraint(h, 2, 0, vM/3))
     if None in edges:
         return
-    for V in kernels(edges, 1, counts):
+    for V in kernels(edges, 1, counts, degree):
         X, z = parameter_vector(V, K)
         v = polynomial(z[:n], X)
-        y = polynomial(z[n:n+3], X)+w*polynomial(z[n+3:], X)
+        y = polynomial(z[n:n+m], X)+w*polynomial(z[n+m:], X)
         H = c*polynomial(factors[2], X)*y*y
         H0, H1 = parts(H)
         Q = -H1*QQ(1/labels[2][1])
         P = H0+QQ(labels[2][0])*Q
-        assert (P if h else Q) == parts(polynomial(factors[h], X)*v*v)[0]
-        yield P, Q
+        delta = (P if h else Q)-parts(polynomial(factors[h], X)*v*v)[0]
+        yield P, Q, consistency(delta, degree)
 
 
 def bezout_minors(H):
@@ -245,10 +257,10 @@ def plane_test(H, Q, counts):
     counts['planes'] += 1
 
 
-def separate_labels(labels, at, factors, pair, counts):
+def separate_labels(labels, at, factors, pair, counts, degree=6):
     """One new root at each nonrational label of E_6. Only P and Q are pure."""
     assert pair == (2, 3) and labels[1] == 0
-    n, m = (4-f.degree()//2 for f in factors[:2])
+    n, m = (degree//2+1-f.degree()//2 for f in factors[:2])
     roots = factors[2].roots(multiplicities=False)
     assert len(roots) == factors[2].degree() in (1, 3)
     ratios = [labels[2]*factors[0](t)/factors[1](t) for t in roots]
@@ -262,15 +274,15 @@ def separate_labels(labels, at, factors, pair, counts):
             right = vector(K, [0]*n+[t**i for i in range(m)])
             edges.append(relation(left, right, s))
         else:
-            for V in kernels(edges, 1, counts):
+            for V in kernels(edges, 1, counts, degree):
                 X, z = parameter_vector(V, K)
                 P = c*polynomial(factors[1], X)*polynomial(z[n:], X)**2
                 Q = polynomial(factors[0], X)*polynomial(z[:n], X)**2
                 H, rem = (P-labels[2]*Q).quo_rem(polynomial(factors[2], X))
                 assert not rem
                 P, Q = parts(P)[0], parts(Q)[0]
-                if V.nrows() == 1:
-                    yield P, Q
+                if degree == 8 or V.nrows() == 1:
+                    yield P, Q, P.base_ring().zero()
                 else:
                     assert V.nrows() == 3 and len(roots) == 1 and H.degree() <= 5
                     plane_test(H, Q, counts)
@@ -347,7 +359,8 @@ def main():
             if (pair[0] != pair[1]) != separate:
                 continue
             counts['systems'] += 1
-            for P, Q in solver(*args, counts):
+            for P, Q, c in solver(*args, counts):
+                assert not c
                 assert max(P.degree(), Q.degree()) <= 6
                 dim = P.base_ring().ngens()
                 if dim > 1:

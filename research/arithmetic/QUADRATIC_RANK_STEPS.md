@@ -13,10 +13,13 @@ including infinity. Consider the following two starting twists.
 [QR6](#the-sextic-admits-no-first-gain) proves this by descent to
 a fixed quartic and reduction of the new branch pair at 5. For Long
 a first gain with a rational parameter remains open. Any such gain
-requires a map of **even degree at least eight**. [QR7](#how-large-must-a-new-map-for-long-be)
-and [QR8](#no-degree-six-map-for-long) handle low degrees.
-[QR9](#no-odd-degree-map-for-long) excludes all odd degrees by a
-norm condition on the two new branches.
+requires a map of **even degree at least ten**.
+[QR7](#how-large-must-a-new-map-for-long-be) and
+[QR8](#no-degree-six-map-for-long) handle low degrees.
+[QR9](#no-odd-degree-map-for-long) excludes all odd degrees.
+[QR10](#degree-eight-for-long) shows that every degree-eight map
+factors through degree four and that its parameter conic has no
+real points.
 
 **Theorem QR1 (One quadratic step).**
 Let \(q\) be any rational binary quadratic with two distinct roots,
@@ -1321,6 +1324,201 @@ Since \(X>15\), we must have \(X=24\) and \(t=\pm1\). Restoring
 \(s=\pm24\) at the other two. No two distinct members coalesce
 at 7, contradicting QR1. \(\square\)
 
+## Degree eight for Long
+
+**Theorem QR10 (Factorization in degree eight).**
+For the Long row, let \(q\) be any rational binary quadratic with
+two distinct geometric roots. Every degree-eight map over \(\mathbb Q\)
+from \(C_{Dq}\) to an elliptic curve in the rational isogeny class
+of \(E\) factors, up to translation, through a degree-four map to
+\(E_0\) followed by a rational two-isogeny. Such maps exist precisely
+for the three squareclasses
+\[
+             -(16t^2+7),\qquad -(79t^2+10t+23),\qquad
+             -(79t^2-10t+23).
+\]
+All three parameter conics lack real points. In particular a first
+gain over a rational conic requires an elliptic map of **even degree
+at least ten**, with no height restriction on the exclusion.
+
+*Proof.* By (1) and QR1 any map forces a collision of the new pair
+at 7, excluding a common branch with \(D\) as in QR7. For a map of
+degree eight, the associated pointed map with connected kernel on
+Jacobians has degree dividing eight. Degrees one and two cannot
+account for ten branches. In degree four the QR7 calculation gives
+exactly the three classes displayed, all with target \(E_0\). The
+remaining isogeny then has degree two and the translation is rational,
+since the pointed map is rational. Conversely the maps of QR4 followed
+by any of the three two-isogenies from \(E_0\) give degree eight.
+The [checker](verify_long_degree_eight.py) verifies the nine
+compositions into \(E_1,E_6,E_7\) of
+[LT3](LONG_TWIST_OBSTRUCTIONS.md#isogeny-and-galois-data).
+
+It remains to exclude degree eight **with connected kernel**. The
+key is that the induced map of lines retains its degree at 11 and
+29 even when the new pair coalesces. This allows us to discard
+common factors over the residue field before doing elimination
+over \(\mathbb Q\).
+
+### Why the line map keeps its degree
+
+Consider a map \([P:Q]\) of degree \(n<p\) over a \(p\)-adic field,
+in a fixed coordinate on the source. Fix four target points distinct
+on reduction. Mark the distinct geometric preimages of odd multiplicity
+in these four fibres. Suppose at most two marked points specialize to
+each geometric residue point. Then the reductions of the two binary
+forms after common primitive scaling are coprime.
+
+Indeed, suppose there is a common zero. Work over an algebraic closure,
+put this residue point at zero by an integral projective coordinate
+change and let \(m>0\) be the common order, the minimum of the two
+orders. By an invertible integral change of target coordinates we can
+arrange that **both** reductions have order exactly \(m\) there.
+Each row need only avoid one line over the residue field.
+Carry the four target points along by the same change.
+
+Choose a root \(a\) of \(P\) reducing to zero. Such a root exists
+by factoring the primitive binary form into primitive linear factors
+over a finite extension and reducing. For \(0<r\le1\) set
+\[
+ M_P(r)=\max_i |P_i|r^i,\qquad P(a+z)=\sum_i P_i z^i
+\]
+in the affine chart, and similarly for \(Q\). For \(r<1\) sufficiently
+close to one both maxima are \(r^m\). Near zero \(M_P<M_Q\) since
+\(Q(a)\ne0\). At the first equality \(r_0\) the **smallest**
+maximizing index for \(P\) is strictly greater than that for \(Q\).
+These indices give the exponents just to the left of \(r_0\), where
+the ratio is less than one. Thus \(r_0<1\) belongs to the value
+group of the algebraic closure by equality of two monomials with
+different exponents.
+
+Set \(t=a+\rho z\) with \(|\rho|=r_0\), scale the two forms together
+to norm one and reduce. Their orders at \(z=0\) differ, so after
+cancelling the common factor we have a nonconstant map of some
+degree \(1\le d\le n\). Every finite residue point in this chart
+lifts only to points reducing to zero in the coordinate before rescaling.
+At a finite zero of the cancelled factor its order must be even.
+Otherwise at least three of the four reduced fibres **before**
+cancellation have odd multiplicity there, since at most one fibre
+after cancellation contains that point. Each odd multiplicity lifts
+to at least one marked point by reducing linear factors. All four
+fibre forms are primitive in the new chart since the reduced map is
+nonconstant. Three such lifts contradict the hypothesis.
+
+The reduced degree-\(d\) map is separable since \(d<p\). Across
+the four fibres it has at least four odd preimages. Indeed the
+sum of the multiplicities is \(4d\) and replacing a multiplicity
+\(e\) by its parity loses at most \(2(e-1)\), hence at most
+\(2(2d-2)\) in total by Riemann–Hurwitz. At least three of the
+odd preimages are finite, and their parities persist before
+cancellation by the even-order observation. Lifting them gives
+the same contradiction. This proves coprimality.
+
+For \(p=11,29\) the old octic has eight distinct geometric roots
+and no rational root modulo \(p\). If the two new roots coalesce
+their common reduction is rational. Consequently no three of the
+ten marked points can meet, even allowing one new point to reduce
+to an old root. The four target labels on each of \(E_0,E_1,E_2,E_6\) stay
+distinct at both primes. The argument applies to the pointed line
+map of QR7, whose marked set is exactly the ten branches.
+
+### Two residue tests on the square factors
+
+Use the [three systems of QR8](#three-linear-systems-according-to-the-labels)
+with degree eight. The assignment rule is unchanged except for an
+upper bound of eight per label. In fact three occupied labels and
+even totals summing to ten already force at most six per label.
+For each pure fibre take
+\[
+                  H_i=c_i F_i V_i^2,\qquad
+                  \deg V_i=4-\tfrac12\deg F_i
+\]
+in binary forms. The constants, signs and equations (4) are as
+before, with all coefficients of these larger \(V_i\). Write \(z\)
+for rational coordinates in each resulting linear kernel. Reconstruct
+\(P,Q\) from two pure fibres. Their coefficients are quadratic in
+\(z\). When the new labels coincide there is a third pure fibre.
+The difference between its two expressions vanishes at all eight
+old roots by (4), hence equals
+\[
+                        c(z)D^{\rm monic}.
+\]
+The [shared calculation](verify_long_degree_six.py) checks this
+polynomial identity in each kernel. We must impose \(c(z)=0\).
+With different new labels there are only two pure fibres and we
+set \(c=0\).
+
+For each prime use every point of the projective kernel coordinates
+over \(\mathbb F_p\), normalizing the first nonzero coordinate to one.
+The checker uses a rational basis integral at the test primes,
+changing to a lattice basis when necessary and checking equality of
+the rational spans. It verifies integrality of all quadratic
+coefficients and that every tested point satisfying \(c=0\) gives
+\(P,Q\) not both identically zero. Hence scaling any rational \(z\)
+to primitive coordinates produces a primitive pair there. Discard
+any common zero, including infinity, by the preceding argument.
+
+For equal new labels \(i\) test \(H_i/F_i\). For the two different
+labels on \(E_6\) test
+\[
+             (P^2+224P Q+16384Q^2)/(F_2 F_3).
+\]
+In each case this residual binary form must have at most two
+odd-multiplicity roots on reduction. Generically it is a scalar
+times the new quadratic times a square, by the prescribed fibres.
+The old factors are monic and integral at the primes in question,
+and the tested numerator has nonzero reduction by coprimality.
+Thus this condition persists by reducing primitive factors. Count
+the degrees of the odd affine factors and add the parity of the
+degree drop at infinity. To skip some factorizations one can bound
+the degree of a square divisor's square root by
+\(\deg\gcd(h,h')+\lfloor (N-\deg h)/2\rfloor\) for affine
+polynomial \(h\) of binary degree \(N\).
+
+The columns headed by dimensions count systems after choosing the
+constants and signs. The last two columns count systems surviving
+the successive residue tests, allowing unrelated points at the two
+primes. All 2,296 kernels are nonzero.
+
+| Target | New labels | Assignments | Constants | Dim 1 | Dim 2 | Dim 3 | Dim 4 | Dim 5 | At 11 | Both |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| \(E_0\) | Equal | 210 | 126 | 189 | 135 | 342 | 54 | 0 | 37 | 4 |
+| \(E_1\) | Equal | 210 | 126 | 189 | 138 | 339 | 54 | 0 | 37 | 12 |
+| \(E_2\) | Equal | 210 | 114 | 93 | 99 | 330 | 54 | 0 | 37 | 6 |
+| \(E_6\) | Equal | 48 | 15 | 45 | 69 | 48 | 6 | 0 | 0 | 0 |
+| \(E_6\) | Different | 32 | 64 | 0 | 0 | 64 | 0 | 48 | 6 | 0 |
+
+### The last 22 conics
+
+In each remaining system the kernel has dimension three, \(c\ne0\),
+and no old point carries the common new label \(i\). Thus \(H_i\)
+must be a quadratic times the square of a cubic. On the conic
+\(c(z)=0\) the checker obtains three binary quadratics parametrizing
+\(z\). It verifies identically zero substitution in \(c\) and an
+invertible coefficient matrix in the basis \(1,u,u^2\) on the
+affine chart. This is a linear transform of the Veronese embedding,
+so the whole conic is covered over \(\mathbb Q\).
+
+The two homogeneous source partials of \(H_i\) must have a common
+root. In affine notation these are \(H_i'\) and \(8H_i-tH_i'\).
+After parametrization each coefficient is homogeneous of degree
+four in the parameter pair. The full \(14\times14\) Sylvester
+determinant is therefore of binary degree 56. It is nonzero in
+every system. Take every rational affine root and include infinity
+whenever the affine degree drops below 56.
+
+| Target | Rational zeros counted by system | Coprime degree-eight pairs | With ten branches |
+|---|---:|---:|---:|
+| \(E_0\) | 6 | 6 | 0 |
+| \(E_1\) | 30 | 12 | 0 |
+| \(E_2\) | 12 | 6 | 0 |
+
+For all 24 coprime pairs the monic odd part of
+\(P Q(P^2+l_j P Q+m_j Q^2)\) is precisely \(D^{\rm monic}\).
+Its degree is even so infinity adds no branch. This contradicts
+the required ten branches. The factorization follows, and QR7–QR9
+give the asserted lower bound for a rational gain. \(\square\)
+
 ## From a tower to rational twists
 
 At any finite stage with a rational parameter \(z\), let \(b(z)\)
@@ -1360,6 +1558,7 @@ sage -python research/arithmetic/verify_quadratic_rank_steps.py
 sage -python research/arithmetic/verify_long_branch_units.py
 sage -python research/arithmetic/verify_long_degree_six.py
 sage -python research/arithmetic/verify_long_odd_degree.py
+sage -python research/arithmetic/verify_long_degree_eight.py
 ~~~
 
 The internal exact replay checks the 25 and 49 distinct pairs at
@@ -1376,21 +1575,27 @@ checks QR8, including all 710 assignments, the rational kernels,
 the branch counts, the symbolic resultants and the 48 plane tests.
 The fourth checks the QR9 norm classes, auxiliary sextic map,
 local descent tests, torsion and final collision obstruction.
+The fifth checks the degree-eight systems at 11 and 29, all 22
+conics, every rational discriminant zero and nine compositions.
 The test at 19 with \(N=4\) returns no centre. The written arguments,
 including the Néron specialization, cubic pencil, label descent,
-quartic translation argument, sign choices, degree-six elimination
-and odd-degree norm obstruction, still need independent review.
+quartic translation argument, sign choices, degree-six elimination,
+odd-degree norm obstruction and degree-eight reduction and
+factorization, still need independent review.
 There is no independent replay or formal verification.
 
 QR6 excludes a strictly increasing tower starting at the sextic.
 A first rank-preserving change followed by a gain remains open.
 For Long the first gain is at most two and requires collision at 7.
 A rational step increasing rank needs height above 128 in these
-coordinates and must also leave the even-quadratic case. QR7–QR9
-require an elliptic map of even degree at least eight. In degree
-eight the possible optimal targets are \(E_0,E_1,E_2,E_6\) of LT3.
+coordinates and must also leave the even-quadratic case. QR7–QR10
+require an elliptic map of even degree at least ten. In degree
+ten the possible optimal targets are \(E_0,E_1,E_2,E_6\) of LT3.
 The new labels must coincide or, on \(E_6\), form the nonrational
-pair as in QR8.
+pair as in QR8. The reduction argument of QR10 still applies at
+11 and 29. With three pure fibres their discrepancy after dividing
+out the old octic is now a binary quadratic, giving three equations
+in the kernel coordinates.
 These are necessary conditions. After a general change of
 parameter the new branch set need not have either special form.
 For example if \(q\) shares \(s\) geometric roots with \(h\), the
