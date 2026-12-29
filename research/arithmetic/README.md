@@ -3707,6 +3707,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Projected genus-three modularity from one homomorphism theta period | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
 | Compact tests realizing the Hecke translates of the central period | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
 | Elliptic Noether–Lefschetz dimension in every even genus | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
+| Signed twist ratios generate the odd Hecke order at two | Internal result | proved | [Source](MAEDA_PERIOD_ORDERS.md) |
+| Sharp index bound for odd degrees in the geometric Hecke lattice | Internal result | proved | [Source](MAEDA_PERIOD_ORDERS.md) |
+| One local period line and a trace formula for the Hecke field degree | Internal result | proved | [Source](MAEDA_PERIOD_ORDERS.md) |
 | Generalized elliptic product periods for even g+s | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | Non-tautological generalized products on universal abelian powers | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | The cohomological threshold and the genus-seven coefficient line | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
@@ -3716,7 +3719,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A geometric divisibility obstruction for elliptic cycles | Internal result | proved | [Source](LEHMER_ELLIPTIC_CYCLES.md) |
 | The genus-six separating boundary and the Gorenstein defect | Internal result | proved | [Source](LEHMER_ELLIPTIC_CYCLES.md) |
 
-**Computed obligations:** 373 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 375 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4015,6 +4018,7 @@ Scope limits:
 - For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.
 - The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 - Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
+- In level one at weights divisible by four, signed roots of the two normalized twist ratios generate the odd Hecke order at two. The sharp index bound and trace test use the integral degree span in the rational Hodge quotient. The uniform one-orbit assertion remains open.
 - For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 - In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 - For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
@@ -4312,6 +4316,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
 - **verification / open:** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
 - **verification / open:** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](EVEN_GENUS_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-EVEN-NL-PERIOD
+- **mathematical / open:** [Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?](MAEDA_PERIOD_ORDERS.md) — GAP-ARITH-MAEDA-ONE-ORBIT
+- **verification / open:** [Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.](MAEDA_PERIOD_ORDERS.md) — VERIFY-ARITH-MAEDA-PERIOD-ORDERS
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI
 - **verification / open:** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](UNIVERSAL_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 - **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2

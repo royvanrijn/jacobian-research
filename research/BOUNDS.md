@@ -1517,6 +1517,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-HECKE-THREE-PRIMARY-POOL | proved | Lower density for class ranks (1,0,0) at t, −3t, −6t | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, E:y²=x³+16 | lower: 2/9 |  |
 | ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT | proved | Limsup mean of the number N_t of nonic fields in (8) | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|, one per Q-isomorphism class | upper: 2/3 |  |
 | ARITH-OBERDIECK-FOURIER | proved | coefficient of q^4 in the projected genus-three quotient series | complex A₆, quotient (3.1) with degree zero, coefficient along λ₅λ₄λ₃ | exact: 27369023773/66336 |  |
+| ARITH-MAEDA-ODD-INDEX | proved | valuation-two-full-to-odd-Hecke-index | Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂. | lower: 2d(d−1) |  |
+| ARITH-MAEDA-ODD-INDEX | proved | valuation-two-full-to-ratio-index | Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂. | lower: 2d(d−1)+d−ceil(d/4) |  |
 | COMB-CODE-PAIRS | proved | Distinct primes in the union of pair twist supports | Labelled binary linear codes of length m ≥ 0 in the marked graph construction at 431 | upper: m+2 |  |
 | COMB-CODE-PAIRS-VALUES | proved | Worst-case adaptive readings at dimension b | Deterministic decoders of all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown b, 0 ≤ b ≤ m | exact: m+b(m−b) |  |
 | COMB-CODE-PAIRS-VALUES | proved | Nonadaptive readings required | Fixed lists decoding all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown dimension | exact: m(m+1)/2 |  |

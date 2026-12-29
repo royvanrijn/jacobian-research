@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 371 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 373 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70181,6 +70181,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 
 **Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
+
+**Authored scope assessment:** In level one at weights divisible by four, signed roots of the two normalized twist ratios generate the odd Hecke order at two. The sharp index bound and trace test use the integral degree span in the rational Hodge quotient. The uniform one-orbit assertion remains open.
 
 **Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 
@@ -122134,6 +122136,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion.
 
+### ARITH-MAEDA-PERIOD-ORDERS
+
+[Signed twist ratios generate the odd Hecke order at two](arithmetic/MAEDA_PERIOD_ORDERS.md)
+
+**Exact scope:** For level one and k=2w=4K ≥12 the signed plus-coefficient roots for 13 and 29 relative to 5 generate H=Z₂[T₃,T₅], the full odd order. The normalized ratios generate an order P with Frobenius image in H/2H, strictly smaller than H for d>1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using Jin and Nicolas–Serre. At weight 24 exact Manin evaluations give indices 16 and 32 in the full order. No orbit count follows from generation.
+
+### ARITH-MAEDA-ODD-INDEX
+
+[Sharp index bound for odd degrees in the geometric Hecke lattice](arithmetic/MAEDA_PERIOD_ORDERS.md)
+
+**Exact scope:** For k=4K ≥12, d=floor(K/3), v₂[T:H] ≥ 2d(d−1), with equality exactly for K=3 or 2^a, 2^a+1, 2^a+2 with a≥2. Then P has image dimension ceil(d/4) in H/2H. Always v₂[T:P] ≥ 2d(d−1)+d−ceil(d/4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Direct leading odd minors and binary determinants agree for 3≤K≤130 in the CPython 3.12.3 control. No uniform orbit conclusion.
+
+### ARITH-MAEDA-TRACE-TEST
+
+[One local period line and a trace formula for the Hecke field degree](arithmetic/MAEDA_PERIOD_ORDERS.md)
+
+**Exact scope:** For every level-one k divisible by four with d>0, the slope-three line is simple over Q₂. For its primitive vector z in the full order, a single rational orbit is equivalent to excluding nonzero integral x with xᵗG⁻¹x<d and zᵗx divisible by 2^ceil(log₂ det G), with G the regular trace matrix. Maximizing the first coordinate in the positive semidefinite interval (10) gives d minus the selected field degree.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal equivalence proof and weight-24 box check including a corrupted line, plus field and split degree controls. No uniform short-vector exclusion or symmetric-group conclusion.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -124099,6 +124143,7 @@ Tracked obligations from the catalogue:
 | SWKP-SHIFT-LAYER-FREQUENCY-BOUND | claim | proved / partial | Reduced original witness tuples are bounded by T^(3/2+epsilon) times sum_(j<=J)sum_(d0\|j,squarefull)[1+H²/sqrt(N)*sqrt(d0/j)]. All normalization data have divisor-many choices, and transformed vertex sets retain O(T) elements. This counts frequency across varying original kernels. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 4, equation(4.1) |
 | VFE-ELEMENTARY-MOMENT-NORMS-AND-BARRIER | claim | proved / partial | For H²<N,(2T)²<N, ordinary fourth moments count equal integer products; power-map fibres and Mobius give L2 bounds T andH up to subpowers/logs. Naive Cauchy yields TH. For primep,2H²<p,(2T)^3<p, both centered norm scales can have sizeT,H. This limits L2 norm estimates alone, not other correlation methods. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section4 |
 | VFE-EXACT-SIGNED-COVARIANCE | claim | proved / partial | R_off=Avg(\|B3\|²-M)C_H exactly. If(2T)^3<N, Avg\|B3\|²=M too. This identity is not an upper bound on covariance. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section2,(4) |
+| ARITH-MAEDA-TWIST-FUNCTIONALS | claim | proved / partial | For k=2w=4K ≥12 the span of the positive degree classes modulo Hodge polynomials over Z in the rational quotient identifies with the full Hecke order. Rational Manin evaluations realize the normalized ratios (1) generating the rational Hecke algebra. No integral ambient saturation assertion. | [arithmetic/MAEDA_PERIOD_ORDERS.md](arithmetic/MAEDA_PERIOD_ORDERS.md): M1 and (1)–(2) |
 | ARITH-HEEGNER-EXACT-ANALYTIC-ONSETS | claim | proved / partial | For D43,D67,D163, every even D-unit inert core at n>=2^32,2^35,2^45 respectively is in C_D+C_D. The same holds for every e*p above the corresponding onset, where e is an exact exception through1024 and p is any split prime, including p\|e. 42768 exact state inequalities and5338 thin-family inequalities join to explicit decreasing infinite tails from2^96. This does not perform full finite target coverage. | [arithmetic/PRIMITIVE_NORM_HEEGNER_REFINED_BOUNDS.md](arithmetic/PRIMITIVE_NORM_HEEGNER_REFINED_BOUNDS.md): HeegnerCoreAndQuotientOnsets; Sections5-6 |
 | GAP-ARITH-ABC-GROUPED-FULLOC-FURTHER-SAVING | gap | proved / partial | The unit-budget count of ordered primitive positive abc triples has exponent at most 1/3 plus epsilon, below 1070000267/2000000686. This resolves the count improvement with a different arithmetic input and makes no assertion of a stronger FullOC certificate. | [arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md): The unit radical budget, (9) at lambda=1 |
 | ARITH-ERDOS937-FIXED-SIMPLE-PRIMES | claim | proved / complete | Uniformly for fixed S, O_epsilon(X^epsilon) coprime positive u,v with u+3v<=X have S equal to the product of primes above 3 occurring to exponent one in some entry of the first four terms. This includes gcd-one powerful progressions of any fixed length at least four. | [arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md): A shared divisor for four terms, (6) and fixed S; [../unpublished/powerful-progressions/main.tex](../unpublished/powerful-progressions/main.tex): Section 4.3, fixed S |
@@ -124512,6 +124557,7 @@ Tracked obligations from the catalogue:
 | SWKP-SHORT-CUTOFF-POWER-SAVING | claim | proved / partial | For each fixed delta in(0,1/4], H0=T^(5/4-delta), the exact short distinct-pair and reduced-witness counts are O_epsilon(T^(2-2delta+epsilon)), uniformly over Section1 N,T. No sharpness or necessity of cutoff exponent5/4 is asserted. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Section 5, Corollary 5 |
 | VFE-HIGH-ORDER-TO-LONG-COMPLEMENT-PROPOSITION | claim | proved / partial | For each fixeddelta in(0,1/4],eta in(0,1], U_eta(W_full) implies U_eta(K_long), where K_long means SOME full witness and NO short witness, by high-order-to-full plus existing containment theorem. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section7,Proposition4 first direction |
 | VFE-SAME-EXPONENT-FULL-HIGH-ORDER-IFF-PROPOSITION | claim | proved / partial | For every fixed0<eta<=1, U_eta(K_full) iff U_eta(W_full), where U is a ONE-SIDED upper-bound predicate with epsilon reallocation. Neither predicate is proved here. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section7,Proposition3 |
+| ARITH-MAEDA-LOCAL-MODELS | claim | proved / partial | For every d>1 in M4 and every finite two-adic precision, totally real field and two-factor models have the same local order chain and arbitrarily close integral marks, retaining the fixed-weight valuation identity. The models impose no global modular data. | [arithmetic/MAEDA_PERIOD_ORDERS.md](arithmetic/MAEDA_PERIOD_ORDERS.md): M5, approximation, transport and difference minima |
 | ARITH-D43-EXACT-CORE-SUMSET | claim | proved / partial | C+C is every even n>=2 with43 not dividing n, except4,6,8,10,16,20,38,50,56,74. Complete finite coverage, the inert-core and all-exceptional-quotient onsets, and least counterexample descent prove the unrestricted numerical-value equality. | [arithmetic/PRIMITIVE_NORM_MINUS43_EXACT.md](arithmetic/PRIMITIVE_NORM_MINUS43_EXACT.md): Minus43ExactPrimitiveSumset M43.1; Sections1-4 |
 | ARITH-ABC-TWO-EXACT-POWERS-POWERFUL-THIRD-GRID-TRANSFER | claim | proved / partial | For two fixed orders P,Q with 1/P+1/Q<1, two exact power letters and an r-full third give at most O_(P,Q)(X^(C_(P,Q)/r)) primitive triples, without exact divisibility on the third. The field and linear improvements are separate routes. | [arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md](arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md): Transfer to a powerful third letter |
 | HBFT-RECTANGULAR-CUBE-DIVISOR-BOUND | claim | proved / partial | Theorem2: for caps1<=Ri,Ki<=n, ANYq>=2 withq^3\|n and fixed positive coefficient pair, actual coprime representations are O_epsilon(n^epsilon*(q+(R1R2K1K2)^(2/3)/q)), uniformly. No q-size or squarefreeness condition. | [arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md](arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md): Theorem2;Sections3--4 |
@@ -125814,6 +125860,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-OBERDIECK-WEIGHT-36** (mathematical; proved / discharged): The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).
 - **VERIFY-ARITH-OBERDIECK** (verification; open): Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.
 - **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
+- **GAP-ARITH-MAEDA-ONE-ORBIT** (mathematical; open): Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?
+- **VERIFY-ARITH-MAEDA-PERIOD-ORDERS** (verification; open): Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -126113,6 +126161,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-DELTA — verification; open.** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md)
 - **VERIFY-ARITH-OBERDIECK — verification; open.** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](arithmetic/OBERDIECK_GENUS_THREE.md)
 - **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
+- **GAP-ARITH-MAEDA-ONE-ORBIT — mathematical; open.** [Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?](arithmetic/MAEDA_PERIOD_ORDERS.md)
+- **VERIFY-ARITH-MAEDA-PERIOD-ORDERS — verification; open.** [Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.](arithmetic/MAEDA_PERIOD_ORDERS.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)

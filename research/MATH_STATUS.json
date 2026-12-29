@@ -182592,6 +182592,140 @@
           "verification_note": "Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion."
         },
         {
+          "id": "ARITH-MAEDA-PERIOD-ORDERS",
+          "title": "Signed twist ratios generate the odd Hecke order at two",
+          "state": "proved",
+          "scope": "For level one and k=2w=4K ≥12 the signed plus-coefficient roots for 13 and 29 relative to 5 generate H=Z₂[T₃,T₅], the full odd order. The normalized ratios generate an order P with Frobenius image in H/2H, strictly smaller than H for d>1.",
+          "canonical_source": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "checker": "arithmetic/check_maeda_period_orders.py",
+          "artifact_hash": "sha256:da22ad92cac5405123c39392d607e9f7cf3690d95e692c8d5237c50575773147",
+          "evidence": [
+            "arithmetic/check_maeda_period_orders.py",
+            "arithmetic/check_even_genus_periods.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+              "locator": "M1–M2, (1)–(3) and Exact controls and review"
+            }
+          ],
+          "verification_note": "Internal proof using Jin and Nicolas–Serre. At weight 24 exact Manin evaluations give indices 16 and 32 in the full order. No orbit count follows from generation.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_even_genus_periods.py",
+              "sha256": "649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+              "locator": "Manin relations, edges and periods"
+            },
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "Matrix operations and generators"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-ODD-INDEX",
+          "title": "Sharp index bound for odd degrees in the geometric Hecke lattice",
+          "state": "proved",
+          "scope": "For k=4K ≥12, d=floor(K/3), v₂[T:H] ≥ 2d(d−1), with equality exactly for K=3 or 2^a, 2^a+1, 2^a+2 with a≥2. Then P has image dimension ceil(d/4) in H/2H. Always v₂[T:P] ≥ 2d(d−1)+d−ceil(d/4).",
+          "canonical_source": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "checker": "arithmetic/check_maeda_period_orders.py",
+          "artifact_hash": "sha256:da22ad92cac5405123c39392d607e9f7cf3690d95e692c8d5237c50575773147",
+          "evidence": [
+            "arithmetic/check_maeda_period_orders.py",
+            "arithmetic/check_even_genus_periods.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+              "locator": "M3, (4)–(8), binary recursion and additional loss on squaring"
+            }
+          ],
+          "verification_note": "Internal proof. Direct leading odd minors and binary determinants agree for 3≤K≤130 in the CPython 3.12.3 control. No uniform orbit conclusion.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_even_genus_periods.py",
+              "sha256": "649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+              "locator": "Manin relations, edges and periods"
+            },
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "Matrix operations and generators"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "valuation-two-full-to-odd-Hecke-index",
+              "domain": "Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂.",
+              "sense": "lower",
+              "expression": "2d(d−1)"
+            },
+            {
+              "quantity": "valuation-two-full-to-ratio-index",
+              "domain": "Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂.",
+              "sense": "lower",
+              "expression": "2d(d−1)+d−ceil(d/4)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-TRACE-TEST",
+          "title": "One local period line and a trace formula for the Hecke field degree",
+          "state": "proved",
+          "scope": "For every level-one k divisible by four with d>0, the slope-three line is simple over Q₂. For its primitive vector z in the full order, a single rational orbit is equivalent to excluding nonzero integral x with xᵗG⁻¹x<d and zᵗx divisible by 2^ceil(log₂ det G), with G the regular trace matrix. Maximizing the first coordinate in the positive semidefinite interval (10) gives d minus the selected field degree.",
+          "canonical_source": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "checker": "arithmetic/check_maeda_period_orders.py",
+          "artifact_hash": "sha256:da22ad92cac5405123c39392d607e9f7cf3690d95e692c8d5237c50575773147",
+          "evidence": [
+            "arithmetic/check_maeda_period_orders.py",
+            "arithmetic/check_even_genus_periods.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+              "locator": "M4, (9)–(10), Existence of the local character through Reading the exact degree"
+            }
+          ],
+          "verification_note": "Internal equivalence proof and weight-24 box check including a corrupted line, plus field and split degree controls. No uniform short-vector exclusion or symmetric-group conclusion.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_even_genus_periods.py",
+              "sha256": "649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+              "locator": "Manin relations, edges and periods"
+            },
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "Matrix operations and generators"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -184546,6 +184680,18 @@
           "source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-ONE-ORBIT",
+          "kind": "mathematical",
+          "question": "Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?",
+          "source": "arithmetic/MAEDA_PERIOD_ORDERS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-PERIOD-ORDERS",
+          "kind": "verification",
+          "question": "Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.",
+          "source": "arithmetic/MAEDA_PERIOD_ORDERS.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -184877,6 +185023,7 @@
         "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.",
         "The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.",
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
+        "In level one at weights divisible by four, signed roots of the two normalized twist ratios generate the odd Hecke order at two. The sharp index bound and trace test use the integral degree span in the rational Hodge quotient. The uniform one-orbit assertion remains open.",
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
@@ -185357,6 +185504,8 @@
         "GOAL-ARITH-OBERDIECK-WEIGHT-36",
         "VERIFY-ARITH-OBERDIECK",
         "VERIFY-ARITH-EVEN-NL-PERIOD",
+        "GAP-ARITH-MAEDA-ONE-ORBIT",
+        "VERIFY-ARITH-MAEDA-PERIOD-ORDERS",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -549954,6 +550103,136 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-ARITH-JIN-TWISTS",
+        "title": "Fixed quadratic twists and normalized plus progressions",
+        "scope": "Jin v1, Theorem 2 at level one and fixed weight 2w with even w. Positivity, separation, the valuation identity at two, the Galois-equivariant normalized progression of class 5 mod 8, its triangular span, Hecke action and squared formula.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M1–M2, (1)–(3), Jin arXiv:2612.28377v1, (1)–(2), Lemmas 3–4, (5)–(7), §§5–6 and Theorem 2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NICOLAS-SERRE-BASIS",
+        "title": "The two lowering operators on odd powers of the discriminant",
+        "scope": "Nicolas–Serre 1204.1039v1, Theorem 6.1 and examples. On the span of odd powers of Δ modulo two, T₃,T₅ lower the two indices, with the four bottom vectors and m(2,1), m(0,3) as used for the class 5 progression.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M2, common kernel and tangent computation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+        "title": "The two conjugate expansions of the level-two parameter",
+        "scope": "Buzzard–Calegari math/0311364v1, §2 Lemma 1 for F=Δ(q²)/Δ(q). The sum and product of F(q), F(−q) are 48F(q²)+4096F(q²)² and −F(q²).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M3, The odd coefficient matrix, (5)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-MAEDA-TWIST-FUNCTIONALS",
+        "title": "Quadratic twist functionals in the rational geometric cusp dual",
+        "scope": "For k=2w=4K ≥12 the span of the positive degree classes modulo Hodge polynomials over Z in the rational quotient identifies with the full Hecke order. Rational Manin evaluations realize the normalized ratios (1) generating the rational Hecke algebra. No integral ambient saturation assertion.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M1 and (1)–(2)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-MAEDA-LOCAL-MODELS",
+        "title": "Different rational decompositions with the same local orders",
+        "scope": "For every d>1 in M4 and every finite two-adic precision, totally real field and two-factor models have the same local order chain and arbitrarily close integral marks, retaining the fixed-weight valuation identity. The models impose no global modular data.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M5, approximation, transport and difference minima"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-ONE-ORBIT",
+        "title": "One Galois orbit in weights divisible by four",
+        "scope": "Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M6 and M4, (9)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Use the actual integer trace matrix to bound short vectors orthogonal modulo 2^N to the slope-three line. Start with powers of two where M3 determines the reduced odd dual. M5 limits a local argument."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-PERIOD-ORDERS",
+        "title": "Review of the integral period orders and orbit criterion",
+        "scope": "Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "Exact controls and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct the cotangent calculation on all of H/2H and the odd row basis change before replaying the checker."
+      },
+      {
         "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
         "title": "Independent review of the even-genus period comparison",
         "scope": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
@@ -850383,6 +850662,85 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-TWIST-FUNCTIONALS",
+        "premises": [
+          "ARITH-EVEN-NL-PERIOD",
+          "ARITH-EVEN-NL-DIMENSION",
+          "EXT-ARITH-JIN-CENTRAL",
+          "EXT-ARITH-JIN-TWISTS"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-FUNCTIONALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "locator": "M1, projection to odd Manin tensors, Gauss sum and rational evaluation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-PERIOD-ORDERS",
+        "premises": [
+          "ARITH-MAEDA-TWIST-FUNCTIONALS",
+          "EXT-ARITH-JIN-TWISTS",
+          "EXT-ARITH-NICOLAS-SERRE-BASIS"
+        ],
+        "conclusion": "ARITH-MAEDA-PERIOD-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "locator": "M2, saturation of the class 5 progression and all cotangent functionals"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-ODD-INDEX",
+        "premises": [
+          "ARITH-MAEDA-PERIOD-ORDERS",
+          "EXT-ARITH-BUZZARD-CALEGARI-SUM"
+        ],
+        "conclusion": "ARITH-MAEDA-ODD-INDEX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "locator": "M3, (5)–(8), parity of the leading determinant, reduction of the odd dual and Frobenius rank"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TRACE-TEST",
+        "premises": [
+          "ARITH-MAEDA-TWIST-FUNCTIONALS",
+          "EXT-ARITH-BUZZARD-CALEGARI-SUM"
+        ],
+        "conclusion": "ARITH-MAEDA-TRACE-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "locator": "M4, scaled T₂ matrix, determinant, positive matrix interval and missed-factor projector in the trace dual"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-LOCAL-MODELS",
+        "premises": [
+          "ARITH-MAEDA-PERIOD-ORDERS",
+          "ARITH-MAEDA-TRACE-TEST",
+          "EXT-ARITH-JIN-TWISTS"
+        ],
+        "conclusion": "ARITH-MAEDA-LOCAL-MODELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "locator": "M5, local root identification, integral approximation and generation"
+        }
+      },
+      {
         "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "premises": [
           "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
@@ -969439,7 +969797,8 @@
             "arxiv": "1204.1039"
           },
           "urls": [
-            "https://arxiv.org/abs/1204.1039"
+            "https://arxiv.org/abs/1204.1039",
+            "https://arxiv.org/pdf/1204.1039"
           ],
           "local_sources": [],
           "uses": [
@@ -969466,12 +969825,21 @@
               "nodes": [
                 "ARITH-HECKE-INDEPENDENT-FLIPS"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "locator": "M2, Theorem 6.1 and examples on p. 4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NICOLAS-SERRE-BASIS",
+                "ARITH-MAEDA-PERIOD-ORDERS"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected the first remark after equation (12). A fixed coefficient at level one is Frobenian in a finite 2-extension unramified away from 2. Context for the separate least-field problem in the tower."
+          "verification_basis": "Inspected the first remark after equation (12). A fixed coefficient at level one is Frobenian in a finite 2-extension unramified away from 2. Context for the separate least-field problem in the tower. For M2 checked the duality argument, Theorem 6.1 and the explicit six vectors used in the common kernel and tangent computations."
         },
         {
           "id": "REF-HECKE-LEMMERMEYER-UNRAMIFIED-QUATERNION",
@@ -996006,13 +996374,13 @@
         {
           "id": "REF-ARITH-JIN-CENTRAL",
           "title": "Zagier's central period conjecture and determination of eigenforms by fixed quadratic twists",
-          "citation": "S. Jin, arXiv:2612.28377v1, Theorem 1, (1)–(2) and §§2–3.",
+          "citation": "S. Jin, arXiv:2612.28377v1, Theorems 1–2, (1)–(2), (5)–(7) and §§2–6.",
           "urls": [
             "https://arxiv.org/pdf/2612.28377"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Theorem 1 uses the classical central point, level one, normalization a₁=1 and even half-weight. Lemmas 3–4 and the reduction in §3 give the nonzero index-one coefficient for (2). Imported preprint theorem.",
+          "verification_basis": "Theorem 1 uses the classical central point, level one, normalization a₁=1 and even half-weight. Lemmas 3–4 and the reduction in §3 give the nonzero index-one coefficient for (2). Imported preprint theorem. For the fixed even half-weight application, inspected Lemma 4, the reduction and Hecke equation, the matrix N₅ in §5 and Galois descent in §6. The integral generation argument uses the entire saturated progression.",
           "uses": [
             {
               "path": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md",
@@ -996021,6 +996389,83 @@
               "nodes": [
                 "EXT-ARITH-JIN-CENTRAL",
                 "ARITH-EVEN-NL-DIMENSION"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "locator": "M1, M2 and M5, Theorems 1–2 and the class 5 progression",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-JIN-CENTRAL",
+                "EXT-ARITH-JIN-TWISTS",
+                "ARITH-MAEDA-TWIST-FUNCTIONALS",
+                "ARITH-MAEDA-PERIOD-ORDERS",
+                "ARITH-MAEDA-LOCAL-MODELS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-BC",
+          "title": "Slopes of overconvergent 2-adic modular forms",
+          "citation": "K. Buzzard and F. Calegari, arXiv:math/0311364v1, §2, Lemma 1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0311364"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the parameter, U₂ formula and product proof. The calculation uses only these identities. The weight-zero spectral theorem is not applied.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "locator": "M3 (5) and M4, §2 Lemma 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+                "ARITH-MAEDA-ODD-INDEX",
+                "ARITH-MAEDA-TRACE-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-CHIRIAC-JORZA",
+          "title": "Newton Polygons of Hecke Operators",
+          "citation": "L. Chiriac and A. Jorza, arXiv:1912.02909, introduction.",
+          "urls": [
+            "https://arxiv.org/pdf/1912.02909"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The introduction reviews Hatada and Emerton for even half-weight. M4 gives its own proof of the lowest slope.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "locator": "M4, Existence of the local character",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-GHITZA-MCANDREW",
+          "title": "Experimental evidence for Maeda’s conjecture on modular forms",
+          "citation": "A. Ghitza and A. McAndrew, arXiv:1207.3480v2, Conjecture 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1207.3480"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared the individual operator and symmetric-group requirements for m>1 with the single orbit question.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+              "locator": "M6, Conjecture 1.1",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-MAEDA-ONE-ORBIT"
               ]
             }
           ]
@@ -1369114,6 +1369559,112 @@
           ],
           "statements": [],
           "explanation": "Exact Manin, Fourier and mixed normal determinant controls, including the genus-14 matrix and imprimitive test. Uses the pinned N8.1 matrix utilities."
+        },
+        {
+          "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+          "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-FUNCTIONALS",
+            "ARITH-MAEDA-PERIOD-ORDERS",
+            "ARITH-MAEDA-ODD-INDEX",
+            "ARITH-MAEDA-TRACE-TEST",
+            "ARITH-MAEDA-LOCAL-MODELS"
+          ],
+          "dependencies": [
+            "ARITH-EVEN-NL-PERIOD",
+            "ARITH-EVEN-NL-DIMENSION",
+            "EXT-ARITH-JIN-CENTRAL",
+            "EXT-ARITH-JIN-TWISTS",
+            "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+            "EXT-ARITH-NICOLAS-SERRE-BASIS"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-ONE-ORBIT",
+            "VERIFY-ARITH-MAEDA-PERIOD-ORDERS"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition M1 (Twist functionals on the geometric lattice).",
+              "kind": "proposition",
+              "line": 50,
+              "title": "Proposition M1 (Twist functionals on the geometric lattice).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-FUNCTIONALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M2 (Integral generation and squaring).",
+              "kind": "theorem",
+              "line": 152,
+              "title": "Theorem M2 (Integral generation and squaring).",
+              "nodes": [
+                "ARITH-MAEDA-PERIOD-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M3 (Odd and squared indices).",
+              "kind": "theorem",
+              "line": 225,
+              "title": "Theorem M3 (Odd and squared indices).",
+              "nodes": [
+                "ARITH-MAEDA-ODD-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M4 (One local line and the trace lattice).",
+              "kind": "theorem",
+              "line": 415,
+              "title": "Theorem M4 (One local line and the trace lattice).",
+              "nodes": [
+                "ARITH-MAEDA-TRACE-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M5 (Local orders with different rational decompositions).",
+              "kind": "proposition",
+              "line": 541,
+              "title": "Proposition M5 (Local orders with different rational decompositions).",
+              "nodes": [
+                "ARITH-MAEDA-LOCAL-MODELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question M6 (One orbit).",
+              "kind": "open question",
+              "line": 602,
+              "title": "Open question M6 (One orbit).",
+              "nodes": [
+                "GAP-ARITH-MAEDA-ONE-ORBIT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Twist functionals, generation, index laws, a global criterion and the scope of the local data."
+        },
+        {
+          "path": "arithmetic/check_maeda_period_orders.py",
+          "sha256": "da22ad92cac5405123c39392d607e9f7cf3690d95e692c8d5237c50575773147",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-TWIST-FUNCTIONALS",
+            "ARITH-MAEDA-PERIOD-ORDERS",
+            "ARITH-MAEDA-ODD-INDEX",
+            "ARITH-MAEDA-TRACE-TEST"
+          ],
+          "dependencies": [
+            "ARITH-EVEN-NL-PERIOD"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-PERIOD-ORDERS"
+          ],
+          "statements": [],
+          "explanation": "Weight-24 tensor and trace calculations, a split control and the leading odd determinants in weights 12 through 520 divisible by four."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
