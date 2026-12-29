@@ -10,13 +10,15 @@
 \]
 The equality follows from Kummer theory with no finiteness assumption on the Tate–Shafarevich group. Watkins's rank divisibility follows immediately. Theorem 1.1 states the transitive estimate directly. Its proof in §14 uses the local calculations, support, base change and adjoint vanishing detailed below. With rational two-torsion [Theorem 14.3](watkins.pdf#page=109) gives the adjusted bound at every conductor independently of the transitive argument. The proof adapts [Tang's method](https://hexagonmath.org/pdf/2611.00285v1). His rank theorem is not a premise.
 
-The submitted manuscript awaits specialist review. The [universal Selmer review](../../research/arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md#internal-adversarial-review) remains open under `VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER`. No independent replay or external mathematical review has been recorded.
+The preprint awaits specialist review. The [universal Selmer review](../../research/arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md#internal-adversarial-review) remains open under `VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER`. No independent replay or external mathematical review has been recorded.
 
-## Hexagon submission
+## Hexagon preprint
 
-[Source ZIP](watkins-hexagon-source.zip) · [Submission sheet](HEXAGON.txt) · [Structured fields](hexagon-metadata.json) · [Deposit terms](https://hexagonmath.org/about)
+[Hexagon v1](https://hexagonmath.org/2612.11038v1) · [Deposited files and checksums](published/) · [Public metadata](published/hexagon-metadata.json)
 
-The author reports a pending submission under `hexagon:2612.11038v1`. The local archive contains the pdfLaTeX entry point main.tex and style.tex, with ten table inputs in verification/. The sheet and JSON preserve the locally prepared fields. The hashes identify the local files.
+Hexagon published the preprint on 29 December 2026. Its record declares primarily AI-generated text and no human understanding of the contribution. The [local form draft](HEXAGON.txt) and [prepared fields](hexagon-metadata.json) differ from the public record in the comments, provenance and list of tools.
+
+The [local ZIP](watkins-hexagon-source.zip) matches the original upload. Both it and the public download contain `main.tex`, `style.tex`, ten tables in `verification/` and the same ancillary files. The [public PDF](published/paper.pdf) is a separate build. [Local checksums](SHA256SUMS.txt) identify the working files.
 
 The archived supplement under anc/ contains the original programs, the auxiliary Lean source and the pinned Lake project. To keep the chosen CC BY 4.0 upload separate from the [LMFDB data](https://www.lmfdb.org/api/options), it supplies the query definitions and six-field digests. It reconstructs the test records from the nine pinned ecdata inputs and compares the SHA-256 digests with those of the original queries. This comparison makes no live LMFDB requests. The stored responses remain available for the repository checks below.
 

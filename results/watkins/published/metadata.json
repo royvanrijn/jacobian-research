@@ -1,0 +1,65 @@
+{
+  "title": "Modular degree and two-Selmer groups",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Proposed proof of divisibility of the least modular degree by 2^(r+t) for every elliptic curve over Q, where r is its rank and t is the dimension of Ш[2]. The sharper transitive estimate recovers Patrick Allen’s exponent on his family. The rational two-torsion proof works at every conductor. Numerical comparisons cover conductors below 30,000.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-29",
+  "hexagon": "https://hexagonmath.org/2612.11038v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "original_upload": "uploaded-source.zip",
+  "source_member_sha256": {
+    "main.tex": "4f15f1398183e9d221cbb76d168f4b6aa55d805bdaf0401e3542068a5afe2190",
+    "anc/Watkins.lean": "06ebef33d7536045561c534e0528c2f3aeaca7c0c1cca1316a22129cff7844d9",
+    "anc/curve.gp": "9f6fe247cd9432d9e2a2c7bf2ba0ba5c940a0f93fb8d9306a6328b90a940947d",
+    "anc/disks.py": "5d7fed8368528e4d1864f6140757b72988fe2e7d5dade3387dee7604db1189ae",
+    "anc/fields.py": "d6aa95b5f1fad0e5c877ee67b77717a0ddbd099bfd4db49924cda5f37074f901",
+    "anc/inputs.json": "68d8009013739c1f4e6ec45dc352f875f4639b61f850e397ba407d35abe9fcdf",
+    "anc/lake-manifest.json": "00294514e1020f042b5b6bdfe2190af7686d4bf076950b1bb8e8821f98f21199",
+    "anc/lakefile.toml": "cd6268ffd525d8b7ba48ca0b4770ec34198afbc3699cd9d7437ecfad3657e63b",
+    "anc/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "anc/nonsquarefree.py": "3e3cda6fa64105d61d02131754a99a0d755c8328a0c8eae765df3ff785f31fa5",
+    "anc/projector.py": "ab327928068ba6e843b4b01e4b4e31733c5bd5b2d87f43d572b99d1806e69c1e",
+    "anc/quaternion.py": "1ae7d5f976bb7ab84012b4d54e98e48d7635709e1890bb3c9c98290cf594e5e1",
+    "anc/replay.py": "8ca2ae177be5e3f4c81bf5c1bf056e3d0a21c4897f776af7c7b8b7fd3508de3c",
+    "anc/seed.gp": "48ebc354348847ef9df15808449979c6c3a6cf66d81a6c603698fa879337c19f",
+    "anc/squarefree.py": "d921ef94044982de78325ed6fff8e4b9571d6fbbb773bc06a41ccf183cef5d0b",
+    "anc/twist.gp": "5a6fe4c556cb35fb28920f6e4ee638cd8b2ba25fc48674e74beb447126ee1f8e",
+    "anc/types.py": "1a4959ab8ae1b82fe1bd58d5df1bf46910853e2978f80e665c9371857c20a82c",
+    "anc/verify.py": "8f319bb69baefc2ed245808c2c175722e20ff49bb70c752660b85dc33df82c79",
+    "style.tex": "d85003697254cbd10f122fae956ca31d20a35c2916374557cbe2afaf5589bbe0",
+    "verification/boundary.tex": "ba9fc5ff84a321cdf97f1af751c38c9412b851fa13ecef4e2e7c1aa89144f90c",
+    "verification/disks.tex": "5f6e6951972f05ec90ecf1d45bbf7ea5e8411b8bad92922fe7d7fd47df5a27b1",
+    "verification/families.tex": "2a67db427287dc2fab66eb00012e95ab1ce0674966ed7ffc9ab3227d4b0b5a46",
+    "verification/fields.tex": "56178a9abeb3fe60fdbf197911e04807248fbddc8634d39dae53ca1a31bb229f",
+    "verification/nonsquarefree.tex": "57133c069be4b82bf905e00d3308947780f0878d7aa4caa4f8fcc9c035603f90",
+    "verification/quaternion.tex": "4bb23a40adb923932842caac628bb20787ffbbb8c28ad6dc9eb42bd472d24f9a",
+    "verification/selftwist.tex": "2a48ce2624b3e33fafc3d0a4ba7330f17a262924b205090e1a06ba0a6b40a692",
+    "verification/squarefree.tex": "598b1dcf134ef5fa7296b197992216656b7f917c703f6ef7aa46e69110e50502",
+    "verification/twists.tex": "44f3f9fcbb530ae40676ad2b827115b2470e83d8de1485d9ed0d79ed9b66e674",
+    "verification/wild.tex": "0118c53aba0ad0e8118b7fee6b53d2b58f2fa83ef814476e3c5035a1018f99ee"
+  },
+  "verification": {
+    "scope": "The public PDF, original upload and 29 source members match the sizes and SHA-256 digests in Hexagon’s v1 record. All 12 TeX inputs match the working sources at deposit.",
+    "limits": "These checks establish file identity only. The proposed proof awaits human review and independent replay. Lean covers auxiliary statements only.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json",
+      "../VERIFICATION.md"
+    ]
+  },
+  "publication_record_checked": "2026-12-29",
+  "current_edition": "../",
+  "abstract": "We present a proof of the following strengthening of Watkins's conjecture. For every elliptic curve over the rationals, the least modular degree to that curve is divisible by $2^{r+t}$, where $r$ is its rank and $t$ is the dimension over $\\mathbb{F}_2$ of the two-torsion in its Tate–Shafarevich group. For transitive two-division, an integral functional on the Hecke algebra turns Selmer classes into a lower bound for the denominator of the elliptic projector. The resulting estimate recovers Allen's exponent on his family. With rational two-torsion we use two-isogeny descent and quadratic twists. When the Fricke cusp has nonzero image, we use real fixed points, a quadratic trace and the specialization of a point of order four.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

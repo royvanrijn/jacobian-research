@@ -1,8 +1,9 @@
-HEXAGON   /   SUBMISSION RECORD                                      Roy van Rijn
+HEXAGON   /   LOCAL FORM DRAFT                                       Roy van Rijn
 https://hexagonmath.org/submit
 
-Pending submission   hexagon:2612.11038v1
-Local form fields prepared on 29 December 2026. Only the ZIP is a source file.
+Published 29 December 2026   https://hexagonmath.org/2612.11038v1
+These draft fields predate the deposit. For the actual comments, provenance
+and tool declarations see published/hexagon-metadata.json.
 
 01   THE WORK
 

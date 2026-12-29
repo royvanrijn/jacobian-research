@@ -2,7 +2,9 @@
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Source archive](watkins-hexagon-source.zip) · [Technical companion](VERIFICATION.md)
 
-**Roy van Rijn** · Hexagon submission pending · `hexagon:2612.11038v1`
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.11038v1) · 29 December 2026 · [Deposited files](published/)
+
+The text is primarily AI-generated. The proposed proof awaits human verification. [Questions for independent review](VERIFICATION.md#questions-for-independent-review) identify specific steps to check.
 
 Watkins conjectured that every independent rational point of infinite order contributes a factor of two to the modular degree. This paper proposes a stronger bound. Each independent element of order two in the Tate–Shafarevich group contributes another factor of two, even when the curve has rank zero.
 

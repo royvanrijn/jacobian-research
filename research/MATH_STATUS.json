@@ -177460,7 +177460,7 @@
             },
             {
               "path": "../results/watkins/VERIFICATION.md",
-              "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+              "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
               "locator": "Replacement used in the theorem"
             }
           ]
@@ -177523,7 +177523,7 @@
             },
             {
               "path": "../results/watkins/VERIFICATION.md",
-              "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+              "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
               "locator": "Why the old multiplicity input is dispensable"
             }
           ]
@@ -177876,7 +177876,7 @@
             },
             {
               "path": "../results/watkins/VERIFICATION.md",
-              "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+              "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
               "locator": "Theorem obligations, E2–E8, E11, F1–F5, P1–P5, C1–C4, A1–A3, L1–L8, B1–B7 and D4"
             }
           ]
@@ -542032,7 +542032,7 @@
         "sources": [
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Theorem obligations, E9–E10 and R4–R6, R11"
           }
         ]
@@ -542220,12 +542220,12 @@
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Questions for independent review"
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Questions for independent review"
           }
         ],
@@ -542249,7 +542249,7 @@
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Questions for independent review"
           }
         ],
@@ -547488,7 +547488,7 @@
         "sources": [
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Replacement used in the theorem"
           },
           {
@@ -547530,12 +547530,12 @@
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Why the old multiplicity input is dispensable"
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Why the old multiplicity input is dispensable"
           }
         ],
@@ -547570,12 +547570,12 @@
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Why the old multiplicity input is dispensable"
           },
           {
             "path": "../results/watkins/VERIFICATION.md",
-            "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+            "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
             "locator": "Why the old multiplicity input is dispensable"
           }
         ],
@@ -1007484,7 +1007484,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Paper catalogue with pending submissions, edition links and deposit archives.",
-          "sha256": "7f95069befe0ceb459ba1493e1041d990e4a18897a225595eccc7d105ecda624"
+          "sha256": "a6faf86652c31b9ff9420bdcf85f628fbae58bc258e5f7c2b53837344cc56a0f"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1013663,11 +1013663,11 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Overview of the modular degree bound, its two proofs by case, Allen’s range and the numerical comparison.",
-          "sha256": "6176243599d8266c974a18d90a2643ee015f42369c795eaf28932c16014e48a8"
+          "sha256": "a6d20de8e9f048caef0a433a3fc1392a486eed32e81eebd6f7058c3a4ef89f0b"
         },
         {
           "path": "../results/watkins/VERIFICATION.md",
-          "sha256": "bc11c07a861d0c5e0e6a391560fa520bc4e18cd93da99b26f12677185837cde8",
+          "sha256": "a6c42a44cf016d0cbe78cf6d085f34a42ea90c6266d8a29ab5e85af8be7ab27a",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -1013686,7 +1013686,7 @@
         },
         {
           "path": "../results/watkins/SHA256SUMS.txt",
-          "sha256": "bb46c5c237447c1165eb4d8def76334c0abd46bbbfca8817c801ccdb30ce93dc",
+          "sha256": "0371bf34c376ab09c6c4bbedde13357fa318fabff96544ef698423133e7a3ce8",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -1014245,7 +1014245,7 @@
         },
         {
           "path": "../results/watkins/metadata.json",
-          "sha256": "18bfb24f22eca3857bcd9cddd1ae91266819fed2dbe7b6e3495a8dc3d4317a75",
+          "sha256": "67b448440492b3b57d65923e7c9d6737a38eff582dce2faf83e3172c6247d3e1",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -1014254,7 +1014254,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Pending Hexagon submission, verification scope and isolated readings of the proposed proof.",
+          "explanation": "Hexagon v1 publication record, verification scope and isolated readings of the proposed proof.",
           "statements": []
         },
         {
@@ -1014674,7 +1014674,7 @@
         },
         {
           "path": "../results/watkins/HEXAGON.txt",
-          "sha256": "5f685e631546a313cdeef9453478aebe44fb632c34e4ebf4ab9e72f3aa6e1a41",
+          "sha256": "e2a874eef85850c83d1c8e2d2d3aafcf3d01011f5caab17678a91f1d93d1487f",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-TRANSITIVE-SELMER",
@@ -1014685,12 +1014685,12 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
           ],
-          "explanation": "Local submission sheet, contributor disclosures and pending Hexagon identifier.",
+          "explanation": "Local form draft and link to the public Hexagon preprint.",
           "statements": []
         },
         {
           "path": "../results/watkins/hexagon-metadata.json",
-          "sha256": "5fd85bb3f1229345cf6e0036387fbaae5eb4d3f46ddf2805bdb24371d3e32d00",
+          "sha256": "01b50afd7951182ec145f9945d1db02a8cf8d4a64460a34af3a3b2538f91d1ce",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-TRANSITIVE-SELMER",
@@ -1014701,7 +1014701,7 @@
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER"
           ],
-          "explanation": "Prepared fields, pending submission identifier, entry point and local archive hashes.",
+          "explanation": "Prepared fields, published Hexagon identifier, entry point and local archive hashes.",
           "statements": []
         },
         {
