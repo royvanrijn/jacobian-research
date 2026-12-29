@@ -389340,6 +389340,28 @@
         ]
       },
       {
+        "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
+        "kind": "claim",
+        "title": "Counterexample to exceptional clasp collapse",
+        "scope": "For the three-crossing positive trefoil exterior, Carmi–Cohen v1 Proposition 5.12(G2) fails geometrically for odd L≥3 and (C2) fails at r=2L+11 for odd L≥5. For any admissible knot crossing pair, the residual degree bound C<L in Theorem 5.11 Step 2 cannot hold over both signs of the second crossing. Jones unknot detection remains unresolved.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
+            "sha256": "e571ffdd565d9ce1aafc67df2f9bc73c25f8e9aa75ceb592e7c668b38ee917d2",
+            "locator": "Equations (1)–(3), counterexample to (C2) and obstruction over both exterior signs"
+          },
+          {
+            "path": "jones-unknot/verify_clasp_collapse.py",
+            "sha256": "a8f2f68c870c1ca7e8f478f6be360ed09e1a9cfa6835c5b1cc25f73c552a8160",
+            "locator": "Direct bracket cross-check for L=3,5,23 in verify"
+          }
+        ]
+      },
+      {
         "id": "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
         "kind": "gap",
         "title": "Nontrivial knot with unit Jones polynomial",
@@ -389349,6 +389371,11 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
+          {
+            "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
+            "sha256": "e571ffdd565d9ce1aafc67df2f9bc73c25f8e9aa75ceb592e7c668b38ee917d2",
+            "locator": "Scope of the review and replay"
+          },
           {
             "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
             "sha256": "341a58314844281e5ab723a9efc945a05b1f7dd474b1cc0c01c2fc18b8d54ecd",
@@ -936146,6 +936173,30 @@
           "verification_basis": "Primary text checked at the stated locator."
         },
         {
+          "id": "REF-JONES-CARMI-COHEN-JVP",
+          "title": "On trivial Jones–Vassiliev polynomials",
+          "title_status": "source_title",
+          "citation": "Avishy Carmi and Eliahu Cohen, arXiv:2606.22410v1 (2026), §5.1.3, Proposition 5.12(G2), Theorems 5.11, 6.8 and 6.9.",
+          "urls": [
+            "https://arxiv.org/pdf/2606.22410v1"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
+              "locator": "The two diagrams on page 46 and the coefficient implication on page 27",
+              "role": "context",
+              "nodes": [
+                "JONES-CLASP-COLLAPSE-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked signed hypotheses, local diagrams and descent in v1. The exceptional collapse is contradicted by the retained calculation."
+        },
+        {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
           "title": "State models and the Jones polynomial",
           "title_status": "source_title",
@@ -936157,6 +936208,14 @@
           "identifiers": {},
           "resource_type": "paper",
           "uses": [
+            {
+              "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
+              "locator": "Scope of the review and replay, writhe-normalized bracket in the finite check",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-CLASP-COLLAPSE-OBSTRUCTION"
+              ]
+            },
             {
               "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
               "locator": "Exact reduction for one even twist",
@@ -1207927,6 +1207986,19 @@
           "sha256": "858127a137887a359058abfd9d401c2784ae3b20650b8e85b01f74c31829110a"
         },
         {
+          "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
+          "sha256": "e571ffdd565d9ce1aafc67df2f9bc73c25f8e9aa75ceb592e7c668b38ee917d2",
+          "role": "proof",
+          "explanation": "Skein disproof of exceptional clasp collapse and the simultaneous residual bounds for an admissible pair.",
+          "claims": [
+            "JONES-CLASP-COLLAPSE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
+          ]
+        },
+        {
           "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
           "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
           "role": "proof",
@@ -1207972,6 +1208044,17 @@
           "explanation": "Integer Taylor and Laurent trace computation with braid simplification.",
           "claims": [
             "JONES-FOUR-BRAID-TWIST-EXACT-ENUMERATION"
+          ],
+          "dependencies": [],
+          "gaps": []
+        },
+        {
+          "path": "jones-unknot/verify_clasp_collapse.py",
+          "sha256": "a8f2f68c870c1ca7e8f478f6be360ed09e1a9cfa6835c5b1cc25f73c552a8160",
+          "role": "evidence",
+          "explanation": "Writhe-normalized bracket and coefficient checks for the trefoil exterior at three odd lengths.",
+          "claims": [
+            "JONES-CLASP-COLLAPSE-OBSTRUCTION"
           ],
           "dependencies": [],
           "gaps": []
