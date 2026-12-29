@@ -3652,6 +3652,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One Jacobi sum on zero pencil entries detects λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
 | A degree-nine field asymptotic and the multiplicity-one test for λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
 | Distribution modulo three near the three cyclotomic cutoffs | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
+| The quadratic Iwasawa coefficient from the conductor-27 theta series | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
+| A Hecke support criterion for positive density at λ = 2 | Internal result | proved | [Source](IWASAWA_LAMBDA_TWO.md) |
 | Mixed pairing cancellation, matched local data and the two cubic actions | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Scalar Selmer reduction at every positive even Tate twist | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
 | The fourteenth Tate twist detects rank zero and three-primary Sha of exponent nine on the Selmer plane | Internal result | proved | [Source](HECKE_TATE_FOURTEEN_TWISTS.md) |
@@ -4005,7 +4007,7 @@ Scope limits:
 - For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.
 - A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 - The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
-- For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
+- For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.
 - The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 - The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
 - Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.

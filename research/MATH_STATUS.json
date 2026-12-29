@@ -181057,7 +181057,7 @@
           "scope": "Squarefree n > 0, n ≡ 7 mod 12, ordered by n. K = Q(√−n), p = 3. The proposed loss B equals Y₂ − 6·1{H=3, λ=2}. The other contribution is H=9, Y₂=0. The number Z of zero pencil entries on pairs of lines has mean 1/4 and detects λ≥2. The upper proportion with λ=2 is at most 3/16. Inequalities (4) use unrestricted surjections.",
           "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
-          "artifact_hash": "sha256:d1d11837b60f43e83784d6e67a72fb189eac2412797a0e1e20777f4c67796ad7",
+          "artifact_hash": "sha256:d42f99327e616a9b39877ac9514947736ee0b9be265af9ba22a5c912541d923b",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp"
           ],
@@ -181071,7 +181071,7 @@
           "sources": [
             {
               "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
               "locator": "Theorem (First-layer identities), (1)–(4) and Sharpness for the given moments"
             }
           ]
@@ -181095,7 +181095,7 @@
           "sources": [
             {
               "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
               "locator": "Theorem (Endpoint criterion), (5)–(7) and the two quotient types"
             }
           ]
@@ -181119,7 +181119,7 @@
           "sources": [
             {
               "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
               "locator": "Theorem (Nonic counts), (8), relative ramification and character orbits"
             }
           ]
@@ -181143,8 +181143,60 @@
           "sources": [
             {
               "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-              "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
               "locator": "Theorem (Common shifts), (9)–(11), correlation bound and obstruction at shift zero"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-IWASAWA-TWO-THETA",
+          "title": "The quadratic Iwasawa coefficient from the conductor-27 theta series",
+          "state": "proved",
+          "scope": "Squarefree n > 0, n ≡ 7 mod 12. With F(4ˢ−1)=L₃(s,χ₃ₙ), Cₙ/9 ≡ 2[T²]F mod 3, equal to −S(n) on Z>0. A weight-59/2 form on Γ₁(1296) represents this residue. At level 432 the three normalized coefficients form one Jordan block for T₂₅ and the top coefficient equals S(n) mod 3 on Z>0.",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
+          "artifact_hash": "sha256:d42f99327e616a9b39877ac9514947736ee0b9be265af9ba22a5c912541d923b",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp"
+          ],
+          "proof_type": "written with finite controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The division includes square multiples via (14)–(17). PARI/GP 2.15.4 checked 335 fundamental and 30 imprimitive indices through 4375, including 30 Hecke tests. The action alone leaves the squarefree distribution undetermined.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+              "locator": "Theorem (Divided theta coefficient), (12)–(18), and Theorem (Three-dimensional Hecke module), (19)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-IWASAWA-TWO-SUPPORT",
+          "title": "A Hecke support criterion for positive density at λ = 2",
+          "state": "proved",
+          "scope": "For m ≡ 7 mod 12, the combination Q(m) in (20) of thirteen support indicators equals the λ₃=2 indicator at squarefree m. With normalization 12/X, positive lower density is equivalent to liminf M_y > E_y for some fixed y ≥ 3. Unsieved, liminf M₃ ≥ 9/(224π²) and liminf M₃ > 1/80 would suffice.",
+          "canonical_source": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
+          "artifact_hash": "sha256:d42f99327e616a9b39877ac9514947736ee0b9be265af9ba22a5c912541d923b",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp"
+          ],
+          "proof_type": "written with finite controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The lower bound uses m=49d with base λ₃=0. Fixed-congruence moments bound imprimitive contributions. All 27 triples and the rational tail estimate were checked. No strict excess is proved.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+              "locator": "Hecke action and the density test, (20) and Proposition (Support threshold), (21)"
             }
           ]
         },
@@ -184702,7 +184754,7 @@
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
-        "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.",
+        "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.",
         "The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.",
         "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
@@ -546743,8 +546795,8 @@
       },
       {
         "id": "EXT-ARITH-HECKE-THETA-TATE-COHEN",
-        "title": "Cohen’s Eisenstein series at weight 29/2",
-        "scope": "For Q and the trivial class character, the plus form of level 4, factor J²⁹ and constant ζ(−27) has coefficient (4) on positive discriminants Df² and vanishes on indices 2,3 modulo four.",
+        "title": "Cohen’s Eisenstein series at indices 6, 10 and 14",
+        "scope": "For Q and the trivial class character, k=6,10,14, the level-four plus form of factor J^(2k+1) and constant ζ(1−2k) has the divisor sum of Su Theorem 9.1 on Df² with D positive fundamental, allowing D=1. It vanishes on indices 2,3 modulo four.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -546755,7 +546807,7 @@
           {
             "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
             "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
-            "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+            "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character"
           }
         ]
       },
@@ -546780,7 +546832,7 @@
       {
         "id": "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
         "title": "Shimura’s good-prime coefficient action",
-        "scope": "For p>3 and trivial character at levels 108 and 1728, the weights 3/2 and 75/2 use the three-term Hecke coefficient formula with λ=1 and 37 respectively.",
+        "scope": "For p>3 and trivial character at levels 108, 432 and 1728 the weights 3/2, 59/2 and 75/2 use the three-term Hecke coefficient formula with λ=1, 29 and 37 respectively.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -546791,7 +546843,7 @@
           {
             "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
             "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
-            "locator": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
+            "locator": "Theorem 4 (Shimura), k=3, 59 and 75, trivial character, p>3"
           }
         ]
       },
@@ -547207,8 +547259,8 @@
       },
       {
         "id": "CERT-ARITH-IWASAWA-TWO",
-        "title": "Nine certified first layers and three formal moment distributions",
-        "scope": "PARI/GP 2.15.4 on n = 7, 31, 211, 379, 907, 1399, 4027, 6583, 19651. Base and sextic class groups, involution, character lengths, first-layer coefficients, loss identities and formal tables A–C.",
+        "title": "Nine certified first layers, three formal distributions and modular coefficient checks",
+        "scope": "PARI/GP 2.15.4 on n = 7, 31, 211, 379, 907, 1399, 4027, 6583, 19651. Base and sextic class groups, involution, character lengths, first-layer coefficients, loss identities and formal tables A–C. Modular triples through 4375, the group-ring comparison, imprimitive factors, good Hecke recurrences, all 27 support patterns and the rational comparison in (21).",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "internal",
@@ -547218,8 +547270,26 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/iwasawa_lambda_two.gp",
-            "sha256": "d1d11837b60f43e83784d6e67a72fb189eac2412797a0e1e20777f4c67796ad7",
-            "locator": "layer, example, model and run"
+            "sha256": "d42f99327e616a9b39877ac9514947736ee0b9be265af9ba22a5c912541d923b",
+            "locator": "layer, groupbasis, example, model, modular, squarejet, supporttest and run"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-IWASAWA-KUBOTA-LEOPOLDT",
+        "title": "Kubota–Leopoldt interpolation with arithmetic generator four",
+        "scope": "For squarefree n ≡ 7 mod 12, n positive, χ=χ₃ₙ, F(4ˢ−1)=L₃(s,χ) has integral coefficients. At s=1−k the primitive twist is χ times ω⁻ᵏ, with the Euler factor at three removed. Used at k=1,6,10,14.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+            "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+            "locator": "Proof of (12)–(13), Sharifi Chapter 5, Propositions 5.3.15 and 5.4.3, Remark 5.4.4. The primitive twist, Euler factor and unit denominator."
           }
         ]
       },
@@ -547235,13 +547305,13 @@
         "sources": [
           {
             "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-            "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
-            "locator": "Open question (Positive lower density) and (5)–(6)"
+            "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+            "locator": "Open question (Positive lower density), (5)–(6) and (20)–(21)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Bound the upper frequency of 3 dividing the Jacobi sum to n/9 strictly below one on the zero entries of the mixed pencil. The common-shift estimate leaves the exact endpoint open."
+        "next_action": "Prove a strict excess in (21) for one fixed sieve cutoff. Equivalently bound the upper zero frequency of Cₙ/9 below one on the zero entries of the mixed pencil."
       },
       {
         "id": "GAP-ARITH-IWASAWA-TWO-LOSS",
@@ -547255,13 +547325,33 @@
         "sources": [
           {
             "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-            "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+            "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
             "locator": "Open question (Cyclic base), (2), (4)–(6) and (8)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "next_action": "Count the discriminants occurring just once in the union in (8), or bound the mean of 2Y₃ + Y₂₁ strictly below six in upper limit. The models after (4) separate the two costs."
+      },
+      {
+        "id": "GAP-ARITH-IWASAWA-TWO-SUPPORT",
+        "title": "Unsieved lower bound for the thirteen Hecke supports",
+        "scope": "Is liminf M₃(X) > 1/80 in (21), with all positive m ≡ 7 mod 12 allowed? This sufficient condition is stronger than the test allowing any fixed y.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+            "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+            "locator": "Proposition (Support threshold), unsieved sufficient condition in (21)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Bound the excess of the nine upper support counts over twice the other four in (20). The family m=49d alone gives only 9/(224π²) after normalization."
       },
       {
         "id": "GAP-ARITH-HECKE-THREE-PRIMARY-COSINE",
@@ -849093,7 +849183,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "locator": "Theorem (First-layer identities), (1)–(4) and Sharpness for the given moments"
         }
       },
@@ -849109,7 +849199,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "locator": "Theorem (Endpoint criterion), (5)–(7) and the two quotient types"
         }
       },
@@ -849126,7 +849216,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "locator": "Theorem (Nonic counts), (8), relative ramification and character orbits"
         }
       },
@@ -849141,8 +849231,61 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "locator": "Theorem (Common shifts), (9)–(11), correlation bound and obstruction at shift zero"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-THETA",
+        "premises": [
+          "ARITH-IWASAWA-TWO-ENDPOINT",
+          "ARITH-HECKE-THETA-TATE-27",
+          "EXT-ARITH-IWASAWA-KUBOTA-LEOPOLDT",
+          "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+          "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+          "CERT-ARITH-IWASAWA-TWO"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-THETA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+          "locator": "Theorem (Divided theta coefficient), (12)–(18), and Theorem (Three-dimensional Hecke module), (19)"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-SUPPORT",
+        "premises": [
+          "ARITH-IWASAWA-TWO-THETA",
+          "ARITH-IWASAWA-TWO-LAYER",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "ARITH-HECKE-THREE-SELMER-PROGRESSION",
+          "CERT-ARITH-IWASAWA-TWO"
+        ],
+        "conclusion": "ARITH-IWASAWA-TWO-SUPPORT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+          "locator": "Hecke action and the density test, (20) and Proposition (Support threshold), (21)"
+        }
+      },
+      {
+        "id": "RULE-IWASAWA-TWO-UNSIEVED",
+        "premises": [
+          "ARITH-IWASAWA-TWO-SUPPORT",
+          "GAP-ARITH-IWASAWA-TWO-SUPPORT"
+        ],
+        "conclusion": "GOAL-ARITH-IWASAWA-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
+          "locator": "Proposition (Support threshold), unsieved sufficient condition in (21)"
         }
       },
       {
@@ -849156,7 +849299,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "locator": "Theorem (First-layer identities), (1) and (2)"
         }
       },
@@ -991606,6 +991749,15 @@
                 "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
                 "ARITH-IWASAWA-TWO-SHIFTS"
               ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Corollary 29(i) and proof, pp. 55–56. Fixed local signs and the two moments in (21).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-IWASAWA-TWO-SUPPORT"
+              ]
             }
           ]
         },
@@ -993586,7 +993738,7 @@
             {
               "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
               "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
-              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character"
             }
           ],
           "uses": [
@@ -993596,6 +993748,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-COHEN"
+              ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 9.1 and preceding plus-space assertion, pp. 26–27, F=Q, κ=6,10,14, formula (14).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+                "ARITH-IWASAWA-TWO-THETA"
               ]
             }
           ]
@@ -993717,7 +993878,7 @@
             {
               "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
               "sha256": "eeeb62aa8ca76b74e9d9fd3a8dae42b6a1918a011099fa245d6f0998426a82f7",
-              "locator": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
+              "locator": "Theorem 4 (Shimura), k=3, 59 and 75, trivial character, p>3"
             }
           ],
           "uses": [
@@ -993735,6 +993896,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-ARTIN-LIFT"
+              ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 4, k=59, trivial character at level 432 in (19).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
+                "ARITH-IWASAWA-TWO-THETA"
               ]
             }
           ]
@@ -993881,6 +994051,55 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-IWASAWA"
+              ]
+            },
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Propositions 5.3.15, 5.4.3 and Remark 5.4.4, at k=1,6,10,14 in (12)–(14).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-IWASAWA-KUBOTA-LEOPOLDT",
+                "ARITH-IWASAWA-TWO-THETA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-IWASAWA-BGS",
+          "title": "Non-zero coefficients of half-integral weight modular forms mod ℓ",
+          "citation": "J. Bellaïche, B. Green and K. Soundararajan, arXiv:1704.07440v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1704.07440v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 1, all-index lower bound for a single support.",
+              "role": "context",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-SUPPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-IWASAWA-BYEON",
+          "title": "A note on basic Iwasawa λ-invariants of imaginary quadratic fields and the congruence of modular forms",
+          "citation": "Dongho Byeon, author PDF.",
+          "urls": [
+            "https://www.math.snu.ac.kr/~dhbyeon/08_modular.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
+              "locator": "Theorem 1.1 and Corollary 1.2 on λ=0 for primes above three.",
+              "role": "context",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-SUPPORT"
               ]
             }
           ]
@@ -1365490,13 +1365709,15 @@
         },
         {
           "path": "arithmetic/IWASAWA_LAMBDA_TWO.md",
-          "sha256": "9f5da4d03e8973fb03f66587b7b66ad24c1fc1c9b350bc55f6a573b35339fb8a",
+          "sha256": "23fb8f9e30099dcf9106f1061d655926798eb52f6d4d43f764d6b239c5d3e1be",
           "role": "proof",
           "claims": [
             "ARITH-IWASAWA-TWO-LAYER",
             "ARITH-IWASAWA-TWO-ENDPOINT",
             "ARITH-IWASAWA-TWO-NONIC",
-            "ARITH-IWASAWA-TWO-SHIFTS"
+            "ARITH-IWASAWA-TWO-SHIFTS",
+            "ARITH-IWASAWA-TWO-THETA",
+            "ARITH-IWASAWA-TWO-SUPPORT"
           ],
           "dependencies": [
             "EXT-ARITH-HECKE-THETA-HIGHER-MAZUR-WILES",
@@ -1365506,18 +1365727,24 @@
             "CERT-ARITH-IWASAWA-TWO",
             "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
             "ARITH-HECKE-THREE-SELMER-PROGRESSION",
-            "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS"
+            "EXT-ARITH-BHARGAVA-UNIFORM-THREE-MOMENTS",
+            "ARITH-HECKE-THETA-TATE-27",
+            "EXT-ARITH-IWASAWA-KUBOTA-LEOPOLDT",
+            "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+            "EXT-ARITH-HECKE-THETA-TATE-SHIMURA",
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
           ],
           "gaps": [
             "GOAL-ARITH-IWASAWA-TWO",
-            "GAP-ARITH-IWASAWA-TWO-LOSS"
+            "GAP-ARITH-IWASAWA-TWO-LOSS",
+            "GAP-ARITH-IWASAWA-TWO-SUPPORT"
           ],
-          "explanation": "First-layer tests in both ranks, single-sum criterion, nonic asymptotic, formal sharpness and nearby shifts. The strict loss and density estimates remain open.",
+          "explanation": "First-layer and theta tests in both ranks, nonic asymptotic, nearby shifts and the Hecke support threshold. Positive density remains open.",
           "statements": [
             {
               "locator": "Theorem (First-layer identities).",
               "kind": "theorem",
-              "line": 46,
+              "line": 52,
               "title": "Theorem (First-layer identities).",
               "nodes": [
                 "ARITH-IWASAWA-TWO-LAYER"
@@ -1365527,7 +1365754,7 @@
             {
               "locator": "Theorem (Endpoint criterion).",
               "kind": "theorem",
-              "line": 174,
+              "line": 180,
               "title": "Theorem (Endpoint criterion).",
               "nodes": [
                 "ARITH-IWASAWA-TWO-ENDPOINT"
@@ -1365537,7 +1365764,7 @@
             {
               "locator": "Theorem (Nonic counts).",
               "kind": "theorem",
-              "line": 266,
+              "line": 272,
               "title": "Theorem (Nonic counts).",
               "nodes": [
                 "ARITH-IWASAWA-TWO-NONIC"
@@ -1365547,7 +1365774,7 @@
             {
               "locator": "Theorem (Common shifts).",
               "kind": "theorem",
-              "line": 349,
+              "line": 355,
               "title": "Theorem (Common shifts).",
               "nodes": [
                 "ARITH-IWASAWA-TWO-SHIFTS"
@@ -1365555,9 +1365782,40 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Divided theta coefficient).",
+              "kind": "theorem",
+              "line": 479,
+              "title": "Theorem (Divided theta coefficient).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Three-dimensional Hecke module).",
+              "kind": "theorem",
+              "line": 635,
+              "title": "Theorem (Three-dimensional Hecke module).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-THETA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Support threshold).",
+              "kind": "proposition",
+              "line": 711,
+              "title": "Proposition (Support threshold).",
+              "nodes": [
+                "ARITH-IWASAWA-TWO-SUPPORT",
+                "GAP-ARITH-IWASAWA-TWO-SUPPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Open question (Positive lower density).",
               "kind": "open question",
-              "line": 501,
+              "line": 855,
               "title": "Open question (Positive lower density).",
               "nodes": [
                 "GOAL-ARITH-IWASAWA-TWO"
@@ -1365567,7 +1365825,7 @@
             {
               "locator": "Open question (Cyclic base).",
               "kind": "open question",
-              "line": 505,
+              "line": 860,
               "title": "Open question (Cyclic base).",
               "nodes": [
                 "GAP-ARITH-IWASAWA-TWO-LOSS"
@@ -1365959,7 +1366217,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=14, trivial class character"
+          "explanation": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character"
         },
         {
           "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
@@ -1365972,7 +1366230,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Theorem 4 (Shimura), k=3 and 75, trivial character, p>3"
+          "explanation": "Theorem 4 (Shimura), k=3, 59 and 75, trivial character, p>3"
         },
         {
           "path": "arithmetic/sources/weibel-kbook-vi.pdf",

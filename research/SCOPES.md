@@ -70174,7 +70174,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 
-**Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
+**Authored scope assessment:** For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. A divided theta coefficient tests the same endpoint. The strict lower bound for the Hecke support counts in (21) remains open.
 
 **Authored scope assessment:** The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 
@@ -121348,6 +121348,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Theorem 32 (70) applies to fixed correlation length and subpower modulus. The unshifted vector under Y₂ is confined to the diagonal.
 
+### ARITH-IWASAWA-TWO-THETA
+
+[The quadratic Iwasawa coefficient from the conductor-27 theta series](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** Squarefree n > 0, n ≡ 7 mod 12. With F(4ˢ−1)=L₃(s,χ₃ₙ), Cₙ/9 ≡ 2[T²]F mod 3, equal to −S(n) on Z>0. A weight-59/2 form on Γ₁(1296) represents this residue. At level 432 the three normalized coefficients form one Jordan block for T₂₅ and the top coefficient equals S(n) mod 3 on Z>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The division includes square multiples via (14)–(17). PARI/GP 2.15.4 checked 335 fundamental and 30 imprimitive indices through 4375, including 30 Hecke tests. The action alone leaves the squarefree distribution undetermined.
+
+### ARITH-IWASAWA-TWO-SUPPORT
+
+[A Hecke support criterion for positive density at λ = 2](arithmetic/IWASAWA_LAMBDA_TWO.md)
+
+**Exact scope:** For m ≡ 7 mod 12, the combination Q(m) in (20) of thirteen support indicators equals the λ₃=2 indicator at squarefree m. With normalization 12/X, positive lower density is equivalent to liminf M_y > E_y for some fixed y ≥ 3. Unsieved, liminf M₃ ≥ 9/(224π²) and liminf M₃ > 1/80 would suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The lower bound uses m=49d with base λ₃=0. Fixed-congruence moments bound imprimitive contributions. All 27 triples and the rational tail estimate were checked. No strict excess is proved.
+
 ### ARITH-HECKE-THREE-PRIMARY-EXAMPLES
 
 [Mixed pairing cancellation, matched local data and the two cubic actions](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md)
@@ -122852,6 +122880,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-HECKE-THREE-PRIMARY-COSINE | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. Is the limsup of the mean of cos(2πL(−1,χ_{−3t})/9) over cubic fields of discriminant t strictly below 3/4? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Density and a signed cubic count, (6) and Open question (Positive density) |
 | GAP-ARITH-HECKE-THREE-PRIMARY-CYCLIC-ACTION | gap | open / partial | Negative squarefree t ≡ 5 mod 12, ordered by \|t\|. For at least one of the rows of (19), is the limsup frequency of a=b conditional on Pᵢ and a≠0 strictly below 2/3? Equivalently count base three-part C₃ with first-layer C₉ and γ acting by seven in that population. | [arithmetic/HECKE_THREE_PRIMARY_PENCILS.md](arithmetic/HECKE_THREE_PRIMARY_PENCILS.md): Open question (Action on the cyclic layer) following (27) |
 | GAP-ARITH-IWASAWA-TWO-LOSS | gap | open / partial | For squarefree n > 0 congruent to 7 mod 12, K = Q(√−n), is limsup E[Y₂·1{H≥9} + Y₃·1{H=3}/3] < 1? This is equivalent to positive lower density at H=3 and λ₃=2. | [arithmetic/IWASAWA_LAMBDA_TWO.md](arithmetic/IWASAWA_LAMBDA_TWO.md): Open question (Cyclic base), (2), (4)–(6) and (8) |
+| GAP-ARITH-IWASAWA-TWO-SUPPORT | gap | open / partial | Is liminf M₃(X) > 1/80 in (21), with all positive m ≡ 7 mod 12 allowed? This sufficient condition is stronger than the test allowing any fixed y. | [arithmetic/IWASAWA_LAMBDA_TWO.md](arithmetic/IWASAWA_LAMBDA_TWO.md): Proposition (Support threshold), unsieved sufficient condition in (21) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | gap | open / partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): Section 4, (P.9)–(P.10) |
 | GAP-COUPLED-DEPENDENT-TRIPLE-CORRELATION | gap | open / partial | The all-target lower bound and pointwise leading asymptotic for T(N)=sum_a f12(a)f12(a+12)f12(N-a) remain open in this framework. The exact local criterion, singular-series model, uniform natural-scale upper bound, target moments and unconditional positive-proportion lower counts are proved. A positive pair-bank envelope and a one-sided vector Fourier tool are also available. The missing input is a joint graph comparison compatible with the full permutation projections and shared-label normalization, with parameters fixed in the correct order. The tested distinguished-slot lift does not preserve the raw third weight after projection; its displayed coloring alternative retains a shared-mass loss and has no closed parameter budget. This is a frontier of the recorded method, not an impossibility theorem or a claim about historical unsolved status. General off-diagonal dependent triples remain outside the classical independent-form theorem. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section 6: dependent shared-triple boundary and link to proved partial results; [arithmetic/SHARED_SUMMAND_C12_CORRELATION.md](arithmetic/SHARED_SUMMAND_C12_CORRELATION.md): Sections 6-8: permutation and normalization obstruction, one-sided Fourier scope and precise completion target |
 | GAP-HL-DEPENDENT-SPARSE-CORRELATIONS | gap | open / partial | Establish actual sparse correlations on dependent affine patterns beyond the proved binary and mixed dense regimes. For distinct fixed shifts and periodic first-prime prescriptions the full arithmetic model and natural-scale upper sieve are available. The signed indicator-to-model transfer at that scale remains open in general. Arbitrary mixed binary prescriptions and fixed summand-state filters outside the proved binary cases still need their own arguments. | [arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md](arithmetic/MULTIPLICATIVE_HARDY_LITTLEWOOD.md): Sections5 and8 scope table and dependent-pattern cautions; [arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md](arithmetic/FIXED_SHIFT_MULTIPLICATIVE_MODELS.md): Fixed Gaussian triples and a periodic comparison; three-sparse-slot benchmarks; [arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md](arithmetic/GAUSSIAN_TRIPLE_NEAR_SQUARE_ROOT_SIEVE.md): Large inert primes and the lower-bound comparison |

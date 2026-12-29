@@ -20,6 +20,12 @@ needs no rank cutoff. We prove an asymptotic for degree-nine fields
 attached to \(V_2\) and a distribution theorem for nearby cutoffs.
 The latter leaves the value at the specified endpoint undecided.
 
+The [divided theta coefficient](#the-quadratic-coefficient-and-the-conductor-27-theta-series)
+gives \(-S(n)\bmod3\) on the marked pairs. A single Hecke operator
+then gives [a test using thirteen separate support counts](#hecke-action-and-the-density-test).
+Even without removing square multiples, a lower mean above \(1/80\)
+in (21) would suffice.
+
 [Ellenberg–Jain–Venkatesh, Conjecture 1.3](https://www.math.ias.edu/~akshay/research/ejv.pdf)
 predicts \(3^{-2}\prod_{i>2}(1-3^{-i})\) in the full nonsplit family.
 It does not specify this progression. Here three is inert.
@@ -463,6 +469,329 @@ for the full vector under \(Y_2\), since (5) forces the diagonal.
 The needed statement only excludes concentration at the origin
 **within** that diagonal.
 
+## The quadratic coefficient and the conductor-27 theta series
+
+Write \(F_t(T)=\sum a_j T^j\) in the arithmetic variable of (7).
+Use the [signed theta series](HECKE_THETA_TATE.md) \(g=\sum c(-n)q^n\)
+with \(c(-7)=-1\). There are two useful normalizations. The first
+recovers \(a_2\) everywhere. The second keeps the Hecke action at
+one weight, changing \(a_2\) only by lower coefficients.
+
+**Theorem (Divided theta coefficient).**
+For every squarefree \(n\)
+in the progression,
+\[
+ C_n=c(-n)+n^7\big(7L(-5,\chi_{3n})-16h\big)\in9\mathbf Z_{(3)},
+ \qquad
+ \boxed{C_n/9\equiv 2a_2\pmod3}.                                 \tag{12}
+\]
+On \(Z>0\) this residue is \(-S(n)\). It is represented on the
+whole squarefree progression by a holomorphic form of weight \(59/2\)
+on \(\Gamma_1(1296)\), integral at three at infinity. On the marked
+population one may use twice the form \(B_2\) below at level 432
+with trivial theta character.
+
+*Proof.* With \(\omega=\chi_{-3}\) and \(\chi=\chi_{3n}\), the
+[interpolation formula](https://math.ucla.edu/~sharifi/notes/iwasawa-ch05.html)
+(Sharifi, Propositions 5.3.15, 5.4.3 and Remark 5.4.4) reads
+\[
+ F_t(4^{1-k}-1)=(1-\chi_k(3)3^{k-1})L(1-k,\chi_k),
+ \qquad \chi_k=(\chi\omega^{-k})_{\rm prim}.
+\]
+Here \(\chi\) is even primitive of conductor \(3n\), and nontrivial
+quadratic, so one can take \(\chi(c)-1=-2\) in the integrality
+argument. At \(k=1\) the primitive character is \(\chi_t\), with
+\(\chi_t(3)=-1\) and \(L(0,\chi_t)=h\). At \(k=6,10,14\) it is
+\(\chi\), ramified at three. Put \(\tau_k=4^{1-k}-1\). Then
+\[
+ (\tau_{14},\tau_6,\tau_{10})\equiv(-3,12,0)\pmod{27}.
+\]
+For **any** \(D\in\mathbf Z_3[[T]]\),
+\[
+ D(\tau_{14})+7D(\tau_6)-8D(\tau_{10})
+             \equiv18[T^2]D\pmod{27}.                            \tag{13}
+\]
+Indeed the linear multiplier is \(-3+7\cdot12=81\) modulo 27, the quadratic
+one is \(9+7\cdot144\equiv18\), and higher powers vanish. Apply
+(13) to \(F_t\), multiply by \(n^7\equiv1\bmod3\), and use
+[the theta congruence (1)](HECKE_THETA_TATE.md) modulo 27. This
+gives (12), since \(F_t(\tau_{10})\equiv F_t(0)=2h\bmod27\).
+On \(Z>0\), (1) and (7) give
+\(\overline F_t\equiv2(h-S)(1+\gamma+\gamma^2)=S T^2\bmod T^3\)
+in characteristic three.
+
+### Aligning the weights
+
+Use \(J\), \(A\), \(\partial\) and \(\pi U_3\) as in
+[the modular comparison](HECKE_THETA_TATE.md#a-modular-comparison-at-level-324).
+Write \(o\) for projection to indices \(3\bmod4\). Take
+\[
+ W=A(36z),\qquad G_k=(\pi U_3\mathcal H_k)_o,\qquad
+ r_k=(28-k)/2,\qquad k=6,10,14.
+\]
+By [Su, Theorem 9.1, pp. 26–27](sources/su-kohnen-plus-1403.7662v2.pdf#page=26)
+over \(\mathbf Q\) with trivial class character, \(\mathcal H_k\)
+has factor \(J^{2k+1}\) at level 4. For \(m=df^2\equiv7\bmod12\),
+\(d\) squarefree, \(d\equiv7\bmod12\) and \(3d\) fundamental,
+\[
+ [q^m]G_k=L(1-k,\chi_{3d})
+ \sum_{a\mid f}\mu(a)\chi_{3d}(a)a^{k-1}
+                     \sum_{b\mid f/a} b^{2k-1}.                 \tag{14}
+\]
+All other coefficients vanish. Interpolation gives integrality at
+three even for \(k=6\). The level-108 calculation for \(\pi U_3\)
+uses only that \(2k+1\) is odd, giving character \(\chi_{12}\).
+
+Projection \(o\) preserves the character at level 432. Indeed for
+translations by \(s/4\) conjugate a matrix in \(\Gamma_0(432)\)
+as in [the proof of (5)](HECKE_THETA_TATE.md#relation-to-the-classical-congruence).
+The translates are fixed since the diagonal entries agree modulo four.
+The new lower row is \((c,d'-cs/4)\) if the old one was \((c,d')\).
+Here \(c/4\) is a multiple of 12 and every odd prime of \(c\), and
+also of 8 if \(v_2(c)\) is odd. This preserves the theta symbol,
+\(\epsilon_{d'}\) and the character. The same projection applies to \(g_o\).
+Translations and \(-I\) allow \(c>0\), and the rational translates
+preserve cusp holomorphy as in that proof.
+
+The form \(W\) has weight one and character \(\chi_{-3}\) at 108.
+Its nonconstant coefficients are multiples of six at exponents
+divisible by 36. Thus \(W\equiv1\bmod3,\ W^{27}\equiv1\bmod81\)
+and \(\partial^j W\equiv0\bmod27\) for \(j>0\). Put
+\[
+ J_{14}=W^{28}g_o,\qquad
+ J_k=\sum_{j=0}^{r_k}(-1)^j {r_k\choose j}{k+r_k-1/2\choose j}
+             (\partial^j W)(\partial^{r_k-j}G_k)\quad(k=6,10).
+\]
+The [Rankin–Cohen calculation](HECKE_THETA_TATE.md#seven-derivatives-and-the-correction-polynomial)
+applies with order \(r_k\). The derivative terms below total
+order \(r_k\) cancel by the alternating binomial sum, and the same
+bracket on cusp expansions preserves holomorphy. The character product
+\(\chi_{-3}\chi_{12}=\chi_{-4}\) cancels the odd power of
+\(\chi_{-4}\) in converting \((cz+d')^{1+2r_k}\) to a power of \(J\).
+Hence all three forms have factor \(J^{59}\) on \(\Gamma_0(432)\).
+The binomials are 3-integral by continuity. Including \(k=14\) by
+[the full series congruence (2)](HECKE_THETA_TATE.md), we have
+\[
+ J_k\equiv W\partial^{r_k}G_k\pmod{27}.                         \tag{15}
+\]
+
+### Division including square multiples
+
+For a 3-adic unit \(x\) put \(4^{\ell(x)}=x/\omega(x)\) with
+\(\ell(x)\in\mathbf Z_3\) and \(L_x=(1+T)^{\ell(x)}\). This is
+well defined since \(v_3(4^{3^j}-1)=j+1\) by cubing. For each
+\(m=df^2\) above form the integral series
+\[
+ D_m(T)=(1+T)^{\ell(m)/2}F_{-d}(T)
+ \sum_{a\mid f}\mu(a)\chi_{-d}(a)L_a^{-1}
+                  \sum_{b\mid f/a}b L_b^{-2}.
+\]
+Take \(D_m=0\) off the progression. Then
+\[
+ [q^m]\partial^{r_k}G_k\equiv D_m(\tau_k)\pmod{27}.               \tag{16}
+\]
+Indeed \(k-1\) is odd, so \(\chi_{3d}(a)a^{k-1}\) absorbs the
+Teichmüller sign to give \(\chi_{-d}(a)L_a^{-1}\) at \(\tau_k\).
+Also \(b^{2k-1}=b L_b^{-2}\) there. Finally
+\(r_k=(1-k)/2+27/2\) and \(m^{27/2}\equiv1\bmod27\) using
+the square root in \(1+3\mathbf Z_3\). This explains the different
+derivative orders \(11,9,7\).
+
+Define holomorphic forms and their reductions by
+\[
+ (\mathcal B_0,\mathcal B_1,\mathcal B_2)
+ =\left(J_{10},\,\frac{J_{10}-J_{14}}3,\,
+               \frac{J_{14}+7J_6-8J_{10}}{18}\right),
+ \qquad B_i=\overline{\mathcal B_i}.
+\]
+Equations (13), (15), (16) and \(\tau_{10}-\tau_{14}\equiv3\bmod9\)
+prove integrality at infinity and give
+\[
+ b_i(m)=[q^m]B_i=[T^i]\overline D_m\quad(0\le i\le2),
+ \qquad B_0=\overline{g_o}.                                     \tag{17}
+\]
+The common \(W\) disappears **after** division. For squarefree \(n\)
+put \(u=\ell(n)/2\bmod3\). Undoing the factor in \(D_n\) gives
+\[
+ C_n/9\equiv2\left(b_2(n)-u b_1(n)+\binom{-u}{2} b_0(n)\right)\pmod3.
+                                                                    \tag{18}
+\]
+In particular \(Z>0\) exactly when \(b_0(n)=b_1(n)=0\), and then
+\(b_2(n)=S(n)\bmod3\).
+
+For an explicit representative of (18), take twice the sum over
+\(r=1,4,7\) of the projections to \(m\equiv r\bmod9\) of
+\(\mathcal B_2-u_r\mathcal B_1+\binom{-u_r}{2}\mathcal B_0\),
+where \(u_r\) is any integral lift of \((r-1)/6\bmod3\)
+(divide by three first). Indeed \(4^j\equiv1+3j\bmod9\).
+Average translates by \(s/9\) with phases \(e^{-2\pi irs/9}\).
+On \(\Gamma_1(1296)\) the above conjugation works since \(81\mid c\)
+and \(a\equiv d'\bmod9\). Now \(c/9\) contains all odd primes
+of \(c\) and is divisible by 8. The projection at infinity just
+selects coefficients, so its averaging denominator causes no loss.
+This proves the modular assertions. \(\square\)
+
+## Hecke action and the density test
+
+**Theorem (Three-dimensional Hecke module).**
+In
+\(\mathbf F_3[T]/T^3\) write \(\mathcal D=B_0+TB_1+T^2B_2\).
+For primes \(p>3\) the action is
+\[
+ \begin{aligned}
+ T_{p^2}\mathcal D&=(L_p+pL_p^{-1})\mathcal D,\\
+ N=T_{25}\colon\qquad NB_2&=-B_1-B_0,\quad N^2B_2=B_0,\quad
+ N^3B_2=0.
+ \end{aligned}                                                   \tag{19}
+\]
+In particular \(B_2\) generates the three-dimensional span, with
+one Jordan block at 5.
+
+*Proof.* By [Purkait, Theorem 4 (Shimura)](sources/purkait-hecke-1208.4326v1.pdf)
+the reduction at weight \(59/2\) and trivial character sends coefficients
+\(b(m)\) to
+\(b(p^2m)+(\frac{-m}p)b(m)+p b(m/p^2)\), with zero at nonintegral indices,
+since \(p^{28}\equiv1,\ p^{57}\equiv p\bmod3\).
+Write \(D_m=D_d\prod_{p^e\Vert f}R_e(p)\). The local factor is
+\[
+ R_e=U_e-\chi_{-d}(p)U_{e-1},\qquad
+ U_e=\sum_{i=0}^e p^i L_p^{e-2i},\qquad U_{-1}=0 .
+\]
+This follows from \(\ell(m)/2=\ell(d)/2+\ell(f)\) and the two
+Möbius terms. Thus \(R_0=1,\ R_1=L_p+pL_p^{-1}-\chi_{-d}(p)\)
+and \(R_{e+1}=(L_p+pL_p^{-1})R_e-pR_{e-1}\) for \(e\ge1\).
+At \(e=0\) the middle symbol is \(\chi_{-d}(p)\), including zero
+for \(p\mid d\). At \(e>0\) the symbol vanishes and the backward
+term gives \(pR_{e-1}\).
+Off the progression all three terms vanish. At 5, \(-5\equiv4\bmod9\),
+so \(L_5=1+T\) in this ring and the eigenvalue is \(-T-T^2\).
+Now \(b_0(7)=-1\), proving independence by applying \(N^2,N,1\)
+successively to a relation. \(\square\)
+
+For a series \(V\) over \(\mathbf F_3\) let \([V]_m\) be the **integer**
+indicator that its coefficient at \(m\) is nonzero. Put \(V=B_2\) and
+\[
+ Q(m)=\frac19\left(
+  \sum_{i,j\in\mathbf F_3}[V+iNV+jN^2V]_m
+  -2\sum_{i\in\mathbf F_3}[NV+iN^2V]_m-2[N^2V]_m\right).          \tag{20}
+\]
+This uses only separate support counts for thirteen forms generated
+by \(T_{25}\). By (19), \(([q^m]N^2V,[q^m]NV)=(b_0,-b_1-b_0)\).
+If this pair is nonzero, the top nine linear combinations have three
+zeros by surjectivity of the linear part, and exactly one of the
+four projective directions in the lower pair vanishes.
+Otherwise \(Q(m)=[V]_m\). Consequently
+\[
+ Q(m)=\mathbf1_{\operatorname{ord}_T\overline D_m=2},\qquad
+ Q(n)=\mathbf1_{\lambda=2}\quad(n\text{ squarefree in the progression}).
+\]
+The order of zero here is infinite. In particular (20) removes the
+pencil weights and converts a simultaneous test into a linear
+combination of counts. A positive proportion on the marks is still
+needed, equivalently a strictly positive lower mean of (20) on
+squarefree indices by (6).
+
+### A threshold without a squarefree restriction
+
+For real \(y\ge3\) set
+\[
+ M_y(X)=\frac{12}{X}\!
+  \sum_{\substack{m\le X,\ m\equiv7\bmod12\\
+                  p^2\nmid m\ \text{for all primes }3<p\le y}} Q(m).
+\]
+Also put
+\[
+ E_y=\frac9{16}\left(
+   \sum_{\substack{p>y\\p\equiv2,5\bmod9}}\frac1{p^2(p+1)}
+   +\sum_{\substack{p>y\\p\equiv4,7\bmod9}}
+        \left(\frac1{2p(p+1)}+\frac1{p^4(p+1)}\right)\right).
+\]
+Both sums in \(E_y\) run over primes. The normalization is always by the full
+progression, even when excluding small squares.
+
+**Proposition (Support threshold).**
+Put \(\delta=9/\pi^2\).
+Then
+\[
+ \begin{gathered}
+ p_2>0\quad\Longleftrightarrow\quad
+ \liminf_X M_y(X)>E_y\ \text{for some fixed }y\ge3,\\
+ \liminf_X M_3(X)\ge\delta/224,\qquad
+ \liminf_X M_3(X)>1/80\quad\Longrightarrow\quad p_2>0 .
+ \end{gathered}                                                  \tag{21}
+\]
+The unconditional lower bound comes entirely from square multiples.
+
+*Proof.* Write \(m=df^2\) as before. In the truncated ring the orders
+add up to the cutoff. Count first the indices detected in (20) for
+which \(\lambda_3(\mathbf Q(\sqrt{-d}))\ne2\). At least one local
+factor \(R_e\) must have zero constant term. If \(p\equiv\pm1\bmod9\),
+then \(L_p=1\), so such a factor vanishes altogether and cannot
+contribute. Otherwise the constant terms for \(e\ge1\), with
+\(\epsilon=\chi_{-d}(p)\), are
+\[
+ \begin{array}{c|c}
+ p\bmod3 & R_e(0)\bmod3\\ \hline
+ 2 & 1\ (e\text{ even}),\quad-\epsilon\ (e\text{ odd})\\
+ 1 & 1+e(1-\epsilon).
+ \end{array}
+\]
+Hence at an inert prime \(p\equiv2\bmod3\) we need \(p\mid f,\ p\mid d\).
+At a split prime \(p\equiv1\bmod3\) we need \(p\mid f,\epsilon=-1\)
+or \(p^2\mid f,\epsilon=0\). Splitting here refers to \(\mathbf Q(\sqrt{-3})\).
+
+Fix \(f\) and the symbols at all its primes. The order of the product
+of the \(R_e\) is fixed. For order one we need \(\lambda=1\) at \(d\),
+hence \(H>1\), and for order two we need \(\lambda=0\), hence \(H=1\).
+On each such nonempty local family the means of \(H,H^2\) are
+\(2,6\) by [Bhargava, Corollary 29(i) and proof, pp. 55–56](sources/bhargava-ternary-cubic-2612.02815v1.pdf#page=55).
+These are fixed congruence conditions on negative fundamental discriminants.
+Thus the upper frequency of \(H>1\) is at most \(1/2\) by the first
+moment, and the upper frequency of \(H=1\) is at most \(9/16\) by
+\(\mathbf1_{H=1}\le(H-3)(H-9)/16\) on powers of three.
+
+For fixed \(f\) the mass before symbol restrictions is \(\delta/f^2\)
+by the progression count in (8). At \(p\), divisibility of \(d\)
+has probability \(1/(p+1)\), and a specified nonzero sign has
+probability \(p/(2(p+1))\) by the squarefree sieve. Sum the preceding
+upper bound \(9/16\) over the possible offending primes, using
+\(\delta\sum_{(f,6)=1,\ p^j\mid f}f^{-2}=p^{-2j}\).
+This gives at most \(E_y\) in upper limit. The exchanges require
+only fixed local means since \(f>F\) costs at most
+\(12\sum_{f>F} f^{-2}\) uniformly in \(X\).
+
+If \(p_2=0\), along a sequence realizing this lower limit the
+contribution with \(\lambda(d)=2\) goes to zero for each fixed \(f\)
+by inclusion in the count through \(X\). The same tail bound applies.
+Conversely \(\liminf_X M_y(X)\ge\delta p_2\) for every \(y\),
+and \(E_y\to0\). Finally \(E_3<1/80\). Sum through 100 and bound
+the remaining summands inside the parentheses by \(1/(2p^2)\).
+The two progressions \(101+6j,103+6j\) give the tail bound
+\((1/95+1/97)/12\) by integration. This rational comparison is also
+checked below.
+
+For the lower bound take \(f=7,\ \chi_{-d}(7)=-1\).
+Then \(\ell(7)\equiv2\bmod3\) and \(R_1=T^2\) in the truncated ring.
+Every \(H=1\) in this family contributes, with lower mass at least
+\(\delta\cdot7/(49\cdot16\cdot2)=\delta/224\).
+For example \(d=43\) gives \(Q(43)=0,\ Q(2107)=1\). \(\square\)
+
+For comparison, [Byeon, Theorem 1.1 and Corollary 1.2](https://www.math.snu.ac.kr/~dhbyeon/08_modular.pdf)
+treat \(\lambda_\ell=0\) for \(\ell>3\) using modular congruences.
+[Bellaïche–Green–Soundararajan, Theorem 1](https://arxiv.org/pdf/1704.07440v1)
+gives an all-index bound of order \(\sqrt X/\log\log X\) for a
+nonzero reduction modulo an odd prime under its integrality hypotheses.
+Even a linear lower bound for one support leaves the subtraction
+in (20) to control.
+
+The Hecke relations alone admit a precise obstruction. Replace the
+coefficient of \(T^2\) at **every** squarefree \(d\) with \(b_0(d)=b_1(d)=0\)
+by zero, then extend by the same \(R_e\). This preserves both lower
+series and all recurrences (19), including the Jordan block, but
+eliminates every squarefree success. This is a formal coefficient
+system. No modularity of this replacement is asserted. An estimate
+using more than those recurrences is needed to cross (21).
+
 ## Exact controls and open estimates
 
 With PARI/GP 2.15.4 run the [finite checks](hecke-slice-profiles/replay/iwasawa_lambda_two.gp)
@@ -478,7 +807,7 @@ The internal run certified both class groups on each row with
 \(z=\zeta_9+\zeta_9^{-1}\). Its square is \(\gamma\).
 The checker enumerates all exponent-three characters, compares
 their lengths with cokernel sizes and compares (7) with the full
-weighted sum over all \(9n\) indices in (17). It checks the three
+weighted sum over all \(9n\) indices in [the group-ring formula (17)](HECKE_THREE_PRIMARY_TWISTS.md#the-linear-iwasawa-coefficient-and-the-two-cubic-actions). It checks the three
 formal distributions separately and rejects the false length-two
 classification at \(907\). Here are the counts and the ordinary integer sums.
 
@@ -499,9 +828,35 @@ The latter has three additional nonic fields of closure degree 162.
 At \(4027\) there is no \(V_2\) quotient and yet \(\lambda=2\).
 The examples do not test a limiting frequency.
 
+The same run tested the modular formulas through \(4375=7\cdot5^4\),
+so the \(T_{25}\) check includes a backward term at index 7.
+It computed the ternary counts by `qfrep`, the three Cohen inputs by
+`mfEH`, and the fundamental triples by (7) in the group basis
+before converting to powers of \(T\). The checks passed for all
+335 squarefree and 30 imprimitive indices in the progression,
+including 30 pairs \((m,p)\) with \(p>3,\ p^2m\le4375\) in (19).
+The direct divisor sum checks the resulting triple (17) at square multiples. The
+checker tests (20) on all 27 triples and the rational tail comparison
+in (21). These checks concern coefficients after (15). The bracket
+transformation and the asymptotic bounds use the proofs above.
+
+| \(n\) | \((a_0,a_1,a_2)\bmod3\) | \((b_0,b_1,b_2)\) | \(C_n/9\bmod3\) |
+|---:|---:|---:|---:|
+| 7 | \(2,2,0\) | \(2,1,2\) | 0 |
+| 31 | \(0,2,1\) | \(0,2,2\) | 2 |
+| 211 | \(0,0,1\) | \(0,0,1\) | 2 |
+| 379 | \(0,0,2\) | \(0,0,2\) | 1 |
+| 907 | \(0,0,0\) | \(0,0,0\) | 0 |
+| 4027 | \(0,0,1\) | \(0,0,1\) | 2 |
+
+In particular \(31\) rules out using nonvanishing in (12) alone.
+At \(211\), all entries in (7) give \(2(3-1)\equiv1\bmod3\), so the
+quadratic coefficient is one and (12) gives two.
+
 **Open question (Positive lower density).**
 Is \(p_2>0\)? Equivalently, on the zero entries of the mixed pencil
-prove \(\beta_Z<1\) at the unshifted endpoint in (5).
+prove \(\beta_Z<1\) at the unshifted endpoint in (5), or
+establish the strict lower bound in (21) for one fixed sieve cutoff.
 
 **Open question (Cyclic base).**
 Is \(\limsup_X\mathbf E_X B<1\)? Equivalently show \(\beta_{Y_2}<1\),
