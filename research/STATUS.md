@@ -4741,7 +4741,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 389 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 390 unresolved; 107 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8494,6 +8494,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Tangent multiplicities for the two supersingular families](arithmetic/LEHMER_TANGENT_DIRECTIONS.md) | proved | proved | At each positive odd degree the 1365 direction multiplicities on each family are M_n + e_C(L) T_n. Only 15 split directions and six hexacode directions can differ from M_n. Cancellation is exactly uniformity on either family. |
 | [A two-endomorphism test for three further bits of cancellation](arithmetic/LEHMER_TANGENT_DIRECTIONS.md) | proved | proved | For primes p ≡ −1 mod 512, cancellation requires p ≡ −1 mod 2^14. In that stronger progression the count K_p of embedded branches on one split direction determines T_p/2^14 modulo eight via (7). No cusp coefficient input is used for this test. |
 | [Exact density of the remaining dyadic tests](arithmetic/LEHMER_TANGENT_DIRECTIONS.md) | proved | proved | In every reduced progression refining −1 modulo 2^14, each residue of T_p/2^14 modulo 2^k has relative natural density 2^(-k) for fixed k≥1. D2 decides 7/8 after 2^14 and 691, and 255/256 after 512 and 691. |
+| [Sharp divisibility at seven for descent by Hodge correspondences](arithmetic/WEIL_DESCENT.md) | proved | proved | For every power of the covering Jacobian on a very general W9 source, integral Hodge functionals at 7 take values in 7⁸ℤ₇ on the eighth exterior power of either saturated reflection summand. Every integral Hodge correspondence applied to the primitive W10 kernel volume has Weil projection divisible by 7⁸ on the matched eightfold. Algebraic correspondences attain this bound. This does not bound the full cycle image from above. |
+| [An image degree criterion for primitive Weil classes at seven](arithmetic/WEIL_DESCENT.md) | proved | proved | For a very general W9 cover with very general matched period, sharp fourfolds in J¹² for the W14 quotient exist. If k is the largest valuation at 7 of their generic degrees onto their images, then 0≤k≤8 and 7^(8−k) clears the W10 middle lattice locally at 7 everywhere. Full algebraicity at 7 on the WT5 eightfold domain is equivalent to k=8. Even k>0 remains open. |
 
 Tracked obligations (computed states):
 
@@ -8799,7 +8801,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md) — VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN
 - **mathematical / open:** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — GOAL-ARITH-LEHMER-NONVANISHING
 - **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
-- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_SYLOW.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
+- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_DESCENT.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
 - **verification / open:** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md) — VERIFY-ARITH-WEIL-PRYM
 - **mathematical / open:** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS
 - **mathematical / open:** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK
@@ -8810,6 +8812,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.](arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md) — VERIFY-ARITH-MOVING-CUBIC-FIBRES
 - **verification / open:** [Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.](arithmetic/WEIL_SYLOW.md) — VERIFY-ARITH-WEIL-EIGHT-SYLOW
 - **verification / open:** [Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.](arithmetic/NORMALIZED_CUBIC_SWITCH.md) — VERIFY-ARITH-NORMALIZED-CUBIC-SWITCH
+- **verification / open:** [Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.](arithmetic/WEIL_DESCENT.md) — VERIFY-ARITH-WEIL-SEVEN-DESCENT
 
 ## Combinatorics
 

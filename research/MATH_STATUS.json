@@ -184484,6 +184484,102 @@
             }
           ],
           "verification_note": "Uses the comparison with τ(p) and the full 2-adic image theorem to measure densities. No termwise conclusion for primes passing the test."
+        },
+        {
+          "id": "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+          "title": "Sharp divisibility at seven for descent by Hodge correspondences",
+          "state": "proved",
+          "scope": "For every power of the covering Jacobian on a very general W9 source, integral Hodge functionals at 7 take values in 7⁸ℤ₇ on the eighth exterior power of either saturated reflection summand. Every integral Hodge correspondence applied to the primitive W10 kernel volume has Weil projection divisible by 7⁸ on the matched eightfold. Algebraic correspondences attain this bound. This does not bound the full cycle image from above.",
+          "canonical_source": "arithmetic/WEIL_DESCENT.md",
+          "checker": "arithmetic/check_weil_descent.py",
+          "artifact_hash": "sha256:ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+          "evidence": [
+            "arithmetic/check_weil_descent.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+              "locator": "W13 (16), very general tensors, (20)–(21) and the pairing with the two opposite volume generators"
+            },
+            {
+              "path": "arithmetic/check_weil_descent.py",
+              "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+              "locator": "Finite checks of the core, conjugators, root orbit, residues and 63-dimensional commutator span"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection word evaluation and subtraction"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+            }
+          ],
+          "verification_note": "Internal proof only. The checker verifies the finite inputs to W15 and W16. It does not check the geometric action, very general invariance, integral pairing or existence of a sharp fourfold of positive degree valuation."
+        },
+        {
+          "id": "ARITH-WEIL-SEVEN-IMAGE-DEGREE",
+          "title": "An image degree criterion for primitive Weil classes at seven",
+          "state": "proved",
+          "scope": "For a very general W9 cover with very general matched period, sharp fourfolds in J¹² for the W14 quotient exist. If k is the largest valuation at 7 of their generic degrees onto their images, then 0≤k≤8 and 7^(8−k) clears the W10 middle lattice locally at 7 everywhere. Full algebraicity at 7 on the WT5 eightfold domain is equivalent to k=8. Even k>0 remains open.",
+          "canonical_source": "arithmetic/WEIL_DESCENT.md",
+          "checker": "arithmetic/check_weil_descent.py",
+          "artifact_hash": "sha256:ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+          "evidence": [
+            "arithmetic/check_weil_descent.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+              "locator": "W17 (23)–(24), existence by (22), reduced images, Hilbert components and conjugating the Eisenstein action"
+            },
+            {
+              "path": "arithmetic/check_weil_descent.py",
+              "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+              "locator": "Finite checks of the core, conjugators, root orbit, residues and 63-dimensional commutator span"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection word evaluation and subtraction"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+            }
+          ],
+          "verification_note": "Internal proof only. The checker verifies the finite inputs to W15 and W16. It does not check the geometric action, very general invariance, integral pairing or existence of a sharp fourfold of positive degree valuation."
         }
       ],
       "open_questions": [
@@ -186303,7 +186399,7 @@
           "node": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
           "kind": "mathematical",
           "question": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
-          "source": "arithmetic/WEIL_SYLOW.md"
+          "source": "arithmetic/WEIL_DESCENT.md"
         },
         {
           "node": "VERIFY-ARITH-WEIL-PRYM",
@@ -186364,6 +186460,12 @@
           "kind": "verification",
           "question": "Audit the root-of-unity obstruction, the ramification profiles and elliptic triple, persistence of the three local tests, and all initial cases of the word classification. Replay the finite certificates independently.",
           "source": "arithmetic/NORMALIZED_CUBIC_SWITCH.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-SEVEN-DESCENT",
+          "kind": "verification",
+          "question": "Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.",
+          "source": "arithmetic/WEIL_DESCENT.md"
         }
       ],
       "scope_notes": [
@@ -186668,7 +186770,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 7/8 of primes left by 691 and 2^14 in relative natural density. Every fixed precision still leaves positive density. Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR8 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least seven, or at least eight for conjugate branches. General later steps and specialization jumps remain open.",
@@ -187171,7 +187273,8 @@
         "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
         "VERIFY-ARITH-WEIL-PRYM",
         "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
-        "VERIFY-ARITH-WEIL-EIGHT-SYLOW"
+        "VERIFY-ARITH-WEIL-EIGHT-SYLOW",
+        "VERIFY-ARITH-WEIL-SEVEN-DESCENT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -553343,10 +553446,15 @@
             "path": "arithmetic/WEIL_SYLOW.md",
             "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
             "locator": "W10 (12) and Remaining question and checks, 2, 3 and 7"
+          },
+          {
+            "path": "arithmetic/WEIL_DESCENT.md",
+            "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+            "locator": "W13, W14 and W17 (23), obstruction and image degrees at 7"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "W10 leaves 2, 3 and 7. At 7 the kernel volume in (15) is primitive but its transfer to the factor costs 7⁸. Seek a geometric descent beyond the coefficient retractions. At 3 include joint saturation, and at 2 check the divided polarization class."
+        "next_action": "At 7 direct Hodge correspondences cannot improve the primitive W10 input on a very general cover. Seek a sharp fourfold in J¹² for (23) of generic degree divisible by 7 onto its image. Valuation eight is equivalent to full algebraicity at 7. The questions at 2 and 3 remain."
       },
       {
         "id": "VERIFY-ARITH-WEIL-PRYM",
@@ -553990,6 +554098,126 @@
         "topics": [
           "jacobian"
         ]
+      },
+      {
+        "id": "ARITH-WEIL-CLUSTER-MONODROMY",
+        "title": "Independent monodromy on the first nine reflection points",
+        "scope": "For the rearranged W9 tuple and a fixed nontrivial central eigenvalue, in characteristic zero the connected monodromy Lie algebra acts independently by sl(8r) on the eight-coordinate summand for each irreducible of reflection rank r, with the opposite dual action. Only this summand is asserted for general representations.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_DESCENT.md",
+            "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+            "locator": "W15, six generators, motion of doubled pairs and the eight-coordinate action (18)–(19)"
+          },
+          {
+            "path": "arithmetic/check_weil_descent.py",
+            "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+            "locator": "Finite checks of the core, conjugators, root orbit, residues and 63-dimensional commutator span"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection word evaluation and subtraction"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-SEVEN-SEPARATION",
+        "title": "Integral separation of the rank-one reflection actions",
+        "scope": "At 7, for either embedding of the reflection representation X of W9, an element of the corner of the integral group algebra for the first reflection acts as identity on the negative line of X and kills the corresponding negative lines of all other rank-one reflection actions. It kills blocks of different central eigenvalue.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_DESCENT.md",
+            "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+            "locator": "W16, rank-one Gram entries, interpolation and the finite orbit test"
+          },
+          {
+            "path": "arithmetic/check_weil_descent.py",
+            "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+            "locator": "Finite checks of the core, conjugators, root orbit, residues and 63-dimensional commutator span"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection word evaluation and subtraction"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-SEVEN-INDEX",
+        "title": "Index of geometric lifts through a product of covering Jacobians",
+        "scope": "For a very general W9 source, four-cycle pushforwards and codimension-four pullbacks by arbitrary homomorphisms from or to products of intermediate Jacobians have Weil projection in 7⁸ times the target lattice. For the specific J¹² quotient in W14 the generic fibre index over any irreducible fourfold satisfies (17), with valuation eight when the projection is primitive.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_DESCENT.md",
+            "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+            "locator": "W14 (17), Geometric consequences, adjoint maps and the Pfaffian degree (22)"
+          },
+          {
+            "path": "arithmetic/WEIL_SYLOW.md",
+            "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+            "locator": "W10–W12, primitive ambient volume, map r in (15) and perfect marked lattices"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-SEVEN-DESCENT",
+        "title": "Independent review of the descent obstruction at seven",
+        "scope": "Independently review W13–W17. Check the motion of the doubled pair and (19), separation in the integral lattice, (21), the generic fibre index and the two directions of the image degree test. Replay the finite calculations.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_DESCENT.md",
+            "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+            "locator": "Scope and reproducibility"
+          },
+          {
+            "path": "arithmetic/check_weil_descent.py",
+            "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+            "locator": "Finite checks of the core, conjugators, root orbit, residues and 63-dimensional commutator span"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, normalized Gram matrix and Eisenstein operations"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection word evaluation and subtraction"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Reconstruct the eight-coordinate action on all coefficient modules, the saturations at 7 and the degree calculation over the generic point of a fourfold."
       }
     ],
     "implications": [
@@ -855085,6 +855313,85 @@
           "locator": "Theorem SurfaceExactExamples."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "RULE-ARITH-WEIL-CLUSTER-MONODROMY",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-RANK"
+        ],
+        "conclusion": "ARITH-WEIL-CLUSTER-MONODROMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "locator": "W15, six generators, motion of doubled pairs and the eight-coordinate action (18)–(19)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SEVEN-SEPARATION",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-RANK"
+        ],
+        "conclusion": "ARITH-WEIL-SEVEN-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "locator": "W16, rank-one Gram entries, interpolation and the finite orbit test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SEVEN-CORRESPONDENCE",
+        "premises": [
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-SEVEN-SEPARATION",
+          "ARITH-WEIL-REFLECTION-LOCAL",
+          "ARITH-WEIL-EIGHT-SYLOW",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "locator": "W13 (16), very general tensors, (20)–(21) and the pairing with the two opposite volume generators"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SEVEN-INDEX",
+        "premises": [
+          "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-REFLECTION-LOCAL",
+          "ARITH-WEIL-EIGHT-SYLOW"
+        ],
+        "conclusion": "ARITH-WEIL-SEVEN-INDEX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "locator": "W14 (17), Geometric consequences, adjoint maps and the Pfaffian degree (22)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-SEVEN-IMAGE-DEGREE",
+        "premises": [
+          "ARITH-WEIL-SEVEN-INDEX",
+          "ARITH-WEIL-EIGHT-SYLOW",
+          "ARITH-WEIL-EIGHT-TRANSFER"
+        ],
+        "conclusion": "ARITH-WEIL-SEVEN-IMAGE-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "locator": "W17 (23)–(24), existence by (22), reduced images, Hilbert components and conjugating the Eisenstein action"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -995921,6 +996228,15 @@
                 "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
                 "ARITH-WEIL-EIGHT-TRANSFER"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "locator": "W13, Isolating eight-dimensional pieces, Theorem 1.1 on weight-zero tensor variations over the marked Hurwitz base",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-WEIL-SEVEN-CORRESPONDENCE"
+              ]
             }
           ]
         },
@@ -1001345,6 +1001661,14 @@
               "nodes": [
                 "ARITH-WEIL-PRYM-INTEGRAL"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "locator": "W13 before W15, Theorem 1.3, the large genus theorem does not apply on the sphere.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-CLUSTER-MONODROMY"
+              ]
             }
           ]
         },
@@ -1001492,6 +1001816,15 @@
               "nodes": [
                 "ARITH-WEIL-EIGHT-SYLOW",
                 "ARITH-WEIL-REFLECTION-LOCAL"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIL_DESCENT.md",
+              "locator": "W13–W15, §§3, 7–9 and Appendix A. Family and reflection data as in W9, with additional braid operators and finite checks here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+                "ARITH-WEIL-CLUSTER-MONODROMY"
               ]
             }
           ]
@@ -1375892,7 +1376225,9 @@
           "claims": [
             "ARITH-WEIL-REFLECTION-RANK",
             "ARITH-WEIL-EIGHT-TRANSFER",
-            "ARITH-WEIL-REFLECTION-LOCAL"
+            "ARITH-WEIL-REFLECTION-LOCAL",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-SEVEN-SEPARATION"
           ],
           "dependencies": [],
           "gaps": [
@@ -1376231,7 +1376566,9 @@
           "role": "evidence",
           "claims": [
             "ARITH-WEIL-REFLECTION-LOCAL",
-            "ARITH-WEIL-EIGHT-SYLOW"
+            "ARITH-WEIL-EIGHT-SYLOW",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-SEVEN-SEPARATION"
           ],
           "dependencies": [
             "ARITH-WEIL-REFLECTION-RANK"
@@ -1376465,6 +1376802,102 @@
           ],
           "statements": [],
           "explanation": "Finite certificate for NS4 and the polynomial identities used in NS2–NS3."
+        },
+        {
+          "path": "arithmetic/WEIL_DESCENT.md",
+          "sha256": "0d704ea950fdec87108e37eb471872f5773c6e891fe99ba67217b9302ad1c5ec",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+            "ARITH-WEIL-SEVEN-INDEX",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "ARITH-WEIL-SEVEN-IMAGE-DEGREE"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-EIGHT-SYLOW",
+            "ARITH-WEIL-REFLECTION-LOCAL",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+            "VERIFY-ARITH-WEIL-SEVEN-DESCENT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W13 (Correspondence obstruction).",
+              "kind": "theorem",
+              "line": 56,
+              "title": "Theorem W13 (Correspondence obstruction).",
+              "nodes": [
+                "ARITH-WEIL-SEVEN-CORRESPONDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary W14 (Cycles and the index over a fourfold).",
+              "kind": "corollary",
+              "line": 74,
+              "title": "Corollary W14 (Cycles and the index over a fourfold).",
+              "nodes": [
+                "ARITH-WEIL-SEVEN-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma W15 (Independent actions on the eight coordinates).",
+              "kind": "lemma",
+              "line": 207,
+              "title": "Lemma W15 (Independent actions on the eight coordinates).",
+              "nodes": [
+                "ARITH-WEIL-CLUSTER-MONODROMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma W16 (Integral separation).",
+              "kind": "lemma",
+              "line": 287,
+              "title": "Lemma W16 (Integral separation).",
+              "nodes": [
+                "ARITH-WEIL-SEVEN-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W17 (Image degree test).",
+              "kind": "proposition",
+              "line": 528,
+              "title": "Proposition W17 (Image degree test).",
+              "nodes": [
+                "ARITH-WEIL-SEVEN-IMAGE-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Independent actions of twists, integral character separation, sharp obstruction to correspondence descent and geometric degree criterion for reduced images."
+        },
+        {
+          "path": "arithmetic/check_weil_descent.py",
+          "sha256": "ff62b3a9e72809485ad421e0039ac2a2c1df6c7f47f6d24d41639f4edcd3d2c6",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "ARITH-WEIL-SEVEN-IMAGE-DEGREE"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-REFLECTION-LOCAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-SEVEN-DESCENT"
+          ],
+          "statements": [],
+          "explanation": "Finite word and orbit checks, separation residues and exact modular span of iterated brackets. No geometric or cycle test."
         }
       ]
     },
