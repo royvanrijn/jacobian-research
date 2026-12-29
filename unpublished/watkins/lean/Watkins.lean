@@ -950,6 +950,47 @@ theorem traceDetection (ρ d : G → Mat)
 
 end TraceDetection
 
+section TraceIdeal
+open Matrix
+variable {R n ι : Type*} [CommRing R] [Fintype n] [DecidableEq n]
+
+/-- At auxiliary inertia put A = r(τ) - 1.  A spanning family of tests
+gives the entry ideal itself, including over a nonreduced base. -/
+theorem inertiaTraceIdeal (A : Matrix n n R) (B : ι → Matrix n n R)
+    (full : ∀ X, X ∈ Submodule.span R (Set.range B)) :
+    Ideal.span (Set.range fun j => (A * B j).trace) =
+      Ideal.span (Set.range fun p : n × n => A p.1 p.2) := by
+  let I := Ideal.span (Set.range fun j => (A * B j).trace)
+  let J := Ideal.span (Set.range fun p : n × n => A p.1 p.2)
+  apply le_antisymm
+  · apply Ideal.span_le.mpr
+    rintro _ ⟨j, rfl⟩
+    simp only [trace, diag_apply, Matrix.mul_apply]
+    apply J.sum_mem
+    intro i _
+    apply J.sum_mem
+    intro k _
+    exact J.mul_mem_right _ (Ideal.subset_span ⟨(i, k), rfl⟩)
+  · have test (X : Matrix n n R) : (X * A).trace ∈ I := by
+      induction full X using Submodule.span_induction with
+      | mem X h =>
+        obtain ⟨j, rfl⟩ := h
+        rw [trace_mul_comm]
+        exact Ideal.subset_span ⟨j, rfl⟩
+      | zero => simp
+      | add X Y _ _ hx hy =>
+        rw [Matrix.add_mul, trace_add]
+        exact I.add_mem hx hy
+      | smul a X _ hx =>
+        rw [Matrix.smul_mul, trace_smul]
+        exact I.smul_mem a hx
+    apply Ideal.span_le.mpr
+    rintro _ ⟨⟨i, k⟩, rfl⟩
+    simpa [trace_single_mul] using test (single k i 1)
+
+end TraceIdeal
+
+
 section AuxiliaryLevel
 universe u
 variable {R : Type*} {X Y : Type u} [CommRing R] [AddCommGroup X] [Module R X]
@@ -1105,6 +1146,7 @@ end Homology
 #print axioms crossingDimension
 #print axioms crossingCount
 #print axioms traceDetection
+#print axioms inertiaTraceIdeal
 #print axioms tameMinors
 #print axioms edgeIsomorphism
 #print axioms fourTorsionSign

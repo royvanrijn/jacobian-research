@@ -3470,6 +3470,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact auxiliary count by trace evaluation | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Propagation in the special fibre from finite auxiliary levels | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Full support on the mixed-characteristic germ at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Integral trace identities before choosing a basis | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| One extension for the allowed odd places | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Completion at a common trace curve | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Trace charts and the loss of dimension at a crossing | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Tree growth and the dimension of a Hecke component | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Finite Hecke support on a product of dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |

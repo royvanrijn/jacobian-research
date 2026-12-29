@@ -170675,7 +170675,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "squarefree"
             }
           ]
@@ -171724,7 +171724,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Theorem (Odd additive primes and twists)."
             }
           ]
@@ -171748,7 +171748,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Full Hecke quotient with odd additive places)."
             }
           ]
@@ -171772,7 +171772,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Twisted tangent estimate)."
             }
           ]
@@ -171796,7 +171796,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Primewise degree comparison)."
             }
           ]
@@ -171820,7 +171820,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Full Atkin–Lehner factor for real two-division)."
             }
           ]
@@ -171844,7 +171844,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Theorem (Cyclic cubic class criterion)."
             }
           ]
@@ -171868,7 +171868,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Congruences with fixed dyadic representation)."
             }
           ]
@@ -171892,7 +171892,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Conditional dyadic test)."
             }
           ]
@@ -173284,7 +173284,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "fields (Lemma 11.2), the two layers and strict local conditions for the cyclic component argument"
             }
           ]
@@ -173559,12 +173559,12 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Two curves determine the supersingular disk."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "The supersingular crystalline tangent projects onto the Kummer line"
             }
           ]
@@ -173593,7 +173593,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "spherical"
             }
           ]
@@ -173646,7 +173646,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "From classical vectors to the integral action"
             }
           ]
@@ -173670,12 +173670,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Finite level growth and full support)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "A missing component would cost one power."
             }
           ]
@@ -173686,7 +173686,7 @@
           "scope": "For the transitive residues with inverse cyclotomic determinant after the indicated solvable base changes, at an absolutely irreducible enhanced curve with regular auxiliary Frobenii, the type-i module is flat over the diamond group algebra, satisfies the quadratic inertia relation and reduces at augmentation modulo the uniformizer to 2^h old type-one copies with the original framed action.",
           "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
           "proof_type": "written",
-          "verification_note": "The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external.",
+          "verification_note": "The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external. Four matrix traces generate the full inertia entry ideal over the completed ring by the perfect trace pairing, before passage to any reduced quotient.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -173699,18 +173699,23 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Diamond operators at auxiliary level)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Recovering the old action."
             },
             {
               "path": "../unpublished/watkins/lean/Watkins.lean",
-              "sha256": "398f7e62016791235c74c1effccb2c2f4f531d565f84beaa3b642efc412d8a30",
+              "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
               "locator": "edgeIsomorphism"
+            },
+            {
+              "path": "../unpublished/watkins/lean/Watkins.lean",
+              "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
+              "locator": "inertiaTraceIdeal"
             }
           ]
         },
@@ -173733,12 +173738,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (The enhanced base)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "The ambient ring is a domain."
             }
           ]
@@ -173762,17 +173767,17 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (The raw tame ring)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Adding one tame factor."
             },
             {
               "path": "../unpublished/watkins/lean/Watkins.lean",
-              "sha256": "398f7e62016791235c74c1effccb2c2f4f531d565f84beaa3b642efc412d8a30",
+              "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
               "locator": "tameMinors"
             }
           ]
@@ -173796,17 +173801,17 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Auxiliary primes by trace evaluation)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Two undetected characters."
             },
             {
               "path": "../unpublished/watkins/lean/Watkins.lean",
-              "sha256": "398f7e62016791235c74c1effccb2c2f4f531d565f84beaa3b642efc412d8a30",
+              "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
               "locator": "traceDetection"
             }
           ]
@@ -173830,12 +173835,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Propagation in the special fibre)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "levelsupport"
             }
           ]
@@ -173843,7 +173848,7 @@
         {
           "id": "ARITH-HECKE-WATKINS-FULL-GERM",
           "title": "Full support on the mixed-characteristic germ at finite level",
-          "scope": "Under the hypotheses of FM Theorem 5.1 and the indicated curve, tame incidence and finite-level action inputs, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.",
+          "scope": "Under the hypotheses of FM Theorem 5.1 and the indicated level transfer, tame incidence and finite-level action inputs, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.",
           "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
           "proof_type": "written",
           "verification_note": "The length comparison forces annihilators of increasing truncations to tend to zero on the reduced i-model. Uniform division and the generic incidence charts transfer this assertion to the type-one model. The sign intertwiners are applied before passing to the old quotient. This conditional alternative to FM §§5.3–4 does not verify the other steps in its modularity theorem. The article uses the shorter special-fibre proof for its crossings.",
@@ -173859,8 +173864,95 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Proposition (Propagation on the full germ)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+          "title": "Integral trace identities before choosing a basis",
+          "scope": "For a two-dimensional semisimple residue in characteristic two over a finite field, with finite allowed set including all dyadic and infinite places, the global pseudo-ring has a finite Cayley–Hamilton algebra, with fixed or variable determinant. Split spectral idempotents with unit root difference and a unit pairing between opposite corners give matrix units after base change with some trace invertible.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "proof_type": "written",
+          "verification_note": "Quadratic coefficient comparison, including the mixed product term, uses no division. Kummer theory bounds the square quotients for the tangent calculation. No trace need be invertible at the closed point.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+              "locator": "Lemma (Integral trace identities)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
+              "locator": "Traces before choosing a basis."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-ODD-INERTIA",
+          "title": "One extension for the allowed odd places",
+          "scope": "Over a solvable totally real field, finitely many global integral pseudo-families acquire unipotent inertia on their reduced loci at the allowed odd places over a common solvable totally real Galois extension split at two. Prescribed finite extensions at these odd places can be included.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "proof_type": "written",
+          "verification_note": "Use both the finite algebra and the residual determinant. The q-power action bounds both roots. Kummer theory and averaging over an extension of degree prime to p give the prescribed cyclic steps. Transfer of Hecke support still needs FM Lemma 4.6.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+              "locator": "Lemma (Simultaneous control of odd inertia)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
+              "locator": "One field for the whole locus."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-WATKINS-CURVE-COMPLETION",
+          "title": "Completion at a common trace curve",
+          "scope": "At an absolutely irreducible global representation over a characteristic-two Laurent series field, graph completion represents continuous global determinant lifts and local framed lifts on finite-length Laurent coefficient algebras. It preserves dimensions of original components through the curve. Independent frames at s positive places add 4s−1 smooth parameters.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "proof_type": "written",
+          "verification_note": "Use the same variable everywhere, even at constant restrictions. A common order handles negative powers in nilpotent increments. Lift a rank-one projector only at the absolutely irreducible curve and keep the actual local lattice reductions. This is the curve case of FM Lemma 3.4, without its separate assertion at characteristic-zero coefficient points.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+              "locator": "Lemma (Completion at the trace curve)."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
+              "locator": "Completion at the trace curve."
             }
           ]
         },
@@ -173883,17 +173975,17 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-              "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+              "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
               "locator": "Lemma (Trace charts in characteristic two)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Trace charts in characteristic two."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Crossing an intersection."
             }
           ]
@@ -173922,7 +174014,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "How large is this summand?"
             }
           ]
@@ -173951,7 +174043,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "independent"
             }
           ]
@@ -174364,7 +174456,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "detcut"
             }
           ]
@@ -174393,7 +174485,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Finding the ramified self-twist"
             }
           ]
@@ -174432,12 +174524,12 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Both divisions in one trace."
             },
             {
               "path": "../unpublished/watkins/lean/Watkins.lean",
-              "sha256": "398f7e62016791235c74c1effccb2c2f4f531d565f84beaa3b642efc412d8a30",
+              "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
               "locator": "theorem quarterTrace"
             }
           ]
@@ -174490,7 +174582,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "A parity test for both supercuspidal cases"
             }
           ]
@@ -174615,27 +174707,27 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -534364,7 +534456,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Proposition (Propagation on the full germ)."
           }
         ]
@@ -534382,7 +534474,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Lemma (Diamond operators at auxiliary level)."
           }
         ]
@@ -534400,7 +534492,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Lemma (The enhanced base)."
           }
         ]
@@ -534418,15 +534510,15 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Lemma (Auxiliary primes by trace evaluation)."
           }
         ]
       },
       {
-        "id": "EXT-HECKE-WATKINS-FM-AUXILIARY",
-        "title": "The finite auxiliary levels at a supported curve",
-        "scope": "FM Lemmas 3.4, 3.9 and 4.6 for enhanced completion, control of inertia and base change at a supported curve. The auxiliary primes, compatible presentations, twisting characters, type-i domain and integral module calculations for the inverse cyclotomic determinant are supplied separately.",
+        "id": "EXT-HECKE-WATKINS-APPROXIMATION",
+        "title": "Weak approximation and Kummer theory",
+        "scope": "Simultaneous approximation at finitely many inequivalent places of a number field and the classification of cyclic degree-p extensions over fields containing the p-th roots of unity. Only prime-degree characters are prescribed, including zero characters at dyadic and real places.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -534436,7 +534528,25 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+            "locator": "Lemma (Simultaneous control of odd inertia)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-FM-AUXILIARY",
+        "title": "Transfer to Iwahori level at a supported curve",
+        "scope": "FM Lemma 4.6 for solvable totally real base change split completely at two, preserving support at one common level and allowing Iwahori level after killing the bad inertial types. The local extensions, graph completion, auxiliary primes, compatible presentations, twisting characters, type-i domain and integral module calculations in the direct propagation proof are supplied separately.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Proposition (Propagation in the special fibre)."
           }
         ]
@@ -534444,7 +534554,7 @@
       {
         "id": "EXT-HECKE-WATKINS-FM-PROPAGATION",
         "title": "Potential pro-modularity and completed forms at two",
-        "scope": "October 2026 FM Theorem 1.1, Proposition 4.1, the classical completion input of Proposition 4.2 and Lemma 4.6. The target supplies the determinant. The semisimple residue has that residual determinant. Propagation requires a supported curve with non-virtually-solvable generic image and finite images at all allowed odd places. Lemma 11.1 proves the component size in these blocks by a tree estimate, constructs the curves and proves the crossing argument including the trace chart and dimension estimate. For the direct vertical step Lemma 11.4 constructs the primes and twists by trace tests and derives (13)–(18) at trivial centre. Theorem 5.1 remains available on the original route. The separate use of Theorem 1.1 retains its proof dependencies.",
+        "scope": "October 2026 FM Theorem 1.1, Proposition 4.1, the classical completion input of Proposition 4.2 and Lemma 4.6. The target supplies the determinant. The semisimple residue has that residual determinant. Propagation requires a supported curve with non-virtually-solvable generic image and finite images at all allowed odd places. Lemma 11.1 proves the component size in these blocks by a tree estimate, constructs the curves and proves the crossing argument including the trace chart and dimension estimate. For the direct vertical step Lemma 11.4 proves the local inertia and graph completion steps, constructs the primes and twists by trace tests and derives (13)–(18) at trivial centre. Theorem 5.1 remains available on the original route. The separate use of Theorem 1.1 retains its proof dependencies.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -534459,7 +534569,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Finiteness and generic comparison"
           }
         ]
@@ -536278,7 +536388,7 @@
       {
         "id": "SRC-HECKE-WATKINS-ADDITIVE",
         "title": "Deformation, twist and real-fibre arguments for Watkins divisibility",
-        "scope": "Integral presentation with one unrestricted place, trace charts and dimension over squares, finite level growth and propagation on the full germ, special-fibre and generic comparison, twisted Kummer plane, norm and discriminant changes, real two-division fibre, cyclic descent and conditional top Tor test.",
+        "scope": "Integral presentation with one unrestricted place, integral traces, odd inertia, graph completion and dimension over squares, finite level growth and propagation on the full germ, special-fibre and generic comparison, twisted Kummer plane, norm and discriminant changes, real two-division fibre, cyclic descent and conditional top Tor test.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -536288,37 +536398,37 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "The equation count"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Finiteness and generic comparison"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Selmer classes of a different twist"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Degree change and proof of the theorem"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Cyclic cubic image"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Additive reduction at two"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "A sufficient local inequality"
           }
         ]
@@ -536336,7 +536446,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Theorem (Odd additive primes and twists)."
           }
         ]
@@ -536354,7 +536464,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Degree change and proof of the theorem"
           }
         ]
@@ -536372,7 +536482,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Cyclic cubic image"
           }
         ]
@@ -536390,7 +536500,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Additive reduction at two"
           }
         ]
@@ -536408,7 +536518,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Additive reduction at two"
           },
           {
@@ -536476,7 +536586,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Remaining obligations"
           },
           {
@@ -537775,7 +537885,7 @@
       {
         "id": "EXT-HECKE-WATKINS-FM-MARKED-CUBIC",
         "title": "Marked propagation at distinct residual characters",
-        "scope": "October 2026 FM Theorem 1.1, Proposition 4.1 and the classical completion input of Proposition 4.2 at distinct cubic characters. Lemma 11.1 proves the trace chart, the loss of at most 3+m dimensions, the exceptional trace bound and the marked argument with one generator trace and three commutator traces. Lemma 11.2 supplies the fields and strict Selmer bound. For the direct vertical step Lemma 11.4 constructs the primes and twists by trace tests and derives (13)–(18) at trivial centre. Theorem 5.1 remains available on the original route. The separate use of Theorem 1.1 retains its proof dependencies.",
+        "scope": "October 2026 FM Theorem 1.1, Proposition 4.1 and the classical completion input of Proposition 4.2 at distinct cubic characters. Lemma 11.1 proves the trace chart, the loss of at most 3+m dimensions, the exceptional trace bound and the marked argument with one generator trace and three commutator traces. Lemma 11.2 supplies the fields and strict Selmer bound. For the direct vertical step Lemma 11.4 proves the local inertia and graph completion steps, constructs the primes and twists by trace tests and derives (13)–(18) at trivial centre. Theorem 5.1 remains available on the original route. The separate use of Theorem 1.1 retains its proof dependencies.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -537790,7 +537900,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Finiteness and generic comparison"
           }
         ]
@@ -541419,7 +541529,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-            "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+            "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
             "locator": "Finiteness and generic comparison"
           }
         ]
@@ -832194,7 +832304,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+          "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
           "locator": "The supersingular crystalline tangent projects onto the Kummer line"
         }
       },
@@ -832251,7 +832361,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+          "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
           "locator": "squarefree"
         }
       },
@@ -833409,7 +833519,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Theorem (Odd additive primes and twists)."
         }
       },
@@ -833437,7 +833547,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Full Hecke quotient with odd additive places)."
         }
       },
@@ -833457,7 +833567,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Twisted tangent estimate)."
         }
       },
@@ -833472,7 +833582,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Primewise degree comparison)."
         }
       },
@@ -833487,7 +833597,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Full Atkin–Lehner factor for real two-division)."
         }
       },
@@ -833504,7 +833614,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Theorem (Cyclic cubic class criterion)."
         }
       },
@@ -833519,7 +833629,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Congruences with fixed dyadic representation)."
         }
       },
@@ -833538,7 +833648,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Conditional dyadic test)."
         }
       },
@@ -834982,7 +835092,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Finite level growth and full support)."
         }
       },
@@ -834991,7 +835101,7 @@
         "premises": [
           "EXT-HECKE-WATKINS-FM-FORMS",
           "EXT-HECKE-WATKINS-ODD-PACKETS",
-          "EXT-HECKE-WATKINS-FM-AUXILIARY",
+          "ARITH-HECKE-WATKINS-CURVE-COMPLETION",
           "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
@@ -834999,14 +835109,14 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Diamond operators at auxiliary level)."
         }
       },
       {
         "id": "RULE-HECKE-WATKINS-ENHANCED-BASE",
         "premises": [
-          "EXT-HECKE-WATKINS-FM-AUXILIARY",
+          "ARITH-HECKE-WATKINS-CURVE-COMPLETION",
           "EXT-HECKE-WATKINS-FRAMED-PRODUCT"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-ENHANCED-BASE",
@@ -835014,7 +835124,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (The enhanced base)."
         }
       },
@@ -835028,7 +835138,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (The raw tame ring)."
         }
       },
@@ -835042,7 +835152,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Auxiliary primes by trace evaluation)."
         }
       },
@@ -835055,14 +835165,16 @@
           "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
           "ARITH-HECKE-WATKINS-ENHANCED-BASE",
           "ARITH-HECKE-WATKINS-RAW-TAME",
-          "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+          "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+          "ARITH-HECKE-WATKINS-ODD-INERTIA",
+          "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Propagation in the special fibre)."
         }
       },
@@ -835073,28 +835185,74 @@
           "EXT-HECKE-WATKINS-FM-AUXILIARY",
           "EXT-HECKE-WATKINS-FM-TAME-MODELS",
           "SRC-HECKE-WATKINS-ADDITIVE",
-          "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+          "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+          "ARITH-HECKE-WATKINS-ODD-INERTIA",
+          "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-FULL-GERM",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Proposition (Propagation on the full germ)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-TRACE-IDENTITIES",
+        "premises": [
+          "SRC-HECKE-WATKINS-ADDITIVE"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+          "locator": "Lemma (Integral trace identities)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-ODD-INERTIA",
+        "premises": [
+          "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+          "EXT-HECKE-WATKINS-APPROXIMATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-ODD-INERTIA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+          "locator": "Lemma (Simultaneous control of odd inertia)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WATKINS-CURVE-COMPLETION",
+        "premises": [
+          "ARITH-HECKE-WATKINS-TRACE-IDENTITIES"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-CURVE-COMPLETION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
+          "locator": "Lemma (Completion at the trace curve)."
         }
       },
       {
         "id": "RULE-HECKE-WATKINS-TRACE-CHARTS",
         "premises": [
-          "SRC-HECKE-WATKINS-ADDITIVE"
+          "SRC-HECKE-WATKINS-ADDITIVE",
+          "ARITH-HECKE-WATKINS-TRACE-IDENTITIES"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-TRACE-CHARTS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "locator": "Lemma (Trace charts in characteristic two)."
         }
       },
@@ -871861,7 +872019,8 @@
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=167",
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=117",
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=173",
-            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=188"
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=188",
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=235"
           ],
           "local_sources": [
             {
@@ -872659,10 +872818,28 @@
                 "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
                 "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem MilCFT Appendix A",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-APPROXIMATION",
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Simultaneous control of odd inertia).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-APPROXIMATION",
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10. For the Sylow field auxiliary prime, V, Theorems 3.5, 3.6 and 3.23 give primes in a specified ray class. Checked Chapter V, Theorem 3.6 through Remark 3.8 on ray class fields, including the conductor criterion for the intersection. For Lemma 11.4 checked V.1.7, V.3.23, V.5.3 and V.5.5. Chebotarev is applied in finite quotients. The ordinary ray modulus omits infinity and the dyadic classes are killed to force splitting there.",
+          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10. For the Sylow field auxiliary prime, V, Theorems 3.5, 3.6 and 3.23 give primes in a specified ray class. Checked Chapter V, Theorem 3.6 through Remark 3.8 on ray class fields, including the conductor criterion for the intersection. For Lemma 11.4 checked V.1.7, V.3.23, V.5.3 and V.5.5. Chebotarev is applied in finite quotients. The ordinary ray modulus omits infinity and the dyadic classes are killed to force splitting there. Checked Appendix A, Propositions A.1–2 and Theorem A.3. Apply Kummer theory only after adjoining the prime-order roots of unity, then average the resulting additive character.",
           "retained_review_scope": "Previously recorded Artin/prime-pool applications; additionally the explicitly inspected localHilbert/cyclicHassenorm/dyadicformula statements andnorm-oneideal argument for maximal-order primitive genera. No whole-book or deep-proof verification."
         },
         {
@@ -880030,7 +880207,8 @@
           "identifiers": {},
           "urls": [
             "https://www.jmilne.org/math/CourseNotes/ANT.pdf",
-            "https://www.jmilne.org/math/CourseNotes/ANT.pdf#page=92"
+            "https://www.jmilne.org/math/CourseNotes/ANT.pdf#page=92",
+            "https://www.jmilne.org/math/CourseNotes/ANT.pdf#page=116"
           ],
           "local_sources": [
             {
@@ -880322,11 +880500,29 @@
                 "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
                 "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem MilANT Theorem 7.20",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-APPROXIMATION",
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Simultaneous control of odd inertia).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-APPROXIMATION",
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ]
             }
           ],
           "resource_type": "book",
           "verification": "source_read",
-          "verification_basis": "Root and internal reviewer inspected the actual retained3.08 PDF. The two classical theorems are imported; the explicit -23 class calculation and all primitive class-orientation restrictions are proved in the note. The old3.00 source is preserved separately. For the projected reciprocity tests inspected Theorem 5.11 on PDF p. 92 for the rank of S-units, including the empty set. Checked 8.30–31 for natural density over the cubic field. For the prime-level tangent calculation the retained text was checked at Definition 8.30 and Theorem 8.31. For Lemma 11.4 checked Theorem 5.11 for the group of S-units with S the finite set of dyadic places. The rank is 2d−1. The valuations make 2 primitive since two splits completely."
+          "verification_basis": "Root and internal reviewer inspected the actual retained3.08 PDF. The two classical theorems are imported; the explicit -23 class calculation and all primitive class-orientation restrictions are proved in the note. The old3.00 source is preserved separately. For the projected reciprocity tests inspected Theorem 5.11 on PDF p. 92 for the rank of S-units, including the empty set. Checked 8.30–31 for natural density over the cubic field. For the prime-level tangent calculation the retained text was checked at Definition 8.30 and Theorem 8.31. For Lemma 11.4 checked Theorem 5.11 for the group of S-units with S the finite set of dyadic places. The rank is 2d−1. The valuations make 2 primitive since two splits completely. Checked Theorem 7.20 for the finitely many places above the prescribed odd, dyadic and real places. Local p-th power classes are open."
         },
         {
           "id": "EXT-PAPER-STAGLIANO-CLASSICAL-RESULTANTS-2018",
@@ -966719,13 +966915,16 @@
           "id": "REF-ARITH-HECKE-CHENEVIER-KERNEL",
           "title": "The p-adic analytic space of pseudocharacters of a profinite group and pseudorepresentations over arbitrary rings",
           "title_status": "source_title",
-          "citation": "Gaëtan Chenevier, Lemma 1.19.",
+          "citation": "Gaëtan Chenevier, Lemmas 1.9 and 1.19, Theorem 2.22(i).",
           "identifiers": {
             "arxiv": "0809.0415"
           },
           "urls": [
             "https://arxiv.org/pdf/0809.0415",
-            "https://arxiv.org/pdf/0809.0415#page=17"
+            "https://arxiv.org/pdf/0809.0415#page=17",
+            "https://arxiv.org/pdf/0809.0415v2#page=11",
+            "https://arxiv.org/pdf/0809.0415v2#page=34",
+            "https://arxiv.org/abs/0809.0415v2"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -966745,10 +966944,28 @@
               "nodes": [
                 "ARITH-HECKE-WITT-PRECISION"
               ]
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "locator": "bibitem ChDet Lemma 1.9 and Theorem 2.22",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+                "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Integral trace identities).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+                "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Lemma 1.19 describes the kernel of a multiplicative law via its determinant tests, allowing scalar extension. The note proves the reduction to integral tests here."
+          "verification_basis": "Lemma 1.19 describes the kernel of a multiplicative law via its determinant tests, allowing scalar extension. The note proves the reduction to integral tests here. Compared Lemma 1.9, Theorem 2.22(i) and Propositions 3.3 and 3.7 in v2. The Watkins proof supplies its own two-dimensional coefficient comparison, finiteness and matrix-unit argument. Absolute irreducibility is used on the curve, with no such assumption at the closed point."
         },
         {
           "id": "REF-ARITH-HECKE-AGM-DEEP",
@@ -974793,7 +975010,8 @@
             "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=13",
             "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=33",
             "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=18",
-            "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=19"
+            "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=19",
+            "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=17"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -974864,7 +975082,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "locator": "bibitem r2846 Theorem 1.1, Lemmas 3.4 and 3.9, Proposition 4.1, classical completion in 4.2 and Lemma 4.6. Compare Proposition 3.10(1), Lemmas 4.5(1)–(2) and 5.2–3 and (13)–(18)",
+              "locator": "bibitem r2846 Theorem 1.1, Proposition 4.1, classical completion in 4.2 and Lemma 4.6. Compare Lemmas 3.4 and 3.9, Proposition 3.10(1), Lemmas 4.5(1)–(2) and 5.2–3 and (13)–(18)",
               "role": "application_unverified",
               "nodes": [
                 "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -974878,7 +975096,10 @@
                 "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
                 "ARITH-HECKE-WATKINS-ENHANCED-BASE",
                 "ARITH-HECKE-WATKINS-RAW-TAME",
-                "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+                "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+                "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+                "ARITH-HECKE-WATKINS-ODD-INERTIA",
+                "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
               ]
             },
             {
@@ -974978,16 +975199,14 @@
               "locator": "Lemma (Diamond operators at auxiliary level).",
               "role": "application_unverified",
               "nodes": [
-                "EXT-HECKE-WATKINS-FM-FORMS",
-                "EXT-HECKE-WATKINS-FM-AUXILIARY"
+                "EXT-HECKE-WATKINS-FM-FORMS"
               ]
             },
             {
               "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
               "locator": "Lemma (The enhanced base).",
-              "role": "application_unverified",
+              "role": "context",
               "nodes": [
-                "EXT-HECKE-WATKINS-FM-AUXILIARY",
                 "ARITH-HECKE-WATKINS-ENHANCED-BASE"
               ]
             },
@@ -975006,10 +975225,34 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Integral trace identities).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-IDENTITIES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Simultaneous control of odd inertia).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
+              "locator": "Lemma (Completion at the trace curve).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected Theorems 1.1, 5.1 and 7.1, Lemma 2.2, Table 1, §§2–4 and 6–7, in the pinned PDF (SHA-256 3c8797c7d468cdcccbfedf719c9a758a083954ba3c3005975736eb911d26a636). Rechecked Proposition 3.1, Lemma 3.2 and the proof of Proposition 3.6, Lemmas 3.8–9, Propositions 4.1–2, 4.4 and Lemma 4.6. Compared §6 with Lemma 11.2. The manuscript adapts the method and proves the needed specialization of (26) at the conjugate cubic characters. Lemma 11.1 uses the special-fibre case of Theorem 5.1 at successive closed trace images and proves the component argument directly. Theorem 7.1 alone does not treat vertical curves. The finite auxiliary levels, seed inputs and modularity results remain external. Verified the separate determinant and residual data in Theorem 5.1 on p. 32. Lemma 11.1 now proves the necessary specialization of Lemmas 3.8–9 using the lifts of three-cycles, the dyadic logarithms of units in abelian two-extensions and the tame inertia relation. The tree proof replaces direct use of Proposition 4.4 for these blocks. Compared its inputs with Propositions 4.1 and 4.2 and the dimension used in (17) on p. 37. Theorem 5.1 is still external. Checked parameters and central degrees in Proposition 4.1 and pp. 27–28 of the proof of Proposition 4.2. The article now derives (Act) and (Prod) using only the classical comparison there and the one-place compact equivalences. The density and unitary completion claims are inputs. Compared Proposition 3.1 and Lemma 3.2 on pp. 10–12 with the determinant-one trace equations and the formal dimension estimate in the two transitive cases. Lemma 11.1 now proves these steps directly in characteristic two. Compared the proof of Theorem 5.1 with the finite quotients in Lemmas 5.2–3 and equations (13)–(18), especially the old composite in (13), the actual action in (16), and type congruence in (17). Lemma 11.4 now deduces the vertical case from these finite stages without the patched modules. Its length estimate repeats the fixed-quotient argument of (19) uniformly for sums. This is not an independent verification of the finite-level inputs or of Theorem 1.1. Rechecked the matching generic points in (9)–(10), the common reductions and compatible variable-determinant maps, and Lemma 4.5(3) with the sign actions on p. 38. The mixed-characteristic proof uses the incidence locally on a reduced horizontal component. It does not infer that the raw special fibre is reduced. Compared the exact claims in Lemma 4.5(1)–(2) and (15)–(18) with the direct diamond and edge calculation for trivial centre. This uses Proposition 4.1 and graph completion in Lemma 3.4 with the initial coefficient ring already containing i. The separate argument for general determinants retains the claims of §5.2. Rechecked (6) on p. 18 and Proposition 3.10(1) on p. 19. For the direct support step the real and dyadic calculation uses the two primary normality inputs before enhancement. The subsequent argument on raw tame factors proves the type-i assertion already on the full ring. The general propagation argument retains its separate hypotheses on the type-one components. Rechecked Lemmas 5.2–3 on pp. 33–36. The proof in Lemma 11.4 now uses the first-order trace on the tower kernel. Two scalar classes survive, the generator count is exact, and an extra cyclotomic level gives the entire exponent n for the twisting quotient. The supplementary argument also fixes both old composites with the same reductions.",
+          "verification_basis": "Inspected Theorems 1.1, 5.1 and 7.1, Lemma 2.2, Table 1, §§2–4 and 6–7, in the pinned PDF (SHA-256 3c8797c7d468cdcccbfedf719c9a758a083954ba3c3005975736eb911d26a636). Rechecked Proposition 3.1, Lemma 3.2 and the proof of Proposition 3.6, Lemmas 3.8–9, Propositions 4.1–2, 4.4 and Lemma 4.6. Compared §6 with Lemma 11.2. The manuscript adapts the method and proves the needed specialization of (26) at the conjugate cubic characters. Lemma 11.1 uses the special-fibre case of Theorem 5.1 at successive closed trace images and proves the component argument directly. Theorem 7.1 alone does not treat vertical curves. The finite auxiliary levels, seed inputs and modularity results remain external. Verified the separate determinant and residual data in Theorem 5.1 on p. 32. Lemma 11.1 now proves the necessary specialization of Lemmas 3.8–9 using the lifts of three-cycles, the dyadic logarithms of units in abelian two-extensions and the tame inertia relation. The tree proof replaces direct use of Proposition 4.4 for these blocks. Compared its inputs with Propositions 4.1 and 4.2 and the dimension used in (17) on p. 37. Theorem 5.1 is still external. Checked parameters and central degrees in Proposition 4.1 and pp. 27–28 of the proof of Proposition 4.2. The article now derives (Act) and (Prod) using only the classical comparison there and the one-place compact equivalences. The density and unitary completion claims are inputs. Compared Proposition 3.1 and Lemma 3.2 on pp. 10–12 with the determinant-one trace equations and the formal dimension estimate in the two transitive cases. Lemma 11.1 now proves these steps directly in characteristic two. Compared the proof of Theorem 5.1 with the finite quotients in Lemmas 5.2–3 and equations (13)–(18), especially the old composite in (13), the actual action in (16), and type congruence in (17). Lemma 11.4 now deduces the vertical case from these finite stages without the patched modules. Its length estimate repeats the fixed-quotient argument of (19) uniformly for sums. This is not an independent verification of the finite-level inputs or of Theorem 1.1. Rechecked the matching generic points in (9)–(10), the common reductions and compatible variable-determinant maps, and Lemma 4.5(3) with the sign actions on p. 38. The mixed-characteristic proof uses the incidence locally on a reduced horizontal component. It does not infer that the raw special fibre is reduced. Compared the exact claims in Lemma 4.5(1)–(2) and (15)–(18) with the direct diamond and edge calculation for trivial centre. This uses Proposition 4.1 and graph completion in Lemma 3.4 with the initial coefficient ring already containing i. The separate argument for general determinants retains the claims of §5.2. Rechecked (6) on p. 18 and Proposition 3.10(1) on p. 19. For the direct support step the real and dyadic calculation uses the two primary normality inputs before enhancement. The subsequent argument on raw tame factors proves the type-i assertion already on the full ring. The general propagation argument retains its separate hypotheses on the type-one components. Rechecked Lemmas 5.2–3 on pp. 33–36. The proof in Lemma 11.4 now uses the first-order trace on the tower kernel. Two scalar classes survive, the generator count is exact, and an extra cyclotomic level gives the entire exponent n for the twisting quotient. The supplementary argument also fixes both old composites with the same reductions. Checked Lemmas 3.4, 3.9 and 4.6 on pp. 13–14, 17–18 and 32. The direct proof supplies the graph completion at a curve and the local extensions and uniform inertia control. Transfer of the supported trace locus to Iwahori level still uses Lemma 4.6, with its own dependencies.",
           "local_sources": []
         },
         {
@@ -993666,7 +993909,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+              "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -999881,7 +1000124,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "e0ab4f7cf3976c572885b0a7537ffdeb3aa81a8360db34072e15860097593e9b",
+          "sha256": "6abf20813645bd78eed944bab4d098d37c6f679690d126bf8644402613de23c3",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999895,7 +1000138,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "5bd86f6cd47be989363abfb267f0a5b8bb29f3325fcb9ec364129d83a48320db",
+          "sha256": "fcaa4a4796bba48ec855f907af74165c8454a78ec4e9e7657b2e184e8789c5b1",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999909,7 +1000152,7 @@
         },
         {
           "path": "../unpublished/watkins/lean/Watkins.lean",
-          "sha256": "398f7e62016791235c74c1effccb2c2f4f531d565f84beaa3b642efc412d8a30",
+          "sha256": "2bc27647918f6ad193ab8af6479dc77479416464b9e4af82f5fb3d3c2bb0103c",
           "role": "formal-support",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
@@ -999938,7 +1000181,7 @@
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
             "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
-          "explanation": "Forty-four auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel, common kernel of commuting square-zero maps and cubic inertia products, the three-division resolvent and quadratic twist parity, the lengths at five and cone parity at seven from the two integer equations, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, divisibility by four of the quadratic block trace, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, denominator cancellation on lattices, the branch kernel bound, matrix reconstruction and the loss of dimension over squares, dimension inequalities, detection of inner first-order changes by traces, the raw tame minors, inversion from the two edge identities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
+          "explanation": "Forty-four auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel, common kernel of commuting square-zero maps and cubic inertia products, the three-division resolvent and quadratic twist parity, the lengths at five and cone parity at seven from the two integer equations, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, divisibility by four of the quadratic block trace, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, denominator cancellation on lattices, the branch kernel bound, matrix reconstruction and the loss of dimension over squares, dimension inequalities, detection of inner first-order changes by traces, recovery of the inertia entry ideal over a commutative ring, the raw tame minors, inversion from the two edge identities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
           "statements": [
             {
               "locator": "detOfRank",
@@ -1000196,6 +1000439,12 @@
               ]
             },
             {
+              "locator": "inertiaTraceIdeal",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-DIAMOND-ACTION"
+              ]
+            },
+            {
               "locator": "tameMinors",
               "nodes": [
                 "ARITH-HECKE-WATKINS-RAW-TAME"
@@ -1000229,7 +1000478,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "f130ccea4be20200634e1b68d1af3783cb1f5b4bf32a747a4cb3ef62e7199ab5",
+          "sha256": "695963d38e93d8b77fda8db5901c45a9c453ea5d8807d797f329ebafb1b03cc5",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -1000253,7 +1000502,10 @@
             "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
             "ARITH-HECKE-WATKINS-ENHANCED-BASE",
             "ARITH-HECKE-WATKINS-RAW-TAME",
-            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+            "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+            "ARITH-HECKE-WATKINS-ODD-INERTIA",
+            "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -1000276,7 +1000528,8 @@
             "EXT-HECKE-WATKINS-FM-AUXILIARY",
             "EXT-HECKE-WATKINS-ODD-PACKETS",
             "EXT-HECKE-WATKINS-FRAMED-PRODUCT",
-            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY"
+            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
+            "EXT-HECKE-WATKINS-APPROXIMATION"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
@@ -1000362,7 +1000615,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "35046506482fa86f68ff167b0fc19f58b9bdf3a887be58db20074fff0bced151",
+          "sha256": "9fe7ebce7d9c4fe55bc93cc94a5acce3c8a6db0519efdac50e26752621d83fa4",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -1000733,7 +1000986,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "05e9a2f4fc8a092ce399c7181f646e0966320469473a257892206420e6212b5b",
+          "sha256": "5c32e9e4dfa10cde82e3eb036f7bbc5679ddd86a6282fbc167592e72972d605e",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -1000757,7 +1001010,10 @@
             "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
             "ARITH-HECKE-WATKINS-ENHANCED-BASE",
             "ARITH-HECKE-WATKINS-RAW-TAME",
-            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+            "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+            "ARITH-HECKE-WATKINS-ODD-INERTIA",
+            "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -1000780,7 +1001036,8 @@
             "EXT-HECKE-WATKINS-FM-AUXILIARY",
             "EXT-HECKE-WATKINS-ODD-PACKETS",
             "EXT-HECKE-WATKINS-FRAMED-PRODUCT",
-            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY"
+            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
+            "EXT-HECKE-WATKINS-APPROXIMATION"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
@@ -1344810,7 +1345067,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
-          "sha256": "111c3743d6c5679220b1a9704305ba70fd49870e68f44dabdd3c8d07c9b27a7e",
+          "sha256": "0897934200c464c5712e348e6e5e0929e6c75d007d84f46b0764425d979b7e9e",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-ADDITIVE",
@@ -1344834,7 +1345091,10 @@
             "ARITH-HECKE-WATKINS-DIAMOND-ACTION",
             "ARITH-HECKE-WATKINS-ENHANCED-BASE",
             "ARITH-HECKE-WATKINS-RAW-TAME",
-            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
+            "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES",
+            "ARITH-HECKE-WATKINS-TRACE-IDENTITIES",
+            "ARITH-HECKE-WATKINS-ODD-INERTIA",
+            "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
           ],
           "dependencies": [
             "ARITH-HECKE-SCALAR-RAISES",
@@ -1344861,14 +1345121,15 @@
             "EXT-HECKE-WATKINS-ODD-PACKETS",
             "EXT-HECKE-WATKINS-FM-FORMS",
             "EXT-HECKE-WATKINS-FRAMED-PRODUCT",
-            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY"
+            "EXT-HECKE-WATKINS-AUXILIARY-DUALITY",
+            "EXT-HECKE-WATKINS-APPROXIMATION"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
             "GAP-ARITH-HECKE-WATKINS-CYCLIC-IMAGE",
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Trace charts for the two transitive images, finite level growth and propagation in both characteristics, twisted Selmer classes in the base deformation problem, exact primewise changes, a real-fibre bound and a conditional dyadic test. The cyclic and additive-at-two gaps are separate.",
+          "explanation": "Integral trace identities, trace charts for both transitive images, odd inertia and completion at a common curve, finite level growth and propagation in both characteristics, twisted Selmer classes in the base deformation problem, exact primewise changes, a real-fibre bound and a conditional dyadic test. The cyclic and additive-at-two gaps are separate.",
           "statements": [
             {
               "locator": "Theorem (Odd additive primes and twists).",
@@ -1344891,13 +1345152,43 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Integral trace identities).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-IDENTITIES"
+              ],
+              "kind": "lemma",
+              "line": 145,
+              "title": "Lemma (Integral trace identities).",
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (Trace charts in characteristic two).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TRACE-CHARTS"
               ],
               "kind": "lemma",
-              "line": 145,
+              "line": 225,
               "title": "Lemma (Trace charts in characteristic two).",
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Simultaneous control of odd inertia).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-ODD-INERTIA"
+              ],
+              "kind": "lemma",
+              "line": 285,
+              "title": "Lemma (Simultaneous control of odd inertia).",
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Completion at the trace curve).",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-CURVE-COMPLETION"
+              ],
+              "kind": "lemma",
+              "line": 326,
+              "title": "Lemma (Completion at the trace curve).",
               "mapping_kind": "exact-statement"
             },
             {
@@ -1344906,7 +1345197,7 @@
                 "ARITH-HECKE-WATKINS-AUXILIARY-PRIMES"
               ],
               "kind": "lemma",
-              "line": 248,
+              "line": 415,
               "title": "Lemma (Auxiliary primes by trace evaluation).",
               "mapping_kind": "exact-statement"
             },
@@ -1344916,7 +1345207,7 @@
                 "ARITH-HECKE-WATKINS-ENHANCED-BASE"
               ],
               "kind": "lemma",
-              "line": 413,
+              "line": 580,
               "title": "Lemma (The enhanced base).",
               "mapping_kind": "exact-statement"
             },
@@ -1344926,7 +1345217,7 @@
                 "ARITH-HECKE-WATKINS-RAW-TAME"
               ],
               "kind": "lemma",
-              "line": 462,
+              "line": 629,
               "title": "Lemma (The raw tame ring).",
               "mapping_kind": "exact-statement"
             },
@@ -1344936,7 +1345227,7 @@
                 "ARITH-HECKE-WATKINS-DIAMOND-ACTION"
               ],
               "kind": "lemma",
-              "line": 523,
+              "line": 690,
               "title": "Lemma (Diamond operators at auxiliary level).",
               "mapping_kind": "exact-statement"
             },
@@ -1344946,7 +1345237,7 @@
                 "ARITH-HECKE-WATKINS-LEVEL-GROWTH"
               ],
               "kind": "lemma",
-              "line": 693,
+              "line": 868,
               "title": "Lemma (Finite level growth and full support).",
               "mapping_kind": "exact-statement"
             },
@@ -1344956,7 +1345247,7 @@
                 "ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION"
               ],
               "kind": "proposition",
-              "line": 785,
+              "line": 960,
               "title": "Proposition (Propagation in the special fibre).",
               "mapping_kind": "exact-statement"
             },
@@ -1344966,14 +1345257,14 @@
                 "ARITH-HECKE-WATKINS-FULL-GERM"
               ],
               "kind": "proposition",
-              "line": 913,
+              "line": 1085,
               "title": "Proposition (Propagation on the full germ).",
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "Lemma (Twisted tangent estimate).",
               "kind": "lemma",
-              "line": 1396,
+              "line": 1570,
               "title": "Lemma (Twisted tangent estimate).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TWIST-TANGENT"
@@ -1344983,7 +1345274,7 @@
             {
               "locator": "Lemma (Primewise degree comparison).",
               "kind": "lemma",
-              "line": 1499,
+              "line": 1673,
               "title": "Lemma (Primewise degree comparison).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-TWIST-DEGREE"
@@ -1344993,7 +1345284,7 @@
             {
               "locator": "Proposition (Full Atkin–Lehner factor for real two-division).",
               "kind": "proposition",
-              "line": 1599,
+              "line": 1773,
               "title": "Proposition (Full Atkin–Lehner factor for real two-division).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-REAL-ATKIN-LEHNER"
@@ -1345003,7 +1345294,7 @@
             {
               "locator": "Theorem (Cyclic cubic class criterion).",
               "kind": "theorem",
-              "line": 1647,
+              "line": 1821,
               "title": "Theorem (Cyclic cubic class criterion).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CYCLIC-CLASS"
@@ -1345013,7 +1345304,7 @@
             {
               "locator": "Proposition (Congruences with fixed dyadic representation).",
               "kind": "proposition",
-              "line": 1813,
+              "line": 1987,
               "title": "Proposition (Congruences with fixed dyadic representation).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-FIXED-DYADIC"
@@ -1345023,7 +1345314,7 @@
             {
               "locator": "Proposition (Conditional dyadic test).",
               "kind": "proposition",
-              "line": 1933,
+              "line": 2107,
               "title": "Proposition (Conditional dyadic test).",
               "nodes": [
                 "ARITH-HECKE-WATKINS-DYADIC-TEST"
@@ -1365797,7 +1366088,7 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 5018",
+          "locator": "proof of vertical; reference fields at line 5042",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
@@ -1365811,7 +1366102,7 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference levelsupport at line 4576",
+          "locator": "proof of vertical; reference levelsupport at line 4600",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION",
@@ -1365825,7 +1366116,7 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference levelsupport at line 5063",
+          "locator": "proof of vertical; reference levelsupport at line 5087",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION",
@@ -1365839,7 +1366130,7 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference levelsupport at line 5079",
+          "locator": "proof of vertical; reference levelsupport at line 5103",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION",

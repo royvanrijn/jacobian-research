@@ -117736,7 +117736,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external.
+**Verification limits:** The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external. Four matrix traces generate the full inertia entry ideal over the completed ring by the perfect trace pairing, before passage to any reduced quotient.
 
 ### ARITH-HECKE-WATKINS-ENHANCED-BASE
 
@@ -117798,7 +117798,7 @@ Tracked obligations from the catalogue:
 
 [Full support on the mixed-characteristic germ at finite level](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** Under the hypotheses of FM Theorem 5.1 and the indicated curve, tame incidence and finite-level action inputs, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.
+**Exact scope:** Under the hypotheses of FM Theorem 5.1 and the indicated level transfer, tame incidence and finite-level action inputs, after the specified base changes the old type-one block module has full support on the enhanced completed framed fixed-determinant deformation ring. This gives potential pro-modularity of every irreducible closed locus through the curve, including horizontal loci.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117807,6 +117807,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The length comparison forces annihilators of increasing truncations to tend to zero on the reduced i-model. Uniform division and the generic incidence charts transfer this assertion to the type-one model. The sign intertwiners are applied before passing to the old quotient. This conditional alternative to FM §§5.3–4 does not verify the other steps in its modularity theorem. The article uses the shorter special-fibre proof for its crossings.
+
+### ARITH-HECKE-WATKINS-TRACE-IDENTITIES
+
+[Integral trace identities before choosing a basis](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** For a two-dimensional semisimple residue in characteristic two over a finite field, with finite allowed set including all dyadic and infinite places, the global pseudo-ring has a finite Cayley–Hamilton algebra, with fixed or variable determinant. Split spectral idempotents with unit root difference and a unit pairing between opposite corners give matrix units after base change with some trace invertible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Quadratic coefficient comparison, including the mixed product term, uses no division. Kummer theory bounds the square quotients for the tangent calculation. No trace need be invertible at the closed point.
+
+### ARITH-HECKE-WATKINS-ODD-INERTIA
+
+[One extension for the allowed odd places](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Over a solvable totally real field, finitely many global integral pseudo-families acquire unipotent inertia on their reduced loci at the allowed odd places over a common solvable totally real Galois extension split at two. Prescribed finite extensions at these odd places can be included.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use both the finite algebra and the residual determinant. The q-power action bounds both roots. Kummer theory and averaging over an extension of degree prime to p give the prescribed cyclic steps. Transfer of Hecke support still needs FM Lemma 4.6.
+
+### ARITH-HECKE-WATKINS-CURVE-COMPLETION
+
+[Completion at a common trace curve](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** At an absolutely irreducible global representation over a characteristic-two Laurent series field, graph completion represents continuous global determinant lifts and local framed lifts on finite-length Laurent coefficient algebras. It preserves dimensions of original components through the curve. Independent frames at s positive places add 4s−1 smooth parameters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the same variable everywhere, even at constant restrictions. A common order handles negative powers in nilpotent increments. Lift a rank-one projector only at the absolutely irreducible curve and keep the actual local lattice reductions. This is the curve case of FM Lemma 3.4, without its separate assertion at characteristic-zero coefficient points.
 
 ### ARITH-HECKE-WATKINS-TRACE-CHARTS
 
