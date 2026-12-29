@@ -70243,7 +70243,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 413 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 414 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70872,6 +70872,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
+
+**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.
 
 **Authored scope assessment:** GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 
@@ -123687,6 +123689,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal finite differences, sharpness and twist enumeration passed. Uses Rustom (2.3) to compare characters away from two. The sharp weight bounds are not asserted for full expansions.
 
+### ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT
+
+[A level-one eigenform limit with transcendental a₃ and a₅](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** For e=0,1 take the QF3 simple forms at Kₙ=tₙ₊₁ with residual labels x₀=1 and xₙ+1/xₙ=1/xₙ₋₁. The full expansions converge uniformly to a normalized U₂-null odd Hecke eigenform. For ℓ=3,5 the first digit of degree 2^n in the limit occurs at 2rₙ+bℓ, with b₃=7 and b₅=9. Each coefficient generates topologically the completion of the unramified tower of degrees 2^n over Q₂. Evaluation gives a continuous character of the product closure of the classical Hecke algebra. Varying the positive odd parameters leaves the limit unchanged for fixed labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the KR2 difference table. The two comparisons 62 to 12350 and 68 to 12356 were checked internally by the classical determinant method, with both choices of the quadratic branch. The general persistence argument is written.
+
+### ARITH-BUZZARD-CRYSTALLINE-TRACES
+
+[Unbounded crystalline trace fields at fixed determinant](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** Negative answer to Buzzard 4.5 at (N,p)=(1,2). For each n≥1 there is an absolutely irreducible continuous two-dimensional representation of G_Q, crystalline at two with prime-to-two conductor one and cyclotomic determinant. Each of the arithmetic Frobenius traces at 3 and 5 generates its unramified coefficient field of degree 2^n over Q₂.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the finite KR2 stages, the newform representation with the dual of Kato’s convention and a two-prime test for reducibility. Independent of KR4.
+
+### ARITH-KRW-TWO-LIMIT-REPRESENTATION
+
+[An absolutely irreducible limit over the completed unramified tower](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** For KR4, after basis changes over the respective local fields the classical representations converge uniformly on G_Q to a continuous absolutely irreducible representation over the completed tower, unramified outside two and infinity, with the limiting odd Frobenius traces. The fixed-determinant twists also converge. Neither limit descends to the algebraic closure of Q₂. No crystallinity assertion at the limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument from finite Chebotarev, complex conjugation and the two trace valuations. No residual absolute irreducibility assumption.
+
 ### ARITH-GOUVEA-MAZUR-TWO
 
 [Exact Gouvêa–Mazur stability threshold at two](arithmetic/GOUVEA_MAZUR.md)
@@ -126770,6 +126814,7 @@ Tracked obligations from the catalogue:
 | ARITH-POWERFUL-MS-PRODUCT-EXPANSION | claim | proved / partial | For fixed orders s_i>=4 with maximum M, the repair series has a height power tail for sigma>3/(4M). For J>=0 with 3J<M and J(J+1)<=2M the alternating expansion through X^(1/(M+J)) holds in l1 over primitive quotients, with error O_(s,J,epsilon)(X^(max(1/(M+J+1),3/(4M))+epsilon)). This gives two terms for every M, three for M>=7 and four for M>=10. | [../unpublished/powerful-triple-asymptotics/main.tex](../unpublished/powerful-triple-asymptotics/main.tex): thm:product |
 | ARITH-POWERFUL-PRIMITIVE-QUOTIENT-LIMIT-LAW | claim | proved / partial | At fixed orders at least six, the signed (J+1)-term asymptotic expansion for J=0 or M>=max(8(J+1),2(J+1)^2) holds in l1 before summing over primitive quotients. In particular their normalized law converges to the law of the positive leading coefficients at total-variation error O_(s,epsilon)(X^(-1/(M(M+1))+epsilon)). | [arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md](arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md): Summation in total variation |
 | ARITH-POWERFUL-PRIMITIVE-QUOTIENT-UNIFORM-TAIL | claim | proved / partial | At fixed orders at least six there is delta>0 such that the probability of w>Y for a uniformly chosen full triple and for its limiting primitive quotient law is O_s(Y^(-delta)), uniformly in large X and Y>=1. | [arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md](arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md): Uniform tail in the primitive height |
+| ARITH-KRW-TWO-TRANSLATION | claim | proved / partial | At K=tₙ₊₁, K′=tₙ₊₂ and H=2^(2rₙ), the shift of the previous classical column obeys (4) at v(Z−K′)≥2rₙ₊₁. Against the common displaced left eigenrow this gives (5) for every odd h and the exact leading differences at 3 and 5 for the direct corner. | [arithmetic/EIGENFORM_LIMIT.md](arithmetic/EIGENFORM_LIMIT.md): Translating a finite column and One left eigenvector for two weights, (3)–(5) |
 | ARITH-EIGENCURVE-LOOPS-QUADRATIC | claim | proved / partial | EL2.2. For every normalized entire family on v₂(w)≥3 over C₂ with the same pointwise dyadic ghost polygons the reduced quadratic on each EL2.1 face is irreducible over the rational residue function field. | [arithmetic/EIGENCURVE_LOOPS.md](arithmetic/EIGENCURVE_LOOPS.md): EL2.2, (6)–(7) and the two distinct values of a rational function |
 | ARITH-L-INVARIANTS-TWO-VALUATIONS | claim | proved / partial | BP2.3. In tame level one at even weights k=4K+2e≥12 the valuations below −floor(log₂ K)−2 are exactly −τⱼ−2 for τⱼ>floor(log₂ K), in each sign. The linear U₂² coefficient in t=(k′−k)/4 has corresponding valuations k−2−τⱼ. | [arithmetic/L_INVARIANTS_TWO.md](arithmetic/L_INVARIANTS_TWO.md): BP2.3, (9)–(10) and the derivative normalization |
 | ARITH-GENUS-TWO-TWELVE | claim | proved / partial | In genus two and n=12, the dimensions in codimensions five through nine are 6930, 261558, 816585, 261558, 6930, with 132 from V(6,6) in codimension seven. | [arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md): G6, forest count and Weyl denominator; [arithmetic/check_genus_two_gorenstein_kernel.py](arithmetic/check_genus_two_gorenstein_kernel.py): trees, forests, tensor_powers, kernel and check |
@@ -128036,6 +128081,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-BUZZARD-CALEGARI** (verification; proved / discharged): A separate AI reviewer reconstructed BC1, checked (8) at the upper boundary, (9), (12)–(17), the later rows and specialization through 2d, and rechecked the corrected argument for exterior cuts. The reviewer and author each ran the original checker, polynomial minors and PARI comparisons.
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL** (verification; open): Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.
 - **VERIFY-ARITH-KRW-TWO** (verification; open): Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.
+- **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO** (verification; open): Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.
 - **VERIFY-ARITH-GHOST-TWO** (verification; open): Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.
 - **VERIFY-ARITH-SPECTRAL-TWO** (verification; open): Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.
@@ -128369,6 +128415,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-MAEDA-DYADIC-EXPONENT — verification; open.** [Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.](arithmetic/MAEDA_DYADIC_EXPONENT.md)
 - **VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL — verification; open.** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](arithmetic/BUZZARD_SLOPES.md)
 - **VERIFY-ARITH-KRW-TWO — verification; open.** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](arithmetic/KRW_TWO.md)
+- **VERIFY-ARITH-KRW-TWO-LIMIT — verification; open.** [Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.](arithmetic/EIGENFORM_LIMIT.md)
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO — verification; open.** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](arithmetic/GOUVEA_MAZUR.md)
 - **VERIFY-ARITH-GHOST-TWO — verification; open.** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](arithmetic/GHOST_TWO.md)
 - **VERIFY-ARITH-SPECTRAL-TWO — verification; open.** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](arithmetic/SPECTRAL_TWO.md)

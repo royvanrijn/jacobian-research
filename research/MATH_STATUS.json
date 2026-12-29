@@ -185310,7 +185310,7 @@
           "scope": "For the simple iterated factor of QF3 at every n≥1, e=0,1 and positive odd u, the first digits of a₃ and a₅ of degree 2^n are at zero-based positions 2rₙ+7 and 2rₙ+9. Each normalized involution difference reduces to one. The first nonrational digits are quadratic at positions 9 and 11. Both coefficients generate the full local field.",
           "canonical_source": "arithmetic/KRW_TWO.md",
           "checker": "arithmetic/check_krw_two.py",
-          "artifact_hash": "sha256:aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "artifact_hash": "sha256:9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
           "evidence": [
             "arithmetic/check_krw_two.py"
           ],
@@ -185350,7 +185350,7 @@
           "scope": "For level-one normalized cuspidal eigenforms the prime-to-two systems modulo 512 are exactly the 128 signatures (13) for either literal or valuative reduction. The least strong weight bounds for odd coefficients are 158 and 128 allowing cyclotomic twists.",
           "canonical_source": "arithmetic/KRW_TWO.md",
           "checker": "arithmetic/check_krw_two.py",
-          "artifact_hash": "sha256:aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "artifact_hash": "sha256:9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
           "evidence": [
             "arithmetic/check_krw_two.py"
           ],
@@ -185388,6 +185388,94 @@
               "value": 128
             }
           ]
+        },
+        {
+          "id": "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "title": "A level-one eigenform limit with transcendental a₃ and a₅",
+          "state": "proved",
+          "scope": "For e=0,1 take the QF3 simple forms at Kₙ=tₙ₊₁ with residual labels x₀=1 and xₙ+1/xₙ=1/xₙ₋₁. The full expansions converge uniformly to a normalized U₂-null odd Hecke eigenform. For ℓ=3,5 the first digit of degree 2^n in the limit occurs at 2rₙ+bℓ, with b₃=7 and b₅=9. Each coefficient generates topologically the completion of the unramified tower of degrees 2^n over Q₂. Evaluation gives a continuous character of the product closure of the classical Hecke algebra. Varying the positive odd parameters leaves the limit unchanged for fixed labels.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": "arithmetic/check_krw_two.py",
+          "artifact_hash": "sha256:9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
+          "evidence": [
+            "arithmetic/check_krw_two.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "locator": "KR4, (1)–(5) and The limit and its field"
+            }
+          ],
+          "verification_note": "Uses the KR2 difference table. The two comparisons 62 to 12350 and 68 to 12356 were checked internally by the classical determinant method, with both choices of the quadratic branch. The general persistence argument is written.",
+          "bounds": [
+            {
+              "quantity": "valuation of the coefficient at index ℓ of the limit minus that at stage n",
+              "domain": "KR4 inverse chain, u=3, either e, ℓ=3 or 5, n≥1, b₃=7 and b₅=9",
+              "sense": "lower",
+              "expression": "2rₙ+bℓ+1"
+            },
+            {
+              "quantity": "minimum valuation of all coefficient differences from the limit at stage n",
+              "domain": "KR4 inverse chain, either e, any positive odd parameters, n≥1",
+              "sense": "lower",
+              "expression": "2rₙ+2"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-BUZZARD-CRYSTALLINE-TRACES",
+          "title": "Unbounded crystalline trace fields at fixed determinant",
+          "state": "proved",
+          "scope": "Negative answer to Buzzard 4.5 at (N,p)=(1,2). For each n≥1 there is an absolutely irreducible continuous two-dimensional representation of G_Q, crystalline at two with prime-to-two conductor one and cyclotomic determinant. Each of the arithmetic Frobenius traces at 3 and 5 generates its unramified coefficient field of degree 2^n over Q₂.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
+            }
+          ],
+          "verification_note": "Uses the finite KR2 stages, the newform representation with the dual of Kato’s convention and a two-prime test for reducibility. Independent of KR4."
+        },
+        {
+          "id": "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+          "title": "An absolutely irreducible limit over the completed unramified tower",
+          "state": "proved",
+          "scope": "For KR4, after basis changes over the respective local fields the classical representations converge uniformly on G_Q to a continuous absolutely irreducible representation over the completed tower, unramified outside two and infinity, with the limiting odd Frobenius traces. The fixed-determinant twists also converge. Neither limit descends to the algebraic closure of Q₂. No crystallinity assertion at the limit.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+              "locator": "KR6, A representation over the completed tower, including the use of (6)"
+            }
+          ],
+          "verification_note": "Internal argument from finite Chebotarev, complex conjugation and the two trace valuations. No residual absolute irreducibility assumption."
         },
         {
           "id": "ARITH-GOUVEA-MAZUR-TWO",
@@ -188916,6 +189004,12 @@
           "source": "arithmetic/KRW_TWO.md"
         },
         {
+          "node": "VERIFY-ARITH-KRW-TWO-LIMIT",
+          "kind": "verification",
+          "question": "Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.",
+          "source": "arithmetic/EIGENFORM_LIMIT.md"
+        },
+        {
           "node": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
           "kind": "verification",
           "question": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
@@ -189465,6 +189559,7 @@
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "QF4 counts positive proportions of exact degree 2^n with ramification index one or two on explicit progressions. QF5–QF6 give sharp first weights and dyadic and averaged laws for the residue of the normalized T₂ eigenvalue. The full local degrees have uniform tails and no common limit over individual weights. These are internal results using BC1.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
+        "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. These are internal proofs.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
@@ -189968,6 +190063,7 @@
         "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
         "VERIFY-ARITH-KRW-TWO",
+        "VERIFY-ARITH-KRW-TWO-LIMIT",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
@@ -555805,7 +555901,7 @@
         "sources": [
           {
             "path": "arithmetic/check_krw_two.py",
-            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
             "locator": "level_two, coefficients and damaged entry"
           }
         ],
@@ -555823,7 +555919,7 @@
         "sources": [
           {
             "path": "arithmetic/check_krw_two.py",
-            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
             "locator": "signatures"
           }
         ],
@@ -555846,13 +555942,92 @@
           },
           {
             "path": "arithmetic/check_krw_two.py",
-            "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
             "locator": "coefficients, signatures and classical"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Reconstruct the uniform operator estimates and inverse comparison before auditing (11)–(12) and independently replaying the four classical controls and the two finite tables."
+      },
+      {
+        "id": "ARITH-KRW-TWO-TRANSLATION",
+        "title": "Translation across consecutive QF3 mergers",
+        "scope": "At K=tₙ₊₁, K′=tₙ₊₂ and H=2^(2rₙ), the shift of the previous classical column obeys (4) at v(Z−K′)≥2rₙ₊₁. Against the common displaced left eigenrow this gives (5) for every odd h and the exact leading differences at 3 and 5 for the direct corner.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-KRW-TWO-NEWFORM",
+        "title": "Level-one newform representations at the dyadic place",
+        "scope": "For a normalized newform of level one, weight k≥2, the dual of Kato’s representation at λ above two is two-dimensional over the local coefficient field, unramified at odd primes with arithmetic traces aℓ, crystalline at two and of determinant χ^(k−1). Kato §§8.3, 12.3, (14.10.2)–(14.10.4).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "locator": "KR5, Galois input with conventions, dimensions of the invariant and crystalline period spaces"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-KRW-TWO-FROBENIUS",
+        "title": "Density of odd Frobenius conjugates",
+        "scope": "In each finite Galois quotient of the group of Q unramified at all odd primes, every conjugacy class occurs at an odd prime by Chebotarev. MIT 18.785 (2021), Theorem 28.9.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "locator": "KR6, Chebotarev and uniform convergence of traces"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-KRW-TWO-LIMIT",
+        "title": "Review the transcendental limit and both Galois applications",
+        "scope": "Independently audit KR4–KR6. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENFORM_LIMIT.md",
+            "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+            "locator": "Checks and review scope"
+          },
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
+            "locator": "classical and merger"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (3)–(5) and the cancellation with KR2, then check (6) and the two representation arguments. Replay both branch choices from the classical matrices."
       },
       {
         "id": "ARITH-GOUVEA-MAZUR-TWO-QF3",
@@ -860895,6 +861070,73 @@
         }
       },
       {
+        "id": "RULE-ARITH-KRW-TWO-TRANSLATION",
+        "premises": [
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-KRW-TWO-SPLITTING",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "ARITH-KRW-TWO-QF3-DIGITS",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES"
+        ],
+        "conclusion": "ARITH-KRW-TWO-TRANSLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+        "premises": [
+          "ARITH-KRW-TWO-TRANSLATION",
+          "ARITH-KRW-TWO-QF3-DIGITS",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-KRW-TWO-SPLITTING",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+        ],
+        "conclusion": "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "locator": "KR4, (1)–(5) and The limit and its field"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CRYSTALLINE-TRACES",
+        "premises": [
+          "ARITH-KRW-TWO-QF3-DIGITS",
+          "EXT-ARITH-KRW-TWO-NEWFORM"
+        ],
+        "conclusion": "ARITH-BUZZARD-CRYSTALLINE-TRACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+        "premises": [
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-BUZZARD-CRYSTALLINE-TRACES",
+          "EXT-ARITH-KRW-TWO-FROBENIUS"
+        ],
+        "conclusion": "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "locator": "KR6, A representation over the completed tower, including the use of (6)"
+        }
+      },
+      {
         "id": "RULE-ARITH-GOUVEA-MAZUR-TWO",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -970937,6 +971179,14 @@
                 "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT"
               ],
               "application_locator": "Theorem 28.9 applied to the conjugacy class of a generator of the Kummer subgroup in the finite Galois splitting field of X^(ell^r)-ell over Q"
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR6, Theorem 28.9 for each finite quotient unramified outside two and infinity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-TWO-FROBENIUS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -984522,10 +984772,18 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-TRANSITIVE-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR5, dual of the two-dimensional newform representation. Chapter III, §12.3 and (14.10.2)–(14.10.4) at N=1 and λ above 2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KRW-TWO-NEWFORM"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read §14.1, Theorem 14.2 and Corollary 14.3(1–2), pp. 235–236. The usual Selmer group includes all primes. Use trivial extension and character after checking all coefficient conjugates. Kato credits Kolyvagin–Logachev for J_0 over Q. For the CM adjoint calculation, §14.1 and Theorem 14.2(1) on p. 235 give finiteness at k=3 and r=1 including every place above two. See also §§15.10–23.",
+          "verification_basis": "Read §14.1, Theorem 14.2 and Corollary 14.3(1–2), pp. 235–236. The usual Selmer group includes all primes. Use trivial extension and character after checking all coefficient conjugates. Kato credits Kolyvagin–Logachev for J_0 over Q. For the CM adjoint calculation, §14.1 and Theorem 14.2(1) on p. 235 give finiteness at k=3 and r=1 including every place above two. See also §§15.10–23. For KR5 checked Chapter III hypotheses, §12.3 and the determinant and Frobenius formulas on pp. 240–241, including the degree of the crystalline polynomial at level one.",
           "local_sources": []
         },
         {
@@ -1009738,7 +1009996,7 @@
         {
           "id": "REF-ARITH-BC-BUZZARD",
           "title": "Questions about slopes of modular forms",
-          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.3–4.4 and 4.9–4.10, pp. 12–14. Also p. 3 and Question 4.11.",
+          "citation": "Kevin Buzzard, Astérisque 298 (2005), 1–15, Questions 4.3–4.5 and 4.9–4.10, pp. 12–14. Also p. 3 and Question 4.11.",
           "urls": [
             "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14",
             "https://www.numdam.org/item/AST_2005__298__1_0.pdf#page=13",
@@ -1009746,7 +1010004,7 @@
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes. Checked Questions 4.3 and 4.4 on the full local coefficient field. Checked p. 3 and Question 4.11 on the implication from the recursive conjecture.",
+          "verification_basis": "Checked the bound and central mass in the printed questions. BC2–BC4 do not compare the two conjectural recipes. Checked Questions 4.3 and 4.4 on the full local coefficient field. Checked p. 3 and Question 4.11 on the implication from the recursive conjecture. Checked p. 12, Question 4.5 on a common trace field with fixed prime-to-p conductor and crystallinity at p.",
           "local_sources": [],
           "uses": [
             {
@@ -1009782,6 +1010040,56 @@
               "role": "context",
               "nodes": [
                 "ARITH-BUZZARD-FIELD-PROPORTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR5, Question 4.5 on a common trace field",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CRYSTALLINE-TRACES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KR4-COLEMAN-STEIN",
+          "title": "Approximation of Eigenforms of Infinite Slope by Eigenforms of Finite Slope",
+          "citation": "Robert F. Coleman and William A. Stein, Theorem 2.1, p. 3.",
+          "urls": [
+            "https://wstein.org/papers/padictwist/padictwist_v15.pdf#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR4, Theorem 2.1 on approximating Teichmüller twists at level Np^t for t≥1",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KR6-KHARE-LARSEN-RAMAKRISHNA",
+          "title": "Transcendental ℓ-adic Galois representations",
+          "citation": "Chandrashekhar Khare, Michael Larsen and Ravi Ramakrishna, arXiv:math/0404254v1, Theorem 3.10 and Corollary 4.4.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0404254"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR6, comparison with the construction at ℓ≥5 and descent under the density-one hypothesis",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-LIMIT-REPRESENTATION"
               ]
             }
           ]
@@ -1386120,7 +1386428,7 @@
         },
         {
           "path": "arithmetic/check_krw_two.py",
-          "sha256": "aeb08636c36a68e51bdd1e43c4e29ed11b8e6f7eb0424a75fb31c563ec389d4a",
+          "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
           "role": "evidence",
           "claims": [
             "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
@@ -1386132,10 +1386440,67 @@
             "ARITH-BUZZARD-UNBOUNDED-DEGREES"
           ],
           "gaps": [
-            "VERIFY-ARITH-KRW-TWO"
+            "VERIFY-ARITH-KRW-TWO",
+            "VERIFY-ARITH-KRW-TWO-LIMIT"
           ],
           "statements": [],
-          "explanation": "Finite difference table, negative control, signature counts and a separate classical adjugate computation at four weights."
+          "explanation": "Finite difference table, negative control, signature counts and a separate classical adjugate computation at eight weights, including two comparisons of the two branches in KR4."
+        },
+        {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "ec972e5258324e0521411bbfd6c1069f5f63280293fb28ba6aed119fdc73c475",
+          "role": "proof",
+          "claims": [
+            "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+            "ARITH-BUZZARD-CRYSTALLINE-TRACES",
+            "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+            "ARITH-KRW-TWO-TRANSLATION"
+          ],
+          "dependencies": [
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "ARITH-KRW-TWO-SPLITTING",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-KRW-TWO-QF3-DIGITS",
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "EXT-ARITH-KRW-TWO-NEWFORM",
+            "EXT-ARITH-KRW-TWO-FROBENIUS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-KRW-TWO-LIMIT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem KR4 (Persistence and transcendence).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem KR4 (Persistence and transcendence).",
+              "nodes": [
+                "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KR5 (Buzzard's Question 4.5).",
+              "kind": "theorem",
+              "line": 259,
+              "title": "Theorem KR5 (Buzzard's Question 4.5).",
+              "nodes": [
+                "ARITH-BUZZARD-CRYSTALLINE-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem KR6 (Limit representation).",
+              "kind": "theorem",
+              "line": 337,
+              "title": "Theorem KR6 (Limit representation).",
+              "nodes": [
+                "ARITH-KRW-TWO-LIMIT-REPRESENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Shifted eigenvector comparison, persistence, crystalline traces and the limit after diagonal conjugation."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",

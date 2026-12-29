@@ -1,4 +1,4 @@
-"""Finite differences, prime-to-two packets and classical controls for KRW_TWO.md.
+"""Finite differences, prime-to-two packets and classical controls for KR1–KR4.
 
 CPython 3.12.3, python-flint 0.9.0. All series and matrix arithmetic is exact.
 """
@@ -191,6 +191,7 @@ def classical(k, slope, y, degree, residues):
         x = red(x - red(f(x))*unit_inverse(red(f.derivative()(x))))
     require(not red(f(x)) and all(int(t) % 2 == 0 for t in (x-X).coeffs()), "simple root")
     inv = unit_inverse(red(x * f.derivative()(x)))
+    values = {}
     for ell, H, residue in zip((3, 5), (H3, H5), residues, strict=True):
         trace = []
         z = H
@@ -200,6 +201,7 @@ def classical(k, slope, y, degree, residues):
         num = Poly([scale(sum(c[j] * trace[i-j] for j in range(i+1)), i+1)
                     for i in range(m)][::-1])
         w = red(num(x)*inv)
+        values[ell] = w
         diff = red(w(X**(2**(degree//2))) - w)
         val = min(map(v, diff.coeffs()), default=bits)
         require(val == (9 if degree == 2 else 17) + ell - 3, "full degree", k, ell)
@@ -210,6 +212,28 @@ def classical(k, slope, y, degree, residues):
         require(w[0] % 512 == residue and all(int(t) % 512 == 0 for t in w.coeffs()[1:]),
                 "residue", k, ell)
         print(f"k={k} T{ell} mod 512 = {residue}, first full digit {val}")
+
+    return values
+
+
+def merger(k, old, new):
+    """Match the degree-two residue with the first corner in degree four."""
+    X = Poly([0, 1])
+    phi = Poly([1] * 5)
+
+    def red(f):
+        return Poly([int(a) % (1 << 12) for a in (f % phi).coeffs()])
+
+    # Lift the corner residue X + X^{-1} to its Teichmüller cube root.
+    beta = red(X + X**4)
+    for _ in range(3):
+        beta = red(beta**16)
+    require(not red(beta**2 + beta + 1), "cube root")
+    for ell, pos in ((3, 9), (5, 11)):
+        for root, target in ((beta, 1), (red(beta**2), 0)):
+            diff = red(new[ell] - old[ell](root) - (target << pos))
+            require(all(v(t) > pos for t in diff.coeffs()), "corner", k, ell, target)
+        print(f"k={k} to {k+12288} T{ell} direct difference 2^{pos}, inverse 0 mod 2^{pos+1}")
 
 
 if __name__ == "__main__":
@@ -228,3 +252,5 @@ if __name__ == "__main__":
     classical(36, 9, -6, 2, (156, 510))
     classical(4158, 30, -80, 4, (20, 470))
     classical(4164, 33, -110, 4, (28, 382))
+    merger(62, classical(62, 6, 0, 2, (20, 470)), classical(12350, 30, -80, 4, (20, 470)))
+    merger(68, classical(68, 9, -6, 2, (28, 382)), classical(12356, 33, -110, 4, (28, 382)))
