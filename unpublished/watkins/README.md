@@ -159,12 +159,16 @@ Among 29,338 curves, 2,014 have \(u\) above rank. The 484 with \(u=n-1\) above r
 [Section 14.6](watkins.pdf#page=99) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
 
 ~~~sh
+python3 -B verification/nonsquarefree.py
+python3 -B verification/nonsquarefree.py --live
 python3 -B verification/nonsquarefree.py CACHE --jobs 4
 ~~~
 
+The first command checks the eight linked examples from the [stored LMFDB query](verification/nonsquarefree.json), including each descent and both displayed numbers. The second also requests the same six fields from the API and checks the response. The last compares those records to ecdata and reproduces the entire table.
+
 The [generator](verification/nonsquarefree.py) repeats the PARI descents from the same nine pinned ecdata files and compares the [eight rows](verification/nonsquarefree.tex) byte for byte. It enlarges the prime set in (Des) to all odd additive primes and checks both bounds on the rank. It also checks the nonsingularity of the rational two-torsion at \(v_2(N)=2\). The example in each row minimizes \(v_2(m_E)-u\) among cases with \(u\) above rank, then orders by conductor and LMFDB label.
 
-All 71,310 pass the stronger inequality in this sample. Of these, 30,288 have rank zero and fewer than two odd additive primes. We did not test central vanishing. Together with the squarefree table this covers 100,648 models. The labels come from the pinned files. The 717 direct API checks below are a separate comparison.
+All 71,310 pass the stronger inequality in this sample. Of these, 30,288 have rank zero and fewer than two odd additive primes. We did not test central vanishing. Together with the squarefree table this covers 100,648 models. The labels come from the pinned files. The eight examples are included in the 725 direct API checks below.
 
 ## The six elliptic starting points
 
@@ -174,7 +178,7 @@ The [Section 6 table](verification/disks.tex) gives a curve and its twist by 5 i
 python3 -B verification/disks.py
 ~~~
 
-This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 717 labels against the nine pinned input files. The latter downloads missing files.
+This command works offline. Add `--live` to repeat the twelve-label query, or `--ecdata CACHE` to check the union of 725 labels against the nine pinned input files. The latter downloads missing files.
 
 ## The ramified self-twist and the scalar tangent
 
@@ -254,7 +258,7 @@ On 200 of Allen's 15,672 curves the Selmer dimension exceeds rank. Of these, 42 
 - [Family comparison](verification/families.tex) and [wild types](verification/wild.tex) are the first and third tables in Section 15.
 - [Examples](verification/examples.csv) gives the 39 selected records including all examples in the family and wild tables. Selection favors positive rank, then smaller slack, conductor and label. The code includes additional labeled tests.
 - [Extrapolation failures](verification/extrapolation.csv) gives all 456 labels, the recorded degree and both predicted exponents. Every entry lies outside Allen's hypotheses.
-- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The twelve Section 6 models overlap at 88.a1, 92.a1 and 472.a1. The Section 11 example adds 1849.c1. The 24 split quaternionic curves add 20 more. The [fixed branch examples](verification/branches.json) add 58. The six fields for all 717 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The Section 6 checker with `--ecdata` checks the union against the pinned source.
+- [Selected records](verification/selected.json) and [extrapolation records](verification/extrapolation.json) give 492 distinct curves after checking the three overlaps. [Twist pairs](verification/pairs.json) adds 18 distinct curves. The [degree differences](verification/differences.json) contribute 120 records, overlapping at 11.a3. The twelve Section 6 models overlap at 88.a1, 92.a1 and 472.a1. The Section 11 example adds 1849.c1. The 24 split quaternionic curves add 20 more. The [fixed branch examples](verification/branches.json) add 58. The [eight nonsquarefree examples](verification/nonsquarefree.json) are disjoint from these 717. The six fields for all 725 distinct curves came directly from the [LMFDB API](https://www.lmfdb.org/api/ec_curvedata/). Each batch includes the exact query and timestamp. The Section 6 checker with `--ecdata` checks the union against the pinned source.
 - Use `--live-batch 1` through `--live-batch 11` to repeat individual queries, in order of selected examples, six extrapolation batches, twist pairs, two batches of degree differences and the fixed branch examples. The optional `--live` runs them all, waiting 90 seconds between calls. A server challenge can interrupt a live refresh. The frozen replay needs no access to the API.
 - The [GP worker](verification/curve.gp) computes local data and descents. The separate [PARI ellmoddegree](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellmoddegree) check compares numerical values of \(m/c^2\) with recorded degrees. On 509 of the first 510 curves the values agree. On [11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) the quotient is \(1/5\) and the degree is 5.
 

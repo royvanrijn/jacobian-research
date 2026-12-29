@@ -1,0 +1,119 @@
+{
+  "source": "LMFDB ec_curvedata",
+  "timestamp": "2026-12-29T04:23:45.995334",
+  "url": "https://www.lmfdb.org/api/ec_curvedata/?lmfdb_label=py%7B%27%24in%27%3A+%5B%2713340.b2%27%2C+%271521.e3%27%2C+%271525.c2%27%2C+%272178.c1%27%2C+%272944.d2%27%2C+%273050.c2%27%2C+%276084.n2%27%2C+%278712.d1%27%5D%7D&_fields=lmfdb_label%2Cainvs%2Crank%2Cdegree%2Ctorsion%2Cconductor&_format=json",
+  "data": [
+    {
+      "lmfdb_label": "13340.b2",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -7344008,
+        7544771793
+      ],
+      "rank": 0,
+      "degree": 842400,
+      "torsion": 2,
+      "conductor": 13340
+    },
+    {
+      "lmfdb_label": "1521.e3",
+      "ainvs": [
+        1,
+        -1,
+        0,
+        -6876,
+        190867
+      ],
+      "rank": 0,
+      "degree": 2688,
+      "torsion": 4,
+      "conductor": 1521
+    },
+    {
+      "lmfdb_label": "1525.c2",
+      "ainvs": [
+        1,
+        1,
+        0,
+        -200,
+        875
+      ],
+      "rank": 0,
+      "degree": 560,
+      "torsion": 2,
+      "conductor": 1525
+    },
+    {
+      "lmfdb_label": "2178.c1",
+      "ainvs": [
+        1,
+        -1,
+        0,
+        -517842,
+        -143221028
+      ],
+      "rank": 0,
+      "degree": 25344,
+      "torsion": 2,
+      "conductor": 2178
+    },
+    {
+      "lmfdb_label": "2944.d2",
+      "ainvs": [
+        0,
+        -1,
+        0,
+        -31,
+        -57
+      ],
+      "rank": 0,
+      "degree": 416,
+      "torsion": 2,
+      "conductor": 2944
+    },
+    {
+      "lmfdb_label": "3050.c2",
+      "ainvs": [
+        1,
+        0,
+        1,
+        -170826,
+        -27104452
+      ],
+      "rank": 0,
+      "degree": 32640,
+      "torsion": 2,
+      "conductor": 3050
+    },
+    {
+      "lmfdb_label": "6084.n2",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -26364,
+        371293
+      ],
+      "rank": 0,
+      "degree": 29952,
+      "torsion": 2,
+      "conductor": 6084
+    },
+    {
+      "lmfdb_label": "8712.d1",
+      "ainvs": [
+        0,
+        0,
+        0,
+        -1545291,
+        -739224090
+      ],
+      "rank": 0,
+      "degree": 101376,
+      "torsion": 2,
+      "conductor": 8712
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 """Nonsquarefree curves with rational two-torsion in the pinned conductor range."""
 import argparse
+import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from itertools import product
 
 from pathlib import Path
 
+from verify import batch_records
 from squarefree import HERE, descent, label, prime_powers, records, require
 
 
@@ -63,19 +65,36 @@ def table(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("cache", type=Path)
+    parser.add_argument("cache", nargs="?", type=Path, help="recompute the full table from ecdata")
+    parser.add_argument("--live", action="store_true", help="repeat the eight-label LMFDB query")
     parser.add_argument("--jobs", type=int, default=2)
     args = parser.parse_args()
+    fixture = json.loads((HERE / "nonsquarefree.json").read_text())
+    examples = batch_records(fixture, 1, 8, False, 2 if args.live else None)
+    reference = (HERE / "nonsquarefree.tex").read_text()
+    expected = {}
+    for line in reference.splitlines():
+        a, b, c = re.search(r"\\curve\{(\d+)\}\{([a-z]+)\}\{(\d+)\}", line).groups()
+        expected[f"{a}.{b}{c}"] = tuple(map(int, line.rstrip(" \\").split(" & ")[-2:]))
+    require(set(expected) == set(map(label, examples)), "LMFDB example labels")
+    if args.cache is None:
+        test(examples, args.jobs)
+        for x in examples:
+            require((x["u"], x["v"]) == expected[label(x)] and x["u"] > x["rank"], label(x))
+            print(label(x), "rank", x["rank"], "u", x["u"], "v", x["v"])
+        return
     args.cache.mkdir(exist_ok=True, parents=True)
     rows = [x for x in records(args.cache) if not x["torsion"] % 2
             and any(e > 1 for p, e in prime_powers(x["conductor"]))]
     require(len(rows) == 71310, "nonsquarefree population")
+    direct = {label(x): x for x in examples}
+    require({label(x): x for x in rows if label(x) in direct} == direct, "LMFDB versus ecdata")
     test(rows, args.jobs)
     tex = "\n".join(table(rows)) + "\n"
     print(tex, end="")
     print("Outside rank-positive or a >= 2", sum(not x["rank"] and x["a"] < 2 for x in rows))
     print("Observed u > v(m)", sum(x["u"] > x["v"] for x in rows))
-    require(tex == (HERE / "nonsquarefree.tex").read_text(), "table mismatch")
+    require(tex == reference, "table mismatch")
 
 
 if __name__ == "__main__":

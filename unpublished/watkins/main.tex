@@ -7875,20 +7875,18 @@ face boundary as well as the three matrix identities.
 \subsection{The population and the boundary of Allen's hypotheses}
 
 
-We use every curve in the first three conductor blocks of Cremona's tables, including
-all curves in each isogeny class, with labels in the LMFDB convention
-\cite{data}. We join minimal equations, ranks, torsion orders,
-labels and modular degrees, checking equality of the keys and
-repeated equations. The source files are the data supplied for
-the LMFDB. We compared six fields directly with the LMFDB for 717
-distinct curves. The 39 selected examples and the 456 exceptions to
-the extrapolation below overlap in three labels. Nine twist pairs
-add 18 curves. A check of all 120 numerical differences below
-adds another 119. The twelve curves in Section~\ref{compact}
-add nine more. The example following Lemma~\ref{fields}
-adds one. The 24 split quaternionic examples below add 20.
-The 58 curves requiring a split prime in the test below are
-all new to this list.
+We use all curves in Cremona's first three blocks \cite{data},
+checking keys and repeated equations. For 725 curves we compare
+conductor, label, minimal coefficients, rank, torsion order and
+degree directly with the LMFDB. The 39 in \texttt{examples.csv}
+cover the family and wild tables, each occupied wild image,
+\(s\) above rank and eight fixed labels. Selection favours positive
+rank, then smaller excess, conductor and label. Three also occur
+among the 456 extrapolation failures. Nine twist pairs add 18
+curves and the 120 numerical differences add 119. The examples
+in Section~\ref{compact} add nine, Lemma~\ref{fields} one and the
+split quaternionic test 20. The 58 split-prime examples and
+eight nonsquarefree rational two-torsion examples are all new.
 
 For each curve in the full range we recompute conductor and
 torsion in PARI/GP. For every odd torsion order we perform a
