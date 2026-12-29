@@ -51434,7 +51434,8 @@
         "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.",
         "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.",
         "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.",
-        "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases."
+        "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.",
+        "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -441865,7 +441866,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -443102,6 +443103,11 @@
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
             "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
             "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
           }
         ],
         "gap_kind": "mathematical",
@@ -448555,7 +448561,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -449792,6 +449798,11 @@
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
             "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
             "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
           }
         ],
         "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
@@ -488677,7 +488688,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+            "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -488964,10 +488975,15 @@
             "path": "plurality-stability/THREE_CELL_EXACT_ANGULAR_BOX.md",
             "sha256": "edccb0d0f6e23606dc0552757cc11813fa7b95bf163f1516ce3670e88cb74520",
             "locator": "EAB1–EAB8 give sharp angular box costs, a balance comparison and a shared price flow. Three radii recover a positive leading debit on the translated core of AK3. The full excess over the tripod remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP1–WAP5 give a necessary gain-curve test, a simultaneous transfer and relative exclusions around the .9613 and .963 profiles. The global sign remains open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -564860,6 +564876,126 @@
           }
         ],
         "next_action": "For h=5 constrain the possible partitions of a minimum strong blocking set into active and inactive vertices using the rank and support bounds of Section 4."
+      },
+      {
+        "id": "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+        "title": "Rearrangement on a circle with a centred interval kernel",
+        "kind": "source",
+        "scope": "Christ and Iliopoulou, arXiv:1808.08368v2, Theorem 1.1 on the circle with normalized Haar measure. For measurable sets and any centred interval, integrating the convolution of their indicators on this interval is maximized by centred intervals of the given lengths.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP1, nonnegativity of the cumulative difference for one label"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+        "title": "One signed integral for the aligned gain curve at a worst ratio",
+        "kind": "claim",
+        "scope": "Every balanced measurable planar three-colouring at a minimum disagreement ratio satisfies (2) with common radial probes (3), the relative slope bound (4a) and X_s <= 2 X_r + 6e-11 when .961 <= r <= s <= .97. This is a necessary test only.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP1 (1)–(4a)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIMULTANEOUS-ANGULAR-ASSIGNMENT-TRANSFER",
+        "title": "Simultaneous angular assignment at prescribed radial widths",
+        "kind": "claim",
+        "scope": "For balanced planar colourings and any balanced locally BV reference profile one ordinary replacement satisfies (5) at all rates of a compact positive band and the signed tests (9) at a worst ratio. At a maximizer (10) allows cumulative radial errors and quadratic changes together.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP2–WAP3 (5)–(10)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+        "title": "Amplitude scaling of the centred gain and the shared first moment",
+        "kind": "claim",
+        "scope": "For all widths at most one half, (11) controls the aligned gain along the entire segment from equal widths. Under the equal-pair and shared moment hypotheses of WAP4, (12) gives a quadratic angular loss for all ordinary realizations.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP4 (11)–(12)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
+        "title": "Relative exclusions around the two adverse angular profiles from .95 to .97",
+        "kind": "claim",
+        "scope": "Throughout [.95,.97] both reference rays from equal widths lose at least 1e-7 times squared amplitude in (0,1] for every ordinary angular realization. The refined ray at .9613 loses at least 2.3e-6 times squared amplitude. Conditions (14) and (15) extend the comparison to other measurable profiles with different scopes.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+            "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+            "locator": "WAP5 (13)–(16), evidence and limits"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_weighted_angular_prices.py",
+            "sha256": "ccbdb94f16ca2b3ea7543cef9103d63dde8d66574cfe725c4d5d68a259ff4cca",
+            "locator": "check_cone, directed bounds for the two inputs"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_boundary_angular_fixed_bands.py",
+            "sha256": "f2cd1e90999419552fef6130aeecf76be9e150b9abc9039f41e6e4e03876650f",
+            "locator": "curvature_bound, noise and rate_excess"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_equal_pair_aligned.py",
+            "sha256": "69ed01dbb7ecaaba3753f727891fd64f17254b09402a095109100252613013e9",
+            "locator": "shared_first_mode_loss"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_compatible_polar.py",
+            "sha256": "cb11c56ad087831d06e2676e9dfd0d1a9d50e60e1ad16f0a5e3d302de5528c12",
+            "locator": "validate_profile and polar_head"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_first_tilt_quartic_obstruction.py",
+            "sha256": "99b55a859c9ebcfc5f0169c9684a10ef750bfb3fe29c1e81fdff3fa8c053ef28",
+            "locator": "enclose"
+          },
+          {
+            "path": "plurality-stability/three_cell_equal_pair_aligned_inputs.json",
+            "sha256": "c039690d3e1268f79dfdf6ade6b3a0806c175bcd1cb512b89b618acaeaa3d9b3",
+            "locator": "survival, single_label_mass and order"
+          },
+          {
+            "path": "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
+            "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
+            "locator": "survival, single_label_mass and order"
+          }
+        ]
       }
     ],
     "implications": [
@@ -806945,7 +807081,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -806960,7 +807096,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -870243,6 +870379,56 @@
           "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
         },
         "assessment": "Finite hyperplane weights, odd-subset counts and explicit alternating matrices prove the small minima. The two example pools are checked separately."
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+        "premises": [
+          "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+          "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+          "locator": "WAP1 (1)–(4a)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-ANNULAR-MIXED-WIDTH",
+          "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+          "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES"
+        ],
+        "conclusion": "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+          "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+          "locator": "WAP4 (11)–(12)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
+        "premises": [
+          "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+          "PIS-THREE-CELL-SIMULTANEOUS-ANGULAR-ASSIGNMENT-TRANSFER",
+          "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+          "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+          "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+          "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+          "locator": "WAP5 (13)–(16), evidence and limits"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -971467,6 +971653,16 @@
               "role": "context",
               "nodes": [
                 "PIS-THREE-CELL-CIRCULAR-SCORE-LEVEL"
+              ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+              "locator": "WAP1, circle convolution for a reflected slice and a centred arc",
+              "role": "mathematical_input",
+              "application_locator": "arXiv:1808.08368v2, Theorem 1.1, p. 2, (1.1)",
+              "nodes": [
+                "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+                "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE"
               ]
             }
           ],
@@ -1280456,7 +1280652,8 @@
           "role": "evidence",
           "claims": [
             "SRC-PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
-            "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS"
+            "PIS-THREE-CELL-FIRST-TILT-QUARTIC-OBSTRUCTION-AT-THREE-QUARTERS",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [],
           "gaps": [
@@ -1285308,7 +1285505,8 @@
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-DIRECTED-ALIGNED-ARC-OBSTRUCTIONS-AND-ANGULAR-LOSS",
-            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
@@ -1299301,7 +1299499,8 @@
           "claims": [
             "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
             "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
-            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
@@ -1299327,7 +1299526,8 @@
             "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
             "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
             "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
-            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS"
+            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
@@ -1299777,7 +1299977,8 @@
             "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
             "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
             "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
-            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS"
+            "PIS-THREE-CELL-LATENT-TRIPLE-FULL-KERNEL-LOSS",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-EXACT-POLAR-MOMENT-HIERARCHY",
@@ -1310678,7 +1310879,8 @@
           "sha256": "f2cd1e90999419552fef6130aeecf76be9e150b9abc9039f41e6e4e03876650f",
           "role": "evidence",
           "claims": [
-            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097"
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
@@ -1317100,7 +1317302,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "b1213614a7ffb118871575b2fd961d1f151c42bd142316ad3ee0fde6168a64bb",
+          "sha256": "e727ade6d8d3453d7739b1f7bb5a46064fd3be25dddf83950c615f4d2a708e9f",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1317661,7 +1317863,9 @@
             "PIS-THREE-CELL-FINITE-NOISE-ANGULAR-BALANCE",
             "PIS-THREE-CELL-ANGULAR-BOX-WITNESSES",
             "PIS-THREE-CELL-SHARED-ANGULAR-PRICE-FLOWS",
-            "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES"
+            "PIS-THREE-CELL-GAUSSIAN-ANGULAR-TRIPLES",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1400641,6 +1400845,51 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Lattice counts, independent cubic adjacency checks and cofactor tests for the finite examples."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WEIGHTED_ANGULAR_PRICES.md",
+          "sha256": "54817b84e2d5f883cb19412d7d671c294797212511fb102ff2266ea5672d29eb",
+          "role": "proof",
+          "claims": [
+            "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+            "PIS-THREE-CELL-SIMULTANEOUS-ANGULAR-ASSIGNMENT-TRANSFER",
+            "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+          ],
+          "dependencies": [
+            "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
+            "PIS-THREE-CELL-ANNULAR-MIXED-WIDTH",
+            "PIS-THREE-CELL-HALF-WIDTH-ANGULAR-COMPATIBILITY",
+            "PIS-THREE-CELL-EXACT-SHARED-FIRST-MOMENT-WITH-TWO-EQUAL-CIRCULAR-MASSES",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "WAP1–WAP5 give the joint noise test, integrated radial assignment costs and relative angular comparison for the adverse profiles. The unrestricted sign is open."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_weighted_angular_prices.py",
+          "sha256": "ccbdb94f16ca2b3ea7543cef9103d63dde8d66574cfe725c4d5d68a259ff4cca",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+            "PIS-THREE-CELL-COMPATIBLE-ADVERSE-PROFILE-BANDS-095-097",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Check the reference gains, curvature and shared moment bounds for WAP5 using the two retained inputs."
         }
       ]
     },

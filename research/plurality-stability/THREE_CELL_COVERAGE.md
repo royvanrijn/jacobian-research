@@ -112,6 +112,18 @@ endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_
 
 ## A test over the whole open interval
 
+[Weighted angular prices WAP1–WAP5](THREE_CELL_WEIGHTED_ANGULAR_PRICES.md)
+test one angular deficit over a continuum of noise levels. For
+\(.961\le r\le s\le .97\), a worst ratio at \(r\) forces the
+independently centred gain at \(s\) to be at most twice that at \(r\)
+plus \(6\cdot10^{-11}\). The .9613 obstruction fails this test at
+\(s=.97\). Throughout \([.95,.97]\) both stored obstructions lose
+at every nonzero amplitude up to the stored one, for all angular
+realizations. The comparison extends to unequal widths and to rapid
+radial variation measured by cumulative colour masses. A competitor
+with a slowly growing gain outside these regions still needs a
+comparison.
+
 [Paired polar flow PPF1–PPF6](THREE_CELL_PAIRED_POLAR_FLOW.md)
 tests the original circular widths of a minimum-ratio witness by
 one radial price field. The angular tour and radial transport share
@@ -1054,6 +1066,11 @@ partition. The integrated correction remains open.
    with [the recorded search](search_three_cell_gram_prices.py).
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613.
+   [WAP1–WAP5](THREE_CELL_WEIGHTED_ANGULAR_PRICES.md) exclude
+   its amplitude family and give a joint test (2) for arbitrary widths.
+   The missing step is to choose noise weights and radial probes that
+   force a contradiction for every remaining worst ratio, or control
+   the cost of changing its widths in (10).
    [WT2–WT3](THREE_CELL_WIDTH_TRACE.md) recover the sign under
    an integrated cubic and fourth-order error test near equal
    widths. Extend the cap transfer to pairs with a disappearing
