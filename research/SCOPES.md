@@ -234,6 +234,8 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Authored scope assessment:** The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.
 
+**Authored scope assessment:** At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.
+
 ### GVC-GMC-IMAGE
 
 [Published GVC, GMC and Image results](../results/generalized-vanishing-two-variables/main.tex)
@@ -30818,6 +30820,48 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The local checker bounds (2) at 220 bits with 16 series terms. A separate local run at 320 bits with 24 terms gave the same inequalities. No independent audit of Arb or the written reduction.
 
+### PIS-TWO-BLOCK-LOCAL
+
+[Strict local simplex comparison under two exchangeable blocks](plurality-stability/TWO_BLOCK_SIMPLEX.md)
+
+**Exact scope:** For k=2n>=4 and each 0<r<1, with arbitrary permutations within each equal block and exchange of the blocks, invariant signed facet speeds on the simplex space have a positive gap, also with trivial spectator action. In each such fixed dimension equivariant probability-vector rules sufficiently close to this simplex lose at least a positive constant times squared disagreement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** TB1 uses (S87) and adapts the normal flux argument to invariant fractional transfers. The restriction on unused coordinates applies to this all-count local proof. No independent review.
+
+### PIS-TWO-BLOCK-SIMPLEX
+
+[Simplex optimality for two exchangeable blocks at fixed correlation and large even counts](plurality-stability/TWO_BLOCK_SIMPLEX.md)
+
+**Exact scope:** For fixed 0<r<1 and all sufficiently large k=2n, every Gaussian probability-vector rule equivariant under (S_n x S_n) semidirect S_2 with any finite dimensional orthogonal input action has stability at most s_k(r), with equality exactly for intertwining simplices. The relative deficit controls (28), the capped infimum of squared disagreement plus squared scaled contrast variance error. The threshold is ineffective.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** TB2 adapts Lu v1 section 22 with a free contrast variance. The proof uses imported score estimates and derives its own near-tie comparison. Neither independent review nor a general label-transitivity theorem is claimed.
+
+### PIS-TWO-BLOCK-VOTING
+
+[Plurality bound and extremizing voter weights for two exchangeable blocks](plurality-stability/TWO_BLOCK_SIMPLEX.md)
+
+**Exact scope:** For each fixed r in (0,1) and sufficiently large fixed even k, simultaneous candidate equivariance under the two-block group and vanishing low-degree influences (35.1) imply limiting upper stability at most that of plurality. Convergence to that value is equivalent to asymptotic agreement with (29), allowing separate normalized real voter weights for the block contrast and within-block scores.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** TB3 applies Lu v1 Lemma 35.3 to TB2 at fixed k. This is a limiting comparison under uniform independent ballots with independent resampling noise. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -34177,7 +34221,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES** (verification; open): Independently review VD including the horizontal pole generators and the inherited twisted period descent. Check the logarithmic derivative bounds, equal-growth rotation, strict multiplicities, degree-ten Taylor comparison and the aligned angular maximum in HF and HT. Include AC, frequency separation on integer samples, the rotated cubic estimate, orientations for coincident frequencies, the zero lowest charge in AZ and the degree-eleven reduction HE. Review AQ at a quartic contact, the amplitude extraction in AK, the simultaneous elimination and real embedding in AE, and the degree-twelve list in HD. Include the radial displacement with ZY^2 in AZ, the Laurent limit in AN2, the endpoint deformations and paired orientations in AJ and the degree-twelve reduction HN. Review the additional profiles of AT, in particular the mixed pair elimination and nonzero-root factor in the triple calculation, and the degree-twelve reduction HR. Review TP, particularly the bounds for negative m, the two boundaries of the lifted contour, the available monodromy differences, and the extension of MR to transverse integration. Verify HP and HX.
 - **GAP-PIS-SMALL-COUNT-TIED-MAXIMIZER** (mathematical; open): For k=3,4,5 decide whether there can be a nonsimplex global maximizer tied with an optimal simplex at a positive correlation.
 - **GAP-PIS-SMALL-COUNT-STATIONARY-STABLE** (mathematical; open): For k=3,4,5 classify balanced stationary partitions with nonpositive second variation along all smooth mass-preserving deformations.
-- **GAP-PIS-LABEL-TRANSITIVITY** (mathematical; open): At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?
+- **GAP-PIS-LABEL-TRANSITIVITY** (mathematical; open): At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.
 - **GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS** (mathematical; open): For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells.
 - **GAP-PIS-FAILURE-SET-CONNECTEDNESS** (mathematical; open): For sufficiently large fixed m, is the set of positive correlations where the optimal balanced Gaussian stability strictly exceeds the simplex value connected?
 - **GAP-PIS-LEAST-FAILING-LABEL-COUNT** (mathematical; open): Determine the smallest m>=3 admitting strict improvement over the Gaussian simplex at some 0<rho<1. ML1 gives m<=138*10^28.
@@ -34198,7 +34242,7 @@ Tracked obligations from the catalogue:
 - **GAP-PIS-NEAR-ONE-EXACT-OPTIMALITY — mathematical; open.** [For each fixed label count does simplex optimality with equality rigidity hold sufficiently near one? Lu Question 40.2 asks the value question for large fixed counts.](plurality-stability/MANY_LABEL_TRANSITIONS.md)
 - **GAP-PIS-FAILURE-SET-CONNECTEDNESS — mathematical; open.** [For sufficiently large fixed m, is the set of positive correlations where the optimal balanced Gaussian stability strictly exceeds the simplex value connected?](plurality-stability/MANY_LABEL_TRANSITIONS.md)
 - **GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS — mathematical; open.** [For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells.](plurality-stability/MANY_LABEL_TRANSITIONS.md)
-- **GAP-PIS-LABEL-TRANSITIVITY — mathematical; open.** [At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?](plurality-stability/MANY_LABEL_TRANSITIONS.md)
+- **GAP-PIS-LABEL-TRANSITIVITY — mathematical; open.** [At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.](plurality-stability/TWO_BLOCK_SIMPLEX.md)
 - **GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL — mathematical; open.** [For every fixed k>=2 and every 0<rho<1, establish or refute nonnegativity of the full Gaussian simplex interface form on balanced L2 facet speeds with exactly the geometric rotational kernel. The assertion is proved with dimension-independent gaps for k=3,4,5 at every positive correlation, and is vacuous in the active k=2 space. The four- and five-cell proofs use reflection-chamber comparisons and initial spectral certificates. For k>=6 S83 proves the full form on the explicit initial interval rho<=1/(6*sqrt(3)*k*(k-1)); the standard sector is also proved near one at every fixed k, with the remaining higher-cell blocks still to be controlled. A positive spectral answer still does not rule out a nonsimplex tied global maximizer.](plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md)
 - **GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON — mathematical; open.** [Can the finite reflection certificate FR4 or a direct global inequality force small spanning-tree defects for four- and five-cell maximizers in the unresolved positive range?](plurality-stability/FINITE_REFLECTION_TEST_FOR_MAXIMIZERS.md)
 - **GAP-PIS-THREE-CELL-EXACT-ALIGNED-COVER-THROUGH-17-20 — mathematical; open.** [Can the exact aligned radial objective be certified on every remaining balanced profile through 3/4 and then 17/20?](plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md)

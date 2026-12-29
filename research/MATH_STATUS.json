@@ -51099,6 +51099,57 @@
           "replay_commands": [
             ".venv/bin/python -B research/plurality-stability/check_positive_many_label_counterexample.py"
           ]
+        },
+        {
+          "id": "PIS-TWO-BLOCK-LOCAL",
+          "title": "Strict local simplex comparison under two exchangeable blocks",
+          "state": "proved",
+          "scope": "For k=2n>=4 and each 0<r<1, with arbitrary permutations within each equal block and exchange of the blocks, invariant signed facet speeds on the simplex space have a positive gap, also with trivial spectator action. In each such fixed dimension equivariant probability-vector rules sufficiently close to this simplex lose at least a positive constant times squared disagreement.",
+          "canonical_source": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "TB1 uses (S87) and adapts the normal flux argument to invariant fractional transfers. The restriction on unused coordinates applies to this all-count local proof. No independent review."
+        },
+        {
+          "id": "PIS-TWO-BLOCK-SIMPLEX",
+          "title": "Simplex optimality for two exchangeable blocks at fixed correlation and large even counts",
+          "state": "proved",
+          "scope": "For fixed 0<r<1 and all sufficiently large k=2n, every Gaussian probability-vector rule equivariant under (S_n x S_n) semidirect S_2 with any finite dimensional orthogonal input action has stability at most s_k(r), with equality exactly for intertwining simplices. The relative deficit controls (28), the capped infimum of squared disagreement plus squared scaled contrast variance error. The threshold is ineffective.",
+          "canonical_source": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "TB2 adapts Lu v1 section 22 with a free contrast variance. The proof uses imported score estimates and derives its own near-tie comparison. Neither independent review nor a general label-transitivity theorem is claimed."
+        },
+        {
+          "id": "PIS-TWO-BLOCK-VOTING",
+          "title": "Plurality bound and extremizing voter weights for two exchangeable blocks",
+          "state": "proved",
+          "scope": "For each fixed r in (0,1) and sufficiently large fixed even k, simultaneous candidate equivariance under the two-block group and vanishing low-degree influences (35.1) imply limiting upper stability at most that of plurality. Convergence to that value is equivalent to asymptotic agreement with (29), allowing separate normalized real voter weights for the block contrast and within-block scores.",
+          "canonical_source": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "TB3 applies Lu v1 Lemma 35.3 to TB2 at fixed k. This is a limiting comparison under uniform independent ballots with independent resampling noise. No independent review."
         }
       ],
       "open_questions": [
@@ -51189,8 +51240,8 @@
         {
           "node": "GAP-PIS-LABEL-TRANSITIVITY",
           "kind": "mathematical",
-          "question": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?",
-          "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
+          "question": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.",
+          "source": "plurality-stability/TWO_BLOCK_SIMPLEX.md"
         },
         {
           "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -51345,7 +51396,8 @@
         "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit.",
         "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open.",
         "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.",
-        "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open."
+        "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.",
+        "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -540307,7 +540359,7 @@
         "id": "GAP-PIS-LABEL-TRANSITIVITY",
         "title": "Transitivity on single labels",
         "kind": "gap",
-        "scope": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound?",
+        "scope": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.",
         "topic": "moments",
         "status": "open",
         "origin": "internal",
@@ -540317,12 +540369,17 @@
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
             "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
             "locator": "Research targets after the counterexample"
+          },
+          {
+            "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+            "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+            "locator": "TB2 and (28), restricted answer to Question 40.4"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Examine label actions with several unordered pair orbits outside the scope of Lu Theorem 22.1."
+        "next_action": "Test three or more interchangeable blocks. At a tie check whether the second derivatives of the conditional winning scores still cancel in the available contrast directions."
       },
       {
         "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
@@ -563539,6 +563596,78 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Determine how the finite boundary can fail (7) in the two embedding classes. Even under (7) with cofactor exponent one or two the graph cases require new constraints, including exclusion of the polynomial systems (11) and (12)–(13)."
+      },
+      {
+        "id": "EXT-PIS-JOHNSON-SUBSETS",
+        "title": "The permutation module on subsets",
+        "kind": "source",
+        "scope": "Iglesias and Natale, arXiv:1912.09243v1, Theorem 1, p. 6. The complex function space on n-subsets of a k-set has exactly one copy of each shape (k-p,p) for 0<=p<=min(n,k-n).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+            "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+            "locator": "The local inequality, subset module and the direct scalar alternative"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+        "title": "Small-set, score tail and half-space direction estimates of Lu",
+        "kind": "source",
+        "scope": "Lu arXiv:2612.31389v1 (5.2), (5.4), Theorems 9.1, 10.3, (9.5), Lemmas 16.1–16.2. At fixed 0<r<1, cells in [0,1] of mean 1/k in varying Gaussian dimensions obey the normalized subsequential score tail law and union bound. Under saturation (16.5), their fixed-level exceedances admit the simultaneous half-space approximations (16.6). Includes the small-set estimate and simplex normalization used here.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+            "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+            "locator": "Locating and fitting the scores, through (7), and Proof inputs and scope"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-LU-BALLOT-REPLACEMENT",
+        "title": "Symmetry-preserving replacement of low-influence ballots",
+        "kind": "source",
+        "scope": "Lu arXiv:2612.31389v1 Lemma 35.3, (35.5) and construction. At fixed k,r under (35.1) there are symmetry-preserving Gaussian rules approximating the individual agreements and tests of diffuse normalized linear scores, L2-close to the truncated smoothed multilinear polynomials.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+            "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+            "locator": "A uniform deficit and the voting consequence, through (29)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-TWO-BLOCK-VARIANCE-COST",
+        "title": "Loss from changing the block contrast variance",
+        "kind": "source",
+        "scope": "For k=2n tending to infinity at fixed 0<r<1, a centered two-block simplex with common opposite Gaussian shifts of size a and lambda=d^2 a^2 tending to zero has relative loss (r(1-r)/(2(1+r)^2)+o(1)) times (lambda-d^2/k)^2. This applies also at a=0 and arbitrarily close to simplex variance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+            "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+            "locator": "Differentiation with one Gaussian contrast removed and stability of the fitted family, (1)–(3), (6)"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -868358,6 +868487,53 @@
           "locator": "Recovering the quartic graph and Checking the number of sheets and the entire boundary"
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-PIS-TWO-BLOCK-LOCAL",
+        "premises": [
+          "EXT-PIS-JOHNSON-SUBSETS",
+          "PIS-ALL-CELL-NONSTANDARD-TWO-ROW-ALL-CORRELATION-GAP",
+          "PIS-ALL-CORRELATION-REGRET-EXTERIOR-CONTROL",
+          "PIS-ALL-CELL-FULL-NOISE-INTERFACE-STRUCTURE"
+        ],
+        "conclusion": "PIS-TWO-BLOCK-LOCAL",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+          "locator": "TB1, the local inequality. The proof adapts normal flux (B11)–(B14) to the invariant space."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TWO-BLOCK-SIMPLEX",
+        "premises": [
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "PIS-TWO-BLOCK-VARIANCE-COST"
+        ],
+        "conclusion": "PIS-TWO-BLOCK-SIMPLEX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+          "locator": "TB2, (7)–(28). Free contrast fit, uniform near-tie estimates, and the averaged pair bound."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TWO-BLOCK-VOTING",
+        "premises": [
+          "PIS-TWO-BLOCK-SIMPLEX",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-TWO-BLOCK-VOTING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+          "locator": "TB3, the fixed-count application of (28) to Gaussian replacements and recovery in (29)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -999636,10 +999812,37 @@
                 "GAP-PIS-LABEL-TRANSITIVITY",
                 "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS"
               ]
+            },
+            {
+              "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+              "locator": "TB2, v1 (5.2), (5.4), (9.5), Theorems 9.1 and 10.3, Lemmas 16.1–16.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+                "PIS-TWO-BLOCK-SIMPLEX"
+              ]
+            },
+            {
+              "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+              "locator": "TB3, v1 Lemma 35.3 including (35.5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-LU-BALLOT-REPLACEMENT",
+                "PIS-TWO-BLOCK-VOTING"
+              ]
+            },
+            {
+              "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+              "locator": "Comparison with v1 Theorem 22.1 and Question 40.4",
+              "role": "context",
+              "nodes": [
+                "GAP-PIS-LABEL-TRANSITIVITY",
+                "PIS-TWO-BLOCK-SIMPLEX"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the counterexample, first-transition and 2-homogeneous theorem statements, the distinction from negative MAX-k-CUT and the questions in Section 40. No independent replay of the classification proof."
+          "verification_basis": "Read the counterexample, first-transition and 2-homogeneous theorem statements, the distinction from negative MAX-k-CUT and the questions in Section 40. No independent replay of the classification proof. For the two-block application, checked the score inputs, pair argument and ballot replacement against v1. The underlying preprint results remain imported."
         },
         {
           "id": "REF-PIS-GKR-GAUSSIAN-DIMENSION",
@@ -1018530,6 +1018733,33 @@
           "resource_type": "paper",
           "verification": "citation_only",
           "verification_basis": "Source for the displayed form of the convolution identity. No external exponential sum bound assumed."
+        },
+        {
+          "id": "REF-PIS-IGLESIAS-NATALE-JOHNSON",
+          "title": "A Fast Fourier Transform for the Johnson graph",
+          "title_status": "source_title",
+          "citation": "Rodrigo Iglesias and Mauro Natale, arXiv:1912.09243v1, Theorem 1, p. 6.",
+          "identifiers": {
+            "arxiv": "1912.09243"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1912.09243#page=6"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+              "locator": "TB1, Theorem 1 specialized to n-subsets of 2n labels",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-JOHNSON-SUBSETS",
+                "PIS-TWO-BLOCK-LOCAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the subset permutation action and Theorem 1 on page 6. The local proof also gives a direct scalar reduction."
         }
       ],
       "internal_citations": [
@@ -1397379,6 +1397609,31 @@
             "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
           ],
           "explanation": "A moving rational pencil tests conjugate separation at the two ends. The cofactor differential determines graph forms in the transverse chart. Reciprocal substitutions with polynomial descent give both implications for the two single-prime systems. Either global exclusion or first-excess exclusion would eliminate the remaining GGV indices."
+        },
+        {
+          "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
+          "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
+          "role": "proof",
+          "claims": [
+            "PIS-TWO-BLOCK-LOCAL",
+            "PIS-TWO-BLOCK-SIMPLEX",
+            "PIS-TWO-BLOCK-VOTING",
+            "PIS-TWO-BLOCK-VARIANCE-COST",
+            "EXT-PIS-JOHNSON-SUBSETS",
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT"
+          ],
+          "dependencies": [
+            "PIS-ALL-CELL-NONSTANDARD-TWO-ROW-ALL-CORRELATION-GAP",
+            "PIS-ALL-CORRELATION-REGRET-EXTERIOR-CONTROL",
+            "PIS-ALL-CELL-FULL-NOISE-INTERFACE-STRUCTURE",
+            "PIS-INTERFACE-KERNEL-IMPLIES-MEASURABLE-LOCAL-GROWTH"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY"
+          ],
+          "statements": [],
+          "explanation": "TB1 uses signed facets and invariant normal flux. TB2 proves the large-count comparison by fitting the block contrast and TB3 transfers it to ballots. The general action in Question 40.4 remains open."
         }
       ]
     },
