@@ -184030,6 +184030,58 @@
             }
           ],
           "verification_note": "Internal exact C++ replay at one prime and comparison of counts through degree 63 odd. Does not verify the geometry or the universal formulas."
+        },
+        {
+          "id": "ARITH-WEIL-EIGHT-SYLOW",
+          "title": "Weil classes at five and a bounded loss at seven",
+          "state": "proved",
+          "scope": "Throughout the complex WT5 eightfold domain the joint saturated polarization and Weil lattice is algebraic at 5, and 7⁸ times it is algebraic at 7. A single 6ᵃ7⁸ clears it everywhere for some a≥0. Relative labelled theta coefficients span the plane over ℤ[1/42] on a finite étale cover of a dense open. On all powers of a very general member all integral Hodge classes are algebraic over ℤ[1/42]. No lower bound on the loss at 7.",
+          "canonical_source": "arithmetic/WEIL_SYLOW.md",
+          "checker": "arithmetic/check_weil_sylow.py",
+          "artifact_hash": "sha256:b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+          "evidence": [
+            "arithmetic/check_weil_sylow.py",
+            "arithmetic/check_weil_transfer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W10, the coefficient functor on the cover, volumes of permutation summands, (15), uniform transport and exterior coproducts at 5"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W11, (13), projectives and the Sylow normalizer"
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+              "locator": "W12, reflection words, local augmentation lattice, (14) and perfect parabolic pairing"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Finite checks of the root minor and the order-five and order-seven words only"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Ten roots, dot product and multiplication in Eisenstein coordinates imported into the W12 check"
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+              "locator": "W6–W9, mixed kernels, primitive cyclic source, ordinary induction proof, reflection periods, lattice matching, Hilbert specialization and prefix inequalities"
+            }
+          ],
+          "verification_note": "Internal written proof. The checker verifies only the root minor and two reflection words. The lattice, geometric and arbitrary-power implications require independent review."
         }
       ],
       "open_questions": [
@@ -185843,7 +185895,7 @@
           "node": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
           "kind": "mathematical",
           "question": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
-          "source": "arithmetic/WEIL_TRANSFER.md"
+          "source": "arithmetic/WEIL_SYLOW.md"
         },
         {
           "node": "VERIFY-ARITH-WEIL-PRYM",
@@ -185892,6 +185944,12 @@
           "kind": "verification",
           "question": "Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.",
           "source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-EIGHT-SYLOW",
+          "kind": "verification",
+          "question": "Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.",
+          "source": "arithmetic/WEIL_SYLOW.md"
         }
       ],
       "scope_notes": [
@@ -186195,7 +186253,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six two supersingular families give a normalized geometric intersection for odd-degree elliptic maps. The direct dyadic test and the denominator test leave p ≡ −1 mod 353792. The separating boundary misses the defect. The signed equality in S4 and Lehmer nonvanishing remain open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR7 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least six. General later steps and specialization jumps remain open.",
@@ -186694,7 +186752,8 @@
         "VERIFY-ARITH-LEHMER-GEOMETRY",
         "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
         "VERIFY-ARITH-WEIL-PRYM",
-        "VERIFY-ARITH-WEIL-EIGHT-TRANSFER"
+        "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
+        "VERIFY-ARITH-WEIL-EIGHT-SYLOW"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -552701,10 +552760,15 @@
             "path": "arithmetic/WEIL_TRANSFER.md",
             "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
             "locator": "Remaining integral question and replay, four primes"
+          },
+          {
+            "path": "arithmetic/WEIL_SYLOW.md",
+            "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+            "locator": "W10 (12) and Remaining question and checks, 2, 3 and 7"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "W6 reduces the problem to 2, 3, 5 and 7. Start at 5 or 7 with the multiplicity lattice and track the index of the volume without dividing by the group order. At 3 include the joint saturation, and at 2 check the divided polarization class."
+        "next_action": "W10 leaves 2, 3 and 7. At 7 the kernel volume in (15) is primitive but its transfer to the factor costs 7⁸. Seek a geometric descent beyond the coefficient retractions. At 3 include joint saturation, and at 2 check the divided polarization class."
       },
       {
         "id": "VERIFY-ARITH-WEIL-PRYM",
@@ -553144,6 +553208,79 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Test whether equality of the prescribed and actual ramification orders forces a nonzero invariant lift of puncture evaluations after finite base change. Comparing the time form to dQ alone gives only a constant ratio."
+      },
+      {
+        "id": "ARITH-WEIL-SPLIT-INDUCTION",
+        "title": "Split induction for a Sylow subgroup of prime order",
+        "scope": "For p=5 or 7, a finite group G with Sylow subgroup P of order p, and a sufficiently large complete splitting DVR R over ℤp as specified in W11, an RG-lattice restricting to a permutation lattice on P satisfies (13) with linear inductions of prime-to-p character order.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_SYLOW.md",
+            "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+            "locator": "W11, (13), projectives and the Sylow normalizer"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-REFLECTION-LOCAL",
+        "title": "Local reflection models for the eightfold multiplicity space",
+        "scope": "For the Severn tuple in W9 and p=5,7, the parabolic degree-one lattice for the original Eisenstein module has perfect polarization pairing locally and the periods of W9. Each embedding summand of the representation restricts to a permutation lattice at 5 and an augmentation ideal at 7 for the respective Sylow subgroup.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_SYLOW.md",
+            "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+            "locator": "W12, reflection words, local augmentation lattice, (14) and perfect parabolic pairing"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Finite checks of the root minor and the order-five and order-seven words only"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, dot product and multiplication in Eisenstein coordinates imported into the W12 check"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-EIGHT-SYLOW",
+        "title": "Independent review of the Sylow transfer for Weil classes",
+        "scope": "Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_SYLOW.md",
+            "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+            "locator": "Remaining question and checks"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Finite checks of the root minor and the order-five and order-seven words only"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Ten roots, dot product and multiplication in Eisenstein coordinates imported into the W12 check"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check the maps on permutation modules before splitting, the passage from the primitive kernel volume to the factor and the coefficient-one argument for repeated occurrences."
       }
     ],
     "implications": [
@@ -853915,6 +854052,39 @@
           "locator": "Corollary PlaneFiniteOrbitReduction."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "RULE-ARITH-WEIL-REFLECTION-LOCAL",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-RANK"
+        ],
+        "conclusion": "ARITH-WEIL-REFLECTION-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_SYLOW.md",
+          "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+          "locator": "W12, reflection words, local augmentation lattice, (14) and perfect parabolic pairing"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-EIGHT-SYLOW",
+        "premises": [
+          "ARITH-WEIL-EIGHT-TRANSFER",
+          "ARITH-WEIL-CYCLIC-PERIOD",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-SPLIT-INDUCTION",
+          "ARITH-WEIL-REFLECTION-LOCAL",
+          "ARITH-WEIL-PRYM-LATTICE"
+        ],
+        "conclusion": "ARITH-WEIL-EIGHT-SYLOW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_SYLOW.md",
+          "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+          "locator": "W10, the coefficient functor on the cover, volumes of permutation summands, (15), uniform transport and exterior coproducts at 5"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1000217,6 +1000387,15 @@
                 "ARITH-WEIL-DETERMINANT-TRANSFER",
                 "ARITH-WEIL-REFLECTION-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "locator": "W10 and W12, Theorem A and Appendix A, pp. 27–28. Reuse the roots of W9 and check the two Sylow words here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-EIGHT-SYLOW",
+                "ARITH-WEIL-REFLECTION-LOCAL"
+              ]
             }
           ]
         },
@@ -1000442,6 +1000621,27 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Inspected Theorem 2 and its cyclotomic conventions. It assumes d≥3 and n≥2d on n+1 strands. The shorter local span and gluing argument is supplied directly."
+        },
+        {
+          "id": "REF-ARITH-WEIL-TRIVIAL-SOURCE",
+          "title": "The orthogonal unit group of the trivial source ring",
+          "citation": "R. Boltje and R. Carman, arXiv:2203.12718v2, Theorem A and §§2.1, 3.",
+          "urls": [
+            "https://arxiv.org/pdf/2203.12718"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem A gives the coherent character description using normalizer quotients. Section 2.1 discusses character injectivity on projectives. W11 supplies the special split induction argument separately. Inspected PDF SHA-256 59942abdf42f4bca2a5dfaca0700b5456d9c8917ae15b2e95d21947c9f8175f2.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_SYLOW.md",
+              "locator": "Why quotient curves help, Theorem A and §§2.1, 3",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-SPLIT-INDUCTION"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1374325,7 +1374525,8 @@
           "role": "evidence",
           "claims": [
             "ARITH-WEIL-REFLECTION-RANK",
-            "ARITH-WEIL-EIGHT-TRANSFER"
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-REFLECTION-LOCAL"
           ],
           "dependencies": [],
           "gaps": [
@@ -1374604,6 +1374805,76 @@
             "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT"
           ],
           "explanation": "A pencil realizes graph monodromy. Incidence with a marked end and twists in a cluster of N+1 intersections determine the finite orbits and the geometric unit group. The deficit with these stronger necessary conditions is open."
+        },
+        {
+          "path": "arithmetic/WEIL_SYLOW.md",
+          "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-EIGHT-SYLOW",
+            "ARITH-WEIL-SPLIT-INDUCTION",
+            "ARITH-WEIL-REFLECTION-LOCAL"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-CYCLIC-PERIOD",
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-PRYM-LATTICE"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+            "VERIFY-ARITH-WEIL-EIGHT-SYLOW"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W10 (Smaller set of exceptional primes).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem W10 (Smaller set of exceptional primes).",
+              "nodes": [
+                "ARITH-WEIL-EIGHT-SYLOW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma W11 (A Sylow subgroup of prime order).",
+              "kind": "lemma",
+              "line": 65,
+              "title": "Lemma W11 (A Sylow subgroup of prime order).",
+              "nodes": [
+                "ARITH-WEIL-SPLIT-INDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W12 (The two local models).",
+              "kind": "proposition",
+              "line": 253,
+              "title": "Proposition W12 (The two local models).",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Integral induction using permutation lattices on quotient curves, local reflection pairings, bounded denominator at 7 and generation on powers at 5."
+        },
+        {
+          "path": "arithmetic/check_weil_sylow.py",
+          "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-REFLECTION-LOCAL",
+            "ARITH-WEIL-EIGHT-SYLOW"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-REFLECTION-RANK"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-EIGHT-SYLOW"
+          ],
+          "statements": [],
+          "explanation": "Verifies the six-root determinant and the action of two explicit words using the original W9 coordinates. No test of the geometric transfer."
         }
       ]
     },

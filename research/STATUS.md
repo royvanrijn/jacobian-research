@@ -4736,7 +4736,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 386 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 387 unresolved; 107 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8477,6 +8477,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Supersingular intersections with all odd-degree elliptic maps](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md) | proved | proved | For g=2m and a Hermitian self-dual graph code over F₄, the characteristic-two test of a positive odd-degree all-map class equals (−2)^(m−1) times its norm-2d column count divided by 24. |
 | [A geometric dyadic test for the genus-six elliptic defect](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md) | proved | proved | For odd primes p with t=v₂(p+1)<9 the normalized intersection of Z_p has valuation t. Thus the class is non-tautological. The proof uses finite divisor identities and no cusp coefficient input. |
 | [Cancellation beyond the two fixed congruences](arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md) | proved | proved | At the prime 22642687 the two terms in (10) both have valuation 15 and their difference has valuation 16. Testing the valuations separately misses this nonzero intersection. |
+| [Weil classes at five and a bounded loss at seven](arithmetic/WEIL_SYLOW.md) | proved | proved | Throughout the complex WT5 eightfold domain the joint saturated polarization and Weil lattice is algebraic at 5, and 7⁸ times it is algebraic at 7. A single 6ᵃ7⁸ clears it everywhere for some a≥0. Relative labelled theta coefficients span the plane over ℤ[1/42] on a finite étale cover of a dense open. On all powers of a very general member all integral Hodge classes are algebraic over ℤ[1/42]. No lower bound on the loss at 7. |
 
 Tracked obligations (computed states):
 
@@ -8781,7 +8782,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md) — VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN
 - **mathematical / open:** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — GOAL-ARITH-LEHMER-NONVANISHING
 - **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
-- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_TRANSFER.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
+- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_SYLOW.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
 - **verification / open:** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md) — VERIFY-ARITH-WEIL-PRYM
 - **mathematical / open:** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS
 - **mathematical / open:** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK
@@ -8790,6 +8791,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.](arithmetic/WEIL_TRANSFER.md) — VERIFY-ARITH-WEIL-EIGHT-TRANSFER
 - **mathematical / open:** [Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.](arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md) — GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS
 - **verification / open:** [Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.](arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md) — VERIFY-ARITH-MOVING-CUBIC-FIBRES
+- **verification / open:** [Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5.](arithmetic/WEIL_SYLOW.md) — VERIFY-ARITH-WEIL-EIGHT-SYLOW
 
 ## Combinatorics
 
