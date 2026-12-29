@@ -184082,6 +184082,85 @@
             }
           ],
           "verification_note": "Internal written proof. The checker verifies only the root minor and two reflection words. The lattice, geometric and arbitrary-power implications require independent review."
+        },
+        {
+          "id": "ARITH-LEHMER-DIRECTIONS",
+          "title": "Tangent multiplicities for the two supersingular families",
+          "state": "proved",
+          "scope": "At each positive odd degree the 1365 direction multiplicities on each family are M_n + e_C(L) T_n. Only 15 split directions and six hexacode directions can differ from M_n. Cancellation is exactly uniformity on either family.",
+          "canonical_source": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+              "locator": "D1, (2)–(5) and the two distributions"
+            }
+          ],
+          "verification_note": "Written argument using the second endomorphism digit and weight counts. The small checks are supplementary. Matching the incidence forgets the maps on each copy."
+        },
+        {
+          "id": "ARITH-LEHMER-BRANCHES",
+          "title": "A two-endomorphism test for three further bits of cancellation",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 512, cancellation requires p ≡ −1 mod 2^14. In that stronger progression the count K_p of embedded branches on one split direction determines T_p/2^14 modulo eight via (7). No cusp coefficient input is used for this test.",
+          "canonical_source": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "checker": "arithmetic/check_lehmer_directions.py",
+          "artifact_hash": "sha256:f50442346fff9175a871ead2e4ccc056e3037c623cfaca97d5892d1e0982534d",
+          "evidence": [
+            "arithmetic/check_lehmer_directions.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+              "locator": "D2, (6)–(10), Sturm table and S5 example"
+            },
+            {
+              "path": "arithmetic/check_lehmer_directions.py",
+              "sha256": "f50442346fff9175a871ead2e4ccc056e3037c623cfaca97d5892d1e0982534d",
+              "locator": "certificates, directions and example"
+            }
+          ],
+          "verification_note": "Internal integer replay of the finite Sturm certificates, tangent directions at odd degrees through 11 and the two-endomorphism count modulo 128 at 22642687. The complete prime inequality remains open."
+        },
+        {
+          "id": "ARITH-LEHMER-PRECISION",
+          "title": "Exact density of the remaining dyadic tests",
+          "state": "proved",
+          "scope": "In every reduced progression refining −1 modulo 2^14, each residue of T_p/2^14 modulo 2^k has relative natural density 2^(-k) for fixed k≥1. D2 decides 7/8 after 2^14 and 691, and 255/256 after 512 and 691.",
+          "canonical_source": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+              "locator": "D3, fixed determinant fibres and odd cyclotomic independence"
+            }
+          ],
+          "verification_note": "Uses the comparison with τ(p) and the full 2-adic image theorem to measure densities. No termwise conclusion for primes passing the test."
         }
       ],
       "open_questions": [
@@ -185888,7 +185967,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -186252,7 +186331,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six two supersingular families give a normalized geometric intersection for odd-degree elliptic maps. The direct dyadic test and the denominator test leave p ≡ −1 mod 353792. The separating boundary misses the defect. The signed equality in S4 and Lehmer nonvanishing remain open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 7/8 of primes left by 691 and 2^14 in relative natural density. Every fixed precision still leaves positive density. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -552676,16 +552755,21 @@
             "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
             "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
             "locator": "S3–S5 and the uniform inequality"
+          },
+          {
+            "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+            "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+            "locator": "D1–D3, (1) and the remaining uniformity question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "After L2 and S3 it suffices to handle p ≡ −1 mod 353792. Exclude L_p = 480J_p in S4 with precision varying with p or by an inequality. S5 shows the valuations can match."
+        "next_action": "After L2 and D2 restrict to primes p ≡ −1 mod (691·2^14) passing (1). Exclude exact uniformity in D1 via the actual maps inside an exceptional direction. D3 rules out bounded precision of the difference alone."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -552701,11 +552785,16 @@
             "path": "arithmetic/LEHMER_SUPERSINGULAR_INTERSECTIONS.md",
             "sha256": "36d7d3a7b9be3e5e5c68943897a5b500df897849ff36d28139fdf28eaf26a1e3",
             "locator": "S1–S5 and the final review scope"
+          },
+          {
+            "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+            "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+            "locator": "D1–D3 and the checks"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -553281,6 +553370,42 @@
         ],
         "gap_kind": "verification",
         "next_action": "Check the maps on permutation modules before splitting, the passage from the primitive kernel volume to the factor and the coefficient-one argument for repeated occurrences."
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-STURM",
+        "title": "Modular Forms, a Computational Approach",
+        "scope": "Eisenstein series and their dilates with trivial character in even weights 4, 8, 12 and the exceptional difference at weight two. Sturm prime-ideal criterion at the prime 2 on projected integral forms at levels 4 and 64, iterated after exact division.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+            "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+            "locator": "D2, Integral congruences for the common count — W. Stein, Definition 2.8, (5.3.1), Theorems 5.8 and 9.18."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-IMAGE",
+        "title": "On ℓ-adic representations and congruences for coefficients of modular forms",
+        "scope": "The four trace congruences for Δ and the characterization of the closed 2-adic image up to conjugacy for surjective determinant and these congruences. At fixed determinant and off-diagonal entries the upper left entry can vary by arbitrary multiples of 2^13.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+            "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+            "locator": "D3, the matrix fibre — H. P. F. Swinnerton-Dyer, (2), Theorems 5–6, Appendix (31)–(35)."
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -854085,6 +854210,55 @@
           "sha256": "af5444cf5db26e04fec722bd4e7b46965b10b1319089d104052d9eaa0a64077e",
           "locator": "W10, the coefficient functor on the cover, volumes of permutation summands, (15), uniform transport and exterior coproducts at 5"
         }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-DIRECTIONS",
+        "premises": [
+          "ARITH-LEHMER-SHELLS",
+          "ARITH-LEHMER-DIFFERENCE",
+          "ARITH-LEHMER-BINARY"
+        ],
+        "conclusion": "ARITH-LEHMER-DIRECTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+          "locator": "D1, fixed differential, four lifts per unit and correction-word distributions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-BRANCHES",
+        "premises": [
+          "ARITH-LEHMER-DIRECTIONS",
+          "EXT-ARITH-LEHMER-STURM"
+        ],
+        "conclusion": "ARITH-LEHMER-BRANCHES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+          "locator": "D2, two-endomorphism branches, congruences (8)–(10), complete projected Sturm bounds and deduction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-PRECISION",
+        "premises": [
+          "ARITH-LEHMER-BRANCHES",
+          "ARITH-LEHMER-DEGREE",
+          "EXT-ARITH-LEHMER-IMAGE",
+          "EXT-ARITH-LEHMER-DELIGNE",
+          "EXT-ARITH-LEHMER-SERRE"
+        ],
+        "conclusion": "ARITH-LEHMER-PRECISION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+          "locator": "D3, varying the upper left entry by multiples of 2^13 and counting all traces over each determinant"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -884604,6 +884778,14 @@
             {
               "path": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md",
               "locator": "L3, simultaneous reduction — P. Deligne, Séminaire Bourbaki, Exp. 355, §4 and (5.7), k=10.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-DELIGNE"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "locator": "D3, Deligne, Exp. 355, §4 and (5.7), representation attached to Δ at two with trace τ(p) and determinant the eleventh cyclotomic power, unramified outside two.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-DELIGNE"
@@ -999986,6 +1000168,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-SERRE"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "locator": "D3, Serre §§1, 4.6–4.7, Chebotarev on the finite image field and odd cyclotomic compositum.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-SERRE"
+              ]
             }
           ]
         },
@@ -1000639,6 +1000829,70 @@
               "role": "context",
               "nodes": [
                 "ARITH-WEIL-SPLIT-INDUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-TRIANGULAR",
+          "title": "On the representation of integers as sums of triangular numbers",
+          "citation": "K. Ono, S. Robins and P. T. Wahl, Theorems 5, 8 and Corollary 4.",
+          "urls": [
+            "https://uva.theopenscholar.com/files/ken-ono/files/006_8.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The eight-triangular-number generating series and the classical coefficient 176896 for the 24-triangular-number series at odd indices. D2 proves the needed identity independently.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "locator": "Following (9), Theorems 5, 8 and Corollary 4.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-DIRECTIONS",
+                "ARITH-LEHMER-BRANCHES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-STURM",
+          "title": "Modular Forms, a Computational Approach",
+          "citation": "W. Stein, Definition 2.8, (5.3.1), Theorems 5.8 and 9.18.",
+          "urls": [
+            "https://www.wstein.org/msri06/refs/stein-book-on-modular-forms.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "book",
+          "verification_basis": "Eisenstein series and their dilates with trivial character in even weights 4, 8, 12 and the exceptional difference at weight two. Sturm prime-ideal criterion at the prime 2 on projected integral forms at levels 4 and 64, iterated after exact division.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "locator": "D2, Integral congruences for the common count — W. Stein, Definition 2.8, (5.3.1), Theorems 5.8 and 9.18.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-STURM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-IMAGE",
+          "title": "On ℓ-adic representations and congruences for coefficients of modular forms",
+          "citation": "H. P. F. Swinnerton-Dyer, (2), Theorems 5–6, Appendix (31)–(35).",
+          "urls": [
+            "https://gaetan.chenevier.perso.math.cnrs.fr/GT/swinnerton_dyer.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The four trace congruences for Δ and the characterization of the closed 2-adic image up to conjugacy for surjective determinant and these congruences. At fixed determinant and off-diagonal entries the upper left entry can vary by arbitrary multiples of 2^13.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+              "locator": "D3, the matrix fibre — H. P. F. Swinnerton-Dyer, (2), Theorems 5–6, Appendix (31)–(35).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-IMAGE"
               ]
             }
           ]
@@ -1374875,6 +1375129,90 @@
           ],
           "statements": [],
           "explanation": "Verifies the six-root determinant and the action of two explicit words using the original W9 coordinates. No test of the geometric transfer."
+        },
+        {
+          "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
+          "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-DIRECTIONS",
+            "ARITH-LEHMER-BRANCHES",
+            "ARITH-LEHMER-PRECISION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-STURM",
+            "EXT-ARITH-LEHMER-IMAGE",
+            "EXT-ARITH-LEHMER-DELIGNE",
+            "EXT-ARITH-LEHMER-SERRE",
+            "ARITH-LEHMER-SHELLS",
+            "ARITH-LEHMER-DIFFERENCE",
+            "ARITH-LEHMER-DYADIC",
+            "ARITH-LEHMER-BINARY",
+            "ARITH-LEHMER-INTEGRAL",
+            "ARITH-LEHMER-DEGREE"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem D1 (Direction counts).",
+              "kind": "theorem",
+              "line": 48,
+              "title": "Theorem D1 (Direction counts).",
+              "nodes": [
+                "ARITH-LEHMER-DIRECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem D2 (Three further bits from embedded branches).",
+              "kind": "theorem",
+              "line": 226,
+              "title": "Theorem D2 (Three further bits from embedded branches).",
+              "nodes": [
+                "ARITH-LEHMER-BRANCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem D3 (Exact density at each fixed precision).",
+              "kind": "theorem",
+              "line": 358,
+              "title": "Theorem D3 (Exact density at each fixed precision).",
+              "nodes": [
+                "ARITH-LEHMER-PRECISION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (uniformity at prime degree).",
+              "kind": "open question",
+              "line": 452,
+              "title": "Open question (uniformity at prime degree).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Multiplicity versus direction, a geometric two-endomorphism count with two integral congruences, and the density limit of this test."
+        },
+        {
+          "path": "arithmetic/check_lehmer_directions.py",
+          "sha256": "f50442346fff9175a871ead2e4ccc056e3037c623cfaca97d5892d1e0982534d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-DIRECTIONS",
+            "ARITH-LEHMER-BRANCHES"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-DIFFERENCE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite checks of the tangent multiplicities, projected Sturm bounds 6 and 96 and the two-endomorphism test at 22642687."
         }
       ]
     },

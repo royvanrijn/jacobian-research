@@ -70368,7 +70368,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 
-**Authored scope assessment:** In genus six two supersingular families give a normalized geometric intersection for odd-degree elliptic maps. The direct dyadic test and the denominator test leave p ≡ −1 mod 353792. The separating boundary misses the defect. The signed equality in S4 and Lehmer nonvanishing remain open.
+**Authored scope assessment:** In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 7/8 of primes left by 691 and 2^14 in relative natural density. Every fixed precision still leaves positive density. Lehmer nonvanishing remains open.
 
 **Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7.
 
@@ -122870,6 +122870,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The checker verifies only the root minor and two reflection words. The lattice, geometric and arbitrary-power implications require independent review.
 
+### ARITH-LEHMER-DIRECTIONS
+
+[Tangent multiplicities for the two supersingular families](arithmetic/LEHMER_TANGENT_DIRECTIONS.md)
+
+**Exact scope:** At each positive odd degree the 1365 direction multiplicities on each family are M_n + e_C(L) T_n. Only 15 split directions and six hexacode directions can differ from M_n. Cancellation is exactly uniformity on either family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using the second endomorphism digit and weight counts. The small checks are supplementary. Matching the incidence forgets the maps on each copy.
+
+### ARITH-LEHMER-BRANCHES
+
+[A two-endomorphism test for three further bits of cancellation](arithmetic/LEHMER_TANGENT_DIRECTIONS.md)
+
+**Exact scope:** For primes p ≡ −1 mod 512, cancellation requires p ≡ −1 mod 2^14. In that stronger progression the count K_p of embedded branches on one split direction determines T_p/2^14 modulo eight via (7). No cusp coefficient input is used for this test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer replay of the finite Sturm certificates, tangent directions at odd degrees through 11 and the two-endomorphism count modulo 128 at 22642687. The complete prime inequality remains open.
+
+### ARITH-LEHMER-PRECISION
+
+[Exact density of the remaining dyadic tests](arithmetic/LEHMER_TANGENT_DIRECTIONS.md)
+
+**Exact scope:** In every reduced progression refining −1 modulo 2^14, each residue of T_p/2^14 modulo 2^k has relative natural density 2^(-k) for fixed k≥1. D2 decides 7/8 after 2^14 and 691, and 255/256 after 512 and 691.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the comparison with τ(p) and the full 2-adic image theorem to measure densities. No termwise conclusion for primes passing the test.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -126465,7 +126507,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN** (verification; open): Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.
 - **GOAL-ARITH-LEHMER-NONVANISHING** (mathematical; open): For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).
-- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.
+- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL** (mathematical; open): For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?
 - **VERIFY-ARITH-WEIL-PRYM** (verification; open): Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.
 - **VERIFY-ARITH-WEIL-EIGHT-TRANSFER** (verification; open): Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.
@@ -126773,7 +126815,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN — verification; open.** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md)
 - **GOAL-ARITH-LEHMER-NONVANISHING — mathematical; open.** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
-- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL — mathematical; open.** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_SYLOW.md)
 - **VERIFY-ARITH-WEIL-PRYM — verification; open.** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md)
 - **GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS — mathematical; open.** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)
