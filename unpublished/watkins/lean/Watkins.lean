@@ -1,4 +1,5 @@
 import Mathlib.Data.ZMod.Basic
+import Mathlib.Algebra.Field.Subfield.Basic
 import Mathlib.Algebra.Ring.Subring.Basic
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.Algebra.Algebra.Basic
@@ -650,6 +651,199 @@ theorem branchKernel {k V : Type*} [Field k] [AddCommGroup V] [Module k V]
     omega
 
 
+/-- Reconstruct the original matrices B in Section 11. In the eigenbasis of z
+the matrices A are multiplicative and both off-diagonal lists are nonzero.
+Normalize the two eigenvectors to give P diagonal entries one. Beyond the
+traces and the two roots, three field elements suffice in every characteristic. -/
+theorem traceFrame {G F : Type*} [Mul G] [Field F]
+    (A B : G → Matrix (Fin 2) (Fin 2) F) (P : Matrix (Fin 2) (Fin 2) F)
+    (mul : ∀ g h, A (g * h) = A g * A h)
+    (basis : ∀ g, B g * P = P * A g) (unit : P.det ≠ 0)
+    (p₀ : P 0 0 = 1) (p₁ : P 1 1 = 1)
+    (z : G) (l r : F) (diag : A z = !![l, 0; 0, r]) (sep : l ≠ r)
+    (upper : ∃ i, A i 0 1 ≠ 0) (lower : ∃ j, A j 1 0 ≠ 0) :
+    ∃ X : Finset F, X.card ≤ 3 ∧ ∀ K : Subfield F,
+      l ∈ K → r ∈ K → (∀ g, (B g).trace ∈ K) → (∀ x ∈ X, x ∈ K) →
+      ∀ g a b, B g a b ∈ K := by
+  classical
+  obtain ⟨i, hi⟩ := upper
+  obtain ⟨j, hj⟩ := lower
+  refine ⟨{P 0 1, P 1 0, A i 0 1}, ?_, ?_⟩
+  · have step := Finset.card_insert_le (P 0 1) ({P 1 0, A i 0 1} : Finset F)
+    have pair := Finset.card_insert_le (P 1 0) ({A i 0 1} : Finset F)
+    rw [Finset.card_singleton] at pair
+    omega
+  intro K hl hr tr extra
+  have Pmem (a b) : P a b ∈ K := by
+    fin_cases a <;> fin_cases b
+    · exact p₀.symm ▸ K.one_mem
+    · exact extra _ (by simp)
+    · exact extra _ (by simp)
+    · exact p₁.symm ▸ K.one_mem
+  have dmem : P.det ∈ K := by
+    rw [Matrix.det_fin_two]
+    exact K.sub_mem (K.mul_mem (Pmem _ _) (Pmem _ _)) (K.mul_mem (Pmem _ _) (Pmem _ _))
+  have inK {a b : F} (hb : b ≠ 0) (bk : b ∈ K) (h : b * a ∈ K) : a ∈ K := by
+    simpa only [mul_div_cancel_left₀ _ hb] using K.div_mem h bk
+  have recover (g : G) : P * A g * P.adjugate = P.det • B g := by
+    rw [← basis g, Matrix.mul_assoc, Matrix.mul_adjugate, Matrix.mul_smul, Matrix.mul_one]
+  have td (g : G) : A g 0 0 + A g 1 1 ∈ K := by
+    have e := congrArg Matrix.trace (recover g)
+    rw [Matrix.trace_mul_cycle, Matrix.adjugate_mul, Matrix.smul_mul, Matrix.one_mul,
+        Matrix.trace_smul, Matrix.trace_smul, smul_eq_mul, smul_eq_mul] at e
+    have ht : (A g).trace ∈ K := by rw [mul_left_cancel₀ unit e]; exact tr g
+    simpa [Matrix.trace, Fin.sum_univ_two] using ht
+  have first (g : G) : A g 0 0 ∈ K := by
+    have t := td (z*g)
+    simp [mul, diag, Matrix.mul_apply, Fin.sum_univ_two] at t
+    apply inK (sub_ne_zero.mpr sep) (K.sub_mem hl hr)
+    rw [show (l-r) * A g 0 0 =
+      (l * A g 0 0 + r * A g 1 1) - r * (A g 0 0 + A g 1 1) by ring]
+    exact K.sub_mem t (K.mul_mem hr (td g))
+  have pair (g h : G) : A g 0 1 * A h 1 0 ∈ K := by
+    have t := first (g*h)
+    rw [mul, Matrix.mul_apply, Fin.sum_univ_two] at t
+    simpa using K.sub_mem t (K.mul_mem (first g) (first h))
+  have cmem (g : G) : A g 1 0 ∈ K := inK hi (extra _ (by simp)) (pair i g)
+  have Amem (g : G) (a b) : A g a b ∈ K := by
+    fin_cases a <;> fin_cases b
+    · exact first g
+    · exact inK hj (cmem j) (by rw [mul_comm]; exact pair g j)
+    · exact cmem g
+    · simpa using K.sub_mem (td g) (first g)
+  have Qmem (a b) : P.adjugate a b ∈ K := by
+    rw [Matrix.adjugate_fin_two]
+    fin_cases a <;> fin_cases b <;> simp [Pmem]
+  have prod {X Y : Matrix (Fin 2) (Fin 2) F} (hX : ∀ a b, X a b ∈ K)
+      (hY : ∀ a b, Y a b ∈ K) (a b) : (X * Y) a b ∈ K := by
+    rw [Matrix.mul_apply, Fin.sum_univ_two]
+    exact K.add_mem (K.mul_mem (hX _ _) (hY _ _)) (K.mul_mem (hX _ _) (hY _ _))
+  intro g a b
+  apply inK unit dmem
+  have h := prod (prod Pmem (Amem g)) Qmem a b
+  rw [recover] at h
+  exact h
+
+/-- Degree count over squares in Section 11. Take k to be the squares
+of the ambient field F and Y a basis of the trace field K over its squares.
+Only the resulting spanning property over k is needed. Adjoining each
+element of X at most doubles the dimension, including inseparable cases. -/
+theorem squareDegree {k F : Type*} [Field k] [Field F] [Algebra k F]
+    [FiniteDimensional k F] (sq : ∀ a : F, ∃ t : k, algebraMap k F t = a * a)
+    (K : Subfield F) (Y X : Finset F) (inside : ∀ a ∈ Y, a ∈ K)
+    (cover : ∀ a ∈ K, a ∈ Submodule.span k (Y : Set F))
+    (gen : ∀ L : Subfield F, (∀ t, algebraMap k F t ∈ L) → K ≤ L →
+      (∀ a ∈ X, a ∈ L) → L = ⊤) :
+    Module.finrank k F ≤ 2 ^ X.card * Y.card := by
+  classical
+  let stable (V : Submodule k F) (a : F) := ∀ b ∈ V, a * b ∈ V
+  have build (S : Finset F) : ∃ V : Submodule k F,
+      1 ∈ V ∧ (∀ a ∈ K, stable V a) ∧ (∀ a ∈ S, stable V a) ∧
+        Module.finrank k V ≤ 2 ^ S.card * Y.card := by
+    induction S using Finset.induction_on with
+    | empty =>
+      refine ⟨Submodule.span k (Y : Set F), cover 1 K.one_mem, ?_, by simp, ?_⟩
+      · intro a ha b hb
+        induction hb using Submodule.span_induction with
+        | mem b h => exact cover _ (K.mul_mem ha (inside b h))
+        | zero => simp
+        | add x y _ _ hx hy => rw [mul_add]; exact Submodule.add_mem _ hx hy
+        | smul t x _ h => rw [mul_smul_comm]; exact Submodule.smul_mem _ t h
+      · rw [Finset.card_empty, pow_zero, one_mul]
+        exact finrank_span_finset_le_card (R := k) Y
+    | @insert x S hx ih =>
+      obtain ⟨V, one, hk, hs, size⟩ := ih
+      let f := LinearMap.mulLeft k x
+      let W := V ⊔ V.map f
+      have left : V ≤ W := le_sup_left
+      have right (b : F) (hb : b ∈ V) : x * b ∈ W :=
+        (show V.map f ≤ W from le_sup_right) (Submodule.mem_map.mpr ⟨b, hb, rfl⟩)
+      have step (a) (ha : stable V a) : stable W a := by
+        intro b hb
+        obtain ⟨u, hu, _, ⟨v, hv, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hb
+        change a * (u + x * v) ∈ W
+        rw [mul_add, mul_left_comm a x]
+        exact W.add_mem (left (ha u hu)) (right _ (ha v hv))
+      refine ⟨W, left one, fun a ha => step a (hk a ha), ?_, ?_⟩
+      · intro a ha
+        rcases Finset.mem_insert.mp ha with rfl | ha
+        · intro b hb
+          obtain ⟨u, hu, _, ⟨v, hv, rfl⟩, rfl⟩ := Submodule.mem_sup.mp hb
+          obtain ⟨t, ht⟩ := sq a
+          change a * (u + a * v) ∈ W
+          rw [mul_add, ← mul_assoc, ← ht, ← Algebra.smul_def]
+          exact W.add_mem (right u hu) (left (V.smul_mem t hv))
+        · exact step a (hs a ha)
+      · rw [Finset.card_insert_of_notMem hx, pow_succ, mul_right_comm]
+        have h := Submodule.finrank_add_le_finrank_add_finrank V (V.map f)
+        have h' := Submodule.finrank_map_le f V
+        apply le_trans h
+        omega
+  obtain ⟨V, one, hk, hx, size⟩ := build X
+  let L : Subfield F :=
+    { carrier := stable V
+      zero_mem' := by intro b _; simp
+      one_mem' := by intro b hb; simpa
+      add_mem' := by
+        intro a b ha hb u hu
+        rw [add_mul]
+        exact V.add_mem (ha u hu) (hb u hu)
+      neg_mem' := by intro a ha u hu; rw [neg_mul]; exact V.neg_mem (ha u hu)
+      mul_mem' := by intro a b ha hb u hu; rw [mul_assoc]; exact ha _ (hb u hu)
+      inv_mem' := by
+        intro a ha u hu
+        obtain ⟨t, ht⟩ := sq a
+        have h := V.smul_mem t⁻¹ (ha u hu)
+        rw [Algebra.smul_def, map_inv₀, ht, mul_inv, ← mul_assoc] at h
+        by_cases nz : a = 0
+        · simp [nz]
+        · rw [mul_assoc a⁻¹ a⁻¹ a, inv_mul_cancel₀ nz, mul_one] at h
+          exact h }
+  have full : L = ⊤ := gen L (by
+    intro t u hu
+    rw [← Algebra.smul_def]
+    exact V.smul_mem t hu) (fun {a} ha => hk a ha) hx
+  have all : V = ⊤ := by
+    apply top_unique
+    intro a _
+    have ha : stable V a := show a ∈ L from full.symm ▸ Subfield.mem_top a
+    simpa using ha 1 one
+  rw [all, finrank_top] at size
+  exact size
+
+/-- The completed chart loses at most three dimensions plus the marks.
+The field generation statement from the completed coordinates and the
+two degrees supplied by power series normalization are hypotheses. -/
+theorem crossingDimension {G k F : Type*} [Mul G] [Field k] [Field F] [Algebra k F]
+    [FiniteDimensional k F] (sq : ∀ a : F, ∃ t : k, algebraMap k F t = a * a)
+    (A B : G → Matrix (Fin 2) (Fin 2) F) (P : Matrix (Fin 2) (Fin 2) F)
+    (mul : ∀ g h, A (g * h) = A g * A h)
+    (basis : ∀ g, B g * P = P * A g) (unit : P.det ≠ 0)
+    (p₀ : P 0 0 = 1) (p₁ : P 1 1 = 1)
+    (z : G) (l r : F) (diag : A z = !![l, 0; 0, r]) (sep : l ≠ r)
+    (upper : ∃ i, A i 0 1 ≠ 0) (lower : ∃ j, A j 1 0 ≠ 0)
+    (K : Subfield F) (hl : l ∈ K) (hr : r ∈ K) (tr : ∀ g, (B g).trace ∈ K)
+    (Y marks : Finset F) (inside : ∀ a ∈ Y, a ∈ K)
+    (cover : ∀ a ∈ K, a ∈ Submodule.span k (Y : Set F))
+    (gen : ∀ L : Subfield F, (∀ t, algebraMap k F t ∈ L) → (∀ g a b, B g a b ∈ L) →
+      (∀ a ∈ marks, a ∈ L) → L = ⊤)
+    (c d m : ℕ) (fdeg : Module.finrank k F = 2 ^ c)
+    (kdeg : Y.card = 2 ^ d) (lines : marks.card ≤ m) :
+    c ≤ d + 3 + m := by
+  classical
+  obtain ⟨X, small, reconstruct⟩ :=
+    traceFrame A B P mul basis unit p₀ p₁ z l r diag sep upper lower
+  have bound : Module.finrank k F ≤ 2 ^ (X ∪ marks).card * Y.card := by
+    apply squareDegree sq K Y (X ∪ marks) inside cover
+    intro L base le extra
+    refine gen L base (reconstruct L (le hl) (le hr) (fun g => le (tr g)) ?_) ?_
+    · exact fun a ha => extra _ (Finset.mem_union.mpr (.inl ha))
+    · exact fun a ha => extra _ (Finset.mem_union.mpr (.inr ha))
+  rw [fdeg, kdeg, ← pow_add] at bound
+  have e := (pow_le_pow_iff_right₀ (by decide : (1 : ℕ) < 2)).mp bound
+  have h := Finset.card_union_le X marks
+  omega
+
 /-- Count (C) and the two strict margins for crossing an intersection.
 The cohomological, connectedness and dimension bounds are hypotheses. -/
 theorem crossingCount (d m u rel n h red tr : ℤ)
@@ -756,6 +950,9 @@ end Homology
 #print axioms diagonalCut
 #print axioms depthDescent
 #print axioms branchKernel
+#print axioms traceFrame
+#print axioms squareDegree
+#print axioms crossingDimension
 #print axioms crossingCount
 #print axioms fourTorsionSign
 #print axioms projectorIdentity

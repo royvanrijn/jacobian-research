@@ -117722,7 +117722,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Direct argument for the cases of FM Proposition 3.1 and Lemma 3.2 used here. Kummer theory bounds the finite algebra. The eigenlines of a three-cycle lift and one off-diagonal entry give the frame count by degrees over squares. This does not establish localized propagation.
+**Verification limits:** Direct argument for the cases of FM Proposition 3.1 and Lemma 3.2 used here. Kummer theory bounds the finite algebra. The eigenlines of a three-cycle lift and one off-diagonal entry give the frame count by degrees over squares. This does not establish localized propagation. Lean checks the reconstruction in the original basis and the loss of at most 3+m dimensions given the field generation and degree hypotheses. The geometric inputs remain written arguments.
 
 ### ARITH-HECKE-WATKINS-HECKE-GROWTH
 

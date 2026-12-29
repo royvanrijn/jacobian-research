@@ -173657,7 +173657,7 @@
           "scope": "In characteristic two with determinant one and semisimple residual image C₃ or S₃ on the binary plane, the framed representation scheme with m invariant lines is of finite type over the complete global trace ring. On a domain quotient of its completion at a residual point with absolutely irreducible generic representation, passage to the closed trace image loses at most 3+m dimensions.",
           "canonical_source": "arithmetic/HECKE_WATKINS_ADDITIVE.md",
           "proof_type": "written",
-          "verification_note": "Direct argument for the cases of FM Proposition 3.1 and Lemma 3.2 used here. Kummer theory bounds the finite algebra. The eigenlines of a three-cycle lift and one off-diagonal entry give the frame count by degrees over squares. This does not establish localized propagation.",
+          "verification_note": "Direct argument for the cases of FM Proposition 3.1 and Lemma 3.2 used here. Kummer theory bounds the finite algebra. The eigenlines of a three-cycle lift and one off-diagonal entry give the frame count by degrees over squares. This does not establish localized propagation. Lean checks the reconstruction in the original basis and the loss of at most 3+m dimensions given the field generation and degree hypotheses. The geometric inputs remain written arguments.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -174224,7 +174224,7 @@
             },
             {
               "path": "../unpublished/watkins/lean/Watkins.lean",
-              "sha256": "82c9f4fdcb7b391c1a970d1e5bf64e9a4c02348960aad399d06c363d12ce3ab5",
+              "sha256": "ec9a9712b2464748b8e5aecdeba509274c4cb5ef8b9dca6294506b0d83edd338",
               "locator": "theorem quarterTrace"
             }
           ]
@@ -999167,7 +999167,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "7b63bf45be538389dc5e1847d8178cfec3ca7d015e4377aaa7b9f43e233f40ac",
+          "sha256": "56b178142fed090b7add2d320e8ead5ab68b201297e05ffdf18abd520eb9455d",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999181,7 +999181,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "88288507b4d34da2f572d44f24b271172e6fbb82bdca6ca0f0347cc96f44fd07",
+          "sha256": "3d3fe91995e3bc1e852327b2f1522f0a3a90fe05bb81e53cc7696c1f18e9a5ae",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999195,7 +999195,7 @@
         },
         {
           "path": "../unpublished/watkins/lean/Watkins.lean",
-          "sha256": "82c9f4fdcb7b391c1a970d1e5bf64e9a4c02348960aad399d06c363d12ce3ab5",
+          "sha256": "ec9a9712b2464748b8e5aecdeba509274c4cb5ef8b9dca6294506b0d83edd338",
           "role": "formal-support",
           "claims": [
             "ARITH-HECKE-WATKINS-SIGN-FUNCTIONAL",
@@ -999213,14 +999213,15 @@
             "ARITH-HECKE-WATKINS-WILD-LENGTHS",
             "ARITH-HECKE-WATKINS-HECKE-GROWTH",
             "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT",
-            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST"
+            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST",
+            "ARITH-HECKE-WATKINS-TRACE-CHARTS"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
             "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
-          "explanation": "Forty-one auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel, common kernel of commuting square-zero maps and cubic inertia products, the three-division resolvent and quadratic twist parity, the lengths at five and cone parity at seven from the two integer equations, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, divisibility by four of the quadratic block trace, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, denominator cancellation on lattices, the branch kernel bound, dimension inequalities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
+          "explanation": "Forty-four auxiliary results on minors, fixed-scheme restriction and branch cancellation, the matrix kernel, common kernel of commuting square-zero maps and cubic inertia products, the three-division resolvent and quadratic twist parity, the lengths at five and cone parity at seven from the two integer equations, the inertia decomposition, divided cup coboundary, scaling on the cone, conjugation at distinct roots, differential dependence, divisibility by four of the quadratic block trace, the alternating pairing and dual twist, transverse lines, the commutator identity and common line tests, denominator cancellation on lattices, the branch kernel bound, matrix reconstruction and the loss of dimension over squares, dimension inequalities, the four-torsion determinant test and projector denominators. No formal proof of the geometric inputs or global theorem.",
           "statements": [
             {
               "locator": "detOfRank",
@@ -999447,6 +999448,24 @@
               ]
             },
             {
+              "locator": "traceFrame",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-CHARTS"
+              ]
+            },
+            {
+              "locator": "squareDegree",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-CHARTS"
+              ]
+            },
+            {
+              "locator": "crossingDimension",
+              "nodes": [
+                "ARITH-HECKE-WATKINS-TRACE-CHARTS"
+              ]
+            },
+            {
               "locator": "crossingCount",
               "nodes": [
                 "ARITH-HECKE-WATKINS-CYCLIC-BOUND",
@@ -999592,7 +999611,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "67160fea3eee145fcf3dd602b8ffed8e35c1e00d702146af3b5e88c5260847bd",
+          "sha256": "0a3a050ecb3aea88d7f326fc4241a13021270b4e37e072cadb702c04009b6fcf",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
