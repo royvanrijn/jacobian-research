@@ -1,6 +1,6 @@
 # Universal Binary Codes in One Modular Form
 
-Roy van Rijn · 29 December 2026 · Ready for mathematical review
+Roy van Rijn · 30 December 2026 · Ready for mathematical review
 
 [Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Source and supplement](source.zip) · [Literature review](LITERATURE.md) · [Reproduction instructions](REPRODUCE.md)
 
@@ -12,6 +12,18 @@ $m(k,2)\ge n_2(k+1,k)-1$. Proposition 4.3 gives direct proofs of
 $m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$. The [table
 comparison](LITERATURE.md#minimal-lengths-and-the-complement-coset)
 covers dimensions 1–17, including the external inputs for 13, 14 and 17.
+
+Theorem 4.4 determines when both minima can be attained together
+through dimension ten. They coincide in dimensions four through eight.
+At nine and ten the optimal factor limit costs one extra prime, or the
+smallest pool costs two extra factors. A constant count is stricter.
+In dimension six it costs one extra prime. In dimension nine the
+constant-count minimum is 27 or 28. For dimensions zero or one modulo
+four, starting at four, the criterion for the optimal limit is the
+presence of enough independent lines. Proposition C.1 gives a rank
+test for both questions in every dimension at least eight.
+[Prime lists and support selection](pools.py) and the [finite
+exclusions](joint.cpp) accompany the proofs.
 
 Section 6 and Appendix A prove the arithmetic input in terms of negative
 twist ratios at conductor 431.
@@ -25,9 +37,9 @@ no other manuscript from this project.
 
 ## Verification and review
 
-The current PDF has 21 pages. The [metadata](metadata.json) pins the
+The current PDF has 27 pages. The [metadata](metadata.json) pins the
 edition and supplement. The following internal checks were performed by
-Codex on 29 December 2026.
+Codex on 29–30 December 2026.
 
 * **Scope and logic.** Checked the empty matching, zero and repeated
   coordinates, the two implications of the simplex test, inactive
@@ -87,6 +99,36 @@ Codex on 29 December 2026.
   It requested explicit mention of the fifth dual weight equation.
   The revised proof now states where it is used for both lengths.
   Rechecked the affected identities and pages in the final build.
+* **Joint costs.** Checked the two endpoints of basis exchange, the
+  rank criterion including extensions by two vertices and the zero
+  reading, the maximum-weight argument, and the dependence on the
+  residue class. Checked the five shortened codes, the excess orbit
+  covers, the permutation tests and all three splits of a triple.
+  The C++ replay eliminated 3,437,162 pairwise compatible triples.
+  Removing one length-17 seed in a test copy failed the orbit check.
+  Changing the helper 9 to 8 in dimension five failed the construction
+  check. The Sage replay counted all 1,642 required pair coefficients
+  and tested 4,128 readings across ten pools. It used the same three
+  files as the clean extraction, compared byte for byte. The other
+  replays ran from the extracted archive. Chubenko and Kurz supply
+  the shortest lengths in dimensions five through nine and uniqueness at six.
+  Their classification was not replayed.
+* **PDF-only review of the joint bounds.** Two further isolated Codex
+  readers each had only a compiled PDF and the reader questions.
+  The first (SHA-256
+  `09431c07bca7ef622998bc84db81647fdb007058713f85bde18a009040b7eb95`)
+  identified the joint tradeoffs, the simplex and matching argument,
+  the difficulty of Appendix A and the constant-count gap at nine.
+  It found an omitted pair of disjoint weight-three differences in
+  Appendix C.2. The revision excludes these by a second maximum word
+  and checks the four-point groups separately in C++. The second
+  reader (SHA-256
+  `2ac3a25582f51652210d4df159ab3801b78b8a81a5f0c317651383f6cec5bc5c`)
+  identified the separate costs, joint bounds, marker results and
+  several-prime law, explained the forced columns, located the difficult
+  steps in Appendices A and C and recognized the remaining limits.
+  It reported no further specific error. Neither reader could verify
+  the external inputs or replay the finite programs from the PDF.
 * **Build and layout.** The clean archive rebuild reproduced the PDF
   byte for byte. There were no unresolved references, citation or box
   warnings. Checked all rendered pages, the tables, appendix displays
@@ -96,5 +138,5 @@ The review is internal. There has been no independent replay, formal
 verification, external human review, submission or public deposit.
 Priorities for specialist review are the integral comparison in
 Appendix A and the transfer from optimal embeddings to the normalized
-theta coefficient. The joint extremal question is open here for
-general dimension.
+theta coefficient. Further numerical joint minima from dimension eleven
+and the constant-count choice between 27 and 28 primes at nine remain open here.

@@ -27,6 +27,7 @@
 \subjclass[2020]{11F37, 94B05, 11G05, 11R23}
 \keywords{Half-integral weight, binary linear code, strong blocking set, quadratic twist, Selmer group}
 \begin{document}
+\raggedbottom
 \begin{abstract}
 One integral cusp form of weight $3/2$ and level $1724$ realizes
 the uniform distribution on every binary linear code. Each coordinate
@@ -39,7 +40,9 @@ coset and testing the resulting weight distribution we obtain
 $m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$.
 Optimizing separately, the least
 possible maximum number of prime factors per index is
-$2\lceil3h/4\rceil$ for $h\ge2$. The coefficient bit counts perfect
+$2\lceil3h/4\rceil$ for $h\ge2$. The two minima hold together
+in dimensions four through eight. In dimensions nine and ten the
+optimal factor limit costs one extra prime. The coefficient bit counts perfect
 matchings modulo two. Expanding at the moving vertex gives linear
 forms in a uniformly distributed column of adjacencies. Several
 moving primes give a uniform binary matrix and all its minors.
@@ -120,6 +123,9 @@ words. The first equality reduces one extremal problem to another.
 The costs count primes irrespective of size and are minimized
 separately. For $h=4$ the same nine primes attain both minima.
 Every coordinate then uses the test $c(n)\equiv8\bmod16$.
+Section~\ref{sec:small} determines joint attainability through
+dimension ten. For $h\equiv0,1\bmod4$, $h\ge4$, this amounts to
+finding enough independent lines in a smallest strong blocking set.
 
 \subsection*{Why a linear code appears}
 Think of the primes as vertices. A coefficient bit on an even set
@@ -609,6 +615,129 @@ Thus $m(17,2)\ge52$ subject to the tabulated exclusion.
 For $k=15,16$ the upper bounds on $d_2(46,16)$ and $d_2(48,17)$
 in \cite{Grassl} are 15 and 16, so the distance test alone gives
 no increase.
+
+\subsection*{Optimizing both costs}
+Write $N_{\le}(h)$ for the minimum pool with factor count at most
+$L(h)$ in every reading. Recall that $N_{=}(h)$ requires equality
+in every reading, including zero. Put
+\[
+ p=2\lfloor h/4\rfloor,\qquad h=2p+b,\quad 0\le b\le3,
+ \qquad L(h)=2h-p .
+\]
+A line here consists of the three columns $x,y,x+y$ with $x,y$
+independent. Call lines independent when their two-dimensional
+spans form a direct sum.
+
+\begin{theorem}[Joint costs]\label{thm:jointcost}
+Let $h\ge4$. Then $N_{\le}(h)$ is at most the least size
+of a strong blocking set containing $p$ independent lines,
+with equality if $b=0$ or $1$. The next six dimensions give
+\[
+\begin{array}{c|rrrrrr}
+h &5&6&7&8&9&10\\ \hline
+N(h)&13&15&20&24&26&29\\
+L(h)&8&10&12&12&14&16\\
+N_{\le}(h)&13&15&20&24&27&30\\
+N_{=}(h)&13&16&20&24&27\text{--}28&30
+\end{array}
+\]
+At minimum pool size in dimensions nine and ten the best possible
+factor limits are respectively 16 and 18.
+\end{theorem}
+
+Thus the two original minima hold together in dimensions five
+through eight. In dimension six the requirement of one common
+factor count costs one more prime. In dimensions nine and ten
+even varying the count cannot recover the two separate minima.
+The proof below gives the constructions. Appendix~\ref{sec:jointproof}
+proves necessity, gives an exact rank test in every higher dimension
+and details the finite exclusions. We use the minimal lengths through
+dimension nine and the uniqueness in dimension six from
+\cite[Section 4]{CK}.
+
+\subsection*{Choosing the active columns}
+Split a strong blocking set into a spanning list $X$ of $h+c$
+active columns, $c$ even, and a remaining list $Y$ of helpers.
+Write $r_X(u),r_Y(u)$ for the ranks of the columns on each side
+annihilated by $u$. Put $W=\{uX:u\in\F^h\}$. Here $X$ is also
+the matrix with those columns. Use on the active vertices the
+pullback of any nonsingular alternating form on $\F^{h+c}/W$.
+Join each helper to a selection of active vertices whose columns
+sum to the helper column. The other edges are arbitrary.
+
+\begin{lemma}[Splitting the hyperplane basis]\label{lem:split}
+For $u\ne0$, one can read $uX$ extended by zeros with
+$2h+c-2i$ factors for every integer
+\[
+                 h-1-r_Y(u)\le i\le r_X(u).
+\]
+\end{lemma}
+\begin{proof}
+Choose a basis of $u^\perp$ with $i$ active columns and $h-1-i$
+helpers. Starting with a maximal independent active list and
+completing it by helpers gives the upper endpoint. While more
+helpers can enter, one outside the span of the chosen helpers
+can replace an active column by basis exchange. This reaches the
+lower endpoint.
+
+Omit the $i$ chosen active vertices and include the chosen helpers.
+The remaining active coordinate space surjects onto the quotient
+by $W$, since $W$ projects onto the omitted coordinates.
+Its restricted radical therefore consists precisely of the $u'X$
+vanishing on the omitted coordinates. The helper forms are
+independent on this radical by the basis choice. Pairing a kernel
+vector with the radical forces every helper entry to vanish.
+The remaining equations leave just the required line.
+\end{proof}
+
+For the optimum limit take $i\ge(c+p)/2$. For a constant count
+take $i=(c+p)/2$, which additionally requires enough helper rank.
+For zero in the constructions below take the first $L-1$ vertices
+in active-first order, with $L$ the desired factor limit. If this
+uses only active vertices the rank is at most $c$. If it takes
+$j$ helpers, nullity is at least $h-j$. In each use below the
+nullity is at least three.
+
+In particular, suppose the set contains $c$ odd circuits with
+independent spans. A circuit is a minimally dependent set. Extend
+bases of the circuits to an ambient basis from the set and include
+the last point of every circuit to obtain $X$. Each circuit has a
+zero under every evaluation, so $r_X(u)\ge c$. This gives the
+factor limit $2h-c$ for even $2\le c\le p$, including zero by the
+preceding count. Taking $c=p$ lines proves the sufficient direction.
+
+For the witnesses take $X$ to be the identity followed by $E$,
+low bit first. Put $P=(3,12)$ and $Q=(3,12,48,192)$. The last
+two rows keep the smallest pool.
+{\small
+\[
+\begin{array}{rrll}
+ h&n&E&Y\\ \hline
+ 5&13&P&7,9,22,26,29,31\\
+ 6&15&P&25,30,38,43,48,53,63\\
+ 6&16&3,12,20,44&25,31,37,43,50,58\\
+ 7&20&3,12,115,17&38,41,62,71,74,94,108,119,121\\
+ 8&24&Q&25,36,59,69,92,106,131,174,189,201,215,242\\
+ 9&27&Q&280,295,305,332,341,354,387,413,425,446,458,479,486,500\\
+ 9&28&Q&39,61,91,182,207,250,285,308,367,374,408,441,447,476,481\\
+10&30&Q&311,356,395,433,489,537,638,696,717,722,768,814,838,867,919,988\\
+ 9&26&P&102,120,146,190,213,239,325,346,364,375,388,423,447,462,497\\
+10&29&15,240&58,91,185,317,421,483,564,611,687,690,711,847,892,920,937,989,1009
+\end{array}
+\]}
+For each nonzero mask $u$ retain columns with even intersection
+with $u$ and row reduce. The combined rank is $h-1$ throughout.
+For $(h,n)=(6,15),(9,27),(9,26),(10,29)$ use the upper endpoint
+of the lemma. For the other six rows the interval always contains
+$(c+p)/2$. For example at $(7,20)$ the minimum ranks on the
+two sides are both three, so one omits three active vertices
+and adds three helpers. The supplement \texttt{pools.py} gives
+the fixed primes and selects a support for every mask. Its counts
+use $3ab$ for a pair of fixed primes $a,b$ as in \eqref{eq:match}.
+For instance, in dimension five the active primes and helpers are
+\[
+ (13,73,257,281,509,1361,1993),\qquad (3373,269,113,577,101,941).
+\]
 
 \section{The form and a ratio of central values}\label{sec:form}
 
@@ -1587,6 +1716,303 @@ For Section~\ref{sec:small} the script tests all 1023 hyperplanes
 and verifies the weight identities as linear relations over
 $\Q$. It applies the listed distance bounds to the seventeen rows.
 The external exclusions in the last rows are inputs.
+
+For the joint constructions, \texttt{pools.py} uses \texttt{counts.cpp}
+for the same lattice calculation at 1642 pair indices. It checks the
+active block and the helper evaluations, and tests every selected
+support. Edges among helpers can be arbitrary by the basis argument.
+The finite exclusions in Appendix~\ref{sec:jointproof} use
+\texttt{joint.cpp} and \texttt{pools.py}.
+
+\section{Proof of the joint bounds}\label{sec:jointproof}
+
+\subsection{An exact test for both costs}
+We first give a decision criterion valid even when there is no
+known classification of optimal codes. It tests a shortest blocking
+set using ranks, without searching through all sets of readings.
+
+For $h\ge8$ let $D$ run over the shortest strong blocking sets and
+split $D=X\sqcup Y$ with $X$ spanning. Write $a=|X|$, $W$ for
+its evaluation space and $w=uX$. Choose an alternating form $P$
+on $\F^a$ with radical $R\supseteq W$. For each helper $j\in Y$
+choose a functional $\lambda_j$ on $R$ extending $w\mapsto u d_j$,
+where $d_j$ is its column. Let $\lambda:\F^Y\to R^*$ have
+these columns. Choose one alternating form $B$ on $\ker\lambda$.
+
+For $u\ne0$ put $T=\operatorname{supp}w$, $J=\{j\in Y:u d_j=0\}$,
+$\lambda_J=\lambda|_{\F^J}$, and $P[T]=P|_{\F^T}$.
+Write $L=L(h)$. The conditions for the two tests are
+\begin{align}
+ R\cap\F^T\cap\bigcap_{j\in J}\ker\lambda_j&=\langle w\rangle,
+ & 2|T|-\operatorname{rank}P[T]&\le L,\label{eq:localpool}\\
+ \operatorname{rank}P+2\operatorname{rank}\lambda_J+
+ \operatorname{rank}(B|_{\ker\lambda_J})&\ge L-2 .
+ \label{eq:globalpool}
+\end{align}
+
+\begin{proposition}[Rank criterion]\label{prop:rankcost}
+For $h\ge8$, $N_{\le}(h)=N(h)$ exactly when some such data
+satisfy \eqref{eq:localpool} for all $u\ne0$. For $N_{=}(h)=N(h)$
+require also \eqref{eq:globalpool} for all $u\ne0$.
+\end{proposition}
+\begin{proof}
+In any realizing graph take the forced columns of Section~2.
+Minimal size rules out repetitions and zero columns. Restrict its
+form to the active space to obtain $P$. Split off a nonsingular
+complement to $R$ by subtracting active vectors from the helpers.
+On $R$ the helper pairings are the $\lambda_j$. The corrected helper
+form restricts to $B$ on $\ker\lambda$. Conversely, extend $B$
+arbitrarily to the helper space and use zero pairings with the
+nonsingular complement. This builds a graph.
+
+Only active vertices and $J$ are eligible for a reading of $w$.
+In their full form the radical supported on $T$ is the intersection
+in \eqref{eq:localpool}. The full rank is the left side of
+\eqref{eq:globalpool}. Indeed, after removing the nonsingular
+complement, a helper component must lie in $\ker\lambda_J$.
+Its pairing with this kernel must vanish, and this is sufficient
+to solve for the component in $R$, up to the annihilator of the
+helper forms. Counting dimensions gives the formula.
+
+Starting with $T$, one must kill every direction of the radical of
+$P[T]$ except $w$. Each added vertex kills at most one. Under the
+first condition in \eqref{eq:localpool}, the remaining eligible
+vertices supply independent forms killing exactly those directions.
+As in the hyperplane basis construction, the resulting kernel is
+the desired line. The least factor count is therefore
+$2|T|-\operatorname{rank}P[T]$. Every even count from this minimum up to the full
+rank plus two is possible. Split off a nonsingular complement to
+the line in the current support. If the full rank is larger, two
+of the remaining coordinate vectors, projected off this complement,
+pair nontrivially. Adding both preserves the line and raises the
+rank by two. This argument uses the original coordinate vertices,
+even when the full rank was computed after a change of basis.
+
+It remains to read zero. Write $t$ for the greatest active weight
+and $r$ for the rank of the active zero columns at a maximizing
+word. The argument of Section~3 gives $t+h-r\le L$, and applies
+once the nonzero readings are available. Choosing a functional
+equal to one on a basis of those zero columns and adding the
+maximizing functional gives two weights with sum at least $t+2r$.
+Hence
+\[
+ t=h+s,\quad 0\le s\le b,\qquad p+s\le r\le\lfloor t/2\rfloor .
+ \tag{*}
+\]
+Here $t\ge h$ since the support spans. In particular $a\ge h+p$.
+Also $a\le\sum_{j\ge0}\lfloor t/2^j\rfloor$. Indeed, off a
+maximum support the new maximum weight is at most $\lfloor t/2\rfloor$
+by the same two-word argument, and we may iterate.
+This sum is at most $h+L-4$ for $h\ge8$. For $8\le h\le15$ the
+upper estimates at $t=h+b$ are $15,18,22,25,22,25,31,34$,
+respectively, and for $h\ge16$ use $2(h+b)-1$.
+If $a\ge L-1$, any $L-1$ active vertices have rank at most
+$a-h\le L-4$. Otherwise augment all active vertices to $L-1$
+as above. There are enough vertices since every blocking set has
+at least $2h-1$ points by the weight inequalities in Lemma~4.2.
+\end{proof}
+
+\subsection{Lines forced by a maximum word}
+We now use (*) for any realizing pool at the optimal limit.
+For $b=0,1$ we prove that the forced columns contain $p$
+independent lines. In dimension ten we need only three. In the
+latter case we assume minimum pool size, so all columns are distinct.
+
+If $s=0$, use the support basis as coordinates. Every other
+active column has even weight, since it vanishes on the maximum
+word. Their coordinate supports are disjoint, since flipping one
+basis bit cannot increase the maximum. At least $p$ such columns
+are needed by (*). For $b=0,1$ they all have weight two. For
+$h=10$ at least three have weight two. These give the required lines.
+
+For $s>0$ let $U$ be the span of the active zero columns and
+choose $r$ of them as a basis. Group the $t$ support columns by
+their images modulo $U$. The distinct images span dimension
+$h-r$, and a functional takes value one on all of them. Thus any
+three different images are independent. In each group subtract
+a representative, leaving offsets $v\in\F^r$. Prescribe ones on
+the chosen zero basis except at a set $I$ and extend this functional
+arbitrarily. The signed sum of the evaluations on the support
+has absolute value at most
+\[
+                   t-2r+2|I|.
+\]
+Indeed the two complementary evaluations on the support both
+have at least $r-|I|$ additional ones. Each group's contribution
+is, up to sign,
+\[
+                 F_G(I)=\sum_{v\in G}(-1)^{|v|+v\cdot 1_I}.
+\]
+Here $|v|$ is weight. Averaging the square over extensions kills
+cross terms by distinctness of the images. If all images are
+independent we can also attain $\sum_G |F_G(I)|$.
+
+In the cases left, $t-2r$ is zero or one. At $I=\varnothing$
+every group is balanced, except for one group of odd size when
+$t$ is odd. Each pair group has difference of odd weight in $U$.
+These differences have disjoint supports. Indeed, toggling one
+basis bit makes each affected pair contribute magnitude two.
+For even $t$ two such pairs violate the square bound. For odd
+$t$ two would exhaust the square bound together with the odd
+group. These three contributions can be aligned, giving five
+instead of at most three. A unit pair difference gives a line
+with the corresponding zero basis column. Such lines are independent
+whenever the group images are independent.
+
+Suppose first $b=1$. Then $s=1$, $r=p+1$, $t=2r$. There are
+at least $p$ groups. With $p+1$ pairs all differences are units
+and we choose $p$ independent images. Otherwise there are $p-1$
+pairs and one group of four, with independent images. If all pair
+differences are units, flip any subset of these units. The pairs
+use the entire allowance, so the four-group sum vanishes for all
+these flips. By character orthogonality the even and odd offsets
+agree as multisets on the flipped positions. Matching them there
+gives an odd difference on the two remaining positions, hence
+one further independent line.
+
+The only other possibility has one pair difference of weight
+three and $p-2$ unit differences. Flipping any subset of the
+units and at most one of the three remaining positions again
+forces balance in the four-group. Fixing one of the three positions,
+orthogonality now matches opposite parities on the units and that
+position. We obtain a unit difference at some other position $j$
+of the three. There are no further active zero columns beyond
+the chosen basis. In fact for no flip or any one flip, the pair
+signs can be chosen to reach weight $t$ using just the support
+and this basis. An extra zero column must therefore vanish on all
+these assignments, which span $U^*$. Now flip $j$ alone, orient
+the affected pair to give two ones and choose the four-group sign
+so the two offsets differing at $j$ both give zero. This is again
+a maximum word. Its $r$ zeros contain a line, contrary to (*).
+This finishes the necessity proof for $b=1$.
+
+For $h=10$, first take $s=1$. Then $r=5$ and $t=11$.
+Six groups give five unit pairs and a singleton. Among five groups
+there are either four pairs and a triple, or three pairs, a
+four-group and a singleton. Four pairs must have unit differences.
+Three pairs suffice unless one difference has weight three.
+In that case the four-group argument just given supplies a third
+unit line. The singleton uses the extra one in the allowance.
+
+Finally $s=2$, $r=6$, $t=12$. With at least five groups we have
+at least four pairs and at least three of their differences are
+units. For exactly four groups the images are independent.
+The sizes are $(2,2,2,6)$ or $(2,2,4,4)$.
+
+Suppose two pair differences have weight three. They partition
+the six positions into triples. Flipping at most one position in
+each triple spends the entire allowance on the pairs, so each
+four-group stays balanced. Write its even offsets as $0,a$ and
+odd ones as $v,w$. Single flips give $a_j=v_j+w_j$ over the
+integers, so $v,w$ have disjoint supports. If neither is a unit,
+they too partition the six positions into triples. Flip one
+position from each of $v,w$, choosing them in different pair
+triples. This makes all four signs agree, a contradiction.
+Thus a four-group has a unit difference at some position $j$.
+As in the $b=1$ case there are no extra active zeros, since no
+flip and every single flip can attain weight twelve. Flipping
+$j$ alone and orienting the affected pair to give two ones and
+the two offsets differing at $j$ to give two zeros yields a
+maximum word whose six zeros contain a line. This contradicts (*).
+
+For the remaining cases we give the enumeration in
+\texttt{joint.cpp}, function \texttt{groups}. If three pairs give
+units we are done. Otherwise permute the six positions so the
+pair differences are consecutive disjoint blocks, all singletons
+except possibly the last. For three pairs its size is three. For
+two pairs it is one, three or five. For each larger group include offset zero and choose all
+distinct remaining offsets so that exactly half have odd weight.
+Discard a group if its absolute sum plus those of the pairs
+exceeds $2|I|$ for any of the 64 masks. The numbers left for one
+larger group are respectively $153,610,88,30$.
+For every completion test the total allowance and rank six of
+the within-group differences. This rank is necessary since the
+support spans and the four images are independent. In every
+surviving case three distinct groups have unit differences at
+three distinct positions. This proves the claimed obstruction.
+
+\subsection{Excluding three independent lines}
+It remains to show that no minimal binary $[26,9]$ or $[29,10]$
+code contains three independent lines among its generator columns.
+We use finite exhaustion. Choose coordinates so the
+three lines occupy the last six basis directions in pairs. On each
+line the restriction is $000$ or one of the three weight-two words.
+Shortening on all nine positions leaves a code $G$ of dimension
+$d=h-6$ and length $l=3h-10$, with distance at least $h$. Both
+$(l,d)=(17,3),(20,4)$ meet the Griesmer bound
+$\sum_{j=0}^{d-1}\lceil h/2^j\rceil$. To recall the bound, deletion
+of the support of a minimum word of weight $w$ reduces dimension by
+one and leaves distance at least $\lceil w/2\rceil$ by the residual
+argument of Section~4. Iterate starting at $w\ge h$.
+In particular $G$ has no zero column.
+
+Write the weight at $u\ne0$ as $h+e(u)$ and let $E$ contain
+$e(u)$ copies of $u$. Its size is $l2^{d-1}-h(2^d-1)$, either
+five or ten. By summing the weights on the two sides of the
+hyperplane defined by $x\ne0$, its column multiplicity is
+\[
+       \frac{h-|E|+2\#\{u\in E:u\cdot x=1\}}{2^{d-1}} .
+\]
+Enumerate all multisets of this size on the nonzero $d$-bit masks
+and require nonnegative integral multiplicities. There are 49 and
+693 labelled possibilities. Applying every invertible change of
+basis to the following multisets covers them all. An exponent
+denotes repetition.
+\[
+\begin{array}{c|l|r|r|r}
+h&E&\text{candidate lines}&\text{first choices}&
+   \text{pairwise compatible triples}\\ \hline
+9&1^3,2,3&15552&2&20\\
+9&1^2,2,4,6&15552&3&91\\
+10&1^6,2^2,3^2&254976&12&423532\\
+10&1^4,2^2,4^2,6^2&179840&75&1758198\\
+10&1^2,2^2,4^2,8^2,15^2&145872&53&1255321
+\end{array}
+\]
+
+On the remaining $l$ coordinates each line gives a two-dimensional
+subspace of $\F^l/G$. Indeed a nonzero combination on the three
+lines cannot have zero coset, since its line weight is at most
+six. Represent cosets by clearing an information set of $G$.
+For a sum $z$ of nonzero cosets on $j$ different lines require
+every word in $z+G$ to have weight in
+$[h-2j,l+10-h-2j]$ by the two weight bounds. Also require each
+to meet every nonzero word of $G$. For two disjoint nonempty
+sets of lines the two cosets must meet word by word, since the
+line positions give no common one.
+
+The program first makes every unordered triple $a,b,a+b$ of
+distinct nonzero cosets passing the single-line tests. It takes
+one first choice per orbit under verified permutations preserving
+$G$, using swaps of equal columns and linear symmetries of the
+column multiset. The other two choices are unrestricted except
+for pairwise tests and are taken in either order once. This gives
+the last column. For every choice of one nonzero coset from each
+line, impose the three-line weight and intersection tests, including
+all three splits of one line against two. No triple survives.
+Thus three independent lines are impossible at either length.
+The upper constructions and the evenness of the factor limit now
+give the asserted values of $N_{\le}$ and the two tradeoffs.
+
+\subsection{The constant count in dimension six}
+The minimal $[15,6]$ code is unique up to equivalence by
+\cite[p.~13]{CK}. Use its generator there. For each of the
+$2^{15}$ choices of the active set $X$ retain only spanning
+sets with $|X|=6+c$, $c\ge2$ by (*). For every nonzero $u$ let
+$t_u$ be its active weight and $J$ its vanishing helpers.
+Three necessary tests are
+\[
+ t_u+6-r_X(u)\le10,\qquad 2t_u-c\le10,\qquad
+ c+|J|+r_Y(u)\ge8 .
+\]
+The first is the forced-column bound. The second uses
+$\operatorname{rank}P\le c$. For the third, on the full eligible
+space the radical contains at least $6-r_Y(u)$ active directions.
+A ten-factor reading needs rank at least eight. The function
+\texttt{six} in \texttt{pools.py} excludes every choice. This proves
+$N_{=}(6)=16$ and completes the proof of Theorem~\ref{thm:jointcost}.
+Whether 27 primes suffice at constant count in dimension nine
+remains open here.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,

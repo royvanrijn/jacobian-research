@@ -193470,12 +193470,12 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
               "locator": "Section 3, minimum pool theorem and systematic construction"
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Section 3.1, systematic strong blocking set"
             }
           ],
@@ -193549,12 +193549,12 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
               "locator": "Section 4, minimum factor count, maximum weight and paired triples"
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Sections 3.2 and 3.3, factor bound"
             }
           ],
@@ -193628,12 +193628,12 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
               "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "prop:small"
             }
           ],
@@ -193687,6 +193687,128 @@
           "canonical_source": "../unpublished/universal-binary-codes/main.tex",
           "state": "proved",
           "evidence": [],
+          "id": "COMB-UBC-SPLIT-BASIS",
+          "title": "Reading a hyperplane basis split between active columns and helpers",
+          "scope": "For a strong blocking set split into h+c spanning active columns with c even and the remaining helpers, use a nonsingular alternating form on the active quotient by the evaluation code. For each nonzero u, every i between h−1 minus the vanishing helper rank and the vanishing active rank gives a reading with 2h+c−2i factors.",
+          "proof_type": "written",
+          "verification_note": "Basis exchange realizes the full interval. Surjectivity onto the quotient after deletion and pairing with the restricted radical give the line. Zero is treated separately.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+              "locator": "Section 4, lem:split, and the odd circuit construction"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-POOL-RANK-TEST",
+          "title": "Rank criterion for simultaneous attainment on a shortest blocking set",
+          "scope": "For h≥8 both minima hold together exactly when a shortest strong blocking set admits a spanning active part, an alternating form and helper extensions satisfying (18) for every nonzero mask. A constant optimal count also requires (19) for one common alternating form on the helper kernel. Both tests include a zero reading by the maximum-weight bound.",
+          "proof_type": "written",
+          "verification_note": "First kill all but one direction of the support radical. Pairs of eligible vertices then raise the rank two at a time. This is a finite decision test, without a numerical evaluation in every dimension.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+              "locator": "Appendix C.1, prop:rankcost, including the zero reading and (*)"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/joint.cpp",
+          "artifact_hash": "sha256:13818a069eb71d25bb14cc648cd46a3da9a91677e12d66edb5b11a2409b8174b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/joint.cpp"
+          ],
+          "id": "COMB-UBC-THREE-LINES",
+          "title": "Exclusion of three independent lines at lengths 26 and 29",
+          "scope": "No generator of a binary minimal [26,9] or [29,10] code has three triples of columns of the form x,y,x+y with the six generating vectors independent.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal finite proof. Griesmer equality and excess multiplicities give 49 and 693 labelled cases. Five representatives lead to 3437162 pairwise compatible triples after first-line reduction. Every triple fails the remaining tests.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+              "locator": "Appendix C.3, the shortening and coset enumeration"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/pools.py",
+          "artifact_hash": "sha256:eae37a4e6a548c12d06d4847e883352ce87c192563c63b41e0299cd4a256a6ed",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/pools.py",
+            "../unpublished/universal-binary-codes/joint.cpp",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-UBC-JOINT-COSTS",
+          "title": "Jointly optimal fixed primes and factor limits through dimension ten",
+          "scope": "For h≥4 the least pool at the optimal limit is bounded above by the least size of a strong blocking set containing 2 floor(h/4) independent lines, with equality for h congruent to 0 or 1 modulo 4. For dimensions 5–10 the least sizes at that limit are 13,15,20,24,27,30. Requiring equality for each reading gives 13,16,20,24,27 or 28,30. On the smallest pools at nine and ten the least limits are 16 and 18.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+              "locator": "Section 4, thm:jointcost and the ten constructions, Appendix C.2–C.4 for necessity"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+              "sha256": "40d62023fb70da63c854d5b0b97fea2be5f2471a7414e6905bf6c26c4708513b",
+              "locator": "Joint pool size and number of factors, imported lengths and uniqueness"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/joint.cpp",
+              "sha256": "13818a069eb71d25bb14cc648cd46a3da9a91677e12d66edb5b11a2409b8174b"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [],
           "id": "COMB-BINARY-COMPLEMENT-MARKER",
           "title": "A complement marker for minimal binary codes",
           "scope": "For every minimal binary linear [n,k] code C with k at least one, adjoining the all-ones vector to (C,0) gives an [n+1,k+1] code of distance at least k. Thus m(k,2) ≥ n₂(k+1,k)−1 for the ordinary shortest length n₂.",
@@ -193695,7 +193817,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Section 4, lem:marker, both weight inequalities and the extra coordinate"
             }
           ]
@@ -193722,7 +193844,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Section 4, prop:marker, the length-32 polynomial and the even subcodes at lengths 29 and 35"
             }
           ],
@@ -193756,12 +193878,12 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Section 4, The remaining rows, conditional on the specified ordinary distance exclusions"
             },
             {
               "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-              "sha256": "0675c8195e837fccab8f26c5b98a05496091b6a144284a67fd1c8d41bce7af1b",
+              "sha256": "40d62023fb70da63c854d5b0b97fea2be5f2471a7414e6905bf6c26c4708513b",
               "locator": "Minimal lengths and the complement coset, all seventeen input rows and the external assumptions"
             }
           ],
@@ -193995,7 +194117,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
             }
           ],
@@ -194028,7 +194150,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
             }
           ],
@@ -194058,7 +194180,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
             }
           ]
@@ -196350,7 +196472,7 @@
         {
           "node": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
           "kind": "mathematical",
-          "question": "For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?",
+          "question": "Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.",
           "source": "combinatorics/THETA_UNIVERSAL_POOLS.md"
         }
       ],
@@ -196372,7 +196494,7 @@
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
-        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.",
+        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17."
@@ -566304,12 +566426,12 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
             "locator": "Section 1, simplex test, matching row and adjugate"
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "lem:simplex"
           }
         ]
@@ -566326,12 +566448,12 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
             "locator": "Section 2, active vertices and annihilators"
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "lem:force"
           }
         ]
@@ -566339,7 +566461,7 @@
       {
         "id": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
         "title": "Pool size at the optimal constant number of prime factors",
-        "scope": "For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?",
+        "scope": "Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.",
         "topic": "combinatorics",
         "kind": "gap",
         "status": "open",
@@ -566350,11 +566472,16 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
             "locator": "Sections 4–5 and the final question in Section 7"
+          },
+          {
+            "path": "../unpublished/universal-binary-codes/main.tex",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+            "locator": "Theorem 4.4 and Appendix C, constant count at nine and the general test"
           }
         ],
-        "next_action": "For h=5 constrain the possible partitions of a minimum strong blocking set into active and inactive vertices using the rank and support bounds of Section 4."
+        "next_action": "At h=9 restrict to sets of size 27 containing four independent lines. Test the active ranks and the full eligible rank of Appendix C.1, allowing repeated forced columns or a zero column if possible. For higher dimensions use the line criterion and the general rank test on shortest blocking sets."
       },
       {
         "id": "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
@@ -566740,7 +566867,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "Sections 5 and 7, A.1, A.3 and Appendix B"
           }
         ],
@@ -566758,7 +566885,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "prop:theta, Section 5"
           }
         ]
@@ -566775,7 +566902,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "thm:ordinary, equation (6) and Appendix A"
           }
         ]
@@ -566792,7 +566919,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "thm:graph, Sections 2 and 6"
           }
         ]
@@ -566809,7 +566936,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "thm:main, Sections 1–3"
           }
         ]
@@ -567321,7 +567448,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
           }
         ]
@@ -567338,7 +567465,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
           }
         ]
@@ -567435,7 +567562,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+            "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
             "locator": "Section 4, proof of Lemma 4.2, the support and zero columns"
           },
           {
@@ -873135,7 +873262,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "locator": "Section 1, simplex test, matching row and adjugate"
         },
         "assessment": "Matching expansion, the adjugate of an odd alternating matrix and uniformity of the fresh adjacency column."
@@ -873150,7 +873277,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "locator": "Section 2, active vertices and annihilators"
         },
         "assessment": "Every nonzero row generates the restricted kernel. Active adjacency functionals vanish by linearity."
@@ -873167,7 +873294,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "locator": "Section 3, minimum pool theorem and systematic construction"
         },
         "assessment": "Recover a strong blocking set from every realizing graph and realize a systematic set with no additional basis primes."
@@ -873184,7 +873311,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "locator": "Section 4, minimum factor count, maximum weight and paired triples"
         },
         "assessment": "Maximum weight controls the number of inactive constraints. The probabilistic construction attains the even rounding in every dimension."
@@ -873202,7 +873329,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
         },
         "assessment": "Finite hyperplane weights, odd-subset counts and explicit alternating matrices prove the small minima. The two example pools are checked separately."
@@ -873452,7 +873579,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "prop:theta, Section 5"
         },
         "assessment": "The two packets and their stabilizers give the class sum divided by the unit index. Taking the ratio removes both the absolute normalization and the common norm."
@@ -873471,7 +873598,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "thm:ordinary, equation (6) and Appendix A"
         },
         "assessment": "The translated symbols are normalized at −3. Matching degrees remove the missing integral factor in rational divisibility. Local errors are bounded in order in the tower and retained in (16) at augmentation. This route needs no small-conductor absolute BSD calculation."
@@ -873491,7 +873618,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "thm:graph, Sections 2 and 6"
         },
         "assessment": "The reference at −3 supplies base vanishing. Transposition lines give one alternating matrix, and the cocycle image over the residual field supplies uniform lifts after adjoining roots of unity."
@@ -873506,7 +873633,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "thm:main, Sections 1–3"
         },
         "assessment": "Standalone argument in Sections 2–3. The matching expansion forces a full subspace of rows, hence a strong blocking set. The maximum weight bound and paired triples attain the separate factor optimum. The auxiliary prime is absent from the model readings."
@@ -873963,7 +874090,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
         },
         "assessment": "Vanishing at the reference twist and the transverse local conditions produce the single-prime basis and its localization matrix. Reciprocity makes the matrix symmetric with zero diagonal."
@@ -873981,7 +874108,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
         },
         "assessment": "Restrict the single-prime classes to quadratic characters over the cubic field. Their pairwise products remain nontrivial by the joint image in Section 6.2. Complete a ninth moment on products of balanced prime generators using ray periodicity."
@@ -873996,7 +874123,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
         },
         "assessment": "Forbid edges within the fixed set. Every equal-sided matching is then crosswise, with the factor 3 determined by the parity of the order. The prime law applies one column at a time."
@@ -874012,7 +874139,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
         },
         "assessment": "The possible second components form the radical of the restricted form. The kernel of projection has dimension a−rank N."
@@ -874028,7 +874155,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
         },
         "assessment": "Apply the two-variable estimate after fixing all but the endpoints of one moving edge. The other weights separate, and finite sign expansion gives the law."
@@ -874129,7 +874256,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "Section 4, lem:marker"
         },
         "assessment": "Append a zero coordinate and adjoin the vector of all ones. The added bit distinguishes the two cosets and compensates for the possible weight k−1 in the complement."
@@ -874144,7 +874271,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "Section 4, prop:marker"
         },
         "assessment": "Use dual-weight nonnegativity in dimension eleven. In even dimension apply quadratic sign sums to the even subcode, treating its possible zero column separately. Test the length-29 columns in all hyperplanes."
@@ -874159,7 +874286,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "Section 4, prop:marker, dimension ten"
         },
         "assessment": "Specialize the weight proof and the explicit hyperplane witness to dimension ten."
@@ -874174,10 +874301,82 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "locator": "Section 4, The remaining rows"
         },
         "assessment": "This is an implication from the two stated distance inputs. Parity extension and shortening reduce dimensions thirteen and fourteen to length 41. The residual at weight seventeen reduces dimension seventeen to length 35."
+      },
+      {
+        "id": "RULE-COMB-UBC-SPLIT-BASIS",
+        "premises": [
+          "COMB-THETA-SIMPLEX-TEST",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-SPLIT-BASIS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+          "locator": "Section 4, lem:split"
+        },
+        "assessment": "Omit the active part of the hyperplane basis and include its helper part. The kernel determines the reading independently of helper edges."
+      },
+      {
+        "id": "RULE-COMB-UBC-POOL-RANK-TEST",
+        "premises": [
+          "COMB-THETA-FORCED-COLUMNS",
+          "COMB-THETA-SIMPLEX-TEST",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-THETA-MINIMUM-FACTORS",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-POOL-RANK-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+          "locator": "Appendix C.1, prop:rankcost"
+        },
+        "assessment": "The full eligible matrix gives the upper rank. The radical on the requested support gives the least count. A bound on active length supplies zero."
+      },
+      {
+        "id": "RULE-COMB-UBC-THREE-LINES",
+        "premises": [
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-UBC-THREE-LINES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+          "locator": "Appendix C.3, from the weight bounds through all three coset splits"
+        },
+        "assessment": "Shorten on nine columns and exhaust the shortened codes and extensions by three lines. Every orbit identification uses a checked coordinate permutation."
+      },
+      {
+        "id": "RULE-COMB-UBC-JOINT-COSTS",
+        "premises": [
+          "COMB-UBC-SPLIT-BASIS",
+          "COMB-UBC-POOL-RANK-TEST",
+          "COMB-UBC-THREE-LINES",
+          "COMB-THETA-FORCED-COLUMNS",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-THETA-MINIMUM-FACTORS",
+          "COMB-BINARY-MINIMAL-TEN"
+        ],
+        "conclusion": "COMB-UBC-JOINT-COSTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+          "locator": "Section 4, thm:jointcost, and Appendix C"
+        },
+        "assessment": "The maximum active word forces independent lines in the stated cases. The shortening exclusion prevents joint attainment at nine and ten. Basis exchange constructs the upper bounds. The unique dimension-six generator gives the constant-count obstruction."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1025952,16 +1026151,17 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Section 4 and Table 2 on small binary minimal lengths. The paper also gives its own elementary proofs for three and four.",
+          "verification_basis": "Read Section 4 and Table 2. Theorem 4.4 uses the shortest lengths at dimensions 5–9 and the uniqueness in dimension 6. The generator on page 13 was transcribed and checked. The external classification was not repeated.",
           "uses": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "locator": "bibitem CK Section 4, Table 2 and the generator on page 17",
-              "role": "context",
+              "locator": "bibitem CK Section 4, Table 2, uniqueness and generator on page 13 and generator on page 17",
+              "role": "mathematical_input",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA",
                 "COMB-BINARY-MARKED-WEIGHTS",
-                "COMB-BINARY-MARKER-TABLE"
+                "COMB-BINARY-MARKER-TABLE",
+                "COMB-UBC-JOINT-COSTS"
               ]
             },
             {
@@ -1026349,6 +1026549,32 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-MARKER-TABLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-UBC-BARTOLI-BORELLO",
+          "title": "Small Strong Blocking Sets by Concatenation",
+          "citation": "Daniele Bartoli and Martino Borello, arXiv:2109.00584v2 (2023).",
+          "identifiers": {
+            "arxiv": "2109.00584"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2109.00584"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 2.2, outer minimum to maximum weight ratio greater than (q−1)/q and a minimal inner code. This gives examples with independent lines.",
+          "uses": [
+            {
+              "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+              "locator": "Joint pool size and number of factors, Theorem 2.2",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-JOINT-COSTS"
               ]
             }
           ]
@@ -1038784,7 +1039010,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
               "locator": "Proposition 4.3, the cases of lengths 28 and 29"
             }
           ],
@@ -1406217,7 +1406443,7 @@
         },
         {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e28efece5754e53f93495d5f4789e4d597bd5c66f6fd16d7511bc3c05daec8bd",
+          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
           "claims": [
             "COMB-THETA-SIMPLEX-TEST",
             "COMB-THETA-FORCED-COLUMNS",
@@ -1406226,7 +1406452,11 @@
             "COMB-THETA-SMALL-OPTIMA"
           ],
           "dependencies": [
-            "COMB-THETA-RADO"
+            "COMB-THETA-RADO",
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-POOL-RANK-TEST",
+            "COMB-UBC-THREE-LINES",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "gaps": [
             "GAP-COMB-THETA-COMMON-WIDTH-POOL"
@@ -1406235,7 +1406465,7 @@
             {
               "locator": "Lemma (simplex test).** For odd $S$ let $w_S$ be supported on $S$, with",
               "kind": "lemma",
-              "line": 52,
+              "line": 54,
               "title": "Lemma (simplex test).** For odd $S$ let $w_S$ be supported on $S$, with",
               "nodes": [
                 "COMB-THETA-SIMPLEX-TEST"
@@ -1406245,7 +1406475,7 @@
             {
               "locator": "Lemma (columns forced by the rows).** At every active vertex $i$,",
               "kind": "lemma",
-              "line": 86,
+              "line": 88,
               "title": "Lemma (columns forced by the rows).** At every active vertex $i$,",
               "nodes": [
                 "COMB-THETA-FORCED-COLUMNS"
@@ -1406255,7 +1406485,7 @@
             {
               "locator": "Theorem (minimum pool).** For $h\\ge3$,",
               "kind": "theorem",
-              "line": 113,
+              "line": 115,
               "title": "Theorem (minimum pool).** For $h\\ge3$,",
               "nodes": [
                 "COMB-THETA-MINIMUM-POOL"
@@ -1406265,7 +1406495,7 @@
             {
               "locator": "Theorem (minimum factor count).** For every $h\\ge2$,",
               "kind": "theorem",
-              "line": 157,
+              "line": 159,
               "title": "Theorem (minimum factor count).** For every $h\\ge2$,",
               "nodes": [
                 "COMB-THETA-MINIMUM-FACTORS"
@@ -1406275,7 +1406505,7 @@
             {
               "locator": "Proposition (small dimensions).** The following numbers include a",
               "kind": "proposition",
-              "line": 240,
+              "line": 242,
               "title": "Proposition (small dimensions).** The following numbers include a",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA"
@@ -1406284,7 +1406514,7 @@
             }
           ],
           "role": "proof",
-          "explanation": "Sharp universal pool size and factor count in the one-prime model with small examples and the joint optimization question."
+          "explanation": "Exact separate minima, first four joint examples and the higher-dimensional line test, bounds and remaining questions from the paper."
         },
         {
           "path": "combinatorics/replay/check_theta_universal_pools.py",
@@ -1406468,7 +1406698,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "9eb354114fc3e94fcec731340d549de729dbe698720bc891d6072b583e76359c",
+          "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406487,7 +1406717,11 @@
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
-            "COMB-BINARY-MINIMAL-SPANS"
+            "COMB-BINARY-MINIMAL-SPANS",
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-POOL-RANK-TEST",
+            "COMB-UBC-THREE-LINES",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406502,7 +1406736,7 @@
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 97,
+              "line": 100,
               "title": "Uniform words and optimal costs",
               "nodes": [
                 "COMB-UBC-UNIVERSAL"
@@ -1406512,7 +1406746,7 @@
             {
               "locator": "thm:graph",
               "kind": "theorem",
-              "line": 185,
+              "line": 191,
               "title": "Arithmetic graph",
               "nodes": [
                 "COMB-UBC-MATCHINGS"
@@ -1406522,7 +1406756,7 @@
             {
               "locator": "lem:simplex",
               "kind": "lemma",
-              "line": 218,
+              "line": 224,
               "title": "A test using the simplex code",
               "nodes": [
                 "COMB-THETA-SIMPLEX-TEST"
@@ -1406532,7 +1406766,7 @@
             {
               "locator": "lem:force",
               "kind": "lemma",
-              "line": 241,
+              "line": 247,
               "title": "Forced columns",
               "nodes": [
                 "COMB-THETA-FORCED-COLUMNS"
@@ -1406542,7 +1406776,7 @@
             {
               "locator": "prop:small",
               "kind": "proposition",
-              "line": 365,
+              "line": 371,
               "title": "prop:small",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA"
@@ -1406552,7 +1406786,7 @@
             {
               "locator": "lem:marker",
               "kind": "lemma",
-              "line": 450,
+              "line": 456,
               "title": "lem:marker",
               "nodes": [
                 "COMB-BINARY-COMPLEMENT-MARKER"
@@ -1406562,7 +1406796,7 @@
             {
               "locator": "prop:marker",
               "kind": "proposition",
-              "line": 481,
+              "line": 487,
               "title": "prop:marker",
               "nodes": [
                 "COMB-BINARY-MARKED-WEIGHTS"
@@ -1406570,9 +1406804,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "thm:jointcost",
+              "kind": "theorem",
+              "line": 631,
+              "title": "Joint costs",
+              "nodes": [
+                "COMB-UBC-JOINT-COSTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:split",
+              "kind": "lemma",
+              "line": 668,
+              "title": "Splitting the hyperplane basis",
+              "nodes": [
+                "COMB-UBC-SPLIT-BASIS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "prop:theta",
               "kind": "proposition",
-              "line": 702,
+              "line": 831,
               "title": "Theta normalization",
               "nodes": [
                 "ARITH-UBC-THETA-RATIO"
@@ -1406582,7 +1406836,7 @@
             {
               "locator": "thm:ordinary",
               "kind": "theorem",
-              "line": 752,
+              "line": 881,
               "title": "Ordinary comparison",
               "nodes": [
                 "ARITH-UBC-ORDINARY-RATIO"
@@ -1406592,7 +1406846,7 @@
             {
               "locator": "thm:minors",
               "kind": "theorem",
-              "line": 867,
+              "line": 996,
               "title": "Simultaneous minors",
               "nodes": [
                 "COMB-UBC-MINORS"
@@ -1406602,7 +1406856,7 @@
             {
               "locator": "prop:profiles",
               "kind": "proposition",
-              "line": 913,
+              "line": 1042,
               "title": "Selmer dimensions",
               "nodes": [
                 "COMB-UBC-SELMER-PROFILES"
@@ -1406612,7 +1406866,7 @@
             {
               "locator": "lem:edges",
               "kind": "lemma",
-              "line": 972,
+              "line": 1101,
               "title": "Two moving vertices",
               "nodes": [
                 "COMB-UBC-TWO-VERTICES"
@@ -1406622,20 +1406876,30 @@
             {
               "locator": "thm:joint",
               "kind": "theorem",
-              "line": 1043,
+              "line": 1172,
               "title": "Joint density",
               "nodes": [
                 "COMB-UBC-JOINT-DENSITY"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:rankcost",
+              "kind": "proposition",
+              "line": 1753,
+              "title": "Rank criterion",
+              "nodes": [
+                "COMB-UBC-POOL-RANK-TEST"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "manuscript",
-          "explanation": "Standalone paper on universal binary codes, minimal length bounds, simultaneous minors and Selmer dimensions, with a joint prime law for a common bound."
+          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, simultaneous minors and Selmer dimensions, with a distribution law at a common bound."
         },
         {
           "path": "../unpublished/universal-binary-codes/paper.pdf",
-          "sha256": "4fcbf4a253960bdc16107028952fdfeb2f76c42284af65d77d370139405e0a03",
+          "sha256": "2ac3a25582f51652210d4df159ab3801b78b8a81a5f0c317651383f6cec5bc5c",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406654,7 +1406918,11 @@
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
-            "COMB-BINARY-MINIMAL-SPANS"
+            "COMB-BINARY-MINIMAL-SPANS",
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-POOL-RANK-TEST",
+            "COMB-UBC-THREE-LINES",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406665,11 +1406933,11 @@
           "gaps": [],
           "statements": [],
           "role": "manuscript",
-          "explanation": "Compiled manuscript with the same statements as the source."
+          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, simultaneous minors and Selmer dimensions, with a distribution law at a common bound."
         },
         {
           "path": "../unpublished/universal-binary-codes/source.zip",
-          "sha256": "9501064e66cc5c3b7a51e73a67c880a0c4a6afca742bff9e6fb8235ff362e16e",
+          "sha256": "e21c5481ece22c3fbe02516787e99961cd962f696c5377c4b0712163ca16bf22",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1406688,7 +1406956,11 @@
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
-            "COMB-BINARY-MINIMAL-SPANS"
+            "COMB-BINARY-MINIMAL-SPANS",
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-POOL-RANK-TEST",
+            "COMB-UBC-THREE-LINES",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "dependencies": [
             "CERT-UBC-431-FINITE",
@@ -1406699,7 +1406971,7 @@
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Clean-build source archive with both computation scripts and reproduction notes."
+          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, simultaneous minors and Selmer dimensions, with a distribution law at a common bound."
         },
         {
           "path": "../unpublished/universal-binary-codes/verify.py",
@@ -1406717,10 +1406989,11 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/metadata.json",
-          "sha256": "9e2e3d20cb6b474475edcc23792d2c2278b79d0671d615c2a0d2d01603463e1b",
+          "sha256": "04e367ad371733be38e173aa91ff649ef9d3437b3c8d0d44533ba6333161388d",
           "claims": [],
           "dependencies": [
-            "COMB-UBC-UNIVERSAL"
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "gaps": [],
           "statements": [],
@@ -1406729,10 +1407002,11 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/README.md",
-          "sha256": "47a28eb969a51cfb43ae16021c030b9766598ecbd3b338f4a6c23465961e2b80",
+          "sha256": "921bfa626b97027a4baad91605d114dedd24f7a42c53c5936782fe7adc218117",
           "claims": [],
           "dependencies": [
-            "COMB-UBC-UNIVERSAL"
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "gaps": [],
           "statements": [],
@@ -1406741,12 +1407015,13 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-          "sha256": "0675c8195e837fccab8f26c5b98a05496091b6a144284a67fd1c8d41bce7af1b",
+          "sha256": "40d62023fb70da63c854d5b0b97fea2be5f2471a7414e6905bf6c26c4708513b",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
             "COMB-BINARY-MARKED-WEIGHTS",
-            "COMB-BINARY-MARKER-TABLE"
+            "COMB-BINARY-MARKER-TABLE",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "gaps": [],
           "statements": [],
@@ -1406755,10 +1407030,11 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/REPRODUCE.md",
-          "sha256": "c649fef466958e5ab5420b2aa9c7e2d91f771906cf293cfe039c1841965cba6e",
+          "sha256": "273b6be73b8d9477177f54d39d86d61085466fc1c158050564a1dfe14bbd143a",
           "claims": [],
           "dependencies": [
-            "COMB-UBC-UNIVERSAL"
+            "COMB-UBC-UNIVERSAL",
+            "COMB-UBC-JOINT-COSTS"
           ],
           "gaps": [],
           "statements": [],
@@ -1407270,6 +1407546,31 @@
           "gaps": [],
           "statements": [],
           "explanation": "Root permutations, complex planes and compression spectra, pure and balanced angle counts, and Gaussian lines on actual shells."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/pools.py",
+          "sha256": "eae37a4e6a548c12d06d4847e883352ce87c192563c63b41e0299cd4a256a6ed",
+          "claims": [
+            "COMB-UBC-JOINT-COSTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "The ten explicit prime pools, all readings, the arithmetic pair checks and the dimension-six exclusion using the unique code."
+        },
+        {
+          "path": "../unpublished/universal-binary-codes/joint.cpp",
+          "sha256": "13818a069eb71d25bb14cc648cd46a3da9a91677e12d66edb5b11a2409b8174b",
+          "claims": [
+            "COMB-UBC-THREE-LINES",
+            "COMB-UBC-JOINT-COSTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Maximum-word group tests at ten and the three-line exclusions by shortening at nine and ten."
         }
       ]
     },
@@ -1424099,13 +1424400,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference thm:minors at line 1052",
+          "locator": "proof of thm:joint; reference thm:minors at line 1181",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1050",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1179",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1424113,13 +1424414,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference lem:edges at line 1057",
+          "locator": "proof of thm:joint; reference lem:edges at line 1186",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-TWO-VERTICES",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:edges",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1050",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1179",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1424127,13 +1424428,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:minors; reference thm:graph at line 888",
+          "locator": "proof of thm:minors; reference thm:graph at line 1017",
           "conclusion": "COMB-UBC-MINORS",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MATCHINGS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:graph",
-          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:880",
+          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:1009",
           "routes": [
             "RULE-COMB-UBC-MINORS"
           ]

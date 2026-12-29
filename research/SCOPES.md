@@ -129997,7 +129997,7 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 
-In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
 
 Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 
@@ -130470,6 +130470,62 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Direct counts for all 64 entries of the dimension-three table and all 300 pairs of the dimension-four example. The 256 readings of the latter use six-vertex determinants and the matching rule. Internal checks only.
+
+### COMB-UBC-SPLIT-BASIS
+
+[Reading a hyperplane basis split between active columns and helpers](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For a strong blocking set split into h+c spanning active columns with c even and the remaining helpers, use a nonsingular alternating form on the active quotient by the evaluation code. For each nonzero u, every i between h−1 minus the vanishing helper rank and the vanishing active rank gives a reading with 2h+c−2i factors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Basis exchange realizes the full interval. Surjectivity onto the quotient after deletion and pairing with the restricted radical give the line. Zero is treated separately.
+
+### COMB-UBC-POOL-RANK-TEST
+
+[Rank criterion for simultaneous attainment on a shortest blocking set](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For h≥8 both minima hold together exactly when a shortest strong blocking set admits a spanning active part, an alternating form and helper extensions satisfying (18) for every nonzero mask. A constant optimal count also requires (19) for one common alternating form on the helper kernel. Both tests include a zero reading by the maximum-weight bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** First kill all but one direction of the support radical. Pairs of eligible vertices then raise the rank two at a time. This is a finite decision test, without a numerical evaluation in every dimension.
+
+### COMB-UBC-THREE-LINES
+
+[Exclusion of three independent lines at lengths 26 and 29](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** No generator of a binary minimal [26,9] or [29,10] code has three triples of columns of the form x,y,x+y with the six generating vectors independent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal finite proof. Griesmer equality and excess multiplicities give 49 and 693 labelled cases. Five representatives lead to 3437162 pairwise compatible triples after first-line reduction. Every triple fails the remaining tests.
+
+### COMB-UBC-JOINT-COSTS
+
+[Jointly optimal fixed primes and factor limits through dimension ten](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For h≥4 the least pool at the optimal limit is bounded above by the least size of a strong blocking set containing 2 floor(h/4) independent lines, with equality for h congruent to 0 or 1 modulo 4. For dimensions 5–10 the least sizes at that limit are 13,15,20,24,27,30. Requiring equality for each reading gives 13,16,20,24,27 or 28,30. On the smallest pools at nine and ten the least limits are 16 and 18.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.
 
 ### COMB-BINARY-COMPLEMENT-MARKER
 
@@ -131611,7 +131667,7 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
-- **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.
 
 Tracked obligations from the catalogue:
 
@@ -131619,7 +131675,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
-- **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count?](combinatorics/THETA_UNIVERSAL_POOLS.md)
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md)
 
 ## Formal verification
 

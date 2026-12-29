@@ -213,3 +213,29 @@ affine blocking sets, augmentation by the all-ones word, and the
 individual ordinary parameters. The comparison measures changes to
 one published table. It establishes no priority for the construction
 or the bounds.
+
+## Joint pool size and number of factors
+
+Reviewed 30 December 2026. Section 4 of Chubenko and Kurz,
+*Divisible minimal codes*, arXiv:2312.00885v3, gives the binary
+lengths for dimensions five through nine used in Theorem 4.4.
+In particular page 13 reports uniqueness for the minimal [15,6]
+code and displays the generator used in `pools.py`. We take these
+lengths and this classification as inputs. We have checked the
+transcribed generator but have not rerun their classification.
+The lower bound in dimension ten is Proposition 4.3. The two
+exclusions of three independent lines use the shorter residual
+codes in Appendix C.3 and do not require a list of the shortest
+dimension-nine or dimension-ten codes.
+
+For comparison, D. Bartoli and M. Borello, *Small Strong Blocking
+Sets by Concatenation*, arXiv:2109.00584v2, Theorem 2.2, concatenate
+an outer linear code over $\mathbb F_{q^k}$ with minimum to maximum
+nonzero weight ratio greater than $(q-1)/q$ and an inner minimal
+code of dimension $k$ over $\mathbb F_q$. The result is minimal.
+For $q=k=2$ the inner simplex code gives line blocks. An information
+set of the outer code provides independent lines. This supplies
+examples for the sufficient condition. It does not decide which
+shortest blocking sets have enough independent lines or which can
+realize prescribed reading sizes. We make no priority claim for the
+finite geometric exclusions or the general criteria.

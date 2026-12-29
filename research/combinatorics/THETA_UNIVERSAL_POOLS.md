@@ -13,10 +13,12 @@ at most $h$. Two different minima govern this construction.
   including the moving prime, is exactly $2\lceil3h/4\rceil$ for $h\ge2$.
   One common factor count works for every output coordinate.
 
-In dimension four both optima hold together. Nine fixed primes suffice for
+Both optima hold together in dimensions four through eight. At nine and
+ten, attaining the optimal factor limit costs one extra fixed prime. In
+dimension four nine fixed primes suffice for
 codes of arbitrary length, using just the test $c(n)\equiv8\pmod{16}$ at
 products of six distinct primes. In dimension three an optimal six-prime
-pool needs varying factor counts. Sections 5 and 6 give explicit primes.
+pool needs varying factor counts. Sections 5 and 6 give constructions.
 
 ## 1. The model and the simplex test
 
@@ -298,6 +300,45 @@ The kernel argument of Section 4 applies in both cases. Five vertices
 from the two triples alone have rank at most two and read zero. This
 gives all sixteen rows using five fixed primes per reading. $\square$
 
+### Higher dimensions
+
+The [paper](../../unpublished/universal-binary-codes/paper.pdf),
+Theorem 4.4 and Appendix C, distinguishes a bound on every factor
+count from a requirement of equality, also for zero.
+
+| $h$ | $N(h)$ | $L(h)$ | Fewest fixed primes at most $L(h)$ | Fewest at exactly $L(h)$ |
+|---:|---:|---:|---:|---:|
+| 5 | 13 | 8 | 13 | 13 |
+| 6 | 15 | 10 | 15 | 16 |
+| 7 | 20 | 12 | 20 | 20 |
+| 8 | 24 | 12 | 24 | 24 |
+| 9 | 26 | 14 | 27 | 27–28 |
+| 10 | 29 | 16 | 30 | 30 |
+
+At minimum pool size the least possible maxima in dimensions nine
+and ten are 16 and 18. A maximum word at the optimal limit would
+force three independent lines in the generator. Shortening on their
+nine columns and exhausting the cosets excludes this at both lengths.
+
+In general put $p=2\lfloor h/4\rfloor$. For $h\ge4$ a strong blocking
+set containing $p$ lines whose two-dimensional spans form a direct
+sum suffices for the optimal limit. Extend the lines to a spanning
+list of $h+p$ active columns. Each line supplies an independent
+vanishing column. Use the other columns as helpers. In a hyperplane
+basis omit the chosen active vertices and add the chosen helpers.
+Using at least $p$ active columns gives the limit, and using exactly
+$p$ gives a constant count when the vanishing helpers have enough
+rank. For $h\equiv0,1\pmod4$ the line condition is also necessary
+for joint attainment with varying counts. Proposition C.1 tests
+both versions on a shortest blocking set in every dimension $h\ge8$.
+
+The [prime lists and support selector](../../unpublished/universal-binary-codes/pools.py)
+cover all ten upper constructions. The [finite exclusions](../../unpublished/universal-binary-codes/joint.cpp)
+and the [replay instructions](../../unpublished/universal-binary-codes/REPRODUCE.md)
+give the tests and inputs. The shortest lengths in dimensions five
+through nine and uniqueness in dimension six use Chubenko and Kurz,
+Section 4, without repeating that classification.
+
 ## 6. Two explicit pools
 
 **Example (six primes).** Take data primes $(37,73,233)$ and auxiliary
@@ -367,5 +408,7 @@ These are finite internal checks. The matching theorem supplies the
 passage to coefficients and natural densities in general. The reduction
 to strong blocking sets and the factor bound are finite linear algebra.
 No priority, independent replay, formal verification or external review
-is claimed. For higher dimensions the least pool size subject to the
-constant optimal factor count is a separate extremal question.
+is claimed. In dimension nine can 27 primes give exactly 14 factors
+in every reading, or are 28 necessary? For dimensions at least eleven
+which shortest blocking sets attain the factor limit, and what pool
+size is required for a constant count?

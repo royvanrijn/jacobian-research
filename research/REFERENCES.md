@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3301 cited resources; 1231 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3302 cited resources; 1231 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-328 scoped comparisons name 891 DAG nodes, including 397 of 8856 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+328 scoped comparisons name 891 DAG nodes, including 397 of 8860 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1150,7 +1150,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Distinguishing Galois representations by their normalized traces](https://arxiv.org/pdf/1609.09724v1) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-FROBENIUS-TRACE-COMPARISON, ARITH-K3-AGREEMENT-DENSITY |
 | [Divisibility sequences for elliptic curves with complex multiplication](https://msp.org/ant/2008/2-2/ant-v2-n2-p04-p.pdf) | paper | source_read | [arithmetic/sources/streng-2008-cm-elliptic-divisibility.pdf](arithmetic/sources/streng-2008-cm-elliptic-divisibility.pdf) :: Main Theorem and Lemma 3.3 | 2 uses; ARITH-ABC-WEIGHTED-TANGENT-PRIME-MARK-PRIME-CM-INDEX-NORM, ARITH-ABC-WEIGHTED-TANGENT-RANK-ONE-FULL-CYCLOTOMIC-COSET-COUNT, EXT-ARITH-STRENG-CM-ELLIPTIC-PRIMITIVE-DIVISORS |
 | [Divisibilité de certaines fonctions arithmétiques](https://www.numdam.org/item/SDPP_1974-1975__16_1_A15_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; EXT-ARITH-LEHMER-CHEBOTAREV, EXT-ARITH-LEHMER-SERRE |
-| [Divisible minimal codes](https://arxiv.org/abs/2312.00885) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-BINARY-MARKED-WEIGHTS, COMB-BINARY-MARKER-TABLE, COMB-BINARY-MINIMAL-TEN, COMB-THETA-SMALL-OPTIMA |
+| [Divisible minimal codes](https://arxiv.org/abs/2312.00885) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-BINARY-MARKED-WEIGHTS, COMB-BINARY-MARKER-TABLE, COMB-BINARY-MINIMAL-TEN, COMB-THETA-SMALL-OPTIMA, COMB-UBC-JOINT-COSTS |
 | [Divisor-bounded multiplicative functions in short intervals](https://link.springer.com/article/10.1007/s40687-023-00376-0) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-FBS-FIXED-PRIME-PROJECTIONS, ARITH-FBS-POWER-FIRST-MOMENT, EXT-FBS-MANGEREL-L2-SHORT-INTERVALS |
 | [Divisor-bounded multiplicative functions in short intervals](https://arxiv.org/abs/2108.11401v2) | paper | source_read | [arithmetic/sources/mangerel-divisor-bounded-2108.11401v2.pdf](arithmetic/sources/mangerel-divisor-bounded-2108.11401v2.pdf) :: Lemma5.6 printedpp34-35 and its prime-number-theorem/partial-summation proof; Section1.3.1 for the distinction from pair correlations | 2 uses; ARITH-HECKE-DELTA-QUADRATIC-BANK-MASS, EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS, EXT-HECKE-MANGEREL-PRIME-MASS |
 | [DLMF Stirling expansion](https://dlmf.nist.gov/5.11.E1) | reference | citation_only | not retained; citation/application boundary recorded | 6 uses; FACTORIAL-SFC-BIVARIATE-SEPARATION-ALL-ORDERS, FACTORIAL-SFC-FIVE-TERM-WEIGHT-CANCELLATION, FACTORIAL-SFC-HOMOGENEOUS-TRINOMIAL-234, FACTORIAL-SFC-MIXED-COEFFICIENT-DECAY, FACTORIAL-SFC-ONE-PRIVATE-GEOMETRIC-WEIGHTS, FACTORIAL-SFC-RECIPROCAL-LIST-WINDOWS, FACTORIAL-SFC-SEPARATED-REPEATED-DEGREES, FACTORIAL-SFC-SEPARATION-SMALL-ENTRIES |
@@ -2937,6 +2937,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Small doubling and the Freiman-Ruzsa theorem](https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-3.pdf) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-QUADRATIC-PRINCIPAL-DIVISOR-LOG-HEIGHT |
 | [Small multiplicities in homogeneous cyclotomic values](https://hexagonmath.org/pdf/2612.02704v1#page=15) | preprint | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-RADICAL-LOG-LOSS, ARITH-ERDOS977-FULL-ORDER-QUANTITATIVE |
 | [Small snarks with large oddness](https://arxiv.org/pdf/1212.3641#page=14) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-SNARK-TRANSFER |
+| [Small Strong Blocking Sets by Concatenation](https://arxiv.org/abs/2109.00584) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-UBC-JOINT-COSTS |
 | [Smaller Collatz visitors at the original deadline](https://rstation.ai/problems/collatz/papers/207) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ESCAPE-DEADLINES, ARITH-COLLATZ-ESCAPE-FIBER, ARITH-COLLATZ-MEETING-FLOOR, ARITH-COLLATZ-MERGER-TEST, ARITH-COLLATZ-SEPARATED-WINDOWS, ARITH-COLLATZ-SIX-STEPS, ARITH-COLLATZ-TERNARY-DELAY |
 | [Smooth base change](https://stacks.math.columbia.edu/tag/0EYU) | reference | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-LEHMER-SMOOTH |
 | [Smooth finite normalization in the one-dicritical degree-six passports](https://github.com/alok/jacobian-two/blob/ded8e67fb47c155f83ec9bd68af6014499fc2d61/docs/one-dicritical-source-smoothness.md) | source | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES |

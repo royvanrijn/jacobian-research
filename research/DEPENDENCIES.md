@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24324 claim/source nodes, 19213 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23027.
+The graph contains 24328 claim/source nodes, 19217 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23031.
 
 The complete endpoint inventory contains 1186 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -14806,7 +14806,7 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 
-In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
 
 Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 
@@ -14849,6 +14849,10 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 | [COMB-THETA-MINIMUM-POOL](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-MINIMUM-FACTORS](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-SMALL-OPTIMA](combinatorics/THETA_UNIVERSAL_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SPLIT-BASIS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-POOL-RANK-TEST](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-THREE-LINES](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-JOINT-COSTS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-BINARY-COMPLEMENT-MARKER](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-BINARY-MARKED-WEIGHTS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-BINARY-MARKER-TABLE](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
@@ -14934,7 +14938,7 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 |---|---|---|---|---|---|
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
-| GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | For h>=5 determine the smallest universal pool if every matching reading must have exactly 2 ceil(3h/4) factors including the common moving prime. When is m(h,2) attainable at this constant factor count? | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
+| GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count. | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
@@ -15510,7 +15514,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (162 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (166 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
