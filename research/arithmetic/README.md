@@ -3632,6 +3632,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Multiplicativity of tautological projection on Siegel moduli | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
 | Torelli intersection with ordered complementary threefolds | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
 | Four ordered branches of the prime Hecke transform | Internal result | proved | [Source](TAUTOLOGICAL_HODGE_PAIRING.md) |
+| Multiplicativity on all powers of the universal abelian variety | Internal result | proved | [Source](UNIVERSAL_HODGE_PAIRING.md) |
+| Abel–Jacobi differences in the Gorenstein kernel, Speculation 53 P1 | Internal result | proved | [Source](UNIVERSAL_HODGE_PAIRING.md) |
 | The mixed Cassels–Tate block for every negative twist in the inert progression | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | Order-nine elements of the real quadratic tame kernel detect the mixed radical | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
 | An exact special-value test for rank zero and three-primary Sha of order nine | Internal result | proved | [Source](HECKE_THREE_PRIMARY_TWISTS.md) |
@@ -3690,7 +3692,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A compact period detecting the elliptic product in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 | Elliptic Noether–Lefschetz modularity in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 
-**Computed obligations:** 359 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 360 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3984,6 +3986,7 @@ Scope limits:
 - An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
 - For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.
 - A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
+- The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 
 Tracked obligations (computed states):
 
@@ -4244,6 +4247,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F).](PRESCRIBED_THREEFOLD_QUOTIENTS.md) — VERIFY-ARITH-THREEFOLD-QUOTIENTS
 - **verification / open:** [Review the genus-six primitive gluing orbits, incidence Jacobian, chart and sign multiplicities, binary bound, exceptional isogeny class and conditional Ceresa applications.](GENUS_SIX_COMPLEMENTARY_THREEFOLDS.md) — VERIFY-ARITH-G6-COMPLEMENTS
 - **verification / open:** [Independently audit the bounded transgression, harmonic lifts, dual K-types, compact dual vanishing and the two-factor Stokes argument. Check the genus-six stack conventions, excess at two and mixed prime degree discrepancy.](TAUTOLOGICAL_HODGE_PAIRING.md) — VERIFY-ARITH-HODGE-PAIRING
+- **verification / open:** [Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.](UNIVERSAL_HODGE_PAIRING.md) — VERIFY-ARITH-UNIVERSAL-HODGE
 - **mathematical / open:** [For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.](HECKE_THREE_PRIMARY_TWISTS.md) — GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY
 - **verification / open:** [Independently check the two conjugate divisor classes, projection quartic, nodal line law, ramified root lifts, starred return and simultaneous congruences. Audit the transfer to the unchanged positive-density family.](HECKE_KUMMER_TRACE.md) — VERIFY-ARITH-HECKE-KUMMER-431-TRACE
 - **verification / open:** [Independently audit the scalar reduction, the strict pullback and quotient at 27, both kernels on the Selmer plane and the obstruction at 81. Replay all three twists and the two pairs of rational points.](HECKE_TATE_FOURTEEN_TWISTS.md) — VERIFY-ARITH-HECKE-TATE-TWISTS

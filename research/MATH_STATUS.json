@@ -180602,6 +180602,56 @@
           "verification_note": "Internal CPython 3.12.3 replay compares all branch degrees at two and three with the degree quotient. The mixed-type discrepancy with the displayed Theorem 3 is separate from the scalar case."
         },
         {
+          "id": "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+          "title": "Multiplicativity on all powers of the universal abelian variety",
+          "state": "proved",
+          "scope": "For all g≥1, s≥0 over C, projection from the rational Chow ring of the stack X_g^s to its tautological ring defined by the top Hodge pairing is a Q-algebra homomorphism. Its kernel is the radical of the full pairing.",
+          "canonical_source": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+              "locator": "U1 (1), U5 and the replacement argument after (9)"
+            }
+          ],
+          "verification_note": "Internal written proof. Separate internal AI audits covered H3 and H5. The coefficient extension has two proofs. The finite fibre calculation supplies no analytic or geometric verification."
+        },
+        {
+          "id": "ARITH-ABEL-JACOBI-P1",
+          "title": "Abel–Jacobi differences in the Gorenstein kernel, Speculation 53 P1",
+          "state": "proved",
+          "scope": "For g≥2, n,s≥0 and any integral s by n matrix with zero row sums, the compact-type pullback of the generalized product with a common elliptic factor minus its universal projection belongs to K_{g,n} in degree g−1+s. More generally the same holds in the relevant degree for any cycle with tautological pullback.",
+          "canonical_source": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "checker": "arithmetic/check_universal_hodge_pairing.py",
+          "artifact_hash": "sha256:982bad005f0f1677b94b34293570fc5671df7c1405e51da5181d3af8040248ef",
+          "evidence": [
+            "arithmetic/check_universal_hodge_pairing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+              "locator": "U2 (2), test square (3) and graph comparison (10)"
+            }
+          ],
+          "verification_note": "Canning et al. v3, P1 only. No generation or nonvanishing conclusion. The CPython 3.12.3 check covers the vertical normalization at g=5, s=2, with 91 total ranks and 45 degree-eight tests."
+        },
+        {
           "id": "ARITH-HECKE-THREE-PRIMARY-MIXED",
           "title": "The mixed Cassels–Tate block for every negative twist in the inert progression",
           "state": "proved",
@@ -183599,6 +183649,12 @@
           "source": "arithmetic/TAUTOLOGICAL_HODGE_PAIRING.md"
         },
         {
+          "node": "VERIFY-ARITH-UNIVERSAL-HODGE",
+          "kind": "verification",
+          "question": "Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.",
+          "source": "arithmetic/UNIVERSAL_HODGE_PAIRING.md"
+        },
+        {
           "node": "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
           "kind": "mathematical",
           "question": "For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double.",
@@ -184038,7 +184094,8 @@
         "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
-        "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here."
+        "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
+        "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -184481,6 +184538,7 @@
         "VERIFY-ARITH-THREEFOLD-QUOTIENTS",
         "VERIFY-ARITH-G6-COMPLEMENTS",
         "VERIFY-ARITH-HODGE-PAIRING",
+        "VERIFY-ARITH-UNIVERSAL-HODGE",
         "GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY",
         "VERIFY-ARITH-HECKE-KUMMER-431-TRACE",
         "VERIFY-ARITH-HECKE-TATE-TWISTS",
@@ -548215,6 +548273,220 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the endpoint orbit sums and compact support on the parabolic quotient, reconstruct the transverse pullback in a marked chart, and independently replay the arithmetic."
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-DECOMPOSITION",
+        "title": "Decomposition over the Baily–Borel compactification",
+        "scope": "For a proper map of complex varieties the direct image of the intersection complex splits into shifted semisimple intersection complexes. On the smooth projective family over the open, the full-support terms restrict to the fibre cohomology systems with their degree shifts. The perverse Leray graded pieces carry the corresponding mixed Hodge structures.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U3, de Cataldo–Migliorini v2, Theorem 1.6.1, Remark 1.5.1 and §1.9"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+        "title": "Lowest weights of cohomology with coefficients",
+        "scope": "For a polarizable rational variation of weight q on the smooth open of a projective variety, quasi-unipotent at infinity, the image of IH^{N−q} in ordinary cohomology with these coefficients is exactly W_N.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U3, Peters–Saito, Theorem 3.7(a,b), independent weight argument"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-LOOIJENGA",
+        "title": "Square-integrable forms with finite-dimensional coefficients",
+        "scope": "On the Baily–Borel compactification of a Hermitian arithmetic quotient the fine complex of locally L² forms with locally L² differential in a finite-dimensional representation of the real group represents the intersection complex with ordinary de Rham restriction.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U3, Looijenga, Compos. Math. 67 (1988), theorem on p. 3 for finite-dimensional E"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-VZ",
+        "title": "Extremal weights for twisted relative cohomology",
+        "scope": "For an irreducible unitary representation of Sp(2g,R) and irreducible finite-dimensional F with matching Casimir scalars, the relative cochains compute cohomology with zero differential. Each common K-highest weight with F* tensor the exterior algebra is a common highest weight of F* for two positive systems plus their noncompact half sums.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U4 (6)–(7), Vogan–Zuckerman, Propositions 5.4 and 5.7, pp. 74–77"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-RING",
+        "title": "Vertical invariants and the perfect universal pairing",
+        "scope": "On the complex universal fibre power, the rigidified theta and Poincaré classes give all symplectic fibre invariants. The tautological ring is their ring tensored with the base tautological ring, with perfect top Hodge pairing of socle gs+g(g−1)/2. The projection of the product with one chosen elliptic factor uses the determinant of the theta and half-Poincaré matrix.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U1 and U5, Canning et al. v3, Theorems 12, 35, 43, Proposition 36, Lemma 38, Remark 45, (39), (46), §5.7"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-AJ",
+        "title": "Tautologicity of Abel–Jacobi pullbacks of generalized products",
+        "scope": "For integer matrices of zero row sums, the proper compact-type Abel–Jacobi map preserves tautological classes under pullback and the pushforwards with a tautological insertion on the chosen elliptic power have tautological pullbacks. Use the marked theorem for n≥1, s≥1 and the unmarked Torelli tree formula for s=0.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U2, Canning et al. v3, (56), (59), Theorem 51 and first proof (66)–(67), Theorem 52 and Speculation 53"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-SEMIABELIAN",
+        "title": "Extension of semiabelian homomorphisms on normal bases",
+        "scope": "The degree-zero generalized Jacobian of a stable curve is semiabelian. On a normal base any homomorphism of semiabelian families on a dense open extends uniquely, hence an isomorphism extends with its inverse.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U2, graph comparison in (10)–(11), Faltings, Finiteness theorems for abelian varieties over number fields, §2, Example and Lemma 1, pp. 10–11"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-UNIVERSAL-HARMONIC-LIFTS",
+        "title": "Compatible harmonic lifts on universal powers",
+        "scope": "On a neat Siegel level, each multiplication eigensummand of the restriction from a smooth projective compactification of the universal fibre power has a closed and coclosed L² representative on the base in its fibre cohomology system.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U3 (4), graph action, full-support projection and harmonic representative"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+        "title": "Annihilation with symplectic coefficients",
+        "scope": "For any finite-dimensional algebraic Sp(2g,R)-module on a neat Siegel level, the invariant top Hodge form kills pointwise every closed and coclosed L² form after removing constant invariant forms with G-invariant coefficients.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U4 (5)–(7), twisted Casimir and common extremal weights"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-UNIVERSAL-HODGE-RADICAL",
+        "title": "Compactified top Hodge annihilation on universal powers",
+        "scope": "For all g≥1 and s≥0 on a smooth projective total compactification over the toroidal neat level as in U5, the top Hodge class kills the difference of any cohomology extensions of a stack cycle and its projection in rational singular cohomology.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U5 (8)–(9), arbitrary complementary tests and perfectness"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABEL-JACOBI-HODGE-VANISHING",
+        "title": "Top Hodge annihilation after Abel–Jacobi pullback",
+        "scope": "For g≥2, n,s≥0 and integral zero-row-sum weights, the top Hodge class kills any extension of the cohomology class of the Abel–Jacobi pullback of a cycle minus its universal projection on the stable curve stack.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "U2 (10)–(11), finite level graph and compactly supported representative"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-UNIVERSAL-HODGE",
+        "title": "Independent review of universal multiplicativity and P1",
+        "scope": "Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+            "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+            "locator": "Checks and review scope"
+          }
+        ],
+        "next_action": "Check U3–U5 against the actual coefficient systems and the compactification, then review (10)–(11) and the precise product convention."
       }
     ],
     "implications": [
@@ -847219,6 +847491,135 @@
           "sha256": "0a6a5ff4c61ce35a8e7f30d5a15d9d986eb1dcc42517b697905ba984a1244c6f",
           "locator": "(5), Poincaré duality and the rank test"
         }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-HARMONIC-LIFTS",
+        "premises": [
+          "EXT-ARITH-UNIVERSAL-DECOMPOSITION",
+          "EXT-ARITH-UNIVERSAL-LOOIJENGA"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-HARMONIC-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U3 (4), graph action, full-support projection and harmonic representative"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-HARMONIC-LIFTS-WEIGHT",
+        "premises": [
+          "EXT-ARITH-UNIVERSAL-DECOMPOSITION",
+          "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+          "EXT-ARITH-UNIVERSAL-LOOIJENGA"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-HARMONIC-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U3, lowest-weight argument after (4) and coefficient L² comparison"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+        "premises": [
+          "ARITH-HODGE-ANNIHILATION",
+          "EXT-ARITH-UNIVERSAL-VZ"
+        ],
+        "conclusion": "ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U4 (5)–(7), twisted Casimir and common extremal weights"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HODGE-COEFFICIENT-ANNIHILATION-ALGEBRAIC",
+        "premises": [
+          "ARITH-HODGE-ANNIHILATION"
+        ],
+        "conclusion": "ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U4, second proof for nontrivial coefficients via the algebraic Laplacian and H5 for scalars"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-HODGE-RADICAL",
+        "premises": [
+          "ARITH-HODGE-COMPACT-FORM",
+          "ARITH-UNIVERSAL-HARMONIC-LIFTS",
+          "ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+          "EXT-ARITH-UNIVERSAL-RING",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-HODGE-RADICAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U5 (8)–(9), arbitrary complementary tests and perfectness"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ABEL-JACOBI-HODGE-VANISHING",
+        "premises": [
+          "ARITH-UNIVERSAL-HODGE-RADICAL",
+          "EXT-ARITH-UNIVERSAL-AJ",
+          "EXT-ARITH-UNIVERSAL-SEMIABELIAN",
+          "EXT-ARITH-HODGE-CMOP"
+        ],
+        "conclusion": "ARITH-ABEL-JACOBI-HODGE-VANISHING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U2 (10)–(11), finite level graph and compactly supported representative"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+        "premises": [
+          "ARITH-UNIVERSAL-HODGE-RADICAL",
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U1 (1), U5 and the replacement argument after (9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ABEL-JACOBI-P1",
+        "premises": [
+          "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+          "EXT-ARITH-UNIVERSAL-AJ",
+          "EXT-ARITH-UNIVERSAL-SEMIABELIAN",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR"
+        ],
+        "conclusion": "ARITH-ABEL-JACOBI-P1",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "locator": "U2 (2), test square (3) and graph comparison (10)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -859138,13 +859539,14 @@
           "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
         },
         {
-          "title": "External reference: https://arxiv.org/abs/0712.0349",
-          "citation": "https://arxiv.org/abs/0712.0349",
+          "title": "The decomposition theorem, perverse sheaves and the topology of algebraic maps",
+          "citation": "M. A. A. de Cataldo and L. Migliorini, arXiv:0712.0349v2, Theorem 1.6.1 and §1.9.",
           "identifiers": {
             "arxiv": "0712.0349"
           },
           "urls": [
-            "https://arxiv.org/abs/0712.0349"
+            "https://arxiv.org/abs/0712.0349",
+            "https://arxiv.org/pdf/0712.0349"
           ],
           "local_sources": [],
           "uses": [
@@ -859159,14 +859561,22 @@
               "locator": "additional_primary_references[8]",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U3, de Cataldo–Migliorini v2, Theorem 1.6.1, Remark 1.5.1 and §1.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-DECOMPOSITION",
+                "ARITH-UNIVERSAL-HARMONIC-LIFTS"
+              ]
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [],
           "id": "EXT-PAPER-ARXIV-0712-0349",
-          "title_status": "identifier_only",
-          "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
+          "verification_basis": "Theorem 1.6.1, Remark 1.5.1 and §1.9, items 3–6 read for the full-support summands and the graded structures in U3. No reassessment of the other uses."
         },
         {
           "title": "Introduction to the Galois Theory of Linear Differential Equations",
@@ -919216,6 +919626,16 @@
               "nodes": [
                 "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
                 "CM-NEWTON-TENSOR-SINGLE-ACTIVE-DERIVED-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U2, graph comparison in (10)–(11), Faltings, Finiteness theorems for abelian varieties over number fields, §2, Example and Lemma 1, pp. 10–11",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-SEMIABELIAN",
+                "ARITH-ABEL-JACOBI-P1",
+                "ARITH-ABEL-JACOBI-HODGE-VANISHING"
               ]
             }
           ]
@@ -991245,6 +991665,15 @@
                 "EXT-ARITH-HODGE-GP",
                 "ARITH-HODGE-COMPACT-FORM"
               ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "H3 review, §§3, 7–12 and 14, especially (10.3.1), §12.10 and §14.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HODGE-COMPACT-FORM",
+                "ARITH-UNIVERSAL-HODGE-RADICAL"
+              ]
             }
           ]
         },
@@ -991289,6 +991718,15 @@
                 "EXT-ARITH-HODGE-LOOIJENGA",
                 "ARITH-HODGE-L2-LIFTS"
               ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U3, Looijenga, Compos. Math. 67 (1988), theorem on p. 3 for finite-dimensional E",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-LOOIJENGA",
+                "ARITH-UNIVERSAL-HARMONIC-LIFTS"
+              ]
             }
           ]
         },
@@ -991310,6 +991748,15 @@
               "nodes": [
                 "EXT-ARITH-HODGE-VZ",
                 "ARITH-HODGE-ANNIHILATION"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U4 (6)–(7), Vogan–Zuckerman, Propositions 5.4 and 5.7, pp. 74–77",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-VZ",
+                "ARITH-HODGE-COEFFICIENT-ANNIHILATION"
               ]
             }
           ]
@@ -991343,6 +991790,16 @@
                 "EXT-ARITH-HODGE-CMOP",
                 "ARITH-G8-NL-DIMENSION"
               ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "Top Hodge evaluation and (9)–(10), Theorem 3 and §2.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-UNIVERSAL-HODGE-RADICAL",
+                "ARITH-ABEL-JACOBI-P1"
+              ]
             }
           ]
         },
@@ -991367,6 +991824,15 @@
                 "ARITH-TAUTOLOGICAL-HOMOMORPHISM",
                 "ARITH-G6-NL-PAIRING",
                 "ARITH-G6-PRIME-HECKE-BRANCHES"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U5, level comparison after (9) using §2.3 as in H1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-IRIBAR",
+                "ARITH-UNIVERSAL-HODGE-RADICAL"
               ]
             }
           ]
@@ -991397,6 +991863,27 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-G8-TORELLI"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U1 and U5, Canning et al. v3, Theorems 12, 35, 43, Proposition 36, Lemma 38, Remark 45, (39), (46), §5.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-RING",
+                "ARITH-UNIVERSAL-HODGE-RADICAL",
+                "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+                "ARITH-ABEL-JACOBI-P1"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U2, Canning et al. v3, (56), (59), Theorem 51 and first proof (66)–(67), Theorem 52 and Speculation 53",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-AJ",
+                "ARITH-ABEL-JACOBI-P1",
+                "ARITH-ABEL-JACOBI-HODGE-VANISHING"
               ]
             }
           ]
@@ -991608,6 +992095,28 @@
               "role": "context",
               "nodes": [
                 "GAP-ARITH-G8-TORELLI"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-UNIVERSAL-PETERS-SAITO",
+          "title": "Lowest weights in cohomology of variations of Hodge structure",
+          "citation": "C. Peters and M. Saito, Nagoya Math. J. 206 (2012), 1–24, Theorem 3.7.",
+          "urls": [
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12952BFFED86B0372F753CF583AA6DD3/S0027763000010503a.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 3.7 and the algebraic proof on p. 14 identify the image of restriction from intersection cohomology, for the weight check in U3.",
+          "uses": [
+            {
+              "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+              "locator": "U3, Peters–Saito, Theorem 3.7(a,b), independent weight argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+                "ARITH-UNIVERSAL-HARMONIC-LIFTS"
               ]
             }
           ]
@@ -1363482,6 +1363991,104 @@
           ],
           "statements": [],
           "explanation": "Exact endpoint identities, corrupted-coefficient control, pure power reconstruction and two signed determinant computations for N8.1."
+        },
+        {
+          "path": "arithmetic/UNIVERSAL_HODGE_PAIRING.md",
+          "sha256": "b22eced5186a91fb3914c011a6c7d47b72980a4182edc2ccd384daf3a9812ab5",
+          "role": "proof",
+          "claims": [
+            "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM",
+            "ARITH-ABEL-JACOBI-P1",
+            "ARITH-UNIVERSAL-HARMONIC-LIFTS",
+            "ARITH-HODGE-COEFFICIENT-ANNIHILATION",
+            "ARITH-UNIVERSAL-HODGE-RADICAL",
+            "ARITH-ABEL-JACOBI-HODGE-VANISHING"
+          ],
+          "dependencies": [
+            "EXT-ARITH-UNIVERSAL-DECOMPOSITION",
+            "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+            "EXT-ARITH-UNIVERSAL-LOOIJENGA",
+            "EXT-ARITH-UNIVERSAL-VZ",
+            "EXT-ARITH-UNIVERSAL-RING",
+            "EXT-ARITH-UNIVERSAL-AJ",
+            "EXT-ARITH-UNIVERSAL-SEMIABELIAN",
+            "ARITH-HODGE-COMPACT-FORM",
+            "ARITH-HODGE-ANNIHILATION",
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-HODGE-IRIBAR"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-UNIVERSAL-HODGE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem U1 (Universal homomorphism).",
+              "kind": "theorem",
+              "line": 24,
+              "title": "Theorem U1 (Universal homomorphism).",
+              "nodes": [
+                "ARITH-UNIVERSAL-TAUTOLOGICAL-HOMOMORPHISM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary U2 (Speculation 53, P1).",
+              "kind": "corollary",
+              "line": 39,
+              "title": "Corollary U2 (Speculation 53, P1).",
+              "nodes": [
+                "ARITH-ABEL-JACOBI-P1"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma U3 (Compatible lifts).",
+              "kind": "lemma",
+              "line": 128,
+              "title": "Lemma U3 (Compatible lifts).",
+              "nodes": [
+                "ARITH-UNIVERSAL-HARMONIC-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma U4 (Pointwise annihilation with coefficients).",
+              "kind": "lemma",
+              "line": 232,
+              "title": "Lemma U4 (Pointwise annihilation with coefficients).",
+              "nodes": [
+                "ARITH-HODGE-COEFFICIENT-ANNIHILATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition U5 (Compactified cohomology).",
+              "kind": "proposition",
+              "line": 378,
+              "title": "Proposition U5 (Compactified cohomology).",
+              "nodes": [
+                "ARITH-UNIVERSAL-HODGE-RADICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "U3 and U4 extend the scalar harmonic argument with coefficients. U5 gives the compactified identity and U1. U2 applies the radical to compact-type pullbacks. Equation (11) is in singular cohomology."
+        },
+        {
+          "path": "arithmetic/check_universal_hodge_pairing.py",
+          "sha256": "982bad005f0f1677b94b34293570fc5671df7c1405e51da5181d3af8040248ef",
+          "role": "evidence",
+          "claims": [
+            "ARITH-ABEL-JACOBI-P1"
+          ],
+          "dependencies": [
+            "EXT-ARITH-UNIVERSAL-RING"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-UNIVERSAL-HODGE"
+          ],
+          "statements": [],
+          "explanation": "Internal arithmetic check of (3) using exterior products in symplectic blocks, rational pairing ranks and 45 monomial tests."
         }
       ]
     },
