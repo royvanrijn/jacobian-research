@@ -41,7 +41,9 @@ form is
 The geometric calculation gives \(A=M\bmod q^6\). In particular
 the actual coefficients at \(q^4,q^5\) of the projected quotient series
 are \(27369023773\,P/66336\) and \(955054325303\,P/11056\), respectively.
-The identity \(A=M\) in all degrees remains open here.
+Theorem GW3 below proves the all-degree identity \(A=M\) by a single
+[theta period](HOMOMORPHISM_THETA_PERIOD.md). This is an internal
+proof awaiting independent review.
 
 The distinction between two Torelli maps matters. The
 [ordered intersection H2](TAUTOLOGICAL_HODGE_PAIRING.md#the-genus-six-intersection)
@@ -623,7 +625,7 @@ top degree. Finally BG §3 gives level index
 for the stack. The desired source integral is
 \(12/(6\cdot336)=1/168=17280\gamma_3\).
 
-## The coefficient test and the open identity
+## The coefficient test
 
 The three columns here are the unscaled sums of (3), (5) and (8).
 The final column uses (1).
@@ -659,24 +661,339 @@ This and \([q^5]M=86642528391488160/691\) agree with the geometric
 table, proving GW2. The valence bound applies to the candidate
 comparison **only once modularity is known**.
 
-**Open question GW3 (Weight 36).**
+## One period for all three ranks
 
-Prove for all \(d\ge6\)
+**Theorem GW3 (Projected weight 36).**
+
+In every degree,
+\[
+       \mathsf{taut}\,F_3^{\mathcal A_6}(1)
+                    =2\gamma_3 P M .
+\]
+Equivalently, for all \(d>0\),
 \[
  8302694400\,W_d=691[q^d]M-1375920\,U_d-363242880\,V_d.
  \tag{10}
 \]
-By GW1–GW2 this is equivalent to the projected modularity question.
-The scalar branches have a finite kernel formula, but (10) also
-needs the generating series of the nonscalar endomorphism integrals,
-including gluing at primes dividing resultants and lattices over
-nonmaximal cubic orders. O–Williams Theorem B.1 treats the surface
-sum in genus two with different divisor weights. It supplies no
-such cubic identity. A concrete next step is to separate the
-integral lattice types for each cubic order in (8) and seek a
-summation formula in the trace incorporating the two lower ranks.
-No claim about unprojected modularity or the full anomaly equation
-follows from these tests.
+This is a statement after tautological projection. We do not identify
+the unprojected stable-map class with a compactified Hom class or
+prove the general anomaly equation.
+
+The point of [the homomorphism period HT](HOMOMORPHISM_THETA_PERIOD.md)
+is to integrate along all of \(\mathcal A_3\) while retaining the
+curvature on the connected kernel of a homomorphism. The localized
+period has no residual measure at the source boundary. The lower
+ranks come from the **interior excess integrated up to the boundary**.
+For example the elliptic kernel in image rank two contributes
+\(\int_{\overline{\mathcal A}_1}\lambda_1=1/24\), even though
+\(\lambda_1=0\) in rational Chow on the open. This addresses the
+open-product difficulty in O §1.10(ii) at the level of this period.
+
+### Which period to take
+
+Use [Lemma H3](TAUTOLOGICAL_HODGE_PAIRING.md#a-bounded-transgression-at-the-cusps)
+on the target to represent the extended \(\lambda_6\) by a compactly
+supported smooth form \(b_c\), using neat level and averaging. Take
+\(\eta=b_c\, b_1 b_2\), with \(b_j\) the invariant Hodge Chern
+forms. Its real degree is 18. Pairing this test with a proper
+algebraic pushforward to \(\mathcal A_6\) gives precisely the
+\(\epsilon_6\) test with \(\lambda_1\lambda_2\). Indeed extend the
+cycle to the compactification and use compact support to take the
+other representatives on the open, as in the first equality of H1
+(5). This uses neither multiplicativity nor harmonic lifts.
+
+On a free factor of genus \(k\) we also use
+\[
+           \int_{\mathcal A_k} b_1\cdots b_k=\gamma_k .
+ \tag{11}
+\]
+Replace \(b_k\) by its compact representative using H3 and Stokes
+with distance cutoffs. The primitive times the other forms is
+bounded on a complete finite-volume quotient, so the error tends
+to zero. Apply CMOP (4). The invariant forms satisfy Mumford's
+relation as forms, for instance by compact duality as in H1 (5)
+(invariant forms on the compact dual are closed and inject into
+cohomology, and curvature changes sign). In polarized type \(\rho\)
+the integral scales by \(f_k(\rho)/S_\rho\) by the level comparison
+above. The invariant connections agree on this comparison since
+the isogeny identifies the real polarized spaces up to scale.
+
+Apply HT with \(g=3,h=6\). The rank-72 lattice has signature
+\((36,36)\). The form has complex degree 18 before integration
+and 12 afterwards. Write \(I_d\) for the integral in HT (1).
+We show
+\[
+ \begin{split}
+ I_0&=\gamma_3\gamma_6,\\
+ I_d&=\gamma_2\gamma_1\gamma_5 U_d
+       +\gamma_1\gamma_2\gamma_4 V_d+\gamma_3^2 W_d
+                    \qquad(d>0).
+ \end{split}
+ \tag{12}
+\]
+The Torelli factor two in GW1 lies **outside** this period.
+
+For \(f:J\to A\) write \(K=(\ker f)^0\), \(B=\operatorname{im} f\),
+\(C=B^\perp\), \(u=\dim B,\ k=3-u\). The excess in HT is
+\[
+    \mathbb E_K^\vee\otimes\mathbb E_C^\vee\quad\oplus\quad
+                          \bigoplus_i\wedge^2 E_i^\vee ,
+ \tag{13}
+\]
+where \(E_i\) are the positive source eigenblocks. The second
+summand depends only on the active part of the map.
+
+Here is why integration over \(K\) can be done first. Let \(\beta\)
+be the pushforward to \(B\) of the principal curve class
+\(\Theta^2/2\) of \(J\). In lattice terms, on \(H^1(B,\mathbb Z)\)
+its alternating form is
+\[
+          (\alpha,\alpha')\longmapsto
+          \int_J f^*\alpha\wedge f^*\alpha'\wedge\Theta^2/2 .
+ \tag{14}
+\]
+It is nondegenerate and positive for the Hodge structure. Evaluating
+the restricted target polarization on the bivector gives \(Q(f)\)
+of HT, by summing on a symplectic basis of the source. Fix the
+label \((B,\beta)\) in \(A\). The pullback embeds this lattice into
+the unimodular symplectic \(H^1(J,\mathbb Z)\). Its saturation is
+an integral overlattice \(L'\) in the same rational Hodge space.
+Every such overlattice works if the discriminant pairing can be
+matched with the opposite pairing for a polarized \(k\)-fold. Thus
+its nontrivial elementary divisors must fit in \(k\) places. Denote
+the resulting length-\(k\) type by \(\rho\).
+
+In detail, in a unimodular lattice the projections to the two
+discriminant groups of the gluing subgroup are injective by
+primitivity, and its order squared is the product of their orders.
+It is therefore the graph of an anti-isometry. Conversely the
+inverse image of any such graph in the dual direct sum is integral
+and unimodular. On homology the orthogonal lattice is precisely the
+saturated kernel with the restricted symplectic form, using principal
+duality to pass between the two descriptions. The complex structure
+on \(L'\) is fixed. The resulting principally polarized torus gives
+a unique map to \(B\) by dualizing the original lattice inclusion,
+with no choice of origin or marking. These constructions are inverse
+on marked domains and equivariant under changes of marking. Over
+the stack of kernel factors there are \(S_\rho\) identifications
+for each \(L'\), since the active map is fixed. This cancels the
+denominator in (11) and gives the weight \(f_k(\rho)\). No further
+quotient by automorphisms of the discriminant group is taken.
+
+After dropping the free factor these are proper labels over the
+target for fixed \(d\). Indeed \(f f^\dagger\) on \(A\) is symmetric
+semipositive of tangent trace \(d\). It records the image and the
+bivector pushed to \(A\), by composing the bivector with the
+principal symplectic identification, with the sign fixed by (14).
+The lattice of the connected image is saturated, so this recovers
+\(\beta\) on \(B\).
+The bounded graph and extension argument for \(Z_d\) before (7)
+works also for this semipositive endomorphism. The overlattice
+choices are finite étale on each fixed type. Thus the remaining
+test is on a proper pushforward, as required above. Equivalently
+one can use the ordered target gluing of GW1. The target Hodge
+splitting and all active data are constant along the kernel domain.
+The projection connections respect the splitting. Absolute branch
+integrability in HT permits fibre integration.
+
+### The Euler factors
+
+For the first summand of (13) use the roots \(x_i\) of the kernel
+Hodge bundle. The sign \((-1)^{k(6-u)}\) is positive. We take
+degree \(n_k=k(k+1)/2\) in the \(x_i\) in
+\[
+             \prod_{i=1}^{k}\sum_{j=0}^{6-u}
+                       x_i^{6-u-j}\lambda_j(C).
+\]
+Here the kernel variables use invariant forms, and after fibre
+integration the \(C\) variables can be taken in ordinary cohomology
+on the remaining labels, so \(\lambda_{6-u}(C)=0\).
+The results, before the gluing multiplier \(f_k(\rho)\), are
+\[
+\begin{array}{c|c|c}
+ u& \text{kernel integral}&\text{positive-block Euler factor}\\ \hline
+ 0&\gamma_3 P&1\\
+ 1&\gamma_2\lambda_4(C)\lambda_3(C)&1\\
+ 2&\gamma_1\lambda_3(C)&
+     1\ \text{or}\ -\lambda_1(B)\\
+ 3&1&e(D_Z).
+\end{array}
+\]
+For \(k=3\) the positive exponent partitions of six are
+\((4,1,1),(3,2,1),(2,2,2)\). The first has a factor
+\(\lambda_5(C)^2\) and the last contains the square of the top
+kernel class. For the middle one the symmetric sum is
+\(\lambda_3(K)(\lambda_1(K)\lambda_2(K)-3\lambda_3(K))\).
+For \(k=2\) the exponents are \(2,1\) in either order. The
+positive-block line at \(u=2\) occurs for equal eigenvalues,
+exactly the case \(\beta\) proportional to the polarization.
+In a unitary basis the bivector has coefficients the squared
+singular values on the two symplectic planes. Via Poincaré
+duality on a surface the two coefficients are interchanged.
+In this case the exterior square gives the indicated minus sign.
+For distinct eigenvalues the labelled locus in \(B\)-moduli is the
+Humbert divisor. Indeed keeping the two real eigenplanes Hodge
+imposes exactly the off-block equation of GW1.
+
+The zero row proves the constant in (12). For \(u=3\) there is no
+free factor, and the same isogenies \(J\to B\) and ordered target
+gluings as in (6)–(8) occur, each with the excess (7). The test
+supplies \(\gamma_3\) on the complement, leaving the sum (8)
+times \(\gamma_3\) on the source. This gives \(\gamma_3^2 W_d\),
+including every nonmaximal order. For \(u=1,2\), the complement
+test again gives \(\gamma_{6-u}\) times the target gluing multiplier
+of GW1. It remains to calculate the source weights for each \(\beta\).
+
+### Elliptic and surface multiplicities
+
+For \(u=1\) write \(\beta=m[B]\). An overlattice of index \(l\)
+is integral just when \(l\mid m\), and then has type \(m/l\).
+There are \(\sigma_1(l)\) such lattices by triangular bases.
+Consequently the source count is
+\[
+             \sum_{l\mid m}\sigma_1(l) f_2(1,m/l)=\sigma_5(m).
+\]
+Indeed at prime powers \(f_2(1,p^j)=p^{5j}-p^{5j-4}\) for \(j>0\),
+so the factor \(1-pX\) cancels in the generating functions.
+The target elliptic integral contributes \(\gamma_1\).
+This gives (3) and the first positive-degree term of (12).
+
+For \(u=2\) let the elementary divisors in (14) be \(b_1\mid b_2\).
+They have product \(s=\beta^2/2\) and first divisor
+\(\operatorname{div}\beta\), by the exterior square pairing in
+dimension four. We claim the exact identity
+\[
+  \sum_{\substack{L'\ \mathrm{integral}\\
+                   \operatorname{type}(L')=(1,m)}} f_1(m)
+         =\sum_{k\mid b_1} k^5\sigma_3(b_1 b_2/k^2).
+ \tag{15}
+\]
+On the left sum over all \(m\) and all actual overlattices. In
+particular type \((p,p)\) itself cannot glue to an elliptic kernel.
+Its mass is \(1+p^3+p^5+p^6\), coming from the lines and Lagrangians
+of the symplectic four-space over \(\mathbb F_p\).
+
+Here is a local proof valid also at two. Both sides factor by primes
+since integral overlattices are isotropic subgroups of the finite
+discriminant group. At \(p\) put \(a=v_p(b_1)\le b=v_p(b_2)\),
+\(x=p^{-1}\), \(S_j=\sum_{l=0}^j x^{3l}\). Let \(G\) be the
+alternating matrix with plane coefficients \(p^a,p^b\) after
+absorbing units. Take four independent Haar-uniform columns in the
+standard symplectic \(\mathbb Z_p^6\), and let \(\alpha(G)\) be the
+density of their alternating Gram matrix at \(G\). This is the limit
+of \(p^{6N}\) times the probability of agreement modulo \(p^N\).
+
+First compute it by saturation. If the columns are primitive jointly
+(independent modulo \(p\)), the differential to the six entries is
+onto modulo \(p\). Indeed pair the variations with the independent
+columns to prescribe an arbitrary matrix, then take its alternating
+difference, using a strict triangle. Thus the density restricted
+to primitive tuples is \(p^6\) times the corresponding probability
+modulo \(p\), by lifting one digit at a time. It is zero if both
+divisors are nonunits (a four-dimensional isotropic subspace is
+impossible). For type \((1,p^j)\) it is
+\[
+              (1-x^6)(1-x^4)
+                   \begin{cases}1&j=0,\\1-x^2&j>0.\end{cases}
+\]
+Indeed the first symplectic pair gives \(1-x^6\) after normalizing
+its entry. The four cross equations project the remaining pair
+to its four-dimensional complement. For zero pairing modulo \(p\)
+the last vector must avoid the line of the preceding one inside
+a three-space, giving \(1-x^2\).
+
+For each saturated enlargement of index \(p^l\) write the original
+columns as a primitive tuple times its fixed inclusion matrix.
+The column measure scales by \(p^{-6l}\) and the six-entry measure
+by \(p^{-3l}\) (the exterior square determinant), giving \(p^{-3l}\)
+in the density. To justify this partition for congruences, for
+\(N>a+b\) the Gram Pfaffian has valuation \(a+b\), hence every
+such tuple has full rank and \(l\le a+b\). There are only finitely
+many candidate overlattices, inside \(p^{-a-b}\mathbb Z_p^4\).
+In their bases the transformed neighbourhoods shrink to the
+transformed Gram matrix. Nonintegral centres disappear and the
+primitive density is constant on each residue class by the lifting
+argument. For type \((1,p^j)\) we have \(l+j=a+b\). Thus the local
+left side of (15) equals
+\[
+                 p^{3(a+b)}\alpha(G)/((1-x^6)(1-x^4)).
+ \tag{16}
+\]
+
+Now condition on the content \(p^j\) of the first column, \(0\le j\le a\).
+By a symplectic basis change make it \(p^j e\) in a first pair \(e,f\).
+The probability factor is \((1-x^6)x^{6j}\) and the three pairings
+incident to it contribute \(p^{3j}\) to the density. Writing
+\(c=a-j\), the remaining columns after imposing them are
+\[
+            y e+p^c f+z,\qquad y_1e+u,\qquad y_2e+v
+\]
+with independent uniform variables, the vectors in the symplectic
+four-space. These conditionings can be made by disintegrating Haar
+measure in the three coordinates along \(f\). The formula at their
+specified values is justified below.
+
+Let \(D_r(b)\) be the density at \(p^b\) of the pairing of two
+uniform four-vectors for a form of type \((1,p^r)\), \(0\le r\le b\).
+The row pairing with the first vector has content divisible by
+\(p^l\) with probability \(x^{2l+2\max(0,l-r)}\). For exact
+valuation \(l\le b\) the density is \(p^l\). Taking differences gives
+\[
+ D_r(b)=(1-x^2)\sum_{l<r,\ l\ge0}x^l+
+                        x^r(1-x^4)S_{b-r}.
+\]
+If \(z\) has content \(p^i,\ i<c\), put \(z=p^i e'\) in the
+four-space. The two equations with the second column each solve
+for the coordinate dual to \(e'\), at density cost \(p^i\),
+making that coordinate uniform in \(p^{c-i}\mathbb Z_p\).
+The last pairing thus has density \(D_{c-i}(b)\). If \(p^c\mid z\)
+the equations instead solve for \(y_1,y_2\) with cost \(p^c\) each,
+leaving \(D_0(b)\). All density computations here work on sufficiently
+small congruence neighbourhoods. In particular if the first three
+entries vary modulo \(p^N\), the coefficient \(p^c\) varies by
+\(p^{N-j}\) and the other two \(f\)-coordinates are divisible by
+\(p^{N-j}\). Subtract multiples of column two from the last two
+to kill those coordinates. This preserves uniformity of the free
+variables and changes the prescribed remaining pairings by quantities
+divisible by \(p^{N-j-c}\). For \(N\) large these leave the solved
+coordinate cosets unchanged and preserve the valuation \(b\) of the
+last entry. Equivalently, condition also on the two cross pairings
+with column two and integrate their densities over the small boxes.
+
+Write \(J_c\) for the conditional density for the last three entries divided by
+\(1-x^4\). Since the probability of content \(p^i\) is \((1-x^4)x^{4i}\), we have
+\[
+ J_c=x^{2c}S_b+\sum_{i=0}^{c-1}x^{2i}D_{c-i}(b)
+     =\sum_{l=0}^{c-1}x^l+x^c S_{b-c}.
+\]
+The second equality follows from \(J_0=S_b\) and
+\(J_c-x^2J_{c-1}=D_c(b)\). Consequently
+\[
+ \frac{\alpha(G)}{(1-x^6)(1-x^4)}
+    =\sum_{j=0}^a x^{3j} J_{a-j}
+    =\sum_{k=0}^a x^k S_{a+b-2k}.
+\]
+For the last equality subtract \(x^3\) times the expression at
+\(a-1\) with \(b\) fixed, using \(S_n-x^3 S_{n-1}=1\).
+Multiplication by \(p^{3(a+b)}\) gives (15) by (16).
+
+Combining (15) with the kernel integral \(\gamma_1=1/24\)
+gives half the reduced quotient weight (4), just as required
+before the Torelli factor two. Summing the labelled classes
+divisible by \(k\) now gives exactly the Humbert sum (5), including
+the collinear sign and the factor \(\gamma_2\) on the image.
+This proves (12).
+
+### Conclusion
+
+By (12) and (1), \(I_d/(\gamma_3\gamma_6)=A_d\), using
+\(\gamma_2/\gamma_3=504\). HT proves modularity of this entire
+series. GW2 now identifies it with \(M\) by degrees zero through
+three. This proves GW3 without an order-by-order trace formula.
+The analytic period works also for larger source genus when the
+target genus is greater. The comparison with quotient invariants
+here uses GW1 and the genus-three Torelli pushforward. It gives no
+such comparison in larger genus.
 
 ## Replay and review
 
@@ -693,9 +1010,25 @@ reproduced the table and both predictions. Omitting the extra
 discriminant-twelve gluing or halving the ordered threefold
 contribution at four changes the corresponding test.
 
-The arithmetic uses the proved geometric weights as inputs. It does
+For GW3 the checker tests the elliptic identity for \(1\le m\le24\).
+It also computes (15) directly for types \((1,1),(1,4),(2,2),(2,4)\),
+\((2,6),(3,3),(4,4)\), obtaining masses \(1,73,105,873,2940,1000,8041\).
+For index \(l\mid b_1 b_2\) it takes every upper triangular row
+Hermite form \(H\) of determinant \(l\) with entries above each
+pivot reduced modulo that pivot. These represent inclusions up
+to change of overlattice basis. Solve \(H^tG'H=G\) in increasing
+column order, retaining integral \(G'\) of content one. Its second
+divisor is then \(b_1 b_2/l\). For \((2,2)\) the counts at second
+divisor \(4,2,1\) are \(0,15,15\), giving \(15\cdot6+15=105\).
+Allowing the unenlarged lattice here would fail the type check.
+
+The Fourier test uses the geometric weights as inputs. It does
 not verify the obstruction theory, Hodge comparison or cited theorems.
 Independent review should audit the semiregularity comparison in
 families, the diagonal virtual tangent comparison at decomposable
 Jacobians, the source gluing and the cusp eigenframes at discriminant
-49. Neither independent replay nor external review is recorded.
+49. For GW3 audit in particular the Wick contractions, the averaging
+and uniform tail bound HT (5), the compact Hodge test, the labelled
+saturation degrees and both computations of (15). The checker does
+not establish the theta estimates or the all-prime identity. Neither
+independent replay nor external review is recorded.

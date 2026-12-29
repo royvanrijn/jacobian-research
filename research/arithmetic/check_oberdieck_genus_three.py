@@ -1,11 +1,13 @@
 """Exact coefficient test for the genus-three quotient series on A_6.
 
-Degree at most five, using the geometry in OBERDIECK_GENUS_THREE.md.
-The modular prediction sees degrees 0 to 3 only. Standard library.
+Fourier test through degree five, using the geometry in OBERDIECK_GENUS_THREE.md.
+The modular prediction sees degrees 0 to 3 only. Also test selected source multiplicities by
+Hermite forms, without the density formula. Standard library.
 """
 
 from fractions import Fraction as Q
-from math import isqrt, prod
+from itertools import product
+from math import gcd, isqrt, prod
 
 from check_hodge_pairing import gamma, prime_degrees, socle
 
@@ -156,7 +158,53 @@ def predict(prefix):
     return coeffs, out
 
 
+def surface_overlattices(a, b):
+    """Count (15) directly by row Hermite forms of inclusion matrices H."""
+    gram = ((0, a, 0, 0), (-a, 0, 0, 0), (0, 0, 0, b), (0, 0, -b, 0))
+
+    def eligible(h):
+        # Solve H^t G' H = G by increasing pairs of column indices.
+        # The unknown G'_{ij} occurs with coefficient H_{ii} H_{jj}.
+        g = [[0]*4 for _ in range(4)]
+        for j in range(1, 4):
+            for i in range(j):
+                z = gram[i][j] - sum(h[k][i]*g[k][l]*h[l][j]
+                                     for k in range(i+1) for l in range(j+1))
+                q, r = divmod(z, h[i][i]*h[j][j])
+                if r:
+                    return False
+                g[i][j], g[j][i] = q, -q
+        return gcd(*(v for row in g for v in row)) == 1
+
+    def matrices(n, cols=()):
+        if len(cols) == 4:
+            if n == 1:
+                yield tuple(zip(*cols))
+            return
+        i = len(cols)
+        for t in divisors(n):
+            for top in product(range(t), repeat=i):
+                yield from matrices(n//t, cols+(top+(t,)+(0,)*(3-i),))
+
+    return {a*b//l: sum(eligible(h) for h in matrices(l)) for l in divisors(a*b)}
+
+
+def test_multiplicities():
+    for m in range(1, 25):
+        check(sum(sigma(l, 1)*phi((1, m//l)) for l in divisors(m)) == sigma(m, 5),
+              ("elliptic saturation", m))
+    for a, b in ((1, 1), (1, 4), (2, 2), (2, 4), (2, 6), (3, 3), (4, 4)):
+        counts = surface_overlattices(a, b)
+        if (a, b) == (2, 2):
+            check(counts == {4: 0, 2: 15, 1: 15}, counts)
+        mass = sum(n*phi((m,)) for m, n in counts.items())
+        check(mass == sum(k**5*sigma(a*b//k**2, 3) for k in divisors(a)),
+              ("surface saturation", a, b, counts))
+        print("surface type", a, b, "kernel degrees and counts", counts, "mass", mass)
+
+
 def main():
+    test_multiplicities()
     check(socle(6, (6, 5, 4, 3, 3)) == 0, "lambda_3 pairing")
     check(socle(6, (6, 5, 4, 3, 2, 1)) == 1, "lambda_1 lambda_2 pairing")
     for p in (2, 3):

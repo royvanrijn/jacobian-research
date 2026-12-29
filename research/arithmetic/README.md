@@ -3700,13 +3700,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Elliptic Noether–Lefschetz modularity in genus eight | Internal result | proved | [Source](GENUS_EIGHT_ELLIPTIC_PERIOD.md) |
 | Genus-three quotient invariants on A₆ by image dimension | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
 | Two Fourier tests for the weight-36 prediction on A₆ | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
+| Projected genus-three modularity from one homomorphism theta period | Internal result | proved | [Source](OBERDIECK_GENUS_THREE.md) |
 | The three-pair Gorenstein defect in genus three | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
 | Propagation of compact-type product differences by forgetting one mark | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
 | Compact tests realizing the Hecke translates of the central period | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
 | Elliptic Noether–Lefschetz dimension in every even genus | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
 | Speculation 53 P2 in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_GORENSTEIN_KERNEL.md) |
 
-**Computed obligations:** 369 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 368 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4002,7 +4003,7 @@ Scope limits:
 - A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.
 - The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.
 - For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.
-- On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.
+- The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.
 - The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
 - Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 - In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
@@ -4295,8 +4296,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.](ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md) — VERIFY-ARITH-SERRE-SIEGEL
 - **mathematical / open:** [Is the pullback of [A₁ × A₇] − (680/3617)λ₇ to compact-type genus-eight curves nonzero in H¹⁴ over Q?](GENUS_EIGHT_ELLIPTIC_PERIOD.md) — GAP-ARITH-G8-TORELLI
 - **verification / open:** [Independently audit the parabolic current, branch classification, stack multiplicities, signs and modular normalizations of N8.1–2.](GENUS_EIGHT_ELLIPTIC_PERIOD.md) — VERIFY-ARITH-G8-ELLIPTIC-PERIOD
-- **mathematical / open:** [Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.](OBERDIECK_GENUS_THREE.md) — GOAL-ARITH-OBERDIECK-WEIGHT-36
-- **verification / open:** [Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.](OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
+- **verification / open:** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](OBERDIECK_GENUS_THREE.md) — VERIFY-ARITH-OBERDIECK
 - **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
 - **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
 - **verification / open:** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](EVEN_GENUS_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-EVEN-NL-PERIOD

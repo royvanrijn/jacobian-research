@@ -182340,7 +182340,7 @@
           "sources": [
             {
               "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-              "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+              "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
               "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
             }
           ],
@@ -182353,7 +182353,7 @@
           "scope": "For Oberdieck’s tautologically projected genus-three quotient series on complex A₆, including degree zero, the weight-36 candidate fixed by degrees 0–3 agrees through degree 5. The coefficients at degrees 4 and 5 along λ₅λ₄λ₃ are 27369023773/66336 and 955054325303/11056.",
           "canonical_source": "arithmetic/OBERDIECK_GENUS_THREE.md",
           "checker": "arithmetic/check_oberdieck_genus_three.py",
-          "artifact_hash": "sha256:e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+          "artifact_hash": "sha256:27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
           "evidence": [
             "arithmetic/check_oberdieck_genus_three.py",
             "arithmetic/check_hodge_pairing.py"
@@ -182367,12 +182367,12 @@
           "sources": [
             {
               "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-              "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+              "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
               "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
             },
             {
               "path": "arithmetic/check_oberdieck_genus_three.py",
-              "sha256": "e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+              "sha256": "27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
               "locator": "Exact arithmetic and prefix interpolation in main"
             },
             {
@@ -182381,7 +182381,7 @@
               "locator": "gamma, socle and prime_degrees imported by the coefficient test"
             }
           ],
-          "verification_note": "Internal CPython 3.12.3 arithmetic replay of the bounded spectra and weights. Geometry is a written argument. Modularity in all degrees and independent review remain open.",
+          "verification_note": "Internal CPython 3.12.3 arithmetic replay of the bounded spectra and weights. Geometry is a written argument. The Fourier tests do not establish modularity. GW3 supplies a separate proof.",
           "bounds": [
             {
               "quantity": "coefficient of q^4 in the projected genus-three quotient series",
@@ -182391,6 +182391,43 @@
               "units": "rational scalar"
             }
           ]
+        },
+        {
+          "id": "ARITH-OBERDIECK-THETA",
+          "title": "Projected genus-three modularity from one homomorphism theta period",
+          "state": "proved",
+          "scope": "In rational tautological Chow on complex A₆, Oberdieck’s unmarked genus-three quotient series equals λ₅λ₄λ₃ times the level-one weight-36 form (2) divided by 1451520, in every degree including zero. The trace identity (10) includes all cubic orders.",
+          "canonical_source": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "checker": "arithmetic/check_oberdieck_genus_three.py",
+          "artifact_hash": "sha256:27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
+          "evidence": [
+            "arithmetic/check_oberdieck_genus_three.py",
+            "arithmetic/check_hodge_pairing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+              "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+              "locator": "GW3, One period for all three ranks, (10)–(16) and Conclusion"
+            },
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
+              "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
+            },
+            {
+              "path": "arithmetic/check_oberdieck_genus_three.py",
+              "sha256": "27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
+              "locator": "test_multiplicities and surface_overlattices, finite consistency tests"
+            }
+          ],
+          "verification_note": "Internal written proof. HT treats paired measures for source dimension less than target dimension. The GW comparison is after projection for (3,6). CPython 3.12.3 checked elliptic inputs 1–24, seven surface types and coefficients through degree five. No checker establishes the analytic estimates, all-prime mass formula or obstruction theory."
         },
         {
           "id": "ARITH-COMPACT-DELTA-THREE",
@@ -184247,15 +184284,9 @@
           "source": "arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md"
         },
         {
-          "node": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
-          "kind": "mathematical",
-          "question": "Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.",
-          "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
-        },
-        {
           "node": "VERIFY-ARITH-OBERDIECK",
           "kind": "verification",
-          "question": "Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.",
+          "question": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
           "source": "arithmetic/OBERDIECK_GENUS_THREE.md"
         },
         {
@@ -184575,7 +184606,7 @@
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
         "The universal top Hodge pairing gives an internal proof of multiplicativity on all fibre powers and of Speculation 53 P1 for arbitrary integral zero-row-sum matrices. The compactified annihilation statement is cohomological. Generation in P2 is separate.",
         "For n ≡ 7 mod 12 squarefree and positive, the first layer detects cyclotomic λ₃ = 2 in both base ranks. One Jacobi sum tests the zero entries of the mixed pencil. The degree-54 closure family has a leading term. Distribution for nearby cutoffs leaves positive density at the exact endpoint open.",
-        "On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.",
+        "The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.",
         "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate."
@@ -549151,26 +549182,25 @@
       {
         "id": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
         "title": "Oberdieck’s projected weight-36 prediction",
-        "scope": "Is the projected genus-three quotient series on complex A₆ a holomorphic modular form of weight 36 for SL₂(Z)? By GW1–GW2 it remains to prove (10) in all degrees d≥6.",
+        "scope": "The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).",
         "topic": "arithmetic",
         "kind": "goal",
         "origin": "internal",
-        "status": "open",
+        "status": "proved",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
-            "locator": "GW3, (10) and the all-degree obligation"
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+            "locator": "GW3 (11)–(16) and the equality of the normalized HT period with A"
           }
         ],
-        "gap_kind": "mathematical",
-        "next_action": "Separate the integral lattices in (8) at nonmaximal orders and primes dividing resultants, then seek a trace summation identity with (3) and (5)."
+        "gap_kind": "mathematical"
       },
       {
         "id": "VERIFY-ARITH-OBERDIECK",
         "title": "Independent review of the genus-three quotient calculation",
-        "scope": "Independently audit the surface family comparison, the rank-three excess on the Torelli preimage, the discriminant 12 and 49 terms and the two Fourier tests.",
+        "scope": "Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -549179,12 +549209,17 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "Replay and review"
+          },
+          {
+            "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+            "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
+            "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Reconstruct the relative obstruction-line comparison and source degrees before separately replaying the checker."
+        "next_action": "Check HT (5) at simultaneous degenerations, then the kernel gluing and density factors in GW3 alongside the GW1–GW2 audit."
       },
       {
         "id": "EXT-ARITH-GW-O",
@@ -549199,7 +549234,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, rank splitting, (3)–(8) and virtual class comparison. GW2, Humbert coefficients. GW3 compares Example 4.9. — G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams)."
           }
         ]
@@ -549217,7 +549252,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, elliptic term (3) — G. Oberdieck and A. Pixton, arXiv:2312.13188v1, Proposition 6.8 and Example 6.9."
           }
         ]
@@ -549235,7 +549270,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, translation and primitive surface calculation (4) — J. Bryan, G. Oberdieck, R. Pandharipande and Q. Yin, arXiv:1506.00841v3, Theorem 1(i), Proposition 2, (19), Lemmas 14 and 17–18."
           }
         ]
@@ -549253,7 +549288,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, (4) for imprimitive classes — G. Oberdieck and R. Pandharipande, arXiv:2605.30008v1, Theorem 3, §§2.2, 3.4 and 7.3."
           }
         ]
@@ -549271,7 +549306,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, Why the surface family has the Humbert weight — M. Kool and R. Thomas, arXiv:1112.3069v4, Proposition 2.2, Theorem 2.4, Lemma 2.5 and Remark 3.1."
           }
         ]
@@ -549289,7 +549324,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW1, transverse slice and the diagonal theory in (7)–(8) — K. Behrend and B. Fantechi, arXiv:alg-geom/9601010v1, Proposition 7.2 and Example 7.6."
           }
         ]
@@ -549307,7 +549342,7 @@
         "sources": [
           {
             "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-            "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+            "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
             "locator": "GW2, The cubic of discriminant 49 — L. A. Borisov and P. E. Gunnells, arXiv:1108.1820v1, §§2–3, Definition 4.1 and Proposition 4.4."
           }
         ]
@@ -549876,6 +549911,23 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the Leray trace and projection, the six-label lifting step, the double intersections and the central-fibre calculation (20). Review the imported small cases and replay the dimension counts separately."
+      },
+      {
+        "id": "ARITH-HOMOMORPHISM-THETA-PERIOD",
+        "title": "The homomorphism theta period with a compact target test",
+        "scope": "For 1≤g<h and a smooth closed compactly supported test of degree g(g+1)+h(h+1)−2gh on complex Aₕ, the labelled homomorphism periods HT (1) with invariant excess Chern forms are holomorphic modular of weight 2gh for SL₂(Z). The paired localization measures lose no mass at the source boundary. No compactified cycle equality is asserted.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+            "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
+            "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
+          }
+        ]
       }
     ],
     "implications": [
@@ -849196,7 +849248,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
           "locator": "GW1, (1), (3)–(8), surface comparison and diagonal excess calculation"
         }
       },
@@ -849211,7 +849263,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
           "locator": "GW2, (2), (9), complete spectra through five, discriminant 49 and the coefficient test"
         }
       },
@@ -849468,6 +849520,39 @@
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
           "sha256": "ac98576124fba3d75006209df183464ad7f24114141514a3cc3a073107bd197b",
           "locator": "G1, (1)–(2), genus-two generation at the end of G3, Chow comparison and containment in the global system"
+        }
+      },
+      {
+        "id": "RULE-GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "premises": [
+          "ARITH-OBERDIECK-RANKS",
+          "ARITH-HOMOMORPHISM-THETA-PERIOD",
+          "ARITH-HODGE-COMPACT-FORM",
+          "EXT-ARITH-HODGE-CMOP",
+          "EXT-ARITH-HODGE-IRIBAR"
+        ],
+        "conclusion": "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+          "locator": "GW3 (11)–(16), applying HT with the compact Hodge test and comparing all ranks with GW1"
+        }
+      },
+      {
+        "id": "RULE-ARITH-OBERDIECK-THETA",
+        "premises": [
+          "GOAL-ARITH-OBERDIECK-WEIGHT-36",
+          "ARITH-OBERDIECK-FOURIER"
+        ],
+        "conclusion": "ARITH-OBERDIECK-THETA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
+          "locator": "GW3 (10) and Conclusion, determination of the modular form from degrees zero through three"
         }
       }
     ],
@@ -994066,6 +994151,14 @@
               "nodes": [
                 "ARITH-EVEN-NL-PERIOD"
               ]
+            },
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "locator": "HT introduction, Theorem 3.6 and §§2–3 treat the elliptic cusp with regular nonzero sections. HT gives its own transformation and localization arguments.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
+              ]
             }
           ]
         },
@@ -994210,7 +994303,8 @@
           "citation": "G. Oberdieck, arXiv:2608.16737v1, (3.1), Lemma 2.18, §§5.2–5.5, Example 7.1, Lemmas 8.3–8.5, Appendices A and B (with B. Williams).",
           "urls": [
             "https://arxiv.org/pdf/2608.16737",
-            "https://arxiv.org/pdf/2608.16737#page=42"
+            "https://arxiv.org/pdf/2608.16737#page=42",
+            "https://arxiv.org/pdf/2608.16737#page=10"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -994223,6 +994317,14 @@
               "nodes": [
                 "EXT-ARITH-GW-O",
                 "ARITH-OBERDIECK-RANKS"
+              ]
+            },
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "locator": "HT introduction, Oberdieck §1.10(ii), compactification question for virtual homomorphisms",
+              "role": "context",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
               ]
             }
           ]
@@ -994524,6 +994626,48 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-DESCENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-YAO",
+          "title": "Cohomological modularity of Noether–Lefschetz cycles on A_g(N)",
+          "citation": "H. Yao, arXiv:2611.37619v1, Theorem 1.2 and §§3–4.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.37619"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "HT introduction, the level theorem uses caps at elliptic cusps and the Euler term in Lemma 4.4. No higher-dimensional cap is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "locator": "HT introduction, the level theorem uses caps at elliptic cusps and the Euler term in Lemma 4.4. No higher-dimensional cap is imported.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GW-GREER-TAYOU",
+          "title": "Modularity of special cycles on Shimura varieties: a survey",
+          "citation": "F. Greer and S. Tayou, arXiv:2603.01251v1, §3.1, Conjecture 3.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2603.01251"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "HT introduction, the scalar endomorphism condition and virtual series in §3.1 differ from the trace sum over all eigenvalue types.",
+          "uses": [
+            {
+              "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+              "locator": "HT introduction, the scalar endomorphism condition and virtual series in §3.1 differ from the trace sum over all eigenvalue types.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
               ]
             }
           ]
@@ -1366747,11 +1366891,13 @@
         },
         {
           "path": "arithmetic/OBERDIECK_GENUS_THREE.md",
-          "sha256": "f8294cee706690963423b444a754e2f7989e7aa29c63e34bb1e742dda87284b9",
+          "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
           "role": "proof",
           "claims": [
             "ARITH-OBERDIECK-RANKS",
-            "ARITH-OBERDIECK-FOURIER"
+            "ARITH-OBERDIECK-FOURIER",
+            "ARITH-OBERDIECK-THETA",
+            "GOAL-ARITH-OBERDIECK-WEIGHT-36"
           ],
           "dependencies": [
             "EXT-ARITH-HODGE-CMOP",
@@ -1366765,10 +1366911,11 @@
             "EXT-ARITH-GW-BF",
             "EXT-ARITH-GW-BG",
             "ARITH-G6-PRIME-HECKE-BRANCHES",
-            "ARITH-G6-NL-PAIRING"
+            "ARITH-G6-NL-PAIRING",
+            "ARITH-HOMOMORPHISM-THETA-PERIOD",
+            "ARITH-HODGE-COMPACT-FORM"
           ],
           "gaps": [
-            "GOAL-ARITH-OBERDIECK-WEIGHT-36",
             "VERIFY-ARITH-OBERDIECK"
           ],
           "statements": [
@@ -1366793,24 +1366940,25 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question GW3 (Weight 36).",
-              "kind": "open question",
-              "line": 661,
-              "title": "Open question GW3 (Weight 36).",
+              "locator": "Theorem GW3 (Projected weight 36).",
+              "kind": "theorem",
+              "line": 665,
+              "title": "Theorem GW3 (Projected weight 36).",
               "nodes": [
-                "GOAL-ARITH-OBERDIECK-WEIGHT-36"
+                "ARITH-OBERDIECK-THETA"
               ],
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "GW1 reduces the projected invariants. GW2 evaluates the prefix. H2 and H7 are comparisons, with a direct kernel count in (6). GW3 is separate."
+          "explanation": "GW1 reduces the quotient invariants, GW2 determines the prefix and GW3 applies HT and H3 with the two source mass identities. H2 and H7 are comparisons."
         },
         {
           "path": "arithmetic/check_oberdieck_genus_three.py",
-          "sha256": "e9a19004b21fcd394b690e6d1bce8ae4d78ce163497a4566037199b9625a7465",
+          "sha256": "27c3014e0abd669774984bd2e9505e32ae8aae5274b771f903f09c55f7aff7ba",
           "role": "evidence",
           "claims": [
-            "ARITH-OBERDIECK-FOURIER"
+            "ARITH-OBERDIECK-FOURIER",
+            "ARITH-OBERDIECK-THETA"
           ],
           "dependencies": [
             "ARITH-OBERDIECK-RANKS"
@@ -1366819,7 +1366967,7 @@
             "VERIFY-ARITH-OBERDIECK"
           ],
           "statements": [],
-          "explanation": "Exact arithmetic over Q through degree five with geometric inputs from the proof. Only degrees zero through three fix the candidate."
+          "explanation": "Exact arithmetic over Q through degree five, interpolation from degrees zero through three and direct low-type saturation counts as consistency checks for GW3."
         },
         {
           "path": "arithmetic/COMPACT_TYPE_DELTA.md",
@@ -1367082,6 +1367230,31 @@
           ],
           "statements": [],
           "explanation": "Integer count of decorated forests and symplectic tensor multiplicities for the dimension example."
+        },
+        {
+          "path": "arithmetic/HOMOMORPHISM_THETA_PERIOD.md",
+          "sha256": "703ad11ce52452d61441487caa525ef4d4c074c54d3763eefc7702e05adedcb9",
+          "role": "proof",
+          "claims": [
+            "ARITH-HOMOMORPHISM-THETA-PERIOD"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-OBERDIECK"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem HT (Homomorphism period).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem HT (Homomorphism period).",
+              "nodes": [
+                "ARITH-HOMOMORPHISM-THETA-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "HT derives the scalar transformation law, clean excess, cancellation and uniform estimates for compactly tested periods. No Gromov–Witten comparison is needed for HT."
         }
       ]
     },
