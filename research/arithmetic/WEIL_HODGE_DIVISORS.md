@@ -9,8 +9,9 @@ jump than the residual determinant test does.
 
 W31 reduces the two ideals on the marked curve with one moving label
 to 80 columns. W32 excludes smooth jumps approaching a family of
-paired limits with that label still free. Other marked lifts remain
-open.
+paired limits with that label still free. W33 classifies local braid
+orbits. W34 and W35 exclude two families with nonidentity disc
+products. The unrestricted marked-curve test remains open.
 
 Work on a connected finite marking of the smooth twenty-point space in
 [W23–W26](WEIL_HURWITZ.md), modulo projective coordinates. Let \(D\)
@@ -955,13 +956,580 @@ Thus no smooth jump approaches this point, even when the other
 nodes smooth simultaneously. Pullback to ordered labels or a
 further marking preserves this exclusion. This completes W32.
 
+## Markings over nine discs
+
+A single smooth braid orbit can split into very many local orbits.
+For instance a square twist on the middle letters of
+\((a,a,b,b)\) with \(ab\) of order three gives
+\((a,bab,a,b)\). The two disc products are now mutually inverse
+of order three. The distinction between braiding all the labels and
+braiding inside the discs is essential. Compare
+[Seguin, Propositions 2.4–2.5](https://beranger-seguin.fr/assets/pdf/articles/fielddef.pdf#page=6)
+on products, generated groups and components under the ordinary
+Hurwitz action, and Severn §9 on the choice of a particular tuple
+and decomposition. We need the restricted actions and the actual
+attachments, even over a fixed outer cover.
+
+**Proposition W33 (Local orbits and their counts).**
+
+Use ordered labels, fixed based paths and a reference sheet as in
+W13. The following data classify the orbits of the nine independent
+local **pure** braids with \(c,t\) distinct outside the discs.
+
+* Keep both single letters. In each disc keep the actual product \(g\).
+  For \(g=1\) also keep the repeated letter. For \(g\) of order two
+  keep the order of its two commuting factors. For \(g\) of order
+  three nothing else is needed.
+* Require total product one in path order and closure size 126 as
+  in W23, expanding any allowed factorization. For unbased inner
+  data take the simultaneous conjugacy quotient. For unordered
+  pairs also drop the order in the commuting case.
+
+All these tuples occur in the W9 problem. W23 gives the full braid
+statement, and the stabilizing permutations in W27 remove any
+permutation of labels. Simultaneous conjugation by an entry of a
+product-one tuple is also realized by pure braiding. First rotate it to the front,
+which for product one just cyclically permutes the tuple, and
+undo the rotation at the end. Apply the inverse block move twice
+to the first letter and the remaining block. The first move
+conjugates the block by the letter. The second conjugates the
+letter by the inverse product of that letter, leaving it unchanged.
+These conjugations suffice since the entries generate.
+
+Indeed for \((a,b)\mapsto(b,bab)\) the orbit lengths on pairs are
+1, 2 and 3 according to the product order. The W23 table gives 2835
+distinct commuting products and 3360 distinct order-three products.
+Already their permutations on the letters separate the lists of
+factorizations, with fibre sizes 2 and 3, and fibre size 126 at the
+identity. The orbit of the square thus has size three only in the
+last nontrivial case. This proves the classification.
+
+Here are two ways of using the data with more motion allowed.
+
+1. To follow the moving point, braid the eleven outer blocks with
+   their full decorations. An adjacent move on blocks \(U,V\) gives
+   \(V,g_V^{-1}U g_V\), conjugating every letter. Use the loops
+   taking the last block \(t\) next to each earlier block, squaring
+   the adjacent move and undoing the approach. They generate by
+   cutting the punctured sphere along the based paths. Reduce each
+   disc as above after each loop. The least resulting list in the
+   finite orbit, using the W23 letter order and sorting within each
+   local orbit by taking its least word, is a complete key for this
+   action. For pure motion of all centres use the same loops at
+   every prefix length, by successively forgetting the last point.
+   This gives a finite equivalence test. The counts below precede
+   these additional identifications.
+2. At \(t=c\) use the pair rule on these two letters too. At a triple
+   use the least triple under the squares of the two adjacent moves
+   and the full twist. They generate the three-strand pure group
+   since the full twist is the product of the three pair loops.
+   Keep the triple product and the other eight decorations. For a
+   resolved inner collision use just the twists of the enclosing
+   cluster and of the specified subpair in its adapted paths.
+   The following check of the unsplit triple fixes the first
+   letter by conjugacy and ranges over all \(126^2\) choices.
+   The closure column counts reflection letters, not group order.
+   The last column counts triples before imposing the exterior.
+
+| Closure | Product order | Pure orbit size | Possible first-pair orders in orbit | Triples |
+|---:|---:|---:|---|---:|
+| 1 | 2 | 1 | 1 | 1 |
+| 2 | 2 | 1 | 1 | 45 |
+| 2 | 2 | 1 | 2 | 90 |
+| 3 | 2 | 1 | 2 | 540 |
+| 3 | 2 | 8 | 1, 3 | 320 |
+| 4 | 6 | 3 | 2 | 2880 |
+| 4 | 6 | 3 | 3 | 1440 |
+| 6 | 4 | 16 | 2, 3 | 8640 |
+| 9 | 6 | 24 | 3 | 1920 |
+
+Group \(c,t\) as the tenth block for counting only. Let \(N(u,v,k)\)
+count ordered generating product-one tuples with a prescribed sequence
+of \(u,v,k\) blocks of orders 1, 2, 3. Block interchange gives the
+same count for any sequence with those multiplicities. Of 66 profiles
+summing to ten exactly three are empty, \((9,1,0),(9,0,1),(8,1,1)\).
+For a prescribed list of **nine** orders with multiplicities \(n\)
+and prescribed single-product order \(d\), the number of local pure
+orbits is \(N(n+e_d)/3^{n_3}\), since the singles do not braid here.
+Summing gives **370337615714713523555325523968000** based local
+orbits, including 998672878442413278720 with all nine products
+trivial. These are counts of monodromy tuples modulo the indicated
+moves. Further level structures and stabilizers on forgetting the
+reference sheet are not counted.
+
+To reproduce \(N\), use the W23 forest with no discards. For counting
+only, identify \(vrr,vss\) whenever both letters occur in \(v\).
+This preserves product and generated subgroup. No braid equivalence
+is inferred from that extra identification. The transition invariant
+is now just that the stored conjugator carries the two invariants
+to the representative's. It is preserved by the same edge and loop
+compositions since appending a letter uses only those invariants
+and the letter. For each representative and **every** ordered pair
+\((r,s)\), append \(r\), transport \(s\) by the first transition's
+conjugator and append it. Count the resulting destinations by order
+of \(rs\). The transition totals are \(126,5670,10080\) respectively.
+Conjugation permutes all suffix choices with each prescribed order.
+Thus the counts propagate by addition and multiplication starting
+with one empty word, even if several states represent equivalent
+prefixes. Filter only at the end by closure and actual identity on
+the six coordinate vectors. The checker prints all nonzero entries.
+
+## One disc of nontrivial product
+
+**Proposition W34 (The triangular outer covers).**
+
+Choose **any two** of the W9 letters \(a=s_i,b=s_j\), \(i\ne j\).
+Use them at \(c,t\), with the inverse product at one disc, in
+compatible paths. In the eight other discs take the remaining eight
+W9 letters doubled, independently conjugated by
+\(H=\langle a,b\rangle\). Include all factorizations of the exceptional
+product, both orders of the singles and all limiting inner braids.
+For generic nine centres and fixed partner, neither W31 jump can
+specialize from the smooth locus to any of these configurations.
+The proof treats **45** choices and their sheets. W33 allows many
+other choices of the eight letters.
+
+### Omitting one equation block
+
+Write \(g=ab\), \(d=2\) or 3, and \(U=Y\). By W33 the exceptional
+disc generates \(H\). Normalize its centre to infinity and the two
+singles to \(2,-2\). The outer cover on one connected piece has
+\[
+             x=z^d+z^{-d},\qquad g:z\mapsto\zeta z,\quad a:z\mapsto 1/z
+\]
+with a primitive \(d\)-th root \(\zeta\), up to reversing the rotation
+convention. Indeed the quotient has just the indicated three branch
+values and the two involutions can be taken to be \(a,b\), interchanging
+the assignments as needed. For \(d=2\) use the sign of the coordinate
+\(x\) that puts \(a\) at 2. By W32 the leading values at the poles
+must be \(H\)-fixed. A Laurent polynomial of pole orders at most
+\(d\) at zero and infinity, with this condition and equivariance, is
+\[
+ F(z)=B+xA+\sum_{l=1}^{d-1}(z^l C_l+z^{-l}aC_l),\quad
+ A,B\in U^H,\qquad gC_l=\zeta^l C_l.                              \tag{58}
+\]
+At the ordinary centres impose \((1-s_k)F(z_k)=0\), absorbing all
+conjugations into choices of \(z_k\). The eight \(z_k\) vary independently
+on an irreducible product. A single generic rank test therefore
+works for all choices above generic positions.
+
+Deleting any one ordinary equation block leaves zero kernel
+generically in 304 of the 360 tests. In the other 56 both 3 and 9
+are ordinary and one of these is deleted. There is then at most
+one dimension. The eight W9 letters outside \(3,9\) fix a nonzero
+vector \(v\in U\), by the fixed-symbol count and normal rank as in
+W32. Adding either omitted letter leaves zero invariants. Thus
+the kernel after deletion is exactly \((x-x_k)v\) where \(k\) is the
+other of \(3,9\). Restoring the deleted equation at **any** separate
+centre kills this line, on every sheet.
+
+Here is why this generic calculation controls special positions of
+the moving label. In the product of the eight \(z_k\)-curves off the
+collisions, the bad locus does not dominate on omitting **any** one
+coordinate. It therefore has codimension at least two. Indeed a
+hypersurface failing to dominate a seven-coordinate product must be
+pulled back from it by dimension, and cannot be independent of all
+eight variables. Equivalently take its irreducible equation in the
+affine product before restricting to the open set. Projection to
+the seven moduli left after forgetting \(t\) cannot be dominant.
+This argument uses normalization by the three exceptional positions,
+one of which is moving. It does not specialize \(t\) to a generic
+value. When \(t\) hits an ordinary disc the other seven variables
+are generic. The deleted condition still holds at the branch above
+the centre by whole-cluster invariance in W32, so the very same
+calculation applies.
+
+More generally, for **any** one nonidentity disc the singles
+must be distinct and determine its factors by W33. Hence (58)
+applies with arbitrary attachments. A first jump over generic
+fixed positions away from the two ends requires at least one
+deletion for which the generic remaining kernel contains a
+nonzero vector satisfying the omitted equation somewhere on the
+outer curve, allowing the branch at the moving point. For the
+second jump the intersection must have dimension at least two.
+Indeed in the W32 limit first obtain one nonzero limiting section.
+Choose a scalar evaluation on a fixed exterior sheet nonzero on
+this limit. Normalize a second section in its kernel to supremum
+norm one on each smooth fibre. Its subsequential limit is again
+nonzero by W32 and independent by that evaluation.
+For a collision with an ordinary disc use that disc as the
+omission. This gives a test for other assignments without
+identifying them with the W9 assignments.
+
+### The two remaining ends
+
+When the singles coincide there are two rotation centres. Put them
+at zero and infinity, take \(x=z^d\) and replace the sum in (58)
+by \(\sum z^l C_l\). Both end values are again \(H\)-fixed. At an
+ordinary centre take all conjugates by \(H\) modulo conjugation
+by \(\langle g\rangle\), since that conjugation varies the point
+on the connected cyclic cover. All 325 lists give injectivity.
+
+It remains to consider the exceptional disc meeting \(t\).
+The three letters generate \(H\), with product the remaining
+reflection, which we call \(a\). For order three all reflections of
+\(H\) are conjugate. For order two test both choices. Put the triple
+at zero and the remaining single at infinity, and write \(x=s^2\).
+The local bundle calculation below gives the central test
+\[
+ F=B+xA+sC,\quad B\in U^H,\quad aA=A,\quad aC=-C,\qquad
+ \begin{cases}
+ bC=C & d=2,\\
+ (1+g+g^2)C=0 & d=3 .
+ \end{cases}                                                     \tag{59}
+\]
+Impose \((1-r_l)F(s_l)=0\) for the eight attachments \(r_l\),
+now taken up to individual conjugation by \(a\). The counts here
+and at the preceding end count lists after reducing **each**
+letter, without a further simultaneous quotient.
+
+| Test at the triple | Lists | Kernel dimension |
+|---|---:|---:|
+| Full column rank | 14121 | 0 |
+| Fixed vectors times \(x\) | 75 | 1 |
+| Fixed vectors times \(x\) | 1 | 2 |
+| Two-dimensional coefficient space described below | 3 | 1 |
+
+In particular discarding just the second jump on the central
+fibre would already need care.
+
+### A bundle across the triple
+
+For \(d=2\) the triple consists of one \(a\) and two \(b\)'s,
+since the only reflecting letters in the Klein group are those
+two. Put the single \(a\) at zero by translation. Use independent
+square roots \(s\) and \(\sqrt{(x-m)^2-e}\) for \(a,b\), multiplying
+the frames for the two odd characters on the joint odd space.
+At \(m=e=0\) the second frame gives \(x\). Thus a constant term
+must be invariant, and the term in \(s\) must be \(b\)-even.
+
+For \(d=3\) use the ordinary three-sheet permutation representation
+of \(S_3\), removing the constant summand for its standard plane.
+A connected local three-sheet cover with these three simple
+branches can be completed outside the disc by one simple branch
+at infinity with product \(a\). Its source has genus zero by
+Riemann–Hurwitz. The double and simple poles can be put at infinity
+and \(w\), then scaling and translating the source gives
+\[
+                  x=z^2+u+v/(z-w).                               \tag{60}
+\]
+Here \(v\ne0\) on smooth triples. All parameters tend to zero when
+all three branch values do. In fact the critical points satisfy
+\(2z(z-w)^2=v\) and the values are \(3z^2-2wz+u\). If necessary
+rescale by \(\max(|w|,|u|^{1/2},|v|^{1/3})\), using weights
+\(1,2,3\) on \(w,u,v\). A nonzero normalized limit with all critical
+values zero is impossible. For \(v\ne0\) a degree-three fibre has
+total ramification at most two, and for \(v=0\) the values include
+\(u,w^2+u\). Translate the target to suppress \(u\) henceforth.
+
+Use the free algebra of the monic cubic
+\((z^2-x)(z-w)+v=0\) on the disc. Trace-free functions have basis
+\[
+                  z-w/3,\qquad z^2-(2x+w^2)/3.
+\]
+At zero parameters their three values on the annulus are
+\(s(1,-1,0)\) and \(x(1,1,-2)/3\). For the sign representation
+use the square root of the discriminant, which at zero gives
+\(2s^3\). These modules give the associated bundles on simple
+branches by the even and odd frames. On a fixed annulus the roots
+near \(s,-s,0\) stay separate and give analytic gluing to the
+outside. Taking sums of the trivial, sign and standard models
+therefore gives a vector bundle also at zero parameters. At zero
+the sign frame excludes the sign component of \(C\), giving (59).
+At \(v=0\) the cubic is the union of the double cover and the
+sheet \(z=w\) meeting at \(s=w\). In the standard plane its only
+extra condition is equality of these two values there. In
+particular on the \(a\)-even subspace the test there is invariance
+under \(b\), since either of the other transpositions gives the
+same condition. This description also follows by reducing a
+function modulo the two factors, whose intersection has length one.
+
+On the rest of the sphere use the W30 disc models with independent
+smoothing parameters \(e_l\) at the eight ordinary centres. Before
+imposing those eight modifications the central sections are
+exactly (59), by polynomial growth at infinity on the double cover.
+In the character or standard coordinates the allowed powers at
+zero start at \(1,s,x\) or \(s^3\), meaning respectively orders
+\(0,1,2,3\) in \(s\), and the twist allows order at most two at
+infinity. This also explains why just imposing invariance on the
+value of the function could overestimate the kernel.
+
+### Removing all the triple kernels
+
+Use a local matrix as in W32, eliminating a unit block so the
+remaining columns correspond to the central kernel. For the
+76 fixed-vector lists, every central section is \(xA\) where
+\(A\) is fixed by \(a\) and all the attachments. On \(e=0\)
+for the Klein group, or \(v=0\) for the cubic, these sections
+persist as \((x-m)A\) or \((x-w^2)A\), even with the ordinary
+pairs smoothed. This uses precisely the matching just described.
+Thus every remaining entry is divisible by the indicated parameter.
+
+The obstruction to lifting a kernel vector to first order in
+that parameter is obtained by stacking the ordinary equations
+applied to (61), modulo the columns of (59) and up to a
+common nonzero factor.
+\[
+         \frac{(1-b)A}{x}\quad(d=2),\qquad
+         \frac{(1-a)bA}{s}\quad(d=3).                             \tag{61}
+\]
+For the former differentiate the square root at \(m=e=0\).
+For the latter differentiate the second trace-free basis vector
+at \(w=v=0\). The changes at the three roots are
+\((-1/s,1/s,0)\). On the standard plane \((1-a)b\) takes
+\((1,1,-2)\) to a nonzero multiple of \((1,-1,0)\), with the
+same normalization on every copy. Trivial components contribute
+zero. These derivatives give functions on the outside regular
+at infinity in the twist. Any other correction differs by an
+unmodified central section, so the stacked test detects exactly
+the obstruction. This calculation applies also to \(B+xA\) with
+\(B\) invariant. The derivative columns are independent modulo
+the central image in all the fixed-vector cases. After division
+the remaining columns have full rank, also in the two-column
+case. Thus no smooth jump specializes here.
+
+For the other three lists \(d=3\). Two attachments \(r,k\) and
+a plane \(M\subset U\) have the following properties. All letters
+except \(r,k,b\) in the list of attachments and \(a,b\) fix
+\(M\) pointwise. Each of \(1-r,1-k,1-b\) has rank one on \(M\)
+and \(r\) preserves \(M\). The checker finds a nonzero vector fixed by
+\(a\) and all attachments except \(r\), then takes its span with its
+\(r\)-translate. It verifies the plane identities over the
+Eisenstein integers. To project a fixed symbol vector into \(Y\)
+it uses \(378 I-D^*D\) for scaled root evaluation \(D\), since
+\(DD^*\) is scalar by irreducibility with trace \(126\cdot18\).
+
+There is always a section on \(v=e_k=0\). Take values in \(M\).
+Use an affine polynomial on its \(r\)-even line and a scalar
+times the W30 square root for disc \(r\) on its odd line. This
+gives three coefficients, including when that pair is nodal.
+Matching at the node of \(k\) and at \(x=w^2\) costs at most one
+condition each. All other attachments extend by invariance.
+In particular the remaining single column belongs to \((v,e_k)\).
+
+The two derivative columns are independent modulo the image in
+(59). Here are details for the second column. Write the central
+section as \(B+xA\), let \(s_k=z\), and put \(q=(1-k)A\).
+Its odd part for \(k\) is \((x-z^2)q/2\) on that disc. The
+first variation of the square root requires a simple pole in
+\(x-z^2\) with coefficient proportional to \(q\) and zero odd
+regular term. On the outside take
+\[
+ P(s)=\frac q{s-z}-\frac{a q}{s+z},\qquad
+                  P(s)-P(0)-sP'(0).                              \tag{62}
+\]
+This has the required two principal parts up to scale, respects
+\(s\mapsto-s\) and satisfies the central frame conditions at zero.
+Apply all attachment equations to the second expression, taking
+the regular part in **\(x\)** at \(k\). For the first fraction
+this contributes \(q/(2z)\) since its principal part in \(x\)
+is \(2zq/(x-z^2)\). As for (61) the freedom to add central
+sections is exactly the image already tested. Independence of
+(61) and (62) implies two entries generate \((v,e_k)\) locally
+by an invertible coefficient matrix. This excludes the last
+three kernels after saturation. The argument allows arbitrary
+relative rates, since (60) covers all nearby smooth triples and
+the matrices allow all the other smoothing parameters to vary.
+
+## Two crossed discs
+
+**Proposition W35 (A rotation commuting with the moving reflection).**
+
+Take distinct W9 indices \(i,j,h\) with \(i<j\). Require
+\(a=s_i,b=s_j\) to have product \(g=ab\) of order three and
+\(s=s_h\) to commute with both. Use two disc products \(g,g^{-1}\),
+the singles \(s,s\), and the remaining seven W9 letters doubled
+up to independent conjugation by \(\langle g,s\rangle\).
+All factorizations of the two products are included. Neither
+jump specializes from smooth covers at generic centres and fixed
+partner. There are 28 choices. This includes the square twist at
+the start of W33 whenever the stated commutation holds.
+
+Put the rotation centres at zero and infinity, \(x=z^3\), and
+take \(y^2=(x-c)(x-t)\). The outer group is the direct product
+of the two cyclic groups, with \(g:z\mapsto\omega z\) in the
+chosen convention. For separate positions the only possibilities are
+\[
+ B+xA+zD_1+z^2D_2+yC,\quad A,B\in U^{\langle a,b,s\rangle},
+ \quad gD_l=\omega^l D_l,\quad sD_l=D_l,\quad
+                    gC=C,\quad sC=-C .                            \tag{63}
+\]
+Indeed in the character expansion \(z^l y^m\) for \(0\le l<3\),
+\(0\le m<2\), coefficients have no finite poles by regularity
+at each disjoint branch. The allowed pole order in \(x\) is
+one, excluding mixed terms. At zero and infinity invariance
+under \(a,b\) imposes the stated conditions on the even terms
+and also requires the odd contribution there to be invariant
+under \(a,b\), since \(s\) commutes with them. We allow all
+\(C\) in (63) for an upper bound.
+
+For clarity, these bounds still hold if \(t\) reaches a rotation
+centre. A pole in a coefficient of a mixed term could otherwise
+become regular on the normalized outer cover. Use a local
+three-sheet model \(x-m=Z^3+eZ\) for the two distinct reflections.
+Completing by a three-cycle at infinity gives a genus-zero
+polynomial map, hence this form by translation and scaling.
+The critical values determine \(m\) and \(e^3\), both tending to
+zero in the local coordinate. As for (60), use trace-free
+functions and the discriminant frame for the standard and sign
+representations. At zero parameters the standard frames have
+powers \(Z,Z^2\) and the sign frame has the factor \(x\).
+Tensor the local frames on the \(s\)-odd part by
+\(\sqrt{x-t}\), since \(s\) is independent and central in the
+local group. This gives the correct frames on every smooth
+configuration, checked separately at the simple branch points,
+and analytic gluing on the annulus. At zero the mixed powers
+are therefore \(x^{l/3+1/2}\), without reduction modulo integers.
+This forbids an extra pole. At infinity use the reciprocal
+coordinate \(u=1/x\). For \(t=\infty\) use \(y^2=x-c\).
+For \(l=1,2\) the twisted mixed term \(uz^l y\) has order
+\(1-l/3-1/2\) in \(u\), whereas its local frame requires
+\(1-l/3+1/2\). Its coefficient must vanish at infinity, hence
+is zero since it has no finite pole. These local bundle
+models and upper semicontinuity justify the bound for all rates
+of approach. They also give the two independent smoothings
+needed at the rotation centres when \(t=c\).
+
+At ordinary centres \(x_l=z_l^3\) use (63) with \(y=q_l\),
+\(q_l^2=(x_l-c)(x_l-t)\), imposing invariance under \(s_l\).
+The map without \(C\) is injective for generic \(z_l\) in all
+28 cases. When all \(q_l\ne0\), as in W32, project \(C\) to
+the invariants of \(s_l s\) for each \(l\). This projection must
+vanish since on these invariants the two involutions agree and
+the other terms are \(s\)-even. Call the resulting space in
+(63) \(J\). For a surviving line let \(W\) be the allowed
+multipliers for a generator with the seven \(q_l\) now independent.
+The only nonzero cases are
+
+| \((h,i,j)\) | \(\dim J\) | \(\dim W\) | Minus signs | Free signs |
+|---|---:|---:|---|---|
+| 3, 2, 6 | 1 | 2 | 9 | |
+| 4, 6, 9 | 1 | 3 | 2, 3, 7 | 8 |
+| 9, 4, 7 | 1 | 3 | 3 | 8 |
+| 9, 7, 8 | 1 | 3 | 3 | 4 |
+
+For the lower bounds, change each indicated letter by conjugation
+by \(s\), including either choice at the free signs. The seven
+changed letters together with \(a,b\) fix a nonzero \(v\in U\)
+by the symbol and normal ranks. Its \(s\)-odd part is nonzero
+since adjoining \(s\) gives all of \(G\). Both parts are fixed
+by \(a,b\). As in W32 take an affine multiple of its even part,
+zero rotation terms and \(C=v^-\). This puts every signed affine
+vector in \(W\), with arbitrary values on the free indices by
+subtraction. The upper bounds are the ranks in the checker.
+Consequently the comparison of quadratics in W32 forces \(t=c\)
+with exactly the displayed signs up to reversal. The sole kernel
+then has dimension one. It persists wherever the last pair
+remains nodal in the smoothing chart, because
+the fixed vector extends through **both** rotation discs and
+every ordinary disc on the corresponding sheets. The transverse
+derivative is again proportional to \(1/(x_l-c)\) with those
+signs. It fails the affine test on at least three indices.
+Thus the local ideal is the last pair's unordered smoothing
+parameter by the one-column argument of W32.
+
+When \(t=x_l\) impose the ordinary equation with \(q_l=0\)
+by the cluster argument of W32. Over the field of the \(z_k\)
+the other six radicals are independent modulo squares as functions
+of \(c\). For the rank test specialize \(c=x_l\) and take
+\(q_k=x_k-x_l\), reversing the first sign in increasing remaining
+W9 order if \(\{h,l\}=\{3,9\}\) (the first index is then 1).
+All 196 matrices are injective. This is a specialization of the
+equations, with irreducibility justified just as in W32.
+This proves W35.
+
+### Rank certificates for the new families
+
+The [Python checker](check_weil_lifts.py) uses the W23 order
+of the 126 lines, working in the kernel of scaled root evaluation
+at \((97,\omega-35)\). Equations at a disc stack \(1-r\) on
+the displayed values. The eigenspaces used here commute with
+reduction. Indeed root evaluation is split by its adjoint divided
+by 378, a unit, and group averages for the groups of orders
+2, 3, 4 and 6 have unit denominators, including for the cyclic
+character projections. This gives the same column dimensions
+in characteristic zero. All rank tests give lower bounds there.
+The fixed-symbol argument uses that the six units remain distinct
+and subtracts at most six minus the modular normal rank. Thus
+each positive kernel size used for a derivative computation is
+bounded on both sides. A full rank increase on adjoining the
+derivatives is a test over the generic field. For example, take
+the invertible pivot block which realizes the central rank modulo
+97. The same block works over the localization in the variables
+at that test, so kernel bases and their obstruction matrices
+reduce there. For (62) the fixed plane supplies the same two
+exceptional attachments generically. All other letters fix the
+plane exactly, and nonzero differences persist by reduction.
+Complex conjugation gives the other embedding, allowing conjugate
+roots of unity and sheet choices.
+
+For (58) and the two ends use the eight test values
+\(42,46,50,76,65,96,75,72\) for \(z\), using \(s=1/z\)
+in (59). They are assigned in remaining W9 order for (58).
+At either end replace each letter in its \(H\)-orbit by the
+least in its remaining cyclic orbit, retaining distinct options.
+Sort the eight slots by increasing option count, breaking ties
+by W9 index. The [rank search](check_weil_lifts.cpp) visits the
+product of lists, pruning only when a prefix already has full
+rank. For example the two choices of row \((1,0),(0,1)\)
+followed by \((1,0),(1,1)\) leave exactly the first-first
+choice deficient by one. For (63) take the first seven values
+in W9 order. Coinciding test values downstairs in polynomial
+rank tests would be harmless for an upper bound on generic
+nullity. In (62) the eight squares are checked distinct.
+
+### How much of the marked fibre is excluded?
+
+Count in exactly the based local convention of W33. Include
+simultaneous conjugation, every placement of the exceptional
+discs and every assignment of the ordinary discs. Use paths
+with the nine discs first, and \(c,t\) last. There are
+**1305300465333043200** distinct local orbits in this union
+for separated outer labels. The end calculations above apply
+to the corresponding collisions. This counts the specified
+families only.
+
+| Family | Ordered seed orbit size | Ordinary multisets at fixed seed | Based local orbits |
+|---|---:|---:|---:|
+| W32 | 126 | 259200 | 1516975423488000 |
+| W34, order two | 5670 | 8064 | 67353708802867200 |
+| W34, order three | 10080 | 19764 | 1039061797414502400 |
+| W35 | 181440 | 954 | 197367983692185600 |
+
+Here the ordered seed is \(s\), \((a,b)\) or \((a,b,s)\)
+respectively. In W35 use \(ab\) at the earlier exceptional disc,
+including both generator orders. Within each row the checker
+reaches all starts in one seed orbit under the ten W9 conjugations.
+Transport to a fixed seed along a spanning tree and replace each
+ordinary letter by its orbit under the **outer** group
+\(\langle s\rangle,H\) or \(\langle ab,s\rangle\), respectively.
+Enumerate distinct unordered multisets under the seed stabilizer.
+The loops going out along the tree, crossing a generator edge
+and returning generate it by cancellation along paths. A multiset
+with multiplicities \(m_O\) contributes
+\[
+              (\textstyle\sum m_O)!\prod_O \frac{|O|^{m_O}}{m_O!}
+\]
+ordinary lists. These lists are disjoint for different multisets.
+Multiply the sum by the seed orbit size. In W34 also multiply
+by nine for placement and by two for the commuting factor orders
+only. In W35 multiply by \(\binom92\) and divide by three. The
+three ordered factorizations of a given rotation differ by
+simultaneous rotation, which fixes the single and acts inside
+each ordinary orbit. Each yields exactly the same ordinary
+lists and the same local pure class at each rotation disc.
+The four rows have disjoint product data. In particular these
+counts do not identify a divisor by its degree or presume any
+equidistribution of its specializations.
+
 ## Evidence and remaining search
 
-Run from the root with CPython 3.12.3 and the standard library,
-with assertions enabled.
+Run from the root with assertions enabled and CPython 3.12.3.
+The second command also uses NumPy 1.26.4 and GCC 13.3.0 (C++17).
 
 ~~~sh
 python3 research/arithmetic/check_weil_divisors.py
+python3 research/arithmetic/check_weil_lifts.py
 ~~~
 
 The [checker](check_weil_divisors.py) uses the W9 roots and the
@@ -973,20 +1541,23 @@ triple specializations. These finite checks do not verify the bundle,
 limiting or Hodge arguments. Independent review should check the
 right averaging, moving one label, both uses of (46), recovery from
 (51), the odd evaluations in (55)–(56) and saturation at the last
-node.
+node. For W33–W35 also review transport on appending pairs in the
+[counting mode](check_weil_braids.cpp), the projections after
+deletion, the annulus frames, (61)–(62) and the mixed terms at a
+rotation centre. The checks are internal.
 
 The remaining problem is to compute the two interior ideals of W31
-on the entire marked curve. In particular W32 controls only the
-specified sheets. Even above the same paired base a braid crossing
-two adjacent distinct blocks can put distinct letters in a disc.
-For example a pure square twist on the middle letters of
-\((a,a,b,b)\) with \(ab\) of order three changes the middle
-pair to \((bab,a)\). Neither outer block then has trivial product.
-The marked curve can acquire several components in the limit.
-Connectedness before specialization would not force a zero to
-specialize on a tested component. The other outer products and
-attachments still require control, or one can calculate the local
-elementary divisors directly on the smooth marked curve.
+on the entire marked curve. W33 supplies the local classification,
+but the large counts include arbitrary generating attachments.
+Even for one exceptional product W34 uses the specified eight
+remaining letters. With two inverse rotations the case where
+the moving reflection fails to commute with the crossed letters
+is outside W35. One next test is to apply the deletion argument
+with seven ordinary discs and a four-point outer cover. There
+one must also rule out a bad divisor pulled back from a special
+outer cross-ratio. Higher numbers of nonidentity products and
+unrestricted doubled lists need separate control. No unchecked
+list is thereby known to support a smooth jump.
 
 For surviving second jumps check (48), including the single-label
 derivative test at two, then the actual rational isogeny and its

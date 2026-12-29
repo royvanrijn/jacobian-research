@@ -186903,7 +186903,7 @@
           "additional_checkers": [
             {
               "path": "arithmetic/check_weil_braids.cpp",
-              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
               "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
             },
             {
@@ -186941,7 +186941,7 @@
             },
             {
               "path": "arithmetic/check_weil_braids.cpp",
-              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
               "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
             },
             {
@@ -186980,7 +186980,7 @@
           "additional_checkers": [
             {
               "path": "arithmetic/check_weil_braids.cpp",
-              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
               "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
             },
             {
@@ -187018,7 +187018,7 @@
             },
             {
               "path": "arithmetic/check_weil_braids.cpp",
-              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
               "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
             },
             {
@@ -187085,7 +187085,7 @@
           "sources": [
             {
               "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-              "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+              "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
               "locator": "W27, root averaging (45), the forgetful kernels, and W28–W30 for the two proper section loci"
             },
             {
@@ -189392,7 +189392,7 @@
         {
           "node": "VERIFY-ARITH-WEIL-DIVISORS",
           "kind": "verification",
-          "question": "Independently review W27–W32 and replay the matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra, the 140 independent columns, the signed limits and boundary saturation.",
+          "question": "Independently review W27–W35. Audit the averaging, forgetful kernel, (49)–(51), grading algebra, 140 columns, local braid counts, deletion argument, triple frames and boundary saturation. Replay the ranks and orbit counts.",
           "source": "arithmetic/WEIL_HODGE_DIVISORS.md"
         },
         {
@@ -189748,7 +189748,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W32 excludes smooth jumps near the specified paired limits, leaving other marked lifts unresolved.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W33 gives the local pure braid classification. W32, W34 and W35 exclude smooth jumps for specified doubled, triangular and crossed limits after boundary saturation. Arbitrary attachments and other products remain unresolved.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR10 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least ten. General later steps and specialization jumps remain open.",
@@ -559503,7 +559503,7 @@
           },
           {
             "path": "arithmetic/check_weil_braids.cpp",
-            "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
             "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
           },
           {
@@ -559557,13 +559557,13 @@
           },
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
-            "locator": "W27–W32 and Evidence and remaining search, especially the interior marked curve after (56)"
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "W27–W35 and Evidence and remaining search, especially the interior marked curve after (56)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Compute the interior elementary divisors of W31 for both embeddings over the field of nineteen labels. A degeneration must cover the other marked lifts beyond W32. Test survivors for (48), transversality, (44) and algebraicity as applicable."
+        "next_action": "Compute the interior elementary divisors of W31 for both embeddings over the field of nineteen labels. Use the W33 decorations outside W32, W34 and W35. For noncommuting crossed discs test deletion of ordinary centres and special outer cross-ratios separately. Test survivors for (48), transversality, (44) and algebraicity as applicable."
       },
       {
         "id": "VERIFY-ARITH-WEIL-HURWITZ",
@@ -559587,7 +559587,7 @@
           },
           {
             "path": "arithmetic/check_weil_braids.cpp",
-            "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
             "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
           },
           {
@@ -559621,7 +559621,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W29, minuscule list and exclusion of the third power of the 16-dimensional representation"
           }
         ],
@@ -559639,7 +559639,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W28 (46)–(50), projection of shifted monomials, rank sum and equality at two"
           },
           {
@@ -559681,7 +559681,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W29 (51), bundle endomorphisms from the tangent hyperplane, grading algebra and minuscule test"
           },
           {
@@ -559723,7 +559723,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W30 (52), nodal section limit, evaluation minors and joint period determinant"
           },
           {
@@ -559765,7 +559765,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W31 (53)–(56), trace-free principal parts, independence and Fitting ideals"
           },
           {
@@ -559798,7 +559798,7 @@
       {
         "id": "ARITH-WEIL-PAIRED-LIMITS",
         "title": "Exclusion near the paired limits with one label free",
-        "scope": "For each W9 pair chosen to move, generic centres for the nine other doubled blocks and a generic fixed partner, neither section jump admits a smooth specialization to the marked configurations of W32, including all signs and the specified triple collisions. The apparent first jumps at the fixed partner are supported on the boundary. Other marked lifts remain open.",
+        "scope": "For each W9 pair chosen to move, generic centres for the nine other doubled blocks and a generic fixed partner, neither section jump admits a smooth specialization to the marked configurations of W32, including all signs and the specified triple collisions. The apparent first jumps at the fixed partner are supported on the boundary. W34 and W35 address separate nonidentity products.",
         "topic": "arithmetic",
         "kind": "claim",
         "origin": "internal",
@@ -559807,7 +559807,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
             "locator": "W32 (57), multiplier spaces, triple collisions and transverse smoothing of the last node"
           },
           {
@@ -559838,9 +559838,237 @@
         ]
       },
       {
+        "id": "ARITH-WEIL-LOCAL-ORBITS",
+        "title": "Local pure braid orbits at nine paired collisions",
+        "scope": "With based paths, a reference sheet and ordered W9 labels, the W33 product and attachment data classify the nine-disc local pure braid orbits. There are 63 nonempty ten-block profiles and 370337615714713523555325523968000 local orbits before further outer motion. The triple orbit sizes are 1, 3, 8, 16 and 24.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "W33, pair decorations, triples and the transition count for prescribed order profiles"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "feef9ecf4692eecb4662c6cdb4609e2f30ca6490133b4222f052abc0f152f041",
+            "locator": "W32 joint odd constraints, multiplier rank bounds, signed fixed spaces and triple tests"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.py",
+            "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+            "locator": "W33–W35 exact profile counts, attachment representatives, rank, plane and smoothing tests"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.cpp",
+            "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+            "locator": "W33 ordered pair transitions and W34 rank search over independent attachment lists"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
+            "locator": "W23 prefix forest with the W33 product and subgroup counting option"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-TRIANGULAR-LIMITS",
+        "title": "Exclusion for the triangular outer covers",
+        "scope": "For each of 45 W9 pairs with one compensating nonidentity disc and the specified eight remaining attachments up to independent outer conjugation, neither W31 jump has smooth specializations at generic centres and partner, including both ends and all inner braids.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "W34 (58)–(62), deletion, cyclic end, cubic model and the two derivative tests"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "feef9ecf4692eecb4662c6cdb4609e2f30ca6490133b4222f052abc0f152f041",
+            "locator": "W32 joint odd constraints, multiplier rank bounds, signed fixed spaces and triple tests"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.py",
+            "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+            "locator": "W33–W35 exact profile counts, attachment representatives, rank, plane and smoothing tests"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.cpp",
+            "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+            "locator": "W33 ordered pair transitions and W34 rank search over independent attachment lists"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
+            "locator": "W23 prefix forest with the W33 product and subgroup counting option"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-CROSSED-LIMITS",
+        "title": "Exclusion for two inverse rotations commuting with the moving reflection",
+        "scope": "For the 28 W35 choices of two crossed W9 blocks commuting with the moving reflection and the specified ordinary attachments up to outer conjugation, both saturated jumps are empty over generic centres and partner, including all collision ends.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "W35 (63), mixed cluster frames, multiplier spaces and saturation"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "feef9ecf4692eecb4662c6cdb4609e2f30ca6490133b4222f052abc0f152f041",
+            "locator": "W32 joint odd constraints, multiplier rank bounds, signed fixed spaces and triple tests"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.py",
+            "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+            "locator": "W33–W35 exact profile counts, attachment representatives, rank, plane and smoothing tests"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.cpp",
+            "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+            "locator": "W33 ordered pair transitions and W34 rank search over independent attachment lists"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
+            "locator": "W23 prefix forest with the W33 product and subgroup counting option"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-MARKED-COVERAGE",
+        "title": "Based local orbit count for the excluded families",
+        "scope": "In the W33 convention the union of the specified W32, W34 and W35 families under conjugation, disc placement and ordinary assignments consists of 1305300465333043200 based local orbits for separated outer labels. The sections on the remaining orbits are not determined by this count.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "How much of the marked fibre is excluded? Seed stabilizers and multiset counts"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "feef9ecf4692eecb4662c6cdb4609e2f30ca6490133b4222f052abc0f152f041",
+            "locator": "W32 joint odd constraints, multiplier rank bounds, signed fixed spaces and triple tests"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.py",
+            "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+            "locator": "W33–W35 exact profile counts, attachment representatives, rank, plane and smoothing tests"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.cpp",
+            "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+            "locator": "W33 ordered pair transitions and W34 rank search over independent attachment lists"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
+            "locator": "W23 prefix forest with the W33 product and subgroup counting option"
+          }
+        ]
+      },
+      {
         "id": "VERIFY-ARITH-WEIL-DIVISORS",
         "title": "Review of the twenty-point divisor tests",
-        "scope": "Independently review W27–W32 and replay the matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra, the 140 independent columns, the signed limits and boundary saturation.",
+        "scope": "Independently review W27–W35. Audit the averaging, forgetful kernel, (49)–(51), grading algebra, 140 columns, local braid counts, deletion argument, triple frames and boundary saturation. Replay the ranks and orbit counts.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -559849,8 +560077,8 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-            "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
-            "locator": "W27–W32 and Evidence and remaining search"
+            "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+            "locator": "W27–W35 and Evidence and remaining search"
           },
           {
             "path": "arithmetic/check_weil_divisors.py",
@@ -559876,10 +560104,25 @@
             "path": "arithmetic/check_weil_root_images.py",
             "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
             "locator": "W18 scaled vector orbit"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.py",
+            "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+            "locator": "W33–W35 exact profile counts, attachment representatives, rank, plane and smoothing tests"
+          },
+          {
+            "path": "arithmetic/check_weil_lifts.cpp",
+            "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+            "locator": "W33 ordered pair transitions and W34 rank search over independent attachment lists"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
+            "locator": "W23 prefix forest with the W33 product and subgroup counting option"
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Check the rank sum at two, the adjoint, commutant and minuscule arguments, the sheaf sequence (54), the squares in (55) and the lift with the last node smoothing."
+        "next_action": "Check the rank sum at two, the adjoint, commutant and minuscule arguments, the sheaf sequence (54), the squares in (55) and the lift with the last node smoothing. Reconstruct the census and exclusions, both derivatives at the triple and the character bounds on a mixed cluster."
       },
       {
         "id": "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
@@ -863668,7 +863911,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W27, root averaging (45), the forgetful kernels, and W28–W30 for the two proper section loci"
         }
       },
@@ -863686,7 +863929,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W28 (46)–(50), projection of shifted monomials, rank sum and equality at two"
         }
       },
@@ -863705,7 +863948,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W29 (51), bundle endomorphisms from the tangent hyperplane, grading algebra and minuscule test"
         }
       },
@@ -863725,7 +863968,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W30 (52), nodal section limit, evaluation minors and joint period determinant"
         }
       },
@@ -863741,7 +863984,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W31 (53)–(56), trace-free principal parts, independence and Fitting ideals"
         }
       },
@@ -863757,8 +864000,72 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "locator": "W32 (57), multiplier spaces, triple collisions and transverse smoothing of the last node"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-MARKED-COVERAGE",
+        "premises": [
+          "ARITH-WEIL-LOCAL-ORBITS",
+          "ARITH-WEIL-PAIRED-LIMITS",
+          "ARITH-WEIL-TRIANGULAR-LIMITS",
+          "ARITH-WEIL-CROSSED-LIMITS"
+        ],
+        "conclusion": "ARITH-WEIL-MARKED-COVERAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+          "locator": "How much of the marked fibre is excluded? Seed stabilizers and multiset counts"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-CROSSED-LIMITS",
+        "premises": [
+          "ARITH-WEIL-LOCAL-ORBITS",
+          "ARITH-WEIL-PAIRED-LIMITS",
+          "ARITH-WEIL-MOVING-MINORS"
+        ],
+        "conclusion": "ARITH-WEIL-CROSSED-LIMITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+          "locator": "W35 (63), mixed cluster frames, multiplier spaces and saturation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-TRIANGULAR-LIMITS",
+        "premises": [
+          "ARITH-WEIL-LOCAL-ORBITS",
+          "ARITH-WEIL-PAIRED-LIMITS",
+          "ARITH-WEIL-MOVING-MINORS"
+        ],
+        "conclusion": "ARITH-WEIL-TRIANGULAR-LIMITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+          "locator": "W34 (58)–(62), deletion, cyclic end, cubic model and the two derivative tests"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-LOCAL-ORBITS",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-TUPLES",
+          "ARITH-WEIL-DIVISOR-JUMPS"
+        ],
+        "conclusion": "ARITH-WEIL-LOCAL-ORBITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
+          "locator": "W33, pair decorations, triples and the transition count for prescribed order profiles"
         }
       },
       {
@@ -1012433,6 +1012740,27 @@
               "role": "context",
               "nodes": [
                 "ARITH-WEIL-MOVING-MINORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-SEGUIN",
+          "title": "Fields of Definition of Components of Hurwitz Spaces",
+          "citation": "Béranger Seguin, Propositions 2.4 and 2.5.",
+          "urls": [
+            "https://beranger-seguin.fr/assets/pdf/articles/fielddef.pdf#page=6"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+              "locator": "Before W33, comparison with ordinary Hurwitz invariants and components",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-LOCAL-ORBITS"
               ]
             }
           ]
@@ -1389939,7 +1390267,7 @@
         },
         {
           "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
-          "sha256": "12667bb86db5e92f840eea0272db9d2476ec244cbad461649e0670c085ebc723",
+          "sha256": "33beffe4d20838f96204939733d6e98073057bfca822da4ef97ba798245cb66d",
           "role": "proof",
           "claims": [
             "ARITH-WEIL-DIVISOR-JUMPS",
@@ -1389947,7 +1390275,11 @@
             "ARITH-WEIL-HYPERPLANE-RECOVERY",
             "ARITH-WEIL-PAIRED-EVALUATION",
             "ARITH-WEIL-MOVING-MINORS",
-            "ARITH-WEIL-PAIRED-LIMITS"
+            "ARITH-WEIL-PAIRED-LIMITS",
+            "ARITH-WEIL-LOCAL-ORBITS",
+            "ARITH-WEIL-TRIANGULAR-LIMITS",
+            "ARITH-WEIL-CROSSED-LIMITS",
+            "ARITH-WEIL-MARKED-COVERAGE"
           ],
           "dependencies": [
             "ARITH-WEIL-ROOT-CURVE",
@@ -1389955,7 +1390287,8 @@
             "ARITH-WEIL-CLUSTER-MONODROMY",
             "ARITH-WEIL-RESIDUAL-DETERMINANT",
             "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
-            "EXT-ARITH-WEIL-MINUSCULE"
+            "EXT-ARITH-WEIL-MINUSCULE",
+            "ARITH-WEIL-REFLECTION-TUPLES"
           ],
           "gaps": [
             "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
@@ -1389965,7 +1390298,7 @@
             {
               "locator": "Theorem W27 (Two section jumps).",
               "kind": "theorem",
-              "line": 31,
+              "line": 32,
               "title": "Theorem W27 (Two section jumps).",
               "nodes": [
                 "ARITH-WEIL-DIVISOR-JUMPS"
@@ -1389975,7 +1390308,7 @@
             {
               "locator": "Proposition W28 (A four by four block).",
               "kind": "proposition",
-              "line": 229,
+              "line": 230,
               "title": "Proposition W28 (A four by four block).",
               "nodes": [
                 "ARITH-WEIL-ISOGENY-JUMP"
@@ -1389985,7 +1390318,7 @@
             {
               "locator": "Proposition W29 (Recovery from a hyperplane of directions).",
               "kind": "proposition",
-              "line": 347,
+              "line": 348,
               "title": "Proposition W29 (Recovery from a hyperplane of directions).",
               "nodes": [
                 "ARITH-WEIL-HYPERPLANE-RECOVERY"
@@ -1389995,7 +1390328,7 @@
             {
               "locator": "Proposition W30 (Paired evaluation and transversality).",
               "kind": "proposition",
-              "line": 484,
+              "line": 485,
               "title": "Proposition W30 (Paired evaluation and transversality).",
               "nodes": [
                 "ARITH-WEIL-PAIRED-EVALUATION"
@@ -1390005,7 +1390338,7 @@
             {
               "locator": "Proposition W31 (Eighty columns).",
               "kind": "proposition",
-              "line": 598,
+              "line": 599,
               "title": "Proposition W31 (Eighty columns).",
               "nodes": [
                 "ARITH-WEIL-MOVING-MINORS"
@@ -1390015,15 +1390348,45 @@
             {
               "locator": "Proposition W32 (The paired limits of W9).",
               "kind": "proposition",
-              "line": 778,
+              "line": 779,
               "title": "Proposition W32 (The paired limits of W9).",
               "nodes": [
                 "ARITH-WEIL-PAIRED-LIMITS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W33 (Local orbits and their counts).",
+              "kind": "proposition",
+              "line": 973,
+              "title": "Proposition W33 (Local orbits and their counts).",
+              "nodes": [
+                "ARITH-WEIL-LOCAL-ORBITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W34 (The triangular outer covers).",
+              "kind": "proposition",
+              "line": 1079,
+              "title": "Proposition W34 (The triangular outer covers).",
+              "nodes": [
+                "ARITH-WEIL-TRIANGULAR-LIMITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W35 (A rotation commuting with the moving reflection).",
+              "kind": "proposition",
+              "line": 1336,
+              "title": "Proposition W35 (A rotation commuting with the moving reflection).",
+              "nodes": [
+                "ARITH-WEIL-CROSSED-LIMITS"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "W27–W30 give the two necessary section jumps. W31 reduces their ideals to 80 columns and W32 excludes smooth jumps approaching the specified W9 paired limits."
+          "explanation": "W27–W31 give the two necessary jumps and the 80-column presentation. W33 classifies local pure orbits. W32, W34 and W35 exclude three specified families after saturation."
         },
         {
           "path": "arithmetic/check_weil_divisors.py",
@@ -1390049,6 +1390412,48 @@
           "explanation": "Stabilizer orbit, paired and augmented matrices, tensor basis, joint odd constraints, signed fixed spaces and triple specializations"
         },
         {
+          "path": "arithmetic/check_weil_lifts.py",
+          "sha256": "f4861730a5a7dd00542f94abb561a75990f3f2c0b927d9658b374def6071df59",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-LOCAL-ORBITS",
+            "ARITH-WEIL-TRIANGULAR-LIMITS",
+            "ARITH-WEIL-CROSSED-LIMITS",
+            "ARITH-WEIL-MARKED-COVERAGE"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-REFLECTION-RANK"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+            "VERIFY-ARITH-WEIL-DIVISORS"
+          ],
+          "statements": [],
+          "explanation": "Local product profiles, triple orbits, the matrices in (58)–(63), exact planes and covered multisets"
+        },
+        {
+          "path": "arithmetic/check_weil_lifts.cpp",
+          "sha256": "bc7131a6b6ba0f61bbbc972c0d5dc42aeaa16a670d43c972ef3f9bfdd1289bee",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-LOCAL-ORBITS",
+            "ARITH-WEIL-TRIANGULAR-LIMITS",
+            "ARITH-WEIL-CROSSED-LIMITS",
+            "ARITH-WEIL-MARKED-COVERAGE"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-REFLECTION-RANK"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+            "VERIFY-ARITH-WEIL-DIVISORS"
+          ],
+          "statements": [],
+          "explanation": "Transition counts for prescribed pair orders and modular row elimination with prefix pruning"
+        },
+        {
           "path": "arithmetic/check_weil_hurwitz.py",
           "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
           "role": "evidence",
@@ -1390070,10 +1390475,11 @@
         },
         {
           "path": "arithmetic/check_weil_braids.cpp",
-          "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+          "sha256": "9ef4d5ad8093436b399aa99131fc937f0f49420fde82d7580fb6ec984787d47e",
           "role": "evidence",
           "claims": [
-            "ARITH-WEIL-REFLECTION-TUPLES"
+            "ARITH-WEIL-REFLECTION-TUPLES",
+            "ARITH-WEIL-LOCAL-ORBITS"
           ],
           "dependencies": [
             "ARITH-WEIL-REFLECTION-RANK",
@@ -1390081,10 +1390487,11 @@
             "ARITH-WEIL-ROOT-CURVE"
           ],
           "gaps": [
-            "VERIFY-ARITH-WEIL-HURWITZ"
+            "VERIFY-ARITH-WEIL-HURWITZ",
+            "VERIFY-ARITH-WEIL-DIVISORS"
           ],
           "statements": [],
-          "explanation": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+          "explanation": "Labelled braid reductions through twenty letters with the seven-letter redundancy check W33 counting mode also retains nongenerating prefixes and preserves product and subgroup."
         },
         {
           "path": "arithmetic/check_weil_root_images.py",

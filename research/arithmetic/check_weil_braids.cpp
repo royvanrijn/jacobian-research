@@ -103,8 +103,9 @@ struct Forest {
     }
 };
 
-Layer extend(const Layer &previous, Layer &current, int length) {
-    assert(current.size() <= 400);
+Layer extend(const Layer &previous, Layer &current, int length,
+             bool census = false) {
+    assert(census || current.size() <= 400);
     int count = n * int(current.size());
     Forest forest(count);
     for (int i = 0; i < int(current.size()); ++i)
@@ -114,7 +115,17 @@ Layer extend(const Layer &previous, Layer &current, int length) {
 
     for (const auto &v : previous) {
         // With generating prefix v, all doubled suffixes are equivalent.
-        if (closure(v.word) == n) {
+        if (census && !v.word.empty()) {
+            // W33 counts by subgroup and product ONLY. For letters already
+            // present these two invariants agree on vrr and vss.
+            int r = v.word.front();
+            const auto &a = v.append[r];
+            for (int s : v.word) {
+                const auto &b = v.append[s];
+                forest.join(a.dest*n + a.p[r], b.dest*n + b.p[s],
+                            compose(b.p, inverse(a.p)));
+            }
+        } else if (!census && closure(v.word) == n) {
             const auto &a = v.append[0];
             for (int s = 1; s < n; ++s) {
                 const auto &b = v.append[s];
@@ -138,7 +149,7 @@ Layer extend(const Layer &previous, Layer &current, int length) {
         if (forest.find(i) != i) continue;
         Word w = current[i/n].word;
         w.push_back(i%n);
-        if (length > 7 && closure(w) != n) continue;
+        if (!census && length > 7 && closure(w) != n) continue;
         index[i] = int(result.size());
         result.emplace_back();
         result.back().word = std::move(w);
@@ -163,7 +174,7 @@ Layer extend(const Layer &previous, Layer &current, int length) {
     return result;
 }
 
-int main() {
+void read_table() {
     std::iota(identity.begin(), identity.end(), 0);
     for (auto &p : conjugate) {
         for (auto &x : p) {
@@ -173,6 +184,11 @@ int main() {
         }
         assert(compose(p, p) == identity);
     }
+}
+
+#ifndef WEIL_LIFT_CENSUS
+int main() {
+    read_table();
     Layer previous, current(1);
     for (const auto &p : conjugate) current[0].loops.push_back(p);
     for (int k = 1; k <= 20; ++k) {
@@ -189,3 +205,4 @@ int main() {
     }
     std::cerr << '\n';
 }
+#endif
