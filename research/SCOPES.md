@@ -34284,7 +34284,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 36 open; 19 proved / discharged.
+**Computed obligation progress:** 37 open; 19 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34375,6 +34375,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 
 **Authored scope assessment:** A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
+
+**Authored scope assessment:** For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.
 
 ### JACOBIAN-MONODROMY
 
@@ -43308,6 +43310,118 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. No external review or formal verification.
 
+### JAC-PLANE-SHEAR-KERNEL
+
+[The common time period kernel under cubic and lower shears](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** For a dominant complex polynomial plane map (A,B) finite étale off a reduced target curve monic in A, the polynomial weights with zero periods on general levels of each A−f(B) through shear degree three are exactly J(A,B)ℂ[A,B]. These and only these admit a polynomial Jacobian primitive for every shear. Unweighted exactness across this family is equivalent to constant nonzero Jacobian.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-PENCIL
+
+[One shear detects all weights through a prescribed degree on varying levels](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** In PlaneShearKernel, for source degree at most d one pencil of shear degree O_F(d+1), or O_F(d+1) pencils of shear degree at most three, detects all weights outside J(A,B)ℂ[A,B] by period germs near zero. Coefficients of weights are constant in the level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-SHEAR-LEVEL
+
+[A single ordinary graph detects any prescribed finite space of weights](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** In PlaneShearKernel, let M be the dimension of a finite-dimensional weight space modulo its intersection with J(A,B)ℂ[A,B]. For k>3M above the fixed root growth bound one degree-k graph with prescribed nonzero leading coefficient detects all remaining classes by periods on that single level. Quadratic shear degree suffices for source degree d.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-NORMALIZED-SHEAR-TESTS
+
+[Sharp linear and quadratic shear degrees with independent punctures](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** For a complex plane Keller pair of degree N>1 in the initial graph frame, the single pencil and single level tests through degree d can each retain all-level irreducibility, absence of nonzero finite affine cohomology orbits and absence of geometric generic puncture relations. Weights outside the target algebra fail a selected test. The linear and quadratic orders in d are necessary even summing costs over lists of pencils or ordinary graphs respectively. Constant periods of polynomial one-forms through degree d+1 on the linear-degree pencil are characterized by (2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-TARGET-DEGREE-FLOOR
+
+[A lower degree bound for every nonconstant polynomial in the two outputs](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** For a complex plane Keller pair of geometric degree N>1, every nonconstant polynomial in the outputs has total source degree n with n(n−2)≥N. For a minimal-degree member the two-puncture genus-zero target fibre would give a forbidden unit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COORDINATE-SHEAR-PERIOD
+
+[One degeneration detects every nonconstant polynomial in every source coordinate](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** For a complex plane Keller pair of determinant one and degree N>1 with the monic exceptional curve of PlaneShearKernel, one P=A−f(B) with all fibres irreducible has an escaping period germ at zero for every weight p(u), with u any polynomial source coordinate and p nonconstant, of unrestricted degrees. Each weight fails a selected boundary test. The loop may depend on the weight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS
+
+[All coordinate weights on one pencil without puncture relations](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** For a complex plane Keller pair of determinant one and degree N>1, one normalized pencil with all levels irreducible, no nonzero finite orbit on rational affine cohomology in degree one and no geometric generic puncture relation detects every nonconstant p(u) in every polynomial source coordinate by a selected boundary test. The exceptional level may vary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
+### JAC-PLANE-COORDINATE-WEIGHT-REDUCTION
+
+[Reduction of plane inversion to the existence of one additional univariate weight](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
+
+**Exact scope:** Complex plane inversion is equivalent to PlaneCoordinateWeight, also when the submersions tested are required to have no nonzero finite affine cohomology orbit and no geometric generic puncture relation. Existence of the additional weight is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal argument checks. No independent replay, formal verification or external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43904,6 +44018,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION** (mathematical; open): For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION** (mathematical; open): Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.
 - **GAP-JAC-PLANE-PUNCTURED-EXCLUSION** (mathematical; open): Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.
+- **GAP-JAC-PLANE-COORDINATE-WEIGHT** (mathematical; open): For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.
 
 Tracked obligations from the catalogue:
 
@@ -43929,6 +44044,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION — mathematical; open.** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md)
 - **GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION — mathematical; open.** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
 - **GAP-JAC-PLANE-PUNCTURED-EXCLUSION — mathematical; open.** [Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.](jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md)
+- **GAP-JAC-PLANE-COORDINATE-WEIGHT — mathematical; open.** [For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ\[x,y\]), must J(P,ℂ\[x,y\]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.](jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md)
 
 ## Hessian and Schur reductions
 

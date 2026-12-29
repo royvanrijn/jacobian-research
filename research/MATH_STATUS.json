@@ -63947,6 +63947,142 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-KERNEL",
+          "title": "The common time period kernel under cubic and lower shears",
+          "scope": "For a dominant complex polynomial plane map (A,B) finite étale off a reduced target curve monic in A, the polynomial weights with zero periods on general levels of each A−f(B) through shear degree three are exactly J(A,B)ℂ[A,B]. These and only these admit a polynomial Jacobian primitive for every shear. Unweighted exactness across this family is equivalent to constant nonzero Jacobian.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-PENCIL",
+          "title": "One shear detects all weights through a prescribed degree on varying levels",
+          "scope": "In PlaneShearKernel, for source degree at most d one pencil of shear degree O_F(d+1), or O_F(d+1) pencils of shear degree at most three, detects all weights outside J(A,B)ℂ[A,B] by period germs near zero. Coefficients of weights are constant in the level.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-SHEAR-LEVEL",
+          "title": "A single ordinary graph detects any prescribed finite space of weights",
+          "scope": "In PlaneShearKernel, let M be the dimension of a finite-dimensional weight space modulo its intersection with J(A,B)ℂ[A,B]. For k>3M above the fixed root growth bound one degree-k graph with prescribed nonzero leading coefficient detects all remaining classes by periods on that single level. Quadratic shear degree suffices for source degree d.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+          "title": "Sharp linear and quadratic shear degrees with independent punctures",
+          "scope": "For a complex plane Keller pair of degree N>1 in the initial graph frame, the single pencil and single level tests through degree d can each retain all-level irreducibility, absence of nonzero finite affine cohomology orbits and absence of geometric generic puncture relations. Weights outside the target algebra fail a selected test. The linear and quadratic orders in d are necessary even summing costs over lists of pencils or ordinary graphs respectively. Constant periods of polynomial one-forms through degree d+1 on the linear-degree pencil are characterized by (2).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-TARGET-DEGREE-FLOOR",
+          "title": "A lower degree bound for every nonconstant polynomial in the two outputs",
+          "scope": "For a complex plane Keller pair of geometric degree N>1, every nonconstant polynomial in the outputs has total source degree n with n(n−2)≥N. For a minimal-degree member the two-puncture genus-zero target fibre would give a forbidden unit.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "title": "One degeneration detects every nonconstant polynomial in every source coordinate",
+          "scope": "For a complex plane Keller pair of determinant one and degree N>1 with the monic exceptional curve of PlaneShearKernel, one P=A−f(B) with all fibres irreducible has an escaping period germ at zero for every weight p(u), with u any polynomial source coordinate and p nonconstant, of unrestricted degrees. Each weight fails a selected boundary test. The loop may depend on the weight.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+          "title": "All coordinate weights on one pencil without puncture relations",
+          "scope": "For a complex plane Keller pair of determinant one and degree N>1, one normalized pencil with all levels irreducible, no nonzero finite orbit on rational affine cohomology in degree one and no geometric generic puncture relation detects every nonconstant p(u) in every polynomial source coordinate by a selected boundary test. The exceptional level may vary.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
+        },
+        {
+          "id": "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+          "title": "Reduction of plane inversion to the existence of one additional univariate weight",
+          "scope": "Complex plane inversion is equivalent to PlaneCoordinateWeight, also when the submersions tested are required to have no nonzero finite affine cohomology orbit and no geometric generic puncture relation. Existence of the additional weight is open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof and internal argument checks. No independent replay, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -64081,6 +64217,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md",
           "node": "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
+        },
+        {
+          "question": "For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "node": "GAP-JAC-PLANE-COORDINATE-WEIGHT"
         }
       ],
       "scope_notes": [
@@ -64128,7 +64270,8 @@
         "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
         "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.",
         "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.",
-        "A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open."
+        "A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.",
+        "For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -64185,7 +64328,8 @@
         "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
         "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
         "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION",
-        "GAP-JAC-PLANE-PUNCTURED-EXCLUSION"
+        "GAP-JAC-PLANE-PUNCTURED-EXCLUSION",
+        "GAP-JAC-PLANE-COORDINATE-WEIGHT"
       ]
     },
     {
@@ -565256,6 +565400,179 @@
             "locator": "AHL3 (7)–(9) and benchmark"
           }
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-KERNEL",
+        "title": "Evidence for the common time period kernel under cubic and lower shears",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a dominant complex polynomial plane map (A,B) finite étale off a reduced target curve monic in A, the polynomial weights with zero periods on general levels of each A−f(B) through shear degree three are exactly J(A,B)ℂ[A,B]. These and only these admit a polynomial Jacobian primitive for every shear. Unweighted exactness across this family is equivalent to constant nonzero Jacobian.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Theorem PlaneShearKernel."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-PENCIL",
+        "title": "Evidence for one shear detects all weights through a prescribed degree on varying levels",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In PlaneShearKernel, for source degree at most d one pencil of shear degree O_F(d+1), or O_F(d+1) pencils of shear degree at most three, detects all weights outside J(A,B)ℂ[A,B] by period germs near zero. Coefficients of weights are constant in the level.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Theorem PlaneShearPencil."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEAR-LEVEL",
+        "title": "Evidence for a single ordinary graph detects any prescribed finite space of weights",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In PlaneShearKernel, let M be the dimension of a finite-dimensional weight space modulo its intersection with J(A,B)ℂ[A,B]. For k>3M above the fixed root growth bound one degree-k graph with prescribed nonzero leading coefficient detects all remaining classes by periods on that single level. Quadratic shear degree suffices for source degree d.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Theorem PlaneShearLevel."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+        "title": "Evidence for sharp linear and quadratic shear degrees with independent punctures",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair of degree N>1 in the initial graph frame, the single pencil and single level tests through degree d can each retain all-level irreducibility, absence of nonzero finite affine cohomology orbits and absence of geometric generic puncture relations. Weights outside the target algebra fail a selected test. The linear and quadratic orders in d are necessary even summing costs over lists of pencils or ordinary graphs respectively. Constant periods of polynomial one-forms through degree d+1 on the linear-degree pencil are characterized by (2).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Corollary PlaneNormalizedShearTests."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TARGET-DEGREE-FLOOR",
+        "title": "Evidence for a lower degree bound for every nonconstant polynomial in the two outputs",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair of geometric degree N>1, every nonconstant polynomial in the outputs has total source degree n with n(n−2)≥N. For a minimal-degree member the two-puncture genus-zero target fibre would give a forbidden unit.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Theorem PlaneTargetDegreeFloor."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+        "title": "Evidence for one degeneration detects every nonconstant polynomial in every source coordinate",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair of determinant one and degree N>1 with the monic exceptional curve of PlaneShearKernel, one P=A−f(B) with all fibres irreducible has an escaping period germ at zero for every weight p(u), with u any polynomial source coordinate and p nonconstant, of unrestricted degrees. Each weight fails a selected boundary test. The loop may depend on the weight.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Theorem PlaneCoordinateShearPeriod."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+        "title": "Evidence for all coordinate weights on one pencil without puncture relations",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair of determinant one and degree N>1, one normalized pencil with all levels irreducible, no nonzero finite orbit on rational affine cohomology in degree one and no geometric generic puncture relation detects every nonconstant p(u) in every polynomial source coordinate by a selected boundary test. The exceptional level may vary.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Corollary PlaneNormalizedCoordinateWeights."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+        "title": "Evidence for reduction of plane inversion to the existence of one additional univariate weight",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Complex plane inversion is equivalent to PlaneCoordinateWeight, also when the submersions tested are required to have no nonzero finite affine cohomology orbit and no geometric generic puncture relation. Existence of the additional weight is open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Corollary PlaneCoordinateWeightReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-COORDINATE-WEIGHT",
+        "title": "Find one nonconstant univariate weight with a polynomial Jacobian primitive",
+        "scope": "For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+            "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+            "locator": "Open question PlaneCoordinateWeight."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "For a pencil with no finite cohomology orbits, test whether the image of J(P,−) contains a nonconstant G whose Hamiltonian derivation kills both generators after at most deg G+1 iterations, as in (5). Dependence of powers with coefficients in the level field does not suffice."
       }
     ],
     "implications": [
@@ -870861,6 +871178,141 @@
           "locator": "AHL3 (7)–(9) and benchmark"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-KERNEL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-KERNEL"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-KERNEL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Theorem PlaneShearKernel."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-PENCIL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-PENCIL",
+          "JAC-PLANE-SHEAR-KERNEL"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-PENCIL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Theorem PlaneShearPencil."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEAR-LEVEL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEAR-LEVEL",
+          "JAC-PLANE-SHEAR-KERNEL",
+          "JAC-PLANE-SHEAR-PENCIL"
+        ],
+        "conclusion": "JAC-PLANE-SHEAR-LEVEL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Theorem PlaneShearLevel."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+          "JAC-PLANE-SHEAR-PENCIL",
+          "JAC-PLANE-SHEAR-LEVEL",
+          "JAC-PLANE-GRAPH-PENCIL",
+          "JAC-PLANE-GRAPH-FINITE-ORBITS",
+          "JAC-PLANE-GEOMETRIC-UNITS",
+          "JAC-PLANE-FINITE-VERTICAL-TEST"
+        ],
+        "conclusion": "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Corollary PlaneNormalizedShearTests."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TARGET-DEGREE-FLOOR",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TARGET-DEGREE-FLOOR"
+        ],
+        "conclusion": "JAC-PLANE-TARGET-DEGREE-FLOOR",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Theorem PlaneTargetDegreeFloor."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "JAC-PLANE-SHEAR-KERNEL",
+          "JAC-PLANE-SHEAR-PENCIL",
+          "JAC-PLANE-TARGET-DEGREE-FLOOR",
+          "JAC-PLANE-LINE-IMAGE-FIELD",
+          "JAC-PLANE-SHEARED-GONALITY",
+          "JAC-PLANE-FINITE-VERTICAL-TEST"
+        ],
+        "conclusion": "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Theorem PlaneCoordinateShearPeriod."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+          "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+          "JAC-PLANE-GRAPH-PENCIL",
+          "JAC-PLANE-GRAPH-FINITE-ORBITS",
+          "JAC-PLANE-GEOMETRIC-UNITS",
+          "JAC-PLANE-FINITE-VERTICAL-TEST"
+        ],
+        "conclusion": "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Corollary PlaneNormalizedCoordinateWeights."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+          "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+          "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS"
+        ],
+        "conclusion": "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "locator": "Corollary PlaneCoordinateWeightReduction."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -870887,7 +871339,8 @@
           "JAC-PLANE-COMPANION-PENCIL-AUGMENTATION",
           "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
           "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
-          "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
+          "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
+          "GAP-JAC-PLANE-COORDINATE-WEIGHT"
         ],
         "directions": [
           {
@@ -871504,6 +871957,36 @@
               "path": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
               "sha256": "aa43438823e84d245096de326265e49b865fb7460c6661a58acd552a685a7656",
               "locator": "Corollary PlaneRationalMemberReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "JC2-TO-PLANE-COORDINATE-WEIGHT",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION"
+            ],
+            "conclusion": "GAP-JAC-PLANE-COORDINATE-WEIGHT",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+              "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+              "locator": "Corollary PlaneCoordinateWeightReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "PLANE-COORDINATE-WEIGHT-TO-JC2",
+            "premises": [
+              "GAP-JAC-PLANE-COORDINATE-WEIGHT",
+              "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+              "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+              "locator": "Corollary PlaneCoordinateWeightReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -1005127,11 +1005610,19 @@
               "nodes": [
                 "JAC-PLANE-TIME-PRIMITIVE"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+              "locator": "Definitions 1.3–1.4 and Theorem 1.5 for a primitive quasi-fibered map",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SHEAR-KERNEL"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Proposition 1.2 and discussion of the connected reduced plane case inspected for context. The new proofs do not rely on this comparison."
+          "verification_basis": "Proposition 1.2 and discussion of the connected reduced plane case inspected for context. The new proofs do not rely on this comparison. Definitions 1.3–1.4 and Theorem 1.5 also checked for the single-map comparison."
         },
         {
           "id": "EXT-JC2-BGM-TIME",
@@ -1021925,6 +1022416,30 @@
             }
           ],
           "verification": "source_read"
+        },
+        {
+          "id": "EXT-JC2-VISTOLI-COMPACTIFICATION",
+          "title": "On the minimal normal compactification of a polynomial in two variables",
+          "citation": "Angelo Vistoli, arXiv:math/9904035v3 (1999).",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/9904035"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+              "locator": "Section 3, Theorem 1, gcd of the products of the horizontal degrees and Cartier indices",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-TARGET-DEGREE-FLOOR"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "The primitive complex plane hypothesis and Theorem 1 were inspected. The parity argument for two ends is given directly."
         }
       ],
       "internal_citations": [
@@ -1401764,6 +1402279,104 @@
           ],
           "statements": [],
           "explanation": "Continuous heat representation, coupled gradient cost and higher-rate test at a putative worst ratio."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md",
+          "sha256": "a8b32fe453e333b70192aec5aa01b1d73b93a4748ea29e2f3b90dea61a841106",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SHEAR-KERNEL",
+            "JAC-PLANE-SHEAR-PENCIL",
+            "JAC-PLANE-SHEAR-LEVEL",
+            "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+            "JAC-PLANE-TARGET-DEGREE-FLOOR",
+            "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+            "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+            "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SHEAR-KERNEL",
+            "EVIDENCE-JAC-PLANE-SHEAR-PENCIL",
+            "JAC-PLANE-SHEAR-KERNEL",
+            "EVIDENCE-JAC-PLANE-SHEAR-LEVEL",
+            "JAC-PLANE-SHEAR-PENCIL",
+            "EVIDENCE-JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+            "JAC-PLANE-SHEAR-LEVEL",
+            "JAC-PLANE-GRAPH-PENCIL",
+            "JAC-PLANE-GRAPH-FINITE-ORBITS",
+            "JAC-PLANE-GEOMETRIC-UNITS",
+            "JAC-PLANE-FINITE-VERTICAL-TEST",
+            "EVIDENCE-JAC-PLANE-TARGET-DEGREE-FLOOR",
+            "EVIDENCE-JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+            "JAC-PLANE-TARGET-DEGREE-FLOOR",
+            "JAC-PLANE-LINE-IMAGE-FIELD",
+            "JAC-PLANE-SHEARED-GONALITY",
+            "EVIDENCE-JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS",
+            "JAC-PLANE-COORDINATE-SHEAR-PERIOD",
+            "JAC-PLANE-NORMALIZED-SHEAR-TESTS",
+            "EVIDENCE-JAC-PLANE-COORDINATE-WEIGHT-REDUCTION",
+            "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlaneShearKernel.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-KERNEL"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShearPencil.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-PENCIL"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShearLevel.",
+              "nodes": [
+                "JAC-PLANE-SHEAR-LEVEL"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneNormalizedShearTests.",
+              "nodes": [
+                "JAC-PLANE-NORMALIZED-SHEAR-TESTS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneTargetDegreeFloor.",
+              "nodes": [
+                "JAC-PLANE-TARGET-DEGREE-FLOOR"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneCoordinateShearPeriod.",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-SHEAR-PERIOD"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneNormalizedCoordinateWeights.",
+              "nodes": [
+                "JAC-PLANE-NORMALIZED-COORDINATE-WEIGHTS"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneCoordinateWeightReduction.",
+              "nodes": [
+                "JAC-PLANE-COORDINATE-WEIGHT-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Open question PlaneCoordinateWeight.",
+              "nodes": [
+                "GAP-JAC-PLANE-COORDINATE-WEIGHT"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-COORDINATE-WEIGHT"
+          ],
+          "explanation": "Graph contacts detect Laurent coefficients of the time density. Source lines control unbounded coordinate weights. A projective condition on locally nilpotent brackets preserves the obstruction on a normalized pencil."
         }
       ]
     },

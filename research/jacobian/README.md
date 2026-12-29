@@ -646,8 +646,16 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Disjoint line and two graph forms under the local area condition | Internal result | proved | [Source](monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md) |
 | The two possible graph types in a single group with one omitted prime | Internal result | proved | [Source](monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md) |
 | Polynomial systems equivalent to the two single-prime cases | Internal result | proved | [Source](monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md) |
+| The common time period kernel under cubic and lower shears | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| One shear detects all weights through a prescribed degree on varying levels | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| A single ordinary graph detects any prescribed finite space of weights | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| Sharp linear and quadratic shear degrees with independent punctures | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| A lower degree bound for every nonconstant polynomial in the two outputs | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| One degeneration detects every nonconstant polynomial in every source coordinate | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| All coordinate weights on one pencil without puncture relations | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
+| Reduction of plane inversion to the existence of one additional univariate weight | Internal result | proved | [Source](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) |
 
-**Computed obligations:** 36 unresolved; 19 resolved within their exact scope.
+**Computed obligations:** 37 unresolved; 19 resolved within their exact scope.
 
 
 Scope limits:
@@ -697,6 +705,7 @@ Scope limits:
 - In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 - Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Each root of W₀ forces exactly one ramified puncture on its contracted component. Any others there are unramified. The inverse-linear shift vanishes. The single-group counts (38)–(39) restrict multiplicities, but both configurations remain open in general.
 - A punctured line of opposite degree one is subject to two tests at infinity. With the local area condition (7) it has the graph form (8). In the single group at N=2p+1 with one omitted prime only k=3,5 remain, equivalent to the systems (11) and (12)–(13). The global exclusion is open.
+- For a plane Keller pair, the common kernel of the weighted time periods across target graph shears is exactly the target algebra. For a hypothetical counterexample one normalized pencil detects every nonconstant polynomial in every source coordinate, without any degree cutoff. The constant time weight always survives. Forcing just one additional univariate weight with a polynomial primitive remains equivalent to plane inversion.
 
 Tracked obligations (computed states):
 
@@ -722,5 +731,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) — GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION
 - **mathematical / open:** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) — GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION
 - **mathematical / open:** [Exclude a component isomorphic to ℂ* of a fibre of a complex plane polynomial Keller map coordinate on which the other coordinate has degree one.](monodromy-theory/PLANE_PUNCTURED_LINE_COMPONENTS.md) — GAP-JAC-PLANE-PUNCTURED-EXCLUSION
+- **mathematical / open:** [For a complex plane polynomial submersion P with all fibres irreducible and 1 in J(P,ℂ[x,y]), must J(P,ℂ[x,y]) contain a nonconstant polynomial in some polynomial source coordinate? The coefficients must be independent of the level.](monodromy-theory/PLANE_SIMULTANEOUS_SHEAR_PERIODS.md) — GAP-JAC-PLANE-COORDINATE-WEIGHT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
