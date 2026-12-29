@@ -2107,6 +2107,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A first-level test for stabilization in towers of cubic covers | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
 | The marked octic has three-rank four after every iterated cubing | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
 | The Levin–Yan–Wiljanen decic has three-rank five throughout translated cubic towers | Internal result | proved | [Source](HYPERELLIPTIC_THREE_POWER_COVERS.md) |
+| Boundary evaluation test for the full rational cubic gain | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
+| Two successive rational three-rank gains by moving one branch value | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
+| Exact valuation loss after the second branch choice | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
+| Third-step obstruction for the moving octic | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
+| At most four rational fibres persist in a varying cubic tower | Internal result | proved | [Source](VARYING_CUBIC_BRANCH_FIBRES.md) |
 | Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | A fixed rational function on the marked cubic cover cannot give a fifth virtual class on a positive proportion | Internal result | proved | [Source](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md) |
 | Virtuality imposes exact power valuations on the binary forms of the divisor fibers | Internal result | proved | [Source](QUADRATIC_VIRTUALITY_BINARY_FORM_POWER_OBSTRUCTIONS.md) |
@@ -3736,7 +3741,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A geometric dyadic test for the genus-six elliptic defect | Internal result | proved | [Source](LEHMER_SUPERSINGULAR_INTERSECTIONS.md) |
 | Cancellation beyond the two fixed congruences | Internal result | proved | [Source](LEHMER_SUPERSINGULAR_INTERSECTIONS.md) |
 
-**Computed obligations:** 383 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 385 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4044,6 +4049,7 @@ Scope limits:
 - R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
 - T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 - QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
+- Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
 
 Tracked obligations (computed states):
 
@@ -4354,5 +4360,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK
 - **verification / open:** [Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.](HYPERELLIPTIC_THREE_POWER_COVERS.md) — VERIFY-ARITH-THREE-RANK-GROWTH
 - **verification / open:** [Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.](WEIL_TRANSFER.md) — VERIFY-ARITH-WEIL-EIGHT-TRANSFER
+- **mathematical / open:** [Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.](VARYING_CUBIC_BRANCH_FIBRES.md) — GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS
+- **verification / open:** [Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.](VARYING_CUBIC_BRANCH_FIBRES.md) — VERIFY-ARITH-MOVING-CUBIC-FIBRES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

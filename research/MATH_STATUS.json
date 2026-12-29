@@ -140731,6 +140731,136 @@
           ]
         },
         {
+          "id": "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "title": "Boundary evaluation test for the full rational cubic gain",
+          "state": "proved",
+          "scope": "For a cubic change of parameter on a hyperelliptic double cover over Q with two split fibres, absence of a cyclotomic three-line downstairs and injective evaluation on the branch differences give the full rational Jacobian three-rank gain as the dimension of the boundary kernel. Injective evaluation upstairs propagates the line exclusion.",
+          "canonical_source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written evaluation and norm argument. The one-fibre extension controls the deck-fixed gain only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+              "locator": "Proposition VF1"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MOVING-CUBIC-TWO-GAINS",
+          "title": "Two successive rational three-rank gains by moving one branch value",
+          "state": "proved",
+          "scope": "For the VF2 octic G at t, u³ and (1+cv³)³, for every nonzero rational c, the genera are 3, 11, 35 and the rational three-ranks are exactly 0, 1, 2. Neither of the last two Jacobians has a cyclotomic three-line.",
+          "canonical_source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "checker": "arithmetic/verify_varying_cubic_fibres.py",
+          "artifact_hash": "sha256:5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 check of the norms and reductions at 5 and 7. Exact ranks at the higher levels use the written evaluation test.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+              "locator": "Theorem VF2 and identities (1)–(2)"
+            },
+            {
+              "path": "arithmetic/verify_varying_cubic_fibres.py",
+              "sha256": "5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+              "locator": "Norm identities, reductions and local congruences"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MOVING-CUBIC-VALUATION-LOSS",
+          "title": "Exact valuation loss after the second branch choice",
+          "state": "proved",
+          "scope": "The VF2 tower has zero loss on the first two curves. On the genus-35 curve the loss is one or two according to the VF3 table and extra prime condition. Every scale c=3ℓ for a prime ℓ>3 has loss one. The dimension left for specialization never exceeds one.",
+          "canonical_source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "checker": "arithmetic/verify_varying_cubic_fibres.py",
+          "artifact_hash": "sha256:5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal residue checks in SageMath 10.9. The proof covers all rational scales and all local parameters.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+              "locator": "Theorem VF3, local rows (3) and (4)"
+            },
+            {
+              "path": "arithmetic/verify_varying_cubic_fibres.py",
+              "sha256": "5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+              "locator": "Norm identities, reductions and local congruences"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MOVING-CUBIC-THIRD-STEP",
+          "title": "Third-step obstruction for the moving octic",
+          "state": "proved",
+          "scope": "For every VF2 scale the genus-35 curve has no individually three-divisible split difference. Outside finitely many rational cube classes no cubic step at two rational values gives a new deck-fixed direction, and none gives any rational three-rank gain if both fibres split.",
+          "canonical_source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written nondivisibility and Faltings argument. The exceptional set is ineffective and the conclusion for arbitrary rational values concerns only deck-fixed classes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+              "locator": "Corollary VF4"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES",
+          "title": "At most four rational fibres persist in a varying cubic tower",
+          "state": "proved",
+          "scope": "In an infinite tower starting from a genus-at-least-two hyperelliptic double cover over Q with each cubic step branched at two rational values carrying rational points, eventually at most four parameter values carry rational points. Four persistent values eventually form a harmonic quadruple with the chosen endpoints opposite.",
+          "canonical_source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written cross-ratio argument at three followed by a height bound. This does not bound the Jacobian three-rank.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+              "locator": "Theorem VF5"
+            }
+          ]
+        },
+        {
           "id": "ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER",
           "title": "Virtuality on a positive proportion of quadratic specializations requires divisor power divisibility",
           "state": "proved",
@@ -185400,6 +185530,18 @@
           "kind": "verification",
           "question": "Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.",
           "source": "arithmetic/WEIL_TRANSFER.md"
+        },
+        {
+          "node": "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+          "kind": "mathematical",
+          "question": "Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.",
+          "source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
+          "kind": "verification",
+          "question": "Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.",
+          "source": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md"
         }
       ],
       "scope_notes": [
@@ -185705,7 +185847,8 @@
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
-        "QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open."
+        "QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.",
+        "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -186061,6 +186204,8 @@
         "GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS",
         "VERIFY-ARITH-THREE-RANK-GROWTH",
         "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+        "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
+        "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
         "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
         "VERIFY-ARITH-HECKE-THREE-SELMER-CLASS-GROUPS",
         "VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS",
@@ -536389,9 +536534,59 @@
             "path": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md",
             "sha256": "b1e18e64155cf90785759ef33ebda190e7f3451e08637a01354422295160f0b4",
             "locator": "Theorems T2 and T3, excluded constructions"
+          },
+          {
+            "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+            "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+            "locator": "VF2–VF5, two gains and the persistent-fibre restriction"
           }
         ],
-        "next_action": "Seek varying branch fibres or a different family. Scaled cubings of MO1 and the translated LY1 covers in T3 have bounded three-ranks."
+        "next_action": "Test the normalized moving cubings in VF5 or seek a different family. The two VF2 gains leave at most one direction after valuations. T2 and T3 exclude the indicated fixed branch constructions."
+      },
+      {
+        "id": "VERIFY-ARITH-MOVING-CUBIC-FIBRES",
+        "title": "Audit the two successive cubic gains and persistent fibre bound",
+        "scope": "Check the evaluation argument over Q(ζ₃), the two norms, all local row cases including extra primes, and the monotonicity of the cross-ratio range at three.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "sources": [
+          {
+            "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+            "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+            "locator": "VF1–VF5 and next construction"
+          },
+          {
+            "path": "arithmetic/verify_varying_cubic_fibres.py",
+            "sha256": "5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+            "locator": "Finite certificate"
+          }
+        ],
+        "next_action": "Independently replay the checker and audit the deck-fixed versus full third-step conclusions."
+      },
+      {
+        "id": "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+        "title": "A varying cubic tower with bounded valuation loss",
+        "scope": "Construct an infinite tower of hyperelliptic double covers over Q using cubic changes at varying rational branch values with at least one new independent rational Jacobian three-torsion class per step and uniformly bounded valuation loss.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+            "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+            "locator": "VF1–VF5 and next construction"
+          }
+        ],
+        "next_action": "With a retained rational Weierstrass point and two split labels, test the two normalized cubings for simultaneous divisibility and cube evaluation at persistent labels. VF2 gives only two gains."
       },
       {
         "id": "GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK",
@@ -839743,6 +839938,95 @@
         }
       },
       {
+        "id": "RULE-MOVING-CUBIC-BOUNDED-LOSS-TO-GROWTH",
+        "premises": [
+          "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS"
+        ],
+        "conclusion": "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "Table and next construction, linear three-rank growth minus bounded loss"
+        }
+      },
+      {
+        "id": "RULE-MOVING-CUBIC-PERSISTENT-FIBRES",
+        "premises": [
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "VF5, persistence, three-adic separation and height"
+        }
+      },
+      {
+        "id": "RULE-MOVING-CUBIC-THIRD-STEP",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+          "ARITH-MOVING-CUBIC-TWO-GAINS",
+          "ARITH-MOVING-CUBIC-VALUATION-LOSS",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-MOVING-CUBIC-THIRD-STEP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "VF4, evaluation at two and finiteness of the split parameters"
+        }
+      },
+      {
+        "id": "RULE-MOVING-CUBIC-VALUATION-LOSS",
+        "premises": [
+          "ARITH-MOVING-CUBIC-TWO-GAINS",
+          "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS"
+        ],
+        "conclusion": "ARITH-MOVING-CUBIC-VALUATION-LOSS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "VF3, local row lines and their intersections"
+        }
+      },
+      {
+        "id": "RULE-MOVING-CUBIC-TWO-GAINS",
+        "premises": [
+          "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST"
+        ],
+        "conclusion": "ARITH-MOVING-CUBIC-TWO-GAINS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "VF2, two polynomial identities and leading coefficients"
+        }
+      },
+      {
+        "id": "RULE-CUBIC-BOUNDARY-EVALUATION",
+        "premises": [
+          "ARITH-THREE-POWER-COVER-STABILIZATION",
+          "ARITH-CUBIC-PRYM-RATIONAL-THREE-TORSION-RAMIFICATION-DIVISOR-CRITERION"
+        ],
+        "conclusion": "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "locator": "VF1, invariant differences and the square of the deck operator"
+        }
+      },
+      {
         "id": "RULE-THREE-VALUATION-GROWTH-TO-UNBOUNDED-CLASS-RANKS",
         "premises": [
           "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
@@ -881704,6 +881988,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "GOAL-ARITH-LONG-INFINITE-RANK-SIX"
+              ]
+            },
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "locator": "VF4 and VF5, finiteness on the fixed genus-eleven curve and on a fixed initial curve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-SATZ7",
+                "ARITH-MOVING-CUBIC-THIRD-STEP",
+                "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES"
               ]
             }
           ],
@@ -951200,6 +951494,14 @@
                 "EXT-ARITH-POONEN-SCHAEFER-EVEN-DEGREE-DESCENT",
                 "ARITH-GENUS-THREE-FULL-RATIONAL-ARITHMETIC"
               ]
+            },
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "locator": "VF1, comparison with §§5–7 on evaluation and ramification",
+              "role": "context",
+              "nodes": [
+                "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST"
+              ]
             }
           ]
         },
@@ -999184,6 +999486,28 @@
               "nodes": [
                 "ARITH-LEHMER-DYADIC",
                 "ARITH-LEHMER-EXAMPLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-XARLES-TRIVIAL-POINTS-ON-TOWERS",
+          "title": "Trivial points on towers of curves",
+          "citation": "Xavier Xarles, Journal de Théorie des Nombres de Bordeaux 25 (2013), 477–498, Theorem 3.3.",
+          "urls": [
+            "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.845.pdf",
+            "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.845.pdf#page=8"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+              "locator": "VF5, comparison with Theorem 3.3 for iteration of a fixed map",
+              "role": "context",
+              "nodes": [
+                "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES"
               ]
             }
           ]
@@ -1373040,6 +1373364,97 @@
           "gaps": [],
           "statements": [],
           "explanation": "Both code weight enumerators, odd degrees 1 through 63 and a finite sieve verifying cancellation depth at 22642687."
+        },
+        {
+          "path": "arithmetic/VARYING_CUBIC_BRANCH_FIBRES.md",
+          "sha256": "79c4c70d515390102c646329b5081fc23bfb186412e3f8cda72ab19b2ec5127c",
+          "role": "proof",
+          "claims": [
+            "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST",
+            "ARITH-MOVING-CUBIC-TWO-GAINS",
+            "ARITH-MOVING-CUBIC-VALUATION-LOSS",
+            "ARITH-MOVING-CUBIC-THIRD-STEP",
+            "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES"
+          ],
+          "dependencies": [
+            "ARITH-THREE-POWER-COVER-STABILIZATION",
+            "ARITH-CUBIC-PRYM-RATIONAL-THREE-TORSION-RAMIFICATION-DIVISOR-CRITERION",
+            "ARITH-QUADRATIC-THREE-RANK-VALUATION-LOSS",
+            "EXT-FALTINGS-SATZ7"
+          ],
+          "gaps": [
+            "GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK",
+            "GOAL-ARITH-MOVING-CUBIC-BOUNDED-LOSS",
+            "VERIFY-ARITH-MOVING-CUBIC-FIBRES"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition VF1 (evaluation test).",
+              "kind": "proposition",
+              "line": 35,
+              "title": "Proposition VF1 (evaluation test).",
+              "nodes": [
+                "ARITH-CUBIC-BOUNDARY-EVALUATION-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem VF2 (successive gains).",
+              "kind": "theorem",
+              "line": 109,
+              "title": "Theorem VF2 (successive gains).",
+              "nodes": [
+                "ARITH-MOVING-CUBIC-TWO-GAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem VF3 (scale classification).",
+              "kind": "theorem",
+              "line": 201,
+              "title": "Theorem VF3 (scale classification).",
+              "nodes": [
+                "ARITH-MOVING-CUBIC-VALUATION-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary VF4 (third-step obstruction).",
+              "kind": "corollary",
+              "line": 284,
+              "title": "Corollary VF4 (third-step obstruction).",
+              "nodes": [
+                "ARITH-MOVING-CUBIC-THIRD-STEP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem VF5 (persistent rational fibres).",
+              "kind": "theorem",
+              "line": 322,
+              "title": "Theorem VF5 (persistent rational fibres).",
+              "nodes": [
+                "ARITH-MOVING-CUBIC-PERSISTENT-FIBRES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two cubic steps, a complete scale classification and restrictions on further branch choices."
+        },
+        {
+          "path": "arithmetic/verify_varying_cubic_fibres.py",
+          "sha256": "5f091bb22759162227b4499c2a81a60a1699868938646ae75d050dd68dae1e61",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MOVING-CUBIC-TWO-GAINS",
+            "ARITH-MOVING-CUBIC-VALUATION-LOSS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-MOVING-CUBIC-FIBRES"
+          ],
+          "statements": [],
+          "explanation": "Finite inputs at 5 and 7 and checks of the local classification."
         }
       ]
     },
