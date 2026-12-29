@@ -288270,6 +288270,63 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "HYP-GLN-EVEN-WEIGHT-PRIME-SUM",
+        "title": "Prime sums for pure integral traces of even weight over the rationals",
+        "scope": "Assume (4) for each fixed nonzero finite-dimensional continuous ℓ-adic representation of G_Q unramified outside finitely many places with integral traces and pure weight 2d Weil-integer roots away from a finite set. The log-weighted prime sum has main term m z^(d+1)/(d+1), m the cyclotomic multiplicity at d, and error O_R(z^(d+1/2) log² z).",
+        "kind": "claim",
+        "status": "unverified",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SHORT_INTERVALS.md",
+            "sha256": "fe75b5bedbcab7e64c056bb09616b0e6b963b528ab7192169ee82a2b7c4a201f",
+            "locator": "Which GLn input is needed, equation (4), Purity and ObeysRiemann.primeSum at 9924a353"
+          }
+        ],
+        "assessment": "Separate from the assumption on partial products for pieces. Checked the least-exponent condition, specialization and count in the pinned source. No independent proof review or kernel replay."
+      },
+      {
+        "id": "EXT-COMPACT-FORM-REDUCTIVE-GROUP",
+        "title": "Compact forms of complex reductive groups",
+        "scope": "Every complex reductive linear algebraic group is the complexification of a Zariski dense maximal compact subgroup with polar decomposition, including for disconnected groups. The compact form has the same component group.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SHORT_INTERVALS.md",
+            "sha256": "fe75b5bedbcab7e64c056bb09616b0e6b963b528ab7192169ee82a2b7c4a201f",
+            "locator": "From tensor powers to distributions, compact form and polar decomposition, Bergeron §2.4 (1)–(3) and Theorem 2.4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-SHORT-INTERVAL-AGREEMENT",
+        "title": "Approximate K3 point-count agreement in short prime intervals",
+        "scope": "For a fixed pair of projective K3 surfaces over Q and x≥h with h/(√x log² x)→∞, the fraction of common good primes in (x,x+h] whose counts differ by o(p) modulo p, with any prescribed relative tolerance ε(x)→0 including zero, tends to the exact global agreement density D. After excluding exact matches the mass in every shrinking arc tends to zero uniformly in the center. The 39/40 threshold and equality classification persist. Conditional on the fixed-representation prime sums (4).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_SHORT_INTERVALS.md",
+            "sha256": "fe75b5bedbcab7e64c056bb09616b0e6b963b528ab7192169ee82a2b7c4a201f",
+            "locator": "Conditional short-interval agreement (1)–(3), mixed tensor moments and separation of the atom"
+          }
+        ],
+        "assumptions": [
+          "HYP-GLN-EVEN-WEIGHT-PRIME-SUM"
+        ],
+        "assessment": "Internal written implication. The graph covers the prime sums, the K3 component classification and compact forms. Standard analysis and cohomological background are only partially mapped. No uniformity over pairs, formal verification or independent review."
+      },
+      {
         "id": "HYP-GLN-INTEGRAL-PIECES",
         "title": "Partial Euler products for pure pieces of integral representations",
         "scope": "Assume the series and unramified Frobenius polynomial identifications of Basics and the partial-product clause of RiemannForPieces in constantterm/gln (9924a353). For pure weight-w pieces of a density-one integer-trace ambient representation as specified in the note, the unitary partial product, with the cyclotomic pole removed, is holomorphic on Re s>0 with zeros only at Re s=1/2. No uniformity in the representation is assumed.",
@@ -764939,6 +764996,23 @@
         }
       },
       {
+        "id": "K3-SHORT-AGREEMENT-FROM-MIXED-MOMENTS-AND-COMPONENTS",
+        "conclusion": "ARITH-K3-SHORT-INTERVAL-AGREEMENT",
+        "premises": [
+          "ARITH-K3-AGREEMENT-DENSITY",
+          "ARITH-K3-MULTIPLICITY-ONE",
+          "EXT-K3-COMMELIN-MOTIVES",
+          "EXT-COMPACT-FORM-REDUCTIVE-GROUP"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_SHORT_INTERVALS.md",
+          "sha256": "fe75b5bedbcab7e64c056bb09616b0e6b963b528ab7192169ee82a2b7c4a201f",
+          "locator": "Conditional short-interval agreement (1)–(3), mixed tensor moments and separation of the atom"
+        }
+      },
+      {
         "id": "HECKE-GROWTH-FROM-RANKIN-SELBERG",
         "conclusion": "HYP-HECKE-AUTOMORPHIC-CONTINUATION-GROWTH",
         "premises": [
@@ -961395,6 +961469,49 @@
           "verification_basis": "Read Section 2 for the Tate-module cokernel and Theorem 1 for the distinct isogeny-class group classification."
         },
         {
+          "id": "REF-BERGERON-COMPACT-FORM",
+          "title": "The topology of nilpotent representations in reductive groups and their maximal compact subgroups",
+          "citation": "Maxime Bergeron, Geometry & Topology 19 (2015), 1383–1407, §2.4 and Theorem 2.4.",
+          "urls": [
+            "https://msp.org/gt/2015/19-3/gt-v19-n3-p07-s.pdf#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SHORT_INTERVALS.md",
+              "locator": "From tensor powers to distributions, compact form and polar decomposition, Bergeron §2.4 (1)–(3) and Theorem 2.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMPACT-FORM-REDUCTIVE-GROUP",
+                "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ELSENHANS-JAHNEL-TRACE-LAW",
+          "title": "Frobenius trace distributions for K3 surfaces",
+          "citation": "Andreas-Stephan Elsenhans and Jörg Jahnel, §2, Conjectures 2.3 and 2.6.",
+          "urls": [
+            "https://wwwuser.gwdguser.de/~jjahnel/Arbeiten/histo_2u.pdf#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_SHORT_INTERVALS.md",
+              "locator": "From tensor powers to distributions, comparison with the single-surface degree-two trace prediction",
+              "role": "context",
+              "nodes": [
+                "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-GLN-LEAN-CHALLENGE",
           "title": "GLn over number fields, Lean challenge and solution",
           "citation": "constantterm/gln, anonymous, revision 9924a353b78b2920c20fdf585ae0e302d6206451. Challenge.lean SHA-256 7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d and comparator.json SHA-256 ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e.",
@@ -961411,7 +961528,11 @@
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35722-L35790",
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L29493-L29501",
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22706-L22714",
-            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22044-L22065"
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L22044-L22065",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18584-L18592",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18558-L18570",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Clauses/IntegralRepresentations/RiemannHypothesis.lean#L130-L195",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18498-L18519"
           ],
           "local_sources": [],
           "uses": [
@@ -961433,6 +961554,15 @@
                 "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL",
                 "ARITH-SQUARED-HECKE-FIXED-SHIFT",
                 "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/K3_SHORT_INTERVALS.md",
+              "locator": "Which GLn input is needed, equation (4), Purity and ObeysRiemann.primeSum at 9924a353",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-GLN-EVEN-WEIGHT-PRIME-SUM",
+                "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
               ]
             }
           ],
@@ -1368023,6 +1368153,34 @@
               ]
             }
           ]
+        },
+        {
+          "path": "arithmetic/K3_SHORT_INTERVALS.md",
+          "sha256": "fe75b5bedbcab7e64c056bb09616b0e6b963b528ab7192169ee82a2b7c4a201f",
+          "role": "proof",
+          "claims": [
+            "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
+          ],
+          "dependencies": [
+            "HYP-GLN-EVEN-WEIGHT-PRIME-SUM",
+            "ARITH-K3-AGREEMENT-DENSITY",
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "EXT-K3-COMMELIN-MOTIVES",
+            "EXT-COMPACT-FORM-REDUCTIVE-GROUP"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Conditional short-interval agreement).",
+              "kind": "theorem",
+              "title": "Theorem (Conditional short-interval agreement).",
+              "nodes": [
+                "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The mixed tensor estimate gives weak convergence. The finite splitting sets separately supply the exact mass. The prime sum remains an explicit hypothesis."
         },
         {
           "path": "arithmetic/K3_PERIOD_DEPENDENCE.md",
