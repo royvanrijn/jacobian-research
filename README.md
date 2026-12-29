@@ -27,6 +27,12 @@ Each title opens a guide to the result, its proof and its sources. The [catalogu
 | [Pointwise Correlations of Quadratic Form Values and Splitting Semigroups](results/pointwise-binary-splitting-semigroups/) | Derives fixed-shift correlations under zero-free and graph estimates, including consecutive sums of two squares. Gives a separate classical genus comparison for primitive forms in one imaginary quadratic field. | [PDF](results/pointwise-binary-splitting-semigroups/paper.pdf) |
 | [Additive basis thresholds for random prime semigroups](results/random-prime-semigroups/) | Determines the least additive basis order and the critical multiplier. At the threshold the probability of missing only finitely many integers lies strictly between zero and one. | [PDF](results/random-prime-semigroups/paper.pdf) |
 
+### Geometric measure theory
+
+| Paper | Main result | Read |
+|---|---|---|
+| [Minimal cones and interior regularity for planar fractional perimeter](results/planar-fractional-perimeter-cones/) | For every $0<s<1$, the only nonconstant minimizing cones with equal weights and no area constraints are two half-planes or three $120^\circ$ sectors. Interior interfaces are smooth except at isolated triple points. | [PDF](results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf) · Hexagon pending · `hexagon:2612.11065` |
+
 ### Gaussian partitions and voting
 
 | Paper | Main result | Read |

@@ -6,6 +6,7 @@ Each title links to the current paper, its main results and its sources. The edi
 
 | Paper | Submission |
 |---|---|
+| [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | Hexagon pending · `hexagon:2612.11065` |
 | [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | Hexagon pending · `hexagon:2612.11048` |
 | [Modular degree and two-Selmer groups](watkins/) | Hexagon pending · `hexagon:2612.11038v1` |
 

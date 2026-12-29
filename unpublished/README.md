@@ -8,7 +8,6 @@ Drafts and standalone notes with their current review status.
 |---|---|
 | [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
-| [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | ready for author review and Hexagon upload |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |
 | [Relative Frobenius norms and density-one ordinary reduction](cm-newton-polygon-constraints/) | ready for review |
 | [Nonzero sphere moments from nonordinary cyclic covers](cm-newton-cyclic-cover-moments/) | draft |

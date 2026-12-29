@@ -2,7 +2,7 @@
   "venue": "Hexagon",
   "submissionUrl": "https://hexagonmath.org/submit",
   "requirementsUrl": "https://hexagonmath.org/about",
-  "status": "prepared-locally",
+  "status": "submission-pending",
   "fields": {
     "title": "Minimal cones and interior regularity for planar fractional perimeter",
     "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
@@ -47,12 +47,6 @@
     "humanUnderstanding": null,
     "license": null
   },
-  "contributorToConfirm": [
-    "Confirm sole contributor credit, deposit authority, and the applicable authorship mode.",
-    "Confirm text origin and report the extent of actual human checking and understanding for this edition.",
-    "Select the license. CC BY 4.0 is the precedent from earlier deposits.",
-    "Confirm correctness, community interest, citation accuracy, distribution rights, and the official deposit terms."
-  ],
   "archive": {
     "file": "planar-fractional-perimeter-cones-hexagon-source.zip",
     "entryPoint": "main.tex",
@@ -65,5 +59,7 @@
     "file": "planar-fractional-perimeter-cones.pdf",
     "sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513"
   },
-  "reviewRecord": "verification.json"
+  "reviewRecord": "verification.json",
+  "reservedIdentifier": "hexagon:2612.11065",
+  "recordScope": "The contributor reported the pending identifier. The fields describe local preparation. The final form entries and server files have not been verified."
 }

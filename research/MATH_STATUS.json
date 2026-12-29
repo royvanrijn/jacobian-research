@@ -11634,8 +11634,8 @@
           "checker": "plurality-stability/check_planar_fractional_cones.py",
           "artifact_hash": "sha256:e70ea556327428d84b809eee84a222dd3f5c4803683fc97b52483371bd684971",
           "evidence": [
-            "../unpublished/planar-fractional-perimeter-cones/main.tex",
-            "../unpublished/planar-fractional-perimeter-cones/verification.json"
+            "../results/planar-fractional-perimeter-cones/main.tex",
+            "../results/planar-fractional-perimeter-cones/verification.json"
           ],
           "proof_type": "written analytic proof",
           "independent_replay": false,
@@ -11654,8 +11654,8 @@
           "checker": null,
           "artifact_hash": null,
           "evidence": [
-            "../unpublished/planar-fractional-perimeter-cones/main.tex",
-            "../unpublished/planar-fractional-perimeter-cones/verification.json"
+            "../results/planar-fractional-perimeter-cones/main.tex",
+            "../results/planar-fractional-perimeter-cones/verification.json"
           ],
           "proof_type": "weighted extension epiperimetric inequality and annular scalar flatness",
           "independent_replay": false,
@@ -459621,7 +459621,7 @@
         "dependency_coverage": "complete",
         "sources": [
           {
-            "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "path": "../results/planar-fractional-perimeter-cones/main.tex",
             "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
             "locator": "lem:convex"
           }
@@ -459677,7 +459677,7 @@
             "locator": "Section 1, three arcs on each small annulus"
           },
           {
-            "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "path": "../results/planar-fractional-perimeter-cones/main.tex",
             "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
             "locator": "Section 6"
           }
@@ -459699,7 +459699,7 @@
             "locator": "Sections 2–3, equations (1)–(4)"
           },
           {
-            "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "path": "../results/planar-fractional-perimeter-cones/main.tex",
             "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
             "locator": "Sections 7–8, equations (7)–(10)"
           }
@@ -949585,7 +949585,7 @@
               "role": "context"
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem Pag (Theorem 2.3 and Lemma 2.4, sign calibration for half-planes)",
               "role": "context",
               "nodes": [
@@ -949617,7 +949617,7 @@
               "role": "mathematical_input"
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem BH (one-dimensional Riesz rearrangement, (1.2))",
               "role": "mathematical_input",
               "nodes": [
@@ -955996,7 +955996,7 @@
               ]
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem SV (Theorem 1, two-phase planar cone classification)",
               "role": "mathematical_input",
               "nodes": [
@@ -956066,7 +956066,7 @@
               ]
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem CN ((1)–(2), Theorems 2.6 and 3.4 and Remark 3.5, cut convention, planar partial regularity and the cone conjecture)",
               "role": "context",
               "nodes": [
@@ -956112,7 +956112,7 @@
               ]
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem GM (Theorems 1.4 and 5.24, Corollaries 5.6 and 5.10, §§2.2, 5 and 7, sector reduction, compactness, monotonicity and two-phase regularity)",
               "role": "mathematical_input",
               "nodes": [
@@ -956647,7 +956647,7 @@
               ]
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem DVV (arXiv:2411.07727v2, Definition 1.1, Theorems 1.4 and 2.18 and §2.6)",
               "role": "mathematical_input",
               "nodes": [
@@ -956683,7 +956683,7 @@
               ]
             },
             {
-              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "path": "../results/planar-fractional-perimeter-cones/main.tex",
               "locator": "bibitem OV (arXiv:2412.00781v1, Theorems 1.3, 1.6 and 1.7)",
               "role": "context",
               "nodes": [
@@ -1007475,14 +1007475,16 @@
         {
           "path": "../results/README.md",
           "claims": [
-            "ARITH-K3-MULTIPLICITY-ONE"
+            "ARITH-K3-MULTIPLICITY-ONE",
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Paper catalogue with pending submissions, edition links and deposit archives.",
-          "sha256": "d37057a5e913fea1d78e50f9eae74230a756cfb921794051f7e4eaa4a56bbf27"
+          "sha256": "7f95069befe0ceb459ba1493e1041d990e4a18897a225595eccc7d105ecda624"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1013650,7 +1013652,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "9c71681067f9d78d132b2248833591caacd51d3fafa23dda642841ed3bf0efa2",
+          "sha256": "91e098952f3d3de715be4da9780ece52b6cd040581cfd9b2068a3311d7114737",
           "unmapped_statements": []
         },
         {
@@ -1017441,8 +1017443,8 @@
           "sha256": "276d9cdb87d2ce4f054ac96e4c863ff286554d71f1cc3e31134d955318bde7ac"
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/README.md",
-          "sha256": "97e33c230e850edaed692025fbc11294cd800df6f7facaaa6efd0f7fcd31a086",
+          "path": "../results/planar-fractional-perimeter-cones/README.md",
+          "sha256": "e20383c71fa681ca36105248f7e10044a191ccf5b4fe9fdf7b17bc799ee0e5f9",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1017451,11 +1017453,11 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Author upload and clean-build instructions"
+          "explanation": "Cone classification, regularity at triple points and a guide to the proofs."
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/SHA256SUMS.txt",
-          "sha256": "9665a991798a69b24338d14fd6908033c818b976ac8babf6edc512b376ff845e",
+          "path": "../results/planar-fractional-perimeter-cones/VERIFICATION.md",
+          "sha256": "7cc64944280080348795d7677a0279e91b8f6eeac49000d9c542b3e703b41f6b",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1017464,11 +1017466,11 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Frozen review edition and upload archive checksums"
+          "explanation": "Reproducible build and remaining specialist review of the analytic arguments."
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/hexagon-metadata.json",
-          "sha256": "7442e289bdf18217552996df4751ee56665d6f1e142e82647e511d4f91d49a04",
+          "path": "../results/planar-fractional-perimeter-cones/SHA256SUMS.txt",
+          "sha256": "defe2c4d36ce21d046db59d1da01dc417d9bee219f73e08080b43cbed27fa159",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1017477,10 +1017479,23 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Hexagon deposit fields and contributor confirmations"
+          "explanation": "Checksums of the locally reviewed paper, source archive, documentation and metadata."
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+          "path": "../results/planar-fractional-perimeter-cones/hexagon-metadata.json",
+          "sha256": "4e45ddf43e63442551f8635c61d50eee96b2f6c4f117f99deeb95c411ef1f51d",
+          "role": "documentation",
+          "claims": [
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Contributor-reported pending identifier, locally prepared fields and archive and PDF hashes."
+        },
+        {
+          "path": "../results/planar-fractional-perimeter-cones/main.tex",
           "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
           "role": "manuscript",
           "claims": [
@@ -1017522,8 +1017537,8 @@
           "explanation": "Standalone proofs of the cone classification and full interior regularity"
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/metadata.json",
-          "sha256": "61dcb3ba707b118b8e9ec619ba96b92136608a714f0eee35a0b8fcf924759d0a",
+          "path": "../results/planar-fractional-perimeter-cones/metadata.json",
+          "sha256": "3797a89dc3440cdd365f941e3178cdf4cfd28fbc4c223f9d2b5c91392eb351f0",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1017532,10 +1017547,10 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Manuscript edition, build, and separate review and publication metadata"
+          "explanation": "Pending Hexagon submission, manuscript edition, build and review scope."
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones-hexagon-source.zip",
+          "path": "../results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones-hexagon-source.zip",
           "sha256": "9f29bbeed9f858944187951846642355e48f9c0183c17d6d5d3f1882a830378d",
           "role": "documentation",
           "claims": [
@@ -1017548,7 +1017563,7 @@
           "explanation": "Exact source-only bundle for pdfLaTeX compilation"
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf",
+          "path": "../results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf",
           "sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513",
           "role": "manuscript",
           "claims": [
@@ -1017561,7 +1017576,7 @@
           "explanation": "Visually inspected and internally reviewed eleven-page edition"
         },
         {
-          "path": "../unpublished/planar-fractional-perimeter-cones/verification.json",
+          "path": "../results/planar-fractional-perimeter-cones/verification.json",
           "sha256": "f476f0094101f87322bbd04c5c341c202b2062681022254ebfb1e3dc771df140",
           "role": "evidence",
           "claims": [
