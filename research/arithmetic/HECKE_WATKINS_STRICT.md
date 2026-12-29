@@ -162,7 +162,7 @@ with the modular seed of \(E\) proves finiteness over \(O\).
 Allow 11 before choosing the fields. On a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
 matrix basis argument. The unmarked intersection count and
-[Lemma 11.4](../../unpublished/watkins/watkins.pdf#page=77)
+[Lemma 11.4](../../unpublished/watkins/watkins.pdf#page=78)
 give support after solvable totally real base change split at 2.
 Use (Prod) for constant dyadic pseudo and the
 [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
@@ -194,7 +194,7 @@ zero finite Selmer group over the coefficient field by restriction
 to \(K\) and class field theory (the finite condition on a trivial
 character is unramified). Since \(\psi\psi^c=\chi_{\rm cyc}|_K\),
 the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The square of the ideal
-character in [§12.2](../../unpublished/watkins/watkins.pdf#page=88)
+character in [§12.2](../../unpublished/watkins/watkins.pdf#page=89)
 gives the weight-three CM form by Hecke–Shimura. Its polynomial
 at good primes is that of \(\operatorname{Ind}\psi^2\) at arithmetic
 Frobenius, and its two lines have distinct weights zero and two.
@@ -555,7 +555,7 @@ of the following conclusions at fixed determinant.
   before sign selection is \(2b\) for compact class
   \(a\mathbf1+b\mathrm{St}\).
 
-**Proof.** Here is the calculation of [§§9–10](../../unpublished/watkins/watkins.pdf#page=48).
+**Proof.** Here is the calculation of [§§9–10](../../unpublished/watkins/watkins.pdf#page=50).
 Write \(e_\tau=e(A_\tau/\pi)\) in the notation of (Det) below.
 Use [Emerton–Gee, (8.3.4) and §8.5](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=216)
 with the inverse cyclotomic twist as below. The class for trivial

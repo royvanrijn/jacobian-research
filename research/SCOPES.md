@@ -117654,11 +117654,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The norm from vertex invariants is bijective onto unoriented edge invariants by a finite-length pushout. The scalar block uses the Steinberg corner.
 
-### ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK
+### ARITH-HECKE-WATKINS-INDUCTION-DUAL
 
-[Two good curves give a parameter on the supersingular disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+[The character on the compact dual of upper induction](arithmetic/HECKE_WATKINS_TAME_TWO.md)
 
-**Exact scope:** At irreducible supersingular residue over Q₂ in weight two with cyclotomic determinant, the spherical central quotient is the full unframed crystalline disk. The trace of crystalline Frobenius on the dual period module belongs to its integral ring.
+**Exact scope:** For upper unnormalised induction of (θ⁻¹,θ) with θ a continuous Galois character over a finite extension of Q₂ or its truncated polynomial ring, the modified functor gives the free line of character θ⁻¹ in geometric reciprocity.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117666,7 +117666,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The order-four comparison on the curves y²+y=x³+i x², i=0,1, supplies a trace difference of two modulo four before any use of the tangent dimension. The spherical coordinate is integral by formal inversion. The period trace is integral by evaluation at points of arbitrarily small positive parameter valuation. This route uses the generic crystalline ring and no integral coordinate from Khare–Wintenberger.
+**Verification limits:** Apply the affine action to disk measures and compare lengths after localization. The Tate dual and the second dual with cyclotomic twist cancel. This addresses the discrepancy between PT §4.4 and the ordered character printed in the proof of Proposition 6.9. The symmetric trace is unchanged.
+
+### ARITH-HECKE-WATKINS-FILTERED-LINE
+
+[From the filtered line to the inducing pair](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** For cyclotomic determinant, jumps −j−1,j and crystallinity over a cyclotomic extension, with distinct inertia or in the good weight-two interior, (Order) identifies the upper induction, its unitary completion and its central trace.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the exact functor on the filtered line with lower jump and its quotient. Check the ratio β/α against the special case. CDP Theorem 3.23(a) covers the exceptional equal-root case. At the endpoint interpolate on disks and apply (Dual).
+
+### ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK
+
+[Two good curves give a parameter on the supersingular disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** At irreducible supersingular residue over Q₂ in weight two with cyclotomic determinant, the spherical central quotient is the full unframed crystalline disk. Its integral coordinate T equals the Frobenius trace on dual periods even at repeated roots.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The order-four comparison at T = 0, −2 gives the unit linear coefficient. For every a in 2Z₂ an admissible filtered module with Frobenius polynomial X²−(a/2)X+1/2 produces a point. The reduction of a primitive spherical vector puts it in the correct block. No generic dimension count or boundedness test is required.
 
 ### ARITH-HECKE-WATKINS-SIMPLE-FIBRES
 
@@ -117750,7 +117778,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Write α, β for the Weil characters after twisting. The inducing pair is δ₂, δ₁ε⁻¹ with δ₁ = β x^(j+1) and δ₂ = α x^(−j). At an endpoint use bounded interpolation. For interior slopes the period t^(−j−1)e recovers β in the completion. Check the determinant before passing to the PT centre.
+**Verification limits:** Remove the half twist and change from normalized to upper unnormalised induction. Evaluation on the bottom row gives a^(−j)d^j. Apply (Order) with distinct inertia and the cyclotomic twist of the global parameter.
 
 ### ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT
 
@@ -117890,7 +117918,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Under the indicated inputs use the sign type to choose a curve. An integral row of an upper arrow would detect the first failure of the second line to lift. The bounded operator on the truncated induction forces that lift. This is a written argument. Lean checks the eigenspace implication over commutative rings with unit root difference. Independent verification of the measure and lattice comparison is outstanding.
+**Verification limits:** Choose a curve using the sign type. At depth i+j both off-diagonal directions survive and all cross-products vanish. The modified functor reads the first inducing character by (Dual). The bounded operator on the second order forces all lower entries to vanish. Lean checks the matrix implication over rings with unit root difference. The lattice comparison and lifting from the idempotent still need independent review.
 
 ### ARITH-HECKE-WATKINS-WEIGHT-TWO
 

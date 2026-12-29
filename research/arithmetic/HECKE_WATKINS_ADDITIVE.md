@@ -1115,7 +1115,7 @@ conclusion holds for every irreducible closed locus containing
 the curve, including one meeting characteristic zero.
 
 *Proof.* The complete argument is in
-[Lemma 11.4, pp. 77–87](../../unpublished/watkins/watkins.pdf#page=77).
+[Lemma 11.4, pp. 78–88](../../unpublished/watkins/watkins.pdf#page=78).
 Here are the changes relative to the general proposition below.
 Use [transfer at the curve](#transfer-at-a-supported-curve)
 and (G) over the graph. The estimate (Len) detects any sequence
@@ -1400,7 +1400,7 @@ Use geometric reciprocity. The two orders in
 [Paškūnas–Tung, Corollary 6.10](https://arxiv.org/pdf/2104.08948v2#page=29)
 apply to \(r\varepsilon\), with the character and continuous
 Steinberg possibilities when \(\lambda^2=1\).
-See [§12.2, pp. 89–91](../../unpublished/watkins/watkins.pdf#page=89)
+See [§12.2, pp. 90–92](../../unpublished/watkins/watkins.pdf#page=90)
 for the lattice direction. The excluded order would give a
 nonzero eigenfunction \(f\) fixed by lower integral unipotents,
 with \(t=\operatorname{diag}(1,5)\) acting by \(\mu(5)\)
@@ -1453,7 +1453,7 @@ irreducible on open subgroups and at every dyadic place is
 simple quotient of the compact Hom fibre whose Banach factors
 all have nonzero smooth vectors.
 
-*Proof.* See [§12.2, pp. 91–94](../../unpublished/watkins/watkins.pdf#page=91)
+*Proof.* See [§12.2, pp. 92–95](../../unpublished/watkins/watkins.pdf#page=92)
 for the construction. Repeat the density argument for (Eight)
 with the sign of \(\mathrm{GL}_2(\mathbf F_2)\) at each place.
 A principal series has no such compact type. Thus the packets
@@ -1470,32 +1470,33 @@ The squared good Hecke relation would contradict absolute
 irreducibility on the connected monodromy subgroup. Thus
 the noncharacter corner generates, also on the curve.
 
-For \(r_D\varepsilon\) use the eigenlines of \(\tau\) ordered
-by \(\lambda\varepsilon,\mu\varepsilon\) at the point. Write
-\(b_g,c_g\) for the off-diagonal entries and \(B_g,C_g\) for
+The [compact dual calculation](HECKE_WATKINS_TAME_TWO.md#the-two-compact-types)
+gives the **first** inducing character, including over truncated
+coefficients. In \(r_D\varepsilon\) order the \(\tau\)-eigenlines
+by \(\mu\varepsilon=\lambda^{-1},\lambda\varepsilon\) at the point,
+corresponding to the smooth and unwanted orders respectively.
+Write \(b_g,c_g\) for the off-diagonal entries and \(B_g,C_g\) for
 the corresponding maps in the noncharacter corner. By (CH),
 \(B_g C_h=b_gc_h\) and \(C_h B_g=c_hb_g\). All joint sign
-summands have equal positive rank by inverting \(u\). If a
-\(B_g\) survives modulo \(u\), put \(k=\min_g v_u(b_g)\).
-A primitive row maps onto \(D/u^{k+1}\) and kills every
-\(C_h\) there since \(c_h\in uD\). It gives a quotient by
-the lower diagonal character \(\delta\) to this depth.
+summands have equal positive rank by inverting \(u\).
 
-The [proof of PT Proposition 6.9](https://arxiv.org/pdf/2104.08948v2#page=28)
-reads the **second** character times \(\varepsilon\) in upper
-unnormalised induction on the modified Colmez module. Lift
-\(\delta\) on \(2,5\) to one power series variable. Evaluate
-on dual measures of the induction at scalars tending to zero.
-These evaluations separate measures and projectivity passes
-the equality to the truncation. Thus the quotient comes from
-the induction of \((\varepsilon\delta^{-1},\delta\varepsilon^{-1})\).
+Let \(i=\min v_u(b_g)\), \(j=\min v_u(c_g)\). Both are positive
+and finite. Over \(A=D/u^{i+j}\) each direction survives but
+all products vanish. If some \(B_g\) survives modulo \(u\), a
+primitive row maps onto \(A\) and kills every \(C_h\). Hence
+we obtain the lower diagonal character \(\delta\) to this depth.
+By (Dual) that quotient is the corner of upper induction of
+\((\delta,\delta^{-1})\), specializing to the unwanted order.
+
 The idempotent lifting and the dual regular representation
 of the other places in §12.2 give a pairing detecting every
-scalar. Apply the preceding bounded operator to disk vectors
-and their scalar multiples. It forces the second line to be
-invariant over \(D/u^{k+1}\), impossible by minimality of
-\(k\). The root difference is a unit, the precise condition
-in [inertiaEigenspace](../../unpublished/watkins/lean/Watkins.lean).
+scalar. Apply the bounded operator to disk vectors and their
+scalar multiples. Here \(t\) acts by \(\delta(\tau)^{-1}\).
+The roots of \(r_D(\tau)\) are \(\delta(\tau)^{-1},\delta(\tau)/5\)
+in that order. Their difference is a unit. Thus the first line
+is invariant over \(A\), forcing every \(c_g\) to vanish,
+a contradiction. See [truncatedLowerEntry](../../unpublished/watkins/lean/Watkins.lean)
+for the matrix step.
 
 Consequently every upper arrow vanishes on the special fibre.
 The simultaneous first sign is a nonzero quotient. Lift it
@@ -1510,7 +1511,7 @@ problems in the paper. Its odd finitely ramified representation
 convention, comes from a weight-two newform of trivial character,
 conditional on the stated inputs.
 
-*Proof.* See [§12.2](../../unpublished/watkins/watkins.pdf#page=88)
+*Proof.* See [§12.2](../../unpublished/watkins/watkins.pdf#page=89)
 for the argument adapting FM §§7–8.
 
 - If two lines are permuted, use the ideal character of the inducing

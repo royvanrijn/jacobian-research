@@ -1036,6 +1036,26 @@ theorem inertiaEigenspace {k : Type*} [CommRing k]
   simp only [← mul_smul, hc, one_smul, smul_zero] at cancel
   exact sub_eq_zero.mp cancel
 
+/-- With the smooth sign first in (Arrows), the disk test forces the
+lower left entry to vanish, including over truncated coefficient rings. -/
+theorem truncatedLowerEntry (A : Matrix (Fin 2) (Fin 2) R)
+    (B : ι → Matrix (Fin 2) (Fin 2) R) (H P : σ → Matrix (Fin 2) (Fin 2) R)
+    (a b : R) (sep : IsUnit (a - b)) (diag : A = !![a, 0; 0, b])
+    (conj : ∀ s, H s * P s = P s * A)
+    (full : ∀ X, X ∈ Submodule.span R (Set.range B))
+    (test : ∀ s j, ((A * H s) * B j).trace - b * (A * B j).trace -
+         (a * (H s * B j).trace - (a * b) * (B j).trace) = 0)
+    (s : σ) : P s 1 0 = 0 := by
+  have eig : A *ᵥ ![1, 0] = a • ![1, 0] := by
+    ext i
+    fin_cases i <;> simp [diag, mulVec, dotProduct, Fin.sum_univ_two]
+  have z := congrFun (inertiaEigenspace A B H P a b sep conj full test s _ eig) 1
+  simp [diag, mulVec, dotProduct, Fin.sum_univ_two] at z
+  have hz : (a - b) * P s 1 0 = 0 := by rw [sub_mul, z, sub_self]
+  obtain ⟨c, hc⟩ := isUnit_iff_exists_inv'.mp sep
+  have w := congrArg (c * ·) hz
+  simpa only [← mul_assoc, hc, one_mul, mul_zero] using w
+
 end OrdinaryLine
 
 section AuxiliaryLevel
@@ -1196,6 +1216,7 @@ end Homology
 #print axioms inertiaTraceIdeal
 #print axioms lineTrace
 #print axioms inertiaEigenspace
+#print axioms truncatedLowerEntry
 #print axioms tameMinors
 #print axioms edgeIsomorphism
 #print axioms fourTorsionSign

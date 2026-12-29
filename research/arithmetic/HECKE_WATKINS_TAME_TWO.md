@@ -145,7 +145,7 @@ of \(\operatorname{Hom}_B(U,B)\). Precomposition with a left
 endomorphism gives the opposite action, without inverting
 Galois elements.
 
-For an absolutely irreducible lift \(V\) in question,
+For a weight-two lift \(V\) with irreducible Weil parameter,
 PT Propositions 6.9 and 6.11 and
 [Colmez–Dospinescu–Paškūnas (CDP), Theorems 1.1 and 1.3 and Corollary 1.2](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=2) give the nonordinary completion
 \(\Pi\) at its central trace. Both correspondences send a
@@ -160,6 +160,80 @@ one dualizes the period module there. This commutes with the
 unramified sign twist. We label signs by the smooth induction
 for this convention.
 
+**Lemma (The character on the compact dual).**
+Let \(\theta\) be a continuous Galois character over \(K'[s]/s^n\)
+for a finite coefficient field \(K'\). Under geometric reciprocity,
+upper unnormalised continuous induction of
+\((\theta^{-1},\theta)\) has modified Colmez character
+\(\theta^{-1}\), including the nilpotent part.
+
+*Proof.* See [(Dual), pp. 27–28](../../unpublished/watkins/watkins.pdf#page=27).
+For the pair \((\psi_1,\psi_2\varepsilon^{-1})\) the
+[proof of PT Proposition 6.9](https://arxiv.org/pdf/2104.08948v2#page=28)
+prints \(\psi_2\) for the modified character. This is the
+unmodified one by [Colmez, Theorem 0.10(iii)](https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=13)
+on the residue field. The modified character is \(\psi_1\) as
+in [PT §§4.4–5](https://arxiv.org/pdf/2104.08948v2#page=18).
+The central trace in the proposition is symmetric and unchanged.
+
+Rescale the nilpotent variable using compactness of the image
+and reduce to \(C=(O_{K'}/\pi^m)[s]/s^n\). Pair by the top
+coefficient divided by \(\pi^m\). On the chart with bottom
+row \((-1,z)\), the affine action on dual measures is
+pushforward by \(z\mapsto az+b\) times \(\theta(a)^{-1}\).
+In [Colmez §§III.3 and IV.1](https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf#page=94)
+take a finite generating submodule giving a standard presentation.
+Its translates indexed by disks outside the integral subtree
+have a uniform level on \(\mathbf Z_2\), by the other chart
+at infinity and the common upper stabilizer. Thus a power
+of translation minus one on disk measures lands in \(D_W^+\).
+Localize at translation minus one. The injection is an
+isomorphism by length, since each residual induction contributes
+one by Theorem IV.2.13 and Proposition IV.4.17. This gives
+the rank-one étale module for \(\theta^{-1}\). The Tate
+dual and PT's dual followed by cyclotomic twist cancel.
+The identification respects reduction by restriction of
+measures, so passes to the limit. The noncharacter Hom on the
+compact lattice reads precisely this action by PT Proposition
+4.10 and the proof of Proposition 4.18. \(\square\)
+
+**Lemma (A filtered line in upper induction).**
+Take a representation \(V\) crystalline over a cyclotomic
+extension with jumps \(-j-1,j\), \(j\ge0\), determinant
+\(\varepsilon=x|\cdot|\) where \(x\) is the identity character.
+Let \(\alpha,\beta\) be the semisimplified smooth Weil characters.
+Assume distinct inertia or crystallinity with \(j=0\) and
+interior slopes. The polynomial sections of upper induction
+of \((\delta_2,\delta_1\varepsilon^{-1})\), where
+\[
+  \delta_1=\beta x^{j+1},\qquad \delta_2=\alpha x^{-j}
+\]
+and \(\beta\) has smaller or equal slope, have a universal
+unitary completion of central trace \(\operatorname{tr}V\).
+
+*Proof.* See [(Order), pp. 28–29](../../unpublished/watkins/watkins.pdf#page=28).
+Use [Berger, Theorems II.2.6, III.2.4 and V.2.3](https://numdam.org/item/AST_2008__319__13_0.pdf)
+on **all** filtered modules, retaining the coefficient action.
+By Theorem II.1.2 and Definitions II.2.2–4 a line with
+character \(\eta\) and jump \(h\) gives the Robba basis
+\(t^{-h}e\), since this has the required filtration-zero
+lattices at every sufficiently high cyclotomic level. Thus
+its character is \(\eta x^{-h}\). The \(\beta\)-eigenline
+has the lower jump by weak admissibility. In the interior
+a splitting would give a stable line of jump \(j\). The
+extension of \(\delta_2\) by \(\delta_1\) is therefore
+nonsplit and unique up to isomorphism by CDP §3.3.1.
+[CDP, Theorem 3.23(a)](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=25)
+applies even for \(\alpha=\beta\). The special ratio
+\(\beta/\alpha=|\cdot|\) is excluded. PT Proposition 6.9(2)
+and the determinant pairing give the trace. At an endpoint
+the subline is admissible. Interpolation on the integral
+disk and its translates bounds any equivariant map by the
+supremum norm. The completion is the continuous induction
+and the preceding lemma gives its central trace via (CH).
+\(\square\)
+
+**The lattice pairing.** Return to weight two.
 There is a nonzero equivariant map \(f:P'\to\Theta^d\) for a
 lattice in \(\Pi\). Over a finite coefficient extension extend
 \(P'\) by scalars and take the dual over the new DVR.
@@ -180,11 +254,9 @@ This pairing descends to diagonal coinvariants, kills the
 central character relations by precomposition, and is nonzero
 since the annihilator of the image of \(f\) in \(\Pi\) is a
 proper closed invariant subspace. This proves
-nonvanishing for the permutation sign at cubic inertia and
-for the spherical line at crystalline points with distinct
-Frobenius roots of slopes strictly between zero and one.
-Indeed the roots cannot have ratio \(2^{\pm1}\), so the
-unramified smooth principal series is irreducible.
+nonvanishing for the permutation sign at cubic inertia
+and for the spherical vector at crystalline points of
+interior slopes in weight two.
 
 ### Spherical calculation
 
@@ -224,13 +296,25 @@ therefore free of rank one. The action of \(E'\) commutes
 with \(T\) and so is by scalars on each branch.
 
 **Two curves determine the supersingular disk.**
-Here the only residual root is zero. The curves \(E_0,E_1\)
-of [the Kummer calculation](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-chart-and-its-kummer-line) have Frobenius traces \(0,-2\) by point
-counting, hence distinct roots of slope \(1/2\) in each case.
-The pairing gives continuous eigenfunctionals for \(T\) with
-eigenvalues in \(2O\). Indeed \(T^n\to0\), and conjugate
-completions have the same Galois parameter by PT Proposition
-6.11, hence the same smooth representation by CDP Theorem 1.3(i).
+Here the only residual root is zero. Let \(D\) be the reduced
+flat unframed crystalline closure. At any coefficient point
+both covariant slopes are strictly between \(-1\) and zero.
+Indeed an endpoint would give a Galois line by admissibility,
+impossible by residual irreducibility. Apply (Order) with \(j=0\).
+On the constant spherical vector the two upper triangular
+representatives with diagonal \((2,1)\) each contribute
+\(\alpha(2)\), and the one with diagonal \((1,2)\) contributes
+\(2\beta(2)\). Thus the pairing evaluates central series at
+\[
+             T=2(\alpha(2)+\beta(2))
+               =\alpha(2)^{-1}+\beta(2)^{-1}.                \tag{Sat}
+\]
+This is exactly the Frobenius trace on the dual periods of
+§5, even at a repeated root.
+
+For \(E_0,E_1\) of [the Kummer calculation](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-chart-and-its-kummer-line) the arguments are
+\(0,-2\) by point counting.
+
 For clarity we only use the order-four comparison in that
 calculation. On \(G_L\) in the basis starting with \(v\),
 let \(\xi\) be the residual upper entry and \(Z\) the
@@ -246,47 +330,35 @@ Since two proper subgroups cannot cover a group, some
 element has both values one. Its central trace series
 takes values distinct modulo four at two arguments in \(2O\). Its
 linear term is a unit. Thus \(R^{\rm ps}\to O[[T]]\) is onto
-by formal inversion, independently of Satake normalization.
-
-Let \(D\) be the reduced flat unframed crystalline closure.
-Its generic fibre is pure of dimension one by [the period argument](HECKE_WATKINS_STRICT.md#a-strict-comparison-using-a-canonical-class)
-after removing the three framing directions. In the dual
-period convention the slopes are nonnegative with sum one.
-A slope-zero line would have filtration weight zero and give
-an unramified constituent, impossible by residual irreducibility.
-Here we use weak admissibility and full faithfulness
-[Brinon–Conrad, Theorem 9.3.4 and Proposition 9.1.11](https://math.stanford.edu/~conrad/papers/notes), restricting
-scalars for finite coefficients. Thus the filtration line cannot
-be stable. A vector on it and its Frobenius image give a basis,
-so the trace determines the filtered module and hence the
-representation. Scale an intertwiner to have nonzero reduction.
-It then reduces to a scalar unit by absolute irreducibility,
-so rescaling gives strict conjugacy. Thus repeated roots give at
-most two geometric points and distinct roots are dense.
+by formal inversion.
 
 Traces generate \(D\). Indeed choose four group elements
 giving a residual matrix basis. The perfect trace pairing
 determines coordinates and multiplication from traces of
 products. Equal traces thus give conjugate lifts by lifting
 matrix units. Apply this to tangent vectors.
-At each point in the dense set the pairing evaluates central
-series at its spherical eigenvalue. Thus the kernel of the
-central action vanishes in \(D\). The resulting surjection
-\(O[[T]]\to D\) is an isomorphism by dimension. In particular
-\(C_{\mathrm{sgn}}/2=C_1/2\) as central modules on this entire
-special fibre.
+By (Sat) the kernel of the spherical action vanishes at
+every crystalline point. Hence \(O[[T]]\) surjects onto \(D\).
 
-Apply [Kisin, Theorem 2.5.5(2)](https://doi.org/10.1090/S0894-0347-07-00576-0)
-to the universal unframed family, which exists by residual
-absolute irreducibility. The theorem applies to a free family
-over a complete local Noetherian coefficient ring. Choosing a
-basis does not affect the trace. In the contravariant convention
-the Frobenius trace, giving \(T_2\) in
-[the generic comparison](#generic-comparison), lies in \(D[1/2]\)
-with integral values. It lies in \(D\). Indeed for \(2^{-m}f(T)\) with
-\(m>0\) and \(f\) primitive, at sufficiently small positive
-valuation of \(T\) the first unit coefficient of \(f\) gives
-a unique least term of valuation less than one.
+To see injectivity take any \(a\in2\mathbf Z_2\). Use a crystalline
+filtered module over \(\mathbf Q_2\) of jumps \(-1,0\) with Frobenius
+polynomial \(X^2-(a/2)X+1/2\). Both slopes are \(-1/2\),
+so no rational line is stable. Any filtration line gives
+weak admissibility. Berger [Theorem V.2.1](https://numdam.org/item/AST_2008__319__13_0.pdf#page=21)
+gives a crystalline representation, of determinant
+\(\varepsilon\) by the filtered determinant. By (Order) it
+has a spherical vector of eigenvalue \(a\) in its completion.
+Scale this vector to have nonzero reduction. It generates
+a nonzero quotient of \(\mathrm{c\!-\!Ind}_{KZ}^G1/(T)\)
+there, hence the supersingular simple itself. Thus PT (19)
+and Proposition 6.9 put the representation in our residual
+block. Residual absolute irreducibility identifies the
+residual representation from its trace. This gives points
+of \(D\) at infinitely many arguments, proving injectivity
+by Weierstrass preparation. In particular
+\(C_{\mathrm{sgn}}/2=C_1/2\) as central modules on this
+entire special fibre. The operator \(T_2\) needed in
+§12 is the integral coordinate \(T\) itself.
 
 **Ordinary spherical lines.**
 
@@ -336,25 +408,21 @@ branch
 \[
                        T^{\rm ps}(g)=t^n+t^{-n}.
 \]
-This formula is unchanged by reversing reciprocity. Inertia
-acts trivially on the branch by (CH). Indeed its scalar value
-\(z\) satisfies \((z-1)^2=0\) in the domain \(k_0[[X]]\).
-Frobenius acts by \(t\) or \(t^{-1}\).
+More precisely (Dual) identifies the character on the
+functional with \(\mu_u^{-1}\). Precomposition acts on the
+map from \(P'\) in the evaluation pairing. Hence by the same
+substitution the action (CH) reduces to \(t^{-n}\), giving
+trivial inertia and geometric Frobenius \(t^{-1}\).
 
 Consequently, for a Frobenius lift \(F\), put \(S=T^{\rm ps}(F)-s_0'\)
 where \(s_0'\) is 0 for scalar residue and a lift of 1 for \(C_3\).
 Modulo two, \(S=t+t^{-1}-\bar s_0'\). The scalar branch is free
 quadratic over \(k_0[[S]]\) by \(S=X^2/(1+X)\), and Frobenius
-acts cyclically by multiplication by \(t\) or its inverse.
-The two distinct branches are each free of rank one over
-\(k_0[[S]]\), since \(1-a^{-2}\ne0\). Their Frobenius
-characters are different already at the closed point. Indeed
-the two simple inductions have different projective covers.
-Their two eigenlines in the dual are distinguished by the
-projections to the two injective envelopes. Thus the closed
-characters of \(E'\) are distinct. By (CH) their unramified
-characters are distinct as well. This argument needs no
-labelling of the two eigenlines by reciprocity.
+acts cyclically by multiplication by \(t^{-1}\).
+The two distinct branches have distinct Frobenius characters
+already at the closed point and are each free of rank one over
+\(k_0[[S]]\), since \(1-a^{-2}\ne0\).
+
 It follows that \(C_{\mathrm{sgn}}\) is free of rank
 two over \(B=O[[S]]\), again by compact lifting and torsion freeness.
 The action of inertia reduces to the identity over the **entire**
@@ -900,31 +968,14 @@ the locally algebraic representation has a unitary completion
 to which every classical map into completed forms extends.
 Its central trace is \({\rm tr}(V)\) in the convention of PT.
 
-*Proof.* See [§11.1, (Order)](../../unpublished/watkins/main.tex),
-comparing FM pp. 27–28. Write \(x\) for the identity character.
-The smooth pair is \((\alpha,\beta|\cdot|^{-1})\) and evaluation
-of the algebraic factor on the bottom row gives
-\[
-  (\delta_2,\delta_1\varepsilon^{-1}),\qquad
-  \delta_1=\beta x^{j+1},\quad\delta_2=\alpha x^{-j}.
-\]
-Weak admissibility bounds \(v_2(\delta_1(2))\) between zero
-and \(2j+1\). Order the lines to get zero at an endpoint.
-There \(V^{\rm ss}=\delta_1\oplus\delta_2\), both characters
-are unitary and interpolation on each translated and rescaled
-disk bounds every map by the sup norm. PT Proposition 6.9(1)
-restores the cyclotomic factor on the second character.
-
-In the interior the derivative difference is \(2j+1\), and
-distinct smooth inertia excludes special and exceptional
-parameters. Apply [Colmez–Dospinescu–Paškūnas, Proposition 3.15
-and Theorem 3.23(a)](https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf#page=25)
-to \((\delta_1,\delta_2,\infty)\). By their Theorem 1.3 the
-parameter is crystabelian. On the first Robba line division
-of the basis by \(t^{j+1}\) gives the period for \(\beta\).
-Use [Berger–Breuil, Theorem 2.5.1(i) and Proposition 2.4.5](https://arxiv.org/pdf/math/0601545v1#page=15)
-after twisting to weights \(0,2j+1\) for uniqueness.
-PT Proposition 6.9(2) now gives the same trace. \(\square\)
+*Proof.* In [§11.1](../../unpublished/watkins/main.tex) the
+smooth inducing pair is \((\alpha,\beta|\cdot|^{-1})\)
+by removal of the half twist and conversion to upper
+unnormalised induction. The algebraic factor contributes
+\(a^{-j}d^j\) on the diagonal. Thus the filtered line lemma
+in [the two compact types](#the-two-compact-types)
+applies. This supplies the comparison of FM pp. 27–28.
+\(\square\)
 
 **Lemma (Integral product comparison).**
 
