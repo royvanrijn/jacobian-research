@@ -185936,7 +185936,7 @@
           "sources": [
             {
               "path": "arithmetic/WEIL_HURWITZ.md",
-              "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+              "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
               "locator": "W24 (41), expanded and contracted intervals, rank, splitness and local comparison"
             },
             {
@@ -186013,7 +186013,7 @@
           "sources": [
             {
               "path": "arithmetic/WEIL_HURWITZ.md",
-              "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+              "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
               "locator": "W25 (42), separate actions, paired order-three labels, sharpness and root quotients"
             },
             {
@@ -186043,6 +186043,83 @@
             }
           ],
           "verification_note": "Internal proof and exact finite replay with CPython 3.12.3 and GCC 13.3.0. The checker verifies the discrete reductions, ranks and root counts. The geometric and integral arguments require separate review."
+        },
+        {
+          "id": "ARITH-WEIL-DIVISOR-JUMPS",
+          "title": "Finite divisor tests for the twenty-point Weil construction",
+          "state": "proved",
+          "scope": "In the marked twenty-point W9 component a dominating divisor improving the W10 valuation at seven must be a divisorial component of one of two proper section loci for the 120-dimensional root complement and its dual. A relevant extra eightfold forces h⁰(E(1))≥2 on one side, and the residual functional forces h⁰(E(1))≥1 on one side. Each label must be essential. Existence, algebraicity and the integral index remain open.",
+          "canonical_source": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "checker": "arithmetic/check_weil_divisors.py",
+          "artifact_hash": "sha256:9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+          "evidence": [
+            "arithmetic/check_weil_divisors.py",
+            "arithmetic/check_weil_hurwitz.py",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py",
+            "arithmetic/check_weil_root_images.py"
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_weil_hurwitz.py",
+              "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+              "locator": "Root line tables, reflection and determinant operations"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit"
+            }
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+              "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+              "locator": "W27, root averaging (45), the forgetful kernels, and W28–W30 for the two proper section loci"
+            },
+            {
+              "path": "arithmetic/check_weil_divisors.py",
+              "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+              "locator": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
+            },
+            {
+              "path": "arithmetic/check_weil_hurwitz.py",
+              "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+              "locator": "Root line tables, reflection and determinant operations"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit"
+            }
+          ],
+          "verification_note": "Internal proof and exact CPython 3.12.3 checks. The finite inputs verify orbit and matrix calculations only. The infinitesimal and integral arguments require separate review."
         },
         {
           "id": "ARITH-LEHMER-E8-INCIDENCE",
@@ -188143,13 +188220,19 @@
           "node": "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
           "kind": "mathematical",
           "question": "Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?",
-          "source": "arithmetic/WEIL_HURWITZ.md"
+          "source": "arithmetic/WEIL_HODGE_DIVISORS.md"
         },
         {
           "node": "VERIFY-ARITH-WEIL-HURWITZ",
           "kind": "verification",
           "question": "Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.",
           "source": "arithmetic/WEIL_HURWITZ.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-DIVISORS",
+          "kind": "verification",
+          "question": "Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.",
+          "source": "arithmetic/WEIL_HODGE_DIVISORS.md"
         },
         {
           "node": "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
@@ -188468,7 +188551,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. No qualifying divisor is known here.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR10 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least ten. General later steps and specialization jumps remain open.",
@@ -188988,6 +189071,7 @@
         "VERIFY-ARITH-WEIL-ROOT-IMAGES",
         "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
         "VERIFY-ARITH-WEIL-HURWITZ",
+        "VERIFY-ARITH-WEIL-DIVISORS",
         "GOAL-ARITH-TERMINAL-CUBIC-VARYING-SEEDS",
         "VERIFY-ARITH-TERMINAL-CUBIC-RELATIONS"
       ],
@@ -557006,7 +557090,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HURWITZ.md",
-            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
             "locator": "W23, rank-one classification, labelled transitions, deletion at seven letters and final ranks"
           },
           {
@@ -557048,7 +557132,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HURWITZ.md",
-            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
             "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
           }
         ]
@@ -557065,13 +557149,18 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HURWITZ.md",
-            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
             "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
+          },
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W27–W30 and Evidence and remaining search, especially the 679-rowed minors"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Test for an additional eightfold isogeny factor in the W26 summand or the mod-seven reduction (44) on a dominating Hodge divisor. Check algebraicity separately."
+        "next_action": "Find the common divisorial zeros of the 679-rowed minors of the two W30 evaluations for an extra eightfold, testing (48) and transversality. Test the 680-rowed minors for (44). Check algebraicity separately."
       },
       {
         "id": "VERIFY-ARITH-WEIL-HURWITZ",
@@ -557085,7 +557174,7 @@
         "sources": [
           {
             "path": "arithmetic/WEIL_HURWITZ.md",
-            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
             "locator": "W23–W26 and Replay and remaining scope"
           },
           {
@@ -557116,6 +557205,194 @@
         ],
         "gap_kind": "verification",
         "next_action": "Verify the conjugation transports and prefix coverage, then reconstruct both disc actions and the gluing argument (43)–(44)."
+      },
+      {
+        "id": "EXT-ARITH-WEIL-MINUSCULE",
+        "title": "Dimensions of minuscule representations",
+        "scope": "P. Etingof, 18.745 Lie Groups and Lie Algebras I, §§31.1–31.3. Over the complex numbers, nontrivial simple Lie algebra minuscule modules are exterior powers of the standard module in type A, the indicated classical vector and spin modules, and exceptional modules of dimensions 27 or 56.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W29, minuscule list and exclusion of the third power of the 16-dimensional representation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-WEIL-ISOGENY-JUMP",
+        "title": "Section jump forced by an extra eightfold",
+        "scope": "For a dominating divisor essential in every label, an extra copy in the rational pair of (45) forces on one side at least four degree −2 summands and the degree −1 multiplicities in (48). At maximum two the eightfold derivative kills one label motion.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W28 (46)–(50), projection of shifted monomials, rank sum and equality at two"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+            "locator": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-HYPERPLANE-RECOVERY",
+        "title": "Hodge tensors on the complementary period hyperplane",
+        "scope": "For the root complement of (45), if both h⁰(E(1)) vanish and the conormal is nonzero at all twenty labels, the grading and tangent derivatives with conjugates act by the full sl₅₆₀ at that point. At a very general point on such a divisor (44) is impossible.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W29 (51), bundle endomorphisms from the tangent hyperplane, grading algebra and minuscule test"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+            "locator": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-PAIRED-EVALUATION",
+        "title": "Paired vanishing and a transverse cross-ratio family",
+        "scope": "The two section jumps are proper by (52). The W30 product of five cross-ratios and the W9 periods have joint rank seventeen. General levels have a dominating component and no dominating component improving W10 at seven.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W30 (52), nodal section limit, evaluation minors and joint period determinant"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+            "locator": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-DIVISORS",
+        "title": "Review of the twenty-point divisor tests",
+        "scope": "Independently review W27–W30 and replay the paired and augmented matrices. Audit integral averaging, the forgetful kernel, (49)–(51), the grading algebra and the nodal limit.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+            "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+            "locator": "W27, root averaging (45), the forgetful kernels, and W28–W30 for the two proper section loci"
+          },
+          {
+            "path": "arithmetic/check_weil_divisors.py",
+            "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+            "locator": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Root line tables, reflection and determinant operations"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check the rank sum at two, the adjoint and commutant arguments, the minuscule reduction and the 840 by 680 smooth evaluation tests."
       },
       {
         "id": "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
@@ -859685,7 +859962,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HURWITZ.md",
-          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
           "locator": "W23, rank-one classification, labelled transitions, deletion at seven letters and final ranks"
         }
       },
@@ -859702,7 +859979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HURWITZ.md",
-          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
           "locator": "W24 (41), expanded and contracted intervals, rank, splitness and local comparison"
         }
       },
@@ -859726,7 +860003,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HURWITZ.md",
-          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
           "locator": "W25 (42), separate actions, paired order-three labels, sharpness and root quotients"
         }
       },
@@ -859743,8 +860020,86 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/WEIL_HURWITZ.md",
-          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
           "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-DIVISOR-JUMPS",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-RESIDUAL-DETERMINANT",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+          "ARITH-WEIL-ISOGENY-JUMP",
+          "ARITH-WEIL-HYPERPLANE-RECOVERY",
+          "ARITH-WEIL-PAIRED-EVALUATION"
+        ],
+        "conclusion": "ARITH-WEIL-DIVISOR-JUMPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+          "locator": "W27, root averaging (45), the forgetful kernels, and W28–W30 for the two proper section loci"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-ISOGENY-JUMP",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-RESIDUAL-DETERMINANT",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-ISOGENY-JUMP",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+          "locator": "W28 (46)–(50), projection of shifted monomials, rank sum and equality at two"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-HYPERPLANE-RECOVERY",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-RESIDUAL-DETERMINANT",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+          "EXT-ARITH-WEIL-MINUSCULE"
+        ],
+        "conclusion": "ARITH-WEIL-HYPERPLANE-RECOVERY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+          "locator": "W29 (51), bundle endomorphisms from the tangent hyperplane, grading algebra and minuscule test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-PAIRED-EVALUATION",
+        "premises": [
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-RESIDUAL-DETERMINANT",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+          "ARITH-WEIL-ISOGENY-JUMP",
+          "ARITH-WEIL-HYPERPLANE-RECOVERY"
+        ],
+        "conclusion": "ARITH-WEIL-PAIRED-EVALUATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+          "locator": "W30 (52), nodal section limit, evaluation minors and joint period determinant"
         }
       },
       {
@@ -1007330,6 +1007685,37 @@
               "nodes": [
                 "ARITH-WEIL-CLUSTER-MONODROMY"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+              "locator": "W27–W28, Proposition 3.6 for a unitary local system on a versal pointed curve. The local calculation (47) is included.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-ISOGENY-JUMP",
+                "ARITH-WEIL-HYPERPLANE-RECOVERY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-ETINGOF",
+          "title": "18.745 Lie Groups and Lie Algebras, I",
+          "citation": "Pavel Etingof, MIT lecture notes, §§31.1–31.3, especially p. 141.",
+          "urls": [
+            "https://math.mit.edu/~etingof/lnlg.pdf#page=141"
+          ],
+          "resource_type": "lecture notes",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+              "locator": "W29, classification and dimensions of minuscule modules of simple complex Lie algebras",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-WEIL-MINUSCULE",
+                "ARITH-WEIL-HYPERPLANE-RECOVERY"
+              ]
             }
           ]
         },
@@ -1007503,6 +1007889,14 @@
               "nodes": [
                 "ARITH-WEIL-REFLECTION-TUPLES",
                 "ARITH-WEIL-NINETEEN-PERIODS"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+              "locator": "W27, Theorem A, Lemma 9.1 and §9 for the rational comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-DIVISOR-JUMPS"
               ]
             }
           ]
@@ -1383788,7 +1384182,7 @@
         },
         {
           "path": "arithmetic/WEIL_HURWITZ.md",
-          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "sha256": "186cb5d0872596f0060793d8c79ea1cd3cd6b40ab349418674091c750682f088",
           "role": "proof",
           "claims": [
             "ARITH-WEIL-REFLECTION-TUPLES",
@@ -1383860,6 +1384254,93 @@
             }
           ],
           "explanation": "W23–W26 cover the three full branch types and separate the unresolved case of a special twenty-point divisor."
+        },
+        {
+          "path": "arithmetic/WEIL_HODGE_DIVISORS.md",
+          "sha256": "cb04257c600a682f5b9c17e3286156827b411b22b07d899ae750d67ced3dfd3d",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-DIVISOR-JUMPS",
+            "ARITH-WEIL-ISOGENY-JUMP",
+            "ARITH-WEIL-HYPERPLANE-RECOVERY",
+            "ARITH-WEIL-PAIRED-EVALUATION"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-RESIDUAL-DETERMINANT",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+            "EXT-ARITH-WEIL-MINUSCULE"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+            "VERIFY-ARITH-WEIL-DIVISORS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W27 (Two section jumps).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem W27 (Two section jumps).",
+              "nodes": [
+                "ARITH-WEIL-DIVISOR-JUMPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W28 (A four by four block).",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition W28 (A four by four block).",
+              "nodes": [
+                "ARITH-WEIL-ISOGENY-JUMP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W29 (Recovery from a hyperplane of directions).",
+              "kind": "proposition",
+              "line": 341,
+              "title": "Proposition W29 (Recovery from a hyperplane of directions).",
+              "nodes": [
+                "ARITH-WEIL-HYPERPLANE-RECOVERY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W30 (Paired evaluation and transversality).",
+              "kind": "proposition",
+              "line": 478,
+              "title": "Proposition W30 (Paired evaluation and transversality).",
+              "nodes": [
+                "ARITH-WEIL-PAIRED-EVALUATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "W27–W30 reduce both exceptional Hodge mechanisms to proper section jumps in the root summand and test a transverse family."
+        },
+        {
+          "path": "arithmetic/check_weil_divisors.py",
+          "sha256": "9f812cfabb76845640816411adf157999233656d631a14caf2ad323ccf62c4ed",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-DIVISOR-JUMPS",
+            "ARITH-WEIL-ISOGENY-JUMP",
+            "ARITH-WEIL-HYPERPLANE-RECOVERY",
+            "ARITH-WEIL-PAIRED-EVALUATION"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-REFLECTION-RANK"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+            "VERIFY-ARITH-WEIL-DIVISORS"
+          ],
+          "statements": [],
+          "explanation": "Stabilizer orbit of 80, 410 by 252 paired evaluations at both embeddings and 17 by 17 augmented determinant"
         },
         {
           "path": "arithmetic/check_weil_hurwitz.py",

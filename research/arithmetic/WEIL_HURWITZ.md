@@ -518,10 +518,12 @@ labels and prefix deletion, check (41) and the surviving disc motions,
 audit inverse-label pairing in cyclic subcovers and verify the
 integrality in (43)–(44).
 
-For a proper dominating divisor one must still exclude or construct
-an extra copy of \(A\) or a complementary Hodge tensor with the
-specific reduction (44), and establish algebraicity for any proposed
-bypass. The test only addresses the kernel volume. W25 imposes no
+For a proper dominating divisor [W27–W30](WEIL_HODGE_DIVISORS.md)
+reduce both tests to one complementary representation of dimension
+120. Only finitely many divisors can qualify. Determining the
+divisorial components of the two section jumps and establishing
+algebraicity for a proposed bypass remain open.
+The test only addresses the kernel volume. W25 imposes no
 lower bound on the index of arbitrary cycles on \(A\). Taking
 reduced images and the homology test of W20 remain separate
 possibilities. No assertion here covers different groups, auxiliary
