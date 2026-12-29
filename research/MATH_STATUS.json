@@ -182564,6 +182564,91 @@
             }
           ],
           "verification_note": "Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim."
+        },
+        {
+          "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "title": "Generalized elliptic product periods for even g+s",
+          "state": "proved",
+          "scope": "Over C, g≥2, s≥0 and g+s even ≥6, a compact period separates the product with one chosen elliptic factor from all tautological classes. For s>0 it detects the V(s,s) component on A_g. At (7,1) the two branches give 5/26 each on [PR₇,₁]−λ₆θ/7.",
+          "canonical_source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "checker": "arithmetic/check_universal_elliptic_period.py",
+          "artifact_hash": "sha256:51df8320efd2b2b1c4bdcf5ad80185d7df52cd261165fce16fe09c415b2cc788",
+          "evidence": [
+            "arithmetic/check_universal_elliptic_period.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+              "locator": "UP1, (1)–(10)"
+            },
+            {
+              "path": "arithmetic/check_universal_elliptic_period.py",
+              "sha256": "51df8320efd2b2b1c4bdcf5ad80185d7df52cd261165fce16fe09c415b2cc788",
+              "locator": "endpoints, normal, weights and check"
+            },
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "F, S, U, congruence, determinant, multiply and transpose"
+            }
+          ],
+          "verification_note": "Internal proof. CPython 3.12.3 rational controls for sums six and eight, cancellation at (7,0) and negative controls. The finite checks do not prove the geometric or arbitrary-weight steps."
+        },
+        {
+          "id": "ARITH-UNIVERSAL-PRODUCT-RANGE",
+          "title": "Non-tautological generalized products on universal abelian powers",
+          "state": "proved",
+          "scope": "For g≥2, s≥1 and g+s≥6, or s=0 and g even ≥6, the ordered generalized product is non-tautological in ordinary rational cohomology and rational Chow. Forgetting one slot against its normalized (g−1)st theta power takes D(g,s+1) to D(g,s) for every g≥2, s≥0.",
+          "canonical_source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+              "locator": "UP2, (11)"
+            }
+          ],
+          "verification_note": "Written proof. Uses one chosen splitting over C. This concerns the universal space. Survival of the difference on compact-type curves is separate."
+        },
+        {
+          "id": "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+          "title": "The cohomological threshold and the genus-seven coefficient line",
+          "state": "proved",
+          "scope": "For g≥2 and s≥1, the generalized product difference over C is nonzero in rational cohomology exactly for g+s≥6. At sums 6, 8 and 10 its (s,s) projection spans the lowest-weight line in H^(2g−2)(A_g,V(s,s)). At (7,1) the whole difference spans that line.",
+          "canonical_source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+              "locator": "UP3, (12)–(14) and the three table applications"
+            }
+          ],
+          "verification_note": "Upper bounds import the low-weight intersection cohomology tables, lowest-weight comparison and base modularity. No Chow vanishing follows from the cohomology calculation alone."
         }
       ],
       "open_questions": [
@@ -184312,6 +184397,18 @@
           "kind": "verification",
           "question": "Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.",
           "source": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md"
+        },
+        {
+          "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+          "kind": "mathematical",
+          "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
+          "source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "kind": "verification",
+          "question": "Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.",
+          "source": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md"
         }
       ],
       "scope_notes": [
@@ -184609,7 +184706,8 @@
         "The projected genus-three quotient series on A₆ equals the weight-36 formula in GW3 in all degrees. One Hom theta period gives all three ranks, including the free kernel Hodge integrals. This internal proof concerns the projection only. Neither unprojected modularity nor the general anomaly equation follows.",
         "The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.",
         "Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.",
-        "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate."
+        "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
+        "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -185086,7 +185184,9 @@
         "GAP-ARITH-COMPACT-DELTA-INVARIANTS",
         "VERIFY-ARITH-COMPACT-DELTA",
         "VERIFY-ARITH-EVEN-NL-PERIOD",
-        "VERIFY-ARITH-GENUS-TWO-P2"
+        "VERIFY-ARITH-GENUS-TWO-P2",
+        "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+        "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -549928,6 +550028,116 @@
             "locator": "HT (1)–(9), the Wick product and Poisson zero frequency, clean excess and averaged cusp estimate"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+        "title": "Intersection cohomology with symplectic coefficients in low weights",
+        "scope": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Small weights, Theorem 2.4 and Tables 2–4 — Canning–Petersen–Taïbi, arXiv:2601.05888v1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+        "title": "A compact current on universal powers at finite height",
+        "scope": "For g≥2 and s≥0 the two Betti fields per slot commute with the base fields. The endpoint relations (5) give a closed current killing the tautological ring in degree 2(g+s−1) and factoring for s>0 through the highest weight (s,s) summand.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "A compact current with fibre directions and Which component the test detects, (3)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "title": "The coefficient of the ordered universal product",
+        "scope": "For g≥2, s≥1 the product in rational cohomology has fibre multidegree (2,…,2) and is the base Gysin of the tensor power of the elliptic point form. The invariant component is given by (13).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Small weights, (12)–(13)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "title": "Recovering the coefficient class from disjoint Abel–Jacobi differences",
+        "scope": "On complex compact-type curves, g≥2, s≥1, disjoint differences give a split injection on the fibre multidegree (2,…,2) summand of the relative Jacobian power in ordinary rational cohomology. Nonvanishing of the pulled-back product difference is equivalent to survival of its coefficient under Torelli restriction.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "UP4, (15)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+        "title": "Torelli restriction of the genus-seven coefficient line",
+        "scope": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "What remains on compact type, after (15)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test restriction with local coefficients, or find a degree-26 class on stable two-pointed genus-seven curves killing nonseparating restriction and pairing nontrivially with the extended pullback."
+      },
+      {
+        "id": "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "title": "Review of the generalized elliptic periods and restriction criterion",
+        "scope": "Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+            "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+            "locator": "Checks and review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (4)–(10) including the genus-three endpoint limit, replay the finite controls separately and check the coefficient Gysin, table indices and (15)."
       }
     ],
     "implications": [
@@ -849554,6 +849764,84 @@
           "sha256": "36f5fb70c4d07b03d8d592c3d735ee3654347a14bf3aff2633032cabfa378923",
           "locator": "GW3 (10) and Conclusion, determination of the modular form from degrees zero through three"
         }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "premises": [
+          "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP1, branch bounds, transverse integral and positive middle modular symbol (8)–(10)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-RANGE",
+        "premises": [
+          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-RANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP2, forgetting a universal coordinate and adjointness for tautological projection"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "premises": [
+          "EXT-ARITH-UNIVERSAL-RING"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "Fibre multiplication, coefficient Gysin and symplectic invariant projection, (7), (12)–(13)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+        "premises": [
+          "ARITH-UNIVERSAL-PRODUCT-RANGE",
+          "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+          "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+          "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+          "EXT-ARITH-G8-MODULARITY"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP3, Small weights and the genus-seven line"
+        }
+      },
+      {
+        "id": "RULE-ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "premises": [
+          "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+          "EXT-ARITH-UNIVERSAL-AJ"
+        ],
+        "conclusion": "ARITH-UNIVERSAL-PAIR-RESTRICTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "locator": "UP4, (15), auxiliary mark and fibre integration with local coefficients"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -993988,6 +994276,28 @@
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-PRODUCT"
               ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "(1), (11)–(13) and (15), Canning et al. v3, Theorems 12, 35, 43, Propositions 40–41, 47, Definition 42, §§5.7 and 6.2–3, (42), (56)–(58)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-RING",
+                "EXT-ARITH-UNIVERSAL-AJ",
+                "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+                "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+                "ARITH-UNIVERSAL-PRODUCT-RANGE",
+                "ARITH-UNIVERSAL-PAIR-RESTRICTION"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "UP2 and What remains on compact type, Remark 49 and Conjecture 19",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNIVERSAL-PRODUCT-RANGE",
+                "GAP-ARITH-G7-UNIVERSAL-TORELLI"
+              ]
             }
           ]
         },
@@ -994159,6 +994469,15 @@
               "nodes": [
                 "ARITH-HOMOMORPHISM-THETA-PERIOD"
               ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "(14), García–Greer–Iribar López v1, Theorem A and (4) at d=1 for g=2,3,4,5,7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY",
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ]
             }
           ]
         },
@@ -994204,6 +994523,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-PETERSEN"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "UP1, genus-two comparison with §§5.4–5.5 and Theorem 5.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
               ]
             }
           ]
@@ -994280,7 +994607,8 @@
           "title": "Lowest weights in cohomology of variations of Hodge structure",
           "citation": "C. Peters and M. Saito, Nagoya Math. J. 206 (2012), 1–24, Theorem 3.7.",
           "urls": [
-            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12952BFFED86B0372F753CF583AA6DD3/S0027763000010503a.pdf"
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12952BFFED86B0372F753CF583AA6DD3/S0027763000010503a.pdf",
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12952BFFED86B0372F753CF583AA6DD3/S0027763000010503a.pdf/lowest-weights-in-cohomology-of-variations-of-hodge-structure.pdf#page=14"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -994293,6 +994621,15 @@
               "nodes": [
                 "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
                 "ARITH-UNIVERSAL-HARMONIC-LIFTS"
+              ]
+            },
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "UP3, lowest-weight bound by Theorem 3.7 on neat level and finite group invariants",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
               ]
             }
           ]
@@ -994668,6 +995005,28 @@
               "role": "context",
               "nodes": [
                 "ARITH-HOMOMORPHISM-THETA-PERIOD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
+          "title": "The low degree cohomology of compactifications of A_g",
+          "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4.",
+          "urls": [
+            "https://arxiv.org/pdf/2601.05888"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
+          "uses": [
+            {
+              "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+              "locator": "Small weights, Theorem 2.4 and Tables 2–4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
               ]
             }
           ]
@@ -1367255,6 +1367614,88 @@
             }
           ],
           "explanation": "HT derives the scalar transformation law, clean excess, cancellation and uniform estimates for compactly tested periods. No Gromov–Witten comparison is needed for HT."
+        },
+        {
+          "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
+          "sha256": "aa0fd0d2637d502018321f8d7ad0ced0ed0829464120b29902c8a85ff3940da5",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
+            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+            "ARITH-UNIVERSAL-PRODUCT-RANGE",
+            "ARITH-UNIVERSAL-PRODUCT-COEFFICIENT",
+            "ARITH-UNIVERSAL-PRODUCT-WEIGHTS",
+            "ARITH-UNIVERSAL-PAIR-RESTRICTION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-UNIVERSAL-RING",
+            "EXT-ARITH-UNIVERSAL-AJ",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-UNIVERSAL-LOWEST-WEIGHT",
+            "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-G7-UNIVERSAL-TORELLI",
+            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem UP1 (Direct period).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem UP1 (Direct period).",
+              "nodes": [
+                "ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem UP2 (Propagation).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem UP2 (Propagation).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PRODUCT-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary UP3 (Small weights).",
+              "kind": "corollary",
+              "line": 49,
+              "title": "Corollary UP3 (Small weights).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition UP4 (Restriction criterion).",
+              "kind": "proposition",
+              "line": 514,
+              "title": "Proposition UP4 (Restriction criterion).",
+              "nodes": [
+                "ARITH-UNIVERSAL-PAIR-RESTRICTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Compact periods, propagation, the small-weight comparison and the cohomological restriction criterion for one chosen elliptic factor."
+        },
+        {
+          "path": "arithmetic/check_universal_elliptic_period.py",
+          "sha256": "51df8320efd2b2b1c4bdcf5ad80185d7df52cd261165fce16fe09c415b2cc788",
+          "role": "evidence",
+          "claims": [
+            "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
+            "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Finite exact endpoint, commutator and complex normal determinant controls using the pinned N8.1 matrix utilities and tensor."
         }
       ]
     },

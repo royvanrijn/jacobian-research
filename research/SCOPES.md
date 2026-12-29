@@ -69592,7 +69592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 366 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 368 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70183,6 +70183,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
 **Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
+
+**Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -122114,6 +122116,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The CPython 3.12.3 dimension checks through n=12 concern G6 only. The CLS small cases and C Theorem 52 are imported. The genus-two construction uses D3. The global containment uses U2. No higher-genus generation claim.
 
+### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
+
+[Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** Over C, g≥2, s≥0 and g+s even ≥6, a compact period separates the product with one chosen elliptic factor from all tautological classes. For s>0 it detects the V(s,s) component on A_g. At (7,1) the two branches give 5/26 each on [PR₇,₁]−λ₆θ/7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. CPython 3.12.3 rational controls for sums six and eight, cancellation at (7,0) and negative controls. The finite checks do not prove the geometric or arbitrary-weight steps.
+
+### ARITH-UNIVERSAL-PRODUCT-RANGE
+
+[Non-tautological generalized products on universal abelian powers](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** For g≥2, s≥1 and g+s≥6, or s=0 and g even ≥6, the ordered generalized product is non-tautological in ordinary rational cohomology and rational Chow. Forgetting one slot against its normalized (g−1)st theta power takes D(g,s+1) to D(g,s) for every g≥2, s≥0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Uses one chosen splitting over C. This concerns the universal space. Survival of the difference on compact-type curves is separate.
+
+### ARITH-UNIVERSAL-PRODUCT-WEIGHTS
+
+[The cohomological threshold and the genus-seven coefficient line](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** For g≥2 and s≥1, the generalized product difference over C is nonzero in rational cohomology exactly for g+s≥6. At sums 6, 8 and 10 its (s,s) projection spans the lowest-weight line in H^(2g−2)(A_g,V(s,s)). At (7,1) the whole difference spans that line.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Upper bounds import the low-weight intersection cohomology tables, lowest-weight comparison and base modularity. No Chow vanishing follows from the cohomology calculation alone.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -122972,6 +123016,7 @@ Tracked obligations from the catalogue:
 | ARITH-UNIFORM-POINTS-THROUGH-RESTRICTED-FIELDS | claim | proved / partial | For one smooth proper geometrically integral curve of genus g>=2 over a number field in a fixed algebraic closure, all images under a fixed map of points over extensions of absolute degree <=b and discriminant primes dividing a common m number at most B(g,b,m,h) in (R), for h>=0 integral. | [arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md](arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md): Counting through an extension, (R) |
 | EXT-ARITH-UNIFORM-MORDELL-Q | claim | proved / partial | For smooth proper geometrically integral curves of genus g>=2 over Q the number of rational points is at most degreeBound(g+1). | [arithmetic/sources/alpoge-statements/UniformMordellCount.lean](arithmetic/sources/alpoge-statements/UniformMordellCount.lean): UniformMordellCount.Statement, SmoothCurve, genus, Point and UniformPoints; [../unpublished/powerful-progressions/refinement.tex](../unpublished/powerful-progressions/refinement.tex): Section 1, (U); [arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md](arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md): Source and verification scope, Curves (U) with degree one |
 | ARITH-UNIVERSAL-HARMONIC-LIFTS | claim | proved / partial | On a neat Siegel level, each multiplication eigensummand of the restriction from a smooth projective compactification of the universal fibre power has a closed and coclosed L² representative on the base in its fibre cohomology system. | [arithmetic/UNIVERSAL_HODGE_PAIRING.md](arithmetic/UNIVERSAL_HODGE_PAIRING.md): U3 (4), graph action, full-support projection and harmonic representative |
+| ARITH-UNIVERSAL-PRODUCT-COEFFICIENT | claim | proved / partial | For g≥2, s≥1 the product in rational cohomology has fibre multidegree (2,…,2) and is the base Gysin of the tensor power of the elliptic point form. The invariant component is given by (13). | [arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md): Small weights, (12)–(13) |
 | ARITH-ABC-DIAGONAL-REPULSION | claim | proved / partial | For fixed m>=2 near a common real scale z_i in [u,2u] in (0,1/2], the (m-1)-fold log inverse relative diameter is at most log(lcm_i L_i / product c_i) + rho sum log c_i + O_(m,rho)(1) outside a fixed proper closed subset. Uses only Theorem A on the marked corner and diagonal blowups in dimension m. | [arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md): A blowup of the marked product and Packing the real interval, (4)–(7) |
 | ARITH-ABC-MIXED-COMPLETE-ROWS-KUMMER-CURVE | claim | proved / partial | For m distinct shifts and fixed coefficients and exponents q_i>=2, the resulting affine curve has degree (product q_i)/min q_i. Its common columns number O_{q,epsilon}(X^(1/product q_i+epsilon)) for complete values at most X. This also applies to affine terms with distinct zeros. | [arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md](arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md): The curve for several fixed complete rows |
 | ARITH-HEIMRATH-DISTRIBUTION-TRANSFER | claim | proved / partial | For fixed d, C in R and window length y=O(sqrt(log x)), class and genus counts at the same uniformly chosen integer differ with probability O_(d,theta)(y/(log x)^(1/2+theta)). A fixed finite vector of windows has the same limiting laws whenever one exists. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Coupling of genus and class window counts; Heimrath §3 |
@@ -123513,6 +123558,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS937-GENUS-ONE-LIFT | claim | proved / partial | The genus-one case of companion Lemma 3.1 admits Z^o(1) counted points uniformly. One field K with polynomially bounded discriminant and one product m<=Z^O(1) suffice per curve and pair of functions. The lifts have relative degree at most eight over K. This does not imply the arbitrary-set estimate (E). | [arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md): Proposition AP-Lift, specialization, discriminant of the integral generator and unramified degree-eight lifts; [../unpublished/powerful-progressions/refinement.tex](../unpublished/powerful-progressions/refinement.tex): Lemma 3.1, Uniformity of the algebraic data and Heights and places |
 | ARITH-FERMAT-QUARTIC-UNIT-SUPPORT-COUNT | claim | proved / partial | Over any number field K of degree d, the number of t with t and 1-t both units outside a finite set S of finite places is at most B(3,16d,m,h) for every h>=0, with m the product of the rational primes below S or dividing 2 disc K. | [arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md](arithmetic/UNIFORM_POINTS_AND_RESTRICTED_RAMIFICATION.md): Corollary R2, fourth roots and two units |
 | EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS | claim | proved / partial | For every positive squarefree d the smooth projective model of d Y^2=f(T) for the LY1 decic has at most degreeBound(5) rational points. | [arithmetic/sources/alpoge-statements/UniformMordellCount.lean](arithmetic/sources/alpoge-statements/UniformMordellCount.lean): UniformMordellCount.Statement, SmoothCurve, genus, Point and UniformPoints; [arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md): Input U and Corollary LY14 |
+| ARITH-UNIVERSAL-PAIR-RESTRICTION | claim | proved / partial | On complex compact-type curves, g≥2, s≥1, disjoint differences give a split injection on the fibre multidegree (2,…,2) summand of the relative Jacobian power in ordinary rational cohomology. Nonvanishing of the pulled-back product difference is equivalent to survival of its coefficient under Torelli restriction. | [arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md): UP4, (15) |
 | ARITH-POWERFUL-FERMAT-BOX-GCD-EXPONENT | claim | proved / partial | Primitive signed solutions with fixed powers p,q,r>=2 and nonzero integer coefficients satisfy the coefficient-uniform bound (2). Pairwise coprime powers with r<=max(p,q), and equally powered boxes, need only W^2+W*M^(1/r). Distinct powers in [s,s+A] have reducible-slice exponent at most A/s. | [arithmetic/POWERFUL_SUMS_INFINITY_POLE_BOUND.md](arithmetic/POWERFUL_SUMS_INFINITY_POLE_BOUND.md): Rectangular and nearly equal exponent consequences, equation (2) |
 | ARITH-POWERFUL-FIXED-OFFSET-REFINED-SURFACE-LOSS | claim | proved / complete | In the primitive fixed-offset dyadic step, counting the three free maximum-scale coordinates costs at most L^(s^(-3/2)*(1+sqrt(s/(s-1)))+epsilon) for base order s>=2. | [arithmetic/POWERFUL_SUMS_SLICE_POWER_TEST.md](arithmetic/POWERFUL_SUMS_SLICE_POWER_TEST.md): Transfer to the fixed-offset surface step, equation (4) |
 | ARITH-ABC-CUBIC-TWO-QUARTICS-LATTICE-STRIP | claim | proved / partial | The tall quartic roots lie in a narrow real strip and in a lattice modulo the short cubic cofactor. Their area divided by the covolume has exponent s=3 beta+gamma+xi-1, independent of the unknown short tail height. Lattice reduction and the diagonal surface cover give three affine branches, and exponent at most 407/888 at the denominator-37 profile. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Using the short cofactor to count in a lattice |
@@ -125673,6 +125719,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-DELTA** (verification; open): Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.
 - **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
+- **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
+- **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
 
 Tracked obligations from the catalogue:
 
@@ -125967,6 +126015,8 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-DELTA — verification; open.** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md)
 - **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
+- **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
+- **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 
 ## Combinatorics
 
