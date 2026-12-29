@@ -173029,6 +173029,54 @@
           ]
         },
         {
+          "id": "ARITH-SERRE-SIEGEL-WITNESSES",
+          "title": "Moving toric or order-six descent witnesses on a Siegel open",
+          "state": "proved",
+          "scope": "Assume (8). Fix F and any finite S*. On a nonempty open of A₃ every principally polarized threefold over F has a place outside S* with q>7 and either 1≤t≤2 and t d₁<3m after semistability of ramification m≤30 or potential good descent of type four ones and a primitive sixth-root pair up to sign. Their normalized log norm sum outside any further fixed list is ≥3hλ/4−O(1). Under semistability outside S*, t d₁<3 suffices. No Mumford–Tate assumption.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "checker": "arithmetic/verify_threefold_siegel.py",
+          "artifact_hash": "sha256:804adf437fa9ba6396790ac7f7d83becf54c3ec49200e4e4a2155f59be41866d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written height proof. The finite check concerns the interior character inequality only. The truncated inequality and toroidal theory are imported.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+              "locator": "Result (1), Cost over the field of a marking (7)–(8), Summation and image through Northcott"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SERRE-SIEGEL-OPEN",
+          "title": "Conditional uniform image on an open of all principally polarized threefolds",
+          "state": "proved",
+          "scope": "Assume the truncated inequality and the upstream uniformity inputs of the threefold alternative. For each fixed number field F, on a nonempty Zariski open of A₃ over F all principally polarized abelian threefolds over F of full Mumford–Tate group have image GSp₆(F_p) for all p>B(F). There is no reduction condition. The exceptional locus and varying fields are excluded.",
+          "canonical_source": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "checker": "arithmetic/verify_threefold_siegel.py",
+          "artifact_hash": "sha256:804adf437fa9ba6396790ac7f7d83becf54c3ec49200e4e4a2155f59be41866d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written conditional deduction from the witnesses and the toric and tame descent tests. All arithmetic inputs retain their original review limits. No independent review or replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+              "locator": "Result and Summation and image, both tensor tests including p and the cyclotomic multiplier"
+            }
+          ]
+        },
+        {
           "id": "ARITH-SERRE-MARKED-OPEN-FOUR",
           "title": "Moving witnesses avoiding common total ramification in four cubic fields",
           "state": "proved",
@@ -180951,6 +180999,18 @@
           "kind": "verification",
           "question": "Independently audit the common factors, the cubic resolvent obstruction, the Klein four actions, the block patterns and the two discriminant specializations. Replay the quartic checker.",
           "source": "arithmetic/HECKE_KUMMER_QUARTIC.md"
+        },
+        {
+          "node": "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
+          "kind": "mathematical",
+          "question": "For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md"
+        },
+        {
+          "node": "VERIFY-ARITH-SERRE-SIEGEL",
+          "kind": "verification",
+          "question": "Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.",
+          "source": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md"
         }
       ],
       "scope_notes": [
@@ -181221,6 +181281,7 @@
         "With full Mumford–Tate group over Q, three individually rational Weierstrass points give uniform full residual image for hyperelliptic genus-three Jacobians with potential smooth curve reduction at every additive prime, all odd. There is no bound on their number or size. One mark and rational three-torsion instead force orthogonal inertia of order three at each additive q>7 in the tensor case, even at p. With all additive primes in this range and potential smooth curve reduction there, their product can be at most 474 in the unconditional sufficient test or 3159 under Dedekind ERH. Reducible three-torsion support or no common totally ramified prime q>7 in the cubic fields eliminates the cutoff. With two independent classes every additive q is 1 mod 3. Even joint splitting group S₃⁴ allows arbitrarily many shared additive primes. The unrestricted one-mark case remains open.",
         "On both full rational parameter lines all but finitely many fibres have single nodes of thickness one outside any fixed set and unramified in all four supports. On a nonempty open of marked configurations one rational Weierstrass point suffices for uniformity over a fixed number field with full Mumford–Tate group and potentially smooth curve reduction at additive places outside a fixed finite set. Two blowups at orders six and seven cover the ordering cost in truncated Vojta. Rank one or two suffices. Over Q there are dense examples with prescribed branch inertia including order seven and no rational three-torsion even after quadratic twisting. In the four-field case the witnesses can avoid common total ramification and examples avoiding any fixed list remain dense. Rank one alone and uniformity on the exceptional locus remain open.",
         "Assuming the upstream uniformity and truncated Vojta inputs, over each fixed number field unmarked hyperelliptic genus-three Jacobians with full Mumford–Tate group have uniform full residual image on a nonempty open, with no reduction conditions. The h_*/20−O(1) bound counts toric witnesses after bounded semistable extension or a moving elliptic tail. It needs only the height input and local arguments. Uniformity on the exceptional locus and unrestricted bounded-degree uniformity remain open.",
+        "Assuming truncated Vojta and the inputs to the threefold alternative, full Mumford–Tate principally polarized abelian threefolds over each fixed number field have uniform full residual image on a nonempty open of A₃ without reduction conditions. The 3hλ/4−O(1) moving-place bound uses the height input alone among these assumptions. The exceptional closed locus and uniformity over varying bounded-degree fields remain open.",
         "The Gu–Li pair gives full three-Selmer dimensions 18 and 1. Its real mirrors have three-ranks 8 and 0. Unitary averaging and a conductor sieve give mixed cubic limit 1/36 for every fixed positive nonsquare twist, using the cited v1 inputs. Higher-plane comparisons, unbounded gaps and independent review remain open.",
         "For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.",
         "Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.",
@@ -181703,7 +181764,9 @@
         "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
         "VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
         "VERIFY-ARITH-HECKE-KUMMER-431-CUBIC",
-        "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC"
+        "VERIFY-ARITH-HECKE-KUMMER-431-QUARTIC",
+        "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
+        "VERIFY-ARITH-SERRE-SIEGEL"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -538653,6 +538716,162 @@
         "next_action": "Check (6) at crossings and exchanged nodes, the top sign and moving triple in (8), and the height normalization in (9). Review the imported inputs separately."
       },
       {
+        "id": "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+        "title": "Integral Siegel charts, log cotangent and Hodge height",
+        "scope": "At neat principal level away from fixed primes the smooth projective perfect cone model in genus three has a semiabelian family, logarithmic Kodaira–Spencer, torus charts with the level-scaled character lattice and period ideals, and Hodge determinant pulled back from the ample line of the minimal compactification.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "The fixed cover and the boundary order, (2)–(6)"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Lan 2021 revision, Theorems 6.4.1.1, 7.2.4.1, 7.3.3.4 and §§3.3, 4.5, 6.2–4. Shepherd-Barron Theorems 1.1–2. Madapusi Pera Appendix A.4–7. Gunton (2.5)–(2.6). The rank-three fan and the valuation conversion are detailed in the note."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SIEGEL-CHI18",
+        "title": "Vanishing of the genus-three weight-18 form",
+        "scope": "Cléry–Faber–van der Geer §3 (2)–(3). A nonzero genus-three scalar form of weight 18 vanishes to order two on the level-one rank-one boundary.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "The fixed cover and the boundary order, (6)"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Only the cusp order from the displayed Fourier expansion is used."
+      },
+      {
+        "id": "EXT-ARITH-SERRE-SIEGEL-VOJTA",
+        "title": "Bounded-degree truncated inequality for the Siegel modification",
+        "scope": "Truncated Vojta inequality (8) on the fixed level-47 modification over F₀ at relative degree at most |Sp₆(F₄₇)/{±I}| and tolerance 1/4. The discriminant has coefficient one and each boundary place counts once.",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+            "sha256": "b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a",
+            "locator": "§1.1 Theorem A (1.1) and field enlargement in the proof of Corollary 1.1"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Checked the statement and fixed relative degree, height and discriminant normalizations. The proof of the imported preprint is assumed."
+      },
+      {
+        "id": "ARITH-SERRE-SIEGEL-CHARACTERS",
+        "title": "Exact interior character inequality for symmetric squares",
+        "scope": "For the 280 faithful Hodge triples with rational signed spectrum of order ≤30, the ceiling inequality (10) holds for every positive real argument when e>1 except for (0,0,1) and (3,3,4) of order six. Both failures are incompatible with signed tensor descent.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "source",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "Lemma (Interior character inequality)."
+          },
+          {
+            "path": "arithmetic/verify_threefold_siegel.py",
+            "sha256": "804adf437fa9ba6396790ac7f7d83becf54c3ec49200e4e4a2155f59be41866d",
+            "locator": "hodge_triples, by_blocks, weights, minimum, tensor_at_six and main"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "ARITH-SERRE-SIEGEL-CONTACT",
+        "title": "Level-one contact on the perfect cone cover",
+        "scope": "At level 47 the effective height divisor L equivalent to 4λ has local order W≥4b/9. In toric rank t>0 the first Smith entry in semistability ramification m satisfies t d₁≤mb for the level-one contact b.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "claim",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "The fixed cover and the boundary order, (2)–(6)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SERRE-SIEGEL-DISCREPANCY",
+        "title": "Fixed modification for ramification of a symplectic marking",
+        "scope": "In base valuation units, off fixed exclusions, 1−1/e plus a boundary indicator divided by e is at most the relative log Jacobian order plus 3W/4 plus the indicator of a toric or order-six witness. The semistable case works on the original level model.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "claim",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "A modification for finite inertia, (7), (9)–(10), Boundary and Interior"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
+        "title": "Uniformity on the exceptional locus of the Siegel open",
+        "scope": "For a fixed number field F, exclude the tensor on the exceptional closed locus of the Siegel open for full Mumford–Tate principally polarized abelian threefolds, with no reduction condition.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "gap",
+        "status": "open",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "Scope and verification"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "evidence_type": "open_problem",
+        "next_action": "Separate special subvarieties and seek height or local tests on remaining components. The ambient truncated inequality may exclude a whole component."
+      },
+      {
+        "id": "VERIFY-ARITH-SERRE-SIEGEL",
+        "title": "Review Siegel moving witnesses and conditional uniformity",
+        "scope": "Independently audit the Siegel cover, period lattice and χ₁₈ orders, finite descent, the two log Jacobian estimates and the height inequality. Replay the character check and verify both tests at the residual prime.",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "kind": "gap",
+        "status": "open",
+        "sources": [
+          {
+            "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+            "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+            "locator": "Scope and verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "evidence_type": "verification_obligation",
+        "next_action": "Check the level scaling and the two uses of signs. Audit the fixed-locus lifts and principalization inequalities at all crossings, then the cancellation of the field term."
+      },
+      {
         "id": "EXT-ZHENG-GROSS-KOBLITZ",
         "title": "Gross–Koblitz for the rotated multiplicative indices",
         "scope": "Robert, Theorem 4, pp. 168–169. For q=s^r and 0≤m<q−1 the negative Gauss sum with inverse Teichmüller exponent m equals π to the base-s digit sum times the product of Morita gamma values at the cyclic rotations divided by q−1, for the matching additive character and π^(s−1)=−s.",
@@ -836213,6 +836432,83 @@
         ]
       },
       {
+        "id": "RULE-ARITH-SERRE-SIEGEL-CONTACT",
+        "premises": [
+          "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+          "EXT-ARITH-SERRE-SIEGEL-CHI18",
+          "EXT-ARITH-SERRE-FINITE-MONODROMY",
+          "EXT-ARITH-SERRE-COMPONENTS"
+        ],
+        "conclusion": "ARITH-SERRE-SIEGEL-CONTACT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+          "locator": "The fixed cover and the boundary order, (2)–(6)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SIEGEL-DISCREPANCY",
+        "premises": [
+          "ARITH-SERRE-SIEGEL-CONTACT",
+          "ARITH-SERRE-SIEGEL-CHARACTERS",
+          "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+          "EXT-ARITH-SERRE-FINITE-MONODROMY",
+          "EXT-ARITH-SERRE-SEMISTABILITY",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "ARITH-SERRE-SIEGEL-DISCREPANCY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+          "locator": "A modification for finite inertia, (7), (9)–(10), Boundary and Interior"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SIEGEL-WITNESSES",
+        "premises": [
+          "ARITH-SERRE-SIEGEL-DISCREPANCY",
+          "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+          "EXT-ARITH-SERRE-SIEGEL-VOJTA"
+        ],
+        "conclusion": "ARITH-SERRE-SIEGEL-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+          "locator": "Result (1), Cost over the field of a marking (7)–(8), Summation and image through Northcott"
+        },
+        "assumptions": [
+          "Truncated Vojta inequality (8) on the fixed level-47 modification over F₀ at relative degree at most |Sp₆(F₄₇)/{±I}| and tolerance 1/4"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-SERRE-SIEGEL-OPEN",
+        "premises": [
+          "ARITH-SERRE-SIEGEL-WITNESSES",
+          "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+          "ARITH-SERRE-TORIC-RANK",
+          "ARITH-SERRE-INERTIA-TYPES",
+          "ARITH-SERRE-TAME-DESCENT"
+        ],
+        "conclusion": "ARITH-SERRE-SIEGEL-OPEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+          "locator": "Result and Summation and image, both tensor tests including p and the cyclotomic multiplier"
+        },
+        "assumptions": [
+          "Truncated Vojta inequality (8) on the fixed level-47 modification over F₀ at relative degree at most |Sp₆(F₄₇)/{±I}| and tolerance 1/4",
+          "Uniform endomorphism-ring input in dimension six over bounded-degree number fields as in the threefold alternative"
+        ]
+      },
+      {
         "id": "RULE-ARITH-SERRE-MARKED-OPEN-FOUR",
         "premises": [
           "ARITH-SERRE-MARKED-OPEN",
@@ -904029,6 +904325,15 @@
                 "ARITH-SERRE-UNMARKED-INTERIOR",
                 "ARITH-SERRE-UNMARKED-DISCREPANCY"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "A modification for finite inertia, Theorem 1.10 on the product including the boundary ideal",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+                "ARITH-SERRE-SIEGEL-DISCREPANCY"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -948449,6 +948754,15 @@
                 "EXT-ARITH-SERRE-TRUNCATED-VOJTA",
                 "ARITH-SERRE-UNMARKED-WITNESSES"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "Cost over the field of a marking, (8) and extension from the point field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-VOJTA",
+                "ARITH-SERRE-SIEGEL-WITNESSES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -949871,7 +950185,8 @@
           "title": "Arithmetic compactifications of PEL-type Shimura varieties",
           "citation": "K.-W. Lan, Harvard dissertation, revision of 14 March 2021.",
           "urls": [
-            "https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision.pdf"
+            "https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision.pdf",
+            "https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision-dense.pdf"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -949884,6 +950199,16 @@
               ],
               "locator": "§3.3.1, Theorems 6.4.1.1 and 7.3.3.4 and Proposition 7.3.1.4",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "The fixed cover and the boundary order, §§3.3, 4.5, 6.2–4 and Theorems 6.4.1.1, 7.2.4.1, 7.3.3.4. Boundary descent.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+                "ARITH-SERRE-SIEGEL-CONTACT",
+                "ARITH-SERRE-SIEGEL-DISCREPANCY"
+              ]
             }
           ]
         },
@@ -979417,6 +979742,15 @@
               "nodes": [
                 "ARITH-SERRE-UNMARKED-OPEN"
               ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "Scope and verification, Conjecture 8.1 on p. 19",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-SIEGEL-OPEN",
+                "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -980026,6 +980360,15 @@
                 "ARITH-SERRE-TAME-DESCENT"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "The fixed cover and the boundary order, (2.5)–(2.6), (2.22) and Proposition 2.27",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+                "ARITH-SERRE-SIEGEL-CONTACT"
+              ]
             }
           ],
           "verification_basis": "Checked the positive cyclotomic weight convention and the semistable Tate-module statement, including general semistable reduction. Inspected PDF SHA-256 711252b9aff015d2c8bd1f93c27e29bb0bdb6427e97f3bad9781ac513514e922. Read Example 3.4, including the convention dual to cohomology. Checked the semistable identity component, period lattice, monodromy cokernel, finite flat equivalence, maximal submodule and finite-level quotient.",
@@ -985160,6 +985503,78 @@
               "nodes": [
                 "EXT-ARITH-HODGE-STRONG-TORELLI",
                 "ARITH-G6-TWO-EXCESS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-SHEPHERD-BARRON-PERFECT",
+          "title": "Perfect forms and the moduli space of abelian varieties",
+          "citation": "N. I. Shepherd-Barron, arXiv:math/0502362v1, Theorems 1.1 and 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0502362#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "The fixed cover and the boundary order, perfect cone admissibility and relative ampleness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+                "ARITH-SERRE-SIEGEL-CONTACT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-AVA-LEVEL-VOJTA",
+          "title": "Level structures on abelian varieties and Vojta’s conjecture",
+          "citation": "D. Abramovich and A. Várilly-Alvarado, appendix by K. Madapusi Pera, arXiv:1604.04571v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1604.04571",
+            "https://arxiv.org/pdf/1604.04571#page=20"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "Result, comparison with Theorem A and §4",
+              "role": "context",
+              "nodes": [
+                "ARITH-SERRE-SIEGEL-OPEN"
+              ]
+            },
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "The fixed cover and the boundary order, Appendix A.4–A.7 and (A.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+                "ARITH-SERRE-SIEGEL-CONTACT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SERRE-CFG-CHI18",
+          "title": "Concomitants of ternary quartics and vector-valued Siegel and Teichmüller modular forms of genus three",
+          "citation": "F. Cléry, C. Faber and G. van der Geer, arXiv:1908.04248v2, §3.",
+          "urls": [
+            "https://arxiv.org/pdf/1908.04248#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+              "locator": "The fixed cover and the boundary order, (2)–(3) on p. 5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SERRE-SIEGEL-CHI18",
+                "ARITH-SERRE-SIEGEL-CONTACT"
               ]
             }
           ]
@@ -1354328,6 +1354743,74 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ABELIAN_THREEFOLD_SIEGEL_UNIFORMITY.md",
+          "sha256": "4f6ee093912c1ea94bead77abacd41c6f564c1831c9f1b83093bfb970e44b33e",
+          "role": "proof",
+          "claims": [
+            "ARITH-SERRE-SIEGEL-CHARACTERS",
+            "ARITH-SERRE-SIEGEL-CONTACT",
+            "ARITH-SERRE-SIEGEL-DISCREPANCY",
+            "ARITH-SERRE-SIEGEL-WITNESSES",
+            "ARITH-SERRE-SIEGEL-OPEN"
+          ],
+          "dependencies": [
+            "EXT-ARITH-SERRE-SIEGEL-TOROIDAL",
+            "EXT-ARITH-SERRE-SIEGEL-CHI18",
+            "EXT-ARITH-SERRE-SIEGEL-VOJTA",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EXT-ARITH-SERRE-FINITE-MONODROMY",
+            "EXT-ARITH-SERRE-SEMISTABILITY",
+            "EXT-ARITH-SERRE-COMPONENTS",
+            "ARITH-SERRE-THREEFOLD-ALTERNATIVE",
+            "ARITH-SERRE-TORIC-RANK",
+            "ARITH-SERRE-INERTIA-TYPES",
+            "ARITH-SERRE-TAME-DESCENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-SERRE-SIEGEL-EXCEPTIONAL",
+            "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
+            "VERIFY-ARITH-SERRE-SIEGEL"
+          ],
+          "explanation": "Rank-one cusp orders and log discrepancies pay marking-field costs except at moving local witnesses. The conditional conclusion concerns a fixed field and a nonempty open of A₃.",
+          "statements": [
+            {
+              "locator": "Theorem (Moving places on Siegel moduli and uniform image).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Moving places on Siegel moduli and uniform image).",
+              "nodes": [
+                "ARITH-SERRE-SIEGEL-WITNESSES",
+                "ARITH-SERRE-SIEGEL-OPEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Interior character inequality).",
+              "kind": "lemma",
+              "line": 411,
+              "title": "Lemma (Interior character inequality).",
+              "nodes": [
+                "ARITH-SERRE-SIEGEL-CHARACTERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_threefold_siegel.py",
+          "sha256": "804adf437fa9ba6396790ac7f7d83becf54c3ec49200e4e4a2155f59be41866d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-SERRE-SIEGEL-CHARACTERS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-SERRE-SIEGEL"
+          ],
+          "explanation": "Exhaustive exact integer and rational character enumeration with a second cyclotomic construction, an intermediate-breakpoint failure and tensor controls.",
+          "statements": []
         }
       ]
     },
