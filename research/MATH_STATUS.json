@@ -181406,7 +181406,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "A plane inside a larger Selmer group, (1)–(3)"
             }
           ]
@@ -181430,7 +181430,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
             }
           ]
@@ -181454,7 +181454,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "The full theta test and the limit of the comparison, (9)"
             }
           ]
@@ -181478,7 +181478,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "The full theta test and the limit of the comparison, (10)"
             }
           ]
@@ -181504,7 +181504,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "Exact examples and Replay and local checks"
             }
           ]
@@ -181528,7 +181528,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "Two cubic characters at the prime three, (11)–(15) and Which determinant character"
             }
           ]
@@ -181554,7 +181554,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "Recovering the modular digit from sixteen products, (16)–(17) and Replay and local checks"
             }
           ]
@@ -181580,7 +181580,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "Which determinant character, Exhaustive sign test through 310051 and Replay and local checks"
             }
           ]
@@ -181604,8 +181604,37 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "A Pfaffian at arbitrary mixed nullity, (18)–(21)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-DERIVED",
+          "title": "A derived Pfaffian detects the first possible theta digit at odd mixed nullity",
+          "state": "proved",
+          "scope": "For squarefree n>0 with n≡7 mod 12 and k=2m+1, C_σ=[z^(m+1)]P_σ is independent of the extension of the strict pairing at 27. C_σ/u is basis independent. Its nonvanishing is equivalent to dim D₉=k+1 and D₂₇=0, hence to v₃(c(−n))=r+m+1. Both kernel restrictions must have rank k−1 and their radical lines must pair nontrivially by (23). At k=1, C_σ=λq. Higher coefficients can depend on the extension.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof via the restriction to D₉. The theta comparison uses the CM order formula and the accepted corank-zero converse. Internal symbolic matching check for all odd k≤r≤6 in (26), separate from the 472 tests of (18). The sign of a nonzero theta digit remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
+              "locator": "A derived Pfaffian at odd mixed nullity, (22)–(26)"
+            },
+            {
+              "path": "arithmetic/HECKE_TATE_FOURTEEN_TWISTS.md",
+              "sha256": "df8c91f6a8beb755453b3b22d671b45eac5833d29c7a9d537633705cda94e89c",
+              "locator": "Strict sequences (2), pullback and quotient (4)–(5) with local conditions before the rank-one specialization"
             }
           ]
         },
@@ -181631,7 +181660,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+              "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
               "locator": "Testing the moving digit and Rank-three coverage and the two higher digits"
             }
           ]
@@ -184068,9 +184097,15 @@
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN",
+          "kind": "mathematical",
+          "question": "For squarefree n>0 with n≡7 mod 12, mixed nullity k=2m+1≥3 and v₃(c(−n))=r+m+1, does c(−n)/3^(r+m+1)≡u⁻¹[z^(m+1)]P_σ(z) mod 3? The valuation criterion gives equality of the squares.",
+          "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
           "kind": "verification",
-          "question": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests.",
+          "question": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests. Audit (25) on the hyperplane in D₉ and the cofactor signs in (26). Replay the symbolic check.",
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         },
         {
@@ -184437,7 +184472,7 @@
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
         "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
         "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.",
-        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. At even mixed nullity the first possible theta digit is nonzero exactly when both kernel restrictions are nondegenerate. The signed Pfaffian congruence holds at nullity at least three. It agrees at 472 tested twists of three-ranks two to four and remains open in general.",
+        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. At even mixed nullity the first possible theta digit is nonzero exactly when both kernel restrictions are nondegenerate. For odd nullity k=2m+1 the derived coefficient [z^(m+1)]P_σ detects valuation r+m+1 independently of the extension. The earlier signed congruence (18) holds at nullity at least three and agrees at 472 tested twists. The general nonzero signs remain open.",
         "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
@@ -184906,6 +184941,7 @@
         "VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS",
         "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
         "GAP-ARITH-HECKE-THETA-HIGHER-PFAFFIAN",
+        "GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN",
         "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
         "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
         "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
@@ -546582,7 +546618,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
             "locator": "The signed scalar by cyclotomic specialization, (5)–(6). Mazur–Wiles, Chapter 1 §2 Proposition 1, §§6,9, pp. 191–194, 205–207, 214. Göttingen scan SHA-256 4cb3aa5017548e342a221724c3c5d38c3f19721053ccbbdd8a20bb3e0ba463d9."
           }
         ]
@@ -546600,7 +546636,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
             "locator": "The full theta test, proof of (9). Burungale–Flach v3, Theorem 1.1 and Corollary 2 with proof and CM observation, pp. 2, 4–5. PDF SHA-256 99f26d0fceadc3f3cca1740adef3c0fa5d823b21ed49cb824295ac0542722f9a."
           }
         ]
@@ -546707,7 +546743,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
             "locator": "Open signed comparison after (10) and the restriction criterion (16)"
           }
         ],
@@ -546748,16 +546784,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
             "locator": "A Pfaffian at arbitrary mixed nullity, (18)–(21)"
           }
         ],
         "gap_kind": "mathematical"
       },
       {
-        "id": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
-        "title": "Audit the higher-rank comparison",
-        "scope": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests.",
+        "id": "GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN",
+        "title": "Sign of the derived Pfaffian at higher odd nullity",
+        "scope": "For squarefree n>0 with n≡7 mod 12, mixed nullity k=2m+1≥3 and v₃(c(−n))=r+m+1, does c(−n)/3^(r+m+1)≡u⁻¹[z^(m+1)]P_σ(z) mod 3? The valuation criterion gives equality of the squares.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -546766,8 +546802,26 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
-            "locator": "(1)–(21), Exact examples and Replay and local checks"
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
+            "locator": "Open question (Sign at higher odd nullity) after (26)"
+          }
+        ],
+        "gap_kind": "mathematical"
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
+        "title": "Audit the higher-rank comparison",
+        "scope": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests. Audit (25) on the hyperplane in D₉ and the cofactor signs in (26). Replay the symbolic check.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+            "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
+            "locator": "(1)–(26), Exact examples and Replay and local checks"
           }
         ],
         "gap_kind": "verification"
@@ -846780,7 +846834,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "A plane inside a larger Selmer group, (1)–(3)"
         }
       },
@@ -846798,7 +846852,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
         }
       },
@@ -846816,7 +846870,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "The full theta test and the limit of the comparison, (9)"
         }
       },
@@ -846832,7 +846886,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "The full theta test and the limit of the comparison, (10)"
         }
       },
@@ -846849,7 +846903,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "Exact examples and Replay and local checks"
         }
       },
@@ -846868,7 +846922,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "Two cubic characters at the prime three, (11)–(15) and Which determinant character"
         }
       },
@@ -846888,7 +846942,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "Recovering the modular digit from sixteen products, (16)–(17) and Replay and local checks"
         }
       },
@@ -846906,7 +846960,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "Which determinant character, Exhaustive sign test through 310051 and Replay and local checks"
         }
       },
@@ -846931,8 +846985,33 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "A Pfaffian at arbitrary mixed nullity, (18)–(21)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-DERIVED",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-PFAFFIAN",
+          "ARITH-HECKE-THETA-HIGHER-DESCENT",
+          "ARITH-HECKE-THETA-HIGHER-SCALAR",
+          "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-CASSELS-TATE-REDUCED-THREE-PRIMARY-PERFECT",
+          "ARITH-HECKE-THETA-TATE-NORMALIZATION",
+          "EXT-ARITH-HECKE-THETA-HIGHER-NEKOVAR",
+          "EXT-ARITH-HECKE-THETA-HIGHER-CM-RANK-ZERO",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-DERIVED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
+          "locator": "A derived Pfaffian at odd mixed nullity, (22)–(26)"
         }
       },
       {
@@ -846949,7 +847028,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "locator": "Testing the moving digit and Rank-three coverage and the two higher digits"
         }
       },
@@ -1364369,7 +1364448,7 @@
         },
         {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "a0e6bb5eb542bb3fe2d9ac0515309af7db4b0fa68bd78a9be7c8d3a07d7b0c3e",
+          "sha256": "10c5ee17212f4f648f4a698d7427f901a98d34ff5b1a220380c0f82a7ffbaae0",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THETA-HIGHER-DESCENT",
@@ -1364381,6 +1364460,7 @@
             "ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
             "ARITH-HECKE-THETA-HIGHER-CENSUS",
             "ARITH-HECKE-THETA-HIGHER-PFAFFIAN",
+            "ARITH-HECKE-THETA-HIGHER-DERIVED",
             "ARITH-HECKE-THETA-HIGHER-PFAFFIAN-TESTS"
           ],
           "dependencies": [
@@ -1364410,14 +1364490,15 @@
           "gaps": [
             "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
             "GAP-ARITH-HECKE-THETA-HIGHER-PFAFFIAN",
+            "GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN",
             "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS"
           ],
-          "explanation": "Mixed radical, signed specialization, theta elementary divisors, cubic reciprocity, modular restriction criterion, Pfaffian conjecture, kernel theorem and finite tests.",
+          "explanation": "Mixed radical, signed specialization, theta elementary divisors, cubic reciprocity, modular restriction criterion, signed Pfaffian conjecture, even and odd valuation criteria and finite tests.",
           "statements": [
             {
               "locator": "Theorem (Descent at mixed nullity one).",
               "kind": "theorem",
-              "line": 89,
+              "line": 95,
               "title": "Theorem (Descent at mixed nullity one).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-DESCENT"
@@ -1364427,7 +1364508,7 @@
             {
               "locator": "Theorem (Signed scalar).",
               "kind": "theorem",
-              "line": 181,
+              "line": 187,
               "title": "Theorem (Signed scalar).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-SCALAR"
@@ -1364437,7 +1364518,7 @@
             {
               "locator": "Theorem (Elementary divisors from the coefficient).",
               "kind": "theorem",
-              "line": 374,
+              "line": 380,
               "title": "Theorem (Elementary divisors from the coefficient).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-DIVISORS"
@@ -1364447,7 +1364528,7 @@
             {
               "locator": "Theorem (Reciprocity and the two Artin subquotients).",
               "kind": "theorem",
-              "line": 475,
+              "line": 481,
               "title": "Theorem (Reciprocity and the two Artin subquotients).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-RECIPROCITY"
@@ -1364457,7 +1364538,7 @@
             {
               "locator": "Theorem (Restriction to mixed nullity one).",
               "kind": "theorem",
-              "line": 681,
+              "line": 687,
               "title": "Theorem (Restriction to mixed nullity one).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-INTERPOLATION"
@@ -1364467,7 +1364548,7 @@
             {
               "locator": "Conjecture (Signed Pfaffian correction).",
               "kind": "conjecture",
-              "line": 805,
+              "line": 811,
               "title": "Conjecture (Signed Pfaffian correction).",
               "nodes": [
                 "GAP-ARITH-HECKE-THETA-HIGHER-PFAFFIAN"
@@ -1364477,10 +1364558,30 @@
             {
               "locator": "Theorem (Pfaffian and the two kernels).",
               "kind": "theorem",
-              "line": 821,
+              "line": 827,
               "title": "Theorem (Pfaffian and the two kernels).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-PFAFFIAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Derived Pfaffian).",
+              "kind": "theorem",
+              "line": 956,
+              "title": "Theorem (Derived Pfaffian).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-DERIVED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Sign at higher odd nullity).",
+              "kind": "open question",
+              "line": 1109,
+              "title": "Open question (Sign at higher odd nullity).",
+              "nodes": [
+                "GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN"
               ],
               "mapping_kind": "exact-statement"
             }

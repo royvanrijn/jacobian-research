@@ -23,6 +23,12 @@ we determine exactly when its two sides vanish. The [finite tests](#testing-the-
 agree at 472 twists, including all rank-three indices through
 \(120000000\) and ten rank-four examples. The full sign remains open.
 
+The [derived Pfaffian](#a-derived-pfaffian-at-odd-mixed-nullity)
+uses the strict pairing at 27. For every odd mixed nullity \(2m+1\)
+its coefficient of degree \(m+1\) detects whether the theta valuation
+attains \(r+m+1\). Together with (20) this gives a valuation test at
+every nullity. The comparison of nonzero signs is separate.
+
 The relevant rank is the **nullity of the mixed pairing**. If it is one,
 only a plane survives to nine, even when three-Selmer has dimension \(2r\).
 There are two ways to determine what happens to the plane.
@@ -929,6 +935,187 @@ Neither the square in [Nekovář, Proposition 7.1](sources/nekovar-class-numbers
 nor the resulting order formula distinguishes the two signs at
 a nonzero leading digit. \(\square\)
 
+## A derived Pfaffian at odd mixed nullity
+
+Keep the family and conventions of (1). Suppose \(k=2m+1\), and
+write \(d=m+1\). Alternation gives \(\dim D_9(A)\ge2d=k+1\).
+At that minimum, \(U\) is a hyperplane in \(D_9(A)\). Thus knowing the
+next alternating pairing with one argument in \(U\) determines the
+entire pairing. This is why a single strict pairing at 27 suffices.
+
+For \(a\in U,\ c\in V\), let \(\sigma(a,c)\) be the strict pairing
+for \(I\to P_{27}\to P_9\) on a strict nine-lift of \(a\) against
+\(c\), with the identification and sign of (2). Take **any** extension
+\(\widetilde\sigma\) to a bilinear form on \(X\times Y\). Set
+\[
+ B_0=\begin{pmatrix}0&M\\-M^t&N\end{pmatrix},\qquad
+ B_1=\begin{pmatrix}H'&\widetilde\sigma\\
+                     -\widetilde\sigma^t&0\end{pmatrix},\qquad
+ P_\sigma(z)=(-1)^{\binom r2}\operatorname{Pf}(B_0+zB_1).
+\]
+
+**Theorem (Derived Pfaffian).**
+The coefficients below degree \(d\) vanish. The coefficient
+\(C_\sigma=[z^d]P_\sigma\) is independent of the extension, and
+\(C_\sigma/u\) is independent of the bases. With the order and
+converse inputs of (19)–(20),
+\[
+ \boxed{\quad v_3(\mathfrak c_n)=r+d
+ \ \Longleftrightarrow\ C_\sigma\ne0
+ \ \Longleftrightarrow\ \bigl(\dim D_9(A)=2d\ \text{and}\ D_{27}(A)=0\bigr) .\quad}   \tag{22}
+\]
+The equivalence between the Pfaffian and the two Selmer conditions
+uses only descent.
+
+At **nullity three**, the valuation is \(r+2\) exactly when
+\(H'|_U,N|_V\) both have rank two and, for generators \(a,c\) of
+their respective radical lines,
+\[
+       \sigma(a,c)+aH'b^t\ne0,\qquad bM=-cN .                     \tag{23}
+\]
+Otherwise \(3^{r+3}\mid\mathfrak c_n\). In general replace rank two
+by rank \(k-1\) and use the same test. At **nullity one** one recovers
+the signed scalar including the correction,
+\[
+ C_\sigma=\lambda q((a,0),(b,c)),\qquad
+ C_\sigma/u=S_n/3^{r+1}+\rho_n\pmod3 .                            \tag{24}
+\]
+
+*Proof.* First check the domain of the strict pairing. At nine the
+strict left kernel is \(U\) by the mixed block comparison, so every
+\(a\in U\) has a strict lift. Two lifts differ by an embedded
+\(x\in X\) by exactness with local conditions. Pulling the strict
+27-sequence back along \(I\hookrightarrow P_9\) gives the strict
+nine-sequence (the middle subgroup is \(3P_{27}\)). Thus changing
+the lift changes the entry by \(xMc^t=0\). Bilinearity upstairs now
+gives a bilinear form on \(U\times V\), without a linear choice of
+lifts.
+
+Put \(D=D_9(A)=\operatorname{rad}B_0\). As in (2), on \(D\) the
+pairing \(q(v,w)=\langle\widetilde v,w\rangle_A\) is independent of
+the nine-lift, alternating and has radical \(D_{27}(A)\). Indeed the
+first pairing kills \(w\) on any change of lift, and one can write
+\(q(v,w)=3\langle\widetilde v,\widetilde w\rangle_A\) on the images
+in \(\Sha\). Testing all lifts uses all of nine-Selmer in
+[Morgan–Smith, Theorem 1.3 and Example 1.4](sources/morgan-smith-cassels-tate-2103.08530v3.pdf#page=5)
+for \(A[3]\to A[27]\to A[9]\).
+
+For \(a\in U\) use the strict lift and let \((b,c)\in D\). Then
+\[
+ q((a,0),(b,c))=aH'b^t+\sigma(a,c)
+               =B_1((a,0),(b,c)).                                \tag{25}
+\]
+In fact the image of the lift under \(\phi\) is \((a,0)\) on \(A'\)
+and \(\widehat\phi\) takes \((b,0)\) back to \((b,0)\) on \(A\).
+This gives the first term by adjointness. For the other term apply
+Theorem 1.3(ii) to the two maps of
+[exact sequences (4)](HECKE_TATE_FOURTEEN_TWISTS.md#why-the-scalar-tests-the-whole-plane).
+The inverse image of \(P_9\) in \(A[27]\) has quotient \(P_{27}\)
+by \(J\), and the Weil pairing identifies the \(J\)-test on \(A[3]\)
+with the pullback of a test on \(I=A[3]/J\). At three the middle
+local condition is the image from \(J\), killed in the strict quotient.
+Away from three the unramified and ramified-sign checks there apply
+unchanged. Neither \((b,0)\) nor \((0,c)\) need belong to \(D\)
+separately. We split the test against a **fixed** lift in nine-Selmer.
+
+Write \(\dim D=2e=k+\dim\operatorname{rad}(N|_V)\) by the exact
+sequence in the proof of (20). Thus \(e\ge d\). Choose a basis of a
+complement \(W\) followed by a basis of \(D\), with row change matrix
+\(T\). Every matching must cover all \(2e\) radical indices by
+positive-degree entries. At degree \(e\) those entries pair the
+radical indices among themselves. Hence
+\[
+ [z^j]P_\sigma=0\ (j<e),\qquad
+ (\det T)[z^e]P_\sigma=(-1)^{\binom r2}
+       \operatorname{Pf}(B_0|_W)\operatorname{Pf}(B_1|_D).
+\]
+The first factor after the sign is nonzero. If \(e>d\) then
+\(C_\sigma=0\), and we need no comparison on the remaining pairs.
+If \(e=d\), (25) gives \(B_1|_D=q\),
+since their difference descends to an alternating form on the line
+\(D/U\). This proves extension independence and the descent
+equivalence in (22). Under changes of the original \(X,Y\) bases we
+can transport the extension, so \(C_\sigma\) transforms by the same
+two determinants as \(u\).
+
+For \(\mathfrak c_n\ne0\) the order calculation in (19) gives
+\(v_3(\mathfrak c_n)\ge r+e\), with equality exactly for \(D_{27}(A)=0\).
+Conversely \(D_{27}(A)=0\) excludes any divisible Selmer direction,
+so the accepted corank-zero converse gives nonvanishing as in (20).
+This proves (22), including the zero case. At equality the group on
+\(A\) is \(\Sha(A)[3^\infty]\simeq C_3^{2r-2d}\oplus C_9^{2d}\).
+
+Now \(e=d\) means exactly that \(N|_V\) has a radical line. Lift
+its generator \(c\) to \((b,c)\in D\) by solving \(bM=-cN\).
+On \(U\) the pairing is \(H'|_U\). Adjoining one vector can remove
+at most one radical direction, and removes it precisely if the
+radical is a line pairing nontrivially with the new vector. Indeed
+the kernel on that radical of evaluation at the new vector survives,
+and in the line case a nonzero evaluation forces every radical vector
+of the enlarged form to lie in \(U\) and then to vanish. This proves
+(23) by (25). Adding an element of \(U\) to \(b\) has no effect, and
+rescaling either generator preserves nonvanishing.
+
+Finally for \(k=1\), the linear term comes from either the original
+linear term of \(P\) or one perturbed mixed entry in the determinant.
+Thus
+\[
+ C_\sigma=[z]P+\operatorname{tr}(\operatorname{adj}(M)\widetilde\sigma)
+ =\lambda aH'b^t+\lambda\sigma(a,c)
+\]
+by (15) and \(\operatorname{adj}M=\lambda c^ta\). This includes
+\(r=1\) with the empty minor equal to one. Apply (4) to get (24).
+\(\square\)
+
+### The coefficient in kernel bases
+
+In bases with \(M=\operatorname{diag}(I_s,0_k)\), \(s=r-k\), let
+\(X_0,Y_0\) denote the first \(s\) coordinates on each side. Put
+\(E=H'|_U,\ F=N|_V,\ G=H'_{U,X_0},\ L=N_{Y_0,V}\) and write
+\(\Sigma\) for the matrix of \(\sigma\). For odd alternating \(E\)
+write \(\eta(E)_i=(-1)^{i+1}\operatorname{Pf}(E_{\widehat i})\)
+as a row, deleting row and column \(i\). Then
+\[
+ \boxed{\quad C_\sigma=(-1)^m\eta(E)(\Sigma+GL)\eta(F)^t .\quad}    \tag{26}
+\]
+In particular at \(k=3\) take the **negative** of the contraction
+with \(\eta(E)=(E_{23},-E_{13},E_{12})\) and similarly for \(F\).
+If \(r=k=3\) the \(GL\) term is absent.
+
+To see the sign, order the blocks \(X_0,Y_0,U,V\), a permutation of
+sign \((-1)^{sk}\). Replace each row vector \(c\) of the \(V\) basis
+by its sum with \(cL^t\) in \(X_0\), making the same change on
+columns. This shear kills the constant \(V,Y_0\) block and gives
+\(\Sigma+GL\) in the linear \(U,V\) block. The \(k\) indices of
+\(U\) all require positive degree. At degree \(m+1\) exactly \(m\)
+pairs lie inside \(U\), leaving one positive pair from \(U\) to
+\(V\) since \(V\) is odd and has no constant edges to the complement.
+The complement contributes \((-1)^{\binom s2}\) and the edge from
+\(i\) to \(k+j\) within \(U,V\) has Pfaffian sign
+\((-1)^{i+k+j+1}=(-1)^{i+j}\). Together with the normalization,
+\(\binom r2+sk+\binom s2\equiv m\bmod2\). This gives (26).
+
+Higher coefficients can depend on the extension. For the
+[example \(n=124231\)](#exact-examples), \(a=(1,0),\,c=(0,1)\)
+and \(\sigma(a,c)=1\). The extensions
+\(\widetilde\sigma_\xi=\left(\begin{smallmatrix}\xi&1\\0&1\end{smallmatrix}\right)\)
+give
+\[
+ P_{\sigma,\xi}(z)=\det(M+z\widetilde\sigma_\xi)-zH'_{12}N_{12}
+                =2z+\xi z^2\quad\text{over }\mathbf F_3 .
+\]
+Thus even on an actual twist one cannot attach the entire polynomial
+to the strict pairing without further choices.
+
+**Open question (Sign at higher odd nullity).**
+For \(k=2m+1\ge3\), is
+\(\mathfrak c_n/3^{r+m+1}\equiv C_\sigma/u\bmod3\) when the digit
+is nonzero? Equation (22) gives equality of the squares and settles
+the zero digit. Here \(v_3(S_n)\ge r+k>r+m+1\), and (18) compares
+only an earlier digit. At \(k=1\) the proposed equality is exactly
+the open comparison after (10) by (24). The 472 tests of (18)
+include no \(k=3\) cases.
+
 ## Exact examples
 
 Use triples \([A_0,U,V]\) for \((U+V\sqrt D)/2\) of norm \(A_0^3\)
@@ -1182,6 +1369,45 @@ Changing the first norm witness, a radical vector, a rational point or
 removing the local correction caused the corresponding check to fail.
 The extended checker also rejected reversing the split-prime difference,
 using the different instead of its inverse, and reversing the product sign.
+
+### Symbolic check of the derived coefficient
+
+The following check uses the matching expansion from the existing
+checker with independent indeterminates for every upper entry of
+\(H',N\) and every entry of \(\widetilde\sigma\). In adapted bases
+the bottom right \(k\)-square block of
+\(\widetilde\sigma+H'MN\) is \(\Sigma+GL\). Run from the repository
+root with PARI/GP 2.15.4.
+
+~~~sh
+{
+  sed -n '/^pfaff(B)=/,/^};/p' research/arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp
+  cat <<'GP'
+alt(t,r)=my(A=matrix(r,r,i,j,if(i<j,eval(Str(t,i,j))))); A-A~;
+cof(A)={
+  my(k=matsize(A)[1]);
+  vector(k,i,my(J=select(j->j!=i,[1..k])); (-1)^(i+1)*pfaff(vecextract(A,J,J)))
+};
+test(r,k)={
+  my(s=r-k,d=(k+1)/2,J=[s+1..r],H=alt("hh",r),N=alt("nn",r));
+  my(S=matrix(r,r,i,j,eval(Str("ss",i,j))),M=matdiagonal(vector(r,i,i<=s)),W=M+z*S);
+  my(P=(-1)^(r*(r-1)/2)*pfaff(matconcat([z*H,W;-W~,N])));
+  my(a=cof(vecextract(H,J,J)),c=cof(vecextract(N,J,J)));
+  my(L=(-1)^(d-1)*a*vecextract(S+H*M*N,J,J)*c~);
+  for(j=0,d,if(polcoef(P,j,z)!=if(j==d,L,0),error([r,k,j])))
+};
+iferr(for(r=1,6,forstep(k=1,r,2,test(r,k))),E,print(E);quit(1));
+print("12 symbolic cases passed")
+GP
+} | gp -qf -s 512M
+~~~
+
+All twelve cases with \(1\le r\le6\) and odd \(1\le k\le r\)
+passed over the integer polynomial ring. Reversing the sign of \(GL\)
+failed at \((r,k)=(4,3)\), and dropping \((-1)^m\) failed at \((3,3)\).
+This checks the algebra of (26) and the lower zeros in these sizes.
+It supplies no arithmetic twist of mixed nullity three and does not
+test the sign of the theta digit.
 
 ### Rank-three coverage and the two higher digits
 
