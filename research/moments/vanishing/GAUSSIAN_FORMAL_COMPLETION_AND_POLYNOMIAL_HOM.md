@@ -79,12 +79,26 @@ one. Moreover t*K_P=K_P. If h in K_P, write h=t*h_1 using (6). Then
 t*Phi_P(h_1)=Phi_P(h)=0, and multiplication by t is injective on A[[t]],
 so h_1 also belongs to K_P. Conversely every submodule N with tN=N maps
 to zero: its image lies in every t^k A[[t]]. Thus K_P is the largest
-t-surjective submodule of H_P. Multiplication by t need not be injective
-on K_P; punctual modules at the origin must not be discarded.
+t-surjective submodule of H_P.
 
-The actual image is H_P/K_P and is t-adically separated. This is a structural
-description, not an implemented algorithm for the infinite intersection.
-Computing this infinite intersection is a separate algorithmic problem.
+For this exact Gaussian source multiplication by t is also **injective**.
+Indeed take the cochain Koszul complex of the commuting spatial operators
+on V, with H_P in top cohomological degree n. Modulo t it is the tensor
+product over A of the one-variable two-term complexes for partial_i-X_i.
+Each splits over A as a contractible complex plus A in degree one:
+the operator is injective by the leading term and the constant section
+splits the Wick quotient. Thus the reduced complex has zero cohomology in
+degree n-1. The long exact sequence for multiplication by t on the complex
+gives injectivity on H_P. The same proof works with a nonsingular rational
+covariance after diagonalizing, since every diagonal variance is a unit.
+In particular t acts bijectively on K_P. This extra conclusion uses the
+exact spatial complex. Surjectivity alone would allow punctual torsion at
+zero. Torsion at other points can occur even for the Gaussian source.
+
+The actual image H_P/K_P is t-adically separated. The
+[actual kernel algorithm](GAUSSIAN_ACTUAL_KERNEL.md) computes (6) for
+arbitrary rational polynomial phases, including source torsion, and
+specifies the effective field operations for extensions.
 
 Rank one in (4) does **not** mean that H_P or its actual generic connection
 has rank one. The source is finite over D_t over a field, not necessarily

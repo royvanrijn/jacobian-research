@@ -325,6 +325,42 @@
           "graph_scope_note": "Graph conclusion is exactly the stated scoped result, including a partial formalization or proved reduction where recorded. It does not assert a full conjecture. Source proof imports remain partially expanded."
         },
         {
+          "id": "GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+          "title": "Computing actual Gaussian moment relations",
+          "state": "proved",
+          "scope": "For any rational polynomial phase in finite dimension with nonsingular rational Gaussian covariance, compute finite left Weyl generators of the entire actual kernel (the intersection of all t^k H), its source torsion, and a presentation and generic basis of the marked image. For W(1+Z)^2Y the exact polynomial source is faithful of generic rank four, with three displayed relations on three original marks. The unit has cyclic rank two.",
+          "canonical_source": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+          "checker": "moments/vanishing/verify_gaussian_actual_kernel.py",
+          "artifact_hash": "sha256:4b97eae26cfb6f281ca5f33a6de24db00c10fce4af08b93047fd3d5a17b11ed2",
+          "evidence": [
+            "moments/vanishing/gaussian_actual_kernel.py",
+            "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
+            "moments/vanishing/WHOLE_GAUSSIAN_SOURCE_HOM_AND_EFFECTIVE_CUTOFFS.md",
+            "moments/vanishing/GAUSSIAN_QUARTIC_BASELINE_RANK_FOUR.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "additional_checkers": [
+            {
+              "path": "moments/vanishing/gaussian_actual_kernel.py",
+              "sha256": "fc609fc2a2a2a3c5a9a77465ecfc98826e26e2dafb2914cce13cb92cbc696127"
+            },
+            {
+              "path": "moments/vanishing/gaussian_source_hom_producer.py",
+              "sha256": "894f60d1977efe347881b0d514ce88659d5556b4cce72a710b9acced8521bd1a"
+            },
+            {
+              "path": "moments/vanishing/gaussian_quartic_rank_four.py",
+              "sha256": "28bee204a9f4f9071023ad97292b0ffc0524b139a1950bb00cd3367699d4b5ba"
+            }
+          ],
+          "verification_note": "Internal exact replay of the split quartic and rational standard inputs, including a nonzero punctual kernel and a positive-rank kernel. The unrestricted algorithm uses whole integration and the written minimization and contraction proofs.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Pointwise over the rationals. The standard-input wrapper relies on Singular for complete source presentations. Safety-to-purity remains open."
+        },
+        {
           "id": "GAUSSIAN-MULTIBASE-GENERIC-IMAGES",
           "title": "Exact multibase Gaussian generic marked images",
           "state": "proved",
@@ -51397,7 +51433,8 @@
         "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open.",
         "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.",
         "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.",
-        "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open."
+        "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.",
+        "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -219913,7 +219950,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section3: math/0007139v1 Sections1-3 Algorithm3.3"
           },
           {
@@ -220028,7 +220065,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section1 equations2-5"
           }
         ],
@@ -220046,7 +220083,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Complete retained internal proof; exact statement locators on outgoing implications"
           }
         ],
@@ -220059,12 +220096,12 @@
         "id": "GAUSSIAN-ACTUAL-KERNEL",
         "kind": "claim",
         "title": "Actual kernel",
-        "scope": "kerPhi=intersection t^kH_P is the largest t-surjective submodule, with punctual torsion retained;  this is not an implemented intersection algorithm.",
+        "scope": "kerPhi=intersection t^kH_P is the largest t-surjective submodule. The equality holds over any commutative Q-algebra.",
         "status": "open",
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section2 equation6"
           }
         ],
@@ -220082,7 +220119,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Sections3-4"
           }
         ],
@@ -220834,22 +220871,77 @@
         "assessment": "The source-to-image filtration is needed even at fixed image and unit. The unsafe linear-vacuum witnesses also obstruct unrestricted exact reproduction by cubic phases. A reduction restricted to safe phases remains open."
       },
       {
-        "id": "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
-        "kind": "gap",
-        "title": "Actual kernel algorithm",
-        "scope": "Compute intersection t^k H_P; the structural kernel description and polynomial-Hom safety algorithm do not implement this infinite intersection.",
+        "id": "SRC-GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+        "kind": "source",
+        "title": "Proof of the actual Gaussian kernel algorithm",
+        "scope": "Cyclic selection, exterior-power degree bounds, exact formal minimization, polynomial contraction and the explicit split source.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+            "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+            "locator": "Sections 1–5"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal proof. Exact examples are separate controls. No independent replay, formal verification or external review claimed."
+      },
+      {
+        "id": "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+        "kind": "claim",
+        "title": "Injectivity of time at the Gaussian origin",
+        "scope": "On the exact Gaussian source over a Q-algebra, t is injective by the vanishing of the penultimate cohomology in the reduced spatial complex. This does not exclude other punctual support.",
         "status": "open",
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
-            "locator": "Section2"
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
+            "locator": "Section 2, Koszul complex modulo t"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal proof. Exact examples are separate controls. No independent replay, formal verification or external review claimed."
+      },
+      {
+        "id": "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE",
+        "kind": "claim",
+        "title": "Faithfulness of the polynomial quartic source",
+        "scope": "For W(1+Z)^2Y the exact polynomial source is faithful of generic rank four, with three displayed relations on three original marks. The unit has cyclic rank two.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+            "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+            "locator": "Sections 4–5, Laurent reduction, polynomial presentation and exact rank tests"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal proof. Exact examples are separate controls. No independent replay, formal verification or external review claimed."
+      },
+      {
+        "id": "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+        "kind": "gap",
+        "title": "Actual kernel algorithm",
+        "scope": "For any rational polynomial phase in finite dimension with nonsingular rational Gaussian covariance, compute finite left Weyl generators of the entire actual kernel (the intersection of all t^k H), its source torsion, and a presentation and generic basis of the marked image.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+            "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+            "locator": "Sections 1–3, whole cyclic period, effective minimization and polynomial contraction"
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
-        "dependency_coverage": "partial"
+        "dependency_coverage": "partial",
+        "assessment": "Resolved by the pointwise algorithm. The executed interface uses standard rational inputs and explicit split presentations. No effective claim over arbitrary coefficient rings."
       },
       {
         "id": "GAP-GAUSSIAN-ALGORITHM-EXTENSIONS",
@@ -282776,7 +282868,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section 3, (8) and exact finite presentation followed by polynomial Hom"
           }
         ],
@@ -282794,7 +282886,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section 4, (9)–(11)"
           }
         ],
@@ -298872,7 +298964,7 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section 1: exact formal Gaussian completion and Hom uniqueness over every Q-algebra. Section 3: field all-marker safety iff nonzero polynomial Hom of the exact whole source. Over coefficient rings the normalization ideal must contain 1; merely being nonzero does not suffice."
           },
           {
@@ -298969,7 +299061,7 @@
           },
           {
             "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-            "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+            "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
             "locator": "Section 1: exact formal Gaussian completion and Hom uniqueness over every Q-algebra. Section 3: field all-marker safety iff nonzero polynomial Hom of the exact whole source. Over coefficient rings the normalization ideal must contain 1; merely being nonzero does not suffice."
           },
           {
@@ -571492,7 +571584,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
           "locator": "Section1 equations2-5"
         },
         "dependency_coverage": "partial"
@@ -571507,8 +571599,70 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
           "locator": "Section2 equation6"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+        "premises": [
+          "SRC-GAUSSIAN-FORMAL-COMPLETION-AND-POLYNOMIAL-HOM"
+        ],
+        "conclusion": "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
+          "locator": "Section 2, split reduced complex"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+        "premises": [
+          "SRC-GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+          "GAUSSIAN-ACTUAL-KERNEL",
+          "GAUSSIAN-WHOLE-INTEGRATION"
+        ],
+        "conclusion": "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+          "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+          "locator": "Sections 1–3, both contractions including primary classes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE",
+        "premises": [
+          "SRC-GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+          "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+          "GAUSSIAN-EXACT-COMPLETION",
+          "GAUSSIAN-QUARTIC-BASELINE-ACTUAL-RANK-FOUR"
+        ],
+        "conclusion": "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+          "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+          "locator": "Sections 4–5, injectivity on the exact source and presentation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+        "premises": [
+          "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+          "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE"
+        ],
+        "conclusion": "GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+          "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+          "locator": "Result and output, Sections 1–5"
         },
         "dependency_coverage": "partial"
       },
@@ -571522,7 +571676,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
           "locator": "Sections3-4"
         },
         "dependency_coverage": "partial"
@@ -611862,7 +612016,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
           "locator": "Section 3, (8), exact finite source and Tsai–Walther Algorithm 3.3"
         },
         "dependency_coverage": "partial"
@@ -611893,7 +612047,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4",
           "locator": "Section 4, (9)–(11)"
         },
         "dependency_coverage": "partial"
@@ -887784,7 +887938,8 @@
             "doi": "10.1090/mcom/3912"
           },
           "urls": [
-            "https://doi.org/10.1090/mcom/3912"
+            "https://doi.org/10.1090/mcom/3912",
+            "https://mathexp.eu/bostan/publications/BoRiSa24.pdf#page=8"
           ],
           "local_sources": [],
           "uses": [
@@ -887811,16 +887966,49 @@
               "locator": "bibitem BostanRivoalSalvy (line 981)",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+              "locator": "Section 1, Theorem 2.2 for a specified nonzero formal series. Section 2 proves the variant used here.",
+              "role": "context",
+              "nodes": [
+                "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM"
+              ]
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "resource_type": "paper",
           "citation_aliases": [
             "BostanRivoalSalvy"
           ],
           "id": "EXT-PAPER-DOI-10-1090-MCOM-3912",
           "title_status": "source_title",
-          "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
+          "verification_basis": "Theorem 2.2, Algorithm 1 and proof inspected for formal minimization. Other applications retain their own status."
+        },
+        {
+          "id": "EXT-PAPER-DOI-10-1016-J-JALGEBRA-2003-11-010",
+          "title": "Absolute reducibility of differential operators and Galois groups",
+          "citation": "É. Compoint and J. A. Weil, Journal of Algebra 275 (2004), 77–105, Appendix A.1, Lemma 10.",
+          "identifiers": {
+            "doi": "10.1016/j.jalgebra.2003.11.010"
+          },
+          "urls": [
+            "https://www.unilim.fr/pages_perso/jacques-arthur.weil/Papers/compoint_weil_absolute_reducibility.pdf#page=24"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+              "locator": "Section 2, exterior lines and Appendix A.1, Lemma 10",
+              "role": "context",
+              "nodes": [
+                "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Lemma 10 and proof on the decomposable exterior line. The degree and residue argument is given directly in the Gaussian note."
         },
         {
           "title": "Polynomials with roots in Q_p for all p",
@@ -892441,7 +892629,8 @@
           "citation": "Oaku's integration paper",
           "identifiers": {},
           "urls": [
-            "https://www.lab.twcu.ac.jp/oaku/Oaku2013.pdf"
+            "https://www.lab.twcu.ac.jp/oaku/Oaku2013.pdf",
+            "https://www.lab.twcu.ac.jp/oaku/Oaku2013.pdf#page=14"
           ],
           "local_sources": [
             {
@@ -892493,6 +892682,15 @@
               "nodes": [
                 "EXT-OAKU-WHOLE-INTEGRATION",
                 "SPHERE-EXACT-ALL-MARKER-SAFETY-DECISION"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+              "locator": "Section 1, module before Definition 4, Algorithm 3 steps 1–4",
+              "role": "mathematical_input",
+              "nodes": [
+                "GAUSSIAN-WHOLE-INTEGRATION",
+                "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM"
               ]
             }
           ],
@@ -1020109,7 +1020307,7 @@
             {
               "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
               "locator": "Section1 truncated completion equations(2)-(4), supplying separately proved source fibre",
-              "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a"
+              "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4"
             }
           ],
           "application": "Given the retained Gaussian source fibre H/tH=K and finite actual image M over O=K[t], its inclusion in K[[t]] makes M torsion-free. The PID theorem makes M free. The surjection H->M bounds dim_K(M/tM) by one, and nonzero M makes its rank exactly one. A generator g with g(0)=1 exists since f(0)=1. Differentiation stability gives g'=a(t)g with polynomial a, yielding M=exp(psi)K[t], f=p exp(psi).",
@@ -1223833,28 +1224031,84 @@
           "explanation": "Formal transverse chart, exact finite-field lift and weighted local intersection."
         },
         {
+          "path": "moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md",
+          "sha256": "6ccb06081199a8eee9c3e2ede634423a00c79d1bad853bfc077f3870b87381d8",
+          "claims": [
+            "GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+            "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+            "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE",
+            "SRC-GAUSSIAN-ACTUAL-PERIOD-RELATIONS"
+          ],
+          "dependencies": [
+            "GAUSSIAN-ACTUAL-KERNEL",
+            "GAUSSIAN-WHOLE-INTEGRATION",
+            "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+            "GAUSSIAN-QUARTIC-BASELINE-ACTUAL-RANK-FOUR"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "proof",
+          "explanation": "The general algorithm has a written termination and correctness proof. The code and internal controls use exact rational arithmetic."
+        },
+        {
+          "path": "moments/vanishing/gaussian_actual_kernel.py",
+          "sha256": "fc609fc2a2a2a3c5a9a77465ecfc98826e26e2dafb2914cce13cb92cbc696127",
+          "claims": [
+            "GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+            "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+            "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE"
+          ],
+          "dependencies": [
+            "GAUSSIAN-ACTUAL-KERNEL",
+            "GAUSSIAN-WHOLE-INTEGRATION",
+            "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+            "GAUSSIAN-QUARTIC-BASELINE-ACTUAL-RANK-FOUR"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "The general algorithm has a written termination and correctness proof. The code and internal controls use exact rational arithmetic."
+        },
+        {
+          "path": "moments/vanishing/verify_gaussian_actual_kernel.py",
+          "sha256": "4b97eae26cfb6f281ca5f33a6de24db00c10fce4af08b93047fd3d5a17b11ed2",
+          "claims": [
+            "GAUSSIAN-ACTUAL-PERIOD-RELATIONS",
+            "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
+            "GAUSSIAN-QUARTIC-POLYNOMIAL-SOURCE"
+          ],
+          "dependencies": [
+            "GAUSSIAN-ACTUAL-KERNEL",
+            "GAUSSIAN-WHOLE-INTEGRATION",
+            "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY",
+            "GAUSSIAN-QUARTIC-BASELINE-ACTUAL-RANK-FOUR"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "The general algorithm has a written termination and correctness proof. The code and internal controls use exact rational arithmetic."
+        },
+        {
           "path": "moments/vanishing/GAUSSIAN_FORMAL_COMPLETION_AND_POLYNOMIAL_HOM.md",
           "claims": [
             "GAUSSIAN-EXACT-COMPLETION",
             "GAUSSIAN-ACTUAL-KERNEL",
             "GAUSSIAN-SAFETY-HOM",
             "EXT-TSAI-WALTHER-POLYNOMIAL-HOM",
-            "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM",
             "GAUSSIAN-EFFECTIVE-FIELD-POINTWISE-SAFETY-DECISION",
-            "GAUSSIAN-COEFFICIENT-RING-NORMALIZATION-IDEAL"
+            "GAUSSIAN-COEFFICIENT-RING-NORMALIZATION-IDEAL",
+            "GAUSSIAN-SOURCE-ORIGIN-INJECTIVITY"
           ],
           "dependencies": [
             "GAUSSIAN-EXACT-COMPLETION",
             "EXT-TSAI-WALTHER-POLYNOMIAL-HOM",
             "GAUSSIAN-WHOLE-INTEGRATION"
           ],
-          "gaps": [
-            "GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM"
-          ],
+          "gaps": [],
           "statements": [],
           "role": "proof",
-          "explanation": "Current mathematical source mapped to explicit scoped statements, proof components and known gaps. Imported proof dependencies retain their separate status.",
-          "sha256": "dfb6f3ac2050868a4ac6d6972ab250daf100923e30985a40ddfa8f8eeb4aed2a"
+          "explanation": "Formal completion, kernel identity, time injectivity at the origin and polynomial Hom. The separate algorithm uses the exact source.",
+          "sha256": "09fd9753d6b572b807dc4edfd60c791c29e51d53cf811c7dbc0da8a54c34cfd4"
         },
         {
           "path": "moments/vanishing/GAUSSIAN_GENERIC_FIVE_DIRECTION_MOMENT_SCHEMES.md",

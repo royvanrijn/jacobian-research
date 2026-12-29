@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24173 claim/source nodes, 19105 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 976; proved: 22880.
+The graph contains 24177 claim/source nodes, 19109 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22885.
 
 The complete endpoint inventory contains 1181 records. Curated topic obligation lists omit 156 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -31,7 +31,7 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
-| Moments and vanishing | 147 | 40 | 20 | 87 | 22 | 72 |
+| Moments and vanishing | 147 | 41 | 20 | 86 | 22 | 71 |
 | Jacobian and Keller maps | 72 | 21 | 0 | 51 | 15 | 21 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
@@ -41,7 +41,7 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1181 | 313 | 30 | 838 | 156 | 477 |
+| **Distinct endpoints** | 1181 | 314 | 30 | 837 | 156 | 476 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -208,7 +208,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 
 Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have native integer, radial-primitive absolute scalar-nonpower witnesses in balanced degree4 and EVERY degree>=6, with the SAME fixed original markerZ surviving EVERY positive order. Every pure radially primitive balanced quintic is safe. Allowing radial factors gives degree-five counterexamples by padding an unsafe quartic. Three or more pairs have witnesses in EVERY balanced degree>=2 with one fixed marker at every order. All polynomial automorphisms preserve the normalized rank-one trace for every n>=2. Further reductions classify noncentral constant affine cubic shapes, exclude unsafe degree5/7 in the entire invariant-zero mixed cubic branch, and prove actual prime-balanced Image counterexamples automatically absolute scalar-nonpower. A constant-invariant/fixed-shape bridge isolates the smooth elliptic j frontier without treating constant j as a constant K(x)-curve. Every hypothetical unsafe exact-height3 degree5/7 member has nonzero discriminant and nonconstant j. The full automorphism orbits of the three specified Hopf seeds now have exact degree spectra: f4 all even degrees>=4, f6 all multiples of3>=6, and f8 the stated odd-multiplier spectrum with first prime11. Every affine reductive homogeneous space now has a normalized trace preserved by all algebraic automorphisms over every characteristic-zero extension. The trace is independent of presentation, preserved by isomorphisms, and compatible with marked normalized algebra trace along arbitrary finite-etale maps within the class; geometric K-action forms need no K-point. Explicit standard rational-form product and quaternion pairs now fail Mathieu over every characteristic-zero field, and EVERY nondegenerate even-dimensional quadratic complement of dimension>=4 has the same fixed-marked all-order failure. Over every formally real field, the standard compact-form factors and scalar torus separately have Mathieu kernels while their product fails, proved by rational Gram/SOS and exact Laurent cancellation. Every isotropic nondegenerate quadratic complement of dimension>=3 over any characteristic-zero field now has explicit all-order fixed-marker Mathieu counterexamples, including an absolutely non-proper-power phase. The seed has exact mixed moments and sharp pure-power and monomial-marker thresholds. A direct uniform normalizer now supplies a regular absolutely unit-nonpower pure phase and ONE fixed marker surviving every positive order on EVERY nondegenerate quadratic complement of dimension>=3 over EVERY characteristic-zero field, with sharp pure-power and monomial-marker thresholds. The normalized Reynolds kernel on a nondegenerate positive-dimensional quadratic complement is now classified over EVERY characteristic-zero field: Mathieu iff dimension<=2 iff no absolute unit-nonpower pure phase with ONE all-orders surviving marker. Within this exact family the global property and strong-witness existence are invariant under every scalar extension. Polyhedral joint-density normalizers give one fixed unit at every order on compact rational torus-normalizer quotients. Radial-wall invariant tests construct rational all-order unit counterexamples from actual nonabelian zero-submersion data. An exact ternary unitary/orthogonal radius law yields rational sharp pure-power and scalar-marker profiles on all specified data and full normalizer quotients. Positive polyhedral strata and actual invariant tests give fixed all-order Laurent units; a principal Weyl-face construction realizes this over every characteristic-zero extension for actual compact rational quotients with nonideal stabilizer Lie algebra. Algebraic reconstruction of actual principal-face densities and conditional finite amplifier certification are recorded with exact-data and full-component symmetry gates. A fixeddegree4 SO3-radius circuit gives explicit unitary-block product counterexamples in every n>=3 and sharp scalar-monomial marker profiles for every sufficient pure family a>=2n-3. The unitary SO3-block family now has a complete eventual scalar Laurent marker classification: the safe space is exactly tK[t^-1]. A terminating exact presentation-to-witness algorithm is proved for promised compact rational nonideal homogeneous inputs. A self-contained Gaussian method obstruction proves eventual positivity for every nonzero real polynomial radial amplifier in the displayed Laurent normalizer. For every characteristic-zero field and positive Laurent rank, the Gaussian_n times Laurent constant-term kernel is Mathieu exactly when n<=2; n>=3 has a native rational quadratic all-order unit counterpair. Exact circular homogenization gives the stated fixed-degree structured Gaussian/nullcone classifications. Native affine Gaussian phases in every Gaussian dimension and Laurent rank have exact pure/eventual/all-marker-safe classification by omission of zero from conv(supp a union supp sum b_i^2), with fixed-power large-prime detections in the opposite case. At positive Laurent rank the universal bounded-Gaussian-degree pure-to-safe implication holds exactly when n<=2 or d<=1. Full-sphere leading binary-form packets and exact-half roots have elementary infinite-nonvanishing obstructions; specified quintic four-root and five-double-root configurations are also excluded using scoped ordinary-prime theorems and locally verified full-End cases. The all-degree sphere phase class P(y)+xS(t) has exact pure/eventual/fullambient-marker classification by P(0)=0 and(P=0 or S=0),with uniform safe cutoff m>deg(marker). Every degree<=6 sphere phase of angular support[-1,1] has exact pure/eventual/full-sphere-marker classification: one-sided with zero height core or isotropic linear; safe members obey m>deg(marker). Newtonfaces reduce genuineQnonzero strippedquintics to exact18/15-dimensional residuals;evenmixedpurequintics requirext4andatleasttwo specifiednegativeleaders. Prime-face residue identities give individualeventualparameterdependence and properPURE/fixedtail parameterimages; explicitresidual andEVENquinticapplications leave finiteorproperalgebraictargets. Local End-case analysis reduces the specified cyclotomic E7/E9 sixfold signature to the absolutely simple full-EndE frontier; any field defining that action containsE. Known ordinary cases and the optional prime-face reverse refinement are tracked separately. Existing computable sphere prefixes and prime-face rigidity combine into algorithms for necessary parameter polynomials and exact finite geometric PURE parameter sets in the specified one-parameter charts. Balanced Prym ordinarity excludes the entire even D=0,BCnonzero quintic chart over every characteristic-zero field; with the old Newton boundary, a genuine mixed even eventual quintic must have nonzero y^5 coefficient. An exact rational chart certificate excludes finite native moment vanishing through14 in the normalized odd-angular D0 quintic slice. Repeated-cubic full-BD even quintic faces are non-eventually-pure; the distinct-root E5-sixfold residual reduces to absolutely simple full EndE5. The eight-coefficient odd-angular quintic family with BC nonzero has an exact sharp native moment14 obstruction, with a separate smooth Q101/number-field prefix13 witness. The seven-term C0 odd-angular quintic family with BD nonzero has an exact sharp native moment12 obstruction, with separate smooth Q103 and number-field prefix11 witnesses. In the exact eight-dimensional even-t/odd-angular stripped quintic subspace, PURE phases are exactly angular one-sided; all such phases are safe against every full quadric-algebra marker.
 
-**Computed obligation progress:** 15 falsified; 65 open; 25 proved / discharged.
+**Computed obligation progress:** 15 falsified; 64 open; 26 proved / discharged.
 
 **Authored scope assessment:** The universal positive-correlation Gaussian Standard Simplex and Plurality is Stablest conjectures are false. ML1 gives explicit strict improvements at 138*10^28 labels for rho=.519 and 18*10^29 labels for rho=.5. Lu’s large-count first transition realizes coexistence. Three and four labels, fixed-count return near one and local interface stability remain separate questions.
 
@@ -432,12 +432,15 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 **Authored scope assessment:** At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.
 
+**Authored scope assessment:** Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [GVC-GMC-IMAGE](../results/generalized-vanishing-two-variables/main.tex) | proved | partial | none in declared routes |
 | [GAUSSIAN-DIMENSION-DEGREE](../results/gaussian-boundary/manuscript.tex) | proved | partial | none in declared routes |
 | [MATHIEU-REDUCTIVE](../results/mathieu-reductive-homogeneous-spaces/main.tex) | proved | partial | none in declared routes |
 | [GAUSSIAN-STRUCTURE](moments/vanishing/GAUSSIAN_AMPLITUDE_IDEALS_AND_WEIGHT_INVARIANCE.md) | proved | partial | none in declared routes |
+| [GAUSSIAN-ACTUAL-PERIOD-RELATIONS](moments/vanishing/GAUSSIAN_ACTUAL_KERNEL.md) | proved | partial | none in declared routes |
 | [GAUSSIAN-MULTIBASE-GENERIC-IMAGES](moments/vanishing/GAUSSIAN_MULTIBASE_QUADRATIC_FIBRE_GENERIC_IMAGE.md) | proved | partial | none in declared routes |
 | [GAUSSIAN-ANGULAR-CORE-IMAGES](moments/vanishing/GAUSSIAN_ANGULAR_CORE_FULL_IMAGE_INVARIANCE.md) | proved | partial | none in declared routes |
 | [GAUSSIAN-QUADRATIC-W-FINITE-IMAGES](moments/vanishing/GAUSSIAN_QUADRATIC_W_FINITE_IMAGE_CLASSIFICATION.md) | proved | partial | none in declared routes |
@@ -2631,7 +2634,6 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
 | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY | mathematical | open | partial | For EVERY actual number-field smooth-cubic evenBD face (1) whose anti-Prym is absolutely simple with FULL geometric End0=Q(zeta5), prove after one fixed finite extension that H_p=[z^k]R(z)^(2k) is nonzero at infinitely many good absolute-degree-one primes p=10k+1. Positive ordinary density would suffice but is NOT proved here. No incoming/outgoing implication seeds this actual frequency predicate. | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY (open) |
-| GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM | mathematical | open | partial | Compute intersection t^k H_P; the structural kernel description and polynomial-Hom safety algorithm do not implement this infinite intersection. | GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM (open) |
 | GAP-GAUSSIAN-ALGORITHM-EXTENSIONS | verification | open | partial | Theoretical generic-Q-field purity recognition and a terminating coefficient-prime algorithm for computable B_G(N,D) are now proved, and the faithful shifted bridge gives unrestricted Image pointwise safety and B_Image(n,D). The existing producer still executes only QQ/simple number fields: a practical transcendental-parameter backend, executed coefficient stratification, useful numerical bounds, coefficient-ring normalization, ordinary ideal producers and least cutoffs remain open implementation or mathematical obligations. No uniform all-marker safety coefficient stratification or safe-form classification is supplied. The separate boxed theorem decides universal validity and complex pure-unsafe existence theoretically on any specified finite constructible coefficient restriction and supplies a uniform pure-linear cutoff on validity. No large-box execution, practical complexity bound or full safety-locus stratification is supplied. | GAP-GAUSSIAN-ALGORITHM-EXTENSIONS (open) |
 | GAP-GAUSSIAN-CUBIC-RADIAL-RELATIVE-FRAME | mathematical | open | partial | Extend the single-fibre descent and relative connection to a complete moderate frame with varying Y, including coalescing Airy actions and escaping base chains. The invariant sextic finite-image exclusion is already proved by IR. | GAP-GAUSSIAN-CUBIC-RADIAL-RELATIVE-FRAME (open) |
 | GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC | mathematical | open | partial | When q_2 vanishes at a singular direction of the leading form F_D, determine the contribution of escaping critical branches of tP-q with zero action to the zero-exponential summand M_0 and the seed value. By GAUSSIAN-ISOLATED-TAME-NONISOTROPIC-NOT-SAFE, every safe or pure phase with tame gradient and isolated zero-level critical points lies in this case. Resurgent descriptions (Stokes constants as thimble intersection numbers) are an unexplored route. | GAP-GAUSSIAN-ESCAPING-ZERO-ACTION-ISOTROPIC (open) |
@@ -2732,6 +2734,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | MOMENTS-TWO-BASE-GATE | mathematical | open | partial | For every pure P=aY^2+B(U1,U2)Y+g(U1,U2) over a characteristic-zero field with three standard Gaussian coordinates and constant a, are all base-marker periods polynomial? | EQUIV-GAUSSIAN-TWO-BASE-SAFETY (open) |
 | MOMENTS-TWO-BASE-SAFETY | goal | open | partial | Does purity imply safety for every constant-quadratic Gaussian fibre over two ordinary bases in characteristic zero? HF and HP settle total degree through twelve and homogeneous phases in every degree. | EQUIV-GAUSSIAN-TWO-BASE-SAFETY (open) |
 | GAP-PIS-UNEQUAL-RADII-POSITIVE-HESSIAN | mathematical | proved / discharged | partial | For every centered rank-three centroidal exactly balanced four-cell Gaussian affine tuple with J>=W_1(T) and unequal g_i=\|\|z_i\|\|^2, prove a positive generalized eigenvalue of (E^T H_R E,E^T N E), where E spans g-perp and H_R is (RH). Equivalently find a in g-perp with D^2J[V(a),V(a)]>0. The restricted-space assertion is vacuous on its now-excluded high-value unequal-radius domain. Resolved vacuously: the external endpoint and J=W_1(A(z))-\|\|z-B(z)\|\|^2 exclude every non-tetrahedral centroidal tuple at J>=F_4. No new Hessian-sign computation is asserted. | none in declared routes |
+| GAP-GAUSSIAN-ACTUAL-KERNEL-ALGORITHM | mathematical | proved / discharged | partial | For any rational polynomial phase in finite dimension with nonsingular rational Gaussian covariance, compute finite left Weyl generators of the entire actual kernel (the intersection of all t^k H), its source torsion, and a presentation and generic basis of the marked image. | none in declared routes |
 | GAP-GAUSSIAN-CANONICAL-WICK-LINEAR-VACUUM-DETECTION | mathematical | open | partial | For every complex polynomial Gaussian phase P with original unit period 1−t, prove that some canonical Wick power H^−1((HP)^k), H=exp(Δ/2), gives a nonpolynomial original marked period. | GAUSSIAN-CANONICAL-WICK-DETECTION-HIGH-ORDER-EQUIVALENCE (open) |
 | GAP-GAUSSIAN-HIGH-ORDER-CANONICAL-WICK-LINEAR-VACUUM-DETECTION | mathematical | open | partial | For each prescribed order N≥1, does every complex polynomial Gaussian phase Q with f_Q=1−t and ord_0 Q≥N have a nonpolynomial canonical Wick-power period? | GAUSSIAN-CANONICAL-WICK-DETECTION-HIGH-ORDER-EQUIVALENCE (open) |
 | GAP-IMAGE2-HOPF-PRIMITIVE-QUINTIC-TRACE | mathematical | falsified | partial | Existence, over a characteristic-zero field, of a pure phase of least degree five on the Hopf quadric with one fixed sphere marker nonzero at infinitely many orders. | none in declared routes |
@@ -2811,107 +2814,107 @@ flowchart LR
   class n15 proved
   n16["GMC3-FIVE-TERM-ORTHOGONAL-<br/>ORBIT-INVARIANTS<br/>proved"]
   class n16 proved
-  n17["GAUSSIAN-TWO-POLE-MOMENT-<br/>TRANSFORM<br/>proved"]
+  n17["GAUSSIAN-ACTUAL-PERIOD-<br/>RELATIONS<br/>proved"]
   class n17 proved
-  n18["GAUSSIAN-EVEN-FACE-SEXTIC-<br/>PURITY<br/>proved"]
+  n18["GAUSSIAN-TWO-POLE-MOMENT-<br/>TRANSFORM<br/>proved"]
   class n18 proved
-  n19["GAUSSIAN-ANGULAR-SINGLE-<br/>FREQUENCY<br/>proved<br/>OR routes"]
+  n19["GAUSSIAN-EVEN-FACE-SEXTIC-<br/>PURITY<br/>proved"]
   class n19 proved
-  n20["GAUSSIAN-INVARIANT-CORE-EVEN-<br/>GROWTH<br/>proved"]
+  n20["GAUSSIAN-ANGULAR-SINGLE-<br/>FREQUENCY<br/>proved<br/>OR routes"]
   class n20 proved
-  n21["GAUSSIAN-ZERO-BOUNDARY-<br/>QUINTIC-MOMENT-SCHEME<br/>proved"]
+  n21["GAUSSIAN-INVARIANT-CORE-EVEN-<br/>GROWTH<br/>proved"]
   class n21 proved
-  n22["GAUSSIAN-ANGULAR-CORE-IMAGES<br/>proved"]
+  n22["GAUSSIAN-ZERO-BOUNDARY-<br/>QUINTIC-MOMENT-SCHEME<br/>proved"]
   class n22 proved
-  n23["ALGEBRAIC-SPLINE-RATIONAL-<br/>AMPLIFICATION-CONDITIONAL-<br/>COUNTEREXAMPLES<br/>proved"]
+  n23["GAUSSIAN-ANGULAR-CORE-IMAGES<br/>proved"]
   class n23 proved
-  n24["GAUSSIAN-AXIAL-CUBIC-MOMENT-<br/>SCHEME<br/>proved<br/>OR routes"]
+  n24["ALGEBRAIC-SPLINE-RATIONAL-<br/>AMPLIFICATION-CONDITIONAL-<br/>COUNTEREXAMPLES<br/>proved"]
   class n24 proved
-  n25["GAUSSIAN-GENERIC-FIVE-<br/>DIRECTION-MOMENT-SCHEMES<br/>proved"]
+  n25["GAUSSIAN-AXIAL-CUBIC-MOMENT-<br/>SCHEME<br/>proved<br/>OR routes"]
   class n25 proved
-  n26["GAUSSIAN-PARITY-INVARIANT-<br/>FINITE-IMAGES<br/>proved"]
+  n26["GAUSSIAN-GENERIC-FIVE-<br/>DIRECTION-MOMENT-SCHEMES<br/>proved"]
   class n26 proved
-  n27["GAUSSIAN-ANGULAR-TWO-ROOT-<br/>COLUMNS<br/>proved<br/>OR routes"]
+  n27["GAUSSIAN-PARITY-INVARIANT-<br/>FINITE-IMAGES<br/>proved"]
   class n27 proved
-  n28["GAUSSIAN-INVARIANT-CORE-<br/>SCALAR-CLASSIFICATION<br/>proved"]
+  n28["GAUSSIAN-ANGULAR-TWO-ROOT-<br/>COLUMNS<br/>proved<br/>OR routes"]
   class n28 proved
-  n29["FINITE-PIECEWISE-POLYNOMIAL-<br/>HEIGHT-ALL-ORDER-RADIAL-<br/>CRITERION<br/>proved"]
+  n29["GAUSSIAN-INVARIANT-CORE-<br/>SCALAR-CLASSIFICATION<br/>proved"]
   class n29 proved
-  n30["ALL-BALANCED-DEGREES-<br/>PRIMITIVE-IMAGE-WITNESSES-AT-<br/>LEAST-THREE-PAIRS<br/>proved"]
+  n30["FINITE-PIECEWISE-POLYNOMIAL-<br/>HEIGHT-ALL-ORDER-RADIAL-<br/>CRITERION<br/>proved"]
   class n30 proved
-  n31["GAUSSIAN-ANGULAR-FIVE-THREE-<br/>ROOT-PROFILES<br/>proved<br/>OR routes"]
+  n31["ALL-BALANCED-DEGREES-<br/>PRIMITIVE-IMAGE-WITNESSES-AT-<br/>LEAST-THREE-PAIRS<br/>proved"]
   class n31 proved
-  n32["GAUSSIAN-ANGULAR-THREE-ROOT-<br/>COLUMN<br/>proved<br/>OR routes"]
+  n32["GAUSSIAN-ANGULAR-FIVE-THREE-<br/>ROOT-PROFILES<br/>proved<br/>OR routes"]
   class n32 proved
-  n33["GAUSSIAN-WEIGHT-FIVE-POSITIVE-<br/>LOWEST-CHARGE<br/>proved"]
+  n33["GAUSSIAN-ANGULAR-THREE-ROOT-<br/>COLUMN<br/>proved<br/>OR routes"]
   class n33 proved
-  n34["AFFINE-GAUSSIAN-LAURENT-MEAN-<br/>VARIANCE-CLASSIFICATION<br/>proved"]
+  n34["GAUSSIAN-WEIGHT-FIVE-POSITIVE-<br/>LOWEST-CHARGE<br/>proved"]
   class n34 proved
-  n35["GAUSSIAN-LAURENT-SHARP-<br/>DIMENSION-BOUNDARY<br/>proved"]
+  n35["AFFINE-GAUSSIAN-LAURENT-MEAN-<br/>VARIANCE-CLASSIFICATION<br/>proved"]
   class n35 proved
-  n36["BALANCED-PROJECTOR-FULL-<br/>NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n36["GAUSSIAN-LAURENT-SHARP-<br/>DIMENSION-BOUNDARY<br/>proved"]
   class n36 proved
-  n37["GMC3-FOUR-TERM-SAFETY-ALL-<br/>DEGREES<br/>proved"]
+  n37["BALANCED-PROJECTOR-FULL-<br/>NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n37 proved
-  n38["GAUSSIAN-POLYNOMIAL-RADIAL-<br/>NORMALIZER-EVENTUAL-<br/>POSITIVITY-OBSTRUCTION<br/>proved"]
+  n38["GMC3-FOUR-TERM-SAFETY-ALL-<br/>DEGREES<br/>proved"]
   class n38 proved
-  n39["GAUSSIAN-LAURENT-SHARP-<br/>DIMENSION-DEGREE-IMPLICATION-<br/>BOUNDARY<br/>proved"]
+  n39["GAUSSIAN-POLYNOMIAL-RADIAL-<br/>NORMALIZER-EVENTUAL-<br/>POSITIVITY-OBSTRUCTION<br/>proved"]
   class n39 proved
-  n40["GAUSSIAN-H21-AFFINE-CHART<br/>proved"]
+  n40["GAUSSIAN-LAURENT-SHARP-<br/>DIMENSION-DEGREE-IMPLICATION-<br/>BOUNDARY<br/>proved"]
   class n40 proved
-  n41["FIELD-MATHIEU-PRODUCT-AND-<br/>EVEN-QUADRATIC-COUNTEREXAMPLES<br/>proved"]
+  n41["GAUSSIAN-H21-AFFINE-CHART<br/>proved"]
   class n41 proved
-  n42["GAUSSIAN-INVARIANT-QUARTIC-<br/>FINITE-IMAGES<br/>proved"]
+  n42["FIELD-MATHIEU-PRODUCT-AND-<br/>EVEN-QUADRATIC-COUNTEREXAMPLES<br/>proved"]
   class n42 proved
-  n43["EVEN-QUINTIC-REPEATED-CUBIC-<br/>NONEVENTUAL-OBSTRUCTION<br/>proved"]
+  n43["GAUSSIAN-INVARIANT-QUARTIC-<br/>FINITE-IMAGES<br/>proved"]
   class n43 proved
-  n44["EVEN-QUINTIC-D0-BALANCED-PRYM-<br/>NONEVENTUAL-OBSTRUCTION<br/>proved"]
+  n44["EVEN-QUINTIC-REPEATED-CUBIC-<br/>NONEVENTUAL-OBSTRUCTION<br/>proved"]
   class n44 proved
-  n45["GMC3-SHARP-CIRCULAR-SUPPORT-<br/>ALL-DEGREES<br/>proved"]
+  n45["EVEN-QUINTIC-D0-BALANCED-PRYM-<br/>NONEVENTUAL-OBSTRUCTION<br/>proved"]
   class n45 proved
-  n46["GAUSSIAN-DIMENSION-DEGREE<br/>proved<br/>OR routes"]
+  n46["GMC3-SHARP-CIRCULAR-SUPPORT-<br/>ALL-DEGREES<br/>proved"]
   class n46 proved
-  n47["GMC3-SHARP-DEGREE-FOUR-SPARSE-<br/>BOUNDARY<br/>proved"]
+  n47["GAUSSIAN-DIMENSION-DEGREE<br/>proved<br/>OR routes"]
   class n47 proved
-  n48["GAUSSIAN-CUBIC-GEOMETRIC-<br/>PREFIX-LOWER-SIXTEEN<br/>proved"]
+  n48["GMC3-SHARP-DEGREE-FOUR-SPARSE-<br/>BOUNDARY<br/>proved"]
   class n48 proved
-  n49["COMPACT-COADJOINT-AND-<br/>CHEVALLEY-Q-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n49["GAUSSIAN-CUBIC-GEOMETRIC-<br/>PREFIX-LOWER-SIXTEEN<br/>proved"]
   class n49 proved
-  n50["GAUSSIAN-QUADRATIC-RADIAL-<br/>UNRESTRICTED-FINITE-IMAGES<br/>proved"]
+  n50["COMPACT-COADJOINT-AND-<br/>CHEVALLEY-Q-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n50 proved
-  n51["GAUSSIAN-CUBIC-RADIAL-SAFETY-<br/>AND-RELATIVE-FIBRES<br/>proved"]
+  n51["GAUSSIAN-QUADRATIC-RADIAL-<br/>UNRESTRICTED-FINITE-IMAGES<br/>proved"]
   class n51 proved
-  n52["ALBERT-FULL-NORMALIZER-<br/>PROJECTIVE-CUBIC-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n52["GAUSSIAN-CUBIC-RADIAL-SAFETY-<br/>AND-RELATIVE-FIBRES<br/>proved"]
   class n52 proved
-  n53["GAUSSIAN-W-SQUARE-HIGH-DEGREE-<br/>SCALAR-CLASSIFICATION<br/>proved<br/>OR routes"]
+  n53["ALBERT-FULL-NORMALIZER-<br/>PROJECTIVE-CUBIC-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n53 proved
-  n54["GAUSSIAN-QUADRATIC-W-FINITE-<br/>IMAGES<br/>proved"]
+  n54["GAUSSIAN-W-SQUARE-HIGH-DEGREE-<br/>SCALAR-CLASSIFICATION<br/>proved<br/>OR routes"]
   class n54 proved
-  n55["GAUSSIAN-W-AFFINE-SCALAR-<br/>CLASSIFICATION<br/>proved"]
+  n55["GAUSSIAN-QUADRATIC-W-FINITE-<br/>IMAGES<br/>proved"]
   class n55 proved
-  n56["GAUSSIAN-EXCEPTIONAL-LOCAL-<br/>PREFIX-SIXTEEN<br/>proved"]
+  n56["GAUSSIAN-W-AFFINE-SCALAR-<br/>CLASSIFICATION<br/>proved"]
   class n56 proved
-  n57["EFFECTIVE-PRIME-FACE-PURE-<br/>PARAMETER-ELIMINATION<br/>proved"]
+  n57["GAUSSIAN-EXCEPTIONAL-LOCAL-<br/>PREFIX-SIXTEEN<br/>proved"]
   class n57 proved
-  n58["GAUSSIAN-INVARIANT-QUINTIC-<br/>FINITE-IMAGES<br/>proved"]
+  n58["EFFECTIVE-PRIME-FACE-PURE-<br/>PARAMETER-ELIMINATION<br/>proved"]
   class n58 proved
-  n59["GAUSSIAN-QUADRATIC-RADIAL-<br/>LOGARITHMIC-FINITE-IMAGES<br/>proved"]
+  n59["GAUSSIAN-INVARIANT-QUINTIC-<br/>FINITE-IMAGES<br/>proved"]
   class n59 proved
-  n60["GAUSSIAN-STRUCTURE<br/>proved"]
+  n60["GAUSSIAN-QUADRATIC-RADIAL-<br/>LOGARITHMIC-FINITE-IMAGES<br/>proved"]
   class n60 proved
-  n61["COMPACT-Q-NONABELIAN-<br/>SUBMERSION-ZERO-ALLFIELD-<br/>COUNTEREXAMPLES<br/>proved"]
+  n61["GAUSSIAN-STRUCTURE<br/>proved"]
   class n61 proved
-  n62["GAUSSIAN-QUADRATIC-W-COMPLETE-<br/>SCALAR-CLASSIFICATION<br/>proved"]
+  n62["COMPACT-Q-NONABELIAN-<br/>SUBMERSION-ZERO-ALLFIELD-<br/>COUNTEREXAMPLES<br/>proved"]
   class n62 proved
-  n63["EVEN-ODD-ANGULAR-STRIPPED-<br/>QUINTIC-PURITY-CLASSIFICATION<br/>proved"]
+  n63["GAUSSIAN-QUADRATIC-W-COMPLETE-<br/>SCALAR-CLASSIFICATION<br/>proved"]
   class n63 proved
-  n64["COMPACT-RATIONAL-TORUS-<br/>NORMALIZER-ALLFIELD-UNIT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n64["EVEN-ODD-ANGULAR-STRIPPED-<br/>QUINTIC-PURITY-CLASSIFICATION<br/>proved"]
   class n64 proved
-  n65["BALANCED-BDI-STANDARD-Q-FULL-<br/>NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n65["COMPACT-RATIONAL-TORUS-<br/>NORMALIZER-ALLFIELD-UNIT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n65 proved
-  n66["COMPACT-Q-NONIDEAL-<br/>HOMOGENEOUS-ALLFIELD-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
+  n66["BALANCED-BDI-STANDARD-Q-FULL-<br/>NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n66 proved
-  n67["HOMOGENEOUS-QUOTIENT-FIXED-<br/>PHASE-TRACE-AND-WITNESS-<br/>TRANSPORT<br/>proved"]
+  n67["COMPACT-Q-NONIDEAL-<br/>HOMOGENEOUS-ALLFIELD-PRODUCT-<br/>COUNTEREXAMPLES<br/>proved"]
   class n67 proved
   n68["CONSTANT-CUBIC-INVARIANT-<br/>FIXED-SHAPE-AND-ELLIPTIC-<br/>REDUCTION<br/>proved"]
   class n68 proved
@@ -2939,299 +2942,299 @@ flowchart LR
   class n79 proved
   r0{"AND<br/>RULE-ASSEMBLE-AFFINE-GAUSSIAN-<br/>LAURENT-MEAN-VARIANCE-<br/>CLASSIFICATION<br/>+3 omitted proof premises<br/>proved"}
   class r0 proved
-  r0 --> n34
+  r0 --> n35
   r1{"AND<br/>ASSEMBLE-FULL-TRACE-PRINCIPAL<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r1 proved
   r1 --> n77
   r2{"AND<br/>RULE-ALBERT-FULL-NORMALIZER-<br/>PROJECTIVE-CUBIC-PRODUCT-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r2 proved
-  r2 --> n52
+  r2 --> n53
   r3{"AND<br/>RULE-ALGEBRAIC-SPLINE-<br/>RATIONAL-AMPLIFICATION-<br/>CONDITIONAL-COUNTEREXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r3 proved
-  r3 --> n23
+  r3 --> n24
   r4{"AND<br/>BUNDLE-427-429-2<br/>+1 pinned source<br/>+12 omitted proof premises<br/>proved"}
   class r4 proved
-  r4 --> n30
+  r4 --> n31
   r5{"AND<br/>RULE-BALANCED-BDI-STANDARD-Q-<br/>FULL-NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r5 proved
-  r5 --> n65
+  r5 --> n66
   r6{"AND<br/>RULE-BALANCED-PROJECTOR-FULL-<br/>NORMALIZER-PRODUCT-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r6 proved
-  r6 --> n36
+  r6 --> n37
   r7{"AND<br/>RULE-COMPACT-COADJOINT-AND-<br/>CHEVALLEY-Q-PRODUCT-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r7 proved
-  r7 --> n49
+  r7 --> n50
   r8{"AND<br/>RULE-COMPACT-Q-NONABELIAN-<br/>SUBMERSION-ZERO-ALLFIELD-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+8 omitted proof premises<br/>proved"}
   class r8 proved
-  r8 --> n61
+  r8 --> n62
   r9{"AND<br/>RULE-NIP-PRINCIPAL-ASSEMBLY<br/>+4 omitted proof premises<br/>proved"}
   class r9 proved
-  r9 --> n66
+  r9 --> n67
   r10{"AND<br/>RULE-COMPACT-RATIONAL-TORUS-<br/>NORMALIZER-ALLFIELD-UNIT-<br/>COUNTEREXAMPLES<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r10 proved
-  r10 --> n64
+  r10 --> n65
   r11{"AND<br/>DERIVE-430-432-433-21<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
   class r11 proved
   r11 --> n68
   r12{"AND<br/>RULE-EFFECTIVE-PRIME-FACE-<br/>PURE-PARAMETER-ELIMINATION<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r12 proved
-  r12 --> n57
+  r12 --> n58
   r13{"AND<br/>RULE-EPA-PRINCIPAL-ASSEMBLY<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r13 proved
   r13 --> n69
   r14{"AND<br/>RULE-EVEN-ODD-ANGULAR-<br/>STRIPPED-QUINTIC-PURITY-<br/>CLASSIFICATION-ASSEMBLY<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r14 proved
-  r14 --> n63
+  r14 --> n64
   r15{"AND<br/>RULE-EVEN-QUINTIC-D0-BALANCED-<br/>PRYM-NONEVENTUAL-OBSTRUCTION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r15 proved
-  r15 --> n44
+  r15 --> n45
   r16{"AND<br/>RULE-BD5-REPEATED-CUBIC-<br/>PRINCIPAL-ASSEMBLY<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r16 proved
-  r16 --> n43
+  r16 --> n44
   r17{"AND<br/>ASSEMBLE-FIELD-MATHIEU-<br/>PRODUCT-QUADRATIC-PRINCIPAL<br/>+1 pinned source<br/>+8 omitted proof premises<br/>proved"}
   class r17 proved
-  r17 --> n41
+  r17 --> n42
   r18{"AND<br/>RULE-FINITE-PIECEWISE-<br/>POLYNOMIAL-HEIGHT-ALL-ORDER-<br/>RADIAL-CRITERION<br/>+1 pinned source<br/>+8 omitted proof premises<br/>proved"}
   class r18 proved
-  r18 --> n29
-  r19{"AND<br/>SOURCE-ROUTE-GAUSSIAN-ANGULAR-<br/>CORE-IMAGES<br/>+11 omitted proof premises<br/>proved"}
+  r18 --> n30
+  r19{"AND<br/>DERIVE-GAUSSIAN-ACTUAL-PERIOD-<br/>RELATIONS<br/>+2 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n22
-  r20{"AND<br/>GAUSSIAN-ANGULAR-FIVE-THREE-<br/>ROOT-PROFILES-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r19 --> n17
+  r20{"AND<br/>SOURCE-ROUTE-GAUSSIAN-ANGULAR-<br/>CORE-IMAGES<br/>+11 omitted proof premises<br/>proved"}
   class r20 proved
-  r20 --> n31
-  r21{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-FIVE-THREE-ROOT-<br/>PROFILES<br/>proved"}
+  r20 --> n23
+  r21{"AND<br/>GAUSSIAN-ANGULAR-FIVE-THREE-<br/>ROOT-PROFILES-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r21 proved
-  n17 --> r21
-  r21 --> n31
-  r22{"AND<br/>GAUSSIAN-ANGULAR-SINGLE-<br/>FREQUENCY-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  r21 --> n32
+  r22{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-FIVE-THREE-ROOT-<br/>PROFILES<br/>proved"}
   class r22 proved
-  r22 --> n19
-  r23{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-SINGLE-FREQUENCY<br/>proved"}
+  n18 --> r22
+  r22 --> n32
+  r23{"AND<br/>GAUSSIAN-ANGULAR-SINGLE-<br/>FREQUENCY-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r23 proved
-  n17 --> r23
-  r23 --> n19
-  r24{"AND<br/>GAUSSIAN-ANGULAR-STATIONARY-<br/>ZERO-CHARGE-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r23 --> n20
+  r24{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-SINGLE-FREQUENCY<br/>proved"}
   class r24 proved
-  r24 --> n15
-  r25{"AND<br/>GAUSSIAN-ANGULAR-THREE-ROOT-<br/>COLUMN-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  n18 --> r24
+  r24 --> n20
+  r25{"AND<br/>GAUSSIAN-ANGULAR-STATIONARY-<br/>ZERO-CHARGE-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r25 proved
-  r25 --> n32
-  r26{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-THREE-ROOT-COLUMN<br/>proved"}
+  r25 --> n15
+  r26{"AND<br/>GAUSSIAN-ANGULAR-THREE-ROOT-<br/>COLUMN-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r26 proved
-  n17 --> r26
-  r26 --> n32
-  r27{"AND<br/>GAUSSIAN-ANGULAR-TWO-ROOT-<br/>COLUMNS-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r26 --> n33
+  r27{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-THREE-ROOT-COLUMN<br/>proved"}
   class r27 proved
-  n19 --> r27
-  r27 --> n27
-  r28{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-TWO-ROOT-COLUMNS<br/>proved"}
+  n18 --> r27
+  r27 --> n33
+  r28{"AND<br/>GAUSSIAN-ANGULAR-TWO-ROOT-<br/>COLUMNS-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r28 proved
-  n17 --> r28
-  r28 --> n27
-  r29{"AND<br/>MINORS-ONLY-ROUTE-GAUSSIAN-<br/>AXIAL-CUBIC-MOMENT-SCHEME<br/>+1 omitted proof premise<br/>proved"}
+  n20 --> r28
+  r28 --> n28
+  r29{"AND<br/>TWO-POLE-IMPLIES-GAUSSIAN-<br/>ANGULAR-TWO-ROOT-COLUMNS<br/>proved"}
   class r29 proved
-  r29 --> n24
-  r30{"AND<br/>SOURCE-ROUTE-GAUSSIAN-AXIAL-<br/>CUBIC-MOMENT-SCHEME<br/>+7 omitted proof premises<br/>proved"}
+  n18 --> r29
+  r29 --> n28
+  r30{"AND<br/>MINORS-ONLY-ROUTE-GAUSSIAN-<br/>AXIAL-CUBIC-MOMENT-SCHEME<br/>+1 omitted proof premise<br/>proved"}
   class r30 proved
-  r30 --> n24
-  r31{"AND<br/>DERIVE-GAUSSIAN-CUBIC-<br/>GEOMETRIC-PREFIX-LOWER-SIXTEEN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r30 --> n25
+  r31{"AND<br/>SOURCE-ROUTE-GAUSSIAN-AXIAL-<br/>CUBIC-MOMENT-SCHEME<br/>+7 omitted proof premises<br/>proved"}
   class r31 proved
-  r31 --> n48
-  r32{"AND<br/>SOURCE-ROUTE-GAUSSIAN-CUBIC-<br/>RADIAL-SAFETY-AND-RELATIVE-<br/>FIBRES<br/>+7 omitted proof premises<br/>proved"}
+  r31 --> n25
+  r32{"AND<br/>DERIVE-GAUSSIAN-CUBIC-<br/>GEOMETRIC-PREFIX-LOWER-SIXTEEN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r32 proved
-  r32 --> n51
-  r33{"AND<br/>AUDIT-A-boundary-from-cases<br/>+4 omitted proof premises<br/>proved"}
+  r32 --> n49
+  r33{"AND<br/>SOURCE-ROUTE-GAUSSIAN-CUBIC-<br/>RADIAL-SAFETY-AND-RELATIVE-<br/>FIBRES<br/>+7 omitted proof premises<br/>proved"}
   class r33 proved
-  r33 --> n46
-  r34{"AND<br/>AUDIT-A-boundary-from-owned-<br/>binary-alternative<br/>+4 omitted proof premises<br/>proved"}
+  r33 --> n52
+  r34{"AND<br/>AUDIT-A-boundary-from-cases<br/>+4 omitted proof premises<br/>proved"}
   class r34 proved
-  r34 --> n46
-  r35{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>DIMENSION-DEGREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r34 --> n47
+  r35{"AND<br/>AUDIT-A-boundary-from-owned-<br/>binary-alternative<br/>+4 omitted proof premises<br/>proved"}
   class r35 proved
-  r35 --> n46
-  r36{"AND<br/>DERIVE-GAUSSIAN-EVEN-FACE-<br/>SEXTIC-PURITY<br/>+4 omitted proof premises<br/>proved"}
+  r35 --> n47
+  r36{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>DIMENSION-DEGREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r36 proved
-  r36 --> n18
-  r37{"AND<br/>DERIVE-GAUSSIAN-EXCEPTIONAL-<br/>LOCAL-PREFIX-SIXTEEN<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r36 --> n47
+  r37{"AND<br/>DERIVE-GAUSSIAN-EVEN-FACE-<br/>SEXTIC-PURITY<br/>+4 omitted proof premises<br/>proved"}
   class r37 proved
-  r37 --> n56
-  r38{"AND<br/>SOURCE-ROUTE-GAUSSIAN-GENERIC-<br/>FIVE-DIRECTION-MOMENT-SCHEMES<br/>+8 omitted proof premises<br/>proved"}
+  r37 --> n19
+  r38{"AND<br/>DERIVE-GAUSSIAN-EXCEPTIONAL-<br/>LOCAL-PREFIX-SIXTEEN<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r38 proved
-  r38 --> n25
-  r39{"AND<br/>SOURCE-ROUTE-<br/>GAUSSIAN-H21-AFFINE-CHART<br/>+1 pinned source<br/>+24 omitted proof premises<br/>proved"}
+  r38 --> n57
+  r39{"AND<br/>SOURCE-ROUTE-GAUSSIAN-GENERIC-<br/>FIVE-DIRECTION-MOMENT-SCHEMES<br/>+8 omitted proof premises<br/>proved"}
   class r39 proved
-  r39 --> n40
-  r40{"AND<br/>GAUSSIAN-H21-CONSTANT-FACE-<br/>NONNEGATIVE-CHARGES-PROOF<br/>+1 omitted proof premise<br/>proved"}
+  r39 --> n26
+  r40{"AND<br/>SOURCE-ROUTE-<br/>GAUSSIAN-H21-AFFINE-CHART<br/>+1 pinned source<br/>+24 omitted proof premises<br/>proved"}
   class r40 proved
-  n17 --> r40
-  r40 --> n70
-  r41{"AND<br/>GAUSSIAN-H21-DEGREE-ELEVEN-<br/>NECESSARY-FACE-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r40 --> n41
+  r41{"AND<br/>GAUSSIAN-H21-CONSTANT-FACE-<br/>NONNEGATIVE-CHARGES-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r41 proved
-  n72 --> r41
-  n7 --> r41
-  n19 --> r41
-  n27 --> r41
-  r41 --> n73
-  r42{"AND<br/>GAUSSIAN-H21-DEGREE-NINE-AND-<br/>HOMOGENEOUS-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n18 --> r41
+  r41 --> n70
+  r42{"AND<br/>GAUSSIAN-H21-DEGREE-ELEVEN-<br/>NECESSARY-FACE-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r42 proved
-  n37 --> r42
-  r42 --> n71
-  r43{"AND<br/>GAUSSIAN-H21-DEGREE-TEN-<br/>NECESSARY-FACE-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n72 --> r42
+  n7 --> r42
+  n20 --> r42
+  n28 --> r42
+  r42 --> n73
+  r43{"AND<br/>GAUSSIAN-H21-DEGREE-NINE-AND-<br/>HOMOGENEOUS-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  n7 --> r43
-  r43 --> n72
-  r44{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>FOUR-ROOT-REDUCTION-PROOF<br/>proved"}
+  n38 --> r43
+  r43 --> n71
+  r44{"AND<br/>GAUSSIAN-H21-DEGREE-TEN-<br/>NECESSARY-FACE-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r44 proved
-  n75 --> r44
-  n31 --> r44
-  r44 --> n76
-  r45{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>NECESSARY-FACES-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n7 --> r44
+  r44 --> n72
+  r45{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>FOUR-ROOT-REDUCTION-PROOF<br/>proved"}
   class r45 proved
-  n72 --> r45
-  n73 --> r45
-  n27 --> r45
+  n75 --> r45
   n32 --> r45
-  r45 --> n74
-  r46{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>TWO-POLE-REDUCTION-PROOF<br/>proved"}
+  r45 --> n76
+  r46{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>NECESSARY-FACES-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r46 proved
-  n74 --> r46
-  n15 --> r46
+  n72 --> r46
+  n73 --> r46
+  n28 --> r46
   n33 --> r46
-  r46 --> n75
-  r47{"AND<br/>GAUSSIAN-INVARIANT-CORE-EVEN-<br/>GROWTH-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r46 --> n74
+  r47{"AND<br/>GAUSSIAN-H21-DEGREE-TWELVE-<br/>TWO-POLE-REDUCTION-PROOF<br/>proved"}
   class r47 proved
-  r47 --> n20
-  r48{"AND<br/>GAUSSIAN-INVARIANT-CORE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n74 --> r47
+  n15 --> r47
+  n34 --> r47
+  r47 --> n75
+  r48{"AND<br/>GAUSSIAN-INVARIANT-CORE-EVEN-<br/>GROWTH-PROOF<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r48 proved
-  n20 --> r48
-  r48 --> n28
-  r49{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>INVARIANT-QUARTIC-FINITE-<br/>IMAGES<br/>+5 omitted proof premises<br/>proved"}
+  r48 --> n21
+  r49{"AND<br/>GAUSSIAN-INVARIANT-CORE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r49 proved
-  r49 --> n42
-  r50{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>INVARIANT-QUINTIC-FINITE-<br/>IMAGES<br/>+11 omitted proof premises<br/>proved"}
+  n21 --> r49
+  r49 --> n29
+  r50{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>INVARIANT-QUARTIC-FINITE-<br/>IMAGES<br/>+5 omitted proof premises<br/>proved"}
   class r50 proved
-  r50 --> n58
-  r51{"AND<br/>RULE-ASSEMBLE-GAUSSIAN-<br/>LAURENT-SHARP-DIMENSION-<br/>BOUNDARY<br/>+6 omitted proof premises<br/>proved"}
+  r50 --> n43
+  r51{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>INVARIANT-QUINTIC-FINITE-<br/>IMAGES<br/>+11 omitted proof premises<br/>proved"}
   class r51 proved
-  r51 --> n35
-  r52{"AND<br/>RULE-ASSEMBLE-GAUSSIAN-<br/>LAURENT-SHARP-DIMENSION-<br/>DEGREE-IMPLICATION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
+  r51 --> n59
+  r52{"AND<br/>RULE-ASSEMBLE-GAUSSIAN-<br/>LAURENT-SHARP-DIMENSION-<br/>BOUNDARY<br/>+6 omitted proof premises<br/>proved"}
   class r52 proved
-  r52 --> n39
-  r53{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>MULTIBASE-GENERIC-IMAGES<br/>+4 omitted proof premises<br/>proved"}
+  r52 --> n36
+  r53{"AND<br/>RULE-ASSEMBLE-GAUSSIAN-<br/>LAURENT-SHARP-DIMENSION-<br/>DEGREE-IMPLICATION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
   class r53 proved
-  r53 --> n10
-  r54{"AND<br/>RADIAL-MOMENT-SCHEMES-TO-<br/>PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r53 --> n40
+  r54{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>MULTIBASE-GENERIC-IMAGES<br/>+4 omitted proof premises<br/>proved"}
   class r54 proved
-  r54 --> n79
-  r55{"AND<br/>SOURCE-ROUTE-GAUSSIAN-PARITY-<br/>INVARIANT-FINITE-IMAGES<br/>+6 omitted proof premises<br/>proved"}
+  r54 --> n10
+  r55{"AND<br/>RADIAL-MOMENT-SCHEMES-TO-<br/>PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r55 proved
-  r55 --> n26
-  r56{"AND<br/>RULE-GRN-PRINCIPAL-ASSEMBLY<br/>+5 omitted proof premises<br/>proved"}
+  r55 --> n79
+  r56{"AND<br/>SOURCE-ROUTE-GAUSSIAN-PARITY-<br/>INVARIANT-FINITE-IMAGES<br/>+6 omitted proof premises<br/>proved"}
   class r56 proved
-  r56 --> n38
-  r57{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-RADIAL-LOGARITHMIC-<br/>FINITE-IMAGES<br/>+11 omitted proof premises<br/>proved"}
+  r56 --> n27
+  r57{"AND<br/>RULE-GRN-PRINCIPAL-ASSEMBLY<br/>+5 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n59
-  r58{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-RADIAL-UNRESTRICTED-<br/>FINITE-IMAGES<br/>+7 omitted proof premises<br/>proved"}
+  r57 --> n39
+  r58{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-RADIAL-LOGARITHMIC-<br/>FINITE-IMAGES<br/>+11 omitted proof premises<br/>proved"}
   class r58 proved
-  r58 --> n50
-  r59{"AND<br/>GAUSSIAN-QUADRATIC-W-COMPLETE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+6 omitted proof premises<br/>proved"}
+  r58 --> n60
+  r59{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-RADIAL-UNRESTRICTED-<br/>FINITE-IMAGES<br/>+7 omitted proof premises<br/>proved"}
   class r59 proved
-  r59 --> n62
-  r60{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-W-FINITE-IMAGES<br/>+9 omitted proof premises<br/>proved"}
+  r59 --> n51
+  r60{"AND<br/>GAUSSIAN-QUADRATIC-W-COMPLETE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+6 omitted proof premises<br/>proved"}
   class r60 proved
-  r60 --> n54
-  r61{"AND<br/>DERIVE-GAUSSIAN-SPHERE-<br/>PROJECTED-MOMENT-INTERPOLATION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r60 --> n63
+  r61{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>QUADRATIC-W-FINITE-IMAGES<br/>+9 omitted proof premises<br/>proved"}
   class r61 proved
-  r61 --> n11
-  r62{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>STRUCTURE<br/>+1 pinned source<br/>+188 omitted proof premises<br/>proved"}
+  r61 --> n55
+  r62{"AND<br/>DERIVE-GAUSSIAN-SPHERE-<br/>PROJECTED-MOMENT-INTERPOLATION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r62 proved
-  r62 --> n60
-  r63{"AND<br/>GAUSSIAN-TWO-POLE-MOMENT-<br/>TRANSFORM-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r62 --> n11
+  r63{"AND<br/>SOURCE-ROUTE-GAUSSIAN-<br/>STRUCTURE<br/>+1 pinned source<br/>+188 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n17
-  r64{"AND<br/>DERIVE-GAUSSIAN-TWO-RADIAL-<br/>BLOCKS-SHARP-MARKED-PAIR-<br/>NILPOTENCE<br/>+4 omitted proof premises<br/>proved"}
+  r63 --> n61
+  r64{"AND<br/>GAUSSIAN-TWO-POLE-MOMENT-<br/>TRANSFORM-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r64 proved
-  r64 --> n78
-  r65{"AND<br/>GAUSSIAN-VARIABLE-W-SQUARE-<br/>LOOP-OBSTRUCTION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r64 --> n18
+  r65{"AND<br/>DERIVE-GAUSSIAN-TWO-RADIAL-<br/>BLOCKS-SHARP-MARKED-PAIR-<br/>NILPOTENCE<br/>+4 omitted proof premises<br/>proved"}
   class r65 proved
-  r65 --> n5
-  r66{"AND<br/>DERIVE-GAUSSIAN-W-AFFINE-<br/>CYCLIC-MONOMIAL-EXACT-ACTUAL-<br/>IMAGE<br/>+1 omitted proof premise<br/>proved"}
+  r65 --> n78
+  r66{"AND<br/>GAUSSIAN-VARIABLE-W-SQUARE-<br/>LOOP-OBSTRUCTION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r66 proved
-  r66 --> n1
-  r67{"AND<br/>DERIVE-GAUSSIAN-W-AFFINE-<br/>ROTATIONAL-DOMINANCE-<br/>DIVERGENCE<br/>+2 omitted proof premises<br/>proved"}
+  r66 --> n5
+  r67{"AND<br/>DERIVE-GAUSSIAN-W-AFFINE-<br/>CYCLIC-MONOMIAL-EXACT-ACTUAL-<br/>IMAGE<br/>+1 omitted proof premise<br/>proved"}
   class r67 proved
-  r67 --> n13
-  r68{"AND<br/>GAUSSIAN-W-AFFINE-SCALAR-<br/>CLASSIFICATION-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  r67 --> n1
+  r68{"AND<br/>DERIVE-GAUSSIAN-W-AFFINE-<br/>ROTATIONAL-DOMINANCE-<br/>DIVERGENCE<br/>+2 omitted proof premises<br/>proved"}
   class r68 proved
-  n12 --> r68
-  r68 --> n55
-  r69{"AND<br/>GAUSSIAN-W-AFFINE-UNIT-<br/>DIVERGENCE-AND-RANK-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r68 --> n13
+  r69{"AND<br/>GAUSSIAN-W-AFFINE-SCALAR-<br/>CLASSIFICATION-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r69 proved
-  r69 --> n12
-  r70{"AND<br/>DERIVE-WS-VIA-UNIT-MARKER<br/>+3 omitted proof premises<br/>proved"}
+  n12 --> r69
+  r69 --> n56
+  r70{"AND<br/>GAUSSIAN-W-AFFINE-UNIT-<br/>DIVERGENCE-AND-RANK-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r70 proved
-  r70 --> n53
-  r71{"AND<br/>GAUSSIAN-W-SQUARE-HIGH-DEGREE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  r70 --> n12
+  r71{"AND<br/>DERIVE-WS-VIA-UNIT-MARKER<br/>+3 omitted proof premises<br/>proved"}
   class r71 proved
-  n5 --> r71
-  r71 --> n53
-  r72{"AND<br/>GAUSSIAN-WEIGHT-FIVE-POSITIVE-<br/>LOWEST-CHARGE-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r71 --> n54
+  r72{"AND<br/>GAUSSIAN-W-SQUARE-HIGH-DEGREE-<br/>SCALAR-CLASSIFICATION-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r72 proved
-  n4 --> r72
-  n0 --> r72
-  n28 --> r72
-  r72 --> n33
-  r73{"AND<br/>GAUSSIAN-WEIGHT-FOUR-THREE-<br/>TERM-TIE-PROOF<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n5 --> r72
+  r72 --> n54
+  r73{"AND<br/>GAUSSIAN-WEIGHT-FIVE-POSITIVE-<br/>LOWEST-CHARGE-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  r73 --> n4
-  r74{"AND<br/>DERIVE-GAUSSIAN-WICK-BINOMIAL-<br/>MOMENT-CLASSIFICATION<br/>+1 omitted proof premise<br/>proved"}
+  n4 --> r73
+  n0 --> r73
+  n29 --> r73
+  r73 --> n34
+  r74{"AND<br/>GAUSSIAN-WEIGHT-FOUR-THREE-<br/>TERM-TIE-PROOF<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r74 proved
-  r74 --> n2
-  r75{"AND<br/>SOURCE-ROUTE-GAUSSIAN-ZERO-<br/>BOUNDARY-QUINTIC-MOMENT-SCHEME<br/>+6 omitted proof premises<br/>proved"}
+  r74 --> n4
+  r75{"AND<br/>DERIVE-GAUSSIAN-WICK-BINOMIAL-<br/>MOMENT-CLASSIFICATION<br/>+1 omitted proof premise<br/>proved"}
   class r75 proved
-  r75 --> n21
-  r76{"AND<br/>GMC3-COMMON-RADIAL-MINIMUM-<br/>OBSTRUCTION-PROOF<br/>+2 omitted proof premises<br/>proved"}
+  r75 --> n2
+  r76{"AND<br/>SOURCE-ROUTE-GAUSSIAN-ZERO-<br/>BOUNDARY-QUINTIC-MOMENT-SCHEME<br/>+6 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n8
-  r77{"AND<br/>GMC3-FIVE-TERM-ORTHOGONAL-<br/>ORBIT-INVARIANTS-PROOF<br/>proved"}
+  r76 --> n22
+  r77{"AND<br/>GMC3-COMMON-RADIAL-MINIMUM-<br/>OBSTRUCTION-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r77 proved
-  n9 --> r77
-  r77 --> n16
-  r78{"AND<br/>GMC3-FIVE-TERM-QUARTIC-<br/>CLASSIFICATION-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r77 --> n8
+  r78{"AND<br/>GMC3-FIVE-TERM-ORTHOGONAL-<br/>ORBIT-INVARIANTS-PROOF<br/>proved"}
   class r78 proved
-  r78 --> n9
-  r79{"AND<br/>GMC3-FOUR-TERM-SAFETY-ALL-<br/>DEGREES-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  n9 --> r78
+  r78 --> n16
+  r79{"AND<br/>GMC3-FIVE-TERM-QUARTIC-<br/>CLASSIFICATION-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r79 proved
-  r79 --> n37
-  r80{"AND<br/>GMC3-JOINT-VOLUME-OBSTRUCTION-<br/>PROOF<br/>+4 omitted proof premises<br/>proved"}
+  r79 --> n9
+  r80{"AND<br/>GMC3-FOUR-TERM-SAFETY-ALL-<br/>DEGREES-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n6
-  r81{"AND<br/>GMC3-NEUTRAL-PROJECTION-AND-<br/>DEGREE-TIE-PROOF<br/>+1 omitted proof premise<br/>proved"}
+  r80 --> n38
+  r81{"AND<br/>GMC3-JOINT-VOLUME-OBSTRUCTION-<br/>PROOF<br/>+4 omitted proof premises<br/>proved"}
   class r81 proved
-  n0 --> r81
-  r81 --> n3
-  r82{"AND<br/>GMC3-SHARP-CIRCULAR-SUPPORT-<br/>ALL-DEGREES-PROOF<br/>+1 omitted proof premise<br/>proved"}
+  r81 --> n6
+  r82{"AND<br/>GMC3-NEUTRAL-PROJECTION-AND-<br/>DEGREE-TIE-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r82 proved
-  n37 --> r82
-  r82 --> n45
-  r83{"AND<br/>GMC3-SHARP-DEGREE-FOUR-SPARSE-<br/>BOUNDARY-PROOF<br/>+2 omitted proof premises<br/>proved"}
+  n0 --> r82
+  r82 --> n3
+  r83{"AND<br/>GMC3-SHARP-CIRCULAR-SUPPORT-<br/>ALL-DEGREES-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r83 proved
-  n16 --> r83
-  r83 --> n47
-  r84{"AND<br/>GMC3-UNIQUE-OPPOSITE-MAXIMUM-<br/>OBSTRUCTION-PROOF<br/>+1 omitted proof premise<br/>proved"}
+  n38 --> r83
+  r83 --> n46
+  r84{"AND<br/>GMC3-SHARP-DEGREE-FOUR-SPARSE-<br/>BOUNDARY-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r84 proved
-  r84 --> n0
-  r85{"AND<br/>GMC3-VERTICAL-DIVISOR-<br/>OBSTRUCTION-PROOF<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
+  n16 --> r84
+  r84 --> n48
+  r85{"AND<br/>GMC3-UNIQUE-OPPOSITE-MAXIMUM-<br/>OBSTRUCTION-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r85 proved
-  r85 --> n7
-  r86{"AND<br/>SOURCE-ROUTE-GVC-GMC-IMAGE<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r85 --> n0
+  r86{"AND<br/>GMC3-VERTICAL-DIVISOR-<br/>OBSTRUCTION-PROOF<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
   class r86 proved
-  r86 --> n14
-  r87{"AND<br/>RULE-HOMOGENEOUS-QUOTIENT-<br/>FIXED-PHASE-TRACE-AND-WITNESS-<br/>TRANSPORT<br/>+1 pinned source<br/>+14 omitted proof premises<br/>proved"}
+  r86 --> n7
+  r87{"AND<br/>SOURCE-ROUTE-GVC-GMC-IMAGE<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r87 proved
-  r87 --> n67
+  r87 --> n14
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -3240,7 +3243,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 88 routes (6087 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 88 routes (6091 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

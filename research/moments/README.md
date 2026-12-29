@@ -12,6 +12,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Gaussian dimension-degree boundary | Published preprints | proved | [Source](../../results/README.md) |
 | Complete reductive Mathieu classification | Published preprints | proved | [Source](../../results/README.md) |
 | All-degree Gaussian structure and safety gap | Internal result | proved | [Source](vanishing/GAUSSIAN_AMPLITUDE_IDEALS_AND_WEIGHT_INVARIANCE.md) |
+| Computing actual Gaussian moment relations | Internal result | proved | [Source](vanishing/GAUSSIAN_ACTUAL_KERNEL.md) |
 | Exact multibase Gaussian generic marked images | Internal result | proved | [Source](vanishing/GAUSSIAN_MULTIBASE_QUADRATIC_FIBRE_GENERIC_IMAGE.md) |
 | Angular-core reduction and exact original marked images | Internal result | proved | [Source](vanishing/GAUSSIAN_ANGULAR_CORE_FULL_IMAGE_INVARIANCE.md) |
 | Complete quadratic-W Gaussian finite-image classification | Internal result | proved | [Source](vanishing/GAUSSIAN_QUADRATIC_W_FINITE_IMAGE_CLASSIFICATION.md) |
@@ -2202,7 +2203,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Simplex optimality for two exchangeable blocks at fixed correlation and large even counts | Internal result | proved | [Source](../plurality-stability/TWO_BLOCK_SIMPLEX.md) |
 | Plurality bound and extremizing voter weights for two exchangeable blocks | Internal result | proved | [Source](../plurality-stability/TWO_BLOCK_SIMPLEX.md) |
 
-**Computed obligations:** 65 unresolved; 40 resolved within their exact scope.
+**Computed obligations:** 64 unresolved; 41 resolved within their exact scope.
 
 
 Scope limits:
@@ -2318,6 +2319,7 @@ Scope limits:
 - With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.
 - The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.
 - At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.
+- Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.
 
 Tracked obligations (computed states):
 
