@@ -2,7 +2,7 @@
   "venue": "Hexagon",
   "submissionUrl": "https://hexagonmath.org/submit",
   "requirementsUrl": "https://hexagonmath.org/about",
-  "status": "submission-pending",
+  "status": "published",
   "requirementsChecked": "2026-12-29",
   "fields": {
     "title": "Sharp multiplicity one for K3 point counts modulo p",
@@ -78,6 +78,8 @@
     "sha256": "47f2771ede110cececbf54f2e0eb63d709c620a66ffc559606e5c618453172d6"
   },
   "reviewRecord": "metadata.json",
-  "reservedIdentifier": "hexagon:2612.11048",
-  "recordScope": "The contributor reported the pending identifier. The fields describe local preparation. The final form entries and server files have not been verified."
+  "recordScope": "The fields describe the local form draft. See published/hexagon-metadata.json for the public declarations, tools and license. The archive hashes cover the original upload and locally built PDF.",
+  "identifier": "hexagon:2612.11048v1",
+  "publicationDate": "2026-12-29",
+  "recordUrl": "https://hexagonmath.org/2612.11048v1"
 }

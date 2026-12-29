@@ -7,12 +7,12 @@ Each title links to the current paper, its main results and its sources. The edi
 | Paper | Submission |
 |---|---|
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | Hexagon pending · `hexagon:2612.11065` |
-| [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | Hexagon pending · `hexagon:2612.11048` |
 
 ## Public editions
 
 | Paper | Public version | Archived files |
 |---|---|---|
+| [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11048v1) | [Files](k3-multiplicity-one/published/) |
 | [Modular degree and two-Selmer groups](watkins/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11038v1) | [Files](watkins/published/) |
 | [Hecke Algebras and Arithmetic at 2](hecke-algebras-and-arithmetic-at-2/) | [Zenodo · 24 December 2026](https://zenodo.org/records/25601687) · [Hexagon v1 · 25 December 2026](https://hexagonmath.org/2612.07214v1) | [Files](hecke-algebras-and-arithmetic-at-2/published/) |
 | [Erdős Problem 943 and the Asymptotics of Square-Full Triples](square-full-sums-and-triples/) | [Hexagon · 14 December 2026](https://hexagonmath.org/2612.02061v1) · [Palomar proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1) | [Files](square-full-sums-and-triples/published/) |

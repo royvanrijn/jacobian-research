@@ -1007484,7 +1007484,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Paper catalogue with pending submissions, edition links and deposit archives.",
-          "sha256": "a6faf86652c31b9ff9420bdcf85f628fbae58bc258e5f7c2b53837344cc56a0f"
+          "sha256": "dea719b22bdbe5b62ffb0279d2dca6bccb80081a6f8fa02a1c8f25231246860a"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1014838,7 +1014838,7 @@
         },
         {
           "path": "../results/k3-multiplicity-one/HEXAGON.txt",
-          "sha256": "eff1753ff0cc663976a9a3d99b310b44ae1a25ef79de5f21ffa7e9b511d2b87d",
+          "sha256": "e9ad5889c177c87d6384650aea16a3e468c88f0d0e93c34a6c41ccb37b917486",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014848,12 +1014848,12 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Local form fields and contributor-reported pending Hexagon identifier.",
+          "explanation": "Local form draft and link to the public Hexagon preprint.",
           "statements": []
         },
         {
           "path": "../results/k3-multiplicity-one/README.md",
-          "sha256": "de917a399e68a2ee5c3ccef3104c3835ed7f953ea68d99e201956bd6e85aff7e",
+          "sha256": "3eeca84ceb3811e047333c79d839306d2dd19c7762e68e2afa7c5ae43b946d11",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014868,7 +1014868,7 @@
         },
         {
           "path": "../results/k3-multiplicity-one/VERIFICATION.md",
-          "sha256": "4c4dd21d39382c957975dd47f7c95f62b24c3355a7e073b734a4bb722198a541",
+          "sha256": "d356951604fe492544628c80fa25e05f4169fc2d4a388b0fa4e7baf15518ba9b",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014883,7 +1014883,7 @@
         },
         {
           "path": "../results/k3-multiplicity-one/SHA256SUMS.txt",
-          "sha256": "092d5a2492bac49ade20dd783a684c0be525f5de21177a485284286bc174d325",
+          "sha256": "9a990ff25e6ab14bf3c6805ab4c6447f6a51385461bf3a8b562fe0aa41b48fa9",
           "role": "evidence",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014898,7 +1014898,7 @@
         },
         {
           "path": "../results/k3-multiplicity-one/hexagon-metadata.json",
-          "sha256": "9c1af4e5afdb409da4edc68ccbc14c211939c5783ac9aec3c26f307230ded2f2",
+          "sha256": "8c33ad00c8073680559651a04115d4b0ff7bf8e8ed3d0933ad11b31e9100603c",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1014908,7 +1014908,7 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Pending Hexagon identifier, locally prepared fields, build command and archive and PDF hashes.",
+          "explanation": "Published Hexagon identifier, locally prepared fields, build command and archive and PDF hashes.",
           "statements": []
         },
         {
@@ -1015007,7 +1015007,7 @@
         },
         {
           "path": "../results/k3-multiplicity-one/metadata.json",
-          "sha256": "0f723c678bfa3894859f4c995b6bda2bbc6427ef3096afde590fad1c74d6159b",
+          "sha256": "b8e08743e42cef2265108f3677ddb3ebff16bfb1218725994e1fb68faeaa730f",
           "role": "documentation",
           "claims": [
             "ARITH-K3-AGREEMENT-DENSITY",
@@ -1015017,7 +1015017,7 @@
           "gaps": [
             "VERIFY-ARITH-K3-MULTIPLICITY-ONE"
           ],
-          "explanation": "Pending submission, article metadata, internal review and remaining specialist checks.",
+          "explanation": "Hexagon v1 publication record, article metadata, internal review and remaining specialist checks.",
           "statements": []
         },
         {

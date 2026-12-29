@@ -48,4 +48,10 @@ The three cases cover a nonsplit prime, a split prime where the sign changes and
 
 The [research note](../../research/arithmetic/K3_MULTIPLICITY_ONE.md#review-scope) lists the comparisons and the equality criterion awaiting independent specialist review. The criterion applies to given surfaces. It provides neither a period algorithm nor a list of models.
 
-The [Hexagon record](HEXAGON.txt) and [structured fields](hexagon-metadata.json) preserve the local submission materials. The checksums cover the local files. The public edition remains pending.
+## Hexagon preprint
+
+[Hexagon v1](https://hexagonmath.org/2612.11048v1) · [Deposited files and checksums](published/) · [Public metadata](published/hexagon-metadata.json)
+
+Hexagon published the preprint on 29 December 2026 under CC BY 4.0. The public record declares primarily AI-generated text and no human verification. The [form draft](HEXAGON.txt) and [prepared fields](hexagon-metadata.json) describe local preparation only.
+
+The [local ZIP](k3-multiplicity-one-hexagon-source.zip) matches the original upload. The public ZIP contains the same `main.tex`. Hexagon compiled the [public PDF](published/paper.pdf) separately. The [local checksums](SHA256SUMS.txt) cover the working files.

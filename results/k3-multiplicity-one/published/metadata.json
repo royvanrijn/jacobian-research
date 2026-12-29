@@ -1,0 +1,37 @@
+{
+  "title": "Sharp multiplicity one for K3 point counts modulo p",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Exact agreement density for projective K3 surfaces over Q, a sharp 39/40 threshold for transcendental representations, a period classification of equality, and examples with and without a rational quadratic twist.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-29",
+  "hexagon": "https://hexagonmath.org/2612.11048v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "original_upload": "uploaded-source.zip",
+  "source_member_sha256": {
+    "main.tex": "8ebc2bd9964b85dffd88da9e94b498ba4c4d58e35c676512d39fe5a741566a44"
+  },
+  "verification": {
+    "scope": "The public PDF, original upload and main.tex match the sizes and SHA-256 digests in Hexagon’s v1 record. The TeX source matches the working source at deposit.",
+    "limits": "These checks establish file identity only. No external review, formal verification or independent replay.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json",
+      "../VERIFICATION.md"
+    ]
+  },
+  "publication_record_checked": "2026-12-29",
+  "current_edition": "../",
+  "abstract": "For two projective K3 surfaces over $\\mathbb{Q}$, we compute the natural density of primes $p$ at which their point counts agree modulo $p$. Above $39/40$ the transcendental Galois representations are isomorphic at every prime $\\ell$, and the congruence holds at every common good prime. Equality occurs precisely when the two surfaces have the same degree-$20$ Hodge endomorphism field and the ratio of two nonzero periods of rational two-forms generates a quadratic extension of that field. We give examples where the transcendental representations are quadratic twists over $\\mathbb{Q}$ and examples where they are not. The proof separates matrix coefficients on each component of joint monodromy and identifies the remaining character by its action on a holomorphic two-form.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

@@ -2,7 +2,9 @@
 
 [Paper](k3-multiplicity-one.pdf) · [LaTeX](main.tex) · [Source archive](k3-multiplicity-one-hexagon-source.zip) · [Technical companion](VERIFICATION.md)
 
-**Roy van Rijn** · Hexagon submission pending · `hexagon:2612.11048`
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.11048v1) · 29 December 2026 · [Deposited files](published/)
+
+The text is primarily AI-generated. The proposed proof awaits [independent specialist review](VERIFICATION.md#review-scope).
 
 How often can two projective K3 surfaces over $\mathbb Q$ have the same point count modulo $p$? At each prime of good reduction for both surfaces, compare
 
@@ -28,4 +30,4 @@ The counts can differ modulo $p$ only when $p$ splits completely in $\mathbb Q(\
 
 [Theorem 2](k3-multiplicity-one.pdf#page=2) computes the density for any pair. Equality at $39/40$ occurs precisely when the two surfaces share a Hodge endomorphism field $E$ of degree $20$ and the ratio of two nonzero periods, one for each surface, generates a quadratic extension of $E$. The periods come from rational two-forms and rational cycles. The criterion is independent of these choices.
 
-[Proof and review scope](../../research/arithmetic/K3_MULTIPLICITY_ONE.md) · [Build and point counts](VERIFICATION.md) · [Submission and review record](metadata.json)
+[Proof and review scope](../../research/arithmetic/K3_MULTIPLICITY_ONE.md) · [Build and point counts](VERIFICATION.md) · [Publication and review record](metadata.json)

@@ -1,8 +1,8 @@
-HEXAGON   /   SUBMISSION RECORD                                  Roy van Rijn
+HEXAGON   /   LOCAL FORM DRAFT                                   Roy van Rijn
 
-Pending submission   hexagon:2612.11048
-The contributor reported the identifier. These fields were prepared locally
-on 29 December 2026. Final form entries and server files remain unverified.
+Published 29 December 2026   https://hexagonmath.org/2612.11048v1
+These draft fields predate the deposit. See published/hexagon-metadata.json
+for the public declarations, tool list and CC BY 4.0 license.
 
 01   THE WORK
 
