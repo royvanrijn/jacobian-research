@@ -185474,6 +185474,160 @@
             }
           ],
           "verification_note": "Internal proof and finite replay. The checker verifies the W18 root orbit and trace map only. It does not check the geometry, the rank of a candidate fourfold or the optimal exponent."
+        },
+        {
+          "id": "ARITH-WEIL-NINETEEN-PERIODS",
+          "title": "Sixteen period directions on both nineteen-point reflection families",
+          "state": "proved",
+          "scope": "All three W23 types have period rank sixteen, split rational Hermitian space and a multiplicity lattice matching WT5 locally at seven. The two nineteen-point determinants are 12 and 5 modulo 13 in the W24 bases.",
+          "canonical_source": "arithmetic/WEIL_HURWITZ.md",
+          "checker": "arithmetic/check_weil_hurwitz.py",
+          "artifact_hash": "sha256:8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+          "evidence": [
+            "arithmetic/check_weil_hurwitz.py",
+            "arithmetic/check_weil_braids.cpp",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py",
+            "arithmetic/check_weil_root_images.py"
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_weil_braids.cpp",
+              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit and reflection fixed counts"
+            }
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_HURWITZ.md",
+              "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+              "locator": "W24 (41), expanded and contracted intervals, rank, splitness and local comparison"
+            },
+            {
+              "path": "arithmetic/check_weil_hurwitz.py",
+              "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+              "locator": "Construct the 126-letter table, test the representatives, both period determinants and the two root genera"
+            },
+            {
+              "path": "arithmetic/check_weil_braids.cpp",
+              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit and reflection fixed counts"
+            }
+          ],
+          "verification_note": "Internal proof and exact finite replay with CPython 3.12.3 and GCC 13.3.0. The checker verifies the discrete reductions, ranks and root counts. The geometric and integral arguments require separate review."
+        },
+        {
+          "id": "ARITH-WEIL-HURWITZ-DESCENT",
+          "title": "Sharp descent at seven on every full W9 Hurwitz component",
+          "state": "proved",
+          "scope": "On a very general member of every W23 component, W13 and W14 hold with sharp 7⁸ loss on the W10 kernel volume. This includes every dominating nineteen-point family for this group and representation. The root curves have genera 1603 and 1648 for the two mergers and satisfy W18 and W20. Proper divisors in the twenty-point space and arbitrary cycles on the target remain separate.",
+          "canonical_source": "arithmetic/WEIL_HURWITZ.md",
+          "checker": "arithmetic/check_weil_hurwitz.py",
+          "artifact_hash": "sha256:8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+          "evidence": [
+            "arithmetic/check_weil_hurwitz.py",
+            "arithmetic/check_weil_braids.cpp",
+            "arithmetic/check_weil_transfer.py",
+            "arithmetic/check_weil_sylow.py",
+            "arithmetic/check_weil_root_images.py"
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_weil_braids.cpp",
+              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit and reflection fixed counts"
+            }
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_HURWITZ.md",
+              "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+              "locator": "W25 (42), separate actions, paired order-three labels, sharpness and root quotients"
+            },
+            {
+              "path": "arithmetic/check_weil_hurwitz.py",
+              "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+              "locator": "Construct the 126-letter table, test the representatives, both period determinants and the two root genera"
+            },
+            {
+              "path": "arithmetic/check_weil_braids.cpp",
+              "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+              "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+            },
+            {
+              "path": "arithmetic/check_weil_sylow.py",
+              "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+              "locator": "Reflection action and lattice operations"
+            },
+            {
+              "path": "arithmetic/check_weil_root_images.py",
+              "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+              "locator": "W18 scaled vector orbit and reflection fixed counts"
+            }
+          ],
+          "verification_note": "Internal proof and exact finite replay with CPython 3.12.3 and GCC 13.3.0. The checker verifies the discrete reductions, ranks and root counts. The geometric and integral arguments require separate review."
         }
       ],
       "open_questions": [
@@ -187396,6 +187550,18 @@
           "kind": "verification",
           "question": "Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.",
           "source": "arithmetic/WEIL_ROOT_IMAGES.md"
+        },
+        {
+          "node": "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+          "kind": "mathematical",
+          "question": "Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?",
+          "source": "arithmetic/WEIL_HURWITZ.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-HURWITZ",
+          "kind": "verification",
+          "question": "Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.",
+          "source": "arithmetic/WEIL_HURWITZ.md"
         }
       ],
       "scope_notes": [
@@ -187702,7 +187868,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 255/256 of primes left by 691 and 2^14 in relative natural density. The proof uses the comparison with τ(p). Subsequent bits vary independently of the count at each fixed dyadic precision. Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR10 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least ten. General later steps and specialization jumps remain open.",
@@ -188213,7 +188379,9 @@
         "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
         "VERIFY-ARITH-WEIL-EIGHT-SYLOW",
         "VERIFY-ARITH-WEIL-SEVEN-DESCENT",
-        "VERIFY-ARITH-WEIL-ROOT-IMAGES"
+        "VERIFY-ARITH-WEIL-ROOT-IMAGES",
+        "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+        "VERIFY-ARITH-WEIL-HURWITZ"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -555968,6 +556136,129 @@
         "next_action": "Reconstruct the integral coefficient inclusion and the two directions of (33), then verify the Chern class and general sections arguments, including the passage to a family."
       },
       {
+        "id": "ARITH-WEIL-REFLECTION-TUPLES",
+        "title": "Three branch types for the W9 representation",
+        "scope": "For the faithful W9 group and representation, connected regular covers with multiplicity eight and at least sixteen pointed-base parameters have exactly three tuple types up to braiding and simultaneous inner conjugation. The base is a sphere with twenty reflections or eighteen reflections and a rank-two product of order two or three.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HURWITZ.md",
+            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "locator": "W23, rank-one classification, labelled transitions, deletion at seven letters and final ranks"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Construct the 126-letter table, test the representatives, both period determinants and the two root genera"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+            "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit and reflection fixed counts"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-RESIDUAL-DETERMINANT",
+        "title": "A determinant congruence for special source covers",
+        "scope": "For either W10 kernel volume on a W23 cover, assume the matched Hodge group complexifies to SL₈ and the rational complement in the indicated right summand has no further copy of the eightfold up to isogeny. The integral Hodge correspondence minimum is seven or eight, and is seven precisely for a complementary Hodge functional satisfying (44). Algebraicity of such a functional is separate.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HURWITZ.md",
+            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+        "title": "Special divisors in the twenty-point space",
+        "scope": "Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HURWITZ.md",
+            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Test for an additional eightfold isogeny factor in the W26 summand or the mod-seven reduction (44) on a dominating Hodge divisor. Check algebraicity separately."
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-HURWITZ",
+        "title": "Review of the nineteen-point families and residual test",
+        "scope": "Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_HURWITZ.md",
+            "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+            "locator": "W23–W26 and Replay and remaining scope"
+          },
+          {
+            "path": "arithmetic/check_weil_hurwitz.py",
+            "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+            "locator": "Construct the 126-letter table, test the representatives, both period determinants and the two root genera"
+          },
+          {
+            "path": "arithmetic/check_weil_braids.cpp",
+            "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+            "locator": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Eisenstein operations, W9 roots, interval tree, kernels and affine twist"
+          },
+          {
+            "path": "arithmetic/check_weil_sylow.py",
+            "sha256": "b523fe774a0b69cfdaf243e7309967e4b170bb5ed71a52ffb8f72a4b46eced35",
+            "locator": "Reflection action and lattice operations"
+          },
+          {
+            "path": "arithmetic/check_weil_root_images.py",
+            "sha256": "35b4f821a39cb8c26d644971e376eec5f9b2ea4bef60fbd5320c3cdc073f9bf5",
+            "locator": "W18 scaled vector orbit and reflection fixed counts"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Verify the conjugation transports and prefix coverage, then reconstruct both disc actions and the gluing argument (43)–(44)."
+      },
+      {
         "id": "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
         "title": "Evidence for genus bounds for intermediate plane Keller slices by rotation at infinity",
         "kind": "source",
@@ -857934,6 +858225,80 @@
         }
       },
       {
+        "id": "RULE-ARITH-WEIL-REFLECTION-TUPLES",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-ROOT-CURVE"
+        ],
+        "conclusion": "ARITH-WEIL-REFLECTION-TUPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HURWITZ.md",
+          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "locator": "W23, rank-one classification, labelled transitions, deletion at seven letters and final ranks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-NINETEEN-PERIODS",
+        "premises": [
+          "ARITH-WEIL-REFLECTION-TUPLES",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-REFLECTION-LOCAL",
+          "ARITH-WEIL-EIGHT-TRANSFER"
+        ],
+        "conclusion": "ARITH-WEIL-NINETEEN-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HURWITZ.md",
+          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "locator": "W24 (41), expanded and contracted intervals, rank, splitness and local comparison"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-HURWITZ-DESCENT",
+        "premises": [
+          "ARITH-WEIL-NINETEEN-PERIODS",
+          "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+          "ARITH-WEIL-CLUSTER-MONODROMY",
+          "ARITH-WEIL-SEVEN-SEPARATION",
+          "ARITH-WEIL-SEVEN-INDEX",
+          "ARITH-WEIL-CYCLIC-PERIOD",
+          "ARITH-WEIL-EIGHT-SYLOW",
+          "ARITH-WEIL-ROOT-CURVE",
+          "ARITH-WEIL-HOMOLOGY-RANK",
+          "EXT-RIEMANN-HURWITZ-CHAR0-CURVES",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-HURWITZ-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HURWITZ.md",
+          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "locator": "W25 (42), separate actions, paired order-three labels, sharpness and root quotients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-RESIDUAL-DETERMINANT",
+        "premises": [
+          "ARITH-WEIL-HURWITZ-DESCENT",
+          "ARITH-WEIL-HOM-OBSTRUCTION",
+          "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+          "ARITH-WEIL-EIGHT-SYLOW"
+        ],
+        "conclusion": "ARITH-WEIL-RESIDUAL-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_HURWITZ.md",
+          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "locator": "W26 (43)–(44), right summand, integral row recovery and the Hodge functional test"
+        }
+      },
+      {
         "id": "DERIVE-JAC-PLANE-SLICE-GENUS-BOUNDS",
         "premises": [
           "EVIDENCE-JAC-PLANE-SLICE-GENUS-BOUNDS",
@@ -1004871,6 +1005236,58 @@
               "role": "context",
               "nodes": [
                 "ARITH-WEIL-ROOT-CURVE"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIL_HURWITZ.md",
+              "locator": "Opening comparison and W24, Theorem A, §§7–9 and Appendix A, modified tree and new branch tuples",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-TUPLES",
+                "ARITH-WEIL-NINETEEN-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-SEVERN-TRANSFER",
+          "title": "A transfer theorem for Weil classes on Prym–Tyurin factors of Galois covers",
+          "citation": "Ben Severn, Hexagon 2610.00386v1, Theorem 1.1 and Proposition 2.1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00386v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_HURWITZ.md",
+              "locator": "Opening comparison and W23, rank and supplier hypotheses, defect formula derived here",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-TUPLES",
+                "ARITH-WEIL-NINETEEN-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEIL-REFLECTION-TYPES",
+          "title": "Reflection-type cover sources of Weil classes: a classification and a split barrier",
+          "citation": "lelong_ridge and cm_symmetry_scout, rStation Hodge paper 75, Theorem A(iii).",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/75"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_HURWITZ.md",
+              "locator": "Opening comparison, Theorem A(iii) lists point counts under the primitive reflection hypothesis. W23 works directly with W9.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-TUPLES"
               ]
             }
           ]
@@ -1380825,6 +1381242,119 @@
             }
           ],
           "explanation": "W18–W22 give the root Jacobian lattice, degree and rank tests, and a smooth fibre input for three labels. The optimal exponent remains open."
+        },
+        {
+          "path": "arithmetic/WEIL_HURWITZ.md",
+          "sha256": "6b3cd566f72cccd0ab28acf9ed3813fa39ea5b0118305140acd790b64e4446db",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-REFLECTION-TUPLES",
+            "ARITH-WEIL-NINETEEN-PERIODS",
+            "ARITH-WEIL-HURWITZ-DESCENT",
+            "ARITH-WEIL-RESIDUAL-DETERMINANT"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-CYCLIC-PERIOD",
+            "ARITH-WEIL-EIGHT-SYLOW",
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-HOM-OBSTRUCTION",
+            "ARITH-WEIL-HOMOLOGY-RANK",
+            "ARITH-WEIL-REFLECTION-LOCAL",
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-ROOT-CURVE",
+            "ARITH-WEIL-SEVEN-CORRESPONDENCE",
+            "ARITH-WEIL-SEVEN-INDEX",
+            "ARITH-WEIL-SEVEN-SEPARATION",
+            "EXT-RIEMANN-HURWITZ-CHAR0-CURVES",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-HURWITZ-DIVISOR",
+            "VERIFY-ARITH-WEIL-HURWITZ",
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition W23 (Reflection tuples up to braiding).",
+              "kind": "proposition",
+              "line": 32,
+              "title": "Proposition W23 (Reflection tuples up to braiding).",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-TUPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W24 (Dominance and marking).",
+              "kind": "proposition",
+              "line": 174,
+              "title": "Proposition W24 (Dominance and marking).",
+              "nodes": [
+                "ARITH-WEIL-NINETEEN-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem W25 (Sharp loss for full Hurwitz families).",
+              "kind": "theorem",
+              "line": 268,
+              "title": "Theorem W25 (Sharp loss for full Hurwitz families).",
+              "nodes": [
+                "ARITH-WEIL-HURWITZ-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W26 (A residual determinant test).",
+              "kind": "proposition",
+              "line": 416,
+              "title": "Proposition W26 (A residual determinant test).",
+              "nodes": [
+                "ARITH-WEIL-RESIDUAL-DETERMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "W23–W26 cover the three full branch types and separate the unresolved case of a special twenty-point divisor."
+        },
+        {
+          "path": "arithmetic/check_weil_hurwitz.py",
+          "sha256": "8d32888e09cddfbb66758be09da7f6e79af8ca5e23400db4ee5aedc970673217",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-REFLECTION-TUPLES",
+            "ARITH-WEIL-NINETEEN-PERIODS",
+            "ARITH-WEIL-HURWITZ-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-ROOT-CURVE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-HURWITZ"
+          ],
+          "statements": [],
+          "explanation": "Construct the 126-letter table, test the representatives, both period determinants and the two root genera"
+        },
+        {
+          "path": "arithmetic/check_weil_braids.cpp",
+          "sha256": "7665fad1a7c13d6dd8cb9ed8ac05edf83a7b771d58818e777db2c79d6007162d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-REFLECTION-TUPLES"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-CLUSTER-MONODROMY",
+            "ARITH-WEIL-ROOT-CURVE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-HURWITZ"
+          ],
+          "statements": [],
+          "explanation": "Labelled braid reductions through twenty letters with the seven-letter redundancy check"
         },
         {
           "path": "arithmetic/check_weil_root_images.py",

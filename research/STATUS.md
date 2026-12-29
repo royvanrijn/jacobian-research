@@ -4754,7 +4754,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 396 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 398 unresolved; 107 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8529,6 +8529,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The root quotient and exact pushforward lattices at seven](arithmetic/WEIL_ROOT_IMAGES.md) | proved | proved | On a very general complex W9 cover with very general matched eightfold A, the root curve D of genus 1675 gives a quotient β of JD surjective on first homology at 7. The ℤ₇-span of dimension-d cycle pushforwards for 0≤d≤8 is precisely 7ᵈ times the divided polarization line plus 7⁸ times the Weil plane for d=4, even allowing Hodge homology on all products of intermediate Jacobians. The map D⁽⁸⁾→A has degree of valuation eight and attains the full four-cycle image. |
 | [An exact first homology formula for the optimal exponent at seven](arithmetic/WEIL_ROOT_IMAGES.md) | proved | proved | On the very general W18 Jacobian the least e≥0 clearing the joint middle lattice by 7ᵉ at 7 everywhere on the fixed complex WT5 eightfold domain is min(ν−8+r) over irreducible fourfolds, with ν the pulled Weil pairing valuation and r the smooth-locus homology rank modulo 7 on the chosen summand. The eight cover steps each cost zero or one in valuation. The integral Hodge minimum stays eight. Whether e<8 remains open. |
 | [One smooth fourfold for the labelled homomorphism theta coefficients](arithmetic/WEIL_ROOT_IMAGES.md) | proved | proved | At every complex period of the fixed WT5 eightfold domain one smooth irreducible fourfold gives, by the two differences of three norm-one labels in (40), a ℤ[1/6]-basis of 7ᵉ times the integral Weil plane, the full algebraic part over this ring on a very general fibre. Here e is the undetermined optimum in W20. Existence also holds for exponent eight and relatively after finite étale base change on a dense open in level moduli. |
+| [Sixteen period directions on both nineteen-point reflection families](arithmetic/WEIL_HURWITZ.md) | proved | proved | All three W23 types have period rank sixteen, split rational Hermitian space and a multiplicity lattice matching WT5 locally at seven. The two nineteen-point determinants are 12 and 5 modulo 13 in the W24 bases. |
+| [Sharp descent at seven on every full W9 Hurwitz component](arithmetic/WEIL_HURWITZ.md) | proved | proved | On a very general member of every W23 component, W13 and W14 hold with sharp 7⁸ loss on the W10 kernel volume. This includes every dominating nineteen-point family for this group and representation. The root curves have genera 1603 and 1648 for the two mergers and satisfy W18 and W20. Proper divisors in the twenty-point space and arbitrary cycles on the target remain separate. |
 
 Tracked obligations (computed states):
 
@@ -8852,6 +8854,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently.](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md) — VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS
 - **mathematical / open:** [Find one fixed hyperelliptic double cover over Q of genus at least two with arbitrarily long paths of successive cubic steps, each using a joint relation between two split rational fibres. The pairs and scales may vary.](arithmetic/JOINT_CUBIC_BRANCH_RELATIONS.md) — GOAL-ARITH-JOINT-CUBIC-UNBOUNDED-DEPTH
 - **verification / open:** [Independently review W18–W22. Replay the root calculation and audit the mixed tests, first homology on covers, moving with connected lifts, exact Weil component and relative label differences.](arithmetic/WEIL_ROOT_IMAGES.md) — VERIFY-ARITH-WEIL-ROOT-IMAGES
+- **mathematical / open:** [Can a divisor in the twenty-point reflection space dominate the WT5 domain and lower the W10 kernel-volume loss under integral algebraic correspondences at seven?](arithmetic/WEIL_HURWITZ.md) — GAP-ARITH-WEIL-HURWITZ-DIVISOR
+- **verification / open:** [Independently replay W23–W25 and review the braid reductions, cocycle comparison, monodromy, inverse pairs, root genera and residual criterion in W26.](arithmetic/WEIL_HURWITZ.md) — VERIFY-ARITH-WEIL-HURWITZ
 
 ## Combinatorics
 
