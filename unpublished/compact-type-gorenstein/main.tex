@@ -1,0 +1,448 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[a4paper,hmargin=28mm,vmargin=26mm]{geometry}
+\usepackage{amssymb}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{30,69,105}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={The Gorenstein property for tautological rings of curves of compact type},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ct}{\mathrm{ct}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Mb}{\overline{\mathcal M}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\RH}{\mathrm{RH}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\CH}{\operatorname{CH}}
+\title[Gorenstein tautological rings of compact type]{The Gorenstein property for tautological rings\\ of curves of compact type}
+\author{Roy van Rijn}
+\subjclass[2020]{14H10, 14C15, 14C30}
+\keywords{Tautological ring, compact type, socle pairing, moduli of curves}
+\begin{document}
+\begin{abstract}
+For \(g\ge 2\), the tautological ring of the moduli space of \(n\)-pointed
+curves of compact type is Gorenstein exactly when \(2g+n<12\), in both
+Chow and cohomology. We prove the case of genus two with seven markings
+left by Canning, Larson and Schmitt. In Petersen's description of
+tautological cohomology, restriction to the separating fibre detects
+all but one summand. We pair the remaining classes by integration on a
+smooth fibre. The cycle class comparison follows from the stable
+compactification. The middle pairing has rank \(52\,330\).
+\end{abstract}
+\maketitle
+
+\section{The classification}
+
+A stable pointed curve is of compact type if its dual graph is a tree.
+Work with complex moduli stacks and rational coefficients. Write
+\(R^d\) for tautological Chow in codimension \(d\), spanned by decorated strata, and
+\(\RH^{2d}=\cl(R^d)\) for its image in ordinary cohomology.
+For \(\M^{\ct}_{g,n}\) the socle has codimension \(s=2g-3+n\).
+In either ring the Gorenstein property means that multiplication into
+the one-dimensional socle gives a perfect pairing in every pair of
+complementary codimensions \(d,s-d\) \cite[(3)--(4)]{CLS}.
+
+\begin{theorem}\label{thm:classification}
+For integers \(g\ge 2\) and \(n\ge 0\),
+\[
+ R^*(\M^{\ct}_{g,n})\ \text{is Gorenstein}
+ \quad\Longleftrightarrow\quad 2g+n<12
+ \quad\Longleftrightarrow\quad
+ \RH^*(\M^{\ct}_{g,n})\ \text{is Gorenstein}.
+\]
+When \(2g+n<12\) the cycle class map identifies the two rings.
+\end{theorem}
+
+Canning, Larson and Schmitt \cite[Theorems 1 and 2]{CLS} prove the
+failure for \(2g+n\ge12\) and the positive direction with the single
+exception \((2,7)\). For
+\[
+                 X=\M^{\ct}_{2,7}
+\]
+they report perfect pairings away from the middle and give the upper
+bound \(\dim R^4(X)\le52\,330\) \cite[pp.~4--5]{CLS}. Petersen
+\cite[Theorem 3.6]{P} proves symmetry of the tautological Betti numbers
+in genus two through seven markings. The issue at seven is whether a
+nonzero class can pair to zero even with this symmetry.
+
+We prove perfection on \(X\) in all degrees without using the
+seven-mark calculations. The key is to restrict to the fibre over
+two elliptic curves meeting at a node. A class visible there is visible
+on one of its components. Gluing a complementary class from the two
+elliptic factors detects it in the socle. The classes invisible on
+the entire fibre turn out to be exactly the products of the separating
+divisor from the base with lifts of smooth-fibre invariants. Fibre
+duality detects each of these products. This gives a test for
+nondegeneracy without forming the middle intersection matrix.
+
+In the middle, the two tests have a concrete interpretation.
+The restriction to the separating fibre has rank \(45\,055\).
+The remaining \(7275\) dimensions come from codimension three on the
+smooth fibre, multiplied after lifting by a divisor. Thus
+\[
+                     45\,055+7275=52\,330.
+\]
+We derive these numbers in Section~\ref{sec:rank}. The proof of
+perfection uses only the description of the summands. It does not
+require a presentation by relations.
+
+\section{The cycle map and restriction to a fibre}
+
+The passage to Chow uses a different boundary. The complement of
+compact type is covered by identifying two points on a stable curve
+of genus one. At seven markings both that source and the genus-two
+compactification lie in the range of the cycle theorems of Canning
+and Larson. This lets us do the pairing argument in cohomology.
+
+\begin{lemma}\label{lem:cycle}
+For each \(d\ge0\), cycle class identifies
+\(R^d(X)=\CH^d(X)\) with \(W_{2d}H^{2d}(X)=\RH^{2d}(X)\), where
+\(W\) denotes the weight filtration.
+\end{lemma}
+
+\begin{proof}
+Set \(\overline X=\Mb_{2,7}\) and let
+\(\xi:\Mb_{1,9}\to\overline X\) identify the last two marks.
+Every curve outside \(X\) has a nonseparating node. The exact sequence
+in \cite[proof of Lemma 9, top row]{CLS} is
+\[
+ H^{2d-2}(\Mb_{1,9})(-1)\xrightarrow{\xi_*}
+ H^{2d}(\overline X)\longrightarrow W_{2d}H^{2d}(X)\longrightarrow0 .
+\]
+Here the ordered branches give a double cover of the normalization,
+which suffices over \(\Q\). Canning and Larson
+\cite[Theorem 1.4, Lemmas 3.11 and 4.1, \S\S5.2--6]{CL}
+give cycle injectivity and tautological generation on \(\overline X\)
+and algebraicity of all even cohomology on \(\Mb_{1,9}\).
+
+Chow localization lifts every class on \(X\) to \(\overline X\).
+If its cycle class on \(X\) vanishes, the class of the lift is
+\(\xi_*\gamma\) for some \(\gamma\) in the left-hand group. Represent
+\(\gamma\) by a cycle. Subtracting its pushforward kills the lift in
+Chow by injectivity on \(\overline X\), without changing the restriction.
+Surjectivity onto the stated weight piece follows from the same
+sequence and algebraicity on \(\overline X\).
+\end{proof}
+
+Let \(f:X\to S=\M^{\ct}_2\) forget the seven marks and let
+\(i:D\hookrightarrow S\) be the separating divisor. Thus
+\(S\simeq\mathcal A_2\) and \(D=[\M_{1,1}^2/\mathfrak S_2]\).
+Write \(F\) for the fibre over a smooth curve \(C\) and \(Y\) for the
+fibre over a union of two nonisomorphic elliptic curves. In both fibres
+the identification with the stabilized curve is part of the data.
+Put \(G=\Sp(H^1(C))\) and
+\(H=(\SL_2\times\SL_2)\rtimes\mathfrak S_2\).
+These are the algebraic monodromy groups on the standard symplectic
+space over \(S\) and over \(D\), respectively. The two planes over
+\(D\) are the cohomologies of the two elliptic curves.
+
+By Petersen \cite[Theorem 2.1]{P}, Leray degenerates and
+\begin{equation}\label{eq:support}
+ R^j f_*\Q\simeq A^j\oplus i_*B^j ,
+\end{equation}
+where the two local systems on their respective supports are pure of
+weight \(j\). We also denote their fibres by \(A^j,B^j\), so
+\(A^j=H^j(F)\) as a \(G\)-module and
+\(H^j(Y)\simeq A^j|_H\oplus B^j\) as an \(H\)-module.
+Set
+\[
+ a_d=\dim(A^{2d})^G,\qquad b_d=\dim(B^{2d})^H ,
+\]
+using zero in degrees out of range. Petersen's description
+\cite[Theorem 3.4, Remark 3.5 and proof of Theorem 3.6]{P} gives
+\begin{equation}\label{eq:dimension}
+              \dim\RH^{2d}(X)=a_d+b_d+a_{d-1}.
+\end{equation}
+Here are the contributions in total degree \(2d\). In base degree
+zero the sections of \(A^{2d}\) and \(B^{2d}\) give \(a_d+b_d\).
+The trivial system on \(D\) contributes only in degree zero.
+On \(S\) it also has one-dimensional \(H^2\), so its copies in
+\(A^{2d-2}\) give \(a_{d-1}\). The only further tautological terms
+allowed by \cite[Theorem 3.4]{P} are Gysin images from \(D\) in
+base degree two for nontrivial systems of highest weight \((2r,2r)\).
+
+Such a system needs at least \(4r\) tensor factors of \(H^1(C)\).
+The cohomology of the Fulton--MacPherson space \(F=C[7]\) is generated
+over that of \(C^7\) by invariant boundary divisors
+\cite[Proposition 4.2 and its proof]{PT}. Hence there are at most
+seven such factors by K\"unneth. This leaves only \(r=1\).
+For this system the degree-two target is zero by \cite[Proposition 2.3]{P}.
+Both that target and the possible degree-four term in its footnote
+would require a level-one cusp form of weight \(4r+4=8\), whereas
+the first cusp form has weight twelve.
+
+\begin{lemma}\label{lem:edge}
+Restriction to \(Y\) on \(\RH^{2d}(X)\) has rank \(a_d+b_d\).
+Its kernel is
+\[
+              f^*[D]\cdot\RH^{2d-2}(X).
+\]
+More precisely, for any linear section of smooth-fibre restriction
+onto \((A^{2d-2})^G\), multiplication by \(f^*[D]\) maps the image
+of the section isomorphically to the kernel.
+\end{lemma}
+
+\begin{proof}
+The Leray edge map on all cohomology surjects onto
+\(H^0(S,R^{2d}f_*\Q)\) by degeneration. Evaluation of a section at the
+chosen point of \(D\) is injective by \eqref{eq:support}, since both
+supports are connected and contain the point. This composite is
+restriction to \(Y\) by proper base change. By the stalk description in \eqref{eq:support},
+\(H^{2d}(Y)\) is pure of weight \(2d\). By strictness for weights the image is
+already attained on \(W_{2d}H^{2d}(X)\), hence on tautological classes
+by Lemma~\ref{lem:cycle}. This proves the rank assertion. Evaluating
+instead at a smooth curve in any even degree gives all \(G\)-invariants
+on \(F\) by the same argument.
+
+The kernel has dimension \(a_{d-1}\) by \eqref{eq:dimension}.
+By \cite[Theorem 5.1, \(a=0\)]{P}, the ordered product has
+nonzero pushforward \(2[D]\) in \(H^2(S)\).
+The pullback \(f^*[D]\) restricts to zero on every fibre. For a lift \(u\) of a nonzero invariant in degree
+\(2d-2\), choose a lift \(v\) of a dual invariant in degree \(16-2d\).
+Such a dual exists because \(F\) is smooth proper of dimension seven
+and fibre duality is perfect on \(G\)-invariants by semisimplicity.
+The projection formula gives
+\begin{equation}\label{eq:test}
+      f_*\big(f^*[D]\cdot u\cdot v\big)
+         =[D]\int_F u|_F\,v|_F\ne0 .
+\end{equation}
+Indeed \(f_*(uv)\) lies in \(H^0(S)\) and can be evaluated on the
+smooth locus. Thus a linear section of smooth-fibre restriction gives
+\(a_{d-1}\) independent products in the kernel, exhausting it.
+\end{proof}
+
+\section{The socle test}
+
+\begin{proposition}\label{prop:seven}
+Multiplication on \(X\) is perfect in complementary codimensions
+\(d,8-d\), in both tautological rings.
+\end{proposition}
+
+\begin{proof}
+It suffices by Lemma~\ref{lem:cycle} to treat cohomology. Let
+\(0\ne\alpha\in\RH^{2d}(X)\). If \(\alpha|_Y=0\),
+Lemma~\ref{lem:edge} and \eqref{eq:test} give a complementary test.
+
+Suppose \(\alpha|_Y\ne0\). Order the elliptic curves. A choice of a
+cut along the path between them puts a subset \(I\) of the markings
+on the first side. The components of \(Y\) are the fibres of the
+products
+\[
+ P_I=\M^{\ct}_{1,I\cup\{*\}}\times
+       \M^{\ct}_{1,I^c\cup\{*'\}}
+\]
+over the ordered elliptic curves, with gluing maps \(j_I:P_I\to X\)
+at the flags \(*,*'\). Indeed a generic curve in such a component
+has just the separating node. In a degeneration each possible cut
+still gives a point of the corresponding product, by normalizing the
+chosen node. These fibres are smooth proper products of rational-tail
+fibres, also when one side has no marking besides the flag.
+
+Their disjoint union maps properly and surjectively to \(Y\).
+By purity of \(H^{2d}(Y)\) and Deligne \cite[Proposition 8.2.5]{D},
+restriction to this union is injective. Here fixing the stabilized
+curve removes its automorphisms, and the contracted marked rational
+trees have none. Thus \(j_I^*\alpha\ne0\) for some \(I\).
+It lies in the tensor product of the tautological rings of the two
+factors. Indeed the restriction of a decorated stratum is a sum
+over common refinements with the chosen cut. At a shared edge
+the excess factor is the negative sum of the two cotangent classes.
+All terms therefore separate into products on the two sides
+\cite[\S\S1.1 and 5]{CLS}.
+
+The factors have perfect tautological pairings by the genus-one
+case of \cite[Theorem 2]{CLS}. Their socle codimensions are
+\(|I|\) and \(7-|I|\). We can therefore choose a tautological
+\(\beta\) of codimension \(7-d\) on the product with
+\(j_I^*\alpha\cdot\beta\ne0\) in its socle. Gluing sends the product
+socle isomorphically to the socle of \(X\) \cite[(18)]{CLS}.
+For example, when \(d=4\) and \(|I|=3\), a nonzero component of
+bidegree \((1,3)\) on the factors is detected by bidegree \((2,1)\).
+Gluing that test raises its codimension from three to four.
+In general the projection formula gives
+\[
+       \alpha\cdot j_{I*}\beta=j_{I*}(j_I^*\alpha\cdot\beta)\ne0 .
+\]
+Applying the same argument in complementary degree gives perfection.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:classification}]
+Proposition~\ref{prop:seven} and Lemma~\ref{lem:cycle} supply the
+case omitted from \cite[Theorem 2]{CLS}. That theorem supplies both
+perfection and the cycle isomorphism for all remaining pairs below
+the threshold. Indeed, any class killed by the cycle map would pair
+to zero by injectivity on the socle \cite[(4)]{CLS}.
+For \(2g+n\ge12\), \cite[Theorem 1]{CLS} gives failure in both rings.
+\end{proof}
+
+\section{The middle rank}\label{sec:rank}
+
+We compute the dimension separately from the pairing argument. This
+also gives the exact value of the entry bounded in \cite[Table 1]{CLS}.
+
+\begin{proposition}\label{prop:rank}
+The dimensions of \(R^d(X)\) for \(0\le d\le8\), in order, are
+\[
+  1,\quad 191,\quad 4610,\quad 28606,\quad 52330,\quad
+      28606,\quad 4610,\quad 191,\quad 1 .
+\]
+In particular the rank of the middle pairing is \(52\,330\).
+\end{proposition}
+
+\begin{proof}
+We specialize the configuration-space calculation of
+\cite[\S4, especially Proposition 4.4]{P} to labelled points,
+retaining just the monodromy invariants. Write \(a(x)=\sum_d a_dx^d\).
+Let \(h(x)\) and \(y(x)\) count \(H\)-invariants in \(A^{2d}\) and
+\(H^{2d}(Y)\), respectively, with \(x^d\) recording degree \(2d\).
+By \eqref{eq:support} and \eqref{eq:dimension} the required polynomial is
+\begin{equation}\label{eq:rank}
+                      (1+x)a(x)+y(x)-h(x).
+\end{equation}
+
+We use the alternating compactly supported cohomology class in each
+weight, retaining monodromy and the action on the flags as in
+\cite[\S4.1]{P}. In the representation ring this is
+\[
+      \sum_{j,m}(-1)^j[\operatorname{Gr}^W_m H_c^j]\,t^m,
+            \qquad x=t^2.
+\]
+It is additive under stratification and multiplicative for products.
+For a proper space with pure cohomology the coefficient of \(t^{2d}\)
+recovers degree \(2d\). We take invariant multiplicities only after
+forming the representations, using semisimplicity. In particular
+the two elliptic planes are kept separate until taking invariants
+under the two modular groups and then the interchange of factors.
+
+\smallskip\noindent\textit{Rational components.}
+For \(k\ge1\) let \(M_k\) be the even Poincar\'e polynomial of
+\(\Mb_{0,k+2}\) and \(T_k\) the corresponding trace polynomial of
+the transposition of two distinguished flags. Put
+\(M_0=T_0=M_1=T_1=1\). For \(k\ge2\) use
+\begin{align*}
+ M_k&=(1+x)M_{k-1}
+       +x\sum_{j=2}^{k-1}\binom{k}{j}M_{j-1}M_{k-j},\\
+ T_k&=(1+x)T_{k-1}
+       +x\sum_{j=2}^{k-1}\binom{k-1}{j}M_{j-1}T_{k-j}.
+\end{align*}
+Indeed, forget an ordinary mark. The universal rational curve has
+one \(H^0\) and a degree-two class for each component. Root the tree
+at a retained mark fixed by the permutation. Besides the root there
+is one component for each edge, equivariantly. Stratifying the base
+by trees, the extra terms thus sum the boundary divisors with a
+chosen edge. For the identity choose the side avoiding a specified
+flag. For the transposition a fixed partition must put both flags on
+one side, since there is a fixed mark. The opposite side consists of
+\(j\) of the \(k-1\) ordinary marks and contributes \(M_{j-1}\).
+This gives the two recurrences, with the factor \(x\) for the node
+contribution.
+
+\smallskip\noindent\textit{Markings away from the node.}
+Write \(z\) for the class of a curve in this calculation. Define
+\[
+ P_m(z)=\sum_{\pi\ \text{partition of }[m]}
+       (z)_{\lvert\pi\rvert}\prod_{B\in\pi}M_{\lvert B\rvert-1},
+ \qquad (z)_j=\prod_{i=0}^{j-1}(z-i).
+\]
+The empty partition contributes one. The blocks are the groups of
+marks with the same image on the curve. Ordered distinct images give
+the falling factorial by successively excluding the previous points.
+A block of size at least two carries a rational tree with one attaching
+flag. For example \(P_2(z)=z(z-1)+z=z^2\).
+For three marks the collision of all three carries \(\Mb_{0,4}\),
+so \(P_3(z)=(z)_3+3(z)_2+z(1+x)=z^3+xz\).
+
+\newpage
+\noindent\textit{Taking invariants.} For a list \(\mu=(\mu_0,\ldots,\mu_3)\) let \(L_\mu\) act
+\(\Q[x]\)-linearly on polynomials of degree at most seven in \(u\)
+by \(u^{2j}\mapsto\mu_j x^j\) and \(u^{2j+1}\mapsto0\).
+Here \(u=-t[H^1]\) and \(\mu_j\) is the invariant multiplicity in
+the \(2j\)-th tensor power. For the standard modules of \(\SL_2\)
+and \(\Sp_4\) the lists are
+\[
+                 e=(1,1,2,5),\qquad p=(1,1,3,14).
+\]
+These numbers count walks returning to zero with steps \(\pm1\)
+in the nonnegative integers or signed coordinate steps in
+\(\ell\ge m\ge0\), respectively. Indeed multiplying a Weyl character
+numerator by the standard character adds these steps to the shifted
+weight. A step leaving the dominant chamber before shifting lands
+on a wall after shifting and contributes zero.
+
+On restriction to the ordered elliptic pair the standard module is
+the sum of two planes. Its invariant multiplicities are
+\(o_j=\sum_i\binom{2j}{2i}e_i e_{j-i}\), giving \(o=(1,2,10,70)\).
+In positive tensor degree swap exchanges the assignments of tensor
+positions to planes in pairs, hence has trace zero. With
+\(w=(1,0,0,0)\), this gives
+\[
+ a=L_pP_7(1+x+u),\qquad
+ h=\tfrac12(L_o+L_w)P_7(1+x+u),\qquad Z_m=L_eP_m(x+u).
+\]
+Indeed \(1+x+u\) is the class of the smooth genus-two curve before
+taking invariants. For \(Z_m\) we use an elliptic curve punctured
+at its attaching point, which removes the constant term.
+
+\smallskip\noindent\textit{The separating fibre.}
+Put \(i,j\) labels on the two punctured curves and \(k\) over the
+node. When \(k>0\) the latter give a rational tree with two flags.
+On the ordered cover this contributes \(M_k\). Only the assignment
+with all labels over the node contributes to the trace of swap, and
+its trace is \(T_7\). Thus
+\[
+      y=\frac12\left(\sum_{i+j+k=7}
+        \frac{7!}{i!j!k!}Z_iZ_jM_k+T_7\right).
+\]
+For example, the summand \(i=j=0\) in the ordered sum gives
+\(M_7\), whose coefficient of \(x^4\) is \(3292\), while the same
+coefficient in the trace is \(1024\). Collecting the terms gives
+\[
+\begin{array}{c|rrrrr}
+ d &0&1&2&3&4\\ \hline
+ {}[x^d]a &1&127&1969&7275&7275\\
+ {}[x^d]h &1&127&2039&8052&8052\\
+ {}[x^d](2y-T_7)&1&275&8082&52763&90640\\
+ {}[x^d]T_7&1&105&1024&2065&1024
+\end{array}
+\]
+Thus \(b_4=(90640+1024)/2-8052=37780\). The restriction in
+Lemma~\ref{lem:edge} has rank \(7275+37780=45055\), and
+\eqref{eq:rank} adds \(a_3=7275\) to give \(52330\).
+Proposition~\ref{prop:seven} gives the other degrees by duality and
+identifies this dimension with the rank.
+\end{proof}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\raggedright
+\begin{thebibliography}{CLS}
+\bibitem[CL]{CL}
+S.~Canning and H.~Larson,
+\emph{On the Chow and cohomology rings of moduli spaces of stable curves},
+\href{https://arxiv.org/pdf/2208.02357v2}{arXiv:2208.02357v2} (2023).
+
+\bibitem[CLS]{CLS}
+S.~Canning, H.~Larson and J.~Schmitt,
+\emph{The Gorenstein property and Pixton's conjecture for compact type moduli},
+\href{https://arxiv.org/pdf/2607.02249v2}{arXiv:2607.02249v2} (2026).
+
+\bibitem[D]{D}
+P.~Deligne, \emph{Th\'eorie de Hodge III},
+\href{https://www.numdam.org/item/PMIHES_1974__44__5_0.pdf}{Publ. Math. IH\'ES \textbf{44} (1974), 5--77}.
+
+\bibitem[P]{P}
+D.~Petersen, \emph{Tautological rings of spaces of pointed genus two curves
+of compact type}, \href{https://arxiv.org/pdf/1310.7369v4}{arXiv:1310.7369v4} (2014).
+
+\bibitem[PT]{PT}
+D.~Petersen and O.~Tommasi, \emph{The Gorenstein conjecture fails for
+the tautological ring of \(\Mb_{2,n}\)},
+\href{https://arxiv.org/pdf/1210.5761v1}{arXiv:1210.5761v1} (2012).
+\end{thebibliography}
+\end{document}

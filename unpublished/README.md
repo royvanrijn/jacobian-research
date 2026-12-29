@@ -6,6 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [The Gorenstein property for tautological rings of curves of compact type](compact-type-gorenstein/) | draft |
 | [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |

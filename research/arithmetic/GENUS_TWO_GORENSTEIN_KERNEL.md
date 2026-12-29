@@ -37,6 +37,36 @@ the specified test on the second and pushed forward by gluing.
 Consequently allowing the other operations and genera cannot enlarge
 (1). The theorem makes no claim of generation in higher genus.
 
+## Classification for compact type
+
+**Corollary G7 (Gorenstein classification).** For \(g\ge2,\ n\ge0\),
+over \(\mathbb C\) with rational coefficients,
+\[
+ R^*(\mathcal M^{\rm ct}_{g,n})\ \text{is Gorenstein}
+ \quad\Longleftrightarrow\quad 2g+n<12
+ \quad\Longleftrightarrow\quad
+ RH^*(\mathcal M^{\rm ct}_{g,n})\ \text{is Gorenstein}.
+\]
+Below the threshold cycle class identifies the two rings.
+
+By [CLS v2, Theorems 1 and 2](https://arxiv.org/pdf/2607.02249)
+the failure range includes equality, and the positive range is covered
+except for \((2,7)\). There \(2g+n=11\), the socle has codimension
+eight and every term of (1) would require \(8\le4a\le7\).
+Thus the radical vanishes in every degree, including the pairing
+of codimension four with itself. G1 supplies the cycle isomorphism.
+
+The [standalone proof](../../unpublished/compact-type-gorenstein/main.tex)
+([PDF](../../unpublished/compact-type-gorenstein/paper.pdf)) also proves
+the exceptional case without using the general Chow kernel formula.
+It obtains the cycle comparison from the stable compactification and
+uses the separating and smooth fibres for complementary tests. In the
+middle the restriction has rank \(45\,055\) and its kernel dimension
+\(7275\), giving pairing rank \(52\,330\) by perfection. The
+[review record](../../unpublished/compact-type-gorenstein/README.md)
+separates the numerical check from the proof. Independent verification
+is open for both routes.
+
 ## Description by local systems
 
 Write \(S=X_0=\mathcal A_2\), \(D=\operatorname{Sym}^2\mathcal M_{1,1}\)
