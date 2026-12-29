@@ -184673,6 +184673,32 @@
           "verification_note": "A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification."
         },
         {
+          "id": "ARITH-GHOST-TWO",
+          "title": "The ghost polygon on the even 2-adic weight disc",
+          "state": "proved",
+          "scope": "G2. Every continuous even character of the 2-adic units with values in C₂, tame level one. The cuspidal U₂ Fredholm Newton polygon equals the Bergdall–Pollack ghost polygon with all finite slopes and multiplicities. Includes the closed disc v₂(w)≥3 and the previously known open halo. No coefficientwise identity.",
+          "canonical_source": "arithmetic/GHOST_TWO.md",
+          "checker": "arithmetic/check_ghost_two.py",
+          "artifact_hash": "sha256:ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+          "evidence": [
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+              "locator": "G2, (18)–(25), including the halo, vertex calculation and supporting-line limit"
+            }
+          ],
+          "verification_note": "Internal written proof using the Gauss estimates before the classical restriction in BC1. A polynomial chart comparison through 16 rows and 32 columns and 13 exact slope checks with tail bounds passed, including both ten-index mergers. Separate review of G2 is open."
+        },
+        {
           "id": "ARITH-MAEDA-SMITH-TRANSLATES",
           "title": "Support and rank restrictions on the trace Smith factors",
           "scope": "Level one, k=4K≥12. The least denominator of a proper nonzero rational projector of last index m divides the (jm−j+1)-st Smith factor of R_{jm} for every j≤d/m. At each odd denominator prime of residual rank q, twice the denominator valuation is at most every paired sum in (41) among the last 2q trace valuations.",
@@ -187773,6 +187799,12 @@
           "source": "arithmetic/MAEDA_DYADIC_EXPONENT.md"
         },
         {
+          "node": "VERIFY-ARITH-GHOST-TWO",
+          "kind": "verification",
+          "question": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.",
+          "source": "arithmetic/GHOST_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -188240,7 +188272,8 @@
         "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.",
         "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
-        "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding."
+        "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding.",
+        "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -188734,6 +188767,7 @@
         "VERIFY-ARITH-MAEDA-PROJECTORS",
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
         "VERIFY-ARITH-BUZZARD-CALEGARI",
+        "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
@@ -554409,6 +554443,121 @@
         "assessment": "Internal review on 2026-12-29 of d36158da2 and the revised proof. Equation (14b) subtracts both endpoint differences before comparing means. The finite replays shared the checkout and tool environment. No external human review or formal verification."
       },
       {
+        "id": "EXT-ARITH-GHOST-TWO-OPERATOR",
+        "title": "The tame-level-one twist and the compact U₂ operator",
+        "scope": "Buzzard–Calegari math/0503362v1, §§2–3. For κ=⟨·⟩^(−12S), |S|<8 and 0<r<1/2+min(v₂(S),0)/6 rational, h^(−S) times the Tate algebra in 2^(12r)F carries compact U₂ by even coefficient extraction, with radius-independent Fredholm series. The Coleman comparison is used only for sufficiently small r.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "G2.1, Remark 2.1 and §3, Corollary 3.4, Proposition 3.5 and Corollary 3.6"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GHOST-TWO-COLEMAN",
+        "title": "Coleman’s weight-one twist on the component at infinity",
+        "scope": "Coleman, Invent. Math. 127 (1997), §§B1–B4 at p=2, N=1, type zero, |k|<2. Divide expansions by E^k on sufficiently small strict neighborhoods. The induced U is twisted by (E/V(E))^k and the cusp condition is zero constant term on this component.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "G2.1, weight-one form and §B3 twist, §B4 definition and cusp count in the proof of Theorem B4.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GHOST-TWO-HALO",
+        "title": "The Buzzard–Kilford boundary slopes at two",
+        "scope": "Buzzard–Kilford, Theorem B. At tame level one for an even weight with 0<t=v₂(κ(5)−1)<3 the full space has simple slopes 0,t,2t,… . The constant-term quotient removes the initial zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "The two regions of weight space, Theorem B and Proposition 15"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-GHOST-TWO-FREDHOLM",
+        "title": "Cuspidal Fredholm determinant in the two weight charts",
+        "scope": "G2.1. On v₂(w)≥3 and in either chart Y=2Z+e with e=0,1, leading principal determinants of the BC1 polynomial matrix converge coefficientwise uniformly to Pκ. The degree-n coefficient has valuation at least n(n+1).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "G2.1, the small-radius comparison (20), entry interpolation and principal minors (19)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-GHOST-TWO-SPECIALIZATION",
+        "title": "Pointwise block bounds over the completed algebraic closure",
+        "scope": "G2.2. For v₂(Y)≥0 and Y outside Z₂, choose the chart of (21). Pivot valuations equal successive ghost height differences. On every hull block the normalized determinant is a unit, entries are integral and both exterior factors are strictly positive off diagonal blocks, after the specified finite scaling when v₂(Z)<0.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "G2.2, (21)–(24), both shallow ranges and simultaneous mergers"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-GHOST-TWO",
+        "title": "Review the proof of the ghost polygon at two",
+        "scope": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GHOST_TWO.md",
+            "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+            "locator": "A collision and exact controls"
+          },
+          {
+            "path": "arithmetic/check_ghost_two.py",
+            "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+            "locator": "charts, norm_heights, certify and the 13 inputs"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks."
+      },
+      {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
         "title": "A finite test for prescribed local projector denominators",
         "scope": "For a Z_p-order in a commutative étale Q_p-algebra, p odd, e,h≥1, the reductions modulo p^h of p^e times rank-s projectors of exact denominator p^e are precisely the primitive reductions obtained from (42) at precision 2e+h. The exact support cutoff uses the totally real Hecke trace form.",
@@ -857703,6 +857852,54 @@
         }
       },
       {
+        "id": "RULE-ARITH-GHOST-TWO-FREDHOLM",
+        "premises": [
+          "EXT-ARITH-GHOST-TWO-OPERATOR",
+          "EXT-ARITH-GHOST-TWO-COLEMAN",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-GHOST-TWO-FREDHOLM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GHOST_TWO.md",
+          "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+          "locator": "G2.1, the small-radius comparison (20), entry interpolation and principal minors (19)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GHOST-TWO-SPECIALIZATION",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-MAEDA-RECTANGULAR-FACTORS"
+        ],
+        "conclusion": "ARITH-GHOST-TWO-SPECIALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GHOST_TWO.md",
+          "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+          "locator": "G2.2, (21)–(24), both shallow ranges and simultaneous mergers"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GHOST-TWO",
+        "premises": [
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "ARITH-GHOST-TWO-SPECIALIZATION",
+          "EXT-ARITH-GHOST-TWO-HALO"
+        ],
+        "conclusion": "ARITH-GHOST-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GHOST_TWO.md",
+          "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+          "locator": "G2, (18)–(25), including the halo, vertex calculation and supporting-line limit"
+        }
+      },
+      {
         "id": "RULE-ARITH-MAEDA-SMITH-TRANSLATES",
         "premises": [
           "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1005701,6 +1005898,14 @@
                 "EXT-ARITH-BUZZARD-CALEGARI-SUM",
                 "ARITH-BUZZARD-CALEGARI-REFLECTION"
               ]
+            },
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "Matching the ghost ratios, printed denominator of Conjecture 2 at k=−12",
+              "role": "context",
+              "nodes": [
+                "ARITH-GHOST-TWO"
+              ]
             }
           ]
         },
@@ -1005759,6 +1005964,129 @@
               "role": "context",
               "nodes": [
                 "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "G2, comparison with Theorem 1.3 and its p≥11 hypothesis",
+              "role": "context",
+              "nodes": [
+                "ARITH-GHOST-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GHOST-TWO-BP",
+          "title": "Slopes of modular forms and the ghost conjecture",
+          "citation": "J. Bergdall and R. Pollack, arXiv:1611.03804v2, §2, Definition 2.1 and Conjecture 2.5.",
+          "urls": [
+            "https://arxiv.org/pdf/1611.03804"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the even weight component, cuspidal Fredholm series, dimension multiplicities and precise p=2, N=1 clause. The conjecture supplies the target.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "G2 and Matching the ghost ratios, definition and conjecture",
+              "role": "context",
+              "nodes": [
+                "ARITH-GHOST-TWO",
+                "ARITH-GHOST-TWO-SPECIALIZATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GHOST-TWO-RATIOS",
+          "title": "Slopes of modular forms and the ghost conjecture (unabridged version)",
+          "citation": "J. Bergdall and R. Pollack, arXiv:1607.04658v2, Proposition 3.1 and Theorems 3.2–3.3.",
+          "urls": [
+            "https://arxiv.org/pdf/1607.04658"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected both offset lists, the strict halo cutoff and the corrected negative-weight factor. The dimension argument in (21) independently recovers the ratios and degree.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "The two regions of weight space and Matching the ghost ratios, (21) and the negative-weight comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-GHOST-TWO",
+                "ARITH-GHOST-TWO-SPECIALIZATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GHOST-TWO-BC",
+          "title": "The 2-adic Eigencurve is Proper",
+          "citation": "K. Buzzard and F. Calegari, arXiv:math/0503362v1, §2, Remark 2.1 and §3, Lemma 3.2 through Corollary 3.6.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0503362"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the basis, polynomial entries, radius hypotheses, compactness and even coefficient action. G2.1 provides an explicit unit comparison at small radius.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "G2.1, h twist and U₂ on Mκ[r], and polynomial u_ij in the finite tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GHOST-TWO-OPERATOR",
+                "ARITH-GHOST-TWO-FREDHOLM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GHOST-TWO-COLEMAN",
+          "title": "P-adic Banach spaces and families of modular forms",
+          "citation": "R. F. Coleman, Invent. Math. 127 (1997), 417–479, §§B1–B4.",
+          "urls": [
+            "https://wstein.org/people/coleman/papers/p-adic_banach_spaces.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the E twist, the canonical component, the Fredholm calculation and the nonintegral-weight definition. At p=2 there is one cusp on the chosen component.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "G2.1, weight coordinate, §§B3–B4 and proof of Theorem B4.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GHOST-TWO-COLEMAN",
+                "ARITH-GHOST-TWO-FREDHOLM"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GHOST-TWO-HALO",
+          "title": "The 2-adic eigencurve at the boundary of weight space",
+          "citation": "K. Buzzard and L. J. P. Kilford, Theorem B and Proposition 15.",
+          "urls": [
+            "https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/annuli.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the full-space progression and the proof by normalized minors. The strict condition |κ(5)−1|>1/8 leaves the entire boundary circle to the inner calculation.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/GHOST_TWO.md",
+              "locator": "The two regions of weight space, simple slopes in the open halo",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GHOST-TWO-HALO",
+                "ARITH-GHOST-TWO"
               ]
             }
           ]
@@ -1380822,6 +1381150,76 @@
           ],
           "statements": [],
           "explanation": "Polynomial minors of (2) in both orientations test the reflected residues, block bounds and merger boundaries on seven specified parameter sets."
+        },
+        {
+          "path": "arithmetic/GHOST_TWO.md",
+          "sha256": "bc65b9fda9024ecf7d5a55b8fb34be0c22db704a32ec7229b587cd9af705839d",
+          "role": "proof",
+          "claims": [
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-GHOST-TWO-SPECIALIZATION",
+            "ARITH-GHOST-TWO"
+          ],
+          "dependencies": [
+            "EXT-ARITH-GHOST-TWO-OPERATOR",
+            "EXT-ARITH-GHOST-TWO-COLEMAN",
+            "EXT-ARITH-GHOST-TWO-HALO",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-MAEDA-RECTANGULAR-FACTORS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GHOST-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem G2 (Tame level one).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem G2 (Tame level one).",
+              "nodes": [
+                "ARITH-GHOST-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma G2.1 (Operator).",
+              "kind": "lemma",
+              "line": 65,
+              "title": "Lemma G2.1 (Operator).",
+              "nodes": [
+                "ARITH-GHOST-TWO-FREDHOLM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma G2.2 (Pointwise bounds).",
+              "kind": "lemma",
+              "line": 226,
+              "title": "Lemma G2.2 (Pointwise bounds).",
+              "nodes": [
+                "ARITH-GHOST-TWO-SPECIALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two weight charts, evaluation of reflected blocks and the limit of Fredholm polygons at all even 2-adic weights."
+        },
+        {
+          "path": "arithmetic/check_ghost_two.py",
+          "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+          "role": "evidence",
+          "claims": [
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-GHOST-TWO-SPECIALIZATION",
+            "ARITH-GHOST-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-GHOST-TWO"
+          ],
+          "statements": [],
+          "explanation": "Polynomial change of basis and exact quadratic-field slope controls at 13 inputs with explicit bounds for omitted minors."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
