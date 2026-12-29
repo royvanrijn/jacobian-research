@@ -62937,6 +62937,108 @@
               "expression": "3/7"
             }
           ]
+        },
+        {
+          "id": "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "title": "Disjoint disks force low degree functions to factor through a cover",
+          "scope": "For a map q of a smooth connected projective complex curve with k disjoint disks each acting transitively on its sheets, any H outside C(q) satisfies 2 deg H ≥ sk, where s is the degree onto the normalized image of (q,H). This includes imprimitive monodromy.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TIME-PROJECTION",
+          "title": "A monodromy test for polynomial projections of the time form",
+          "scope": "For a complex plane submersion P with all fibres irreducible, more than twice the pole degree of a possible time primitive in disjoint transitive disks forces factorization on that level. For a fixed polynomial projection B meeting this test on infinitely many levels, generic exactness is equivalent to J(P,B) being a nonzero polynomial in P. Then B=a(P)Q+b(P) for any companion Q.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-TIME-GONALITY-FAMILY",
+          "title": "Double poles and a gonality obstruction on every completed level",
+          "scope": "For the stated complex multiple pole subfamily with positive odd h and integer l≥3, every completed level has h double time poles with zero residues and gonality at least ceil(lh/2)>h. The ratio to h is unbounded.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SHEARED-GONALITY",
+          "title": "One gonal pencil on every finite level after a target shear",
+          "scope": "For any complex plane Keller pair of degree N>1 in sheets and any integer L≥N, a target frame gives smooth irreducible fibres on every finite level with N simple companion poles and more than 2L disjoint transitive disks. Every function of degree ≤L factors through the companion. Continuation fixes its poles and every other puncture orbit has size divisible by one common multiple k of N! with k>2L.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+          "title": "Exact differentials with both permutation actions on a punctured source",
+          "scope": "For every N≥2 and L≥N the displayed cyclic family on the complex affine line times the punctured line has the stated pole, gonality and permutation properties with an exact time differential for the indicated volume. The invariant affine class dv/v excludes this example on the plane with all fibres irreducible.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+          "title": "Reduction of plane inversion to one failed vanishing order at a puncture",
+          "scope": "For any integer function L(N)≥N complex JC2 is equivalent to forcing a single deficit (3) on one finite level under the stated double pole, transitive disk and orbit hypotheses. Such a deficit forces affine ramification on all but finitely many levels. The universal deficit assertion remains open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -63047,6 +63149,12 @@
           "question": "In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.",
           "source": "jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md",
           "node": "GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING"
+        },
+        {
+          "question": "For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "node": "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
         }
       ],
       "scope_notes": [
@@ -63086,7 +63194,8 @@
         "The parallel-coefficient scalar r=g(x)+A(x)v with A nonconstant is excluded through degree six, and through degree seven if its degree is at least five.",
         "In three variables the minimum ordinary degree of a noninvertible Keller map is either six or seven. The degree-seven upper bound is realized by the retained Alpöge–Gallagher example.",
         "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.",
-        "In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open."
+        "In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.",
+        "After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -63138,7 +63247,8 @@
         "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE",
         "GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES",
         "GAP-JAC-PLANE-GGV-REMAINING-INDICES",
-        "GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING"
+        "GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING",
+        "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
       ]
     },
     {
@@ -551561,6 +551671,141 @@
         ],
         "gap_kind": "verification",
         "next_action": "Reconstruct (2)–(4) before using the discriminant comparison. Check the balanced circle argument and both period ranks separately."
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DISJOINT-DISK-BOUND",
+        "title": "Evidence for disjoint disks force low degree functions to factor through a cover",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a map q of a smooth connected projective complex curve with k disjoint disks each acting transitively on its sheets, any H outside C(q) satisfies 2 deg H ≥ sk, where s is the degree onto the normalized image of (q,H). This includes imprimitive monodromy.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Lemma PlaneDisjointDiskBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TIME-PROJECTION",
+        "title": "Evidence for a monodromy test for polynomial projections of the time form",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane submersion P with all fibres irreducible, more than twice the pole degree of a possible time primitive in disjoint transitive disks forces factorization on that level. For a fixed polynomial projection B meeting this test on infinitely many levels, generic exactness is equivalent to J(P,B) being a nonzero polynomial in P. Then B=a(P)Q+b(P) for any companion Q.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Theorem PlaneTimeProjection."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-TIME-GONALITY-FAMILY",
+        "title": "Evidence for double poles and a gonality obstruction on every completed level",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the stated complex multiple pole subfamily with positive odd h and integer l≥3, every completed level has h double time poles with zero residues and gonality at least ceil(lh/2)>h. The ratio to h is unbounded.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Proposition PlaneTimeGonalityFamily."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SHEARED-GONALITY",
+        "title": "Evidence for one gonal pencil on every finite level after a target shear",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any complex plane Keller pair of degree N>1 in sheets and any integer L≥N, a target frame gives smooth irreducible fibres on every finite level with N simple companion poles and more than 2L disjoint transitive disks. Every function of degree ≤L factors through the companion. Continuation fixes its poles and every other puncture orbit has size divisible by one common multiple k of N! with k>2L.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Theorem PlaneShearedGonality."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+        "title": "Evidence for exact differentials with both permutation actions on a punctured source",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every N≥2 and L≥N the displayed cyclic family on the complex affine line times the punctured line has the stated pole, gonality and permutation properties with an exact time differential for the indicated volume. The invariant affine class dv/v excludes this example on the plane with all fibres irreducible.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Proposition PlaneCyclicPuncturedSource."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+        "title": "Evidence for reduction of plane inversion to one failed vanishing order at a puncture",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For any integer function L(N)≥N complex JC2 is equivalent to forcing a single deficit (3) on one finite level under the stated double pole, transitive disk and orbit hypotheses. Such a deficit forces affine ramification on all but finitely many levels. The universal deficit assertion remains open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Corollary PlaneAffineRamificationReduction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
+        "title": "Force an insufficient vanishing order at one boundary point",
+        "scope": "For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+            "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+            "locator": "Open question PlaneAffineRamification."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Compare the vanishing sequence of the two sections at a representative of each nonpolar puncture orbit with the logarithmic order of the time form. The cyclic punctured source passes the permutation tests but carries an invariant affine class."
       }
     ],
     "implications": [
@@ -851749,6 +851994,104 @@
           "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
           "locator": "WT5 (7), the quartic and bidegree (3,3) curves and specialization over a normalized curve"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DISJOINT-DISK-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DISJOINT-DISK-BOUND"
+        ],
+        "conclusion": "JAC-PLANE-DISJOINT-DISK-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Lemma PlaneDisjointDiskBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TIME-PROJECTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TIME-PROJECTION",
+          "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "JAC-PLANE-TIME-PRIMITIVE"
+        ],
+        "conclusion": "JAC-PLANE-TIME-PROJECTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Theorem PlaneTimeProjection."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-TIME-GONALITY-FAMILY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-TIME-GONALITY-FAMILY",
+          "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "JAC-PLANE-MULTIPLE-POLE-PERIODS"
+        ],
+        "conclusion": "JAC-PLANE-TIME-GONALITY-FAMILY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Proposition PlaneTimeGonalityFamily."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SHEARED-GONALITY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SHEARED-GONALITY",
+          "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "JAC-PLANE-UNIFORM-SHEAR",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "JAC-PLANE-SHEARED-GONALITY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Theorem PlaneShearedGonality."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+          "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "JAC-PLANE-VERTICAL-CYCLE-GENERATION"
+        ],
+        "conclusion": "JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Proposition PlaneCyclicPuncturedSource."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+          "JAC-PLANE-DISJOINT-DISK-BOUND",
+          "JAC-PLANE-TIME-PROJECTION",
+          "JAC-PLANE-TIME-PRIMITIVE",
+          "JAC-PLANE-SHEARED-GONALITY",
+          "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION"
+        ],
+        "conclusion": "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "locator": "Corollary PlaneAffineRamificationReduction."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -851772,7 +852115,8 @@
           "JAC-PLANE-GENERIC-TIME-NONEXACTNESS",
           "JAC-PLANE-SELECTED-PERIOD-NONVANISHING",
           "JAC-PLANE-TWISTED-VOLUME-NONVANISHING",
-          "JAC-PLANE-COMPANION-PENCIL-AUGMENTATION"
+          "JAC-PLANE-COMPANION-PENCIL-AUGMENTATION",
+          "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
         ],
         "directions": [
           {
@@ -852299,6 +852643,36 @@
               "path": "jacobian/monodromy-theory/PLANE_BOUNDARY_DUAL.md",
               "sha256": "a6868bcc40cd2c212f2cc452dcdd5d80325578bcca4349ac421d80b31231395f",
               "locator": "The remaining uniform assertion"
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "JC2-TO-PLANE-BOUNDARY-RAMIFICATION",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION"
+            ],
+            "conclusion": "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+              "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+              "locator": "Corollary PlaneAffineRamificationReduction."
+            },
+            "dependency_coverage": "complete"
+          },
+          {
+            "id": "PLANE-BOUNDARY-RAMIFICATION-TO-JC2",
+            "premises": [
+              "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
+              "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+              "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+              "locator": "Corollary PlaneAffineRamificationReduction."
             },
             "dependency_coverage": "complete"
           }
@@ -997832,6 +998206,31 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-JC2-DOYLE-POONEN-GONALITY",
+          "title": "Gonality of dynatomic curves and strong uniform boundedness of preperiodic points",
+          "citation": "John R. Doyle and Bjorn Poonen, arXiv:1711.04233, Proposition 3.2 and proof of Theorem 1.4.",
+          "identifiers": {
+            "arxiv": "1711.04233"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1711.04233"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+              "locator": "Disjoint disks of transitive monodromy, comparison following (1)",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-DISJOINT-DISK-BOUND"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected Proposition 3.2 and the proof of Theorem 1.4 for the compositum hypothesis. The bidegree bound is proved directly here and the disk argument includes intermediate curves."
         }
       ],
       "internal_citations": [
@@ -1371330,6 +1371729,83 @@
           ],
           "statements": [],
           "explanation": "Finite reduction orders and independent generators at 17, 89 and 179. Inputs include the LY1 arrays."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md",
+          "sha256": "ecdbb40c326c27f6b22a2ee2399890f2b3aaee73875a922424b69eb39354a078",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-DISJOINT-DISK-BOUND",
+            "JAC-PLANE-TIME-PROJECTION",
+            "JAC-PLANE-TIME-GONALITY-FAMILY",
+            "JAC-PLANE-SHEARED-GONALITY",
+            "JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+            "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-DISJOINT-DISK-BOUND",
+            "EVIDENCE-JAC-PLANE-TIME-PROJECTION",
+            "JAC-PLANE-DISJOINT-DISK-BOUND",
+            "JAC-PLANE-TIME-PRIMITIVE",
+            "EVIDENCE-JAC-PLANE-TIME-GONALITY-FAMILY",
+            "JAC-PLANE-MULTIPLE-POLE-PERIODS",
+            "EVIDENCE-JAC-PLANE-SHEARED-GONALITY",
+            "JAC-PLANE-UNIFORM-SHEAR",
+            "EXT-BIERSTONE-MILMAN-CHARACTERISTIC-ZERO-LOG-RESOLUTION",
+            "EVIDENCE-JAC-PLANE-CYCLIC-PUNCTURED-SOURCE",
+            "JAC-PLANE-VERTICAL-CYCLE-GENERATION",
+            "EVIDENCE-JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION",
+            "JAC-PLANE-TIME-PROJECTION",
+            "JAC-PLANE-SHEARED-GONALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlaneDisjointDiskBound.",
+              "nodes": [
+                "JAC-PLANE-DISJOINT-DISK-BOUND"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneTimeProjection.",
+              "nodes": [
+                "JAC-PLANE-TIME-PROJECTION"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneTimeGonalityFamily.",
+              "nodes": [
+                "JAC-PLANE-TIME-GONALITY-FAMILY"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneShearedGonality.",
+              "nodes": [
+                "JAC-PLANE-SHEARED-GONALITY"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneCyclicPuncturedSource.",
+              "nodes": [
+                "JAC-PLANE-CYCLIC-PUNCTURED-SOURCE"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneAffineRamificationReduction.",
+              "nodes": [
+                "JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Open question PlaneAffineRamification.",
+              "nodes": [
+                "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
+          ],
+          "explanation": "The logarithmic pole divisor bounds a primitive. Transitive disks constrain every intermediate cover. A shear gives a uniform reduction, with a plane family and a punctured source testing its scope."
         }
       ]
     },

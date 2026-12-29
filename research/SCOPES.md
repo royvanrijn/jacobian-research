@@ -34211,7 +34211,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 31 open; 18 proved / discharged.
+**Computed obligation progress:** 1 conditional; 32 open; 18 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -34286,6 +34286,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.
 
 **Authored scope assessment:** In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
+
+**Authored scope assessment:** After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.
 
 ### JACOBIAN-MONODROMY
 
@@ -42491,6 +42493,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python 3.12.3 and SymPy 1.14.0 checks of (67)–(74), both kernels in (76), the pivots, 170 modular nonvanishings, the uniform rational bounds and the boundary resultant. The Laurent cutoffs, induction (79), modular lifting of nonvanishing and all-order derivative obstruction have written proofs.
 
+### JAC-PLANE-DISJOINT-DISK-BOUND
+
+[Disjoint disks force low degree functions to factor through a cover](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For a map q of a smooth connected projective complex curve with k disjoint disks each acting transitively on its sheets, any H outside C(q) satisfies 2 deg H ≥ sk, where s is the degree onto the normalized image of (q,H). This includes imprimitive monodromy.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TIME-PROJECTION
+
+[A monodromy test for polynomial projections of the time form](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For a complex plane submersion P with all fibres irreducible, more than twice the pole degree of a possible time primitive in disjoint transitive disks forces factorization on that level. For a fixed polynomial projection B meeting this test on infinitely many levels, generic exactness is equivalent to J(P,B) being a nonzero polynomial in P. Then B=a(P)Q+b(P) for any companion Q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-TIME-GONALITY-FAMILY
+
+[Double poles and a gonality obstruction on every completed level](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For the stated complex multiple pole subfamily with positive odd h and integer l≥3, every completed level has h double time poles with zero residues and gonality at least ceil(lh/2)>h. The ratio to h is unbounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SHEARED-GONALITY
+
+[One gonal pencil on every finite level after a target shear](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For any complex plane Keller pair of degree N>1 in sheets and any integer L≥N, a target frame gives smooth irreducible fibres on every finite level with N simple companion poles and more than 2L disjoint transitive disks. Every function of degree ≤L factors through the companion. Continuation fixes its poles and every other puncture orbit has size divisible by one common multiple k of N! with k>2L.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-CYCLIC-PUNCTURED-SOURCE
+
+[Exact differentials with both permutation actions on a punctured source](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For every N≥2 and L≥N the displayed cyclic family on the complex affine line times the punctured line has the stated pole, gonality and permutation properties with an exact time differential for the indicated volume. The invariant affine class dv/v excludes this example on the plane with all fibres irreducible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-AFFINE-RAMIFICATION-REDUCTION
+
+[Reduction of plane inversion to one failed vanishing order at a puncture](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
+
+**Exact scope:** For any integer function L(N)≥N complex JC2 is equivalent to forcing a single deficit (3) on one finite level under the stated double pole, transitive disk and orbit hypotheses. Such a deficit forces affine ramification on all but finitely many levels. The universal deficit assertion remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -43082,6 +43168,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES** (mathematical; open): Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49).
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES** (mathematical; open): Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING** (mathematical; open): In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.
+- **GAP-JAC-PLANE-BOUNDARY-RAMIFICATION** (mathematical; open): For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.
 
 Tracked obligations from the catalogue:
 
@@ -43103,6 +43190,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES — mathematical; open.** [Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49).](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES — mathematical; open.** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md)
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING — mathematical; open.** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
+- **GAP-JAC-PLANE-BOUNDARY-RAMIFICATION — mathematical; open.** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md)
 
 ## Hessian and Schur reductions
 
