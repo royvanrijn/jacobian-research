@@ -48274,6 +48274,18 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
+### FACTORIAL-TERNARY-TWO-PAIRS
+
+[Two independently varying pairs in the ternary factorial window](factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md)
+
+**Exact scope:** For the base (10,10,8) with two independently chosen pairs (h+g,h-g,h) and its swap, integer h>=g>=1 in each pair, the order 2,3,4 system over the complex numbers has no projective zero when both gaps are at most 10, at any heights. Only finitely many exceptions are possible under any fixed polynomial bound on heights in the larger gap G or any fixed bound on the gap ratio. In an infinite sequence of distinct exceptions the smaller gap carries a superpolynomial height, while the other height is within o(G^(-A)) of the single-pair real crossing for every fixed A.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
 ### FACTORIAL-MULTIVARIATE-JOINT-CURVATURE-PROFILE-CLOSURE
 
 [Uniform closure of the joint factorial curvature and relative centers](factorial/image-rigidity/MULTIVARIATE_JOINT_CURVATURE_PROFILE_CLOSURE.md)
@@ -63056,6 +63068,7 @@ Tracked obligations from the catalogue:
 | FACT-SFC-PADIC-ROW-MERGER-UNIT-IDENTITY | claim | proved / partial | The quotient (p^e x+y)!/(x! y!) has valuation D_e x and predictable residual unit when y<p^e. The quotient at higher precision is a power of a complete unit block when x is divisible by p^(r-1) and y<p^(e-r+1). | [factorial/image-rigidity/SFC_PADIC_ROW_MERGER_INITIAL_FORMS.md](factorial/image-rigidity/SFC_PADIC_ROW_MERGER_INITIAL_FORMS.md): The factorial comparison |
 | FACT-TERNARY-INTEGER-HEIGHTS-CHECKS | claim | proved / partial | Both families have strict consecutive integer brackets for gaps 1 through 16. For all larger gaps the interval bounds confine possible zeros to the stated ranges for g²/h. Exact integer tests reject every gap from 17 up to but excluding 10,000,000 and 500,000,000 respectively. Endpoint inequalities check the constants in the prime estimates. | [factorial/image-rigidity/verify_sfc_ternary_integer_heights.py](factorial/image-rigidity/verify_sfc_ternary_integer_heights.py): large, medium, polynomials, errors, strip, integer_test and prime_constants; [factorial/image-rigidity/verify_sfc_ternary_near_zeros.py](factorial/image-rigidity/verify_sfc_ternary_near_zeros.py): Imported definitions of the pair and base tables, moment expansion and next_height polynomial test |
 | FACT-TERNARY-NEAR-ZEROS-CHECKS | claim | proved / partial | Exact sign variations and root brackets for 16 gaps and seven successive unit-gap choices, coprimality tests over the rationals and fourth-moment enclosures at six heights, degree-384 limit determinant and interval tests on [1.009785,1.009786], diagonal limit and local interpolation checks. | [factorial/image-rigidity/verify_sfc_ternary_near_zeros.py](factorial/image-rigidity/verify_sfc_ternary_near_zeros.py): next_height, greedy, limiting, marked and check_cuts |
+| FACT-TERNARY-TWO-PAIRS-CHECKS | claim | proved / partial | All 55 unordered gap pairs from 1 through 10 pass the reversed coefficient sign test. Exact signs cover 68,850 height slices with 36,360 strict adjacent brackets, including upper height 149,552,180. The unbounded regions use the radial argument in the proof. | [factorial/image-rigidity/verify_sfc_ternary_two_pairs.py](factorial/image-rigidity/verify_sfc_ternary_two_pairs.py): bezout, joint, radial, scan, check and controls; [factorial/image-rigidity/verify_sfc_ternary_near_zeros.py](factorial/image-rigidity/verify_sfc_ternary_near_zeros.py): Imported moment expansion, pair, integral and Sylvester routines |
 | FACT-ZERO-CONSTANT-BINARY-QUADRATIC-BILINEAR-THIRD-DYADIC-BAND-REPLAY | claim | proved / partial | Exact 589 affine coefficient bounds, 488 cyclotomic controls and a rejected alternative calibration. | [factorial/image-rigidity/verify_binary_bilinear_third_dyadic_tie.py](factorial/image-rigidity/verify_binary_bilinear_third_dyadic_tie.py): Exact 589 affine coefficient bounds, 488 cyclotomic controls and a rejected alternative calibration. |
 | FACT-ZERO-CONSTANT-BINARY-QUADRATIC-CHEBYSHEV-SQUAREFREE-TRANSFER-REPLAY | claim | proved / partial | Exact Chebyshev consecutive coefficient identities and Robin coefficient specialization. | [factorial/image-rigidity/verify_bilinear_chebyshev_squarefree_transfer.py](factorial/image-rigidity/verify_bilinear_chebyshev_squarefree_transfer.py): Exact Chebyshev consecutive coefficient identities and Robin coefficient specialization. |
 | FACT-ZERO-CONSTANT-BINARY-QUADRATIC-ONE-AXIS-FOUR-BLOCK-TRANSFER-REPLAY | claim | proved / partial | Exact paired transfer coefficients, torsion sums and first-order comparison coefficients. | [factorial/image-rigidity/verify_zero_constant_one_axis_four_block_transfer.py](factorial/image-rigidity/verify_zero_constant_one_axis_four_block_transfer.py): Exact paired transfer coefficients, torsion sums and first-order comparison coefficients. |

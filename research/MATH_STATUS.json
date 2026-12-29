@@ -70715,6 +70715,22 @@
           "graph_scope_note": "Two independently varying pairs and other starting orders are outside this result."
         },
         {
+          "id": "FACTORIAL-TERNARY-TWO-PAIRS",
+          "title": "Two independently varying pairs in the ternary factorial window",
+          "state": "proved",
+          "scope": "For the base (10,10,8) with two independently chosen pairs (h+g,h-g,h) and its swap, integer h>=g>=1 in each pair, the order 2,3,4 system over the complex numbers has no projective zero when both gaps are at most 10, at any heights. Only finitely many exceptions are possible under any fixed polynomial bound on heights in the larger gap G or any fixed bound on the gap ratio. In an infinite sequence of distinct exceptions the smaller gap carries a superpolynomial height, while the other height is within o(G^(-A)) of the single-pair real crossing for every fixed A.",
+          "canonical_source": "factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md",
+          "checker": "factorial/image-rigidity/verify_sfc_ternary_two_pairs.py",
+          "artifact_hash": "sha256:60ef1bfea20491bfb205ef7c94bc440646cae1a20ec218f5d99923475d27d671",
+          "evidence": [],
+          "proof_type": "written with exact computation",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "dependency_coverage": "partial",
+          "graph_scope_note": "No last gap is evaluated in the finiteness statements. Finite exceptions beyond 10 and the superpolynomial regime remain open."
+        },
+        {
           "id": "FACTORIAL-MULTIVARIATE-JOINT-CURVATURE-PROFILE-CLOSURE",
           "title": "Uniform closure of the joint factorial curvature and relative centers",
           "state": "proved",
@@ -379312,6 +379328,28 @@
         ]
       },
       {
+        "id": "FACT-TERNARY-TWO-PAIRS-CHECKS",
+        "kind": "claim",
+        "title": "Bivariate signs and integer slices for two independent pairs",
+        "scope": "All 55 unordered gap pairs from 1 through 10 pass the reversed coefficient sign test. Exact signs cover 68,850 height slices with 36,360 strict adjacent brackets, including upper height 149,552,180. The unbounded regions use the radial argument in the proof.",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/verify_sfc_ternary_two_pairs.py",
+            "sha256": "60ef1bfea20491bfb205ef7c94bc440646cae1a20ec218f5d99923475d27d671",
+            "locator": "bezout, joint, radial, scan, check and controls"
+          },
+          {
+            "path": "factorial/image-rigidity/verify_sfc_ternary_near_zeros.py",
+            "sha256": "7b4be7023c4a79cd4c5952ef83b1ce9862d0248b010b16bc3c3c39dbdd6c77e6",
+            "locator": "Imported moment expansion, pair, integral and Sylvester routines"
+          }
+        ]
+      },
+      {
         "id": "FACT-FACTORIAL-PHYSICAL-ROW-MERGER-ARITHMETIC-OBSTRUCTIONS-CHECKS",
         "kind": "claim",
         "title": "Arithmetic of the interior Gaussian collision certificate",
@@ -684473,7 +684511,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
-          "sha256": "ba1f267e4ce8981287f39306ca5c59c1bc16db267720d2f6d26094067dc49aba",
+          "sha256": "0268b4b3acdf33c537f8e24cfdb2e68bb7e3bb973836b048fcb328dc63abc2d6",
           "locator": "Integer heights, the growing gap, integer incidence and simultaneous local divisibility. The symmetry and pole arguments are proved directly."
         },
         "dependency_coverage": "partial"
@@ -684489,6 +684527,22 @@
           "path": "factorial/image-rigidity/SFC_TERNARY_INTEGER_HEIGHTS.md",
           "sha256": "31dc1eda6347f81275c6e3c4e4a2969108add42f04af040b497548a3c6dcdd4f",
           "locator": "Common-root test, localization by interval bounds, finite integer check, prime obstruction and explicit prime estimates."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-TERNARY-TWO-PAIRS",
+        "premises": [
+          "FACT-TERNARY-TWO-PAIRS-CHECKS",
+          "FACTORIAL-TERNARY-NEAR-ZEROS",
+          "FACTORIAL-TERNARY-INTEGER-HEIGHTS"
+        ],
+        "conclusion": "FACTORIAL-TERNARY-TWO-PAIRS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md",
+          "sha256": "58be49611c6ff2843a2b998bcf8aeb4dcdbf049ce1e2128d351e30286a17e0b7",
+          "locator": "Exact two-pair search, shared primes, comparable gaps and remaining escape. Uses the single-pair results for the limiting determinant, integer exclusions, pole test and simple real crossing."
         },
         "dependency_coverage": "partial"
       },
@@ -907042,6 +907096,14 @@
               "nodes": [
                 "FACTORIAL-TERNARY-NEAR-ZEROS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md",
+              "locator": "Opening comparison with Definition 2.7, Conjecture 2.8 and Theorem 3.2",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-TERNARY-TWO-PAIRS"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -1016933,6 +1016995,33 @@
           "resource_type": "paper",
           "verification": "citation_only",
           "verification_basis": "Classification context from the abstract and Koras–Palka–Russell, p. 1. The proof uses the defining intersection condition directly."
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1806-02699",
+          "title": "Primes from sums of two squares and missing digits",
+          "citation": "Kyle Pratt, Primes from sums of two squares and missing digits, arXiv:1806.02699.",
+          "identifiers": {
+            "arxiv": "1806.02699"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1806.02699",
+            "https://arxiv.org/pdf/1806.02699#page=5"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md",
+              "locator": "Widely separated heights. Equation (2.1) on p. 5 for Vaughan’s identity, also derived directly here.",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-TERNARY-TWO-PAIRS"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "resource_type": "paper",
+          "verification": "citation_only",
+          "verification_basis": "Source for the displayed form of the convolution identity. No external exponential sum bound assumed."
         }
       ],
       "internal_citations": [
@@ -1115771,7 +1115860,7 @@
         },
         {
           "path": "factorial/image-rigidity/SFC_TERNARY_NEAR_ZEROS.md",
-          "sha256": "ba1f267e4ce8981287f39306ca5c59c1bc16db267720d2f6d26094067dc49aba",
+          "sha256": "0268b4b3acdf33c537f8e24cfdb2e68bb7e3bb973836b048fcb328dc63abc2d6",
           "role": "proof",
           "claims": [
             "FACTORIAL-TERNARY-NEAR-ZEROS"
@@ -1115784,6 +1115873,35 @@
           ],
           "statements": [],
           "explanation": "Three-term ordinary near zeros, real-exponent failure, density restriction and arbitrary finite local precision."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_TERNARY_TWO_PAIRS.md",
+          "sha256": "58be49611c6ff2843a2b998bcf8aeb4dcdbf049ce1e2128d351e30286a17e0b7",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-TERNARY-TWO-PAIRS"
+          ],
+          "dependencies": [
+            "FACT-TERNARY-TWO-PAIRS-CHECKS",
+            "FACTORIAL-TERNARY-NEAR-ZEROS",
+            "FACTORIAL-TERNARY-INTEGER-HEIGHTS"
+          ],
+          "gaps": [
+            "FACTORIAL-GENERAL-SFC"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** Write \\(G=\\max(g,k)\\).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem.** Write \\(G=\\max(g,k)\\).",
+              "nodes": [
+                "FACTORIAL-TERNARY-TWO-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "For the base (10,10,8) with two independently chosen pairs (h+g,h-g,h) and its swap, integer h>=g>=1 in each pair, the order 2,3,4 system over the complex numbers has no projective zero when both gaps are at most 10, at any heights. Only finitely many exceptions are possible under any fixed polynomial bound on heights in the larger gap G or any fixed bound on the gap ratio. In an infinite sequence of distinct exceptions the smaller gap carries a superpolynomial height, while the other height is within o(G^(-A)) of the single-pair real crossing for every fixed A."
         },
         {
           "path": "factorial/image-rigidity/SFC_TRIANGULAR_INTEGER_ROW_TAGGING.md",
@@ -1135857,12 +1135975,26 @@
           "claims": [
             "FACT-TERNARY-NEAR-ZEROS-CHECKS",
             "FACTORIAL-TERNARY-NEAR-ZEROS",
-            "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS"
+            "FACT-TERNARY-INTEGER-HEIGHTS-CHECKS",
+            "FACT-TERNARY-TWO-PAIRS-CHECKS"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "Exact sign variations and root brackets for 16 gaps and seven successive unit-gap choices, coprimality tests over the rationals and fourth-moment enclosures at six heights, degree-384 limit determinant and interval tests on [1.009785,1.009786], diagonal limit and local interpolation checks."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_sfc_ternary_two_pairs.py",
+          "sha256": "60ef1bfea20491bfb205ef7c94bc440646cae1a20ec218f5d99923475d27d671",
+          "role": "evidence",
+          "claims": [
+            "FACT-TERNARY-TWO-PAIRS-CHECKS",
+            "FACTORIAL-TERNARY-TWO-PAIRS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "All 55 unordered gap pairs from 1 through 10 pass the reversed coefficient sign test. Exact signs cover 68,850 height slices with 36,360 strict adjacent brackets, including upper height 149,552,180. The unbounded regions use the radial argument in the proof."
         },
         {
           "path": "factorial/image-rigidity/verify_sfc_trace_centered_window.py",

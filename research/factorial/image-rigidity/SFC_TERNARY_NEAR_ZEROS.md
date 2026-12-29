@@ -407,7 +407,9 @@ verification is claimed.
 The [integer-height theorem](SFC_TERNARY_INTEGER_HEIGHTS.md)
 settles the one-pair question at orders 2, 3 and 4 and also
 excludes finishing with an arbitrary pair after the first
-rounding to height 9. Two independently varying pairs remain
-an open test. Neither small real residuals nor arbitrarily
-precise local divisibility settle the ordinary Strong
-Factorial Conjecture.
+rounding to height 9. For [two independently varying pairs](SFC_TERNARY_TWO_PAIRS.md)
+both gaps through 10 are excluded at every height. Any infinite
+sequence of exceptions would require a height growing faster
+than every fixed power of the larger gap. Neither small real
+residuals nor arbitrarily precise local divisibility settle the
+ordinary Strong Factorial Conjecture.
