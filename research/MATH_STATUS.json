@@ -185777,6 +185777,85 @@
             }
           ],
           "verification_note": "Internal proof and exact finite replay with CPython 3.12.3 and GCC 13.3.0. The checker verifies the discrete reductions, ranks and root counts. The geometric and integral arguments require separate review."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-INCIDENCE",
+          "title": "Incidences of the split branch across E8 decompositions",
+          "state": "proved",
+          "scope": "For primes p ≡ 3 mod 4, the branch subset of size 72K_p occurs in 105 or zero splittings per vector. The two types modulo 4E8 have 2160K_p and 240(1+p³)−2160K_p vectors. The labelled glue and valuation patterns of E3 have joint counts determined by p and K_p.",
+          "canonical_source": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+              "locator": "E3 and The finite orthogonal geometry"
+            }
+          ],
+          "verification_note": "Written count via the actions on singular planes and partners. The last valuation bin combines all values at least three, including infinity."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-FOURTEEN-BITS",
+          "title": "Fourteen bits from a branch count and two D4 moments",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 2^14, write u=(p+1)/2^14, v=K_p/128, t=τ(p)/2^14, c=C_p/2^13 and d=D_p/2^13 for the degree-six and degree-eight sums of E1. Then 4t ≡ 372u−144v−605pc+137d mod 65536. This excludes 63/64 of B1 survivors in the progression −1 modulo 691·2^14 in relative natural density.",
+          "canonical_source": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "checker": "arithmetic/check_lehmer_e8.cpp",
+          "artifact_hash": "sha256:4b09a52df5bac750e2c9d23a867b3d6d188eb9ddc644c26fdadb8095dffbd148",
+          "evidence": [
+            "arithmetic/check_lehmer_e8.cpp"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+              "locator": "E1 and Calibration of the congruence"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8.cpp",
+              "sha256": "4b09a52df5bac750e2c9d23a867b3d6d188eb9ddc644c26fdadb8095dffbd148",
+              "locator": "Shells, small, determinant and main"
+            }
+          ],
+          "verification_note": "Internal exact Sturm rows, four calibration primes and a determinant of valuation 17. The uniform argument uses the index comparison and B2 for the proportion. No all-prime conclusion."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-LIMIT",
+          "title": "Sharp limit for the branch and two angular measurements",
+          "state": "proved",
+          "scope": "In any reduced prime progression refining −1 modulo 2^14 with fixed dyadic conditions of positive density on v, c_p and d_p, each j-bit block immediately after the first fourteen bits of t is uniform in relative natural density. The first fourteen bits may also be fixed compatibly.",
+          "canonical_source": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+              "locator": "E2 and Distribution and its scope"
+            }
+          ],
+          "verification_note": "Written trace-distribution proof. Fixed residue data do not include exact integer sizes, and the result gives no zero."
         }
       ],
       "open_questions": [
@@ -187607,7 +187686,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -188016,7 +188095,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. Counting two endomorphisms on one split direction excludes 255/256 of primes left by 691 and 2^14 in relative natural density. The proof uses the comparison with τ(p). Subsequent bits vary independently of the count at each fixed dyadic precision. Lehmer nonvanishing remains open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -555070,16 +555149,21 @@
             "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
             "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
             "locator": "B1–B2 and the question on further geometric information"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "E1–E3 and the remaining inequality (2)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "After L2, D2 and B1 restrict to primes p ≡ −1 mod (691·2^14) with 75u_p+169v_p ≡ 0 mod 256. Seek additional data on the embedded maps that obstruct exact uniformity in D1. B2 excludes predicting the ninth bit by further fixed dyadic residues of p and K_p."
+        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -555105,11 +555189,16 @@
             "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
             "sha256": "7c8229084a2b2da5d7531620fe5a6f8b47eec76945121af801cfa51f569312fd",
             "locator": "B1–B4 and the arithmetic checks"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "E1–E5, (1)–(8) and the calibration"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities. Check (4), the scalar term in (6), the divided changes in (8) and the passage to conditional densities."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -556677,6 +556766,168 @@
         "origin": "internal",
         "topics": [
           "jacobian"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-FOUR-SQUARES",
+        "title": "A simple proof of Jacobi’s four-square theorem",
+        "scope": "For positive n the ordered signed four-square count equals eight times the sum of divisors not divisible by four. Applied to even and odd squared lengths.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "The two residue types — M. D. Hirschhorn, J. Austral. Math. Soc. A 32 (1982), (1.1)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+        "title": "Spherical designs and modular forms of the D4 lattice",
+        "scope": "Hecke–Schoenberg weighted theta theorem for even lattices in ranks four and eight of level one or two, weight half the rank plus harmonic degree, cuspidal for positive degree.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "What the design would require and Four traces at two — M. Hirao, H. Nozaki and K. Tasaka, arXiv:2303.09000v3, §7 before and including Proposition 7.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-E8-MODULAR",
+        "title": "Modular Forms, a Computational Approach",
+        "scope": "Valence and Eisenstein series at levels one and two. Sturm on integral projections of weights 8 and 10 at level 64 with bounds 64 and 80.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "What the design would require and Parameters of the four representations — W. Stein, Theorems 2.10, 5.8 and 9.18."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-E8-REPRESENTATIONS",
+        "title": "Galois representations and Modular forms",
+        "scope": "Continuous 2-adic representations of the four rational newforms in weights 4, 8, 10 and 12 with the stated arithmetic Frobenius traces and determinants, unramified outside two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "Four traces at two — B. Edixhoven, Luxembourg lectures, Theorem 1 (Deligne)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LEHMER-E8-GLUE",
+        "title": "The four glue contributions to the degree-eight test",
+        "scope": "For positive odd n the D4 block harmonic H sums to 48τ(n) on the zero glue component and 8τ(n) on each other component. The shell has 240σ₃(n) vectors and is an 8-design exactly at a zero.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "What the design would require, including (2)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-E8-FORMS",
+        "title": "Four modular traces and two parameters",
+        "scope": "The two normalized D4 moments give rational level-two newforms of weights 8 and 10. For these and the weight 4 and 12 traces the common word coordinates are integral polynomials in α and γ with the stated valuations and parity.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "Four traces at two and Parameters of the four representations"
+          },
+          {
+            "path": "arithmetic/check_lehmer_e8.cpp",
+            "sha256": "4b09a52df5bac750e2c9d23a867b3d6d188eb9ddc644c26fdadb8095dffbd148",
+            "locator": "small, moments and the Sturm rows"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-E8-LATTICE",
+        "title": "The four evaluation vectors and their projection",
+        "scope": "The evaluation lattice (3) has index 2^31 and projects to index 2^17 in weights 4, 8, 10. The indicated polynomial coefficients recover its coordinates modulo two.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "Lemma E4 and (4)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-E8-CONTAINMENT",
+        "title": "An affine lattice at fixed cyclotomic value",
+        "scope": "On χ ≡ −1 modulo 2^14 the normalized traces satisfy (5) with a constant vector and diagonal units independent of χ.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "Removing the cyclotomic term, (5) and (6)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-E8-CHANGES",
+        "title": "Four triangular changes at every precision",
+        "scope": "At each j≥0 right multiplication by the four word powers in (7) changes successive binary coordinates as in E5 for every initial word and on the closure.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+            "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+            "locator": "Lemma E5, (7)–(8) and the commutator computation"
+          }
         ]
       }
     ],
@@ -858918,6 +859169,142 @@
           "locator": "Extensions beyond four sheets, coefficient field descent with the paired slice exclusion"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-GLUE",
+        "premises": [
+          "EXT-ARITH-LEHMER-FOUR-SQUARES",
+          "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+          "EXT-ARITH-LEHMER-E8-MODULAR"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-GLUE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "Triality, weighted theta series and the two-dimensional cusp space at level two"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-INCIDENCE",
+        "premises": [
+          "ARITH-LEHMER-BRANCHES",
+          "ARITH-LEHMER-E8-GLUE",
+          "EXT-ARITH-LEHMER-FOUR-SQUARES"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-INCIDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "E3, the two residue orbits, 3150 oriented splittings and the double count"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-FORMS",
+        "premises": [
+          "ARITH-LEHMER-BRANCH-FORM",
+          "ARITH-LEHMER-BRANCH-GROUP",
+          "ARITH-LEHMER-BRANCH-COORDINATE",
+          "ARITH-LEHMER-BRANCHES",
+          "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+          "EXT-ARITH-LEHMER-E8-MODULAR",
+          "EXT-ARITH-LEHMER-E8-REPRESENTATIONS",
+          "EXT-ARITH-LEHMER-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-FORMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "The two level-two forms, projected traces at 5 modulo 8, common generators and polynomial product table"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-LATTICE",
+        "premises": [
+          "ARITH-LEHMER-E8-FORMS"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-LATTICE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "E4, elimination in the four rows and reduction of higher monomials"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-CONTAINMENT",
+        "premises": [
+          "ARITH-LEHMER-E8-FORMS",
+          "ARITH-LEHMER-E8-LATTICE"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-CONTAINMENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "Power recurrences, the scalar term linear in u and the error test (4)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-FOURTEEN-BITS",
+        "premises": [
+          "ARITH-LEHMER-E8-CONTAINMENT",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-BRANCH-INDEPENDENCE",
+          "ARITH-LEHMER-BRANCHES",
+          "ARITH-LEHMER-DEGREE",
+          "ARITH-LEHMER-BRANCH-FORM",
+          "ARITH-LEHMER-E8-LATTICE"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-FOURTEEN-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "E1, the spanning determinant in the calibration table, (1) and the density calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-CHANGES",
+        "premises": [
+          "ARITH-LEHMER-E8-CONTAINMENT",
+          "ARITH-LEHMER-E8-LATTICE",
+          "ARITH-LEHMER-E8-FORMS"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-CHANGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "E5, divided changes, reduction modulo two of the generator table and the γ coefficient"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-LIMIT",
+        "premises": [
+          "ARITH-LEHMER-E8-LATTICE",
+          "ARITH-LEHMER-E8-CHANGES",
+          "ARITH-LEHMER-E8-CONTAINMENT",
+          "ARITH-LEHMER-BRANCH-FORM",
+          "EXT-ARITH-LEHMER-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "locator": "Uniformity on the full affine lattice, translation in the last coordinate and Chebotarev in finite quotients"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1005362,6 +1005749,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "Four traces at two and Distribution and its scope, §1, (1.4) and Proposition 1 on finite quotients.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-CHEBOTAREV"
+              ]
             }
           ]
         },
@@ -1006144,6 +1006539,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-LEVEL-EIGHT"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "What the design would require and Parameters of the four representations — W. Stein, Theorems 2.10, 5.8 and 9.18.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-E8-MODULAR"
+              ]
             }
           ]
         },
@@ -1006314,6 +1006717,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-NEWFORMS"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "Four traces at two — B. Edixhoven, Luxembourg lectures, Theorem 1 (Deligne).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-E8-REPRESENTATIONS"
+              ]
             }
           ]
         },
@@ -1006381,6 +1006792,69 @@
               "nodes": [
                 "JAC-PLANE-SIX-SHEET-ROTATION-COST",
                 "JAC-PLANE-COUPLED-SLICE-ROTATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-FOUR-SQUARES",
+          "title": "A simple proof of Jacobi’s four-square theorem",
+          "citation": "M. D. Hirschhorn, J. Austral. Math. Soc. A 32 (1982), (1.1).",
+          "urls": [
+            "https://web.maths.unsw.edu.au/~mikeh/webpapers/paper18.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For positive n the ordered signed four-square count equals eight times the sum of divisors not divisible by four. Applied to even and odd squared lengths.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "The two residue types — M. D. Hirschhorn, J. Austral. Math. Soc. A 32 (1982), (1.1).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-FOUR-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-WEIGHTED-THETA",
+          "title": "Spherical designs and modular forms of the D4 lattice",
+          "citation": "M. Hirao, H. Nozaki and K. Tasaka, arXiv:2303.09000v3, §7 before and including Proposition 7.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2303.09000"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Hecke–Schoenberg weighted theta theorem for even lattices in ranks four and eight of level one or two, weight half the rank plus harmonic degree, cuspidal for positive degree.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "What the design would require and Four traces at two — M. Hirao, H. Nozaki and K. Tasaka, arXiv:2303.09000v3, §7 before and including Proposition 7.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-WEIGHTED-THETA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-DESIGN",
+          "title": "Toy models for D. H. Lehmer’s conjecture",
+          "citation": "E. Bannai and T. Miezaki, arXiv:0812.4643v2, Proposition 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/0812.4643"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The equivalence of the E8 shell design and the vanishing of the corresponding coefficient is credited there to Venkov, de la Harpe and Pache. The glue calculation includes a derivation.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+              "locator": "What the design would require, Proposition 1.2.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-E8-GLUE"
               ]
             }
           ]
@@ -1382112,6 +1382586,121 @@
             "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
           ],
           "explanation": "Both full coordinate slices from common Puiseux groups, explicit cyclic models, separation and a polynomial pencil. Written proof independent of the proposed exclusion through eight."
+        },
+        {
+          "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
+          "sha256": "9b06fd91a280ee7f3b7cb5c8acfeb2070e18dd764144a285e46aa564fd3ee941",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-E8-FOURTEEN-BITS",
+            "ARITH-LEHMER-E8-LIMIT",
+            "ARITH-LEHMER-E8-INCIDENCE",
+            "ARITH-LEHMER-E8-LATTICE",
+            "ARITH-LEHMER-E8-CHANGES",
+            "ARITH-LEHMER-E8-GLUE",
+            "ARITH-LEHMER-E8-FORMS",
+            "ARITH-LEHMER-E8-CONTAINMENT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-FOUR-SQUARES",
+            "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+            "EXT-ARITH-LEHMER-E8-MODULAR",
+            "EXT-ARITH-LEHMER-E8-REPRESENTATIONS",
+            "EXT-ARITH-LEHMER-CHEBOTAREV",
+            "ARITH-LEHMER-DEGREE",
+            "ARITH-LEHMER-DIRECTIONS",
+            "ARITH-LEHMER-BRANCHES",
+            "ARITH-LEHMER-DYADIC",
+            "ARITH-LEHMER-EIGHT-BITS",
+            "ARITH-LEHMER-BRANCH-INDEPENDENCE",
+            "ARITH-LEHMER-BRANCH-COORDINATE",
+            "ARITH-LEHMER-BRANCH-GROUP",
+            "ARITH-LEHMER-BRANCH-FORM"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem E1 (Fourteen bits from the branch and two angular moments).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem E1 (Fourteen bits from the branch and two angular moments).",
+              "nodes": [
+                "ARITH-LEHMER-E8-FOURTEEN-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem E2 (Limit of the three measurements).",
+              "kind": "theorem",
+              "line": 42,
+              "title": "Theorem E2 (Limit of the three measurements).",
+              "nodes": [
+                "ARITH-LEHMER-E8-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition E3 (Incidence and joint counts).",
+              "kind": "proposition",
+              "line": 85,
+              "title": "Proposition E3 (Incidence and joint counts).",
+              "nodes": [
+                "ARITH-LEHMER-E8-INCIDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma E4 (Evaluation lattice).",
+              "kind": "lemma",
+              "line": 371,
+              "title": "Lemma E4 (Evaluation lattice).",
+              "nodes": [
+                "ARITH-LEHMER-E8-LATTICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma E5 (Four independent changes).",
+              "kind": "lemma",
+              "line": 540,
+              "title": "Lemma E5 (Four independent changes).",
+              "nodes": [
+                "ARITH-LEHMER-E8-CHANGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (uniform noncancellation).",
+              "kind": "open question",
+              "line": 673,
+              "title": "Open question (uniform noncancellation).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The branch across D4 splittings of E8, the glue harmonic, a fourteen-bit congruence with two angular moments, and uniform variation beyond it."
+        },
+        {
+          "path": "arithmetic/check_lehmer_e8.cpp",
+          "sha256": "4b09a52df5bac750e2c9d23a867b3d6d188eb9ddc644c26fdadb8095dffbd148",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-E8-FOURTEEN-BITS",
+            "ARITH-LEHMER-E8-FORMS"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-DIRECTIONS",
+            "ARITH-LEHMER-BRANCHES",
+            "ARITH-LEHMER-E8-GLUE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Angular sums, projected Sturm tables and four exact calibration rows with the spanning determinant."
         }
       ]
     },
