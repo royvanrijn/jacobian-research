@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24177 claim/source nodes, 19109 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22885.
+The graph contains 24182 claim/source nodes, 19110 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 975; proved: 22890.
 
 The complete endpoint inventory contains 1181 records. Curated topic obligation lists omit 156 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9649,7 +9649,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For k=2^a every nontrivial two-adic projector has last Hecke index above d/1024. A rational splitting therefore needs log M(P)_odd ≥ (k/2) log k − O(k) even for growing ranks. The local lifting and Smith tests exclude some odd prime powers, including 13 at weight 64. No global upper estimate below the new threshold is proved.
 
-**Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
+**Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Survival on compact type is equivalent to a two-node intersection test on stable genus-five curves with six marks. The rank comparison remains open.
 
 **Authored scope assessment:** In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 
@@ -13925,7 +13925,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-THREEFOLD-QUOTIENTS | verification | open | partial | Independently review the trigonal net, fixed-frame isolation, Hecke lifts, primitive cofactor, curve count, fixed-class finiteness, level-one quotient, generic translations, common target flag and unmarked mixed input (F). | VERIFY-ARITH-THREEFOLD-QUOTIENTS (open) |
 | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ | verification | open | partial | Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates. | VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ (open) |
 | VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION | verification | open | partial | Independently verify the regular metric factors, imported Humbert degrees, elimination, LT8 unit completeness and the graph and trace exclusions. | VERIFY-ARITH-UNIFORM-SPLIT-SPECIALIZATION (open) |
-| VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD | verification | open | partial | Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse. | VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD (open) |
+| VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD | verification | open | partial | Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument. | VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD (open) |
 | VERIFY-ARITH-UNIVERSAL-HODGE | verification | open | partial | Audit the coefficient lifts, both extremal weight proofs, the trace and Stokes comparison, the compactified radical and the Abel–Jacobi graph argument including level descent. | VERIFY-ARITH-UNIVERSAL-HODGE (open) |
 | VERIFY-ARITH-WEIL-DIVISORS | verification | open | partial | Independently review W27–W35. Audit the averaging, forgetful kernel, (49)–(51), grading algebra, 140 columns, local braid counts, deletion argument, triple frames and boundary saturation. Replay the ranks and orbit counts. | VERIFY-ARITH-WEIL-DIVISORS (open) |
 | VERIFY-ARITH-WEIL-EIGHT-SYLOW | verification | open | partial | Independently review W10–W12 and replay the reflection words. Check split induction, the integral quotient-curve pairings, exactness of (15), the 7⁸ bound and the exterior coproduct argument at 5. | VERIFY-ARITH-WEIL-EIGHT-SYLOW (open) |
@@ -14648,7 +14648,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9112 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9117 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

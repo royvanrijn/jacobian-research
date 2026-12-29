@@ -69,7 +69,9 @@ symbol for a genus-two Gysin map with coefficients \(\mathbb V_{2a,2a}\).
 The construction below realizes the coefficient test on the universal
 powers in every genus. For the unmarked case, [E1](EVEN_GENUS_ELLIPTIC_PERIODS.md)
 also treats arbitrary homomorphism degree by Hecke operators.
-UP4 isolates the restriction map needed for C, Conjecture 19.
+UP4 isolates the restriction map needed for C, Conjecture 19. UP5
+reduces the genus-seven case to intersection numbers on stable
+genus-five curves with six marks. The rank comparison remains open.
 
 ## A compact current with fibre directions
 
@@ -577,19 +579,252 @@ cotangent class has degree \(2g-2\) on a smooth fibre. This proves
 (15) with no smoothness assumption on the forgetful fibres at the
 boundary.
 
-Thus for \((7,1)\) the remaining cohomological question is whether
-the displayed line survives restriction to \(H^{12}(B,j^*\mathbb V_{1,1})\).
-The period supplies no such restriction result. A test for it on
-\(\overline{\mathcal M}_{7,2}\) would pair a closure of the pullback
-nontrivially with a degree-26 class restricting to zero on the
-nonseparating gluing \(\overline{\mathcal M}_{6,4}\), as in the
-[dual test after N8.2](GENUS_EIGHT_ELLIPTIC_PERIOD.md#modularity-and-the-torelli-question).
-The dimension is 20 and the pullback degree is 14. For the existing
-compact-type results through genus six and propagation after a starting
-case see [D1–D2](COMPACT_TYPE_DELTA.md). Kernel membership in [U2](UNIVERSAL_HODGE_PAIRING.md)
-is separate from survival. Neither the cofinite pullback assertion in
-[C, Conjecture 19](https://arxiv.org/pdf/2601.04353) nor the
-unmarked odd genera \(g\ge9\) follow here.
+## Testing the genus-seven restriction on two nonseparating nodes
+
+Set \(X=\overline{\mathcal M}_{7,2}\), \(Y=\overline{\mathcal M}_{6,4}\),
+\(Z=\overline{\mathcal M}_{5,6}\), with ordered gluing maps
+\[
+ Z\xrightarrow{\eta}Y\xrightarrow{\xi}X,\qquad \nu=\xi\eta .
+\]
+Keep the original labels 1 and 2, let \(\xi\) identify \(x,y\), and
+let \(\eta\) identify \(u,v\). Superscript \({\rm ct}\) denotes the
+compact-type open. Use ordinary cohomological degrees. Take a symmetric
+stable lift \(A\in H^{14}(X)\) of
+\(\alpha=a^*{\rm cl}(D_{7,1})={\rm cl}(\Delta_{7,1})\).
+For instance, lift the tree expression in [C, Theorem 51, first proof,
+(66)–(67)](https://arxiv.org/pdf/2601.04353#page=54) with elliptic
+insertion \(\theta_1\) and subtract \(\lambda_6 Q(1,-1)/7\) using
+(59), then average over the two labels. The difference is symmetric
+by inversion. Take all lifts **before** restriction to a nonseparating
+divisor.
+
+**Proposition UP5 (Two-node test).**
+In rational cohomology,
+\[
+ j^*\delta_{7,1}\ne0
+ \quad\Longleftrightarrow\quad
+ \nu^*A\notin\nu^*\xi_* H^{12}(Y)
+ \quad\Longleftrightarrow\quad
+ \exists z\in RH^{22}(Z):
+ \quad \xi^*\nu_*z=0,\qquad \int_Z z\,\nu^*A\ne0.                 \tag{16}
+\]
+One may take \(z\) invariant under interchanging the original marks,
+swapping either pair of branches and interchanging the two nodes.
+Thus the degree-26 test on \(X\) can be taken to be a pushforward
+from the locus with **two** specified nodes and connected partial
+normalization. This strengthens the
+[one-boundary duality test](GENUS_EIGHT_ELLIPTIC_PERIOD.md#modularity-and-the-torelli-question)
+for this class. Nonzero restriction of an arbitrary lift alone would
+not suffice.
+
+**Inputs.** Use the full cohomology row in
+[Canning–Larson–Schmitt (CLS) v2, proof of Lemma 9](https://arxiv.org/pdf/2607.02249)
+for restriction from stable curves to compact type. In degree \(k\)
+the image is \(W_k H^k\) and the kernel is the nonseparating pushforward
+from degree \(k-2\). The ordered double cover has the same image over
+\(\mathbb Q\). By [Canning–Larson–Payne (CLP) v3, Theorem 1.5(3)
+and §6](https://arxiv.org/pdf/2307.08830), **homology** in degree 14
+is tautological. By duality this gives tautological cohomology in
+degrees \(26,24,22\) on \(X,Y,Z\) respectively, of dimensions
+\(20,19,18\) as stacks. We also need \(H^{12}(Y)=RH^{12}(Y)\).
+Here use [Canning–Larson–Payne–Willwacher, Lemma 3.6 and its proof](https://web.ma.utexas.edu/users/sampayne/pdf/ModuliSpacesWithPolynomialPointCounts.pdf#page=13)
+at \(2\cdot6+4=16\). In the semi-tautological extension generated
+by \(H^{11}(\overline{\mathcal M}_{1,11})\), the operations of CLP
+Definition 1.2 preserve degree or raise it by an even number, apart
+from adding degrees in products. An even term involving this odd
+generator needs at least two copies, hence degree at least 22.
+
+**The two possible losses.** Write \(\lambda_i\) for the corresponding
+stable Hodge class, specifying the space when necessary. Then
+\[
+ \ker(\xi^*:H^{14}(X)\to H^{14}(Y))=\mathbb Q\lambda_7,\qquad
+ \ker(\eta^*:H^{14}(Y)\to H^{14}(Z))=\lambda_6 H^2(Y).            \tag{17}
+\]
+Indeed the duals of these kernels are the compact-type images in
+codimensions 13 on \(X\) and 12 on \(Y\), by the preceding exact row
+and the projection formula. These are precisely the tautological
+groups since the stable sources in the dual degrees are tautological
+and all decorated trees lift. Both socles have codimension 13.
+The first image is one-dimensional and the second pairs perfectly
+with divisors by CLS (3)–(4) and Theorem 4. Those duals are realized
+by multiplying lifts of the tests by the top Hodge class, as the
+Hodge bundle on a nonseparating normalization has a trivial residue
+quotient. This proves (17), including nondegeneracy on the divisor
+quotient. We also use that each top Hodge class of positive genus
+vanishes on compact type by Torelli and
+[Canning–Oprea–Pandharipande, (3)](https://arxiv.org/pdf/2408.08718#page=3).
+
+**Divisors after normalizing once.** Suppose \(\nu^*A=\nu^*\xi_*c\).
+Average \(c\) over \(1,2\) and \(x,y\), and set \(R=A-\xi_*c\).
+Then \(\xi^*R=\lambda_6 D\) by (17), with \(D\) a divisor invariant
+under these same swaps. We show that on compact type \(R\) is
+\(\lambda_6\) times a combination of \(\kappa_1,\psi_1+\psi_2\) and
+the two-mark rational tail.
+
+Use [Arbarello–Cornalba, Lemmas (1.2)–(1.4) and Theorem (2.2)(a)](https://arxiv.org/pdf/math/9803001)
+with logarithmic \(\kappa_1\) and each boundary divisor counted once.
+Modulo \(\delta_{\rm irr}\) there is a basis on \(Y^{\rm ct}\) of
+\(\kappa_1\), the four cotangent classes and the separating divisors
+indexed by unordered stable splits. The same holds for tautological
+divisors in genus at least three, by the degree-two exact row. By (1.3),
+\[
+ \xi^*\delta_{\rm irr}^X=\delta_{\rm irr}^Y-\psi_x-\psi_y+
+            \sum_{x\mid y}\delta ,
+\]
+where the sum runs over the splits separating \(x\) from \(y\).
+Since \(\xi^*\lambda_6^X=\lambda_6^Y\), adding a multiple of
+\(\lambda_6^X\delta_{\rm irr}^X\) to \(R\) removes the coefficient
+of \(\psi_x+\psi_y\) in \(D\). This preserves the compact-type image.
+Ignore \(\delta_{\rm irr}^Y\), killed by \(\lambda_6^Y\).
+
+In this normalization every coefficient of a split \(x\mid y\) is zero.
+Indeed, write the two genera as \(h,k\), with \(h\ge3\), and name
+the flags of that separating edge \(p,q\). Say \(x,p\) lie on the
+\(h\)-side and \(y,q\) on the other, interchanging \(x,y\) if needed.
+On the product of **stable** moduli spaces for the split, pulling
+back \(\xi^*R\) gives the same answer after exchanging \(p,x\)
+and \(q,y\) simultaneously. The two maps to \(X\) glue the same
+two edges. The Hodge factor is \(\lambda_h\boxtimes\lambda_k\),
+with \(\lambda_0=1\). Consequently the divisor pulled back to
+the \(h\)-factor is invariant under \(p,x\) on compact type.
+To see this, take the component of bidegree \((2h+2,2k)\).
+The class \(\lambda_k\) is nonzero on the stable factor by socle
+evaluation. Multiplication by \(\lambda_h\) detects compact-type
+divisors on the first factor by CLS Theorem 4. This uses the
+proper product before passage to compact type.
+
+But the coefficient of \(\psi_x\) there is zero, and that of
+\(\psi_p\) is the negative of the coefficient of the selected split.
+Indeed its self-intersection gives \(-\psi_p-\psi_q\), the other
+cuts give boundary terms, and logarithmic \(\kappa_1\) is additive.
+Independence of the two cotangent classes from the other generators
+forces the asserted zero. This argument includes a rational component
+on the smaller side.
+
+For every remaining cut let \(a\) be the genus on the side without
+\(x,y\), carrying \(S\subseteq\{1,2\}\). Denote by \(j_{a,S}\)
+the stable separating gluing in \(X\) of genera \(a,7-a\) with the
+same distribution of original marks. Then
+\[
+ \xi^*j_{a,S*}(\lambda_a\boxtimes\lambda_{6-a})
+                  =\lambda_6^Y\delta_{a,S}^Y.                    \tag{18}
+\]
+A separating edge and a nonseparating edge are distinct, with
+independent smoothing parameters. On the branch normalizing the
+first factor its top Hodge class pulls back to zero. On the branch
+normalizing the second the two classes become the top classes of
+the two factors. Ordered \(x,y\) specify the branch identification,
+and the two separating genera in \(X\) are different. This gives
+multiplicity one, including when a normalized factor has genus zero.
+For \(a>0\) the displayed lift vanishes on \(X^{\rm ct}\) by
+\(\lambda_a=0\) there. For \(a=0\) it is \(\lambda_6^X T\), with
+\(T=\delta_{0,\{1,2\}}^X\). The other remaining terms lift by
+\(\lambda_6^X\kappa_1,\lambda_6^X(\psi_1+\psi_2)\). Subtracting these
+lifts leaves an element of the first kernel in (17), also zero on
+compact type.
+
+**Eliminating the remaining three terms.** On \(X^{\rm ct}\) let
+\(K\) be the pullback of unmarked \(\kappa_1\), and \(P_i\) the
+cotangent class pulled back retaining only mark \(i\).
+Then \(\psi_i=P_i+T\) and \(\kappa_1=K+P_1+P_2+T\).
+Thus the preceding conclusion reads
+\[
+             \alpha=\lambda_6\big(lK+b(P_1+P_2)+tT\big).          \tag{19}
+\]
+There are two independent identities for this particular \(\alpha\).
+
+* On the section placing both marks on a three-pointed rational
+  tail the Abel–Jacobi difference is zero. Its pullback of the
+  class vanishes by the positive fibre degree in (12), or by
+  multiplication by two fixing zero. On the section \(T\) pulls
+  back to \(-\psi\) and both \(P_i\) to \(\psi\). Hence
+  \(\lambda_6(lK+(2b-t)\psi)=0\) on the one-mark space.
+  Forgetting that mark gives \(12(2b-t)\lambda_6=0\).
+* Forgetting mark 2 sends \(\alpha\) to zero by
+  [D2, (1)](COMPACT_TYPE_DELTA.md) and (14) at \(g=7\).
+  The fibre degrees of \(P_2,T\) are \(12,1\), and \(P_1,K\)
+  come from downstairs. Thus \((12b+t)\lambda_6=0\).
+
+Pull the first scalar identity back to the one-mark space and
+divide by 12. The determinant is 14, so \(b\lambda_6=t\lambda_6=0\)
+there. The section identity now kills \(lK\lambda_6\) there as well.
+Pulling back gives \(\alpha=0\) without dividing by a Hodge class.
+Conversely if \(\alpha=0\), the stable exact row gives \(A=\xi_*c\).
+This proves the first equivalence of (16) using UP4.
+
+**The certificate.** Dualize the middle condition of (16) by
+Poincaré duality on \(Z\) and \(Y\). The transpose of
+\(\nu^*\xi_*\) is \(\xi^*\nu_*\). The full testing group
+\(H^{22}(Z)\) is tautological as above. Averaging over the indicated
+group preserves the target evaluation and annihilation since \(\nu\)
+forgets both nodes and their orders and \(A\) is symmetric. This
+proves (16). Changing the lift adds an element of the tested subspace.
+
+For explicit linear algebra take \(C_i\) spanning the symmetric part
+of \(\xi_* H^{12}(Y)\) and \(z_j\) spanning the indicated invariants
+in \(RH^{22}(Z)\). Form the rational matrix and column
+\[
+       M_{ji}=\int_Z z_j\,\nu^*C_i,\qquad
+       t_j=\int_Z z_j\,\nu^*A.                                  \tag{20}
+\]
+Nonvanishing is equivalent to \({\rm rank}[M\mid t]>{\rm rank}\,M\).
+A sparse rational combination of rows killing every \(C_i\) and
+taking value one on \(A\) suffices. Failure on a subset of rows
+is inconclusive. The entries use stable intersection numbers with
+the excess factor \(-\psi-\psi'\) for each common edge. No assumption
+of completeness of 3-spin relations is needed.
+
+For the \(C_i\) take connected stable graphs of genus seven in
+codimension seven with two interchangeable legs and at least one
+edge on a cycle. Use the gluing pushforward from labelled flags,
+averaged over the original legs. Cutting any cycle edge produces a
+connected genus-six source for \(\xi\). Conversely \(H^{12}(Y)\)
+is tautological, so gluing such sources spans the required space.
+We may require every vertex of genus \(h\) to have decoration
+degree at most \(\max(0,h-1)\). Indeed a positive-genus decoration
+of degree at least \(h\) expands on graphs with more edges by
+[CLS Theorem 14](https://arxiv.org/pdf/2607.02249#page=10).
+In genus zero positive degrees expand on the boundary by the same
+theorem. Refining does not remove all cycles, and at most seven
+edges occur. Apply the same local bound to the rows on \(Z\),
+where the codimension is eleven. In particular every row can be
+taken to have at least seven rational vertices by Theorem 14.
+
+The [column generator](check_genus_seven_boundary.py) enumerates
+these \(C_i\) up to graph isomorphism. It grows ordinary trees by
+a leaf and then adds edges, including loops. Deletion of a leaf
+or a cycle edge proves coverage. For each underlying graph it
+assigns legs, stable genera summing to \(7-b_1\), partitions for
+the positive \(\kappa\) indices and individual flag and leg powers.
+It minimizes over permutations of equal-degree vertices for the
+underlying graph, then over its automorphisms for the decoration.
+Sorting the decorated ends and the edge list handles loop reversals
+and parallel edges. The counts before cohomological relations are
+
+| \(b_1\) | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Columns | 207241 | 289524 | 154724 | 32915 | 2724 | 81 | 1 |
+
+Run `python3 research/arithmetic/check_genus_seven_boundary.py`
+from the root with CPython 3.12.3, standard library only. With
+`--emit` each JSON line gives the vertex list and edge list.
+A vertex records genus, \(\kappa\) indices and ordinary leg powers
+including zeros. An edge records two zero-based vertex indices
+each followed by its flag power. These 687,210 columns are a
+spanning list. The checker compares all underlying graphs through
+four edges with exhaustive edge multisets and tests symmetries of
+decorated loops and parallel edges. It computes no intersections.
+
+**Open question (genus-seven Torelli restriction).**
+Does (20) have
+a rational row combination with the required evaluations? Neither
+a witness nor a dependence of the target column has been established.
+A witness would imply nonvanishing in cohomology and hence Chow for
+every \(\Delta_{7,s}\), \(s\ge1\), by iteration of D2. The starting
+case has kernel membership by [C, Theorem 52(i)](https://arxiv.org/pdf/2601.04353#page=57).
+For further pairs membership requires a separate argument, as in
+[U2](UNIVERSAL_HODGE_PAIRING.md). The cofinite assertion of C,
+Conjecture 19, is stronger than this single row.
 
 ## Checks and review scope
 
@@ -608,6 +843,7 @@ These finite controls check arithmetic only. The proofs above give the
 uniform branch bounds, closure, arbitrary weights and propagation.
 Independent review remains open for the semidirect action, stack
 multiplicities, transverse limit at the genus-three endpoints,
-coefficient projection, use of the intersection cohomology tables and
-the left inverse in (15). No independent replay, formal verification,
+coefficient projection, use of the intersection cohomology tables,
+the left inverse in (15), the exchange of the two edges after (17)
+and the ordered multiplicities in (18). No independent replay, formal verification,
 external review or priority claim is made.

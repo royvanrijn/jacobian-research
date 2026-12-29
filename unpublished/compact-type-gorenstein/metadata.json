@@ -15,16 +15,17 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and primary-source comparison, clean reproducible build and inspection of all five pages. PDF-only internal reading of the earlier edition recorded in README.md. Exact arithmetic for Proposition 5, with controls at zero through six markings.",
+    "scope": "Internal proof and primary-source comparison, clean reproducible build and inspection of all five pages. Isolated internal readings of the earlier and current PDFs are recorded in README.md. Two implementations of the dimension arithmetic agree at seven marks. The first includes controls at zero through six.",
     "sha256": {
       "main.tex": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
       "paper.pdf": "f1c393939655625cdafd84062584f3bf5b0a06ef6d585de770f1fb010fc0707d",
-      "check_dimensions.py": "d68cfe63e15afc3ad1be93e89fa3325e52e10debd1f5aed8419b452c089ae704"
+      "check_dimensions.py": "d68cfe63e15afc3ad1be93e89fa3325e52e10debd1f5aed8419b452c089ae704",
+      "check_strata.py": "11397cd6d3642b65e65dcb8409d26d8ab1a6cbc6bf794ff1221102171d869aec"
     },
     "limits": "No independent specialist review, replay of the imported relation ranks, formal verification or priority determination. The arithmetic check is separate from the proof of perfection."
   },
   "next_steps": [
     "Obtain independent review of Lemmas 2 and 3 and the gluing argument in Proposition 4.",
-    "Independently recompute the elliptic interchange trace and middle dimension in Proposition 5."
+    "Check the two arithmetic derivations of the elliptic interchange trace and middle dimension against Petersen’s equivariant formula during specialist review."
   ]
 }
