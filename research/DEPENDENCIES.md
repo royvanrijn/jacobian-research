@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23745 claim/source nodes, 18848 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 927; proved: 22494.
+The graph contains 23755 claim/source nodes, 18853 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 927; proved: 22504.
 
 The complete endpoint inventory contains 1131 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3323,6 +3323,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 
+**Authored scope assessment:** On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [JACOBIAN-MONODROMY](jacobian/monodromy-theory/THEORY.md) | proved | partial | none in declared routes |
@@ -3923,6 +3925,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-GRAPH-FINITE-ORBITS](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-GEOMETRIC-UNITS](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-FINITE-ORBIT-REDUCTION](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SURFACE-PUNCTURE-DESCENT](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SURFACE-LINE-PARAMETER](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-GEOMETRIC-LINE-PARAMETER](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-GEOMETRIC-ROOT-DESCENT](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-SURFACE-EXACT-EXAMPLES](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -4465,7 +4472,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1674 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1684 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

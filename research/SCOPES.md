@@ -34291,6 +34291,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
 
+**Authored scope assessment:** On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
+
 ### JACOBIAN-MONODROMY
 
 [Generic monodromy and affine inertia](jacobian/monodromy-theory/THEORY.md)
@@ -42654,6 +42656,76 @@ Tracked obligations from the catalogue:
 [Reduction to a boundary deficit under the finite orbit condition](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md)
 
 **Exact scope:** Complex JC2 is equivalent to forcing a single deficit (9) in PlaneAffineRamification with L(N)=N under the additional hypothesis of no nonzero finite orbit on rational affine cohomology in degree one. Injectivity of the geometric puncture divisor map also suffices as the extra hypothesis. Both deficit assertions remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SURFACE-PUNCTURE-DESCENT
+
+[Puncture relations descend to surface units for a sheared pencil](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md)
+
+**Exact scope:** For a smooth connected affine complex surface étale over the plane in generic degree N>1 and L≥N, two target shears give the pencil in SurfacePunctureDescent. Source units inject modulo constants into geometric generic units and both groups vanish simultaneously. If every target curve is met the map is an isomorphism and finite-orbit affine H¹ over the rationals is the image from the surface.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SURFACE-LINE-PARAMETER
+
+[A rational parameter selecting target lines forces a surface unit](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md)
+
+**Exact scope:** For an étale map from a smooth connected affine complex surface covered on a dense open by polynomial curves of bounded degree, a rational solution of (3) with base point free binary coefficients of degree n≥2 forces a nonconstant unit and a puncture relation in the specified pencil. In particular no plane Keller pair admits such an intermediate parameter.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-GEOMETRIC-LINE-PARAMETER
+
+[Excluding the line equation even over the geometric generic fibre](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md)
+
+**Exact scope:** In the pencil of SurfacePunctureDescent with k>2N, a geometric root of (4) for complex binary forms of degree n≥2 with no common zero forces n to divide N and descends to the surface. Under the polynomial covering condition this forces a puncture relation, excluding (4) for a plane Keller pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-GEOMETRIC-ROOT-DESCENT
+
+[Descent of geometric roots with discriminant degree below the shear degree](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md)
+
+**Exact scope:** In the sheared pencil of SurfacePunctureDescent any root over the geometric generic fibre field of a binary form of degree d≥2 with polynomial target coefficients and nonzero discriminant of total target degree below k is defined over the surface field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and internal proof audit.
+
+### JAC-PLANE-SURFACE-EXACT-EXAMPLES
+
+[Global exactness with independent punctures on rational affine surfaces](jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md)
+
+**Exact scope:** For every n≥3 the specified smooth rational affine surface admits an étale map to the complex plane of degree n with global exact time form, no geometric generic puncture relations and no nonzero finite orbits in rational affine H¹ after the two shears. For odd n the volume also has birational coordinates as stated. Simply connected examples have degrees n(n−2). These sources differ from the plane.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

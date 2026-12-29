@@ -606,6 +606,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | No nonzero finite monodromy orbit on affine fibre cohomology | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
 | Geometric generic units and independence of the puncture divisors | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
 | Reduction to a boundary deficit under the finite orbit condition | Internal result | proved | [Source](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) |
+| Puncture relations descend to surface units for a sheared pencil | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
+| A rational parameter selecting target lines forces a surface unit | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
+| Excluding the line equation even over the geometric generic fibre | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
+| Descent of geometric roots with discriminant degree below the shear degree | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
+| Global exactness with independent punctures on rational affine surfaces | Internal result | proved | [Source](monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md) |
 
 **Computed obligations:** 34 unresolved; 18 resolved within their exact scope.
 
@@ -651,6 +656,7 @@ Scope limits:
 - In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.
 - After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.
 - A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.
+- On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
 
 Tracked obligations (computed states):
 

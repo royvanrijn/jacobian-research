@@ -63141,6 +63141,91 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+          "title": "Puncture relations descend to surface units for a sheared pencil",
+          "scope": "For a smooth connected affine complex surface étale over the plane in generic degree N>1 and L≥N, two target shears give the pencil in SurfacePunctureDescent. Source units inject modulo constants into geometric generic units and both groups vanish simultaneously. If every target curve is met the map is an isomorphism and finite-orbit affine H¹ over the rationals is the image from the surface.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SURFACE-LINE-PARAMETER",
+          "title": "A rational parameter selecting target lines forces a surface unit",
+          "scope": "For an étale map from a smooth connected affine complex surface covered on a dense open by polynomial curves of bounded degree, a rational solution of (3) with base point free binary coefficients of degree n≥2 forces a nonconstant unit and a puncture relation in the specified pencil. In particular no plane Keller pair admits such an intermediate parameter.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+          "title": "Excluding the line equation even over the geometric generic fibre",
+          "scope": "In the pencil of SurfacePunctureDescent with k>2N, a geometric root of (4) for complex binary forms of degree n≥2 with no common zero forces n to divide N and descends to the surface. Under the polynomial covering condition this forces a puncture relation, excluding (4) for a plane Keller pair.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+          "title": "Descent of geometric roots with discriminant degree below the shear degree",
+          "scope": "In the sheared pencil of SurfacePunctureDescent any root over the geometric generic fibre field of a binary form of degree d≥2 with polynomial target coefficients and nonzero discriminant of total target degree below k is defined over the surface field.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SURFACE-EXACT-EXAMPLES",
+          "title": "Global exactness with independent punctures on rational affine surfaces",
+          "scope": "For every n≥3 the specified smooth rational affine surface admits an étale map to the complex plane of degree n with global exact time form, no geometric generic puncture relations and no nonzero finite orbits in rational affine H¹ after the two shears. For odd n the volume also has birational coordinates as stated. Simply connected examples have degrees n(n−2). These sources differ from the plane.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal proof audit."
         }
       ],
       "open_questions": [
@@ -63304,7 +63389,8 @@
         "The ind-Zariski closure formula holds for every complex plane automorphism stratum of length two by the critical-value proof of Furter rigidity.",
         "In the degree-gcd 16 normal form, reduction at three excludes all j divisible by three, and exact computation excludes j through seven. With zero cubic coefficient, full degree is impossible from the dyadic inner endpoint through balance. The direct transition from four at first contact to twelve is impossible in that case. In the relaxed chart only one boundary discrepancy is free. The triple case at j=2 is unique up to scaling, translation and shear. Four determinant offsets give an exact residue test for fixed Q. In both charts k nonzero requires 5m ≥ 2d+2 for the largest intermediate index m when d ≥ 10. Simultaneous Laurent coefficients and boundary values exclude the first two cases. With a=n=0 the bound is m ≥ 3d/7. The universal weight-four cancellation (74) fails at every derivative order. The full-degree path in (51) is excluded even for d congruent to 80 mod 96. At three, (43) restricts the boundary ratio in two ranges. Eventual vanishing with nonzero discrepancy remains open.",
         "After a target shear a hypothetical plane counterexample has a unique gonal pencil on every completed finite level. A single deficit in its vanishing order at a boundary point suffices for exclusion. Forcing this deficit uniformly remains equivalent to JC2.",
-        "A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2."
+        "A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.",
+        "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -553406,6 +553492,101 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+        "title": "Evidence for puncture relations descend to surface units for a sheared pencil",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a smooth connected affine complex surface étale over the plane in generic degree N>1 and L≥N, two target shears give the pencil in SurfacePunctureDescent. Source units inject modulo constants into geometric generic units and both groups vanish simultaneously. If every target curve is met the map is an isomorphism and finite-orbit affine H¹ over the rationals is the image from the surface.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+            "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+            "locator": "Theorem SurfacePunctureDescent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SURFACE-LINE-PARAMETER",
+        "title": "Evidence for a rational parameter selecting target lines forces a surface unit",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For an étale map from a smooth connected affine complex surface covered on a dense open by polynomial curves of bounded degree, a rational solution of (3) with base point free binary coefficients of degree n≥2 forces a nonconstant unit and a puncture relation in the specified pencil. In particular no plane Keller pair admits such an intermediate parameter.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+            "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+            "locator": "Theorem SurfaceLineParameter."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+        "title": "Evidence for excluding the line equation even over the geometric generic fibre",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the pencil of SurfacePunctureDescent with k>2N, a geometric root of (4) for complex binary forms of degree n≥2 with no common zero forces n to divide N and descends to the surface. Under the polynomial covering condition this forces a puncture relation, excluding (4) for a plane Keller pair.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+            "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+            "locator": "Corollary GeometricLineParameter."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+        "title": "Evidence for descent of geometric roots with discriminant degree below the shear degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the sheared pencil of SurfacePunctureDescent any root over the geometric generic fibre field of a binary form of degree d≥2 with polynomial target coefficients and nonzero discriminant of total target degree below k is defined over the surface field.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+            "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+            "locator": "Lemma GeometricRootDescent."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SURFACE-EXACT-EXAMPLES",
+        "title": "Evidence for global exactness with independent punctures on rational affine surfaces",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every n≥3 the specified smooth rational affine surface admits an étale map to the complex plane of degree n with global exact time form, no geometric generic puncture relations and no nonzero finite orbits in rational affine H¹ after the two shears. For odd n the volume also has birational coordinates as stated. Simply connected examples have degrees n(n−2). These sources differ from the plane.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+            "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+            "locator": "Theorem SurfaceExactExamples."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
       }
     ],
     "implications": [
@@ -854259,6 +854440,88 @@
           "sha256": "ab6234f9c1c3b803f181783c9cfafff2fb22ab7e18e4a178a869a3138c8cb77e",
           "locator": "D3, varying the upper left entry by multiples of 2^13 and counting all traces over each determinant"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+          "JAC-PLANE-SHEARED-GONALITY",
+          "JAC-PLANE-GRAPH-PENCIL",
+          "JAC-PLANE-MARKED-GRAPH-INVARIANTS",
+          "JAC-PLANE-GRAPH-COMPACT-ORBITS",
+          "JAC-PLANE-GRAPH-FINITE-ORBITS"
+        ],
+        "conclusion": "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "locator": "Theorem SurfacePunctureDescent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SURFACE-LINE-PARAMETER",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SURFACE-LINE-PARAMETER",
+          "JAC-PLANE-SURFACE-PUNCTURE-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-SURFACE-LINE-PARAMETER",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "locator": "Theorem SurfaceLineParameter."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+          "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+          "JAC-PLANE-SURFACE-LINE-PARAMETER",
+          "JAC-PLANE-GEOMETRIC-ROOT-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "locator": "Corollary GeometricLineParameter."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+          "JAC-PLANE-SURFACE-PUNCTURE-DESCENT"
+        ],
+        "conclusion": "JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "locator": "Lemma GeometricRootDescent."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SURFACE-EXACT-EXAMPLES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SURFACE-EXACT-EXAMPLES",
+          "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+          "JAC-PLANE-SURFACE-LINE-PARAMETER"
+        ],
+        "conclusion": "JAC-PLANE-SURFACE-EXACT-EXAMPLES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "locator": "Theorem SurfaceExactExamples."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1000896,6 +1001159,81 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-JC2-ADJAMAGBO-KULIKOV",
+          "title": "The complete solution to Bass Generalized Jacobian Conjecture",
+          "citation": "Kossivi Adjamagbo, arXiv:1210.5281v1, Theorem 1 and Kulikov surfaces and morphisms.",
+          "identifiers": {
+            "arxiv": "1210.5281"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1210.5281"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+              "locator": "SurfaceExactExamples, comparison before the two charts",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SURFACE-EXACT-EXAMPLES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the construction and Theorem 1 concerning degree three, simple connectivity, affineness and constant units. The surfaces and generic fibres here are treated directly."
+        },
+        {
+          "id": "EXT-JC2-JELONEK-LASON-UNIRULED",
+          "title": "Quantitative properties of the non-properness set of a polynomial map, a positive characteristic case",
+          "citation": "Zbigniew Jelonek and Michał Lasoń, arXiv:1906.06160v1, Proposition 1.1 and Theorem 1.2.",
+          "identifiers": {
+            "arxiv": "1906.06160"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1906.06160"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+              "locator": "A missed divisor, comparison with the nonproperness theorem",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SURFACE-LINE-PARAMETER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the bounded polynomial curve condition and the statement for generically finite maps of affine varieties. A direct rescaling and local equation argument proves the needed missed divisor case."
+        },
+        {
+          "id": "EXT-JC2-CHAU-PENCIL",
+          "title": "Pencil of irreducible rational curves and Plane Jacobian conjecture",
+          "citation": "Nguyen Van Chau, arXiv:0905.3939v3, Theorem 2.",
+          "identifiers": {
+            "arxiv": "0905.3939"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0905.3939"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+              "locator": "SurfaceLineParameter, comparison before A missed divisor",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SURFACE-LINE-PARAMETER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the finite fibre and irreducible rational pencil hypotheses. The line equation is a different condition and no implication from that theorem is used."
         }
       ],
       "internal_citations": [
@@ -1375213,6 +1375551,67 @@
           "gaps": [],
           "statements": [],
           "explanation": "Finite checks of the tangent multiplicities, projected Sturm bounds 6 and 96 and the two-endomorphism test at 22642687."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_EXACTNESS_AND_PUNCTURE_RELATIONS.md",
+          "sha256": "b45da67b53e10c4f582bb4248a34bf921c152d0ac81d3f7ee246e27cab6a5063",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+            "JAC-PLANE-SURFACE-LINE-PARAMETER",
+            "JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+            "JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+            "JAC-PLANE-SURFACE-EXACT-EXAMPLES"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+            "JAC-PLANE-SHEARED-GONALITY",
+            "JAC-PLANE-GRAPH-PENCIL",
+            "JAC-PLANE-MARKED-GRAPH-INVARIANTS",
+            "JAC-PLANE-GRAPH-COMPACT-ORBITS",
+            "JAC-PLANE-GRAPH-FINITE-ORBITS",
+            "EVIDENCE-JAC-PLANE-SURFACE-LINE-PARAMETER",
+            "JAC-PLANE-SURFACE-PUNCTURE-DESCENT",
+            "EVIDENCE-JAC-PLANE-GEOMETRIC-LINE-PARAMETER",
+            "JAC-PLANE-SURFACE-LINE-PARAMETER",
+            "JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+            "EVIDENCE-JAC-PLANE-GEOMETRIC-ROOT-DESCENT",
+            "EVIDENCE-JAC-PLANE-SURFACE-EXACT-EXAMPLES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem SurfacePunctureDescent.",
+              "nodes": [
+                "JAC-PLANE-SURFACE-PUNCTURE-DESCENT"
+              ]
+            },
+            {
+              "locator": "Theorem SurfaceLineParameter.",
+              "nodes": [
+                "JAC-PLANE-SURFACE-LINE-PARAMETER"
+              ]
+            },
+            {
+              "locator": "Corollary GeometricLineParameter.",
+              "nodes": [
+                "JAC-PLANE-GEOMETRIC-LINE-PARAMETER"
+              ]
+            },
+            {
+              "locator": "Lemma GeometricRootDescent.",
+              "nodes": [
+                "JAC-PLANE-GEOMETRIC-ROOT-DESCENT"
+              ]
+            },
+            {
+              "locator": "Theorem SurfaceExactExamples.",
+              "nodes": [
+                "JAC-PLANE-SURFACE-EXACT-EXAMPLES"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Marked incidence with affine lifts descends puncture relations. The line equation forces a unit for a source covered by polynomial curves and the discriminant controls geometric descent. Explicit rational surfaces show the limitation of global exactness alone."
         }
       ]
     },
