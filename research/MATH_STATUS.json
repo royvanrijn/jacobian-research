@@ -184896,6 +184896,65 @@
           "verification_note": "Internal written proof using the Gauss estimates before the classical restriction in BC1. A polynomial chart comparison through 16 rows and 32 columns and 13 exact slope checks with tail bounds passed, including both ten-index mergers. Separate review of G2 is open."
         },
         {
+          "id": "ARITH-BERGDALL-POLLACK-TWO",
+          "title": "Signed Bergdall–Pollack distribution in tame level one at two",
+          "state": "proved",
+          "scope": "BP2. Normalized level-two newforms over Q̄₂ with trivial character and residual semisimplification 1⊕1. For each U₂ sign and jointly, 6v₂(ℒ_f)/k has uniform limit on [−1,0] with cumulative distribution error O((1+log k)/k) per even weight and O((1+log T)/T) through T. Possible zeros have vanishing proportion. Individual nonvanishing remains open.",
+          "canonical_source": "arithmetic/L_INVARIANTS_TWO.md",
+          "checker": "arithmetic/check_l_invariants_two.py",
+          "artifact_hash": "sha256:a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+          "evidence": [
+            "arithmetic/check_l_invariants_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+              "locator": "BP2, counting and the residual representation, (9)–(11) and the grid estimate"
+            }
+          ],
+          "verification_note": "Internal proof from G2 and BC4. Traces and Newton identities with certified precision checked both signs at weights 14, 26, 38, 62 and 116. No independent review.",
+          "bounds": [
+            {
+              "quantity": "dyadic-signed-valuation-exceptions",
+              "domain": "Even k=4K+2e≥12 with e=0,1, level two, either U₂ sign. Count valuations at least −R−2 including infinity, R=floor(log₂ K).",
+              "sense": "upper",
+              "expression": "floor((R+2)/4)+1"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-BERGDALL-POLLACK-AN-SIGNS",
+          "title": "Sign refinement of An’s distribution theorem",
+          "state": "proved",
+          "scope": "BPp. For p≥11, p∤N and An’s globally irreducible modular, locally reducible very generic residual data of positive multiplicity on the even component, use his Proposition 4.10 and Lemma 4.12 family multiplicities. Each sign has exactly (12) below 1−M(k), with the Bergdall–Pollack law at single admissible weights and cumulatively.",
+          "canonical_source": "arithmetic/L_INVARIANTS_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+              "locator": "BPp, (12), dominant discs, sign counts and normalized measures"
+            }
+          ],
+          "verification_note": "Internal deduction using An v2, Theorem 3.14, Proposition 4.10 and Lemmas 4.12 and 4.16 with his family multiplicities. No independent review."
+        },
+        {
           "id": "ARITH-BUZZARD-QUARTIC",
           "title": "An unramified quartic in level one at weight 4158",
           "state": "proved",
@@ -188418,6 +188477,12 @@
           "source": "arithmetic/GHOST_TWO.md"
         },
         {
+          "node": "VERIFY-ARITH-L-INVARIANTS-SIGNS",
+          "kind": "verification",
+          "question": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.",
+          "source": "arithmetic/L_INVARIANTS_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -188913,6 +188978,7 @@
         "QF1 obtains a quartic directly from the full classical Fourier matrix. QF2 proves minimality for multiplicities two through ten and factors the indicated slopes. QF3 uses BC1 to realize unramified local degrees 2^n for every n≥1, answering Buzzard 4.3 and 4.4 negatively. Only internal checks are recorded.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
+        "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
       ],
@@ -189410,6 +189476,7 @@
         "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
         "VERIFY-ARITH-GHOST-TWO",
+        "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -555270,6 +555337,144 @@
         "next_action": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks."
       },
       {
+        "id": "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+        "title": "Local Coleman family factors in the cuspidal determinant",
+        "scope": "ABGT 1807.10082v2, §3, Propositions 3.2–3.3 and Bergdall 1708.03663v2, Proposition 2.6. For p=2, N=1 and an even integer k≥12, the linear factors from the Coleman germs for the p-new eigenlines of either fixed sign divide the Fredholm determinant locally in weight, with multiplicity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BP2.3, the local inputs to (4), old exclusion and simultaneous division"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+        "title": "Logarithmic derivative in exponent weight",
+        "scope": "Bergdall 1708.03663v2, Lemma 4.1 (4.2) and Colmez, Astérisque 331 (2010), Corollary 0.7. For either sign of a p-new cuspidal eigenform at p=2, N=1, noncritical slope (k−2)/2, the Fontaine–Mazur invariant equals −2a′₂(k)/a₂(k) along the Coleman germ.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BP2.3, exponent weight, both signs and the parameter t"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-L-INVARIANTS-AN-VARIATION",
+        "title": "An’s symmetric variation and the local newform polynomial",
+        "scope": "An 2411.03278v2, §§2.12–4, for p≥11 in Definition 1.5 with irreducible modular residual system of positive multiplicity on the even component. Use the paired slope law of Theorem 3.14, family factors and derivative of Proposition 4.10 and Lemmas 4.12, 4.16, half-list distribution of Corollary 2.22, size and exceptional counts of Definition 2.6, Lemma 3.8 and Corollary 3.19.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BPp, precise inputs for (12) and the limiting count"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-L-INVARIANTS-TWO-DEPTHS",
+        "title": "Dyadic derivative polygon and separation radii",
+        "scope": "BP2.1. Even k=4K+2e≥12, e=0,1. For v₂(t)>floor(log₂ K) in exponent k+4t the entire central list is (2) with depths from the reflected factorial sums (1). Formula (3) gives the ordered-slope thresholds also outside this range.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BP2.1, (1)–(3), both exterior cuts and the finite nearest-root calculation"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+        "title": "Recovery of both signed lists from a varying Newton polygon",
+        "scope": "BP2.2. Over C_p for any prime, under the analytic germ factorization (4), initial width n and generic support and extreme degrees (5), each sign has exactly (6) below −R−v(2z), including all multiplicities.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BP2.2, (4)–(8), reduction width, division and the two minima"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+        "title": "Exact common dyadic valuations and the U₂² derivative",
+        "scope": "BP2.3. In tame level one at even weights k=4K+2e≥12 the valuations below −floor(log₂ K)−2 are exactly −τⱼ−2 for τⱼ>floor(log₂ K), in each sign. The linear U₂² coefficient in t=(k′−k)/4 has corresponding valuations k−2−τⱼ.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "BP2.3, (9)–(10) and the derivative normalization"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-L-INVARIANTS-SIGNS",
+        "title": "Review the signed L-invariant distribution proofs",
+        "scope": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANTS_TWO.md",
+            "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+            "locator": "Finite controls and review, BP2.1–BP2.3 and BPp"
+          },
+          {
+            "path": "arithmetic/check_l_invariants_two.py",
+            "sha256": "a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+            "locator": "characteristic and verify, the five signed cases"
+          },
+          {
+            "path": "arithmetic/check_ghost_two.py",
+            "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+            "locator": "entry, ghost, slopes and exact polynomial arithmetic"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds."
+      },
+      {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
         "title": "A finite test for prescribed local projector denominators",
         "scope": "For a Z_p-order in a commutative étale Q_p-algebra, p odd, e,h≥1, the reductions modulo p^h of p^e times rank-s projectors of exact denominator p^e are precisely the primitive reductions obtained from (42) at precision 2e+h. The exact support cutoff uses the totally real Hecke trace form.",
@@ -859050,6 +859255,75 @@
         }
       },
       {
+        "id": "RULE-ARITH-L-INVARIANTS-TWO-DEPTHS",
+        "premises": [
+          "ARITH-GHOST-TWO",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM"
+        ],
+        "conclusion": "ARITH-L-INVARIANTS-TWO-DEPTHS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANTS_TWO.md",
+          "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+          "locator": "BP2.1, (1)–(3), both exterior cuts and the finite nearest-root calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-L-INVARIANTS-TWO-VALUATIONS",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-DEPTHS",
+          "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+          "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+          "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "ARITH-GHOST-TWO-FREDHOLM"
+        ],
+        "conclusion": "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANTS_TWO.md",
+          "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+          "locator": "BP2.3, (9)–(10) and the derivative normalization"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BERGDALL-POLLACK-TWO",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-BERGDALL-POLLACK-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANTS_TWO.md",
+          "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+          "locator": "BP2, counting and the residual representation, (9)–(11) and the grid estimate"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BERGDALL-POLLACK-AN-SIGNS",
+        "premises": [
+          "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+          "EXT-ARITH-L-INVARIANTS-AN-VARIATION"
+        ],
+        "conclusion": "ARITH-BERGDALL-POLLACK-AN-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANTS_TWO.md",
+          "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+          "locator": "BPp, (12), dominant discs, sign counts and normalized measures"
+        }
+      },
+      {
         "id": "RULE-ARITH-BUZZARD-QUARTIC",
         "premises": [
           "EVIDENCE-ARITH-BUZZARD-QUARTIC"
@@ -1007767,6 +1008041,142 @@
           ]
         },
         {
+          "id": "REF-ARITH-L-INVARIANTS-BP",
+          "title": "New phenomena arising from L-invariants of modular forms",
+          "citation": "J. Bergdall and R. Pollack, arXiv:2407.17411v2, §§1.3, 1.7, 5.3 and 8.2.",
+          "urls": [
+            "https://arxiv.org/pdf/2407.17411v2",
+            "https://arxiv.org/pdf/2407.17411v2#page=19"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read (GS), the sign and residual convention of Conjectures 1.3 and 8.2, and the proposed logarithmic scale of sign dependence.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "BP2 and (11), the target and the sign-dependent counts",
+              "role": "context",
+              "nodes": [
+                "ARITH-BERGDALL-POLLACK-TWO",
+                "ARITH-BERGDALL-POLLACK-AN-SIGNS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-L-INVARIANTS-AN",
+          "title": "Slope distributions of L-invariants for modular forms",
+          "citation": "J. An, arXiv:2411.03278v2, 10 September 2026, §§1–4.",
+          "urls": [
+            "https://arxiv.org/pdf/2411.03278v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the global and local restrictions, the symmetric newslopes and the polynomial over closed discs, local diagonalization, derivative coordinate, multiplicities and the count and limit of half-list depths.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "BPp, (12), Definition 2.6, Corollary 2.22, Lemma 3.8, Theorem 3.14, Corollary 3.19, Proposition 4.10 and Lemmas 4.12, 4.16",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-L-INVARIANTS-AN-VARIATION",
+                "ARITH-BERGDALL-POLLACK-AN-SIGNS"
+              ]
+            },
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "The point of keeping both roots, Theorems 1.6 and 4.17",
+              "role": "context",
+              "nodes": [
+                "ARITH-BERGDALL-POLLACK-TWO",
+                "ARITH-L-INVARIANTS-SIGNED-TRANSFER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-L-INVARIANTS-ABGT",
+          "title": "Computing L-invariants via the Greenberg–Stevens formula",
+          "citation": "S. Anni, G. Böckle, P. M. Gräf and Á. Troya, arXiv:1807.10082v2, §§2, 3 and 6.",
+          "urls": [
+            "https://arxiv.org/pdf/1807.10082v2",
+            "https://arxiv.org/pdf/1807.10082v2#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the cuspidal determinant, Fricke convention, Coleman factors, extraction of derivatives and the dyadic table.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "BP2.3, §3 and Propositions 3.2–3.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+                "ARITH-L-INVARIANTS-TWO-VALUATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "Theorem 3.6, Table 1 and Conjecture 6.4(b), comparison and finite controls",
+              "role": "context",
+              "nodes": [
+                "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+                "ARITH-BERGDALL-POLLACK-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-L-INVARIANTS-BERGDALL",
+          "title": "Upper bounds for constant slope p-adic families of modular forms",
+          "citation": "J. Bergdall, arXiv:1708.03663v2, Proposition 2.6, Lemma 4.1 and §5.",
+          "urls": [
+            "https://arxiv.org/pdf/1708.03663v2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked regularity and noncriticality for p-new cusp forms, exponent variable (4.2) and its use for both signs at two.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "BP2.3, étaleness and the exponent derivative",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+                "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+                "ARITH-L-INVARIANTS-TWO-VALUATIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-L-INVARIANTS-COLMEZ",
+          "title": "Invariants L et dérivées de valeurs propres de Frobenius",
+          "citation": "P. Colmez, Astérisque 331 (2010), 13–28, Theorem 0.5 and Corollary 0.7.",
+          "urls": [
+            "https://www.numdam.org/article/AST_2010__331__13_0.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the application to Coleman families, the positive-sign introduction and the Fontaine–Mazur normalization alongside Bergdall (4.2).",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "BP2.3, logarithmic derivative and change of sign",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+                "ARITH-L-INVARIANTS-TWO-VALUATIONS"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-MAEDA-GHITZA-MCANDREW",
           "title": "Experimental evidence for Maeda’s conjecture on modular forms",
           "citation": "A. Ghitza and A. McAndrew, arXiv:1207.3480v2, Conjecture 1.1 and Lemmas 2.1, 3.4.",
@@ -1007841,7 +1008251,8 @@
           "title": "Formes modulaires modulo 2 : l’ordre de nilpotence des opérateurs de Hecke",
           "citation": "J.-L. Nicolas and J.-P. Serre, arXiv:1204.1036v2, §§2.4, 4.1 and Theorem 5.1.",
           "urls": [
-            "https://arxiv.org/pdf/1204.1036"
+            "https://arxiv.org/pdf/1204.1036",
+            "https://arxiv.org/pdf/1204.1036v2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1007874,6 +1008285,15 @@
                 "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
                 "EXT-ARITH-NICOLAS-SERRE-DROP",
                 "ARITH-MAEDA-ODD-OPERATOR-RANK"
+              ]
+            },
+            {
+              "path": "arithmetic/L_INVARIANTS_TWO.md",
+              "locator": "Residual representation, §§2.2–2.4 and Theorem 5.1(ii) on odd powers, then substitution of q²",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
+                "ARITH-BERGDALL-POLLACK-TWO"
               ]
             }
           ]
@@ -1383070,6 +1383490,105 @@
           ],
           "statements": [],
           "explanation": "Polynomial change of basis and exact quadratic-field slope controls at 13 inputs with explicit bounds for omitted minors."
+        },
+        {
+          "path": "arithmetic/L_INVARIANTS_TWO.md",
+          "sha256": "8dc6bad272a6d7875c7f28199e68aac8c5de7c26c9982bc0647e4b5daad6f2ff",
+          "role": "proof",
+          "claims": [
+            "ARITH-BERGDALL-POLLACK-TWO",
+            "ARITH-L-INVARIANTS-TWO-DEPTHS",
+            "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "ARITH-BERGDALL-POLLACK-AN-SIGNS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
+            "EXT-ARITH-L-INVARIANTS-GREENBERG-STEVENS",
+            "EXT-ARITH-L-INVARIANTS-AN-VARIATION",
+            "ARITH-GHOST-TWO",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+            "EXT-ARITH-NICOLAS-SERRE-HEIGHT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-L-INVARIANTS-SIGNS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem BP2 (Tame level one).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem BP2 (Tame level one).",
+              "nodes": [
+                "ARITH-BERGDALL-POLLACK-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma BP2.1 (Dyadic separation).",
+              "kind": "lemma",
+              "line": 75,
+              "title": "Lemma BP2.1 (Dyadic separation).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-DEPTHS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma BP2.2 (Two signs).",
+              "kind": "lemma",
+              "line": 195,
+              "title": "Lemma BP2.2 (Two signs).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-SIGNED-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem BP2.3 (Exact common part).",
+              "kind": "theorem",
+              "line": 279,
+              "title": "Theorem BP2.3 (Exact common part).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-VALUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary BPp (An's newform families).",
+              "kind": "corollary",
+              "line": 433,
+              "title": "Corollary BPp (An's newform families).",
+              "nodes": [
+                "ARITH-BERGDALL-POLLACK-AN-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Signed derivative extraction, dyadic separation, distribution and sign refinement under An’s hypotheses."
+        },
+        {
+          "path": "arithmetic/check_l_invariants_two.py",
+          "sha256": "a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+          "role": "evidence",
+          "claims": [
+            "ARITH-L-INVARIANTS-TWO-DEPTHS",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "ARITH-BERGDALL-POLLACK-TWO"
+          ],
+          "dependencies": [
+            "ARITH-GHOST-TWO-FREDHOLM"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-L-INVARIANTS-SIGNS"
+          ],
+          "statements": [],
+          "explanation": "Trace powers and Newton identities in truncated weight series for five signed controls with precision and tail checks."
         },
         {
           "path": "arithmetic/BUZZARD_FIELDS.md",
