@@ -3744,6 +3744,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A global lower bound on the denominator of any rational splitting | Internal result | proved | [Source](MAEDA_PROJECTORS.md) |
 | A growing denominator obstruction for every local splitting at two | Internal result | proved | [Source](MAEDA_PROJECTORS.md) |
 | Exact denominator of the slope-three line and an odd obstruction | Internal result | proved | [Source](MAEDA_PROJECTORS.md) |
+| The entire classical T₂ polygon in power-of-two weights | Internal result | proved | [Source](MAEDA_DYADIC_EXPONENT.md) |
+| Exact exponent of the normalization quotient at two | Internal result | proved | [Source](MAEDA_DYADIC_EXPONENT.md) |
+| An odd trace bound for the normalization quotient exponent | Internal result | proved | [Source](MAEDA_DYADIC_EXPONENT.md) |
 | Generalized elliptic product periods for even g+s | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | Non-tautological generalized products on universal abelian powers | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | The cohomological threshold and the genus-seven coefficient line | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
@@ -3768,7 +3771,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Eight bits of the supersingular difference from one branch count | Internal result | proved | [Source](LEHMER_BRANCH_PRECISION.md) |
 | Independent variation beyond the eighth bit | Internal result | proved | [Source](LEHMER_BRANCH_PRECISION.md) |
 
-**Computed obligations:** 392 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 393 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4069,7 +4072,7 @@ Scope limits:
 - Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 - In level one at weights divisible by four, signed roots of the two normalized twist ratios generate the odd Hecke order at two. The sharp index bound and trace test use the integral degree span in the rational Hodge quotient. The uniform one-orbit assertion remains open.
 - In those weights a single ratio generates a subfield of index O(√k) in each Hecke field. For k=2^a with 4≤a≤17, T₂ has one orbit and group S_d, and either ratio alone generates the full degree-d field. The global group calculation is finite.
-- Any proper rational component in level one and weight k divisible by four requires a projector of denominator at least (floor(√d)+1)^((k−1)/2) for k≥4096. The denominator at two grows even for local splittings. A matching global exclusion is open, including for powers of two.
+- Any proper rational component in level one and weight k divisible by four requires a projector of denominator at least (floor(√d)+1)^((k−1)/2) for k≥4096. The denominator at two grows even for local splittings. In power-of-two weights k≥16 the entire T₂ spectrum is simple over Q₂ and the normalization quotient exponent has valuation 4d−5+σ(d)−v₂(d), with σ counting binary ones. A global bound for the odd part sufficient to exclude all components remains open.
 - For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 - In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 - For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
@@ -4380,6 +4383,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.](MAEDA_PERIOD_ORDERS.md) — VERIFY-ARITH-MAEDA-PERIOD-ORDERS
 - **verification / open:** [Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.](MAEDA_PERIOD_FIBRES.md) — VERIFY-ARITH-MAEDA-PERIOD-FIBRES
 - **verification / open:** [Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices.](MAEDA_PROJECTORS.md) — VERIFY-ARITH-MAEDA-PROJECTORS
+- **verification / open:** [Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order.](MAEDA_DYADIC_EXPONENT.md) — VERIFY-ARITH-MAEDA-DYADIC-EXPONENT
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI
 - **verification / open:** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](UNIVERSAL_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 - **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2
