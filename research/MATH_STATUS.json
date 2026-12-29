@@ -77253,9 +77253,9 @@
         },
         {
           "id": "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS",
-          "title": "Mirrored merger limits, exact adjacent slot shifts and four positive Euclidean pivots",
+          "title": "Mirrored merger matchings, four positive pivots and all-order interlacing for small individual shares",
           "state": "proved",
-          "scope": "The scaled merger polynomial of finitely many ordinary mirrored blocks is a finite free additive convolution with simple real roots and is exactly the expected weighted matching polynomial of a colored permutation graph. Exact adjacent slot-shift identities retain the linked order dependence. For arbitrary finitely many blocks, real b_i>=1 and h_i>=0 not all zero, the first min(4,n) monic negative Euclidean remainders of p_(n+1),p_n have the expected degrees and positive leading coefficients at every n>=1. The first pivot is H=sum h_i/b_i and the second is at least H. Sixteen symbolic positive-coefficient certificates establish the third and fourth signs. Consecutive merger limits strictly interlace for n=1,...,5; the corresponding fixed-order physical correlated moments inherit this near complete correlation, with a data-dependent neighborhood. All-order multiblock limit interlacing, transfer to independence and unrestricted SFC remain open.",
+          "scope": "The scaled merger polynomial of finitely many ordinary mirrored blocks is a finite free additive convolution with simple real roots and is exactly the expected weighted matching polynomial of a colored permutation graph. Exact adjacent slot-shift identities retain the linked order dependence. For arbitrary finitely many blocks, real b_i>=1 and h_i>=0 not all zero, the first min(4,n) monic negative Euclidean remainders of p_(n+1),p_n have the expected degrees and positive leading coefficients at every n>=1. The first pivot is H=sum h_i/b_i and the second is at least H. Sixteen symbolic positive-coefficient certificates establish the third and fourth signs. Consecutive merger limits strictly interlace for n=1,...,5 throughout this domain, and for all n>=1 under eta=max_i h_i/(b_i^2 H)<=10^(-8) by a positive Bézoutian with the linked slot correction. For two unit blocks (14) also gives positive kernel weights at lower roots z with z^2<=4H. The corresponding physical moments inherit strict interlacing for each covered fixed pair sufficiently near complete correlation. General multiblock limit interlacing, transfer to independence and unrestricted SFC remain open.",
           "canonical_source": "factorial/image-rigidity/SFC_PHYSICAL_MULTIBLOCK_MERGER_MATCHINGS.md",
           "checker": "factorial/image-rigidity/verify_multiblock_merger_euclidean_pivots.py",
           "artifact_hash": "sha256:69396d955257178b9887cbe66b6b64f3e11469f48b7be22005f6c6507df83172",
@@ -77267,8 +77267,14 @@
           "formal_verification": false,
           "independent_replay": false,
           "dependency_coverage": "partial",
-          "graph_scope_note": "This result has the stated support scope.",
-          "verification_note": "Internal replay with SymPy 1.14.0: all sixteen unrestricted symbolic numerator/denominator coefficient certificates, inverse-Gamma cumulant and third-pivot identities, 64 independent rational polynomial-division pair controls, fixed-slot derivative identities and a rejected misordered real-rooted control. The symbolic parameter proof is distinct from the 64 bounded controls. No independent replay, formal verification or external review. Four pivots do not establish later Hankel positivity or full SFC."
+          "graph_scope_note": "The share bound is sufficient. No interval of correlations uniform in the degree is asserted.",
+          "verification_note": "Internal replay with SymPy 1.14.0: all sixteen unrestricted symbolic numerator/denominator coefficient certificates, inverse-Gamma cumulant and third-pivot identities, 64 independent rational polynomial-division pair controls, fixed-slot derivative identities and a rejected misordered real-rooted control. The symbolic parameter proof is distinct from the 64 bounded controls. The all-degree small-share proof uses written estimates. Separate exact controls passed on 76 kernel pairs, 64 Euclidean chains and the short path constants. No independent replay, formal verification or external review.",
+          "additional_checkers": [
+            {
+              "path": "factorial/image-rigidity/verify_multiblock_merger_kernel.py",
+              "sha256": "ba4f7b96de0f42a86fce3cd9fef51ad41f4e56472e20683db7cf617a452f6af5"
+            }
+          ]
         },
         {
           "id": "FACTORIAL-MULTIVARIATE-PRIMITIVE-QUADRATIC-NORM-GATE",
@@ -433962,18 +433968,50 @@
         "status": "open",
         "topic": "factorial",
         "origin": "internal",
-        "scope": "For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. Starts n=1,...,5 are proved, as are the first four positive Euclidean pivots at every start. The integer slot shifts must be retained. This limit comparison alone would not prove unrestricted ordinary linked-array coprimality, full dimension-two SFC, or support-three SFC.",
+        "scope": "For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. The remaining case has multiple active blocks and eta=max_i h_i/(b_i^2 H)>10^(-8), H=sum h_i/b_i. Starts n=1,...,5 and the first four pivot signs at every start are established for all profiles. The limit comparison alone would not prove unrestricted Strong Factorial.",
         "sources": [
           {
             "path": "factorial/image-rigidity/SFC_PHYSICAL_MULTIBLOCK_MERGER_MATCHINGS.md",
-            "sha256": "89ab13f1c75d8ae25ae409196cd497f49d89830bd0a7c6dd295c97c3e6e877d0",
-            "locator": "Exact adjacent slot shifts; Four positive Euclidean pivots at every start; Consequences and the remaining comparison"
+            "sha256": "c517a30269a1e75f7e4f4f19241ff560b02ff0edd2429467fbd1528954180632",
+            "locator": "A two-polynomial kernel and the exact slot correction through A finite path formula without a share restriction, (11)–(25) and Consequences and the remaining comparison"
           }
         ],
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the exact adjacent slot-shift relation to prove positivity of every required Jacobi/Hankel determinant, or construct a failure within the actual inverse-Gamma block family. Generic convolution counterexamples and further sampled positive pivots do not decide the all-order statement."
+        "next_action": "Control the signed slot correction in (13) at every remaining lower root or exhibit an admissible failure. For b_1=b_2=1 only z^2>4H requires the inequality after (14). The series bounds (18) need not hold for large shares."
+      },
+      {
+        "id": "INPUT-MULTIBLOCK-MERGER-SMALL-SHARES",
+        "title": "Merger kernel and interlacing with small individual shares",
+        "kind": "source",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "evidence_type": "written_proof",
+        "scope": "For any finite list of real b_i>=1, h_i>=0 with H=sum h_i/b_i>0 and eta=max_i h_i/(b_i^2 H)<=10^(-8), the monic limits in (1) strictly interlace at every n>=1. All weights -p_(n+1)(z)/p_n'(z) at lower roots and all residues p_n(w)/p_(n+1)'(w) at upper roots are strictly positive. The kernel identity (11), the exact slot quotient (13) and the signed finite path formula (25) apply without the share restriction.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_PHYSICAL_MULTIBLOCK_MERGER_MATCHINGS.md",
+            "sha256": "c517a30269a1e75f7e4f4f19241ff560b02ff0edd2429467fbd1528954180632",
+            "locator": "A two-polynomial kernel and the exact slot correction through A finite path formula without a share restriction, (11)–(25)"
+          },
+          {
+            "path": "factorial/image-rigidity/verify_multiblock_merger_kernel.py",
+            "sha256": "ba4f7b96de0f42a86fce3cd9fef51ad41f4e56472e20683db7cf617a452f6af5",
+            "locator": "check_pair and main, bounded implementation controls only"
+          }
+        ],
+        "assessment": "Internal written proof using simple real roots from the single-block Gegenbauer formula and Walsh convolution as in (1). The finite controls check normalizations only. No external review, formal verification or independent replay.",
+        "bounds": [
+          {
+            "quantity": "largest sufficient cutoff for max_i h_i/(b_i^2 H) in merger interlacing",
+            "domain": "All real b_i>=1, h_i>=0, H=sum h_i/b_i>0, arbitrary finite block count and n>=1",
+            "sense": "lower",
+            "expression": "1/100000000"
+          }
+        ]
       },
       {
         "id": "INPUT-MULTIBLOCK-MERGER-EUCLIDEAN-CERTIFICATES",
@@ -703223,14 +703261,15 @@
         "premises": [
           "FACTORIAL-MULTIVARIATE-PHYSICAL-MIRRORED-ROOT-CIRCLE",
           "FACTORIAL-MULTIVARIATE-PHYSICAL-MIRROR-MERGER-EDGE",
-          "INPUT-MULTIBLOCK-MERGER-EUCLIDEAN-CERTIFICATES"
+          "INPUT-MULTIBLOCK-MERGER-EUCLIDEAN-CERTIFICATES",
+          "INPUT-MULTIBLOCK-MERGER-SMALL-SHARES"
         ],
         "conclusion": "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS",
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/SFC_PHYSICAL_MULTIBLOCK_MERGER_MATCHINGS.md",
-          "sha256": "89ab13f1c75d8ae25ae409196cd497f49d89830bd0a7c6dd295c97c3e6e877d0",
-          "locator": "Simultaneous limit, matching representation, exact adjacent slot shifts, four positive Euclidean pivots, and consequences"
+          "sha256": "c517a30269a1e75f7e4f4f19241ff560b02ff0edd2429467fbd1528954180632",
+          "locator": "Simultaneous limit, matching representation, slot shifts, four positive pivots, kernel, small-share comparison and finite paths (11)–(25), consequences"
         },
         "dependency_coverage": "partial"
       },
@@ -1118455,10 +1118494,11 @@
         },
         {
           "path": "factorial/image-rigidity/SFC_PHYSICAL_MULTIBLOCK_MERGER_MATCHINGS.md",
-          "sha256": "89ab13f1c75d8ae25ae409196cd497f49d89830bd0a7c6dd295c97c3e6e877d0",
+          "sha256": "c517a30269a1e75f7e4f4f19241ff560b02ff0edd2429467fbd1528954180632",
           "role": "proof",
           "claims": [
-            "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS"
+            "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS",
+            "INPUT-MULTIBLOCK-MERGER-SMALL-SHARES"
           ],
           "dependencies": [
             "FACTORIAL-MULTIVARIATE-PHYSICAL-MIRRORED-ROOT-CIRCLE",
@@ -1118482,13 +1118522,20 @@
               ]
             },
             {
+              "locator": "Theorem.** For any finite number of blocks with real \\(b_i\\ge1\\),",
+              "nodes": [
+                "INPUT-MULTIBLOCK-MERGER-SMALL-SHARES",
+                "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS"
+              ]
+            },
+            {
               "locator": "Corollary.** The merger limit polynomials \\(p_n,p_{n+1}\\) strictly",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS"
               ]
             }
           ],
-          "explanation": "Exact merger and matching representation, adjacent slot shifts, four positive Euclidean pivots at every start, and strict merger-limit interlacing through upper degree six. Later pivots and unrestricted SFC remain open."
+          "explanation": "Permutation matchings, exact changing slots, four pivots at every start, interlacing through upper degree six and all-order positive kernel weights for max_i h_i/(b_i^2 H)<=10^(-8). General interlacing remains open."
         },
         {
           "path": "factorial/image-rigidity/SFC_PHYSICAL_ROW_MERGE_INTERIOR_COLLISION.md",
@@ -1258985,6 +1259032,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Sixteen unrestricted symbolic positivity certificates; 64 exact rational controls and a negative control have separate bounded scopes."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multiblock_merger_kernel.py",
+          "sha256": "ba4f7b96de0f42a86fce3cd9fef51ad41f4e56472e20683db7cf617a452f6af5",
+          "role": "evidence",
+          "claims": [
+            "INPUT-MULTIBLOCK-MERGER-SMALL-SHARES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite rational controls on the slot quotient, the two-unit-block identity, Euclidean chains and the Hermite path bound."
         },
         {
           "path": "factorial/image-rigidity/multiblock_merger_euclidean_pivots_verification.json",
