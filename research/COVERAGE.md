@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11401/11401 documents; 12835 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11404/11404 documents; 12835 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -8176,9 +8176,12 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md](jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md) | proof | 0 | JONES-CLASP-COLLAPSE-OBSTRUCTION, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Skein disproof of exceptional clasp collapse and the simultaneous residual bounds for an admissible pair. |
 | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md) | proof | 0 | JONES-UNKNOT-BAND-SKEIN-TRANSFER, JONES-EKT-HOPF-CLASP-HOMOLOGY, JONES-EKT-BAND-EXCLUSION, JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, GAP-JONES-NONSPLIT-UNKNOT-BAND, GAP-JONES-UNKNOTTING-NUMBER-ONE | Band-to-skein reduction, homology formulas, and exact family exclusion. |
 | [jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) | proof | 0 | JONES-FOUR-BRAID-TWIST-EXCLUSION, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS, JONES-EVEN-TWIST-TRACE-QUADRATIC, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace reduction, exact family coverage and the specialized witness exclusion. |
+| [jones-unknot/FOUR_BRAID_WRITHE_FIVE.md](jones-unknot/FOUR_BRAID_WRITHE_FIVE.md) | proof | 0 | JONES-FOUR-BRAID-WRITHE-FIVE, JONES-FIFTH-HEIGHT-REDUCTION, JONES-FIFTH-ORBIT-SEARCH, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace target, finite stabilizer, displacement bound and coverage of the writhe congruence class. |
+| [jones-unknot/jones_fifth_orbits.cpp](jones-unknot/jones_fifth_orbits.cpp) | evidence | 0 | JONES-FIFTH-ORBIT-SEARCH | Exact orbit traversal, folded reductions and determinant-one trace tests in both directions. |
 | [jones-unknot/search_four_braid_twists.py](jones-unknot/search_four_braid_twists.py) | evidence | 0 | JONES-FOUR-BRAID-TWIST-EXACT-ENUMERATION | Integer Taylor and Laurent trace computation with braid simplification. |
 | [jones-unknot/verify_clasp_collapse.py](jones-unknot/verify_clasp_collapse.py) | evidence | 0 | JONES-CLASP-COLLAPSE-OBSTRUCTION | Writhe-normalized bracket and coefficient checks for the trefoil exterior at three odd lengths. |
 | [jones-unknot/verify_ekt_band_homology.py](jones-unknot/verify_ekt_band_homology.py) | evidence | 0 | JONES-EKT-BAND-EXCLUSION | Exact integral coloring and Smith-form regression checks. |
+| [jones-unknot/verify_fifth_geometry.py](jones-unknot/verify_fifth_geometry.py) | evidence | 0 | JONES-FIFTH-HEIGHT-REDUCTION | Planar closure trace verification and finite Hermitian frame and direction counts. |
 | [meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proof | 2 | MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK, MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS, SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS, MRC-INTERLEAVED-PLAT-SHARP-FOUR, MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS, GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE, GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION | Interleaved plat, independent distance benchmark, meridional rank obstruction over F_7 and full twist-period family. |
 | [meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md](meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md) | proof | 0 | MRC-LINK-PARTIAL-BRANCH-COVER-BOUNDS, MRC-PARTIAL-BRANCH-COVER-MERIDIAN-COUNTS, GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION | Componentwise generator argument and covering-knot application. |
 | [meridional-rank/representations/A6_AFFINE_SHARP_FOUR.tex](meridional-rank/representations/A6_AFFINE_SHARP_FOUR.tex) | proof | 4 | SRC-MRC-A6-AFFINE-WRITTEN, MRC-A6-AFFINE-LEM-FIXED, MRC-A6-AFFINE-THM-SHARP, MRC-A6-AFFINE-LEM-QUOTIENT, MRC-A6-AFFINE-THM-GROUPS | Exact scoped mathematical source or retained positive evidence; imports and assurance remain separate. |

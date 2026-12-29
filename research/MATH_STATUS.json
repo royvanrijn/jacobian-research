@@ -98228,6 +98228,26 @@
           "graph_scope_note": "Partial branched covers retain componentwise meridian counts. For the untwisted Bing double of K the bound is ceil((4g+6)/3), with g the fundamental group rank of the double branched cover of K. For a sum of r nontrivial knots this gives ceil((4r+6)/3)."
         },
         {
+          "id": "JONES-FOUR-BRAID-WRITHE-FIVE",
+          "title": "A tenth-root Jones obstruction for four-braids of writhe 5 modulo 10",
+          "state": "proved",
+          "scope": "For every four-braid of writhe 5 modulo 10 with knot closure K, the normalized Jones value at t = −exp(2πi/5) differs from 1. This covers all word lengths and signs.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+          "checker": "jones-unknot/jones_fifth_orbits.cpp",
+          "artifact_hash": "sha256:1801399d7daf065cc0a64f7f2e7841c8303793a54870b37057a32bee6089a26f",
+          "evidence": [
+            "jones-unknot/verify_fifth_geometry.py"
+          ],
+          "proof_type": "height reduction and exact cyclotomic enumeration",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 and GCC 13.3.0 replay. The two traversals share code and agree on all 45545 double cosets.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every four-braid of writhe 5 modulo 10 with knot closure K, the normalized Jones value at t = −exp(2πi/5) differs from 1. This covers all word lengths and signs."
+        },
+        {
           "id": "JONES-FOUR-BRAID-TWIST-EXCLUSION",
           "title": "Jones unknot detection in a four-braid twist family",
           "state": "proved",
@@ -98759,7 +98779,7 @@
         {
           "node": "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
           "kind": "mathematical",
-          "question": "Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.",
+          "question": "Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.",
           "source": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md"
         },
         {
@@ -389624,6 +389644,50 @@
         ]
       },
       {
+        "id": "JONES-FIFTH-HEIGHT-REDUCTION",
+        "kind": "source",
+        "title": "Height reduction for the four-braid Jones trace",
+        "scope": "At t = −exp(2πi/5), a unit Jones value for a four-braid knot of writhe 5 modulo 10 forces the determinant-one trace target (2) with a conjugate of height below 72. Every noninitial double coset descends strictly by a stabilizer move and the last generator of either fixed sign.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+            "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+            "locator": "A necessary trace equation through A uniform height bound after conjugation"
+          },
+          {
+            "path": "jones-unknot/verify_fifth_geometry.py",
+            "sha256": "056e1d191a2fad9a55d5309f4aaf76fe4999957597440df7c879eb78baa4a9c0",
+            "locator": "Planar trace identities, integral frames and directions for both signs"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FIFTH-ORBIT-SEARCH",
+        "kind": "source",
+        "title": "Exact fifth-root matrix enumeration",
+        "scope": "The two traversals from the identity through height 72 reach the same 45545 double cosets. Neither sign in (2) occurs among 27327000 determinant-one tests per traversal.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+            "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+            "locator": "Exhaustion of the bounded region and Replay and scope"
+          },
+          {
+            "path": "jones-unknot/jones_fifth_orbits.cpp",
+            "sha256": "1801399d7daf065cc0a64f7f2e7841c8303793a54870b37057a32bee6089a26f",
+            "locator": "stabilizer, fold_table, run and screen"
+          }
+        ]
+      },
+      {
         "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
         "kind": "claim",
         "title": "Counterexample to exceptional clasp collapse",
@@ -389659,6 +389723,11 @@
             "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
             "sha256": "e571ffdd565d9ce1aafc67df2f9bc73c25f8e9aa75ceb592e7c668b38ee917d2",
             "locator": "Scope of the review and replay"
+          },
+          {
+            "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+            "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+            "locator": "Replay and scope"
           },
           {
             "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
@@ -712230,6 +712299,21 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-JONES-FOUR-BRAID-WRITHE-FIVE",
+        "premises": [
+          "JONES-FIFTH-HEIGHT-REDUCTION",
+          "JONES-FIFTH-ORBIT-SEARCH"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-WRITHE-FIVE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+          "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+          "locator": "Equations (2) and (6) and Exhaustion of the bounded region"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-JONES-FOUR-BRAID-TWIST-EXCLUSION",
         "premises": [
           "JONES-EVEN-TWIST-TRACE-QUADRATIC",
@@ -937129,6 +937213,14 @@
           "resource_type": "paper",
           "uses": [
             {
+              "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+              "locator": "Search family and prior results, the positive-word search of §4.5",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-WRITHE-FIVE"
+              ]
+            },
+            {
               "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
               "locator": "Primary literature, necessary HOMFLY-PT forms",
               "role": "context",
@@ -937165,6 +937257,30 @@
           "verification_basis": "Checked signed hypotheses, local diagrams and descent in v1. The exceptional collapse is contradicted by the retained calculation."
         },
         {
+          "id": "REF-JONES-CORREIA-WRITHE-FIVE",
+          "title": "Every knot closure of a positive length-41 four-braid followed by three negative full twists has Jones polynomial different from 1: a computer-assisted proof",
+          "title_status": "source_title",
+          "citation": "Tomás Correia, version 3.0, 5 December 2026, §2, Theorem 1.",
+          "urls": [
+            "https://doi.org/10.5281/zenodo.24873758"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+              "locator": "Search family and prior results, the case of three full twists",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-WRITHE-FIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the theorem and hypotheses for length 41 and three negative full twists. No computation from that proof is assumed."
+        },
+        {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
           "title": "State models and the Jones polynomial",
           "title_status": "source_title",
@@ -937176,6 +937292,14 @@
           "identifiers": {},
           "resource_type": "paper",
           "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+              "locator": "A necessary trace equation, normalized bracket",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FIFTH-HEIGHT-REDUCTION"
+              ]
+            },
             {
               "path": "jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md",
               "locator": "Scope of the review and replay, writhe-normalized bracket in the finite check",
@@ -1209225,6 +1209349,21 @@
           ]
         },
         {
+          "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+          "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+          "role": "proof",
+          "explanation": "Trace target, finite stabilizer, displacement bound and coverage of the writhe congruence class.",
+          "claims": [
+            "JONES-FOUR-BRAID-WRITHE-FIVE",
+            "JONES-FIFTH-HEIGHT-REDUCTION",
+            "JONES-FIFTH-ORBIT-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
+          ]
+        },
+        {
           "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
           "sha256": "341a58314844281e5ab723a9efc945a05b1f7dd474b1cc0c01c2fc18b8d54ecd",
           "role": "proof",
@@ -1209240,6 +1209379,17 @@
           "gaps": [
             "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
           ]
+        },
+        {
+          "path": "jones-unknot/jones_fifth_orbits.cpp",
+          "sha256": "1801399d7daf065cc0a64f7f2e7841c8303793a54870b37057a32bee6089a26f",
+          "role": "evidence",
+          "explanation": "Exact orbit traversal, folded reductions and determinant-one trace tests in both directions.",
+          "claims": [
+            "JONES-FIFTH-ORBIT-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": []
         },
         {
           "path": "jones-unknot/search_four_braid_twists.py",
@@ -1209259,6 +1209409,17 @@
           "explanation": "Writhe-normalized bracket and coefficient checks for the trefoil exterior at three odd lengths.",
           "claims": [
             "JONES-CLASP-COLLAPSE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": []
+        },
+        {
+          "path": "jones-unknot/verify_fifth_geometry.py",
+          "sha256": "056e1d191a2fad9a55d5309f4aaf76fe4999957597440df7c879eb78baa4a9c0",
+          "role": "evidence",
+          "explanation": "Planar closure trace verification and finite Hermitian frame and direction counts.",
+          "claims": [
+            "JONES-FIFTH-HEIGHT-REDUCTION"
           ],
           "dependencies": [],
           "gaps": []
