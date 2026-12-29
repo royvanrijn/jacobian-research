@@ -1,8 +1,10 @@
-"""Exact controls for signed L-invariant slopes. CPython 3.12.3, python-flint 0.9.0."""
+"""Exact controls for signed L-invariant slopes and residues. CPython 3.12.3, python-flint 0.9.0."""
+from collections import Counter
 from fractions import Fraction as Q
-from math import comb, factorial, inf
+from itertools import groupby
+from math import comb, factorial, inf, prod
 
-from flint import fmpz_mod_ctx, fmpz_mod_mat
+from flint import fmpq, fmpq_mat, fmpz_mod_ctx, fmpz_mod_mat, nmod_mat, nmod_poly
 
 from check_ghost_two import Poly, check, entry, ghost, omega, slopes, v
 
@@ -11,9 +13,100 @@ def thresholds(K, e, d):
     heights = [0]
     for i in range(d+1, (K+1)//2):
         r = K-2*i
-        E = r+sum(v(q) for q in range(i-r+e, i+2*r+e))-v(factorial(r)*factorial(r-1))
+        # BP2 (1) with v(q!) = q - wt(q).
+        q = i-r+e-1
+        E = (2*r+1+q.bit_count()-(q+3*r).bit_count()
+             + r.bit_count()+(r-1).bit_count())
         heights.append(heights[-1]-E)
     return [-a for a in slopes(heights, inf)]
+
+
+def corner(K, e, first, length, depth):
+    """Reduction of 2^(depth-c) B_I'(K) on the left block at one merger."""
+    c = 2*K+e-1
+    indices = range(first, first+length)
+    check(2*indices[-1] < K and 3*first+e > K, "left block")
+
+    def rising(x, n, step=1):
+        return prod(x+j*step for j in range(n))
+
+    def derivative(i):
+        # BC1 (4). Only the unique factor K-Z can contribute a derivative.
+        offsets = range(2*i+1, 3*i+e)
+        check(K in offsets, "missing zero", K, i)
+        num = -factorial(i)*rising(2*i+1-2*K, i, 2)*prod(h-K for h in offsets if h != K)
+        den = factorial(2*i)*rising(3*i+1-e-2*K, i-1+e)
+        return fmpq(num, den)*fmpq(2)**(5*i+e-1+int(depth)-c)
+
+    def triangular(i, j, upper):
+        # BC1 (5), with the odd step-two denominator from M16 (27).
+        r = j-i
+        if r <= 0 or (upper and r > i):
+            return int(i == j)
+        h, z = (i, 2*K) if upper else (i-K, K)
+        end = j if upper != bool(e) else i
+        return fmpq(2**r*rising(h-r+1, 2*r)*rising(3*i+1-z, r-1)*(3*end-z),
+                    factorial(r)*rising(2*i+1-K, r)*rising(2*i+1-2*K*upper, r, 2))
+
+    L = fmpq_mat([[triangular(j, i, False) for j in indices] for i in indices])
+    D = fmpq_mat([[derivative(i) if i == j else 0 for j in indices] for i in indices])
+    R = fmpq_mat([[triangular(i, j, True) for j in indices] for i in indices])
+    block = L*D*R
+    check(all(x.denominator % 2 for x in block.entries()), "nonintegral corner", K, first)
+    M = nmod_mat([[int(x.numerator) % 2 for x in row] for row in block.tolist()], 2)
+    check(M.det(), "singular corner", K, first)
+    return M
+
+
+def faces(K, e, d, tau, min_width=1):
+    """First index (zero based within each sign), depth and reduced matrix."""
+    j = 0
+    for depth, group in groupby(tau):
+        if depth <= K.bit_length()-1:
+            break
+        check(depth.denominator == 1, "nonintegral depth", K, e, depth)
+        length = sum(1 for _ in group)
+        if length >= min_width:
+            yield j, depth, corner(K, e, d+j+1, length, depth)
+        j += length
+
+
+def quartic():
+    x = nmod_poly([0, 1], 2)
+    phi = x**4+x**3+x**2+x+1
+    # Degree four, no root and no irreducible quadratic divisor.
+    check(phi(0) and phi(1) and phi % (x**2+x+1), "reducible quartic")
+    for k in (12350, 12356):
+        K, e = divmod(k//2, 2)
+        d = (K-e)//3
+        tau = thresholds(K, e, d)
+        j, p, M = next(faces(K, e, d, tau))
+        check((j, p, M.nrows(), len(tau), tau[6]) == (0, 2058, 6, 515, 2042), "first face", k)
+        ones = {(i, 5-i) for i in range(6)} | {(0, 0), (0, 1), (1, 0)}
+        check(all(int(M[i, j]) == int((i, j) in ones) for i in range(6) for j in range(6)),
+              "reflected corner", k)
+        f = M.charpoly()
+        check(f == (x+1)**2*phi and f % phi**2, "simple quartic", k)
+        print(f"k={k}, first six per sign at {-p-2}, factor {f}, next depth {tau[6]}")
+
+
+def first_weights():
+    """Test LF3 through the first quartic. Skip faces too short for the target."""
+    first = {}
+    counts = Counter()
+    for k in range(12, 12351, 2):
+        K, e = divmod(k//2, 2)
+        d = (K-e)//3
+        tau = thresholds(K, e, d)
+        for j, p, M in faces(K, e, d, tau, 2 if k <= 62 else 4):
+            if M.nrows() >= 4:
+                counts[M.nrows()] += 1
+            for factor, _ in M.charpoly().factor()[1]:
+                if factor.degree() >= 2:
+                    first.setdefault(factor.degree(), k)
+    check(counts == {4: 1556, 5: 3, 6: 1}, "long faces", counts)
+    check(first == {2: 62, 4: 12350}, "first weights", first)
+    print(f"Through 12350, long faces by width {dict(counts)}, first weights {first}")
 
 
 def characteristic(K, e, size, order, bits):
@@ -56,6 +149,7 @@ def verify(k, size, table=None):
     m = (n+1)//2
     tau = thresholds(K, e, d)
     deep = [-t-2 for t in tau if t > R]
+    blocks = list(faces(K, e, d, tau))
     H = ghost(Poly(k//2), omega, d)-c*d
     bits = c*size+size+32
     coeff = characteristic(K, e, size, m, bits)
@@ -83,6 +177,15 @@ def verify(k, size, table=None):
         actual = slopes(heights, inf)
         check(len(actual) == a and [x for x in actual if x < -R-2] == deep,
               "deep slopes", k, sign, actual, tau)
+        for left, p, M in blocks:
+            # F_2 has just one nonzero scalar. Test every point on the chord.
+            width = M.nrows()
+            h = heights[left]
+            f = nmod_poly([int(heights[left+j] == h-j*(p+2))
+                           for j in range(width+1)][::-1], 2)
+            check(f == M.charpoly(), "signed face", k, sign, p, f)
+            if width > 1:
+                print(f"k={k}, U sign {sign:+}, at {-p-2}, factor {f}")
         if table is not None:
             check(actual == table[sign], "table", k, sign, actual)
         if deep:
@@ -100,3 +203,8 @@ if __name__ == "__main__":
     verify(62, 28, {1: [-12, -12, -6], -1: [-12, -12, -6]})
     # Freeze the unequal fifth valuations as a regression test.
     verify(116, 48, {1: [-21, -21, -15, -12, 1], -1: [-21, -21, -15, -12, -3]})
+    # Interior repeated faces. Both require the earlier T factor in LF1 (5).
+    verify(94, 32)
+    verify(142, 48)
+    quartic()
+    first_weights()

@@ -3759,6 +3759,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent circles on the normalized cuspidal eigencurve at two | Internal result | proved | [Source](EIGENCURVE_LOOPS.md) |
 | Signed Bergdall–Pollack distribution in tame level one at two | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
 | Sign refinement of An’s distribution theorem | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
+| Unbounded unramified coefficient degrees in each level-two sign | Internal result | proved | [Source](L_INVARIANT_FIELDS.md) |
+| First weights for degrees of deep signed L-invariant residues | Internal result | proved | [Source](L_INVARIANT_FIELDS.md) |
 | An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | First slope multiplicities through ten and their local factors | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | Unbounded unramified coefficient degrees in level one | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
@@ -3822,7 +3824,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 416 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 417 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4148,6 +4150,7 @@ Scope limits:
 - S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.
 - EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.
 - BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.
+- LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 
@@ -4459,6 +4462,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](SPECTRAL_TWO.md) — VERIFY-ARITH-SPECTRAL-TWO
 - **verification / open:** [Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields.](EIGENCURVE_LOOPS.md) — VERIFY-ARITH-EIGENCURVE-LOOPS
 - **verification / open:** [Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.](L_INVARIANTS_TWO.md) — VERIFY-ARITH-L-INVARIANTS-SIGNS
+- **verification / open:** [Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations.](L_INVARIANT_FIELDS.md) — VERIFY-ARITH-L-INVARIANT-FIELDS
 - **verification / open:** [Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.](MAEDA_SQUARE_ZERO.md) — VERIFY-ARITH-MAEDA-SQUARE-ZERO
 - **verification / open:** [Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.](MAEDA_TRACE_SIEVE.md) — VERIFY-ARITH-MAEDA-TRACE-SIEVE
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI

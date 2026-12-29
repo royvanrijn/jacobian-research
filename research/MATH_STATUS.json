@@ -185062,7 +185062,7 @@
           "scope": "BP2. Normalized level-two newforms over Q̄₂ with trivial character and residual semisimplification 1⊕1. For each U₂ sign and jointly, 6v₂(ℒ_f)/k has uniform limit on [−1,0] with cumulative distribution error O((1+log k)/k) per even weight and O((1+log T)/T) through T. Possible zeros have vanishing proportion. Individual nonvanishing remains open.",
           "canonical_source": "arithmetic/L_INVARIANTS_TWO.md",
           "checker": "arithmetic/check_l_invariants_two.py",
-          "artifact_hash": "sha256:a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+          "artifact_hash": "sha256:906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
           "evidence": [
             "arithmetic/check_l_invariants_two.py",
             "arithmetic/check_ghost_two.py"
@@ -185113,6 +185113,60 @@
             }
           ],
           "verification_note": "Internal deduction using An v2, Theorem 3.14, Proposition 4.10 and Lemmas 4.12 and 4.16 with his family multiplicities. No independent review."
+        },
+        {
+          "id": "ARITH-L-INVARIANTS-TWO-FIELDS",
+          "title": "Unbounded unramified coefficient degrees in each level-two sign",
+          "state": "proved",
+          "scope": "LF2. Let r₁=1, rₕ₊₁=rₕ+2^(2rₕ), h≥1 and r=rₕ₊₁. At k=12r+2 or 12r+8, both U₂ signs of normalized trivial-character newforms on Γ₀(2) have minimum v₂(ℒ_f)=−2r−2 of multiplicity rₕ+1. The scaled residue polynomial contains the h-fold binary Q-transform of X+1 once. Its orbit in each sign has full field Q₂(ℒ_f) unramified of degree 2^h.",
+          "canonical_source": "arithmetic/L_INVARIANT_FIELDS.md",
+          "checker": "arithmetic/check_l_invariants_two.py",
+          "artifact_hash": "sha256:906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
+          "evidence": [
+            "arithmetic/check_l_invariants_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/L_INVARIANT_FIELDS.md",
+              "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+              "locator": "LF2, (7), the translated corner, trace induction, special points and Hensel lifting"
+            }
+          ],
+          "verification_note": "Internal proof using BP2, the QF3 merger and Chenevier. At 12350 and 12356 the six-row derivative gives (X+1)²Φ₅. No full Fredholm calculation at these weights."
+        },
+        {
+          "id": "ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS",
+          "title": "First weights for degrees of deep signed L-invariant residues",
+          "state": "proved",
+          "scope": "LF3. In even weight k=4K+2e≥12 at level two, trivial character and either sign, restrict to v₂(ℒ_f)<−floor(log₂ K)−2. The unit residue of ℒ_f has minimal polynomial a binary Q-iterate of X+1. For h≥1 the first weight with residue degree at least 2^h is 12rₕ₊₁+2 in the LF2 sequence. This is a threshold for the scaled residue only.",
+          "canonical_source": "arithmetic/L_INVARIANT_FIELDS.md",
+          "checker": "arithmetic/check_l_invariants_two.py",
+          "artifact_hash": "sha256:906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
+          "evidence": [
+            "arithmetic/check_l_invariants_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/L_INVARIANT_FIELDS.md",
+              "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+              "locator": "LF3, the intermediate block at depth P₀ and the minimal span"
+            }
+          ],
+          "verification_note": "Internal span argument from QF5 and LF1–LF2. A finite check of the eligible faces gives first weights 62 and 12350 for degrees at least two and four."
         },
         {
           "id": "ARITH-BUZZARD-QUARTIC",
@@ -189040,6 +189094,12 @@
           "source": "arithmetic/L_INVARIANTS_TWO.md"
         },
         {
+          "node": "VERIFY-ARITH-L-INVARIANT-FIELDS",
+          "kind": "verification",
+          "question": "Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations.",
+          "source": "arithmetic/L_INVARIANT_FIELDS.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -189566,6 +189626,7 @@
         "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
         "EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
+        "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
       ],
@@ -190069,6 +190130,7 @@
         "VERIFY-ARITH-SPECTRAL-TWO",
         "VERIFY-ARITH-EIGENCURVE-LOOPS",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
+        "VERIFY-ARITH-L-INVARIANT-FIELDS",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -556591,7 +556653,7 @@
           },
           {
             "path": "arithmetic/check_l_invariants_two.py",
-            "sha256": "a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+            "sha256": "906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
             "locator": "characteristic and verify, the five signed cases"
           },
           {
@@ -556603,6 +556665,67 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds."
+      },
+      {
+        "id": "EXT-ARITH-CHENEVIER-SPECIAL-FIELDS",
+        "title": "Special eigenforms and the Fontaine invariant at two",
+        "scope": "Chenevier, 0708.2046v2, pp. 2–3, Corollary (ii), Lemma 6.1 and §6 (4). In tame level one at two, a normalized special eigenform of fixed classical weight is determined by a₂ and the Fontaine invariant. Its coefficients lie in their joint field. Weight is étale there and the invariant equals −2 times the logarithmic derivative of U₂ in exponent weight.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANT_FIELDS.md",
+            "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+            "locator": "LF2, Why these are the full fields, Corollary (ii), Lemma 6.1 and §6 (4)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-L-INVARIANTS-TWO-RESIDUES",
+        "title": "Residue polynomials from the differentiated reflected block",
+        "scope": "LF1. In BP2 at even k≥12, every distinct depth P>floor(log₂ K) is integral. Put I as in (1). In each U₂ sign the polynomial of residues of 2^(P+2)ℒ_f at valuation −P−2 equals the characteristic polynomial of the invertible reduction of 2^(P−c)B′_I(K).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANT_FIELDS.md",
+            "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+            "locator": "LF1, (1)–(6), the Taylor bound before the merger, determinant reduction and signed division"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-L-INVARIANT-FIELDS",
+        "title": "Review the signed residue and local field proofs",
+        "scope": "Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/L_INVARIANT_FIELDS.md",
+            "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+            "locator": "LF1–LF3 and Exact controls and scope"
+          },
+          {
+            "path": "arithmetic/check_l_invariants_two.py",
+            "sha256": "906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
+            "locator": "corner, faces, verify, quartic and first_weights"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations."
       },
       {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
@@ -860872,6 +860995,59 @@
         }
       },
       {
+        "id": "RULE-ARITH-L-INVARIANTS-TWO-RESIDUES",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-DEPTHS",
+          "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+          "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-GHOST-TWO-FREDHOLM"
+        ],
+        "conclusion": "ARITH-L-INVARIANTS-TWO-RESIDUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANT_FIELDS.md",
+          "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+          "locator": "LF1, (1)–(6), the Taylor bound before the merger, determinant reduction and signed division"
+        }
+      },
+      {
+        "id": "RULE-ARITH-L-INVARIANTS-TWO-FIELDS",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-RESIDUES",
+          "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+          "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "EXT-ARITH-CHENEVIER-SPECIAL-FIELDS"
+        ],
+        "conclusion": "ARITH-L-INVARIANTS-TWO-FIELDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANT_FIELDS.md",
+          "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+          "locator": "LF2, (7), the translated corner, trace induction, special points and Hensel lifting"
+        }
+      },
+      {
+        "id": "RULE-ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS",
+        "premises": [
+          "ARITH-L-INVARIANTS-TWO-RESIDUES",
+          "ARITH-L-INVARIANTS-TWO-FIELDS",
+          "ARITH-BUZZARD-UNIT-RESIDUES",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS"
+        ],
+        "conclusion": "ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/L_INVARIANT_FIELDS.md",
+          "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+          "locator": "LF3, the intermediate block at depth P₀ and the minimal span"
+        }
+      },
+      {
         "id": "RULE-ARITH-BUZZARD-QUARTIC",
         "premises": [
           "EVIDENCE-ARITH-BUZZARD-QUARTIC"
@@ -1010312,13 +1010488,16 @@
         {
           "id": "REF-ARITH-SPECTRAL-TWO-CHENEVIER",
           "title": "Quelques courbes de Hecke se plongent dans l’espace de Colmez",
-          "citation": "Gaëtan Chenevier, arXiv:0708.2046, main theorem in the introduction, p. 2.",
+          "citation": "Gaëtan Chenevier, arXiv:0708.2046v2, main theorem, Corollary (ii), pp. 2–3, Lemma 6.1 and §6 (4).",
           "urls": [
-            "https://arxiv.org/pdf/0708.2046"
+            "https://arxiv.org/pdf/0708.2046",
+            "https://arxiv.org/pdf/0708.2046#page=2",
+            "https://arxiv.org/pdf/0708.2046#page=3",
+            "https://arxiv.org/pdf/0708.2046#page=17"
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Read the strict-transform statement for tame level one at 2, 3, 5 and 7. The local algebra proof uses no blow-up comparison.",
+          "verification_basis": "Read the strict-transform statement for tame level one at 2, 3, 5 and 7. The local algebra proof uses no blow-up comparison. For LF2 inspected special points, Corollary (ii), weight étaleness, §6 (4) and the deduction from Lemmas 6.3–6.4.",
           "local_sources": [],
           "uses": [
             {
@@ -1010335,6 +1010514,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-EIGENCURVE-LOOPS"
+              ]
+            },
+            {
+              "path": "arithmetic/L_INVARIANT_FIELDS.md",
+              "locator": "LF2, Why these are the full fields, Corollary (ii), Lemma 6.1 and formula (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CHENEVIER-SPECIAL-FIELDS",
+                "ARITH-L-INVARIANTS-TWO-FIELDS"
               ]
             }
           ]
@@ -1010493,6 +1010681,15 @@
               "nodes": [
                 "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
                 "ARITH-BERGDALL-POLLACK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/L_INVARIANT_FIELDS.md",
+              "locator": "Opening comparison, field motivation on p. 2 and signed derivative method in §3",
+              "role": "context",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-RESIDUES",
+                "ARITH-L-INVARIANTS-TWO-FIELDS"
               ]
             }
           ]
@@ -1386150,21 +1386347,83 @@
         },
         {
           "path": "arithmetic/check_l_invariants_two.py",
-          "sha256": "a5ce7733fcc3edbaa7c4ff3fc062ded8715aec06979b061f3471ccbbb2bcf307",
+          "sha256": "906febbf1b0decb1472329ff8f6fd525909fe669ad6657b80e77dcffd1e57751",
           "role": "evidence",
           "claims": [
             "ARITH-L-INVARIANTS-TWO-DEPTHS",
             "ARITH-L-INVARIANTS-TWO-VALUATIONS",
-            "ARITH-BERGDALL-POLLACK-TWO"
+            "ARITH-BERGDALL-POLLACK-TWO",
+            "ARITH-L-INVARIANTS-TWO-RESIDUES",
+            "ARITH-L-INVARIANTS-TWO-FIELDS",
+            "ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS"
           ],
           "dependencies": [
             "ARITH-GHOST-TWO-FREDHOLM"
           ],
           "gaps": [
-            "VERIFY-ARITH-L-INVARIANTS-SIGNS"
+            "VERIFY-ARITH-L-INVARIANTS-SIGNS",
+            "VERIFY-ARITH-L-INVARIANT-FIELDS"
           ],
           "statements": [],
-          "explanation": "Trace powers and Newton identities in truncated weight series for five signed controls with precision and tail checks."
+          "explanation": "Trace powers and Newton identities with tail bounds at seven weights, differentiated rational corners at 12350 and 12356 and a scan of eligible deep faces through 12350."
+        },
+        {
+          "path": "arithmetic/L_INVARIANT_FIELDS.md",
+          "sha256": "30f59194132f755bf7433fba1b5ed333afc658c46124fbe1bb3831a5159c98cd",
+          "role": "proof",
+          "claims": [
+            "ARITH-L-INVARIANTS-TWO-RESIDUES",
+            "ARITH-L-INVARIANTS-TWO-FIELDS",
+            "ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS"
+          ],
+          "dependencies": [
+            "ARITH-L-INVARIANTS-TWO-DEPTHS",
+            "ARITH-L-INVARIANTS-SIGNED-TRANSFER",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-BUZZARD-UNBOUNDED-DEGREES",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+            "EXT-ARITH-CHENEVIER-SPECIAL-FIELDS",
+            "ARITH-BUZZARD-UNIT-RESIDUES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-L-INVARIANT-FIELDS"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition LF1 (Signed residues).",
+              "kind": "proposition",
+              "line": 52,
+              "title": "Proposition LF1 (Signed residues).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem LF2 (Unramified orbits).",
+              "kind": "theorem",
+              "line": 196,
+              "title": "Theorem LF2 (Unramified orbits).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-FIELDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary LF3 (First weights in the range of LF1).",
+              "kind": "corollary",
+              "line": 276,
+              "title": "Corollary LF3 (First weights in the range of LF1).",
+              "nodes": [
+                "ARITH-L-INVARIANTS-TWO-FIRST-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Deep signed residues from the linear term at a reflected merger, unbounded unramified degrees and sharp first weights in the deep range."
         },
         {
           "path": "arithmetic/BUZZARD_FIELDS.md",
