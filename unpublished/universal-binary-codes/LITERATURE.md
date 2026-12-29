@@ -92,7 +92,46 @@ proof of its input.
   discriminant-ordered cyclic extensions. Averages over all twists
   do not supply joint laws with the same prime in every coordinate.
 
-Searches covered modular forms and binary codes, theta series and weight
+## Several moving primes
+
+The maximal-minor interpretation for a binary matroid is already a
+consequence of the matching law. The nonzero scalar in the binary
+field is unique, so basis indicators are Plücker coordinates. Section 7
+keeps every minor on the same matrix and identifies the simultaneous
+2-Selmer dimensions, with a correction when the moving vertices have
+edges. The matrix alone has a product law with arbitrary independent
+bounds. Iteration of Theorem 2.1 gives the joint law in successive
+limits. Theorem 7.4 needs a further estimate for a common bound.
+
+* J. Pan and Y. Tian, arXiv:2503.21462v1, Theorem 2.8 and the start
+  of its proof, give a corank formula in a fixed local equivalence
+  class of twists of a curve with full rational 2-torsion. They use
+  Rédei matrices. Here a transposition contributes one coordinate,
+  and the same two sets of primes control every submatrix.
+* A. Smith, arXiv:2207.05674v2, Theorem 5.2, Proposition 5.5 and
+  Sections 5.1–5.2, treats bilinear symbol distributions. The second
+  moment uses nontrivial products of modified characters for distinct
+  primes. Section 7 follows the strategy of taking a high power,
+  grouping products of prime ideals and completing a second moment.
+  It supplies a periodic estimate for the cubic field and includes
+  the fixed places in the modulus. The joint image from Section 6
+  proves character separation.
+* J. S. Milne, Algebraic Number Theory 3.08, Theorem 4.3 and its proof,
+  supplies the ideal-class bound in degree three with one complex pair.
+  Class Field Theory 4.03, V.3.5 and V.5.3, with the reciprocity proof
+  in VII.8, gives surjectivity of the Artin map and triviality on
+  principal idèles. Local squareness for the modulus 8 times 431
+  times the variable prime controls all places of possible finite
+  ramification. Positivity at the real place and class number one
+  ensure a nontrivial character remains nontrivial on the residue
+  classes of generators.
+* The densities concern fixed matrix sizes and fixed progressions.
+  The rank profiles come from one matrix, so they cannot be prescribed
+  independently. No common-bound law for growing dimensions or
+  general conductor-ordered family is inferred.
+
+Searches covered binary matrices and matroids, simultaneous Selmer ranks,
+bilinear symbol estimates, modular forms and binary codes, theta series and weight
 enumerators, coefficient congruences, parity of central values and graph
 determinants, governing fields for Selmer ranks, prime realizations of the
 random graph, ordinary main conjectures at two, minimal codes and strong

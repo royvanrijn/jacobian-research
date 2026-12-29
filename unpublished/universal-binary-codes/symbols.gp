@@ -6,6 +6,14 @@ require([ellap(E,2),ellap(E,3)]==[-1,3],"Hecke eigenvalues");
 
 require(ellap(E,23)==1 && polisirreducible(x^3-x-8) && nfdisc(x^3-x-8)==-431,"residual field");
 require(#idealprimedec(nfinit(x^3-x-8),2)==3,"dyadic splitting");
+{
+  my(K=nfinit(x^3-x-8), g=[(x^2-x-2)/2,(x^2-3*x+2)/2,x-2]);
+  require(#Set(apply(a->idealhnf(K,a),g))==3,"distinct dyadic ideals");
+  for(i=1,3,
+    require(denominator(nfalgtobasis(K,g[i]))==1 && nfeltnorm(K,g[i])==2,"dyadic generator"));
+  require(nfeltnorm(K,13-6*x)==1,"balancing unit");
+  forprime(p=3,5,require(#idealprimedec(K,p)==1,"inert small prime"))
+}
 M=msinit(431,2);
 Z=matker(mshecke(M,2)+1);
 Z=Z*matker((mshecke(M,3)-3)*Z);

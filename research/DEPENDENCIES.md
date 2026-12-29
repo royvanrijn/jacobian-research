@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24301 claim/source nodes, 19192 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23004.
+The graph contains 24306 claim/source nodes, 19197 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23009.
 
 The complete endpoint inventory contains 1186 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -14752,7 +14752,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9141 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9142 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -14785,6 +14785,8 @@ At each length one span and finitely many signed prime sums suffice for consecut
 In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 
 Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
+
+Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -14825,6 +14827,9 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 | [COMB-THETA-POOL-TEN](combinatorics/THETA_DIMENSION_TEN.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NESTED-POOLS](combinatorics/THETA_DIMENSION_TEN.md) | proved | partial | none in declared routes |
 | [COMB-THETA-MATROID-BASES](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
+| [COMB-UBC-MINORS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-SELMER-PROFILES](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-JOINT-DENSITY](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -15473,7 +15478,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 85 routes (154 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 85 routes (158 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

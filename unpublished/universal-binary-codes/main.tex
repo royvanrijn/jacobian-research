@@ -38,7 +38,11 @@ minimal binary code of dimension $h$. Optimizing separately, the least
 possible maximum number of prime factors per index is
 $2\lceil3h/4\rceil$ for $h\ge2$. The coefficient bit counts perfect
 matchings modulo two. Expanding at the moving vertex gives linear
-forms in a uniformly distributed column of adjacencies.
+forms in a uniformly distributed column of adjacencies. Several
+moving primes give a uniform binary matrix and all its minors.
+With no edges among them, twice the corank of each square submatrix
+is the two-Selmer dimension of the corresponding twist. We prove
+the joint law even with a common prime bound.
 \end{abstract}
 \maketitle
 
@@ -136,13 +140,26 @@ Four modular-symbol differences and a calculation over a field of
 degree twelve give matching degrees on the two sides and remove
 that ambiguity.
 
+With several moving primes we can read all minors of one matrix
+by the same matching rule. Section~\ref{sec:matrices} deduces a
+uniform law on binary Grassmannians and prescribes simultaneous
+two-Selmer dimensions. Choosing primes successively only requires
+the one-prime law. For a common bound on all primes we also prove
+a bilinear estimate in the cubic field of a two-torsion point.
+
 \subsection*{Related results}
 Smith \cite[Theorems 2.1--2.2 and Table 2]{Smith} expresses parity
 formulas for congruent-number twists using determinants. That curve
 has full rational two-torsion. Here the residual image is $S_3$,
 and all the determinants are principal minors of one alternating
 matrix. The local ingredients come from Mazur--Rubin \cite{MR}
-and Klagsbrun--Mazur--Rubin \cite{KMR}. Cameron's prime example
+and Klagsbrun--Mazur--Rubin \cite{KMR}. For curves with full
+rational two-torsion, Pan and Tian \cite[Theorem 2.8]{PanTian}
+describe two-Selmer ranks by coranks of R\'edei matrices. Here a
+single choice of primes controls the twists indexed by all square
+submatrices of an arbitrary binary matrix.
+
+Cameron's prime example
 \cite[Sections 1.1--1.2]{Cam} realizes the random graph by quadratic
 residues. In our graph even a progression fixing residues at all
 old vertices leaves the new column uniform. On the coding side we
@@ -655,6 +672,224 @@ these are precisely the $L_q$ coordinates above. Chebotarev in
 natural density \cite[Theorem 3.1]{Lenstra} applied to the resulting
 unions of classes proves the asserted densities. This finishes
 Theorem~\ref{thm:graph}.
+
+\section{Several moving primes}\label{sec:matrices}
+
+One moving vertex gives linear forms. With several moving vertices
+we can force a matching to pair the two sides bijectively. This
+reads all minors of a matrix at once. There is a distinction between
+reading the minors and prescribing the Selmer dimensions. Edges
+within the moving set are invisible to the former and can change
+the latter.
+
+\subsection{Minors and ranks}
+Fix $m,r\ge1$. Choose distinct $p_1,\ldots,p_m$ in $\PP_1$ with
+no edges among them by Theorem~\ref{thm:graph}. Take distinct
+$q_1,\ldots,q_r$ in $\PP_3$. Write
+\[
+ M=(A_{p_iq_j})_{i,j},\qquad B=(A_{q_iq_j})_{i,j},\qquad
+ U_{IJ}=\{p_i:i\in I\}\cup\{q_j:j\in J\}.
+\]
+In particular $M_{ij}=c(p_iq_j)/2\bmod2$. Each $q_j$ may be
+restricted to its own fixed compatible reduced progression.
+
+\begin{theorem}[Simultaneous minors]\label{thm:minors}
+Every binary $m$ by $r$ matrix occurs as $M$. For every choice of
+the primes we have, simultaneously for $|I|=|J|=s$,
+\[
+  2^{-s}c(n_{U_{IJ}})\equiv\det M[I,J]\pmod2 .
+\]
+The index is the product of the selected primes, multiplied by $3$
+exactly when $s$ is even. Each prescribed $M$ has relative density
+$2^{-mr}$ as the individual prime bounds tend to infinity independently.
+Each prescribed pair $(M,B)$, with $B$ alternating, has iterated
+relative density $2^{-mr-\binom r2}$ in any order.
+\end{theorem}
+
+\begin{proof}
+Every selected fixed vertex must be matched to a moving vertex.
+This exhausts the moving vertices, leaving exactly the permutation
+expansion of the minor in characteristic two. Apply \eqref{eq:match},
+including $c(3)=1$ for the empty minor.
+
+For the densities count ordered distinct tuples with $q_j\le X_j$,
+dividing by the number of such tuples in the prescribed prime classes.
+For $M$ alone Theorem~\ref{thm:graph} gives the column proportions
+$2^{-m}$ separately. Multiply counts and discard collisions, whose
+proportion tends to zero since each list grows without bound.
+For the iterated limit take $X_r\to\infty$ first, then
+$X_{r-1}\to\infty$, and so on. With the earlier primes fixed, the
+last column and its edges to those primes have relative density
+$2^{-(m+r-1)}$. This limit is taken in a finite sum over prefixes,
+with finitely many forbidden coincidences for each. Repeat down to
+$2^{-m}$. Relabelling gives the same answer in every order.
+\end{proof}
+
+For $m\le r$, conditioning on full row rank gives the uniform law
+on $\operatorname{Gr}(m,\F^r)$ by taking row spaces. Each space
+has $|\operatorname{GL}_m(\F)|$ ordered bases. The maximal minors
+are its Pl\"ucker coordinates, all read with the same normalization.
+They are also the basis indicators of the column matroid. Conversely
+a labelled rank-$m$ binary matroid determines its row space. Normalize
+the columns of one basis to the identity. Each other entry is the
+minor replacing one basis column, since the only nonzero scalar is
+one. Thus each such matroid occurs with unconditioned density
+$|\operatorname{GL}_m(\F)|2^{-mr}$, allowing loops and parallel
+elements. Rank zero has just the empty basis. For a representation
+with dependent rows one can equally read every column rank as the
+largest order of a nonzero minor on those columns.
+
+\begin{proposition}[Selmer dimensions]\label{prop:profiles}
+Take $a=|I|$, $b=|J|$ with $a+b$ even, put $N=M[I,J]$,
+$t=\operatorname{rank}N$, and $W=\ker N\subseteq\F^b$. Then
+\[
+ \dim_{\F}\Sel_2(E_{-n_{U_{IJ}}})
+   =a+b-2t-\operatorname{rank}\big(B[J,J]|_{W\times W}\big).
+\]
+In particular, choosing $B=0$ realizes the entire profile
+$a+b-2t$ of a prescribed matrix. For square submatrices this is
+twice the corank.
+\end{proposition}
+\begin{proof}
+Section~\ref{sec:switch} identifies this Selmer group with the
+kernel of
+$\left(\begin{smallmatrix}0&N\\N^{\mathsf T}&B[J,J]\end{smallmatrix}\right)$.
+The second component $y$ of a kernel vector must belong to $W$.
+The equation $N^{\mathsf T}x=B[J,J]y$ is soluble precisely when
+$B[J,J]y$ annihilates $W$, since $\operatorname{im} N^{\mathsf T}=W^\perp$.
+Thus the possible $y$ form the radical of the restricted form, and
+the kernel of projection to $y$ has dimension $a-t$.
+\end{proof}
+
+One extra fixed vertex suffices to include odd $a+b$ as well.
+Take $p_0\in\PP_1$ independent of the other fixed vertices and
+require its entire row against the moving primes to vanish. Include
+it in $U_{IJ}$ only for odd $a+b$. The enlarged kernel then has
+one additional free coordinate, so subtract one from its dimension
+to recover the same expression. Prescribing this zero row costs
+a factor $2^{-r}$ in density.
+
+\subsection{A repeated column}
+For $(p_1,p_2)=(13,73)$ and $(q_1,q_2,q_3,q_4)=(31,43,67,131)$
+direct counts give $B=0$ and
+\[
+ M=\begin{pmatrix}1&1&1&0\\1&0&1&1\end{pmatrix}.
+\]
+For $i<j$ put $n_{ij}=3\cdot13\cdot73\,q_iq_j$. The six values are
+\[
+\begin{array}{c|rrrrrr}
+ ij&12&13&14&23&24&34\\ \hline
+ c(n_{ij})&4&8&-52&-60&4&-4\\
+ c(n_{ij})/4\bmod 2&1&0&1&1&1&1\\
+ \dim_{\F}\Sel_2(E_{-n_{ij}})&0&2&0&0&0&0
+\end{array}
+\]
+The repeated columns give the only dependent pair. Its coefficient
+is nonzero but the normalized bit vanishes. Keeping the two fixed
+primes and using just $7,47$ instead gives $M=0$ and
+$c(3\cdot7\cdot47)=-2$. The moving block has rank two, giving
+Selmer dimension two where the zero moving block would give four.
+
+\subsection{A common bound for the moving primes}
+The iterated argument fixes the preceding primes before applying
+Chebotarev. We now show that the full pattern law also holds when
+all $r$ bounds equal $X$. The extra input is cancellation for
+one edge with both endpoints moving. We use the moment method of
+Smith \cite[Proposition 5.5 and \S5.2]{SmithI}, giving the argument
+here with a periodic sum over a fixed cubic field.
+
+\begin{lemma}[Two moving vertices]\label{lem:edges}
+For arbitrary real weights $|u_p|,|v_q|\le1$,
+\[
+ \left|\sum_{\substack{p,q\in\PP,\ p,q\le X\\p\ne q}}
+             u_p v_q(-1)^{A_{pq}}\right|\ll X^{2-1/18}.
+\]
+\end{lemma}
+\begin{proof}
+Fix a transposition $\tau$ in $\operatorname{Gal}(K_0/\Q)$ and
+identify its fixed field with $K=\Q(y)$, $y^3-y-8=0$.
+The quotient map $\lambda:V\to V/(\tau-1)V\simeq\F$
+is invariant under $G_K$. Thus for the cocycle $a(p)$ of
+Section~\ref{sec:switch},
+\[
+  \chi_p(\sigma)=(-1)^{\lambda(a(p)(\sigma))},\qquad \sigma\in G_K,
+\]
+is a quadratic character independent of the representative.
+For $q\ne p$ in $\PP$ let $\mathfrak q$ be the unique degree-one
+prime of $K$ over $q$. Choosing a place above it gives residual
+Frobenius $\tau$, so the unramified evaluation is
+$\chi_p(\mathfrak q)=(-1)^{A_{pq}}$. For distinct $p,p'$ the
+product $\chi_p\chi_{p'}$ is nontrivial already on $G_{K_0}$
+by the joint image $V^2$ proved in Section~\ref{sec:switch}.
+
+The field $K$ has class number one. Indeed the Minkowski bound
+\cite[Theorem 4.3]{ANT} is $8\sqrt{431}/(9\pi)<6$.
+The primes 3 and 5 are inert and the three primes above two
+are generated by $(y^2-y-2)/2,(y^2-3y+2)/2,y-2$, respectively.
+Each has norm two and the three ideals are distinct.
+For each $\mathfrak q$ fix a generator $z_q$ positive at the real
+place and of size $O(q^{1/3})$ at all embeddings. To do so multiply
+by powers of the positive unit $13-6y$ of norm one until the real
+size is comparable to $q^{1/3}$. The norm controls the complex size.
+
+Put $D=8\cdot431$. The character $\chi_p$ is unramified away from
+$2,431,p$ and infinity, by construction of $a(p)$. By Artin
+reciprocity \cite[V, Theorems 3.5 and 5.3]{CFT}, its value on
+a principal ideal with positive generator prime to $Dp$ depends
+only on the generator modulo $Dp\mathcal O_K$. Indeed a quotient
+congruent to one there is a local square at these finite places
+by Hensel's lemma and positive at the real place. Reciprocity on
+the principal id\`ele therefore gives trivial value on its ideal.
+Use a positive lift of each unit residue and extend by zero on
+nonunits to obtain a multiplicative periodic function $\psi_p$.
+Then $\psi_p(z_p)=0$ and $\psi_p(z_q)=(-1)^{A_{pq}}$ for $q\ne p$.
+For $p\ne p'$ the product $\psi_p\psi_{p'}$ sums to zero over a
+complete period modulo $Dpp'\mathcal O_K$. Indeed the corresponding
+ray character is nontrivial by surjectivity of the Artin map, and
+every ideal prime to the modulus has a positive generator.
+
+Write $S$ for the sum in the lemma. H\"older's inequality gives
+\[
+ |S|^9\le X^8\sum_p\left|\sum_q v_q\psi_p(z_q)\right|^9 .
+\]
+Choose signs $\epsilon_p$ to remove the absolute values on the
+ninth powers. Group the expanded products by $z=z_{q_1}\cdots z_{q_9}$,
+with combined weights $d_z$. Unique factorization of ideals gives
+at most $9!$ ordered representations, so $\sum_z|d_z|^2\le9!X^9$.
+All products lie in a box $\mathcal B$ of side $O(X^3)$ in a fixed
+integral basis. Cauchy--Schwarz gives
+\[
+ |S|^{18}\ll X^{16}X^9
+   \sum_{z\in\mathcal B}\left|\sum_p\epsilon_p\psi_p(z)\right|^2 .
+\]
+Diagonal terms cost $O(X^{10})$ in total. For each distinct pair
+tile the box by complete cubes of side $Dpp'$ in integral coordinates.
+Only the boundary contributes, at most $O(X^6 Dpp')=O(X^8)$
+points per pair. The second moment is therefore $O(X^{10})$,
+giving $|S|^{18}\ll X^{35}$.
+\end{proof}
+
+\begin{theorem}[Joint density]\label{thm:joint}
+For fixed $m,r$ and the same progression restrictions, each pair
+$(M,B)$ has relative density $2^{-mr-\binom r2}$ among ordered
+distinct tuples with all $q_j\le X$ as $X\to\infty$.
+Consequently $B=0$ has density $2^{-\binom r2}$, and conditional
+on this event the matrix is uniform.
+\end{theorem}
+\begin{proof}
+Test a nonconstant product of signs of distinct cross edges and
+moving edges. With no moving edge, Theorem~\ref{thm:minors} gives
+mean zero in the limit. Otherwise fix all variables except the
+endpoints of one participating moving edge. The other factors
+separate into two bounded weights. Include the progression
+restrictions and exclusions of fixed primes in those weights.
+Lemma~\ref{lem:edges} bounds the resulting sum by $O(X^{2-1/18})$
+uniformly. Each prime list has size comparable to $X/\log X$ by
+compatibility and the prime number theorem in progressions.
+After averaging, the contribution is $O(X^{-1/18}\log^2 X)$.
+Expanding the indicator of a prescribed pattern as a product of
+half-sums of signs proves the formula.
+\end{proof}
 
 \appendix
 \section{Proof of the ordinary comparison}\label{sec:appendix}
@@ -1169,6 +1404,11 @@ counts. The opening table uses direct counts. For the nine-prime example the
 script counts the 300 pair coefficients on the 25 primes, checks
 the required edges, and evaluates all sixteen rows at all sixteen
 witnesses by six-vertex determinants using \eqref{eq:match}.
+For Section~\ref{sec:matrices} it counts 27 coefficients directly,
+including the seven maximal minors in the two examples. It checks
+the block rank formula on every subarray of all $2$ by $3$ matrices
+with each of the eight alternating moving blocks. The Selmer
+dimensions in the table use the kernel identification.
 The general density and the passage to six-factor coefficients
 are proved in the text.
 
@@ -1201,13 +1441,23 @@ Ranks of twists of elliptic curves and Hilbert's tenth problem,
 \href{https://arxiv.org/abs/0904.3709v3}{arXiv:0904.3709v3}.
 \bibitem{Milne} J. S. Milne, \emph{\href{https://www.jmilne.org/math/Books/ADTnot.pdf}{Arithmetic Duality Theorems}},
 second edition, BookSurge, 2006.
+\bibitem{ANT} J. S. Milne, \emph{\href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{Algebraic Number Theory}},
+version 3.08, 2020.
+\bibitem{CFT} J. S. Milne, \emph{\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Class Field Theory}},
+version 4.03, 2020.
 \bibitem{Nek} J. Nekov\'a\v r, \emph{\href{https://www.numdam.org/item/AST_2006__310__R1_0/}{Selmer complexes}},
 Ast\'erisque \textbf{310} (2006).
 \bibitem{PT} A. Pacetti and G. Tornar\'ia, Shimura correspondence
 for level $p^2$ and the central values of $L$-series,
 \href{https://arxiv.org/abs/math/0606578}{arXiv:math/0606578}.
+\bibitem{PanTian} J. Pan and Y. Tian, On the distribution of $2$-Selmer ranks of
+quadratic twists of elliptic curves over $\Q$,
+\href{https://arxiv.org/abs/2503.21462v1}{arXiv:2503.21462v1}.
 \bibitem{Smith} A. Smith, The congruent numbers have positive natural
 density, \href{https://arxiv.org/abs/1603.08479v2}{arXiv:1603.08479v2}.
+\bibitem{SmithI} A. Smith, The distribution of $\ell^\infty$-Selmer groups in
+degree $\ell$ twist families I,
+\href{https://arxiv.org/abs/2207.05674v2}{arXiv:2207.05674v2}.
 \bibitem{Voight} J. Voight, \emph{\href{https://jvoight.github.io/quat-book.pdf}{Quaternion Algebras}}, Springer,
 2021, author's edition 1.0.7u.
 \bibitem{Wiles} A. Wiles, \href{https://annals.math.princeton.edu/1995/141-3/p01}{Modular elliptic curves and Fermat's Last

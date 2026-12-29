@@ -45,6 +45,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
+| All minors of a uniform binary matrix in one Fourier expansion | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Simultaneous two-Selmer dimensions for binary submatrices | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| A common prime bound for the full matrix and moving edges | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
 | Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
@@ -133,6 +136,7 @@ Scope limits:
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. These are separate minima. In dimension four both hold together on nine fixed primes.
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
+- Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
 Tracked obligations (computed states):
 

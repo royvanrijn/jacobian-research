@@ -127312,6 +127312,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS675-RETURN-VALUATIONS | claim | proved / partial | For any positive-preserving return of [1,N], an even r=v_p(t) at an inert prime is impossible when 200*p^(r+3/2)<=N and an odd r is impossible when p^(r+1)<=N. At two, v_2(t)>=floor(log_2(N))-1. | [arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md](arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md): Corollary Erdos675ReturnValuations.** For a return as in the theorem and every prime \(p\equiv3\bmod4\), an even valuation \(v_p(t)=r\) is impossible if \(200p^{r+3/2}\le N\). An odd valuation \(v_p(t)=r\) is impossible if \(p^{r+1}\le N\). At two, \(v_2(t)\ge\lfloor\log_2N\rfloor-1\). |
 | ARITH-MS-FLAGSHIP-LEM-OLDER-QUADRATIC-FILTER | claim | proved / partial | For fixed quadratic splitting restrictions and fixed bad-prime coefficients/residue filters, the binary numerical-value count has order NJ/logN on every sufficiently large admissible target, using only classical completion and positive restoration. | [../results/pointwise-binary-splitting-semigroups/older-norm-route.tex](../results/pointwise-binary-splitting-semigroups/older-norm-route.tex): lem:older-quadratic-filter |
 | ARITH-FIXED-QUADRATIC-LINE-CLASSIFICATION | claim | proved / partial | All nonconstant rational affine target lines with one fixed irreducible quadratic factor are exactly (pi,v)=(1,3/4),(-2,3/4),(-2,-3/8). The first two retain Q(sqrt(-3)), the third Q(sqrt6). Only the first two can contain Hasse failures; moving quadratic factors are outside this exact classification. | [arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md](arithmetic/FIXED_QUADRATIC_LINE_RIGIDITY.md): Theorem 3.1 (complete fixed-quadratic line classification) |
+| ARITH-UBC-GRAPH-KERNEL | claim | proved / partial | For every even finite U of transposition primes in the level-1724 graph, form n_U by multiplying their product by 3 exactly when needed to obtain 3 modulo 4. Sel_2 of the twist by −n_U identifies with the kernel of the principal adjacency matrix on U. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 6.1, single-prime classes and the identification before Section 6.2 |
 | GOAL-ZETA-SIXTH-MARKED-GAIN | goal | open / partial | For some fixed nonzero smooth nonnegative profile in (3), show that the real normalized pairing of zeta cubed with its marked test has lower limit at least a fixed positive multiple of J_psi on every selected scale and window. This suffices for (11) using the stated matrices. | [arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md](arithmetic/SIXTH_ZETA_MOMENT_LOWER_BOUND.md): Sections 1 and 4, extra gain (11) |
 | ARITH-ERDOS675-POWER-FREE-ROW-COLLISIONS | claim | proved / partial | Fix r>=2 and a,epsilon>0. For rows jp^r<=N with p>aY, Y=N^(1/r), and j r-free, primes q>=epsilon Y that can hit two different rows number o_(r,a,epsilon)(Y/log Y). A prime q>c_r N^(1/(r+1)) hits at most one site per bounded coefficient j. The collision curves are diagonal plane curves of degree r. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): ### Density and collisions between rows |
 | ARITH-HEIMRATH-DILUTE-CRITICAL-WINDOWS | claim | proved / partial | For any fixed d, genus or class and fixed 0<tau<=1, at the mean-spacing window of parameter tau the multiple-hit limsup is O_d(tau^2); the zero and singleton probabilities differ from 1-tau and tau respectively by at most O_d(tau^2) in limsup. | [arithmetic/HEIMRATH_CENTERED_CANCELLATION.md](arithmetic/HEIMRATH_CENTERED_CANCELLATION.md): Section 1, (2) |
@@ -129900,6 +129901,8 @@ In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 
 
 Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 
+Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -130421,6 +130424,48 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Apply the determinant construction to a binary representation. Only one of the fixed primes is 3 modulo four.
+
+### COMB-UBC-MINORS
+
+[All minors of a uniform binary matrix in one Fourier expansion](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For fixed positive m and r, m independent fixed vertices and r moving primes realize every binary m by r matrix M at density 2^(-mr) with independently growing bounds. Each s-minor is one coefficient divided by 2^s modulo two. Full row rank gives the uniform Grassmannian and every labelled binary matroid of that rank. For a prescribed alternating moving block B the joint iterated density is 2^(-mr-binomial(r,2)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate column counts and successive limits use Theorem 2.1. Every matching is a permutation on the selected sides regardless of B. Direct counts include all six maximal minors of a two by four example.
+
+### COMB-UBC-SELMER-PROFILES
+
+[Simultaneous two-Selmer dimensions for binary submatrices](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For an a by b submatrix N with a+b even the twist has two-Selmer dimension a+b−2 rank N minus the rank of the moving alternating form restricted to ker N. Taking the moving block zero gives twice the corank for every square submatrix. One fixed isolated vertex handles odd totals with an extra kernel dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact block ranks by projection, with all subarrays of 64 matrices and eight moving blocks as finite checks. Simultaneous dimensions come from a common matrix and block. No independent Selmer computation or arbitrary assignment of submatrix ranks.
+
+### COMB-UBC-JOINT-DENSITY
+
+[A common prime bound for the full matrix and moving edges](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For fixed m,r and compatible fixed progressions the joint relative density of each pair (M,B) is 2^(-mr-binomial(r,2)) for ordered distinct moving primes up to the same X. Conditional on the moving vertices being mutually nonadjacent, M is uniform.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** One moving edge in a nontrivial sign product supplies bilinear cancellation. Patterns supported only on cross edges use the independent bounds. No growing matrix size or uniform estimate for growing progressions.
 
 ### COMB-THETA-NONZERO-LAWS
 
@@ -131410,6 +131455,7 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
+| COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
 | COMB-THETA-SIMPLEX-TEST | claim | proved / partial | One bit per odd subset of a fixed 431 prime pool, with one common moving prime. Universality for all binary codes through dimension h is equivalent to containing every row of an h-dimensional binary subspace, including zero, among the Pfaffian cofactor rows, also with prescribed allowed subset sizes. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 1, simplex test, matching row and adjugate; [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:simplex |
 | COMB-THETA-FORCED-COLUMNS | claim | proved / partial | Given the simplex subspace of dimension h, take each active coordinate as a functional and each inactive coordinate of its adjacency image as a functional. For a nonzero parameter the excluded active and included inactive columns span its annihilator for every reading support. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 2, active vertices and annihilators; [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:force |

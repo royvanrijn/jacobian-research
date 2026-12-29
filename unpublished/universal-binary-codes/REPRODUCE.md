@@ -19,7 +19,9 @@ online service, precomputed ideal table or other project files are needed.
 * GP checks the minimal model, residual cubic and splitting, signed
   modular symbols on 432 paths, and differences −6, −1, −8, −1.
   It certifies the degree-twelve field's class group and the dyadic
-  classes. The two Hilbert ranks are six and five. The five explicit
+  classes. In the cubic field it verifies the three dyadic generators,
+  inertness at 3 and 5, and the norm of the balancing unit. The two
+  Hilbert ranks are six and five. The five explicit
   elements give the exact invertible matrix in Appendix A.
 * The Sage script constructs the quaternion order and enumerates right
   ideals until the computed mass reaches 430/12 at 37 classes.
@@ -38,6 +40,16 @@ online service, precomputed ideal table or other project files are needed.
   1, 7, 7, 1 at weights 0, 3, 4, 7. The passage from determinants
   to large-index coefficients uses Theorem 2.1. The checks do not
   enumerate the lattice points for all six-factor indices.
+* The two examples in Section 7 use 27 direct counts. In pair order
+  12, 13, 14, 23, 24, 34 the six larger coefficients in the first
+  example are 4, 8, −52, −60, 4 and −4. The example with moving edge
+  7, 47 gives 16. The checker verifies the table by block nullities.
+  Identification with 2-Selmer dimensions uses Section 6.
+* The checker also runs through all 64 binary matrices of size 2 by 3
+  and all eight alternating blocks on three moving vertices. Across
+  all row and column subsets it compares 16,384 block ranks and 5,120
+  square determinants, including empty matrices. Odd sizes here test
+  linear algebra only, without invoking a twist of odd support.
 
 Failure of a required identity, assertion or GP check stops the replay.
 A successful run ends with the line about 300 direct pair counts and

@@ -209,6 +209,73 @@ def example():
         print(q, values)
 
 
+def matrix_examples():
+    """Two independent rows, with and without edges among the moving vertices."""
+    fixed = (13, 73)
+    moving = (31, 43, 67, 131)
+    extra = (7, 47)
+    assert len(set(fixed + moving + extra)) == 8
+    for p in fixed + moving + extra:
+        assert ZZ(p).is_prime(proof=True) and ZZ(p).kronecker(431) == -1
+        assert p % 4 == (1 if p in fixed else 3)
+    assert coefficient(index(fixed)) == 0
+    for qs, cols, internal, minors, dims in (
+        (moving, [(2,-2), (2,0), (2,2), (8,-2)], [4,0,-4,-4,4,-4],
+         [4,8,-52,-60,4,-4], [0,2,0,0,0,0]),
+        (extra, [(0,0), (4,-4)], [-2], [16], [2]),
+    ):
+        signed = [tuple(coefficient(p*q) for p in fixed) for q in qs]
+        assert signed == cols
+        M = matrix(GF(2), [[c//2 for c in col] for col in signed]).transpose()
+        for k, (i, j) in enumerate(combinations(range(len(qs)), 2)):
+            pair = qs[i], qs[j]
+            c = coefficient(index(pair))
+            assert c == internal[k]
+            d = coefficient(index(fixed + pair))
+            N = M.matrix_from_columns([i, j])
+            assert d == minors[k] and d % 8 == 4*int(N.det())
+            block = matrix(GF(2), 4, 4)
+            block[:2, 2:] = N
+            block[2:, :2] = N.transpose()
+            block[2, 3] = block[3, 2] = (c//2) % 2
+            assert 4 - block.rank() == dims[k]
+    print("Matrix examples, 27 direct coefficients including seven maximal minors")
+
+
+def rank_profiles():
+    """Enumerate all 2 by 3 arrays, all eight internal blocks and all subarrays."""
+    F = GF(2)
+    subsets = lambda n: [list(s) for j in range(n+1) for s in combinations(range(n), j)]
+    cases = squares = 0
+    for mask in range(64):
+        M = matrix(F, 2, 3, lambda i, j: (mask >> (3*i+j)) & 1)
+        for I in subsets(2):
+            for J in subsets(3):
+                a, b = len(I), len(J)
+                N = M.matrix_from_rows_and_columns(I, J)
+                H = N.right_kernel_matrix()
+                assert H.nrows() == b - N.rank()
+                for bits in range(8):
+                    B = matrix(F, 3, 3)
+                    for k, (i, j) in enumerate(combinations(range(3), 2)):
+                        B[i, j] = B[j, i] = (bits >> k) & 1
+                    C = B.matrix_from_rows_and_columns(J, J)
+                    D = matrix(F, a+b, a+b)
+                    if a and b:
+                        D[:a, a:] = N
+                        D[a:, :a] = N.transpose()
+                    if b:
+                        D[a:, a:] = C
+                    restricted = H * C * H.transpose()
+                    assert D.rank() == 2*N.rank() + restricted.rank()
+                    cases += 1
+                    if a == b:
+                        assert D.det() == N.det()
+                        squares += 1
+    assert (cases, squares) == (16384, 5120)
+    print("All 16384 block ranks and 5120 square-minor identities")
+
+
 LEFT = (101, 257, 317)
 RIGHT = (577, 557, 617)
 HELP = (233, 421, 181)
@@ -312,4 +379,6 @@ if __name__ == "__main__":
     print("Nine exact symbol ratios agree with squared lattice counts")
     example()
     verify_small_dimensions()
+    matrix_examples()
+    rank_profiles()
     check_four()

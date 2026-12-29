@@ -8,12 +8,18 @@ Theorem 1.1 constructs uniform binary linear codes by reading a single bit
 per coordinate with a common moving prime. It determines two separate
 minima in this model. Section 4 gives explicit primes for a Hamming code.
 Section 6 and Appendix A prove the arithmetic input in terms of negative
-twist ratios at conductor 431. The proofs require no other manuscript
-from this project.
+twist ratios at conductor 431.
+
+Section 7 reads a binary matrix and all its minors on the same primes.
+It gives a uniform Grassmannian law and a formula for the simultaneous
+2-Selmer dimensions, including the contribution from edges between
+moving vertices. Theorem 7.4 proves the full edge law with a common
+prime bound for fixed dimensions and progressions. The proofs require
+no other manuscript from this project.
 
 ## Verification and review
 
-The current PDF has 16 pages. The [metadata](metadata.json) pins the
+The current PDF has 19 pages. The [metadata](metadata.json) pins the
 edition and supplement. The following internal checks were performed by
 Codex on 29 December 2026.
 
@@ -42,28 +48,32 @@ Codex on 29 December 2026.
   existing 431 and universal-pool computations. They share inputs and
   mathematical reductions with the original code. The scripts do not
   independently prove the infinite statements.
-* **PDF-only reading.** A fresh isolated Codex reviewer received only
-  the 15-page PDF with SHA-256
-  `26107b5a08a46d01fc0c0d1382fe8a6e0751b89fead2d25812fdd1816e4fb727`
-  and the five reader questions. It had no research history or other
-  supplied files. It identified the contribution as one shared prime
-  with sharp separate costs, and the mechanism as a Selmer determinant,
-  matching expansion and a uniform column. It located the hardest step
-  in Theorem 6.1 and Appendix A. It identified the scope limits of
-  relative density, cost by number of primes and the open joint minimum.
-  It needed the supplement and cited sources to verify the computations
-  and asked for the Hilbert matrix and an explicit component map at two.
-  This was a communication test on the earlier edition.
-* **Revisions and build.** Added five explicit two-units with their
-  invertible pairing matrix, the class parity argument bounding its rank,
-  the cyclotomic component formula and the direction of rational
-  divisibility. Clarified the existence statement at 2h, availability
-  of all rows, closed subgroup and supplement filenames. Rechecked
-  these passages, compared the period sign to Kato's printed formula
-  and reran the expanded computations. The archive builds byte-for-byte
-  in a clean directory. The final log has no unresolved references,
-  citation or box warnings. Checked all rendered pages, the two tables,
-  the appendix displays and the 15 bibliography link targets.
+* **Several primes.** Checked the two orders of density limits and
+  the common-bound proof separately. The latter uses character
+  separation on the splitting field, principal generators with a
+  positive real embedding and the ninth moment over the cubic
+  integer lattice. The GP checks include the three generators at two
+  and a norm-one unit. The Sage checks include 27 direct coefficients,
+  16,384 block ranks and 5,120 determinant identities. Altering the
+  repeated-column coefficient from 8 to 12 in a test copy triggered
+  the expected assertion. The Selmer dimensions use Section 6.
+* **PDF-only reading.** A fresh isolated Codex reviewer received just
+  the 19-page PDF with SHA-256
+  `af1b9c85b8ee484ce401a9e299730164c3cf481d66c8717ea5a41d75100b5069`
+  and the five reader questions. It identified the separate coding
+  optima and the matrix and Selmer extension, explained matching
+  expansion and uniform adjacencies, and located the main difficulty
+  in Theorem 6.1 and Appendix A. It distinguished Lemma 7.3 from the
+  successive-prime argument and identified the fixed-size restriction
+  and the moving-block condition for twice the corank. It could not
+  check the cited normalizations or replay the supplement from the
+  article alone. It suggested a table comparing the conventions in
+  Kato with equation (7). Section A.6 gives that comparison in prose.
+  Checking those conventions remains a priority for specialist review.
+* **Build and layout.** The clean archive rebuild reproduced the PDF
+  byte for byte. There were no unresolved references, citation or box
+  warnings. Checked all rendered pages, the three tables, appendix
+  displays and all 19 bibliography link targets.
 
 The review is internal. There has been no independent replay, formal
 verification, external human review, submission or public deposit.
