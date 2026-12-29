@@ -28,7 +28,8 @@ infinite sequences of weights.
 
 The range includes **every weight below 794** and all
 \(4\cdot 2^R+2e\) for \(R\ge2,\ e=0,1\), by CG2.3.
-At weight 50 the unique admissible pair has sum valuation \(-4\).
+At weight 50 the unique admissible pair has sum valuation \(-4\)
+and exact Fourier congruence depth 20.
 
 This is an internal proof. The result uses the dyadic operator and
 block arguments of [BC1](BUZZARD_CALEGARI.md), [G2](GHOST_TWO.md),
@@ -690,6 +691,40 @@ Among the table rows of this parity the only opposite pair
 agreeing modulo \(8192\) consists of the first and fourth.
 Both have \(a_3\equiv4420\bmod8192\), with difference of
 valuation exactly 20.
+
+The exact congruence depth of the **entire Fourier series** is
+20. The following finite check also verifies the congruence
+without using the analytic Hecke estimate once the lines have
+been labelled. For a root \(\alpha\) of \(f_\sigma\), form the
+first column of
+\[
+ V \frac{f_\sigma(A_\sigma)-f_\sigma(\alpha)1}
+              {A_\sigma-\alpha1}.
+\]
+The fraction denotes the polynomial divided difference in two
+variables, evaluated without matrix inversion. The column is
+annihilated by \(T_3-\alpha\) by Cayley–Hamilton. The checker
+clears a common denominator of all its coefficient matrices.
+For each of the two indicated roots, a refined integer centre
+\(x\) in the same Hensel ball is supplied in the code. Put \(r\)
+equal to the valuation of the first cleared entry at \(x\).
+The code checks finiteness of \(r\), that all entries have
+valuation at least \(r\), and the strict Hensel test with
+\(v(f_\sigma(x))-v(f_\sigma'(x))\ge r+24\). Integral polynomial
+evaluation preserves this last precision. Dividing by the
+first entry therefore gives the normalized vector modulo
+\(2^{24}\), since the first basis element starts with \(q\)
+and the others start later.
+
+In the basis \(B^{12}AF_0^j\) the resulting coordinates are
+\[
+ (1,144,z,5566464,12582912,0,0,0,0,0,0),\qquad
+ z_+=4083200,\quad z_-=11423232 \pmod{2^{24}} .
+\]
+All basis series are integral. The only visible difference is
+\(7\cdot2^{20}\) in the third position, which contributes at
+\(q^3\). This proves congruence at every index and failure one
+bit higher.
 
 Finally the [signed trace procedure of BP2](L_INVARIANTS_TWO.md#finite-controls-and-review)
 uses [the same determinant routine](check_l_invariants_two.py)

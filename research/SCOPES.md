@@ -123615,7 +123615,7 @@ Tracked obligations from the catalogue:
 
 [Conti–Gräf at two below 794 and in two infinite weight sequences](arithmetic/CONTI_GRAF_TWO.md)
 
-**Exact scope:** CG2.3. All admissible lines for 2<k<794 and k=4·2^R+2e with R≥2 and e=0,1. All Hecke fields split completely at two in the latter sequences and at 50. At 50 the unique admissible pair has sum valuation −4 and a₃≡4420 modulo 8192. At 398 each sign has 11 rational local lines out of 17 and a single global orbit, so complete splitting fails.
+**Exact scope:** CG2.3. All admissible lines for 2<k<794 and k=4·2^R+2e with R≥2 and e=0,1. All Hecke fields split completely at two in the latter sequences and at 50. At 50 the unique admissible pair has sum valuation −4 and exact Fourier congruence depth 20 with a₃≡4420 modulo 8192. At 398 each sign has 11 rational local lines out of 17 and a single global orbit, so complete splitting fails.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

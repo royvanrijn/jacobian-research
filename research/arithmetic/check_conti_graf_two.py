@@ -3,7 +3,7 @@ CPython 3.12.3, python-flint 0.9.0. All calculations are exact.
 """
 from fractions import Fraction
 from itertools import combinations
-from math import comb, factorial
+from math import comb, factorial, inf, lcm
 
 from flint import fmpq, fmpq_mat, fmpz_mat, fmpz_poly, nmod_poly
 
@@ -27,7 +27,7 @@ def certify(poly, data):
         check(v(a[0]-b[0]) < 25, "overlap")
 
 
-def polynomials(K):
+def restrictions(K):
     # Weight 4K+2, unscaled B^K A F^j. G2 in 4F for U, KR1's q series for T3.
     mat = [[entry(i, j, Poly(K), 1)[0]*fmpq(4)**(i-j)
             for j in range(1, K)] for i in range(1, K)]
@@ -43,14 +43,38 @@ def polynomials(K):
         check(V*A == T*V, "T3 restriction")
         p = A.charpoly()
         check(all(x.denominator == 1 for x in p.coeffs()), "T3 denominator")
-        yield fmpz_poly([int(x) for x in p.coeffs()])
+        yield V, A, fmpz_poly([int(x) for x in p.coeffs()])
+
+
+def coordinates(V, A, p, x):
+    # Apply p(T)/(T-root) to a basis vector, in polynomial form over Z.
+    size = V.ncols()
+    matrices = [V]
+    for j in range(size-1, 0, -1):
+        matrices.append(matrices[-1]*A+p[j]*V)
+    den = lcm(*(int(B.numer_denom()[1]) for B in matrices))
+    integers = [B*den for B in matrices]
+    check(all(t.denominator == 1 for B in integers for t in B.entries()), "clearing")
+    U = [fmpz_poly([int(B[i, 0]) for B in reversed(integers)]) for i in range(11)]
+    w = v(p.derivative()(x))
+    values = [int(f(x)) for f in U]
+    r = v(values[0])
+    check(r < inf and v(p(x)) > 2*w and v(p(x))-w >= r+24 and min(map(v, values)) == r,
+          "normalized vector precision")
+    inv = pow(values[0] >> r, -1, 2**24)
+    return [((y >> r)*inv) % 2**24 for y in values]
 
 
 def split():
     even = []
-    for sign, p in zip((1, -1), polynomials(12), strict=True):
+    vectors = []
+    centres = [3067606124274732646792190566046367790151987845702496580,
+               4364326206597277289826807411118518403558125317647118660]
+    for sign, (V, A, p), centre in zip((1, -1), restrictions(12), centres, strict=True):
         data = ROOTS[sign]
         certify(p, data)
+        check(centre % 2**25 == data[0][0], "refined root")
+        vectors.append(coordinates(V, A, p, centre))
         print(f"U sign {sign:+}, T3 polynomial {p}")
         if sign == 1:
             try:
@@ -64,6 +88,10 @@ def split():
     check(pairs == [(20853060, 11415876)], "deep pair", pairs)
     x, y = pairs[0]
     check(x % 8192 == y % 8192 == 4420 and v(x-y) == 20, "T3 comparison")
+    check(vectors == [[1, 144, z, 5566464, 12582912] + [0]*6 for z in (4083200, 11423232)],
+          "Fourier coordinates", vectors)
+    check(min(v(a-b) for a, b in zip(*vectors)) == 20, "full congruence depth")
+    print("Full weight-50 Fourier congruence has exact depth 20")
     print("Both split, T3 = 4420 mod 8192 on the deep pair, difference valuation 20")
 
 
@@ -111,7 +139,7 @@ def signed_units():
 def double():
     # A T3 test of (10) at a double valuation with p > E and two rational lines.
     check(thresholds(99, 1, 32)[:3] == [69, 69, 63], "weight 398 depths")
-    f, g = polynomials(99)
+    f, g = (p for _, _, p in restrictions(99))
     check(f.degree() == g.degree() == 17, "weight 398 dimensions")
     x = fmpz_poly([0, 1])
     def count_local(poly, depth=0):

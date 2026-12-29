@@ -185175,7 +185175,7 @@
           "scope": "CG2. For trivial-character level-two newforms of weight k>2 with L=−v₂(ℒ_f)>floor(log₂(k−2))+5 of multiplicity one or two within the sign, there is exactly one opposite-sign newform satisfying the predicted cancellation and Hecke congruence modulo 2^(L+1). No splitting hypothesis needed. Also covers simple unit residues in larger groups by CG2.1.",
           "canonical_source": "arithmetic/CONTI_GRAF_TWO.md",
           "checker": "arithmetic/check_conti_graf_two.py",
-          "artifact_hash": "sha256:da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "artifact_hash": "sha256:d9e02feb3abb33edcd93053d2eac97de1db49f4b4e6af4ecbe9df92721c82075",
           "evidence": [
             "arithmetic/check_conti_graf_two.py",
             "arithmetic/check_krw_two.py",
@@ -185191,7 +185191,7 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_TWO.md",
-              "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+              "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
               "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
             }
           ],
@@ -185201,10 +185201,10 @@
           "id": "ARITH-CONTI-GRAF-TWO-WEIGHTS",
           "title": "Conti–Gräf at two below 794 and in two infinite weight sequences",
           "state": "proved",
-          "scope": "CG2.3. All admissible lines for 2<k<794 and k=4·2^R+2e with R≥2 and e=0,1. All Hecke fields split completely at two in the latter sequences and at 50. At 50 the unique admissible pair has sum valuation −4 and a₃≡4420 modulo 8192. At 398 each sign has 11 rational local lines out of 17 and a single global orbit, so complete splitting fails.",
+          "scope": "CG2.3. All admissible lines for 2<k<794 and k=4·2^R+2e with R≥2 and e=0,1. All Hecke fields split completely at two in the latter sequences and at 50. At 50 the unique admissible pair has sum valuation −4 and exact Fourier congruence depth 20 with a₃≡4420 modulo 8192. At 398 each sign has 11 rational local lines out of 17 and a single global orbit, so complete splitting fails.",
           "canonical_source": "arithmetic/CONTI_GRAF_TWO.md",
           "checker": "arithmetic/check_conti_graf_two.py",
-          "artifact_hash": "sha256:da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "artifact_hash": "sha256:d9e02feb3abb33edcd93053d2eac97de1db49f4b4e6af4ecbe9df92721c82075",
           "evidence": [
             "arithmetic/check_conti_graf_two.py",
             "arithmetic/check_krw_two.py",
@@ -185220,7 +185220,7 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_TWO.md",
-              "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+              "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
               "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
             }
           ],
@@ -557120,7 +557120,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
             "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
           }
         ],
@@ -557138,7 +557138,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
             "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
           }
         ],
@@ -557147,7 +557147,7 @@
       {
         "id": "EVIDENCE-ARITH-CONTI-GRAF-TWO",
         "title": "Weight 50 and 398 splitting and comparison checks",
-        "scope": "Exact U₂ restrictions and T₃ tests. At 50 all five roots lift over Q₂, with scaled deep invariants 44401 and 38287 modulo 65536. At 398 both degree-17 polynomials are irreducible modulo 421 with eleven rational roots over Q₂ each. There are exactly two cross differences of valuation ≥72, both of valuation 79.",
+        "scope": "Exact U₂ restrictions and T₃ tests. At 50 all five roots lift over Q₂. The deep pair agrees exactly to depth 20 in the full Fourier lattice, with scaled deep invariants 44401 and 38287 modulo 65536. At 398 both degree-17 polynomials are irreducible modulo 421 with eleven rational roots over Q₂ each. There are exactly two cross differences of valuation ≥72, both of valuation 79.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "internal",
@@ -557156,13 +557156,13 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
             "locator": "Weight 50 and exact controls and the degree-17 difference resultant at 398"
           },
           {
             "path": "arithmetic/check_conti_graf_two.py",
-            "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
-            "locator": "polynomials, split, signed_units and double"
+            "sha256": "d9e02feb3abb33edcd93053d2eac97de1db49f4b4e6af4ecbe9df92721c82075",
+            "locator": "restrictions, coordinates, split, signed_units and double"
           },
           {
             "path": "arithmetic/check_krw_two.py",
@@ -557194,7 +557194,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
             "locator": "Remaining scope and CG2.1"
           }
         ],
@@ -557213,12 +557213,12 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
             "locator": "CG2 and CG2.1–CG2.3"
           },
           {
             "path": "arithmetic/check_conti_graf_two.py",
-            "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+            "sha256": "d9e02feb3abb33edcd93053d2eac97de1db49f4b4e6af4ecbe9df92721c82075",
             "locator": "All controls"
           }
         ],
@@ -861564,7 +861564,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
           "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
         }
       },
@@ -861583,7 +861583,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
           "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
         }
       },
@@ -861603,7 +861603,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
           "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
         }
       },
@@ -861623,7 +861623,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
           "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
         }
       },
@@ -1387285,7 +1387285,7 @@
         },
         {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "cd72ef0f0576af9b13a8f97ef01a1b07538504e62d3ff2078b1b5c15e366adb7",
+          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
           "role": "proof",
           "claims": [
             "ARITH-CONTI-GRAF-TWO",
@@ -1387329,7 +1387329,7 @@
             {
               "locator": "Lemma CG2.1 (Precision on a branch).",
               "kind": "lemma",
-              "line": 154,
+              "line": 155,
               "title": "Lemma CG2.1 (Precision on a branch).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-BRANCH"
@@ -1387339,7 +1387339,7 @@
             {
               "locator": "Lemma CG2.2 (Two digits on the left block).",
               "kind": "lemma",
-              "line": 340,
+              "line": 341,
               "title": "Lemma CG2.2 (Two digits on the left block).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-BLOCK"
@@ -1387349,7 +1387349,7 @@
             {
               "locator": "Corollary CG2.3 (A range and two infinite sequences).",
               "kind": "corollary",
-              "line": 574,
+              "line": 575,
               "title": "Corollary CG2.3 (A range and two infinite sequences).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-WEIGHTS"
@@ -1387361,7 +1387361,7 @@
         },
         {
           "path": "arithmetic/check_conti_graf_two.py",
-          "sha256": "da93c0a8d082ce9fb08f2f78f22f0a5e4725e4efa0d70d880946622181852f62",
+          "sha256": "d9e02feb3abb33edcd93053d2eac97de1db49f4b4e6af4ecbe9df92721c82075",
           "role": "evidence",
           "claims": [
             "EVIDENCE-ARITH-CONTI-GRAF-TWO",
