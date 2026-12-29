@@ -189284,6 +189284,104 @@
             }
           ],
           "verification_note": "Internal CPython 3.12.3 integer enumeration for P2 and the twelfth Fourier coefficient, and internal written proof review. No effective threshold or conclusion for a prescribed adapted small cover. The weighted model does not resolve Lehmer nonvanishing."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-SHARING",
+          "title": "Four adapted E8 covers force common vector multiplicities to be uniform",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 12, at most four specified unshifted covers with C=J suffice. Arbitrary block weights, even separate in each cover, inducing the same normalized weight on each vector across these covers give a constant on X_p. Preserving mass gives the original shell. The real orthogonality graph is connected.",
+          "canonical_source": "arithmetic/LEHMER_E8_SHARING.md",
+          "checker": "arithmetic/check_lehmer_e8_sharing.py",
+          "artifact_hash": "sha256:3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+          "evidence": [
+            "arithmetic/check_lehmer_e8_sharing.py",
+            "arithmetic/check_lehmer_e8_pairs.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "locator": "J1, the four moves and the dyadic lattice chain"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_sharing.py",
+              "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+              "locator": "generators, all seven target permutations"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_pairs.py",
+              "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+              "locator": "vectors, shell and dot"
+            }
+          ],
+          "verification_note": "Internal written argument and integer certificate for the seven even Weyl products. Existence of a common weighted 8-design at fixed mass is equivalent to τ(p)=0. No claim of nonvanishing."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-ADAPTED",
+          "title": "Simultaneous weighted compatibility in bases adapted to a D4 splitting",
+          "state": "proved",
+          "scope": "For fixed C at each odd prime and fixed splitting, all p² graph cosets sample any fixed finite list of uniformly bounded tests to fixed positive tolerance outside O(1/p) of adapted bases. For sufficiently large primes P4 therefore holds simultaneously in these families and both larger covers in a fraction 1−O(1/p) of adapted bases.",
+          "canonical_source": "arithmetic/LEHMER_E8_SHARING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "locator": "J4, projective marginals and the mixed average"
+            }
+          ],
+          "verification_note": "Internal written proof of the sampling estimate, using the weighted construction of P4. The conclusion allows the vector multiplicities to depend on the cover and does not specify the four bases of J1."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-REPEATED-PAIRS",
+          "title": "Branch asymmetry of balanced pairs with identical incidence rows",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 24, excluding unit multiples, equal rows in the full Gaussian family give 384(p+1) eligible balanced vectors per E3 type. Each has four orthogonal partners. Type zero has no partners at either ±p, while type one has eight at each. For arbitrary second vectors the distinct pair count at +p over nonproducts differs by 3072(p²−1) between first-vector types.",
+          "canonical_source": "arithmetic/LEHMER_E8_SHARING.md",
+          "checker": "arithmetic/check_lehmer_e8_sharing.py",
+          "artifact_hash": "sha256:3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+          "evidence": [
+            "arithmetic/check_lehmer_e8_sharing.py",
+            "arithmetic/check_lehmer_e8_pairs.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "locator": "J5, the compression table, scalar graphs and E3 identification"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_sharing.py",
+              "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+              "locator": "planes, lines, balanced, branch and repeated"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_pairs.py",
+              "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+              "locator": "vectors, shell and dot"
+            }
+          ],
+          "verification_note": "Internal integer and fraction enumeration on 60 root orbits and written argument. Shell controls at 7, 11 and 23 check examples only. Repeated pairs do not determine the octic sum."
         }
       ],
       "open_questions": [
@@ -191258,7 +191356,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -191721,7 +191819,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Survival on compact type is equivalent to a two-node intersection test on stable genus-five curves with six marks. The rank comparison remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. Same-block pair counts differ between covers. For sufficiently large primes P4 preserves the specified branch and pure angular counts in a weighted 8-design on actual blocks, with possible changes to individual vector multiplicities. Lehmer nonvanishing remains open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W33 gives the local pure braid classification. W32, W34 and W35 exclude smooth jumps for specified doubled, triangular and crossed limits after boundary saturation. Arbitrary attachments and other products remain unresolved.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -562808,16 +562906,21 @@
             "path": "arithmetic/LEHMER_E8_PAIRS.md",
             "sha256": "7e1854fed7ca443a2c8c6bda27251867263e53e5b769a2e621278ef76a798fff",
             "locator": "P3–P4 and the uniform vector multiplicity question"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J1, J4–J5 and the uniform octic sum"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the other blocks using shared vectors or exact integer constraints beyond P4."
+        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the nonproducts. J1 forces common vector weights to be uniform for four covers. J5 handles repeated balanced lines. Control pairs on distinct lines in nonproducts."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -562853,11 +562956,16 @@
             "path": "arithmetic/LEHMER_E8_PAIRS.md",
             "sha256": "7e1854fed7ca443a2c8c6bda27251867263e53e5b769a2e621278ef76a798fff",
             "locator": "P1–P6 and the integer checks"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J1–J5 and the finite checks"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities. Check (4), the scalar term in (6), the divided changes in (8) and the passage to conditional densities. Replay the p=3 covers and twelfth coefficient. Check (5) and the uniform lower bound used in (6)."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities. Check (4), the scalar term in (6), the divided changes in (8) and the passage to conditional densities. Replay the p=3 covers and twelfth coefficient. Check (5) and the uniform lower bound used in (6). Check the four rotations, stabilizer approximation and mixed variance. Replay the seven Weyl products, compression table and the 7, 11 and 23 controls."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -567135,6 +567243,86 @@
             "path": "../unpublished/universal-binary-codes/main.tex",
             "sha256": "6c42b4ae10c0a640ac31a3916cedb61c8dfa1dc39cd3adf845ae1c06abe94c01",
             "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-KNESER-APPROX",
+        "title": "Starke Approximation in algebraischen Gruppen I",
+        "scope": "Strong approximation off infinity and two for the simply connected classical group of type B₃ over Q attached to a nondegenerate seven-space isotropic at two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J1, Reaching a pure vector — M. Kneser, J. reine angew. Math. 218 (1965), Satz 2 and (1.2)–(1.4), p. 191."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-SPIN",
+        "title": "Lecture Notes on Quadratic Forms and their Arithmetic",
+        "scope": "Image of Spin as the kernel of the product-of-norms square class, and the restricted product formulation of strong approximation for the rank seven complement isotropic at two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J1, spinor corrections and the restricted product — R. Schulze-Pillot, §§9.1–9.2, Definition 9.9, Lemma 9.10, Theorem 9.15 and Remark 9.16."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+        "title": "Identical rows in the Gaussian family",
+        "scope": "For primes p ≡ 3 mod 4 greater than eight, Gaussian lines with multiple unit orbits carry 2, 3 or 6 orbits. Their counts are respectively 360, 320, 30 times p+1. In the full I-stable family equality of rows is equality of these lines.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J2, the table and Gaussian plane reduction"
+          },
+          {
+            "path": "arithmetic/check_lehmer_e8_sharing.py",
+            "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+            "locator": "planes and lines"
+          },
+          {
+            "path": "arithmetic/check_lehmer_e8_pairs.py",
+            "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+            "locator": "vectors, shell and dot"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LEHMER-E8-BALANCED-SIGNS",
+        "title": "Two-angle angular sums and balanced branch signs",
+        "scope": "For p ≡ 3 mod 4 the pure and balanced pair sum of P₆ and P₈ in each Gaussian product has the nine entries of J3. At p ≡ 7 mod 8 the 192 balanced vectors in each product have one E3 type determined by the two permutation signs. Pure polynomial moments agree on the signs through degree eleven.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_SHARING.md",
+            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "locator": "J3, the angular matrix and sign formula"
           }
         ]
       }
@@ -873725,6 +873913,92 @@
           "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
         },
         "assessment": "Apply the two-variable estimate after fixing all but the endpoints of one moving edge. The other weights separate, and finite sign expansion gives the law."
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-SHARING",
+        "premises": [
+          "EXT-ARITH-LEHMER-DAVIDSON",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-E8-INCIDENCE",
+          "ARITH-LEHMER-E8-SLICES",
+          "EXT-ARITH-LEHMER-FOUR-SQUARES",
+          "EXT-ARITH-LEHMER-KNESER-APPROX",
+          "EXT-ARITH-LEHMER-SPIN"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-SHARING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "locator": "J1, the skew operators, root permutations, strong approximation on the stabilizer, index-two neighbors and the two glue cycles"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-GAUSSIAN-LINES",
+        "premises": [
+          "EXT-ARITH-LEHMER-DAVIDSON",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-E8-MIXED-PAIRS"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "locator": "J2, the index bound, two-dimensional Hermitian reduction and root plane enumeration"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-BALANCED-SIGNS",
+        "premises": [
+          "ARITH-LEHMER-E8-INCIDENCE",
+          "ARITH-LEHMER-E8-MIXED-PAIRS",
+          "ARITH-LEHMER-E8-GAUSSIAN-LINES"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-BALANCED-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "locator": "J3, diagonal glue, the three eight-vector frames, the quaternion orbit and the alternating polynomial"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-ADAPTED",
+        "premises": [
+          "EXT-ARITH-LEHMER-DAVIDSON",
+          "ARITH-LEHMER-E8-MIXED-PAIRS",
+          "ARITH-LEHMER-E8-WEIGHTED-PAIRS",
+          "ARITH-LEHMER-E8-ROTATIONS",
+          "ARITH-LEHMER-E8-SAMPLING"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-ADAPTED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "locator": "J4, determinant coordinates, incidence on projective flats, two-sided translations, and the Gram construction of P4"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-REPEATED-PAIRS",
+        "premises": [
+          "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+          "ARITH-LEHMER-E8-BALANCED-SIGNS",
+          "ARITH-LEHMER-E8-INCIDENCE"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-REPEATED-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "locator": "J5, determinant and trace table, splitting of the characteristic polynomial, 64 graph planes and branch signs"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1025564,6 +1025838,17 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-DAVIDSON"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "locator": "J1–J4, Propositions 8–10",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LEHMER-E8-SHARING",
+                "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+                "ARITH-LEHMER-E8-BALANCED-SIGNS",
+                "ARITH-LEHMER-E8-ADAPTED"
+              ]
             }
           ]
         },
@@ -1025730,6 +1026015,91 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-SELMER-PROFILES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-KNESER-APPROX",
+          "title": "Starke Approximation in algebraischen Gruppen I",
+          "citation": "M. Kneser, J. reine angew. Math. 218 (1965), Satz 2 and (1.2)–(1.4), p. 191.",
+          "urls": [
+            "https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0218/PPN243919689_0218.pdf#page=196"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Strong approximation off infinity and two for the simply connected classical group of type B₃ over Q attached to a nondegenerate seven-space isotropic at two.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "locator": "J1, Reaching a pure vector — M. Kneser, J. reine angew. Math. 218 (1965), Satz 2 and (1.2)–(1.4), p. 191.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-KNESER-APPROX"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-SPIN",
+          "title": "Lecture Notes on Quadratic Forms and their Arithmetic",
+          "citation": "R. Schulze-Pillot, §§9.1–9.2, Definition 9.9, Lemma 9.10, Theorem 9.15 and Remark 9.16.",
+          "urls": [
+            "https://www.math.uni-sb.de/ag/schulze/rsp_lecturenotes_quadraticforms.pdf#page=133",
+            "https://www.math.uni-sb.de/ag/schulze/rsp_lecturenotes_quadraticforms.pdf#page=134"
+          ],
+          "verification": "source_read",
+          "resource_type": "reference",
+          "verification_basis": "Image of Spin as the kernel of the product-of-norms square class, and the restricted product formulation of strong approximation for the rank seven complement isotropic at two.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "locator": "J1, spinor corrections and the restricted product — R. Schulze-Pillot, §§9.1–9.2, Definition 9.9, Lemma 9.10, Theorem 9.15 and Remark 9.16.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-SPIN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-MOORHOUSE",
+          "title": "Root Lattice Constructions of Ovoids",
+          "citation": "G. E. Moorhouse, §2, pp. 2–3.",
+          "urls": [
+            "https://ericmoorhouse.org/pub/deinze.pdf#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Description of the binary ovoids of Conway, Kleidman and Wilson. The one-pair property used here already follows from the root labelling in P4.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "locator": "G. E. Moorhouse, §2, pp. 2–3.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-E8-SHARING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-DERAUX",
+          "title": "Volumes of 3-ball quotients as intersection numbers",
+          "citation": "M. Deraux, Figure 12, p. 40.",
+          "urls": [
+            "https://www-fourier.univ-grenoble-alpes.fr/~deraux/recherche/chl3d_2.pdf#page=40"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The three mirror intersection counts for G31 agree with the plane counts. The proof enumerates planes directly.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_SHARING.md",
+              "locator": "M. Deraux, Figure 12, p. 40.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-E8-GAUSSIAN-LINES"
               ]
             }
           ]
@@ -1406496,6 +1406866,116 @@
           ],
           "gaps": [],
           "explanation": "The companion yields a rectangular leading term, a pole estimate, and a sharp partial degree bound for primitives. The critical curve and finite jets reduce a fixed coefficient space to linear equations. The uniform bound is still tracked by PlaneSublinearCoordinateRank."
+        },
+        {
+          "path": "arithmetic/LEHMER_E8_SHARING.md",
+          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-E8-SHARING",
+            "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+            "ARITH-LEHMER-E8-BALANCED-SIGNS",
+            "ARITH-LEHMER-E8-ADAPTED",
+            "ARITH-LEHMER-E8-REPEATED-PAIRS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-DAVIDSON",
+            "EXT-ARITH-LEHMER-KNESER-APPROX",
+            "EXT-ARITH-LEHMER-SPIN",
+            "EXT-ARITH-LEHMER-FOUR-SQUARES",
+            "ARITH-LEHMER-E8-GLUE",
+            "ARITH-LEHMER-E8-INCIDENCE",
+            "ARITH-LEHMER-E8-SLICES",
+            "ARITH-LEHMER-E8-MIXED-PAIRS",
+            "ARITH-LEHMER-E8-WEIGHTED-PAIRS",
+            "ARITH-LEHMER-E8-ROTATIONS",
+            "ARITH-LEHMER-E8-SAMPLING"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem J1 (Rigidity of common multiplicities).",
+              "kind": "theorem",
+              "line": 37,
+              "title": "Theorem J1 (Rigidity of common multiplicities).",
+              "nodes": [
+                "ARITH-LEHMER-E8-SHARING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition J2 (Coincidences on Gaussian lines).",
+              "kind": "proposition",
+              "line": 326,
+              "title": "Proposition J2 (Coincidences on Gaussian lines).",
+              "nodes": [
+                "ARITH-LEHMER-E8-GAUSSIAN-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition J3 (Balanced angles and branch signs).",
+              "kind": "proposition",
+              "line": 409,
+              "title": "Proposition J3 (Balanced angles and branch signs).",
+              "nodes": [
+                "ARITH-LEHMER-E8-BALANCED-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem J4 (Adapted sampling).",
+              "kind": "theorem",
+              "line": 595,
+              "title": "Theorem J4 (Adapted sampling).",
+              "nodes": [
+                "ARITH-LEHMER-E8-ADAPTED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition J5 (Balanced pairs with the same row).",
+              "kind": "proposition",
+              "line": 797,
+              "title": "Proposition J5 (Balanced pairs with the same row).",
+              "nodes": [
+                "ARITH-LEHMER-E8-REPEATED-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (uniform octic sum).",
+              "kind": "open question",
+              "line": 936,
+              "title": "Open question (uniform octic sum).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rigidity of common vector weights across four covers, adapted sampling and labelled pairs sharing Gaussian lines."
+        },
+        {
+          "path": "arithmetic/check_lehmer_e8_sharing.py",
+          "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-E8-SHARING",
+            "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+            "ARITH-LEHMER-E8-BALANCED-SIGNS",
+            "ARITH-LEHMER-E8-REPEATED-PAIRS"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-E8-SLICES",
+            "ARITH-LEHMER-E8-INCIDENCE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Root permutations, complex planes and compression spectra, pure and balanced angle counts, and Gaussian lines on actual shells."
         }
       ]
     },
