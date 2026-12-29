@@ -244,6 +244,232 @@ are \(2^{\dim C}\) and \(2^{\dim R'}\), as the tower formula cancels
 the same extension degree before and after squaring. This
 gives \(\dim R'\ge\dim C-3-m\). \(\square\)
 
+### Propagation at finite level
+
+**Lemma (Finite level growth and full support).**
+Let \((H,\mathfrak m)\) be a complete Noetherian local ring
+of dimension \(e\), with \(D=H_{\rm red}\) a domain. Assume
+\(H\) is a local algebra over a complete mixed characteristic
+DVR \(\mathcal L\) with the same residue field and uniformizer
+\(\pi\) nonzero in \(D\). Fix a quotient \(H/I\) and a nonzero
+finite \(H/I\)-module \(C\) of dimension \(p\).
+
+Let \(M_n\) be finite \(H\)-modules with \(r\ge1\) commuting
+\(H\)-linear operators. Write \(J\) for the ideal they
+generate in the commuting action algebra. Suppose
+
+* \(M_n/JM_n=C\) as \(H\)-modules and \(J^a M_n\subset I M_n\)
+  for some fixed \(a\ge1\),
+* for each \(q\), for all sufficiently large \(n\), the layers
+  \(J^j M_n/J^{j+1}M_n\) are sums of \(\binom{j+r-1}{r-1}\)
+  copies of \(C\) as \(H\)-modules for \(0\le j\le q\).
+
+If \(p+r\ge e\), the support of \(C\) is all of \(\operatorname{Spec}(H/I)\).
+
+*Proof.* The first condition bounds the number of generators of \(M_n\)
+independently of \(n\). Modulo \(\mathfrak m\) take the monomials of
+degree less than \(a\) on lifts of generators of \(C\). Write \(w\)
+for a common bound.
+
+For large \(q\) choose \(n\) large enough for the asserted layers.
+We claim that \(\ell_H(M_n/\mathfrak m^q M_n)\gg q^e\) uniformly
+for these \(n\). This is (Len) in [Lemma 11.4](../../unpublished/watkins/main.tex).
+
+There is one constant \(c\ge1\) for all these layers.
+For any extension \(P\subset W\) with quotient a sum of
+copies of \(C\),
+\[
+         P\cap\mathfrak m^b W\subset\mathfrak m^{b-c}P
+                          \quad(b\ge c).
+\]
+As in [FM (19)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=38), lift a fixed free presentation of \(C\)
+in that many copies to \(W\). An element on the left is,
+modulo \(\mathfrak m^b P\), the lift of a relation in
+\(\mathfrak m^b\) times the free module. Artin–Rees for
+the fixed relation module gives the assertion, with the same
+constant on direct sums. Iterating with \(W=J^j M_n\) and
+\(P=J^{j+1}M_n\) gives
+\[
+      J^jM_n\cap\mathfrak m^q M_n
+               \subset\mathfrak m^{q-cj} J^jM_n\qquad(cj\le q).
+\]
+Thus for \(j\le q/(2c)\) each copy contributes at least
+\(\ell_H(C/\mathfrak m^{\lfloor q/2\rfloor} C)\gg q^p\)
+by Hilbert–Samuel. There are \(\gg q^r\) copies, proving (Len).
+
+**A missing component would cost one power.**
+Suppose \(x\in H\) kills \(C\) but is not nilpotent modulo \(I\).
+Then \(xM_n\subset JM_n\), so \(x^aM_n\subset IM_n\).
+On \(w\) generators express this action by a matrix with
+entries in \(I\). Subtracting it from \(x^r\) times the
+identity and taking the determinant gives
+\[
+     f_n M_n=0,\qquad f_n\equiv x^{aw}\pmod I .
+\]
+The images of \(f_n\) in the domain \(D=H_{\rm red}\) stay
+outside one fixed power of its maximal ideal by Krull intersection
+in \((H/I)_{\rm red}\). We show uniformly that
+\[
+                  \ell_H(H/(f_n,\mathfrak m^q))=O(q^{e-1}).
+\]
+It suffices to do this in \(D\), by filtering by powers of
+the nilradical, whose successive layers are fixed finite
+\(D\)-modules. By completeness, parameters modulo \(\pi\)
+make \(D\) finite over \(P=\mathcal L[[y_1,\ldots,y_{e-1}]]\).
+The map is injective by dimension. The order at the maximal
+ideal of \(P\) is a valuation since its graded ring is
+polynomial. Extend it to a normal closure of the fraction
+field extension. Under each embedding of \(D\) this valuation
+is centred at its maximal ideal by finiteness. Its values
+on the \(f_n\) are bounded above. Indeed the valuation ideals
+of increasing integral order have zero intersection, so lie
+eventually in any fixed maximal ideal power by completeness.
+To see this, their images stabilize at each depth by finite
+length. A nonzero stable image would lift through the stable
+images to a nonzero element in the intersection since ideals
+are closed.
+
+Thus the field norms of the \(f_n\) have bounded order in \(P\).
+Each norm belongs to \(f_nD\) by the characteristic polynomial
+and normality of \(P\). In the polynomial graded ring one
+nonzero initial form of bounded degree leaves only \(O(q^{e-1})\)
+monomials through degree \(q\), by division by its leading
+monomial. A fixed generating set of \(D\) over \(P\) gives
+the bound since \(\mathfrak m_P^qD\subset\mathfrak m^qD\). Applied to
+\(w\) generators it contradicts (Len). \(\square\)
+
+**Proposition (Propagation in the special fibre).**
+Over a totally real solvable field of even degree split
+completely at two, use the global pseudo-ring with our residue,
+inverse cyclotomic determinant and fixed allowed set.
+Let a potentially pro-modular characteristic-two curve have
+non-virtually-solvable generic image and finite images at
+the allowed odd places. Every irreducible closed locus in
+the special fibre containing it is potentially pro-modular.
+
+*Proof.* This concerns the direct support step. We derive
+the characteristic-two case of FM Theorem 5.1 from the
+[finite stages through (18)](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=37) using
+the preceding lemma. The appeal to FM Theorem 1.1 at
+characteristic-zero points still carries that theorem's
+proof dependencies.
+
+**The old quotient.**
+By FM Lemmas 3.9 and 4.6 pass to a solvable totally real
+Galois extension split at two where the curve is supported
+at Iwahori level at the allowed odd places and hyperspecial
+elsewhere away from two. Arrange that the curve is trivial
+at those odd places, the residue sizes are one modulo four
+and the entire restricted locus has unipotent inertia there.
+Write \(d\) for the new degree, \(u\) for the number of such
+places and \(s=2d+u\). Nonvirtual solvability persists.
+
+Use FM Lemma 3.4 at the restricted curve. Adjoin a variable
+mapping to a uniformizer of its normalization and complete at
+the resulting prime. The coefficient ring \(\mathcal L\) is
+a complete DVR with uniformizer \(\pi\) and Laurent series
+residue field. Allow the finite extensions there, including
+\(i^2=-1\) in the coefficients. Take independent frames at
+the \(s\) places. Let \(R_0\) be the old global ring in the
+special fibre with fixed determinant and unipotent bad
+inertia. This is \(R_i^f/\pi=R_1^f/\pi\) in FM, since
+\(i+i^{-1}\) and \(2\) agree there. We seek full support
+over \(R_0\).
+
+**The finite inputs.**
+Use FM Lemmas 5.2–3 for \(h\) auxiliary primes at depth \(n\),
+with regular semisimple curve Frobenius. Write \(H=B_i\)
+for the product of the framed local rings with \(2h+1\)
+variables adjoined. At the odd places the inertia eigenvalues
+are \(i,-i\) and the Frobenius determinant is free.
+By FM Proposition 3.10(1) and (13)–(14),
+\[
+  H\twoheadrightarrow R_{i,n}\twoheadrightarrow R_0,\qquad
+  e=\dim H=8d+4u+2h+2 .
+\]
+Here \(R_{i,n}\) permits auxiliary ramification and allows the
+determinant to vary subject to its prescribed values at real
+and dyadic places and on bad inertia. Fix the composite independently
+of \(n\) by FM Lemma 5.2, last assertion. Lift the same old
+generators and take the additional ones in the kernel of the
+old quotient. Crucially, FM Proposition 3.10(1) gives a domain
+\(H_{\rm red}\) in which \(\pi\ne0\), even though \(H\)
+itself may have nilpotents.
+
+Let \(N_n\) be the fixed-determinant block module of type
+\(i\) at auxiliary ratio level as in FM §5.2.
+Use FM Lemma 4.5(1)–(2) and (15)–(18). It is finite over
+\(R_{i,n}^f\), flat over \(\mathcal L[(\mathbf Z/2^n)^h]\) for
+the diamonds \(U_j=1+V_j\), with
+\[
+  U_j^2-T(\tau_j)U_j+1=0,\qquad
+  N_n/(\pi,V_1,\ldots,V_h)N_n=C .
+\]
+Here \(T\) is the untwisted trace, \(\tau_j\) the corresponding
+auxiliary inertia element and \(C\) the fixed sum of \(2^h\)
+copies of the old residue module. The identification respects
+the old action by FM (16), p. 37. Hence \(C\)
+is fixed as an \(H\)-module.
+Congruence of tame characters identifies this with the sum for
+type \(1\). Thus \(C\ne0\) and \(p=\dim\operatorname{Supp} C\ge
+2d+4s-1\) as in (17). Indeed the old curve is supported.
+The [tree bound](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component) gives dimension at least \(2d\) on a
+special-fibre component through it. In FM Lemma 3.4 adjoining
+the variable adds one, and localization at the graph prime
+loses one by catenarity since its quotient has dimension one.
+Completion preserves dimension. Independent frames add \(4s-1\)
+at the absolutely irreducible curve.
+
+**Twist before counting.**
+With \(b=h-2d+2\) use the character quotient
+\(A_n=(\mathbf Z/2^{a_n})^b\) of FM Lemma 5.3, where \(a_n\to\infty\).
+Give
+\[
+             M_n=N_n\otimes_{\mathcal L}\mathcal L[A_n]
+\]
+the \(H\)-action obtained by twisting by the tautological
+character \(\theta_n\). It is trivial at real and dyadic
+places and unramified outside the auxiliary set. This module
+is finite over \(H\). Indeed twisting preserves the prescribed
+local determinants and bad inertia, so is an automorphism
+over the group algebra on the variable problem, with inverse
+the opposite twist. Then impose the fixed determinant on the
+untwisted side. Adjoining the finite group to the twisted
+image thus recovers the whole acting quotient.
+
+Put \(X_j\) equal to the \(j\)-th group generator minus one
+and \(J=(\pi,V_1,\ldots,V_h,X_1,\ldots,X_b)\) in the commuting
+operators. Write \(I=\ker(H\to R_0)\). On \(M_n/IM_n\),
+evaluating the determinant divided by the fixed one on
+elements mapping to the generators gives \((1+X_j)^2=1\),
+so \(X_j^2=0\). The old quotient is unramified at the auxiliary primes.
+Thus the twisted traces of the \(\tau_j\) vanish there, hence so do the untwisted ones since the multiplier
+is a unit. Thus \(V_j^2=0\) as well. In particular
+\[
+ M_n/JM_n=C,\qquad J^rM_n\subset IM_n,\qquad
+ r=1+h+b,\qquad p+r\ge e .
+\]
+Here \(2d+4s-1+r=e\). The first hypothesis holds with \(a=r\).
+For a prescribed degree \(q\) take \(n\) sufficiently large.
+For \(0\le j\le q\) the \(j\)-th \(J\)-graded piece
+is a sum of \(\binom{j+r-1}{r-1}\) copies of \(C\) with the
+fixed \(H\)-action. The group relations \((1+Z)^{2^a}-1\) have
+order tending to infinity in \((\pi,Z)\) by the binomial
+formula. Thus the graded ring of the group algebra of the product
+is polynomial in \(r\) variables through that degree. Before passing to graded pieces, \(M_n\) is flat over the
+product group algebra by scalar extension from the diamond
+group algebra. Multiplying
+by monomials therefore gives the assertion and commutes with \(H\).
+
+The lemma gives full support for \(C\) over \(R_0\). The restricted locus
+in characteristic two satisfies the old conditions. At its
+absolutely irreducible curve the frames are smooth and the
+enhanced completed localization is faithfully flat over the
+localization by FM Lemma 3.4. Thus every equation of Hecke
+support is nilpotent on the completed source germ. It vanishes
+in the localization of the reduced locus, hence everywhere
+since a domain injects into its localization. \(\square\)
+
 ### Finiteness and generic comparison
 
 For clarity about the FM input, assume a positive-dimensional special
@@ -299,7 +525,7 @@ If a sum of integral images needs a denominator of order
 to depth \(n\).
 
 Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
-for finding curves to which FM Theorem 5.1 applies. Let \(L\) be
+for finding curves to which [vertical propagation](#propagation-at-finite-level) applies. Let \(L\) be
 one of our totally real abelian two-extensions of degree \(d\).
 In the characteristic-two trace space of determinant one prescribe
 a residual Frobenius trace at each allowed odd place, with at
@@ -352,7 +578,7 @@ odd places and degree \(d>u+1\), the completed framed chart
 has at least \(2d+3\) more variables than equations. By the
 [trace chart lemma](#trace-charts-in-characteristic-two), each
 successive intersection leaves trace dimension at least
-\(2d-1-u>d\) after the odd Frobenius cuts. Hence FM Theorem 5.1
+\(2d-1-u>d\) after the odd Frobenius cuts. Hence the [finite level argument](#propagation-at-finite-level)
 propagates support to our curve, with the original marks forgotten.
 After further solvable totally real base change split at 2 the trace
 is supported on completed forms of fixed tame level. It stays

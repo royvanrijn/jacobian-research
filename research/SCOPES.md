@@ -117710,6 +117710,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The dense classical comparison is tested at depth n+r for a denominator 2^r. PT Proposition 6.9 keeps the original block centre on coefficient extensions. The compact equivalence before Corollary 6.7 is used on torsion objects. Lean checks denominator cancellation given the approximation and equality on a test submodule. The classical input and localized propagation remain external.
 
+### ARITH-HECKE-WATKINS-LEVEL-GROWTH
+
+[Length growth forces full support at finite level](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Let H be complete Noetherian local over a complete mixed characteristic DVR with the same residue field and horizontal domain H_red. For r commuting operators on finite modules, assume a fixed old quotient C over H/I, uniform nilpotence modulo I and polynomial layers with coefficients in C through every fixed degree at sufficiently deep levels. If dim C + r ≥ dim H then C has full support over H/I.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The fixed quotient gives one Artin–Rees constant even on arbitrary finite sums. The determinant trick lifts an annihilator to a fixed nonzero coset on the reduced old quotient. Norms over a regular subring give a uniform bound of one lower degree for the lengths.
+
+### ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION
+
+[Propagation in the special fibre from finite auxiliary levels](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** For the two transitive residues over even-degree solvable totally real fields split at two with inverse cyclotomic determinant, a potentially pro-modular curve with non-virtually-solvable generic image and finite images at the allowed odd places suffices on any irreducible closed special-fibre locus containing it, conditional on the specified finite-level inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Twist on the horizontal i-model at each finite level before counting. On returning to the old special fibre both sets of operator differences square to zero. This argument proves the needed case of FM Theorem 5.1. It does not replace FM Theorem 1.1 at characteristic-zero points or verify that theorem’s own dependencies.
+
 ### ARITH-HECKE-WATKINS-TRACE-CHARTS
 
 [Trace charts and the loss of dimension at a crossing](arithmetic/HECKE_WATKINS_ADDITIVE.md)

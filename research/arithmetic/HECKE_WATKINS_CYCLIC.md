@@ -349,7 +349,8 @@ local class field theory (the wild parts have odd order and the
 tame abelian inertia quotient is finite). By Kronecker–Weber
 they would be constant.
 
-For clarity, use [FM, Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
+Use the [special-fibre case](HECKE_WATKINS_ADDITIVE.md#propagation-at-finite-level)
+of [FM, Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
 with the modular seed \(F\), in the **marked** case. As in the
 [additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 use the seed side of §7.4 with the [tree estimate](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component)
@@ -424,7 +425,7 @@ absolutely irreducible. The [trace chart lemma](HECKE_WATKINS_ADDITIVE.md#trace-
 applies directly in the completion. Forgetting the frame
 and lines costs at most \(3+m\) dimensions. Imposing the \(u\) odd traces leaves dimension at
 least \(2d-2m-1-u>d\) on the closed trace image. This gives
-the curves required to iterate FM Theorem 5.1. The two
+the curves required to iterate vertical propagation. The two
 orientations of a residual extension meet at the split point
 by scaling the cocycle to zero and letting the marked lines
 vary in the transverse open set. This uses no family assertion
