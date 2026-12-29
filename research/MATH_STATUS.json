@@ -184630,6 +184630,39 @@
           ]
         },
         {
+          "id": "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "title": "The full classical Buzzard–Calegari polygon at two",
+          "state": "proved",
+          "scope": "Every even k≥12 in level one, d=dim Sₖ. The lower 2-adic Newton polygon of det(1−XT₂) equals that of Buzzard–Calegari Conjecture 1, formula (1) through d. All slopes are integers. No general simplicity, splitting or Maeda conclusion.",
+          "canonical_source": "arithmetic/BUZZARD_CALEGARI.md",
+          "checker": "arithmetic/check_buzzard_calegari.py",
+          "artifact_hash": "sha256:ef11cf1cbb1c70c437995e43f63655808121213bc9c265eb056dfccea3e43a33",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ],
+          "evidence": [
+            "arithmetic/check_buzzard_calegari.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/BUZZARD_CALEGARI.md",
+              "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+              "locator": "Theorem BC1, (1)–(17), Returning to the classical space and Replay and limits"
+            }
+          ],
+          "verification_note": "Internal written proof by Gauss valuations and reflected blocks. Exact controls on 131 weights including the zero space at 14, 60 trace rank cases and 40 rational prefixes. Independent audit pending."
+        },
+        {
           "id": "ARITH-MAEDA-SMITH-TRANSLATES",
           "title": "Support and rank restrictions on the trace Smith factors",
           "scope": "Level one, k=4K≥12. The least denominator of a proper nonzero rational projector of last index m divides the (jm−j+1)-st Smith factor of R_{jm} for every j≤d/m. At each odd denominator prime of residual rank q, twice the denominator valuation is at most every paired sum in (41) among the last 2q trace valuations.",
@@ -187648,6 +187681,12 @@
           "source": "arithmetic/MAEDA_DYADIC_EXPONENT.md"
         },
         {
+          "node": "VERIFY-ARITH-BUZZARD-CALEGARI",
+          "kind": "verification",
+          "question": "Independently audit BC1, especially the stripped upper recurrence at its boundary, exterior gaps during a merger, the reflected residue estimate and strictness on later rows. Replay the exact checks.",
+          "source": "arithmetic/BUZZARD_CALEGARI.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -188102,7 +188141,8 @@
         "QR1–QR10 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and even elliptic degree at least ten. General later steps and specialization jumps remain open.",
         "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.",
         "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
-        "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed."
+        "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
+        "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Independent review is pending."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -188595,6 +188635,7 @@
         "VERIFY-ARITH-MAEDA-PERIOD-FIBRES",
         "VERIFY-ARITH-MAEDA-PROJECTORS",
         "VERIFY-ARITH-MAEDA-DYADIC-EXPONENT",
+        "VERIFY-ARITH-BUZZARD-CALEGARI",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
@@ -554192,6 +554233,67 @@
         "next_action": "Audit (27)–(39) and replay the adjugate calculation, negative controls and M15 comparisons."
       },
       {
+        "id": "ARITH-BUZZARD-CALEGARI-REFLECTION",
+        "title": "The trace and the reflected Schur complement at level two",
+        "scope": "For e=0,1 the coefficient matrix (2) over Q(Z) has pivots (4) and triangular residues (8). At every integer t≥2 and floor((t−e)/3)<a≤t/2 its eliminated block on [a,t−a] specializes to (−1)^(e+1) 2^(2t−1+e) times reversal.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_CALEGARI.md",
+            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+            "locator": "The matrix and its reflected boundary through What survives at a pole, (2)–(10)"
+          },
+          {
+            "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
+            "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
+            "locator": "M3, the level-two identities for E₄ and Δ following (5)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-BUZZARD-CALEGARI-BLOCKS",
+        "title": "Triangular factors grouped along the lower hull",
+        "scope": "For e=0,1, every integral center K and real Gauss depth s≥1, the blocks of the lower hull of the partial sums (11) satisfy (12) in every row for both factors. Each block determinant has valuation equal to its length times its mean.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_CALEGARI.md",
+            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+            "locator": "Refining the weight disc, (11)–(17) and The instant of merging"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-BUZZARD-CALEGARI",
+        "title": "Independent review of the classical polygon at two",
+        "scope": "Independently audit BC1, especially the stripped upper recurrence at its boundary, exterior gaps during a merger, the reflected residue estimate and strictness on later rows. Replay the exact checks.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/BUZZARD_CALEGARI.md",
+            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+            "locator": "Replay and limits"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (8)–(17) and the survival of the classical cut, then compare the nested block at K=2^19+29 and all direct Fourier tests with independent code."
+      },
+      {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
         "title": "A finite test for prescribed local projector denominators",
         "scope": "For a Z_p-order in a commutative étale Q_p-algebra, p odd, e,h≥1, the reductions modulo p^h of p^e times rank-s projectors of exact denominator p^e are precisely the primitive reductions obtained from (42) at precision 2e+h. The exact support cutoff uses the totally real Hecke trace form.",
@@ -857379,6 +857481,50 @@
         }
       },
       {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-REFLECTION",
+        "premises": [
+          "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+          "ARITH-MAEDA-RECTANGULAR-FACTORS"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-REFLECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_CALEGARI.md",
+          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "locator": "(2)–(10), level-two coordinates, rational continuation of M16, trace and bordering minors"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-BLOCKS",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-BLOCKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_CALEGARI.md",
+          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "locator": "(11)–(17), simultaneous block and exterior estimates under refinement"
+        }
+      },
+      {
+        "id": "RULE-ARITH-BUZZARD-CALEGARI-CLASSICAL",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS"
+        ],
+        "conclusion": "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_CALEGARI.md",
+          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "locator": "Returning to the classical space, protected cut, factorial identities, Fourier correction and principal minors"
+        }
+      },
+      {
         "id": "RULE-ARITH-MAEDA-SMITH-TRANSLATES",
         "premises": [
           "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1005274,6 +1005420,23 @@
                 "ARITH-MAEDA-RECTANGULAR-FACTORS",
                 "ARITH-MAEDA-DYADIC-SLOPES"
               ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_CALEGARI.md",
+              "locator": "BC1, (1), Conjecture 1 and Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_CALEGARI.md",
+              "locator": "The matrix and its reflected boundary, sum and product of the two roots in §2 Lemma 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
+              ]
             }
           ]
         },
@@ -1005302,6 +1005465,36 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-DYADIC-SLOPES"
+              ]
+            },
+            {
+              "path": "arithmetic/BUZZARD_CALEGARI.md",
+              "locator": "Idea and comparison, Theorem 2 and the following distinction between truncated and full polygons on p. 2",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BC-LTXZ",
+          "title": "Slopes of modular forms and geometry of eigencurves",
+          "citation": "R. Liu, N. X. Truong, L. Xiao and B. Zhao, arXiv:2302.07697v4, Theorem 1.3 and §6, Lemmas 6.2 and 6.4.",
+          "urls": [
+            "https://arxiv.org/pdf/2302.07697"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared the p≥11 genericity hypotheses and the Atkin–Lehner cofactor expansion. The result at two uses its own trace and residues.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/BUZZARD_CALEGARI.md",
+              "locator": "Idea and comparison, Theorem 1.3 and §6",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
               ]
             }
           ]
@@ -1380304,6 +1380497,52 @@
           ],
           "statements": [],
           "explanation": "Fourier matrices, lifted adjugate rows, lattice determinants and trace controls in the stated finite ranges."
+        },
+        {
+          "path": "arithmetic/BUZZARD_CALEGARI.md",
+          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "role": "proof",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+          ],
+          "dependencies": [
+            "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+            "ARITH-MAEDA-RECTANGULAR-FACTORS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-CALEGARI"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem BC1 (Classical polygon).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem BC1 (Classical polygon).",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Classical Hecke polygon from a rational triangular factorization, level-two trace, reflected residues and block induction on binary digits."
+        },
+        {
+          "path": "arithmetic/check_buzzard_calegari.py",
+          "sha256": "ef11cf1cbb1c70c437995e43f63655808121213bc9c265eb056dfccea3e43a33",
+          "role": "evidence",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-CALEGARI"
+          ],
+          "statements": [],
+          "explanation": "Finite Fourier, trace, rational factorization and grouped minor controls for BC1, using the Fourier routines of check_maeda_projectors.py."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
