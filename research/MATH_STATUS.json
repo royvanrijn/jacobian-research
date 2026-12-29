@@ -185123,6 +185123,33 @@
           "verification_note": "Internal written proof using G2 and S2. Exact controls in both charts test ghost cuts through n=64 and Fredholm faces through n=8. They do not verify normalization or singular homology. Separate review remains open."
         },
         {
+          "id": "ARITH-EIGENCURVE-MONODROMY",
+          "title": "Full symmetric monodromy on finite pieces of the eigencurve at two",
+          "state": "proved",
+          "scope": "EM2. Over C₂ at p=2, tame level one on even weights, for every N=2^m (m≥1) or N=2^m−1 (m≥2) the first N cuspidal slopes give a connected degree-N finite étale spectral cover of the explicit affinoid Ω_N in (2), with geometric monodromy S_N. Its Hecke inverse image is isomorphic to it. No arithmetic specialization claim.",
+          "canonical_source": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "checker": "arithmetic/check_eigencurve_monodromy.py",
+          "artifact_hash": "sha256:6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
+          "evidence": [
+            "arithmetic/check_eigencurve_monodromy.py",
+            "arithmetic/check_spectral_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+              "locator": "Theorem EM2, EM2.1–EM2.3 and Transport to one labelled fibre, (10) and the two group arguments"
+            }
+          ],
+          "verification_note": "Internal written proof using G2.1, the BC1 rational factors and finite étale fibre functors. Internal controls cover the cuts and proposed generators for 13 degrees through 128 and all 14 paired faces at the integral contacts in degree eight. Separate review remains open."
+        },
+        {
           "id": "ARITH-BERGDALL-POLLACK-TWO",
           "title": "Signed Bergdall–Pollack distribution in tame level one at two",
           "state": "proved",
@@ -189331,6 +189358,12 @@
           "source": "arithmetic/EIGENCURVE_LOOPS.md"
         },
         {
+          "node": "VERIFY-ARITH-EIGENCURVE-MONODROMY",
+          "kind": "verification",
+          "question": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families.",
+          "source": "arithmetic/EIGENCURVE_MONODROMY.md"
+        },
+        {
           "node": "VERIFY-ARITH-L-INVARIANTS-SIGNS",
           "kind": "verification",
           "question": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.",
@@ -189881,6 +189914,7 @@
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
         "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
         "EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.",
+        "EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. These domains exclude classical integral weights.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
@@ -190387,6 +190421,7 @@
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
         "VERIFY-ARITH-EIGENCURVE-LOOPS",
+        "VERIFY-ARITH-EIGENCURVE-MONODROMY",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-L-INVARIANT-FIELDS",
         "VERIFY-ARITH-CONTI-GRAF-TWO",
@@ -557141,6 +557176,126 @@
         "next_action": "Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields."
       },
       {
+        "id": "EXT-ARITH-EIGENCURVE-MONODROMY-AFFINOIDS",
+        "title": "Spectral norms and local finite étaleness",
+        "scope": "Temkin, arXiv:1010.2235v2, Facts 2.2.2.3 and 3.1.2.1(iii), §§4.2.2 and 4.2.5. On reduced strict affinoids over C₂ the supremum norm is an equivalent complete norm. Finiteness and finite étaleness can be checked on an admissible affinoid covering of the base.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "EM2.3, local division, finite morphisms and gluing over the reduced weight affinoids"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT",
+        "title": "Transport between geometric points on connected analytic spaces",
+        "scope": "De Jong, Compositio Math. 97 (1995), Example 2.8 and Theorems 2.9–2.10. On a connected k-analytic space the fibre functors at geometric points are isomorphic. Finite étale covers correspond to finite continuous sets for the algebraic fundamental group. On a completed residue field the action is the absolute Galois action.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "Proof of EM2, transport on connected Vₑ and the finite étale action in (10)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+        "title": "Pivots and adjacent entries on two weight affinoids",
+        "scope": "EM2.1. On the domains Vₑ in (2)–(3) the BC1 pivots have increasing valuations with equalities exactly at h≡e mod 2 and s≥1+v₂(h+e). After possible shallow rescaling on finite squares only the corresponding adjacent entries survive off the diagonal.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "Two paths and a common affinoid and EM2.1, (1)–(6) and the bounds at all jump lengths"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-MONODROMY-FACES",
+        "title": "Simultaneous quadratic splitting at each dyadic depth",
+        "scope": "EM2.2. At every weight in Vₑ all cuspidal spectral roots are simple. In the Gauss fibre at integral chart depth E≥2 within Vₑ, the pairs first meeting there all require the same quadratic extension of the completed residue field. All other roots split over that field of definition of the weight.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "EM2.2, reductions (7)–(9), the principal minors and lifting over one quadratic field"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-MONODROMY-COVER",
+        "title": "Finite étale spectral prefixes and the Hecke algebra",
+        "scope": "EM2.3. Over Ω_N of (2) the first N cuspidal slopes form a finite étale cover of degree N isomorphic to its Hecke inverse image. On each Vₑ the pairs of parity e and remaining singleton ranks define subcovers.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "EM2.3, strict cuts on Ω_N and Vₑ, local Fredholm division and the cyclic vector argument"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-EIGENCURVE-MONODROMY",
+        "title": "Review the finite covers and their geometric monodromy",
+        "scope": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+            "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+            "locator": "EM2 and Exact controls and review scope"
+          },
+          {
+            "path": "arithmetic/check_eigencurve_monodromy.py",
+            "sha256": "6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
+            "locator": "cuts, generators and faces for EM2"
+          },
+          {
+            "path": "arithmetic/check_spectral_two.py",
+            "sha256": "32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
+            "locator": "ghost, support, determinant and initial shared by the EM2 controls"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families."
+      },
+      {
         "id": "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
         "title": "Local Coleman family factors in the cuspidal determinant",
         "scope": "ABGT 1807.10082v2, §3, Propositions 3.2–3.3 and Bergdall 1708.03663v2, Proposition 2.6. For p=2, N=1 and an even integer k≥12, the linear factors from the Coleman germs for the p-new eigenlines of either fixed sign divide the Fredholm determinant locally in weight, with multiplicity.",
@@ -861970,6 +862125,72 @@
         }
       },
       {
+        "id": "RULE-ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-GHOST-TWO-FREDHOLM"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "locator": "Two paths and a common affinoid and EM2.1, (1)–(6) and the bounds at all jump lengths"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-MONODROMY-FACES",
+        "premises": [
+          "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+          "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-MONODROMY-FACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "locator": "EM2.2, reductions (7)–(9), the principal minors and lifting over one quadratic field"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-MONODROMY-COVER",
+        "premises": [
+          "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+          "ARITH-EIGENCURVE-MONODROMY-FACES",
+          "EXT-ARITH-EIGENCURVE-MONODROMY-AFFINOIDS",
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+          "EXT-ARITH-SPECTRAL-TWO-HECKE"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-MONODROMY-COVER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "locator": "EM2.3, strict cuts on Ω_N and Vₑ, local Fredholm division and the cyclic vector argument"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-MONODROMY",
+        "premises": [
+          "ARITH-EIGENCURVE-MONODROMY-FACES",
+          "ARITH-EIGENCURVE-MONODROMY-COVER",
+          "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-MONODROMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "locator": "Theorem EM2, EM2.1–EM2.3 and Transport to one labelled fibre, (10) and the two group arguments"
+        }
+      },
+      {
         "id": "RULE-ARITH-L-INVARIANTS-TWO-DEPTHS",
         "premises": [
           "ARITH-GHOST-TWO",
@@ -1011784,6 +1012005,14 @@
                 "EXT-ARITH-KRW-GENERIC-ENVELOPES",
                 "EXT-ARITH-KRW-GENERIC-COHOMOLOGY"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM2 introduction, Theorem 9.6, Corollary 9.7 and §9.11 on factors and genericity",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY"
+              ]
             }
           ]
         },
@@ -1012104,6 +1012333,16 @@
                 "EXT-ARITH-SPECTRAL-TWO-HECKE",
                 "ARITH-EIGENCURVE-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM2.3, §7, Lemma 7.4 in the disjoint case",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+                "EXT-ARITH-SPECTRAL-TWO-HECKE",
+                "ARITH-EIGENCURVE-MONODROMY-COVER"
+              ]
             }
           ]
         },
@@ -1012195,7 +1012434,7 @@
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Checked specialization of the compact determinant, rank and characteristic polynomial of the summand, the admissible cover, finite image algebra and application to all primes and tame levels.",
+          "verification_basis": "Checked specialization of the compact determinant, rank and characteristic polynomial of the summand, the admissible cover, finite image algebra and application to all primes and tame levels. For EM2.3 also checked restrictions, intersections and the flat base change in §5.",
           "local_sources": [],
           "uses": [
             {
@@ -1012206,6 +1012445,15 @@
                 "EXT-ARITH-SPECTRAL-TWO-FAMILY",
                 "EXT-ARITH-SPECTRAL-TWO-HECKE",
                 "ARITH-EIGENCURVE-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM2.3, Theorem 3.3, §4 and §5 through Lemma 5.5, projective summand, Hecke image and restrictions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-HECKE",
+                "ARITH-EIGENCURVE-MONODROMY-COVER"
               ]
             }
           ]
@@ -1012283,7 +1012531,7 @@
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Read the spectrum and strict affinoid facts, the completed fibre construction and finite maps, including the exercises on their interpretation. EL2.3 gives the point and density arguments.",
+          "verification_basis": "Read the spectrum and strict affinoid facts, the completed fibre construction and finite maps, including the exercises on their interpretation. EL2.3 gives the point and density arguments. For EM2.3 inspected the maximum and norm comparison, definitions of finite and finite étale, and locality on the base.",
           "local_sources": [],
           "uses": [
             {
@@ -1012294,6 +1012542,15 @@
                 "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
                 "ARITH-EIGENCURVE-LOOPS-LIFTS",
                 "ARITH-EIGENCURVE-LOOPS"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM2.3, Facts 2.2.2.3 and 3.1.2.1(iii), §§4.2.2 and 4.2.5 on norms and finite étale gluing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EIGENCURVE-MONODROMY-AFFINOIDS",
+                "ARITH-EIGENCURVE-MONODROMY-COVER"
               ]
             }
           ]
@@ -1012317,6 +1012574,29 @@
               "nodes": [
                 "EXT-ARITH-EIGENCURVE-LOOPS-GRAPH",
                 "ARITH-EIGENCURVE-LOOPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-EIGENCURVE-MONODROMY-DE-JONG",
+          "title": "Étale fundamental groups of non-archimedean analytic spaces",
+          "citation": "A. J. de Jong, Compositio Mathematica 97 (1995), 89–118, Example 2.8 and Theorems 2.9–2.10.",
+          "urls": [
+            "https://www.numdam.org/item/CM_1995__97_1-2_89_0.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the finite étale fibre functor, geometric points, field example, path isomorphisms on connected spaces and finite étale equivalence. EM2 uses these on connected affinoids over C₂.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "Proof of EM2, field automorphisms, isomorphisms over Vₑ and finite étale duality",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT",
+                "ARITH-EIGENCURVE-MONODROMY"
               ]
             }
           ]
@@ -1012511,6 +1012791,14 @@
                 "ARITH-MAEDA-TRACE-SEPARATION",
                 "ARITH-MAEDA-TRACE-128",
                 "GAP-ARITH-MAEDA-ONE-ORBIT"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+              "locator": "EM2 introduction, Conjecture 1.1 over Q and the specialization distinction",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY"
               ]
             }
           ]
@@ -1388085,15 +1388373,99 @@
             "ARITH-SPECTRAL-TWO",
             "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
             "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
-            "ARITH-EIGENCURVE-LOOPS"
+            "ARITH-EIGENCURVE-LOOPS",
+            "ARITH-EIGENCURVE-MONODROMY-FACES"
           ],
           "dependencies": [],
           "gaps": [
             "VERIFY-ARITH-SPECTRAL-TWO",
-            "VERIFY-ARITH-EIGENCURVE-LOOPS"
+            "VERIFY-ARITH-EIGENCURVE-LOOPS",
+            "VERIFY-ARITH-EIGENCURVE-MONODROMY"
           ],
           "statements": [],
-          "explanation": "Both charts at nine discs per pair through n=64 and polynomial interpolation of the order-24 Fredholm truncation through n=8 with omitted-minor bounds."
+          "explanation": "Both charts at nine discs per pair through n=64 and polynomial interpolation of the order-24 Fredholm truncation through n=8 with omitted-minor bounds. The EM2 checker imports its ghost and matrix routines."
+        },
+        {
+          "path": "arithmetic/EIGENCURVE_MONODROMY.md",
+          "sha256": "3ed8be556d20c6f3d414deda3de31f9cd54e99e502418f238571c41e4aad406f",
+          "role": "proof",
+          "claims": [
+            "ARITH-EIGENCURVE-MONODROMY",
+            "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+            "ARITH-EIGENCURVE-MONODROMY-FACES",
+            "ARITH-EIGENCURVE-MONODROMY-COVER"
+          ],
+          "dependencies": [
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+            "EXT-ARITH-SPECTRAL-TWO-HECKE",
+            "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
+            "EXT-ARITH-EIGENCURVE-MONODROMY-AFFINOIDS",
+            "EXT-ARITH-EIGENCURVE-MONODROMY-TRANSPORT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-EIGENCURVE-MONODROMY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem EM2 (Geometric monodromy).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem EM2 (Geometric monodromy).",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EM2.1 (Pivots and triangular entries).",
+              "kind": "lemma",
+              "line": 108,
+              "title": "Lemma EM2.1 (Pivots and triangular entries).",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY-PIVOTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EM2.2 (The two quadratics).",
+              "kind": "lemma",
+              "line": 201,
+              "title": "Lemma EM2.2 (The two quadratics).",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY-FACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition EM2.3 (A common cut).",
+              "kind": "proposition",
+              "line": 313,
+              "title": "Proposition EM2.3 (A common cut).",
+              "nodes": [
+                "ARITH-EIGENCURVE-MONODROMY-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The two dyadic paths, matrix reductions, construction of finite étale pieces and transport of simultaneous swaps to a common fibre."
+        },
+        {
+          "path": "arithmetic/check_eigencurve_monodromy.py",
+          "sha256": "6d52169021d139dd94b7d6d7d49110969c17139564a92a89367d8d08ed7d9127",
+          "role": "evidence",
+          "claims": [
+            "ARITH-EIGENCURVE-MONODROMY",
+            "ARITH-EIGENCURVE-MONODROMY-PIVOTS",
+            "ARITH-EIGENCURVE-MONODROMY-FACES"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-EIGENCURVE-MONODROMY"
+          ],
+          "statements": [],
+          "explanation": "Finite controls of the cuts and generator orbits through degree 128, plus 14 actual Fredholm faces in both charts with tail margins."
         },
         {
           "path": "arithmetic/L_INVARIANTS_TWO.md",

@@ -3757,6 +3757,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Geometric irreducibility of the cuspidal spectral curve at two | Internal result | proved | [Source](SPECTRAL_TWO.md) |
 | The two geometric components of the level-one 2-adic eigencurve | Internal result | proved | [Source](SPECTRAL_TWO.md) |
 | Independent circles on the normalized cuspidal eigencurve at two | Internal result | proved | [Source](EIGENCURVE_LOOPS.md) |
+| Full symmetric monodromy on finite pieces of the eigencurve at two | Internal result | proved | [Source](EIGENCURVE_MONODROMY.md) |
 | Signed Bergdall–Pollack distribution in tame level one at two | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
 | Sign refinement of An’s distribution theorem | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
 | Unbounded unramified coefficient degrees in each level-two sign | Internal result | proved | [Source](L_INVARIANT_FIELDS.md) |
@@ -3830,7 +3831,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 420 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 421 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4156,6 +4157,7 @@ Scope limits:
 - G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 - S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.
 - EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.
+- EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. These domains exclude classical integral weights.
 - BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.
 - CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.
 - LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
@@ -4470,6 +4472,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](GHOST_TWO.md) — VERIFY-ARITH-GHOST-TWO
 - **verification / open:** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](SPECTRAL_TWO.md) — VERIFY-ARITH-SPECTRAL-TWO
 - **verification / open:** [Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields.](EIGENCURVE_LOOPS.md) — VERIFY-ARITH-EIGENCURVE-LOOPS
+- **verification / open:** [Audit EM2, especially the deleted discs, long triangular jumps, common splitting extension, passage to Fredholm faces, étale prefix and Hecke comparison, and transport inside each chart. Replay both degree families.](EIGENCURVE_MONODROMY.md) — VERIFY-ARITH-EIGENCURVE-MONODROMY
 - **verification / open:** [Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.](L_INVARIANTS_TWO.md) — VERIFY-ARITH-L-INVARIANTS-SIGNS
 - **verification / open:** [Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations.](L_INVARIANT_FIELDS.md) — VERIFY-ARITH-L-INVARIANT-FIELDS
 - **verification / open:** [Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398.](CONTI_GRAF_TWO.md) — VERIFY-ARITH-CONTI-GRAF-TWO
