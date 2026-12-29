@@ -1,0 +1,40 @@
+{
+  "title": "Transcendental Frobenius traces and the limits of algebraic reciprocity",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Positive upper density of nonzero algebraic Frobenius traces forces descent for irreducible finitely ramified C_p representations of number fields. In the absence of descent, the transcendental density is at least 1/d². Equality is characterized and the complementary matching bound is attained by cuspidal comparisons.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-29",
+  "source": "main.tex",
+  "pdf": "transcendental-frobenius-traces.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=transcendental-frobenius-traces -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "Let \\(\\rho\\) be a continuous, finitely ramified, irreducible representation of the\nabsolute Galois group of a number field in \\(\\GL_d(\\mathbb C_p)\\).\nIf \\(\\rho\\) has no model over a finite extension of \\(\\mathbb Q_p\\), its nonzero\nFrobenius traces algebraic over \\(\\mathbb Q_p\\) occur with density zero.\nThe transcendental traces have the same density as the nonzero traces,\nat least \\(1/d^2\\), with equality exactly for finite projective image of order\n\\(d^2\\). Both natural and Dirichlet densities are meant.\nWe separate the constituents of two coefficient conjugates on every open\nnormal subgroup at once. This gives a semisimple extension and a sharp\nupper bound of \\(1-1/d^2\\) for agreement with algebraic trace data.\nCuspidal automorphic examples attain the bound over every number field.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Written proofs. Compared KLR v1 Lemmas 2.2, 4.3, Proposition 2.3 and Corollary 4.4, Ax’s fixed-field theorem, finite Chebotarev, Serre §6.5, the two Walji comparisons, Fehm–Legrand Theorem 1.1 and Arthur–Clozel Chapter 3 Theorem 7.1. Inspected the specified component and adic definitions only for context. Rebuilt from main.tex alone with TeX Live 2023 and latexmk 4.83. The bytes matched. Checked the log, links, fonts and all eight rendered pages.",
+    "sha256": {
+      "main.tex": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+      "transcendental-frobenius-traces.pdf": "738deb12fd2860999c762dac0107dae96aabe6bfcc60f542bc36864faf3cb9f7"
+    },
+    "pdf_only_reading": {
+      "pdf_sha256": "684095f8fc03af9a66178caf2788d0f4d57bc1401b2ec8a4a25e44203eb82002",
+      "reviewer": "Fresh AI reader, internal",
+      "context": "Only a temporary PDF copy read via pdftotext -layout, the reading questions and general tool instructions. No conversation history, repository files, external references or additional mathematical context.",
+      "contribution": "Nonzero algebraic traces force descent at positive upper density. The reader distinguished this from KLR and Serre, and identified the multiplicity bound, semisimple extension and sharp cuspidal agreement.",
+      "idea": "Fix all algebraic trace values while separating the restrictions. Independence of matrix coefficients forces both traces to vanish on components of identical agreement.",
+      "hardest_step": "Lemma 2.3, pp. 3–4, excludes all root-of-unity multiples before passing to any open normal subgroup. Proposition 3.2 handles repeated types.",
+      "limitations": "Finite ramification, deletion of descending summands and exact equality are essential to the stated scope. The tower application assumes a representation and local tests.",
+      "obstacles": "The reader requested an explanation of the invariant lattice. PDF text extraction lost mathematical accents, overbars and the placement of some exponents. The reading could not check external inputs or priority.",
+      "response": "Added the finite lattice orbit and freeness argument in Lemma 2.2. Checked overbars and exponents on the rendered pages. Clarified the two Lean formulations in Section 1, the zero locus in Lemma 3.3 and the hypotheses of Corollary 4.1. Rebuilt and inspected the revised edition."
+    },
+    "limits": "Internal AI review only. No formal verification, independent replay, external review, submission, deposit or priority claim."
+  },
+  "next_steps": [
+    "Obtain specialist review of Lemmas 2.2–2.3, Proposition 3.2, the measure argument for both densities and the projective averaging step.",
+    "Check the nilpotent Artin realization, normalization of unramified factors and the scope of the comparison with Serre and Walji independently."
+  ]
+}

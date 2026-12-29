@@ -6,6 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |
 | [A weight-four counterexample to the local congruence conjecture of Conti and Gräf](conti-graf-local/) | ready for review |
 | [The Gorenstein property for tautological rings of curves of compact type](compact-type-gorenstein/) | draft |
 | [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |

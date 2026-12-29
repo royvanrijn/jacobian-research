@@ -1,0 +1,613 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.1in,vmargin=1.06in]{geometry}
+\usepackage{amssymb}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Transcendental Frobenius traces and the limits of algebraic reciprocity},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Cp}{\mathbb C_p}
+\newcommand{\Qp}{\mathbb Q_p}
+\newcommand{\Qb}{\overline{\mathbb Q}_p}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Frob}{\mathrm{Frob}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dd}{\overline{\delta}}
+\newcommand{\suppc}{\mathcal S}
+\newcommand{\alg}{\Qb^{\times}}
+\allowdisplaybreaks[1]
+\linespread{1.028}
+\raggedbottom
+
+\begin{document}
+\title[Transcendental Frobenius traces]{Transcendental Frobenius traces and the limits of algebraic reciprocity}
+\author{Roy van Rijn}
+\subjclass[2020]{Primary 11F80, 11R45\quad Secondary 11F70}
+\keywords{Frobenius traces, coefficient fields, Chebotarev density, Clifford theory}
+\begin{abstract}
+Let \(\rho\) be a continuous, finitely ramified, irreducible representation of the
+absolute Galois group of a number field in \(\GL_d(\mathbb C_p)\).
+If \(\rho\) has no model over a finite extension of \(\mathbb Q_p\), its nonzero
+Frobenius traces algebraic over \(\mathbb Q_p\) occur with density zero.
+The transcendental traces have the same density as the nonzero traces,
+at least \(1/d^2\), with equality exactly for finite projective image of order
+\(d^2\). Both natural and Dirichlet densities are meant.
+We separate the constituents of two coefficient conjugates on every open
+normal subgroup at once. This gives a semisimple extension and a sharp
+upper bound of \(1-1/d^2\) for agreement with algebraic trace data.
+Cuspidal automorphic examples attain the bound over every number field.
+\end{abstract}
+\maketitle
+
+\section{How often can a trace be algebraic?}
+
+How many algebraic Frobenius traces force a Galois representation
+over \(\Cp\) to have a model over a finite extension of \(\Qp\)?
+For an irreducible representation with finite ramification, any positive
+upper density suffices if we count only \emph{nonzero} algebraic traces.
+The qualification matters even in dimension two. The irreducible plane
+representation of the dihedral group of order eight has trace zero on six
+elements. A scalar twist can make the trace transcendental whenever Frobenius
+maps to either remaining element, while preserving all the zeros.
+
+Fix a number field \(F\), a prime \(p\), and a continuous representation
+\[
+ \rho\colon G_F=\operatorname{Gal}(\overline F/F)\longrightarrow\GL_d(\Cp),
+ \qquad d\geq 1,
+\]
+unramified outside finitely many places. At a finite unramified place \(v\)
+write \(t_v=\tr\rho(\Frob_v)\), using arithmetic Frobenius.
+Algebraicity always means membership in \(\Qb\). We say \(\rho\)
+\emph{descends} if a change of basis puts its image in \(\GL_d(L)\) for
+some finite \(L/\Qp\). We use \(\delta\) for either natural density by
+absolute norm or Dirichlet density, and \(\dd\) for the corresponding
+upper density. Every density asserted to exist below has the same value
+in both senses.
+
+Let \(H\) be the Zariski closure of the image over \(\Cp\).
+Write \(\Phi=H/H^\circ\) and let \(\suppc\subseteq\Phi\) consist of the
+components on which the trace is not identically zero. Put
+\(U=\rho^{-1}(H^\circ)\). For irreducible \(\rho\), the restriction to \(U\)
+has \(r\) distinct irreducible types of common dimension \(n\) and common
+multiplicity \(e\), so \(d=rne\).
+
+\begin{theorem}\label{thm:main}
+If \(\rho\) is irreducible and does not descend, then
+\(\delta\{v:t_v\in\alg\}=0\). In particular,
+\begin{equation}\label{eq:density}
+ \delta\{v:t_v\notin\Qb\}=\delta\{v:t_v\ne0\}
+ =\frac{|\suppc|}{|\Phi|}\ \geq\ \frac{1}{re^2}
+ =\frac{rn^2}{d^2}\ \geq\ \frac{1}{d^2}.
+\end{equation}
+The density is \(1/d^2\) if and only if the projective image of \(\rho\)
+is finite of order \(d^2\). This occurs for every \(F,p,d\).
+\end{theorem}
+
+A \emph{strongly irreducible} representation stays irreducible on every open
+subgroup. For such a representation \(r=e=1\), so the alternatives are
+descent and transcendental traces at density one. Section~\ref{sec:tower}
+gives a two-dimensional criterion in which a single such trace
+topologically generates an infinite coefficient field.
+
+\begin{corollary}\label{cor:match}
+Under the hypotheses of Theorem~\ref{thm:main}, let \(b_v\in\Qb\) be
+arbitrary data outside finitely many places. The agreement set
+\(\{v:t_v=b_v\}\) differs from \(\{v:t_v=b_v=0\}\) by a set of density zero.
+In particular
+\begin{equation}\label{eq:match}
+ \dd\{v:t_v=b_v\}\ \leq\ 1-\frac{|\suppc|}{|\Phi|}
+ \ \leq\ 1-\frac{1}{d^2}.
+\end{equation}
+For every \(F,p,d\), the last bound is attained even when the \(b_v\)
+are the unramified traces of a cuspidal automorphic representation of
+\(\GL_d(\mathbb A_F)\) with algebraic local parameters.
+\end{corollary}
+
+Every nonzero match contributes to the density-zero set in
+Theorem~\ref{thm:main}, proving the inequalities.
+Section~\ref{sec:sharp} proves both sharpness assertions.
+For the automorphic comparison we fix an embedding
+\(\overline{\Q}\hookrightarrow\Qb\) and take the sum of the parameters
+\(\beta_{v,j}\) in \(L_v(s)^{-1}=\prod_j(1-\beta_{v,j}(Nv)^{-s})\)
+when they belong to \(\overline{\Q}\subset\mathbb C\).
+The bound concerns exact equality.
+It gives no estimate for congruences.
+
+\subsection*{Two antecedents and the missing step}
+Khare, Larsen and Ramakrishna \cite[Corollary~4.4]{KLR} prove descent
+under the same irreducibility and ramification hypotheses when the traces
+are algebraic on a set of Dirichlet density one. Their infinitely ramified
+example \cite[Theorem~3.10]{KLR} shows why finite ramification matters.
+Serre \cite[\S6.5, Propositions~15--16 and Lemma~8]{Serre} gives the
+component calculation for trace zero, the bound \(1-1/d^2\) for vanishing,
+and the projective equality criterion. See also Walji
+\cite[p.~2]{Matching} for the extremal examples. The remaining task is to
+control algebraicity on the nonvanishing set.
+
+Here is the key point. All the algebraic trace values lie in one finite
+extension. Conjugate the coefficients by an automorphism fixing that
+extension. Algebraic traces must agree with their conjugates. To use
+Chebotarev one has to understand when agreement persists on a whole
+component of the \emph{joint} Zariski closure. Its identity component
+determines an open normal subgroup only after the conjugate is chosen.
+We choose the conjugate so that the two restrictions share no simple
+constituent on \emph{any} open normal subgroup. A single eigenvalue per
+irreducible type suffices, provided we exclude all root-of-unity multiples
+of the comparison eigenvalues. Taking powers can then never undo the
+separation. Independence of matrix coefficients forces both traces to
+vanish on every component of identical agreement.
+
+\subsection*{Relation to reciprocity}
+Serre asks for an automorphic analogue of the vanishing bound
+\cite[pp.~171--172]{Serre}. Walji \cite[\S5]{Walji} treats the
+nonvanishing problem under Ramanujan and discusses sharp nilpotent
+examples. Corollary~\ref{cor:match} concerns a different comparison.
+All bounds come from the Galois side, so the comparison system needs no
+analytic hypotheses. Only the realization of equality by cuspidal data
+uses automorphy, through Arthur and Clozel's nilpotent case of strong Artin.
+
+The component law formulated in \cite{GLn} counts zeros of polynomials
+in power sums of unitary parameters by the fraction of components on
+which they vanish identically. The first power sum gives the trace-zero
+question, unchanged by scalar twists. We ask which \emph{nonzero}
+traces are algebraic over \(\Qp\).
+
+The adic reciprocity statement in \cite{GLn} assumes geometric
+representations over \(\Qb\), including a de Rham condition, and uses
+inverse Frobenius, a convention handled here by duality.
+Theorem~\ref{thm:main} rules out even a \(\Qb\)-valued model in its
+non-descent case. We use only the formulation in \cite{GLn}.
+
+\section{Separating all open restrictions}\label{sec:separate}
+
+We prove the zero-density assertion in a form that also handles sums.
+Suppose \(\rho\) is semisimple. Delete all its irreducible summands which
+descend and denote the remainder by
+\[
+ \tau=\bigoplus_{i=1}^{k} V_i^{\oplus m_i},\qquad d_i=\dim V_i,
+\]
+where the \(V_i\) are pairwise inequivalent and \(m_i>0\). The deleted
+sum descends by taking the compositum of finitely many coefficient fields.
+If \(k=0\), this proves descent of \(\rho\). Assume \(k>0\), write
+\(t(g)=\tr\tau(g)\), \(s_v=t(\Frob_v)\), and attach
+\(\Phi_\tau,\suppc_\tau\) to \(\tau\) as above.
+
+\begin{theorem}\label{thm:semi}
+In this notation \(\delta\{v:s_v\in\alg\}=0\) and
+\[
+ \delta\{v:t_v\notin\Qb\}=\delta\{v:s_v\ne0\}
+ =\frac{|\suppc_\tau|}{|\Phi_\tau|}\ \geq\
+ \frac{1}{\sum_{i=1}^k d_i^2}.
+\]
+\end{theorem}
+
+Deleting the descending part is essential. Adjoining the trivial character
+to the dihedral twist from the introduction gives trace one on a set of
+density \(3/4\). Multiplicities enter \(s_v\), but each type contributes
+only once to the dimension of the matrix algebra in the denominator.
+
+\begin{lemma}\label{lem:field}
+There is a finite extension \(L/\Qp\) containing every algebraic value of
+\(t\) on \(G_F\).
+\end{lemma}
+\begin{proof}
+We detail how the argument of \cite[Lemmas~2.2, 4.3 and proof of
+Corollary~4.4]{KLR} applies to \(\tau\). The compact image has a finite
+orbit on the standard \(\mathcal O_{\Cp}\)-lattice since its stabilizer is
+open. The sum of the lattices in this orbit is invariant, finitely generated
+and torsion-free, hence free over the valuation ring. In a basis of this
+lattice the image is integral. Its reductions modulo \(p^j\) are finite
+by compactness and discreteness. The kernel of reduction modulo \(p\) in the image is
+pro-\(p\), since successive congruence quotients are additive groups
+killed by \(p\). Over the number field cut out by the first reduction this
+kernel is a Galois group unramified outside finitely many places.
+Hermite--Minkowski gives only finitely many subextensions of degree \(p\),
+hence finitely many open subgroups of index \(p\). Every proper closed
+subgroup is contained in one of these, by passing to a finite \(p\)-group
+quotient. Choosing one element outside each index-\(p\) subgroup therefore
+gives topological generators. Adding coset representatives generates
+the compact image topologically.
+
+Let \(b_1,\ldots,b_a\) be the entries of these generators and their
+inverses and let \(\kappa\) be the finite field generated by their residues.
+With brackets denoting Teichm\"uller lifts, consider
+\[
+ W(\kappa)[[X_1,\ldots,X_a]]\longrightarrow\mathcal O_{\Cp},
+ \qquad X_j\longmapsto b_j-[\overline b_j].
+\]
+The images of the variables have positive valuation. The map is continuous
+for the maximal ideal topology, so its image is compact and contains every
+matrix entry by closure. It is a complete Noetherian local domain. Each
+algebraic trace in it is integral over \(W(\kappa)\), since it has
+nonnegative valuation. The constants lemma of Sen in \cite[Lemma~4.3]{KLR}
+now puts all these traces in one finite extension.
+\end{proof}
+
+\begin{lemma}\label{lem:separate}
+There exists \(\sigma\in\operatorname{Gal}(\Qb/L)\) such that, for every
+open normal subgroup \(N\) of \(G_F\), the restrictions
+\(\tau|_N\) and \(\tau^\sigma|_N\) have disjoint sets of simple constituents.
+Here \(\sigma\) acts entrywise by its continuous extension to \(\Cp\).
+\end{lemma}
+\begin{proof}
+Each \(V_i\) is continuous and finitely ramified. Since it does not descend,
+\cite[Corollary~4.4]{KLR} gives an element \(g_i\) with transcendental trace
+on \(V_i\). Choose a transcendental eigenvalue \(\lambda_i\) of \(V_i(g_i)\).
+We require
+\begin{equation}\label{eq:avoid}
+ \sigma(\lambda_i)\notin
+ \bigcup_{\beta\in\operatorname{Spec}(\tau(g_i))}\beta\,\mu_\infty
+ \qquad(1\le i\le k),
+\end{equation}
+where \(\mu_\infty\) denotes the group of all roots of unity.
+
+The Galois action is isometric and its orbit maps on \(\Cp\) are continuous
+by approximation by algebraic numbers. Each excluded equality thus defines
+an empty set or a closed coset of the stabilizer of \(\lambda_i\).
+This stabilizer has empty interior. Otherwise an open subgroup would
+fix \(\lambda_i\), and the fixed-field theorem of Ax \cite[p.~417 and
+\S3]{Ax} would put \(\lambda_i\) in a finite extension of \(L\).
+The Baire category theorem on the compact Galois group excludes a cover
+by these countably many closed sets with empty interior.
+
+Fix such a \(\sigma\) and now take any \(N\) as in the statement.
+An irreducible representation of \(G_F\) restricts semisimply to \(N\).
+Indeed, the translates of a simple \(N\)-submodule are simple by normality,
+and they span by irreducibility. The types form a single orbit under
+conjugation, and their multiplicities agree by transitivity on the
+isotypic spaces. The same applies to \(V_i^\sigma\), since conjugating
+coefficients transports invariant subspaces bijectively.
+
+If \(V_i^\sigma|_N\) and \(V_j|_N\) had a common type, their orbits of
+types would coincide. At every element of \(N\) their eigenvalue sets
+would therefore agree after forgetting multiplicities. Choose \(a>0\)
+with \(g_i^a\in N\). Then \(\sigma(\lambda_i)^a=\beta^a\) for some
+eigenvalue \(\beta\) of \(V_j(g_i)\), contrary to \eqref{eq:avoid}.
+\end{proof}
+
+\section{From trace equality to vanishing}\label{sec:components}
+
+\begin{lemma}\label{lem:span}
+Let \(W_1,\ldots,W_b\) be pairwise inequivalent finite-dimensional simple
+representations of a group \(B\) over \(\Cp\). The linear span of the
+tuples \((W_j(u))_j\), \(u\in B\), is \(\bigoplus_j\End(W_j)\).
+\end{lemma}
+\begin{proof}
+In \(\bigoplus_j W_j^{\oplus\dim W_j}\) take the tuple consisting of a
+basis for each \(W_j\). If its orbit spanned a proper submodule, the
+quotient would have a simple quotient, necessarily some \(W_j\).
+By Schur's lemma the composite map to this \(W_j\) is a nonzero scalar
+combination of projections onto the copies of \(W_j\). Such a map
+cannot kill the tuple. Read the resulting orbit vectors as columns.
+\end{proof}
+
+Take \(R=\tau\oplus\tau^\sigma\) and let \(J\) be its Zariski closure.
+The components are finitely many disjoint closed cosets. Their preimages
+are clopen and nonempty, and the image in each component is Zariski
+dense there. In particular \(N=R^{-1}(J^\circ)\) is open and normal.
+On \(J\) let \(f\) be the first block trace minus the second.
+
+\begin{proposition}\label{prop:joint}
+On any component of \(J\) where \(f\) vanishes identically, both block
+traces vanish identically.
+\end{proposition}
+\begin{proof}
+Choose \(R(g)\) on that component. Then
+\begin{equation}\label{eq:blocks}
+ \tr\big(\tau(g)\tau(u)\big)
+ =\tr\big(\tau^\sigma(g)\tau^\sigma(u)\big)\qquad (u\in N).
+\end{equation}
+By Lemma~\ref{lem:separate}, no simple type occurs on both sides.
+Apply Lemma~\ref{lem:span} to the distinct simple types of \(R|_N\).
+For any fixed \(u_0\in N\), prescribe the matrix of \(u_0\) on each
+type on the left and zero on each type on the right. Repeated copies
+receive the same matrix in compatible bases. A linear combination of
+the pairs at \(u\in N\) consequently gives \((\tau(u_0),0)\).
+The same combination of \eqref{eq:blocks} yields \(t(gu_0)=0\).
+Density of \(R(gN)\) in the component gives the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:thin}
+Let \(\eta\) be a continuous finitely ramified representation of \(G_F\)
+over \(\Cp\) and \(P\) a conjugation-invariant regular function on its
+Zariski closure. The places \(v\) where \(P(\eta(\Frob_v))=0\) but \(P\) does not
+vanish identically on the component of \(\eta(\Frob_v)\) have density zero.
+\end{lemma}
+\begin{proof}
+Replace \(P\) by \(1\) on the components on which it vanishes identically.
+The resulting function is regular since the components are open and closed,
+and still invariant. It extends to a regular function on the ambient
+general linear group by closed immersion. On the compact image \(\Gamma\)
+the clopen sets
+\[
+ C_j=\{x\in\Gamma:v_p(P_{\rm new}(x))\ge j\},\qquad v_p(p)=1,
+\]
+have normalized Haar measures tending to zero by
+\cite[Proposition~2.3]{KLR}, since our modified function vanishes
+identically on no component. Each \(C_j\) is invariant under conjugation
+by \(\Gamma\). A clopen subset of a profinite group is pulled back from a
+finite quotient, by taking a common open normal refinement of a finite
+coset cover. Finite Chebotarev \cite[Theorem~3.1]{Lenstra} identifies the
+density of its Frobenius places with its measure for these invariant sets.
+Both upper densities in question are bounded by every one of these measures.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:semi}]
+The representation \(R\) is continuous and finitely ramified since
+\(\sigma\) is isometric and preserves trivial inertia. Apply
+Lemma~\ref{lem:thin} to \(R\) and \(f\). For algebraic \(s_v\),
+Lemma~\ref{lem:field} gives \(\sigma(s_v)=s_v\), hence \(f=0\) there.
+If also \(s_v\ne0\), Proposition~\ref{prop:joint} puts this Frobenius on a
+component where \(f\) is not identically zero. This proves the first assertion.
+
+We now count components for \(\tau\) alone. Lemma~\ref{lem:thin} applied
+to its trace and finite Chebotarev on the component quotient give
+\(\delta\{v:s_v\ne0\}=|\suppc_\tau|/|\Phi_\tau|\), since the supporting
+components form a conjugation-stable union. The deleted summands change
+traces by algebraic numbers, so \(t_v\) is transcendental exactly when
+\(s_v\) is. This proves the equalities.
+
+By Lemma~\ref{lem:span} there are \(b=\sum_i d_i^2\) image matrices
+\(B_1,\ldots,B_b\) forming a basis of the span of \(\tau(G_F)\).
+For every image matrix \(A\), some \(\tr(B_j A)\ne0\), since \(A^{-1}\)
+is in that span and \(\tr(A^{-1}A)=\dim\tau\ne0\). Thus the translates
+of \(\suppc_\tau\) by the components of the \(B_j^{-1}\) cover
+\(\Phi_\tau\). This proves the bound.
+\end{proof}
+
+\section{The multiplicity space and the equality case}\label{sec:bound}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, apart from existence]
+Theorem~\ref{thm:semi} with \(\tau=\rho\) gives the density formula.
+To refine its lower bound, fix one isotypic subspace of \(\rho|_U\)
+and write it as \(W\otimes\Cp^e\), with \(U\) acting by
+\(W(u)\otimes 1\). Its stabilizer \(I\) has index \(r\) in \(G_F\).
+For \(h\in I\) the action on this space has the form
+\[
+ A_h\otimes B_h,\qquad A_h W(u) A_h^{-1}=W(huh^{-1}).
+\]
+Indeed, stability supplies the intertwiner \(A_h\), unique up to scalar.
+Removing its action leaves an operator commuting with \(U\), hence acting
+on the multiplicity space. Uniqueness up to scalars makes \(h\mapsto[B_h]\)
+a homomorphism \(I/U\to\PGL_e(\Cp)\). Write \(P\) for its finite image.
+The lifts act irreducibly. Otherwise a proper nonzero invariant subspace
+\(M\subset\Cp^e\) would give a proper nonzero \(G_F\)-submodule by
+taking the direct sum of the translates of \(W\otimes M\) indexed by
+\(G_F/I\).
+
+If \(\tr B_h\ne0\), the component \(hU\) supports the trace. In fact
+Lemma~\ref{lem:span} lets us prescribe \(A_h^{-1}\) on \(W\), repeated
+on all its copies, and zero on every other type in the span of \(\rho(U)\).
+After multiplication by \(\rho(h)\) this gives trace \(n\tr B_h\ne0\).
+Consequently some \(hu\) has nonzero trace, regardless of possible
+cancellation among the other isotypic spaces.
+
+Average conjugation by \(P\) on \(\End(\Cp^e)\). This projects onto the
+scalars by Schur's lemma, so taking the trace of the projection gives
+\begin{equation}\label{eq:average}
+ 1=\frac{1}{|P|}\sum_{x\in P}\tr(B_x)\tr(B_x^{-1}),
+\end{equation}
+where \(B_x\) is any lift. Rescale each lift to have finite order, possible
+since a power is scalar. Embed the cyclotomic field of their eigenvalues
+in \(\mathbb C\). The summands become squared absolute traces, each at most
+\(e^2\). Only the identity in \(P\) attains \(e^2\), since equality in
+the triangle inequality forces all eigenvalues of the diagonalizable lift
+to coincide. Thus the nonzero fraction is at least \(1/e^2\). Equality
+forces the identity to be its entire support and \(|P|=e^2\). Conversely,
+if \(|P|=e^2\), the identity exhausts the sum.
+
+Pull back to \(I/U\) and use its index \(r\) in \(\Phi=G_F/U\).
+This gives \eqref{eq:density}. Equality at \(1/d^2\) forces \(r=n=1\),
+so \(U\) acts by scalars, \(e=d\), and \(P\) is the projective image.
+The nonzero test on \(P\) now counts the supporting components exactly.
+Conversely, for finite projective image the Zariski closure lies in a
+finite union of disjoint scalar cosets. Its identity component acts by
+scalars, so the same calculation applies. Equation~\eqref{eq:average}
+gives the claimed equivalence.
+\end{proof}
+
+\begin{corollary}\label{cor:det}
+Under the hypotheses of Theorem~\ref{thm:main}, if \(d>1\) and
+all determinant values are algebraic, the
+transcendental density is at least \(2/d^2\).
+\end{corollary}
+\begin{proof}
+If \(r=n=1\), every image matrix has a positive power equal to a scalar.
+The determinant makes that scalar algebraic, so all eigenvalues and traces
+are algebraic, contradicting Theorem~\ref{thm:main}. Thus \(rn^2\ge2\).
+\end{proof}
+
+\section{Sharp agreement with cuspidal data}\label{sec:sharp}
+
+We construct the finite representation that supplies the zeros and the
+scalar character that accounts for every remaining place. This separates
+the two roles even when the fields cut out by the factors intersect.
+
+\subsection*{The finite factor}
+Fix a primitive \(d\)-th root \(\zeta\) in \(\Cp\). On a basis indexed by
+\(j\in\Z/d\Z\) put \(Xe_j=e_{j+1}\) and \(Ye_j=\zeta^j e_j\). As
+\(YX=\zeta XY\), these operators generate the finite Heisenberg group
+\[
+ D=\{\zeta^c X^aY^b:a,b,c\in\Z/d\Z\}.
+\]
+A scalar requires \(a=0\) by the shift and then \(b=0\) by the diagonal.
+Thus the displayed normal forms are distinct, \(|D|=d^3\), and the
+quotient by its scalars is \((\Z/d\Z)^2\). The representation is irreducible
+by the distinct eigenlines of \(Y\) and transitivity of \(X\). Directly,
+\[
+ \tr(\zeta^cX^aY^b)=
+ \begin{cases}
+ d\zeta^c & a=b=0,\\
+ 0 & \text{otherwise}.
+ \end{cases}
+\]
+Indeed the diagonal vanishes if \(a\ne0\), and the geometric sum vanishes
+if \(a=0\) and \(b\ne0\). No primality assumption on \(d\) is involved.
+
+Since its commutators are central, \(D\) is nilpotent. By Shafarevich's
+theorem, in the form of \cite[Theorem~1.1]{FL} with empty prescribed set,
+realize \(D\) as a Galois group over \(F\). Write \(\pi\colon G_F\to D\)
+for the quotient in this matrix realization and \(K/F\) for the extension
+cut out by its projectivization.
+
+\subsection*{The scalar factor}
+Take an integral transcendental \(\alpha\in\Cp\). For instance, take
+\(\sum_{j\ge0}p^j[a_j]\) with \(a_j\in\overline{\mathbb F}_p\) of
+unbounded residue degrees. If the sum lay in a finite extension,
+successively reducing, subtracting the Teichm\"uller lift of the residue
+and dividing by \(p\) would put all digits in one finite residue field.
+
+For the \(p\)-adic cyclotomic character \(\chi_p\), put \(m=p(p-1)\) and
+\[
+ \psi(g)=\exp\!\big(\alpha\log(\chi_p(g)^m)\big).
+\]
+Every unit of \(\Z_p\) raised to this power belongs to \(1+p^2\Z_p\),
+including at \(p=2\). On \(p^2\mathcal O_{\Cp}\) and its translate by
+one, the exponential and logarithm are inverse group isomorphisms.
+Indeed \(v_p(j!),v_p(j)\le j-1\) for \(j\ge1\) ensure convergence
+there of the series and their formal composition and addition identities.
+Thus \(\psi\) is a continuous character unramified away from \(p\).
+
+For \(v\nmid p\), let \(q=Nv>1\). Then
+\[
+ \log\psi(\Frob_v)=\alpha\log(q^m),\qquad \log(q^m)\in\Qp^\times,
+\]
+by injectivity of the logarithm on \(1+p^2\Z_p\). If \(\psi(\Frob_v)\)
+were algebraic, its logarithm would lie in the same complete finite
+extension, making \(\alpha\) algebraic.
+
+\subsection*{Counting and matching}
+The representation \(\rho=\psi\otimes\pi\) is irreducible and finitely
+ramified. At every place away from \(p\) unramified in the realization,
+its trace is transcendental precisely when \(v\) splits completely in
+\(K/F\), and zero otherwise. The splitting density is \(1/d^2\) by
+finite Chebotarev. In particular \(\rho\) does not descend. This also covers
+\(d=1\), when \(D\) is trivial, and \(d=2\), when \(D\) is dihedral.
+
+Choose the complex model of \(\pi\) using the primitive root mapping to
+\(\zeta\) under the fixed embedding. The resulting complex representation
+of the nilpotent Galois group is irreducible by the same basis argument.
+Arthur and Clozel \cite[Chapter~3, Theorem~7.1, pp.~220--221]{AC} give a
+cuspidal representation of \(\GL_d(\mathbb A_F)\) with the same standard
+local factors as this Artin representation away from a finite set. Use the
+dual complex model if the Artin factors use inverse Frobenius.
+Consequently \(b_v=\tr\pi(\Frob_v)\) after transport of the coefficients.
+Outside the exceptional set the two traces agree exactly where \(v\)
+fails to split completely in \(K/F\), giving density \(1-1/d^2\). This finishes the proofs
+of Theorem~\ref{thm:main} and Corollary~\ref{cor:match}.
+
+\section{A coefficient tower at two}\label{sec:tower}
+
+In a limit of systems with increasing coefficient fields, transcendence
+can be detected one prime at a time by residue digits. We explain when
+one such test propagates to a density-one set. Let \(L_j/\Q_2\) be the
+unramified extension of degree \(2^j\) in \(\mathbb C_2\), and put
+\[
+ E=\overline{\bigcup_{j\ge0} L_j}\ \subset\mathbb C_2,
+\]
+where the bar denotes metric closure.
+
+\begin{proposition}\label{prop:tower}
+Let \(\rho\colon G_{\Q}\to\GL_2(E)\) be continuous, absolutely irreducible
+and unramified at every odd prime. Suppose \(t_3\) is transcendental over
+\(\Q_2\), \(t_5\ne0\), and \(\det\rho(\Frob_3)\) is algebraic over \(\Q_2\).
+Then \(\rho\) is strongly irreducible over \(\mathbb C_2\), and
+\[
+ \delta\{\ell:\overline{\Q_2(t_\ell)}=E\}=1 .
+\]
+\end{proposition}
+\begin{proof}
+If an open subgroup preserved a line, its open normal core would preserve
+every translate. There are at least two by absolute irreducibility. With
+at least three, the core acts by scalars, so a power of \(\rho(\Frob_3)\)
+is scalar. Its eigenvalue ratio \(\xi\) is a root of unity and
+\[
+ t_3^2=\det\rho(\Frob_3)(2+\xi+\xi^{-1}),
+\]
+a contradiction. With exactly two translates their permutation gives
+a nontrivial continuous quadratic character unramified at all odd primes.
+The discriminant formula leaves the quadratic fields of radicands
+\(-1,2,-2\). Their signs at \(3,5\) are respectively
+\((-,+),(-,-),(+,-)\). An element interchanging the lines has trace
+zero, contradicting the two trace hypotheses. Strong irreducibility follows,
+and \(t_3\) rules out descent. Theorem~\ref{thm:main} gives transcendence
+at density one.
+
+It remains to identify what a transcendental element \(a\) of \(E\)
+generates. Completion preserves the discrete value group and the residue
+field of the union, by approximation. Scale \(a\) by a power of two to
+make it integral. Each residue digit has degree a power of two.
+If the degrees were bounded by \(2^j\), their Teichm\"uller lifts would
+all lie in \(L_j\), which is complete. Conversely, for an integral
+\(x\in E\) whose residue has degree \(f\), the powers \(x^{2^{fk}}\)
+converge as \(k\to\infty\) to its Teichm\"uller lift. For a unit, divide
+by the lift and use that successive squaring of a principal unit tends
+to one. The zero residue case is immediate. Hence the closed field
+generated by \(a\) contains each lift, by subtracting and dividing by two
+successively. Lifts of unbounded degrees generate a cofinal subsequence of
+the \(L_j\), proving the claim.
+\end{proof}
+
+For instance, suppose that at each odd prime the traces in the proposition
+are limits of algebraic eigenvalues from finite stages. On a single set of
+density one each limiting trace differs from \emph{every} finite-stage
+value at that prime, however close the approximations become. The
+proposition assumes the limiting representation and the indicated local
+tests. Constructing such a limit from modular forms is a separate problem.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{GLn}
+
+\bibitem[AC]{AC}
+J.~Arthur and L.~Clozel,
+\href{https://www.claymath.org/library/cw/arthur/pdf/30.pdf}{\emph{Simple Algebras, Base Change, and the Advanced Theory of the Trace Formula}},
+Annals of Mathematics Studies \textbf{120}, Princeton University Press, 1989.
+
+\bibitem[Ax]{Ax}
+J.~Ax, \emph{Zeros of polynomials over local fields---the Galois action},
+J. Algebra \textbf{15} (1970), 417--428.
+
+\bibitem[FL]{FL}
+A.~Fehm and F.~Legrand, \emph{A note on finite embedding problems with
+nilpotent kernel}, \href{https://arxiv.org/pdf/2011.07536}{arXiv:2011.07536v3} (2021).
+
+\bibitem[GLn]{GLn}
+constantterm, \emph{gln}, \href{https://github.com/constantterm/gln/blob/2e2c0bfdd88e/Challenge.lean}{\texttt{Challenge.lean}, revision \texttt{2e2c0bfdd88e}},
+\texttt{Components.Laws} and \texttt{Laws.components}, lines 20766--20797
+and 21647--21653, and \texttt{Geometric}, \texttt{Eigenvalues} and
+\texttt{AdicReciprocity}, lines 23675--23685 and 23721--23727.
+
+\bibitem[KLR]{KLR}
+C.~Khare, M.~Larsen and R.~Ramakrishna,
+\emph{Transcendental \(\ell\)-adic Galois representations},
+Math. Res. Lett. \textbf{12} (2005), 685--700.
+Numbering follows \href{https://arxiv.org/pdf/math/0404254}{arXiv:math/0404254v1}.
+
+\bibitem[L]{Lenstra}
+H.~Lenstra, \href{https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf}{\emph{The Chebotarev Density Theorem}}, lecture notes, Theorem~3.1, p.~3.
+
+\bibitem[S]{Serre}
+J.-P.~Serre, \href{https://www.numdam.org/item/10.1007/BF02698692.pdf#page=50}{\emph{Quelques applications du th\'eor\`eme de densit\'e de Chebotarev}},
+Publ. Math. IH\'ES \textbf{54} (1981), 123--201.
+
+\bibitem[W1]{Walji}
+N.~Walji, \emph{On the occurrence of Hecke eigenvalues and a lacunarity
+question of Serre}, \href{https://arxiv.org/pdf/1411.2058}{arXiv:1411.2058v1} (2014).
+
+\bibitem[W2]{Matching}
+N.~Walji, \emph{Matching densities for Galois representations},
+\href{https://arxiv.org/pdf/1501.07343#page=2}{arXiv:1501.07343v1} (2015).
+
+\end{thebibliography}
+\end{document}

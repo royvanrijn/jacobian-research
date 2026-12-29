@@ -2373,6 +2373,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-NL-TOTAL-HEEGNER-DEGREE | proved | total degree of reduced Heegner supports | K3 or cubic period quotient embedded by weight w; {"H": "discriminant group order", "L": "positive Fourier cutoff", "V": "degree of compactification", "n": "period dimension 19 or 20", "w": "very ample weight"} | upper: 2 exp(2π) V/w (1+sqrt(H) L^(1+n/2)) |  |
 | ARITH-K3-PERIOD-AREA | proved | pullback degree of the period embedding | algebraic maps from smooth connected curves to the level-three K3 period quotient; {"p": "genus of completion", "s": "geometric punctures", "w": "weight in (9)"} | upper: w max(0,2p−2+s) |  |
 | ARITH-HECKE-SYMMETRIC-SPAN | proved | rank needed for a saturated lattice of approximations | HI2, p prime, n≥0, m≥1 integral, all matrices in M₂(ℤₚ) | upper: (p³+p²+p+1)m² |  |
+| ARITH-FROBENIUS-TRACE-MATCHING | proved | upper natural and upper Dirichlet density of exact trace agreement | Corollary 1.2, irreducible without descent and arbitrary algebraic data | upper: 1−\|S\|/\|Φ\| ≤ 1−1/d² |  |
 
 ## Comparable improvements
 

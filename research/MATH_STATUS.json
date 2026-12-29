@@ -186373,6 +186373,11 @@
               "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
               "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
               "locator": "FT1, (1)–(2) and A bound from one isotypic subspace through (6) and the equality criterion"
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+              "locator": "thm:main — Theorem 1.1, Section 4 and Corollary 4.1"
             }
           ],
           "verification_note": "Written proof using FT3 and averaging on one multiplicity space. Serre already gives the zero-trace bound and projective equality criterion. No effective estimate.",
@@ -186417,6 +186422,11 @@
               "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
               "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
               "locator": "FT2, Sharp examples over any number field, from X and Y to splitting in K/F"
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+              "locator": "Section 5, scalar twist and projective splitting criterion"
             }
           ],
           "verification_note": "Existence via solvable Galois realization and an explicit scalar character, including p=2 and p dividing d. No prescribed ramification set.",
@@ -186449,6 +186459,11 @@
               "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
               "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
               "locator": "FT3, Separating the restrictions (3)–(4) and Components and density (5) through the translate cover"
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+              "locator": "thm:semi — Theorem 2.1, Lemma 2.2 through the end of Section 3"
             }
           ],
           "verification_note": "One coefficient conjugate separates every pair of restricted types across the two representations. Multiplicity is retained in the trace and omitted in the dimension of the matrix span.",
@@ -558204,6 +558219,176 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-ARITH-ARTHUR-CLOZEL-NILPOTENT-ARTIN",
+        "title": "Strong Artin for nilpotent Galois groups",
+        "scope": "For a finite nilpotent Galois extension of number fields, every irreducible complex representation of its Galois group has a cuspidal GL_d representation over the base field with identical standard local factors outside finitely many places. Arthur–Clozel, Chapter 3, Theorem 7.1, pp. 220–221.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "Section 5, Counting and matching, citation AC"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-CONSTANTS",
+        "title": "One finite field extension for the algebraic trace values",
+        "scope": "For a continuous finitely ramified representation of the absolute Galois group of a number field over C_p, all traces algebraic over Q_p lie in one finite extension of Q_p.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "lem:field — Lemma 2.2"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+        "title": "One coefficient conjugation separates every open normal restriction",
+        "scope": "For a nonempty finite sum τ of irreducible continuous finitely ramified representations of G_F over C_p without finite coefficient models, F a number field, given a finite L/Q_p containing its algebraic trace values, some σ in Gal(Qpbar/L) gives disjoint simple types for τ and its coefficient conjugate on every open normal subgroup of G_F.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "lem:separate — Lemma 2.3 and (3)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+        "title": "Simultaneous span of simple matrix representations",
+        "scope": "For a finite family of pairwise inequivalent finite-dimensional simple C_p representations of a group, the tuples of its matrices span the direct sum of their endomorphism spaces.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "lem:span — Lemma 3.1"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+        "title": "Trace equality components of the joint closure",
+        "scope": "For a nonempty finite sum τ of irreducible continuous finitely ramified representations of G_F over C_p without finite coefficient models, F a number field, take the separating conjugate from Lemma 2.3. On every component of the joint Zariski closure where the two block traces agree identically both vanish identically.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "prop:joint — Proposition 3.2 and (4)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+        "title": "Accidental zeros on supporting components",
+        "scope": "For a continuous finitely ramified representation of the absolute Galois group of a number field over C_p, a conjugation-invariant regular function on the Zariski closure vanishes at Frobenius elements on components where it is not identically zero at a set of natural and Dirichlet density zero.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "lem:thin — Lemma 3.3"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-MATCHING",
+        "title": "Sharp agreement bound with algebraic and cuspidal trace data",
+        "scope": "For a continuous finitely ramified representation of the absolute Galois group of a number field over C_p, irreducible of dimension d≥1 without descent, exact agreement with arbitrary Qpbar-valued data outside a finite set differs from simultaneous vanishing by a set of density zero. The upper natural and upper Dirichlet densities are bounded by 1−|S|/|Φ| ≤ 1−1/d². For every F,p,d the last bound is attained with cuspidal GL_d data with algebraic unramified parameters.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "cor:match — Corollary 1.2, (2) and Section 5"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "upper natural and upper Dirichlet density of exact trace agreement",
+            "domain": "Corollary 1.2, irreducible without descent and arbitrary algebraic data",
+            "sense": "upper",
+            "expression": "1−|S|/|Φ| ≤ 1−1/d²"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+        "title": "Two local tests for density-one generators of the completed unramified tower",
+        "scope": "For a continuous absolutely irreducible two-dimensional representation of G_Q over the completion of the unramified tower of degrees 2^j over Q_2, unramified at odd primes, assume t_3 transcendental over Q_2, t_5 nonzero and the determinant at Frobenius 3 algebraic. Then it stays irreducible on open subgroups and each single trace in a set of natural and Dirichlet density one topologically generates the full tower over Q_2.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "prop:tower — Proposition 6.1"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT",
+        "title": "Improved density for algebraic determinant",
+        "scope": "For an irreducible continuous finitely ramified representation over C_p of G_F for a number field F of dimension d>1 without a finite coefficient model, if every determinant is algebraic over Q_p the natural and Dirichlet densities of transcendental traces are at least 2/d².",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+            "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+            "locator": "cor:det — Corollary 4.1"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY",
         "title": "Review the density theorem and its sharpness",
         "scope": "Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.",
@@ -558217,11 +558402,16 @@
             "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
             "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
             "locator": "Review scope"
+          },
+          {
+            "path": "../unpublished/transcendental-frobenius-traces/README.md",
+            "sha256": "43b3defadc1d0e9b189e35b485cf446bbebd6d86b17b858e9b74182b287b269e",
+            "locator": "What to check"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Reconstruct (3)–(5) before counting trace components, then check (6) and the finite realization and logarithm independently."
+        "next_action": "Reconstruct (3)–(5) before counting trace components, then check (6) and the finite realization and logarithm independently. For the manuscript also check the Artin factors in Corollary 1.2 and the local tests and closed field argument in Proposition 6.1."
       },
       {
         "id": "ARITH-THREE-FAMILY-LIMIT-BRANCH",
@@ -865624,6 +865814,145 @@
         }
       },
       {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-CONSTANTS",
+        "premises": [
+          "EXT-ARITH-KLR-ALGEBRAIC-TRACES"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-CONSTANTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Lemma 2.2, invariant lattice, congruence kernel and constants lemma"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-CONSTANTS",
+          "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+          "EXT-ARITH-AX-FIXED-FIELD"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Lemma 2.3, (3), Baire category and Clifford theory"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+          "ARITH-FROBENIUS-TRACE-MATRIX-SPAN"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Proposition 3.2, (4) with repeated blocks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+        "premises": [
+          "EXT-ARITH-KLR-CHEBOTAREV",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Lemma 3.3, modified regular function and clopen sets"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-CONSTANTS",
+          "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+          "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+          "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+          "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Proof of Theorem 2.1 at the end of Section 3"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-MATCHING",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY",
+          "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-ARTHUR-CLOZEL-NILPOTENT-ARTIN"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-MATCHING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Corollary 1.2 for the bound and Section 5 for the full construction of the nilpotent example and matching cuspidal data"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Section 6, line orbits and Teichmüller digit extraction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DENSITY-MANUSCRIPT",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "ARITH-FROBENIUS-TRACE-MATRIX-SPAN"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Proof of Theorem 1.1 in Section 4, including the block test via Lemma 3.1"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "locator": "Proof of Corollary 4.1, ruling out scalar action on U"
+        }
+      },
+      {
         "id": "RULE-ARITH-FROBENIUS-TRACE-DICHOTOMY-FROM-DENSITY",
         "premises": [
           "ARITH-FROBENIUS-TRACE-DENSITY"
@@ -906199,6 +906528,14 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem Lenstra — Theorem 3.1 for clopen invariant sets and the finite projective quotient.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -942260,6 +942597,15 @@
               "nodes": [
                 "ARITH-FROBENIUS-TRACE-DENSITY"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem Serre — §6.5, Propositions 15–16, Lemma 8 and pp. 171–172 for vanishing, the equality criterion and the automorphic question.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY",
+                "ARITH-FROBENIUS-TRACE-MATCHING"
+              ]
             }
           ]
         },
@@ -945231,8 +945577,17 @@
                 "EXT-CM-ARTHUR-CLOZEL-CYCLIC-DESCENT",
                 "CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem AC — Chapter 3, §7, Theorem 7.1 and Proposition 7.2. Unramified factors of the complex model of the finite nilpotent factor in Section 5.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ARTHUR-CLOZEL-NILPOTENT-ARTIN"
+              ]
             }
-          ]
+          ],
+          "verification_basis": "For the trace comparison inspected the definition of strong Artin on p. 220 and Theorem 7.1 on pp. 220–221, including the reduction through Proposition 7.2 for nilpotent groups. Only equality away from a finite set enters."
         },
         {
           "id": "EXT-CM-BLGG-HILBERT-COMPATIBLE-SYSTEMS",
@@ -1016140,6 +1016495,22 @@
               "nodes": [
                 "EXT-ARITH-KLR-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem KLR — Lemmas 2.2, 4.3 and Corollary 4.4 in v1 for the common constants and the individual witnesses. Theorem 3.10 for the ramification boundary.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-ALGEBRAIC-TRACES"
+              ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem KLR — Proposition 2.3 for the modified regular function in Lemma 3.3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-CHEBOTAREV"
+              ]
             }
           ],
           "verification_basis": "Read arXiv v1 §§2.1 and 4 and checked the corresponding published statements and proofs. The p≥5 assumption of the example is unnecessary for the field and density inputs."
@@ -1016170,6 +1016541,14 @@
               "nodes": [
                 "EXT-ARITH-AX-FIXED-FIELD"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem Ax — p. 417 and §3, fixed fields of open subgroups in Lemma 2.3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-AX-FIXED-FIELD"
+              ]
             }
           ],
           "verification_basis": "Checked the fixed-field statement and its proof by approximation in characteristic zero. The base here is complete and perfect."
@@ -1016193,9 +1016572,62 @@
                 "ARITH-FROBENIUS-TRACE-DENSITY",
                 "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS"
               ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem Matching — p. 2, the extremal examples for vanishing.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY",
+                "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS"
+              ]
             }
           ],
           "verification_basis": "Checked the distinction between vanishing and matching densities on p. 2."
+        },
+        {
+          "id": "REF-ARITH-WALJI-LACUNARITY-SERRE",
+          "title": "On the occurrence of Hecke eigenvalues and a lacunarity question of Serre",
+          "citation": "Nahid Walji, arXiv:1411.2058v1 (2014), §5.",
+          "urls": [
+            "https://arxiv.org/pdf/1411.2058"
+          ],
+          "resource_type": "preprint",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem Walji — §5, comparison with the automorphic nonvanishing problem and sharp examples.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-MATCHING"
+              ]
+            }
+          ],
+          "verification_basis": "Inspected the Ramanujan hypothesis and the Rankin–Selberg argument for nonvanishing as well as the nilpotent examples. The matching proof here assumes no such estimate."
+        },
+        {
+          "id": "REF-ARITH-GLN-COMPONENTS-ADIC",
+          "title": "Component laws and adic reciprocity formulations",
+          "citation": "constantterm/gln, Challenge.lean at revision 2e2c0bfdd88e, lines 20766–20797, 21647–21653, 23675–23685 and 23721–23727.",
+          "urls": [
+            "https://github.com/constantterm/gln/blob/2e2c0bfdd88e/Challenge.lean"
+          ],
+          "resource_type": "Lean source",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem GLn — Section 1 compares the first power sum and geometric coefficient field in Components.Laws, Laws.components, Geometric, Eigenvalues and AdicReciprocity.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-MATCHING"
+              ]
+            }
+          ],
+          "verification_basis": "Read the indicated definitions, including the scalar twist, polynomial evaluation, inverse Frobenius and de Rham condition. Context only. No verification or use of the announced proofs."
         },
         {
           "id": "REF-ARITH-FEHM-LEGRAND-NILPOTENT-KERNEL",
@@ -1016211,6 +1016643,14 @@
             {
               "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
               "locator": "Sharp examples over any number field, Theorem 1.1 with empty set of local conditions.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION"
+              ]
+            },
+            {
+              "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+              "locator": "bibitem FL — Theorem 1.1, empty prescribed set, for the finite factor in Section 5.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION"
@@ -1037309,15 +1037749,211 @@
             "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
             "ARITH-HECKE-WATKINS-RANK",
             "ARITH-COMPACT-TYPE-GORENSTEIN",
-            "ARITH-CONTI-GRAF-LOCAL"
+            "ARITH-CONTI-GRAF-LOCAL",
+            "ARITH-FROBENIUS-TRACE-DENSITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "cdfd0ff97f95af0c0d49ce17c8e2192a9496a897ffe07672984d33cd2ffe45ec",
+          "sha256": "e540f63c79cfbb4e76268c5fd220b79ebdb4a02fafd4c2fff6fe1f16d6d3396d",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "sha256": "58a4262bbe66f8e2ebeea1ecaf99726b482dcf8519eaa6b6a36a398b961e8944",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+            "ARITH-FROBENIUS-TRACE-CONSTANTS",
+            "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+            "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+            "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+            "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+            "ARITH-FROBENIUS-TRACE-MATCHING",
+            "ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+            "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+            "EXT-ARITH-AX-FIXED-FIELD",
+            "EXT-ARITH-KLR-CHEBOTAREV",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION",
+            "EXT-ARITH-ARTHUR-CLOZEL-NILPOTENT-ARTIN"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY"
+          ],
+          "statements": [
+            {
+              "locator": "thm:main",
+              "kind": "theorem",
+              "line": 82,
+              "title": "thm:main",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:match",
+              "kind": "corollary",
+              "line": 100,
+              "title": "cor:match",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-MATCHING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:semi",
+              "kind": "theorem",
+              "line": 183,
+              "title": "thm:semi",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:field",
+              "kind": "lemma",
+              "line": 197,
+              "title": "lem:field",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-CONSTANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:separate",
+              "kind": "lemma",
+              "line": 234,
+              "title": "lem:separate",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:span",
+              "kind": "lemma",
+              "line": 278,
+              "title": "lem:span",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-MATRIX-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:joint",
+              "kind": "proposition",
+              "line": 298,
+              "title": "prop:joint",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:thin",
+              "kind": "lemma",
+              "line": 318,
+              "title": "lem:thin",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-PROPER-LOCUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:det",
+              "kind": "corollary",
+              "line": 417,
+              "title": "cor:det",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:tower",
+              "kind": "proposition",
+              "line": 518,
+              "title": "prop:tower",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-TOWER-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Theorems 1.1 and 2.1 with the full proofs, Corollary 1.2 and the nilpotent Artin comparison, Proposition 6.1 for the completed tower."
+        },
+        {
+          "path": "../unpublished/transcendental-frobenius-traces/transcendental-frobenius-traces.pdf",
+          "sha256": "738deb12fd2860999c762dac0107dae96aabe6bfcc60f542bc36864faf3cb9f7",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+            "ARITH-FROBENIUS-TRACE-CONSTANTS",
+            "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+            "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+            "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+            "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+            "ARITH-FROBENIUS-TRACE-MATCHING",
+            "ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+            "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+            "EXT-ARITH-AX-FIXED-FIELD",
+            "EXT-ARITH-KLR-CHEBOTAREV",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION",
+            "EXT-ARITH-ARTHUR-CLOZEL-NILPOTENT-ARTIN"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY"
+          ],
+          "statements": [],
+          "explanation": "Eight-page typeset article with the proofs and bibliography."
+        },
+        {
+          "path": "../unpublished/transcendental-frobenius-traces/README.md",
+          "sha256": "43b3defadc1d0e9b189e35b485cf446bbebd6d86b17b858e9b74182b287b269e",
+          "role": "documentation",
+          "claims": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-MATCHING",
+            "ARITH-FROBENIUS-TRACE-TOWER-CRITERION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY"
+          ],
+          "statements": [],
+          "explanation": "Scope, relation to the eigenform application, build and review instructions."
+        },
+        {
+          "path": "../unpublished/transcendental-frobenius-traces/metadata.json",
+          "sha256": "e81b73d7bccb7eec21f5a27a319f42e6931e14527dfde49d9096d711995b5a2b",
+          "role": "documentation",
+          "claims": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-MATCHING",
+            "ARITH-FROBENIUS-TRACE-TOWER-CRITERION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY"
+          ],
+          "statements": [],
+          "explanation": "Edition hashes, abstract, PDF-only reader responses and remaining review tasks."
         },
         {
           "path": "../results/watkins/README.md",
@@ -1414304,6 +1414940,160 @@
           "proof_locator": "proof of lem:edge beginning at ../unpublished/compact-type-gorenstein/main.tex:189",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN-RESTRICTION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of cor:det; reference thm:main at line 425",
+          "conclusion": "ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-DENSITY",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "thm:main",
+          "proof_locator": "proof of cor:det beginning at ../unpublished/transcendental-frobenius-traces/main.tex:422",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-ALGEBRAIC-DETERMINANT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:main; reference thm:semi at line 369",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "thm:semi",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/transcendental-frobenius-traces/main.tex:368",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:main; reference lem:span at line 387",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:span",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/transcendental-frobenius-traces/main.tex:368",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:semi; reference lem:field at line 347",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-CONSTANTS",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:field",
+          "proof_locator": "proof of thm:semi beginning at ../unpublished/transcendental-frobenius-traces/main.tex:343",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:semi; reference prop:joint at line 348",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "prop:joint",
+          "proof_locator": "proof of thm:semi beginning at ../unpublished/transcendental-frobenius-traces/main.tex:343",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:semi; reference lem:span at line 358",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:span",
+          "proof_locator": "proof of thm:semi beginning at ../unpublished/transcendental-frobenius-traces/main.tex:343",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:semi; reference lem:thin at line 346",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:thin",
+          "proof_locator": "proof of thm:semi beginning at ../unpublished/transcendental-frobenius-traces/main.tex:343",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of thm:semi; reference lem:thin at line 351",
+          "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-PROPER-LOCUS",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:thin",
+          "proof_locator": "proof of thm:semi beginning at ../unpublished/transcendental-frobenius-traces/main.tex:343",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE-MANUSCRIPT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of prop:joint; reference lem:separate at line 308",
+          "conclusion": "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-DISJOINT-RESTRICTIONS",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:separate",
+          "proof_locator": "proof of prop:joint beginning at ../unpublished/transcendental-frobenius-traces/main.tex:302",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-JOINT-COMPONENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of prop:joint; reference lem:span at line 309",
+          "conclusion": "ARITH-FROBENIUS-TRACE-JOINT-COMPONENT",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-MATRIX-SPAN",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "lem:span",
+          "proof_locator": "proof of prop:joint beginning at ../unpublished/transcendental-frobenius-traces/main.tex:302",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-JOINT-COMPONENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "source_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "locator": "proof of prop:tower; reference thm:main at line 541",
+          "conclusion": "ARITH-FROBENIUS-TRACE-TOWER-CRITERION",
+          "conclusion_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "dependency": "ARITH-FROBENIUS-TRACE-DENSITY",
+          "dependency_path": "../unpublished/transcendental-frobenius-traces/main.tex",
+          "reference": "thm:main",
+          "proof_locator": "proof of prop:tower beginning at ../unpublished/transcendental-frobenius-traces/main.tex:527",
+          "routes": [
+            "RULE-ARITH-FROBENIUS-TRACE-TOWER-CRITERION"
           ]
         }
       ],
