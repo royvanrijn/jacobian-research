@@ -69881,7 +69881,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Applies to the specified complexes, not to all spaces with the same stable polynomial. No realization is claimed.
+**Verification limits:** Necessary conditions before the graded splitting test. The specified complexes are excluded there.
 
 ### JONES-FORMAL-SPLITTING-LIMIT
 
@@ -69952,6 +69952,118 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal consequence of Alexander coefficient bounds, symmetry and instanton genus, fiberedness and next-to-top nonvanishing. The forms are necessary only.
+
+### JONES-FLOER-TRIVIAL-ALEXANDER
+
+[Knot Floer rank for nontrivial knots with Alexander polynomial one](jones-unknot/LOW_RANK_FLOER.md)
+
+**Exact scope:** For a nontrivial knot in S³ with normalized Alexander polynomial 1 the total hat knot Floer rank over ℚ or F₂ is at least eleven, and at least thirteen in genus one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Wang v1 including (6.3), Baldwin–Sivek and the square of the full reduced differential. Internal argument.
+
+### JONES-FLOER-SPARSE-SEVEN
+
+[Forced gradings and torsion for the sparse rank-seven alternative](jones-unknot/LOW_RANK_FLOER.md)
+
+**Exact scope:** For Δ=1+E_a+E_{g−1}−E_g with a²=2g−1 and 0<a<g−1, total hat knot Floer rank seven over ℚ or F₂ forces three M−A levels with successive gaps g−2 and a+1 up to reversal. Over F₂ the torsion order is g+a, so the bridge index is at least nine and the unknotting number at least eight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument. Necessary conditions only, with E_i=t^i+t^(−i)−2.
+
+### JONES-WATSON-FLOER-BOUND
+
+[Floer and Alexander bounds at every Watson rank](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** For a preferred strong inversion quotient with positive stable rank R over F₂ and zero integer Euler polynomial, the rational hat Floer rank product of the branch components lies between the coefficient bound B(K₁)B(K₂) in (9)–(10) and 1+4⌊R/8⌋. One nontrivial component with Δ=1 requires R≥24, two require R≥240.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using Wang’s graded inequalities and Dowlin over ℚ with universal coefficients.
+
+### JONES-WATSON-TWO-UNKNOTS
+
+[Two unknotted branch components at Watson rank twelve](jones-unknot/WATSON_ENDPOINTS.md)
+
+**Exact scope:** Under positive Watson rank and zero Euler polynomial, component rank product ≤5 forces two unknots, in particular at rank twelve. Through rank twenty any nontrivial component must be prime and fibered with one of the three sparse nonconstant Alexander polynomials. A rank-seven component in this range requires straight generator span at least nine in u−q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Two unknotted components need not be split. Realization at rank twelve remains open.
+
+### JONES-SPLIT-FIRST-DIFFERENTIAL
+
+[First Bar–Natan differential after splitting the quotient](jones-unknot/GRADED_WATSON.md)
+
+**Exact scope:** For any positive-rank zero Euler preferred quotient, the projected deformed straight complex with G retained is equivalent in u−q to the tensor product of reduced Bar–Natan complexes of the branch components over F₂[G]. The order-one pair counts obey (3).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using undotted homotopies and the first G-adic differential.
+
+### JONES-WATSON-MODEL-EXCLUSION
+
+[No geometric realization of the formal Watson complexes Yₙ](jones-unknot/GRADED_WATSON.md)
+
+**Exact scope:** No preferred strong inversion quotient has the full Bar–Natan complex Yₙ over F₂ up to shift for any n≥1, including Y₂ at rank sixteen. At any positive Watson rank with S=0, if one component is unknotted and the other has reduced rank seven or nine, the latter needs a pair G^r with r≥2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Nahm v1, Wang v1, graded splitting and the endpoint table. Other complexes of the same stable rank or polynomial remain outside the exclusion.
+
+### JONES-SMALL-BRANCH-BRAID
+
+[A braid index restriction on the branch link](jones-unknot/Y2_TANGLES.md)
+
+**Exact scope:** A closed three-braid knot of determinant one with a₂=0 is unknotted. For positive Watson rank and S=0, straight braid index ≤4 and reduced component rank product <15 force both components unknotted. The product condition holds through rank 28.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal three-braid normal form and Burau calculation.
+
+### JONES-SEVEN-BRAID-EXCLUSION
+
+[An infinite family of unknot bands passing Alexander tests but failing Jones cancellation](jones-unknot/Y2_TANGLES.md)
+
+**Exact scope:** For the seven-strand family (1), all integer m,n and all 64 sign choices, the components have Δ=1. The positive base at m=3+22k, n=−1−9k has Δ″_J(1)=0 for every integer k. At mn≠0 the straight Jones value at t=4 differs from the unlink value. At mn=0 the lift is trivial.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay with exact Burau matrices, 36 interpolation samples, 64 sign choices and controls. The valuation argument covers unbounded powers.
 
 ### JONES-EKT-BAND-EXCLUSION
 
@@ -70447,7 +70559,7 @@ Tracked obligations from the catalogue:
 | MRC-UNIFORM-THREADED-CURL-DIAGRAM-TRANSFER | claim | proved / partial | For everyb>=5, exactsourceRII contracts produce the indexedladder, twofinitecells performq²RIIIandqRI forq=b-5, andaninductivefourportendpointbinding gives orientedlinkisotopy closure(Qprime_b P_b)=closure(R sigma4^(2q)). All56Uports andK/Cidentitiesarefixed. Thisisawrittenallb induction, notinferencefromboundedcontrols. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Uniform diagram lemma and Sections2-4; [../results/prime-knot-augmentation-gaps/geometry.tex](../results/prime-knot-augmentation-gaps/geometry.tex): lem:isotopy; [../results/prime-knot-augmentation-gaps/diagram-isotopy.tex](../results/prime-knot-augmentation-gaps/diagram-isotopy.tex): The ladder slides, cap and marked insertion-band induction |
 | GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
 | GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
-| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Does a strong inversion have positive Watson rank over F₂ but identically zero integer graded Euler polynomial? This is equivalent to the full unknotting-number-one Jones counterexample problem. Abstract tangle complexes alone do not realize it. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem |
+| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. At rank twelve the two components must be unknotted. The full formal complexes Yₙ are excluded, but other balanced complexes remain open. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem; [jones-unknot/GRADED_WATSON.md](jones-unknot/GRADED_WATSON.md): Scope of the exclusion; [jones-unknot/Y2_TANGLES.md](jones-unknot/Y2_TANGLES.md): Replay and scope |
 | MRC-T4522-EVEN-CONE-MERIDIONAL-GENERATING-NUMBER-FOUR | claim | proved / partial | For K=T(4,5;2,2) and every even n≥2, the least number of meridians generating Gamma_n is exactly four. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, consequences of (T7) for Gamma_2 and all even n |
 | MRC-T4522-TRIVIAL-TANGLE-DECK-SPLITTING-GENUS-THREE | claim | proved / partial | For K=T(4,5;2,2), among Heegaard splittings of the double branched cover preserved on both sides by the actual deck involution and descending to trivial tangles, the minimum genus is three. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, genus-three lift of the four-bridge sphere and exclusion of smaller genus |
 | MRC-RANK-TWO-AFFINE-EQUIVALENCE-THM-EQUIVALENCE | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex: For the fixed onto $S_3$ colouring and $k\ge2$, the original rank-two-form transitive affine certificate in dimension $k$ exists if and only if $h\ge k-1$. Every such transitive image is the full affine group with linear parts fixing $R$ pointwise and inducing $S_3$ on $V/R$; its order is \[ 24\,8^{k-2}. \] For maximal dimension $k=h+1$, the original bound is $h+2=\ell$. | [meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex](meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex): thm:equivalence;line228 |

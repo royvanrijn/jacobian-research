@@ -22,10 +22,12 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
   **three specials require rank at least sixteen**.
 * For **\(R_T\le28\)** at least one component of the zero-surgery
   branch link is an unknot. The other has determinant one and zero
-  quadratic Conway coefficient. At rank twelve both component Alexander
-  polynomials are 1. For \(R_T\le20\) the other component's Alexander
-  polynomial is either 1 or subject to the sparse fibered alternatives
-  [below](#alexander-polynomials-at-small-rank).
+  quadratic Conway coefficient. At rank twelve **both components
+  are unknots**. Through rank twenty a nontrivial component must be
+  prime and fibered with one of the [three sparse Alexander polynomials](#alexander-polynomials-at-small-rank).
+* The [Floer bound](#a-floer-bound-at-every-watson-rank) applies at
+  every rank. The [graded obstruction](GRADED_WATSON.md) excludes
+  the full formal complexes \(Y_n\) for all \(n\ge2\).
 
 These are necessary conditions. In particular the list at rank twelve
 is not a list of realized examples.
@@ -419,26 +421,132 @@ and no solution.
 
 In particular when \(R_T=12\) the rank bound (8) gives
 \(\rho_K\le5\). None of the nonconstant rows is possible. Thus
-**both component Alexander polynomials are 1**. If the remaining
-component is nontrivial, its reduced rank is five since rank three
-would give a trefoil. Its instanton knot homology then has dimensions
-\(2,1,2\) in Alexander degrees \(-g,0,g\) and vanishes elsewhere,
-where \(g>0\) is its genus. Indeed the top dimension is positive
-and even, its negative counterpart is equal, and the central
-dimension is odd. Together they already cost five.
+**both component Alexander polynomials are 1**.
+
+## A Floer bound at every Watson rank
+
+For a knot \(K\) write \(f(K)=\dim_{\mathbb Q}\widehat{HFK}(K;\mathbb Q)\).
+[Dowlin, Theorem 1.1 and Corollary 1.2, with the construction in
+Theorem 7.3](https://arxiv.org/pdf/1811.07848) gives
+\[
+  f(K)\le \dim_{\mathbb Q}\widetilde{Kh}(K;\mathbb Q)\le \rho_K .
+\]
+The first inequality uses total ranks, unchanged by mirroring. The
+second uses universal coefficients for the free integral reduced cube.
+In particular no change of coefficients in Dowlin's spectral sequence
+is needed.
+
+Here is a lower bound \(B(K)\) on \(f(K)\) that can be used without
+knowing all its groups. Set \(B(U)=1\) for the unknot. For a nontrivial
+knot let \(g\) be its Seifert genus, \(p\) its number of prime factors
+with multiplicity, \(c_i=[t^i]\Delta_K(t)\), and \(r\) its rational top
+Floer dimension. Use
+\[
+ \begin{split}
+ b_i&=\binom{p}{g-i} \quad (0\le i\le g),\\
+ L_i&= b_i r+\left|c_i-(-1)^{g-i}b_i c_g\right|,\\
+ B(K)&= L_0+2\sum_{i=1}^{g}L_i .                                  \tag{9}
+ \end{split}
+\]
+Use zero for an out-of-range binomial. One may replace \(r\) by any
+lower bound, in particular \(|c_g|\) when nonzero and 2 otherwise.
+One may also use \(p=1\) for a nontrivial knot without a decomposition.
+
+Indeed [Wang, v1, Theorem 1.1 and Corollary 1.4](https://arxiv.org/pdf/2612.31249v1)
+give, Maslov degree by Maslov degree, room in degree \(i\) for \(b_i\)
+copies of the top shifted down by \(g-i\). Their combined Euler
+coefficient is \((-1)^{g-i}b_i c_g\). The remaining dimensions must
+supply the absolute residual in (9). For \(p=1\) this uses just the
+top and next-to-top comparison. The top is nonzero and has parity
+\(c_g\bmod 2\). Conjugation supplies the negative degrees. See the
+[grading conventions and genus inputs](LOW_RANK_FLOER.md#the-reduced-complex-and-its-two-first-differentials).
+For example when \(g>1\) the top two levels and their reflections
+alone, with one central class, require
+\(4r+2|c_{g-1}+c_g|+1\) dimensions. In genus one the central level
+is counted only once.
+
+Use the [trivial Alexander bound](LOW_RANK_FLOER.md#trivial-alexander-polynomial)
+to increase \(B(K)\) to at least 11 for a nontrivial knot with
+\(\Delta_K=1\), or 13 in genus one. If a connected sum decomposition
+is known, one can also take the maximum with the product of the
+bounds on the summands, by the rational connected sum formula in
+[Ozsváth–Szabó, equation (5) and Corollary 7.2](https://arxiv.org/pdf/math/0209056).
+In particular with \(P\) prime factors altogether in the two components,
+\(3^P\le f(K_1)f(K_2)\), since a nontrivial knot has nonzero top,
+bottom and central groups.
+
+Combining with (8), every realization must satisfy
+\[
+ \begin{split}
+ B(K_1)B(K_2)&\le f(K_1)f(K_2)\le\rho_1\rho_2
+   =1+2N-2\operatorname{rank} C\\
+ &\le 1+2\sum_\epsilon(N_\epsilon-\lceil m_\epsilon/2\rceil)
+ \le 1+4\lfloor R_T/8\rfloor,\\
+ R_T&\ge 8\left\lceil\frac{B(K_1)B(K_2)-1}{4}\right\rceil.          \tag{10}
+ \end{split}
+\]
+For instance, a nontrivial Alexander-trivial component requires
+\(R_T\ge24\). Two such components require \(R_T\ge240\). These
+are lower bounds, with no assertion of sharpness.
+
+### What changes at small rank
+
+* **Rank twelve forces two unknots.** More generally this holds
+  whenever \(\rho_1\rho_2\le5\). By (7) and the coefficient table,
+  the possible nontrivial component would have \(\Delta=1\). Even
+  without the low-rank classification, Wang's inequality gives
+  \(f\ge9\) for \(g\ge2\), and for \(g=1\) the top and bottom each
+  cost at least two and the odd middle at least three. Both exceed
+  five. In particular at rank twelve \(\operatorname{rank} C=N\).
+  The link itself would still have to be nonsplit.
+* **Through rank twenty**, or whenever \(\rho_1\rho_2\le9\), a
+  nontrivial component must have one of the three **nonconstant**
+  forms in the table. It must be prime. Indeed over the field of
+  two elements the reduced complexes of two summands tensor since
+  the marked resolution circles are joined and their labels are
+  reduced, with the other circles and differentials unchanged.
+  Thus in any nontrivial decomposition into two factors each
+  would have reduced rank three and be a trefoil, contradicting
+  determinant one by multiplicativity.
+* If \(\rho_K=7\) in this range, both rational and mod-two knot
+  Floer ranks equal seven. The coefficient norm gives the lower
+  bound and the upper bound in characteristic two follows from
+  [Nahm, Theorem 1.1](https://arxiv.org/pdf/2505.01914).
+  The [seven-dimensional calculation](LOW_RANK_FLOER.md#a-seven-dimensional-sparse-polynomial)
+  forces bridge index at least nine and unknotting number at least
+  eight for \(K\). It also gives a gap of at least \(a+1\) between
+  the diagonal of \(A=\pm a\) and every other diagonal.
+
+By [Nahm, Corollary 11.17 and Remark 11.18](https://arxiv.org/pdf/2505.01914),
+rank equality identifies the relative \(j-u\) and \(j\bmod 2\) of
+the reduced mod-two Khovanov groups with \(M-A\) and \(A\bmod 2\)
+for the mirror. Thus the two classes corresponding to \(A=\pm a\)
+have the same homological parity and cannot pair with one another.
+At least one must be in a [reduced Bar–Natan pair](ZERO_WATSON_EULER.md#a-knot-filling-restricts-cancellations),
+since only one class is free. Such an arrow has changes
+\((\Delta u,\Delta j)=(1,k)\), so \(k-1\ge a+1\).
+Consequently the span in \(\ell=u-2j\) is at least
+\(2k-1\ge 2a+3\ge9\). The other component is unknotted, and the
+[split homology](GEOMETRIC_SPLITTING.md#the-split-limit-and-a-second-order-obstruction)
+is a graded subquotient of \(B_\bullet\) up to translation. Thus
+\(B_\bullet\) itself must have at least this span. In particular the
+rank-seven option for \(Y_2,Y_3\) fails already here, since their
+nine straight generators have span \(2n+1\).
 
 ## Remaining realization problem
 
-The rank-twelve multisets above all require short specials. The
-first surviving rank under the extra assumption that all lengths
-are divisible by four is still sixteen. For the formal \(Y_2\)
-there must be an unknot and a nontrivial component of rank seven
-or nine, now with the restrictions (7) and the displayed Alexander
-alternatives including 1. Neither a compatible component pair nor
-a formal complex by itself supplies a tangle diagram. The existence
-of any nontrivial preferred quotient with \(S_T=0\) remains open
-in this argument.
+The [graded splitting test](GRADED_WATSON.md) rules out the full
+complexes \(Y_n\) for \(n\ge2\), including the rank-nine component
+option. The [span obstruction](GEOMETRIC_SPLITTING.md#excluding-all-stable-spans-at-most-four)
+already excludes \(Y_1\). These tests leave open other Bar–Natan
+complexes, including ones whose stable dimensions agree with a
+formal model. At rank twelve a candidate has to realize two unknotted
+components with full scalar rank and one of the three multisets
+above. Under the additional assumption that all special lengths
+are divisible by four, the first rank to investigate remains sixteen.
+The [seven-strand construction](Y2_TANGLES.md) gives actual bands
+passing both Alexander tests but fails at a single Jones evaluation.
 
-These are internal written proofs. No crossing-number enumeration,
-independent verification, formal verification or external review
-is claimed.
+These are internal written arguments using the cited results,
+including preprints. No independent replay, formal verification or
+external review is claimed.

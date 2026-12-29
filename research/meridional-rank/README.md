@@ -86,6 +86,14 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Forced shifts when one special supplies half the stable rank | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
 | Component unknot and determinant restrictions for small Watson rank | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
 | Alexander alternatives for the remaining branch component | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| Knot Floer rank for nontrivial knots with Alexander polynomial one | Internal result | proved | [Source](../jones-unknot/LOW_RANK_FLOER.md) |
+| Forced gradings and torsion for the sparse rank-seven alternative | Internal result | proved | [Source](../jones-unknot/LOW_RANK_FLOER.md) |
+| Floer and Alexander bounds at every Watson rank | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| Two unknotted branch components at Watson rank twelve | Internal result | proved | [Source](../jones-unknot/WATSON_ENDPOINTS.md) |
+| First Bar–Natan differential after splitting the quotient | Internal result | proved | [Source](../jones-unknot/GRADED_WATSON.md) |
+| No geometric realization of the formal Watson complexes Yₙ | Internal result | proved | [Source](../jones-unknot/GRADED_WATSON.md) |
+| A braid index restriction on the branch link | Internal result | proved | [Source](../jones-unknot/Y2_TANGLES.md) |
+| An infinite family of unknot bands passing Alexander tests but failing Jones cancellation | Internal result | proved | [Source](../jones-unknot/Y2_TANGLES.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

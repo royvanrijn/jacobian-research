@@ -43,8 +43,9 @@ No conjecture on special lengths is used for the first bound.
 tests below. There are finite complexes over the Bar–Natan tangle
 algebra with the meridional pairing of the trivial tangle and nonzero
 special part, for which the reduced graded Euler contributions agree
-with the trivial tangle against *every* finite test complex. Whether
-a tangle realizes such a cancellation remains open here.
+with the trivial tangle against *every* finite test complex. The [geometric span test](GEOMETRIC_SPLITTING.md) and
+[graded splitting test](GRADED_WATSON.md) exclude the specific
+complexes \(Y_n\) below. Realization by other complexes remains open.
 
 ## Reflection and the rank of the double
 
@@ -437,10 +438,8 @@ not test geometric realization.
 
 Can a nontrivial strongly invertible knot have \(S_T=0\)? Equivalently,
 can an actual preferred quotient tangle have a nonempty collection
-of special components with the signed balance after (3)? The cone
-and pairing calculations do not construct a diagram whose cube of
-resolutions gives \(Y_n\). Excluding these particular complexes would
-also leave other balanced complexes to consider. KWZ v1 Theorem 3.17
+of special components with the signed balance after (3)? The [endpoint bounds](WATSON_ENDPOINTS.md) and the exclusion of
+\(Y_n\) leave other balanced complexes to consider. KWZ v1 Theorem 3.17
 detects a rational tangle when the **whole** reduced complex is the
 single rational component. It does not remove extra summands with
 zero Euler polynomial.

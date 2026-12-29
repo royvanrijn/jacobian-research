@@ -471,10 +471,10 @@ limit alone.
 Does a preferred quotient tangle realize nonzero stable homology
 of span at least five with zero Euler polynomial? The split test
 restricts both the reduced curves and possible Bar–Natan complexes
-lifting them. For the length-four model \(Y_2\) the concrete remaining
-possibilities have component ranks \(\{1,7\}\) or \(\{1,9\}\).
-The argument neither realizes them nor shows that an arbitrary
-balanced configuration must be one of these models.
+lifting them. For the length-four model \(Y_2\) this test gives the two
+rank pairs \(\{1,7\}\) and \(\{1,9\}\). The [graded splitting
+argument](GRADED_WATSON.md) excludes both and all longer \(Y_n\).
+Whether other balanced configurations are realized remains open.
 
 These are internal written arguments without independent or external
 review or formal verification. No crossing-number search is used.
