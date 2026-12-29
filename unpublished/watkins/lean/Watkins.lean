@@ -863,6 +863,23 @@ universe u
 variable {R : Type*} {X Y : Type u} [CommRing R] [AddCommGroup X] [Module R X]
     [AddCommGroup Y] [Module R Y]
 
+/-- Equations (Min) in raw matrix coordinates. The two off-diagonal
+minors carry the unit i + x. No division by 2 is involved. -/
+theorem tameMinors (i x v w a t b c : R) (hi : i ^ 2 = -1) :
+    let τ := !![i + x, v; w, -(i + x)]
+    let φ := !![1 + a + (i + x) * t, b; c, 1 + a]
+    τ.det = 1 - (x * (x + 2 * i) + v * w) ∧
+    φ * τ - τ * φ =
+      !![w * b - v * c, (i + x) * (v * t - 2 * b);
+         (i + x) * (2 * c - w * t), v * c - w * b] := by
+  dsimp only
+  constructor
+  · simp [Matrix.det_fin_two]
+    linear_combination -hi
+  · ext j k
+    fin_cases j <;> fin_cases k <;>
+      simp <;> ring
+
 /-- The two identities (Edge) and a single unit recover both old copies.
 No inverse to the index c or freeness of either module is assumed. -/
 theorem edgeIsomorphism (P : X →ₗ[R] Y) (D : Y →ₗ[R] X) (c t : R)
@@ -995,6 +1012,7 @@ end Homology
 #print axioms squareDegree
 #print axioms crossingDimension
 #print axioms crossingCount
+#print axioms tameMinors
 #print axioms edgeIsomorphism
 #print axioms fourTorsionSign
 #print axioms projectorIdentity

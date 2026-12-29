@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23321 claim/source nodes, 18594 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22118.
+The graph contains 23324 claim/source nodes, 18596 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22121.
 
 The complete endpoint inventory contains 1086 records. Curated topic obligation lists omit 152 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12917,6 +12917,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT](arithmetic/HECKE_WATKINS_TAME_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-LEVEL-GROWTH](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-DIAMOND-ACTION](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-ENHANCED-BASE](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAW-TAME](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-FULL-GERM](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TRACE-CHARTS](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
@@ -14092,7 +14094,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8498 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8501 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

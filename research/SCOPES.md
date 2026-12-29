@@ -117738,6 +117738,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The definite orbit model and exact block functor give flatness. A Jacquet calculation identifies inertia and the two squared edge identities invert both composites at the curve. Coefficients already contain i before graph completion. Lean checks the last inversion given those identities and the unit condition. The local comparison, density and deformation inputs remain external.
 
+### ARITH-HECKE-WATKINS-ENHANCED-BASE
+
+[The real and dyadic base at the enhanced curve](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** The completed product of the framed real and dyadic rings of fixed inverse cyclotomic determinant, at an enhanced curve over a totally real field of even degree d split at two, is a flat domain of dimension 1+8d.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Normality is used on the special fibre over the finite coefficient field and persists through the graph completion by excellence. The theorem on fixed determinant is applied over Q₂ before enhancement. The dimension argument uses FM Lemma 3.4.
+
+### ARITH-HECKE-WATKINS-RAW-TAME
+
+[Integrality of the raw type-i tame ring](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Let D be a complete Noetherian local domain of mixed characteristic (0,2) containing a square root of −1. A raw tame pair reducing to the identity, with inertia of trace zero and determinant one, free Frobenius determinant and residue size one modulo four, gives a domain of dimension dim D + 4. This iterates over a common coefficient ring.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The minor equations present the completed Rees algebra of (2,v,w). The remaining monic quadratic preserves the injection and exponent differences separate its normal forms. Lean checks the raw determinant and commutator formulas. Reduction modulo the coefficient uniformizer can have nilpotents.
+
 ### ARITH-HECKE-WATKINS-VERTICAL-PROPAGATION
 
 [Propagation in the special fibre from finite auxiliary levels](arithmetic/HECKE_WATKINS_ADDITIVE.md)
