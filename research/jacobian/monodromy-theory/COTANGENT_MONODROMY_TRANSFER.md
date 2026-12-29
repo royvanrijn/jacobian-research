@@ -118,7 +118,15 @@ four-variable gradients. The correspondence concerns generic
 permutation actions. Special-fibre groups and polynomial component
 degrees have their own invariants.
 
-## Conditional extensions beyond four sheets
+## Extensions beyond four sheets
+
+The [reduced ratio bound and six-sheet exclusion](PLANE_COUPLED_SLICE_ROTATION.md#sheet-degree-and-the-reduced-ratio)
+give a lower bound of seven on the generic degree of a noninvertible
+plane Keller map. Indeed reduction on both sides forces the larger
+coprime degree to be at least three. The bound excludes degrees two
+through five, and the pencil on the smaller component excludes six.
+Degree one gives an automorphism as above. The field and product
+arguments below apply to this route as well.
 
 The [Puiseux analysis](SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#independent-puiseux-inputs-and-their-scope)
 supplies separate routes beyond the established lower bound of five.

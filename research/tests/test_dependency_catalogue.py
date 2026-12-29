@@ -1456,11 +1456,13 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(missing_source_closure(self.graph), [])
 
     def test_puiseux_routes_keep_separate_hypotheses_and_the_published_floor(self):
+        # Isolate the older conditional routes by withdrawing the paired pole proof.
+        paired = "EVIDENCE-JAC-PLANE-PAIRED-POLE-GROUPS"
         full = "EXT-JASWAL-V1-GENERIC-DEGREE-NINE"
         factor = "EXT-JASWAL-V1-ALL-FIBERS-FACTOR-OBSTRUCTION"
         six = "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
         eight = "JC2-GENERIC-DEGREE-THROUGH-EIGHT"
-        remaining = self.graph.evaluate({full: "open", factor: "open"}, distinct_blockers=True)
+        remaining = self.graph.evaluate({paired: "open", full: "open", factor: "open"}, distinct_blockers=True)
         self.assertEqual(remaining[six]["state"], "conditional")
         self.assertEqual(remaining[eight]["state"], "open")
         self.assertEqual(remaining["JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"]["state"], "conditional")
@@ -1469,7 +1471,7 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(remaining[separation]["state"], "conditional")
         self.assertEqual(remaining[genus]["state"], "open")
         without_roots = self.graph.evaluate(
-            {"EXT-JASWAL-V1-GENERAL-SPLIT-AND-ROOT-ESTIMATES": "open"}, distinct_blockers=True)
+            {paired: "open", "EXT-JASWAL-V1-GENERAL-SPLIT-AND-ROOT-ESTIMATES": "open"}, distinct_blockers=True)
         self.assertEqual(without_roots[separation]["state"], "conditional")
         self.assertEqual(without_roots[genus]["state"], "open")
         self.assertEqual(without_roots["JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"]["state"], "open")
@@ -1479,12 +1481,41 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertTrue(rows)
         self.assertFalse(any(row["domain_excluded"] for row in rows))
         withdrawn = self.graph.evaluate(
-            {node: "open" for node in self.graph.nodes if node.startswith("EXT-JASWAL-V1-")},
+            {node: "open" for node in self.graph.nodes
+             if node == paired or node.startswith("EXT-JASWAL-V1-")},
             distinct_blockers=True)
         self.assertEqual(withdrawn["JC2-GENERIC-DEGREE-THROUGH-FOUR"]["state"], "proved")
         for claim in (six, eight, separation, genus, "HESS-HC4-GENERIC-DEGREE-THROUGH-EIGHT",
                       "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-EIGHT"):
             self.assertEqual(withdrawn[claim]["state"], "open", claim)
+
+    def test_coupled_slices_without_jaswal_and_cost_without_pencil(self):
+        external = {node: "open" for node in self.graph.nodes
+                    if node.startswith("EXT-JASWAL-V1-")}
+        six = "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
+        cost = "JAC-PLANE-SIX-SHEET-ROTATION-COST"
+        ratio = "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+        separation = "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
+        state = self.graph.evaluate(external)
+        for key in (cost, ratio, six, separation, "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION",
+                    "JC2-GENERIC-DEGREE-THROUGH-SIX", "HESS-HC4-GENERIC-DEGREE-THROUGH-SIX",
+                    "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-SIX"):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in ("JC2-GENERIC-DEGREE-THROUGH-EIGHT", "JAC-NINE-SHEET-GENUS",
+                    "JAC-SIX-SHEET-PENCIL-PRIMITIVITY-EXCLUSION"):
+            self.assertEqual(state[key]["state"], "open", key)
+        rows = [r for r in bounds_records(self.graph, state) if r.get("domain_excluded_by") == six]
+        self.assertTrue(rows)
+        self.assertTrue(all(r["domain_excluded"] for r in rows))
+        no_pencil = self.graph.evaluate({**external, "EVIDENCE-JAC-PLANE-SEPARATED-PENCIL": "open"})
+        for key in (cost, separation, "JAC-PLANE-COUPLED-SLICE-ROTATION"):
+            self.assertEqual(no_pencil[key]["state"], "proved", key)
+        for key in (ratio, six):
+            self.assertEqual(no_pencil[key]["state"], "open", key)
+        no_caps = self.graph.evaluate({**external, "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION": "open"})
+        self.assertEqual(no_caps[ratio]["state"], "proved")
+        self.assertEqual(no_caps[six]["state"], "open")
+        self.assertEqual(no_caps[cost]["state"], "proved")
 
     def test_orevkov_series_is_separate_from_general_plane_degree(self):
         finite = "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"

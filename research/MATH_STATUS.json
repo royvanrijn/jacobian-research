@@ -58566,7 +58566,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M1, projection of meridians and local degree count in the original normalization"
             },
             {
@@ -58606,7 +58606,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M2, primitive alternatives and generation by meridians with disjoint partners"
             },
             {
@@ -58638,7 +58638,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M3, faithfulness on blocks and exclusion of proper refinements"
             },
             {
@@ -58670,7 +58670,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M4, alternating groups, small actions and the product transfers"
             },
             {
@@ -58700,7 +58700,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M6, rank-one local calculation and excess count"
             }
           ],
@@ -58751,7 +58751,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M7, directional costs and deformation with transitive meridian images"
             }
           ],
@@ -58790,7 +58790,7 @@
           "sources": [
             {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M7, directional costs and deformation with transitive meridian images"
             }
           ],
@@ -63430,6 +63430,160 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal proof audit."
+        },
+        {
+          "id": "JAC-PLANE-SIX-SHEET-ROTATION-COST",
+          "title": "Six-sheet directional ramification costs at least ten in every coordinate",
+          "scope": "For a hypothetical six-sheet complex plane Keller map, every polynomial target coordinate has finite ramification sum at least ten. Equality requires genus two, two poles and reduced denominator two or five. In particular mixed symmetric cost eight is excluded before the pencil argument.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification.",
+          "bounds": [
+            {
+              "quantity": "directional ramification cost",
+              "domain": "Every polynomial target coordinate of a hypothetical complex six-sheet plane Keller map",
+              "sense": "lower",
+              "value": 10,
+              "units": "finite ramification sum",
+              "domain_excluded_by": "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
+            }
+          ]
+        },
+        {
+          "id": "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "title": "Simultaneous pole groups of two plane Keller components",
+          "scope": "For a complex plane Keller pair in a frame with coprime total degree ratio p/q and p,q≥2, the full fields of the two general slices have the paired pole lists of (3)–(5). Every group contributes pqkθ/s sheets and has gcd(s,kθ)=1.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "title": "Cyclic quotient data and a common genus correction for opposite slices",
+          "scope": "For the paired groups of a complex plane Keller pair reduced on both sides, the two full capped covers have models (6), the indicated stabilizers, multipliers and cyclotomic multiplicities. Both ramification sums obey (7) with the same correction c≥R−1. No realization or action on the uncut slice is assumed.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-POLE-SEPARATION",
+          "title": "Closest separation of Puiseux groups from the opposite pole data",
+          "scope": "For the paired groups in a twice reduced complex plane Keller frame, a failure of (9) with θ=1 and k≤p+q forces a distinct group satisfying (10), strictly for k>1. A lone such group or any number of identical groups with θ=k=1 satisfy (9). For the latter the closest split cannot be through zero with a denominator jump.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-SEPARATED-PENCIL",
+          "title": "A polynomial pencil on each separated slice",
+          "scope": "In a complex plane Keller pair with p,q≥2 coprime and (9) at every group, the two polynomial parts of the indicated roots give nonconstant pencils, with the pole and leading coefficient bounds of (11) in both directions. Each has degree at least two.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-COUPLED-PENCIL-GENUS",
+          "title": "Joint genus test for separated slices with generating pencils",
+          "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime pencil degree suffices. Composite degree alone does not.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+          "title": "Sheet degree is at least twice the larger reduced degree",
+          "scope": "For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame where the coprime total degree ratio p/q has p,q≥2, N≥2 max(p,q). Such a frame exists. This excludes N=2 through 5 and ratio 3/8 at N=9.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification.",
+          "bounds": [
+            {
+              "quantity": "generic field degree",
+              "domain": "Complex plane Keller pair with more than one sheet and reduced degree ratio p/q, p,q≥2",
+              "sense": "lower",
+              "expression": "2 max(p,q)"
+            }
+          ]
+        },
+        {
+          "id": "JAC-PLANE-SIX-SHEET-EXCLUSION",
+          "title": "Exclusion of six-sheet plane Keller maps by coupled slices",
+          "scope": "No complex polynomial plane Keller map has generic field degree six. After reduction the ratio is 3/2. Odd genus excludes two groups and simultaneous leading-term cancellation excludes the single group. Together with the reduced ratio bound every counterexample has at least seven sheets.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
         }
       ],
       "open_questions": [
@@ -63470,7 +63624,7 @@
           "node": "GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT"
         },
         {
-          "question": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10).",
+          "question": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. Six-sheet maps are excluded by the separate coupled slice argument.",
           "source": "hessian/hc4-triangular-graphs/EXCEPTIONAL_FOLD_MINIMAL_WEIGHT_BOUNDARY_EXCLUSION.md",
           "kind": "mathematical",
           "node": "GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION"
@@ -63478,7 +63632,7 @@
         {
           "node": "JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION",
           "kind": "mathematical",
-          "question": "Construct a complex polynomial plane Keller map with nontrivial generic geometric alternating group, or exclude every such map. Every faithful transitive A4 and A5 action is excluded. Only natural A_N on N>=6 original sheets remains. At six sheets one 3-cycle curve is necessary. A threshold of nine uses the separate conditional degree-eight route.",
+          "question": "Construct a complex polynomial plane Keller map with nontrivial generic geometric alternating group, or exclude every such map. Every faithful transitive A4 and A5 action is excluded. Only natural A_N on N>=7 original sheets remains by the coupled slice exclusion. A threshold of nine uses the separate conditional degree-eight route.",
           "source": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md"
         },
         {
@@ -63498,12 +63652,6 @@
           "source": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
           "kind": "mathematical",
           "node": "GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH"
-        },
-        {
-          "node": "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
-          "question": "Exclude actual polynomial plane Keller maps of generic sheet degree six. Retain the refined S6 and A6 affine cusp profiles and the full normalization. The two saturated S6 profiles and the A6 case with two unramified primes require nonabelian Orevkov invariant. With one unramified prime A6 requires a unique A1 source singularity over an ordinary cusp, and with zero its sole intrinsic cusp is (2,5). All cases have no proper intermediate field. In the smooth six-sheet cases, the S₆ directional bounds are 7, 7 and 8, with weighted total-degree bounds 8, 8 and 9. A sole-transposition exceptional fold has original longitudinal degree at least 48. The immersed sole-transposition slice strengthens the fold bound to 60, with restriction degrees (8,10) at equality. The immersed A₆ sole 3-cycle branch has composite width at least six and genus at least two. At width six the remaining genus and pole-count pairs are (2,4) and (3,2). In both cuspidal alternating profiles, every width is composite and at least six, the ordinary degree of the ramified curve is at least eight, and no polynomial target frame has coprime widths. The singular width-five genus-two profile is excluded. Marked admission of the mixed symmetric elliptic slices remains open.",
-          "kind": "mathematical",
-          "source": "jacobian/monodromy-theory/KELLER_BOUNDARY_CUSP_PROFILES_AND_OREVKOV_INVARIANT.md"
         },
         {
           "question": "Prove inversion for three-variable characteristic-zero polynomial Keller maps of ordinary degree six all of whose nonzero linear combinations of target components have degree at least four. Degrees through five and sextic maps admitting a component of degree at most three are settled. A scalar of the form r=g(x)+A(x)v with A nonconstant in an affine source frame is also excluded. A quartic target combination of degree exactly one in an affine source direction also forces inversion. This closes the triple-line, parabolic, tangent-conic and squarefree forms in the quartic affine-source reduction. The ordinary minimum is seven for maps with a nontrivial one-parameter torus action diagonal in affine source and target coordinates. Independent sextic leading parts satisfy the closed-pencil restrictions from the rational leading-pair slice. Line pencils with birational outer map of degree at least four are settled. Cubic outer maps of a line pencil reduce to degree at most five or leading rank at most one. Coprime binary sextic parts reduce to leading rank at most one. For a line pencil with quadratic outer map, a binary quartic common factor reduces sextic leading rank to at most one. Closed pencils of ordinary degree three are excluded. A common divisor regularity argument excludes both ordinary cubic cube pencils and the weighted cube pencil in weights (2,2,3). Coprime leading pairs of mixed degrees satisfy the higher-member singular basepoint restriction and the disjoint tangent obstruction. For cubic outer maps of a tangent-conic pencil, the reduced singular member, immersive square branch and both cusps away from the square are excluded. The last cubic case in the classification has its cusp at the square, where the degree-five corrections are divisible by x^2 and x^3 in the second and third components, respectively. The highest tuple (P^3,P*x^4,x^6) persists in weights (4,5,6), and the next binary reduction in weights (10,15,18) is (y^6,x^4*y^2,x^6+k*x^3*y^2+e*y^4). In weights (10,15,20) the tuple returns to (P^3,P*x^4,x^6+k*x^3*P+e*P^2). The cubic-outer square-cusp sector with k nonzero is invertible. For e nonzero the exceptional constant affine-scalar plane is excluded by its planar degree pair. For e=0 the third component is affine in z. Two affine outputs give a bounded fibre completion; a quadratic middle output is excluded in the noninvertible branch by a residue and a signed weight on the generic fixed-third fibre. The k=0 sector is also invertible when e is nonzero, by axial descent to an affine middle output and the simple-component residue obstruction to its transverse parameter. For k=e=0 the (2,3,5) tuple is uncorrected and at (2,3,6) it is (x^3*z^3,x^5*z+sigma*x^2*z^2,x^6+delta*x^3*z). In particular the first and third z-degrees are 3 and at most 1. The k=e=0 sector with delta nonzero is invertible by the prime-support lift and the affine-coefficient residue analysis. The final k=e=delta=0 cases are settled by excluding the binary and repeated affine third outputs. Thus every tangent-conic cubic outer map in the stated class is invertible. For quadratic outer maps on a tangent-conic pencil, every squarefree common factor outside the pencil is excluded. The reduced in-pencil case g=q=xy is also excluded by a conic reference through degree five, weighted analysis and a collapsed affine line. The doubled common factor g=x^2 with a transverse binary member q(0,y) nonzero has no Keller completion by the transverse Veronese exclusion. The doubled common factor g=x^2 with the reduced binary member q=xy is also excluded, by comparing the quadratic transverse coefficient with the original sextic. The remaining normalized quadratic outer tangent-conic cases have p=xz+y^2, q=x^2, and g=p or g=q. The two binomial axial ties are excluded. The first possible axial ties are at z-weight two for g=p and at z-weight 3/2 for g=q. At these weights the highest tuples are binary of the recorded forms or yield the same complete highest z-tuple (y*z^4,x*y*z^3,x^2*y*z^2) after affine changes. In the shared nonbinary case the first lower z coefficients a,b,c satisfy x^2*a-2*x*b+c proportional to x^3*y, and the highest tuple in (0,-1,1) is (W*z^3,x*W*z^2,x^2*W*z) with W=y*z+a(x,0). For g=p a nontrivial binary tie at weight two is excluded by an elliptic relative differential and the divisorial regularity of a rational slice. When the weight-two tuple is binary, the original ordinary tuple returns in weights (2,3,4). The same binary branch has no tie at z-weight 5/2. The only candidate axial tie at weight three is i*x^2*z^2 in the third output, and i is forced to vanish by the transverse reduction, cusp exclusion and exact quadratic-level bracket. Hence the binary smooth-common-factor branch has no tie through axial weight three, and the tuple at (1,2,3) is (P^3,P^2*x^2,P*x^4). The binary smooth-common-factor branch is invertible. Its affine-in-z reduction has complete z-degrees (3,2,1); distinct quadratic parameters force inversion by restriction to a common-root plane. Coincident parameters have no Keller completion by the generic-level bracket and a critical-plane obstruction. A nontrivial binary tie for g=q would require the mixed tuple (x^2*P^2,x^4*P,x^6+j*x*P^2), with j nonzero, in weights (4,5,6). That tuple is excluded by a transverse-weight calculation and the generic-level bracket of the resulting affine-in-z output. The nonbinary doubled tie at weight 3/2 is also excluded by a divisor-regular slice. The doubled square-member frame with ordinary tuple (x^2*P^2,x^4*P,x^6) is invertible. The remaining axial weight-five corrections are excluded by the transverse lift, and the final transverse degree argument forces a bounded coordinate completion or a squarefree-factor contradiction. The third axial residue excludes the nonbinary smooth-common-factor branch. Together with the binary inversion theorem and the other exclusions, this proves inversion for all quadratic outer maps on a tangent-conic pencil. A nonbinary quartic common factor on a line pencil has transverse degree one, since the transverse-degree-three case collapses an affine line. Profile (6,5,4) is invertible with coprime squarefree lower leading forms, and profile (6,5,5) has no completion with coprime quintic leading forms. Profile (6,4,4) with coprime lower forms is invertible in the binary case or when the projective quartic ratio is closed. The closed-ratio case passes through (x^6,x^4,C) and the first weighted square. The coprime nonbinary case with nonclosed ratio reduces to quadratic outer forms on a closed conic pencil. In the reduced tangent-conic frame, the p^2*q term of the sextic vanishes. Profile (6,5,4) with an irreducible quintic leading form coprime to the quartic is invertible. The squarefree cusp argument excludes its shared quadratic-power alternative and the weighted boundary (W^2,W^3,y^3 z^2) with W=x^2+y. The weighted-square component has a coordinate completion of inverse degree at most four and forces inversion up to ordinary map degree 25 under the same weighted-square hypothesis. In binary profiles (6,5,4) and (6,5,5), ordinary cusps cannot account for all common derivative lines. A separate exclusion applies when both lower components give the fixed-level quadratic chart at every common line and the sextic first has odd contact of order three or five. Any simultaneous reduction of the retained degree-seven example to ordinary degree at most six requires a source automorphism outside the specified flag-triangular class and algebraically dependent highest forms of x_1, y_1, and 2-3*x_1*y_1-x_1^2*z_1. The unrestricted minimum is six or seven.",
@@ -63575,7 +63723,7 @@
         "Whole root charts transfer any r>1 unramified multiplicity to an actual degree-rd plane Keller map with cyclic deck subgroup and a specified affine pseudo-plane source image. The new marked ramified prime has nonpolar common coordinate, and selected opens are not full finite intermediate normalizations. This architecture remains unexcluded.",
         "Alternating Laurent extensions have surjective etale Jacobian-one charts over the whole affine target, but no polynomial affine-space realization over the displayed affine base, by normalization units. This does not exclude their abstract A_n actions through different extensions.",
         "One fixed rational determinant-one A3 map carries infinitely many whole A10 field fibres of the original paired pencil. Arala known concentrated-inertia pencils extend this root-field transfer overQ to every admissible n=m²+1, oddm>=3, with genericS_n and coordinate degree<=20n-54. Arbitrary rational finite-etale families have a fixed A4 compiler; each minimum-rank concentrated Arala Hasse product family of rank 2^(n-2) occurs in one fixed A3 map with generic S_(2^(n-2)).",
-        "Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).",
+        "Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The primary source audit for the reported degree-five exclusion is separate from the internal proof. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).",
         "Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The direct all-root argument gives internal plane inversion through maximum total degree 185 independently of the earlier conditional degree-124 census. The final degree-180 row is excluded by 248 leading classes and four lower coefficient rows. The degree-150 square face is excluded on a general fibre with three triple poles. The separate GGHV transcription audit remains open.",
         "A separate complete grade29 root-relation packet extends the established whole-piece zero interval to19–29. This finite certificate is distinct from the already sharp inverse-degree29 theorem; any claim about the entire one-generator algebra needs a further complete tail argument.",
         "The classical index-four cyclic model has nonzero words in every internal grade, yet inverse degree seven. Whole-piece extinction is therefore unavailable at every Engel index p>=4; the remaining fixed-p4 problem concerns the weighted inverse sums.",
@@ -63602,7 +63750,8 @@
         "A further choice of pencil excludes every nonzero finite orbit on rational affine cohomology in degree one, so even geometric puncture divisors of degree zero inject into the Jacobian. Forcing a boundary deficit with this monodromy restriction remains equivalent to JC2.",
         "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.",
         "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
-        "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus."
+        "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
+        "Every noninvertible complex plane Keller map requires at least seven sheets under the internal proof. In a target frame reduced on both sides the sheet count is at least twice the larger coprime degree. The direct bound of ten on six-sheet directional cost excludes the mixed elliptic residual even before the full exclusion. The cyclic actions are on capped surfaces only. The proposed exclusion through eight sheets remains conditional."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -65369,7 +65518,7 @@
           "node": "GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT"
         },
         {
-          "question": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10).",
+          "question": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. Six-sheet maps are excluded by the separate coupled slice argument.",
           "source": "hessian/hc4-triangular-graphs/EXCEPTIONAL_FOLD_MINIMAL_WEIGHT_BOUNDARY_EXCLUSION.md",
           "kind": "mathematical",
           "node": "GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION"
@@ -202510,7 +202659,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, exact reductions and counterexamples to stronger closure proposals"
           }
         ],
@@ -202535,7 +202684,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization and limitations of Wick-power tests"
           }
         ],
@@ -203438,7 +203587,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Factorial windows and exceptional scales, first-window implication to the unrestricted factorial conjecture"
           }
         ],
@@ -203587,7 +203736,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -203605,7 +203754,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -203634,7 +203783,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -203662,7 +203811,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -203690,7 +203839,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Giraudin’s total-degree-five theorem"
           }
         ],
@@ -203710,7 +203859,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 1"
           }
         ],
@@ -203729,7 +203878,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 1"
           }
         ],
@@ -203748,7 +203897,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 2"
           }
         ],
@@ -203767,7 +203916,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -203794,7 +203943,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -203820,7 +203969,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -215631,7 +215780,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M5, odd inertia and all-odd cubic regularity"
           }
         ],
@@ -217843,7 +217992,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, linear-vacuum cubic growth obstruction"
           }
         ],
@@ -262530,7 +262679,7 @@
         "title": "Finite-target compatibility of surviving polar folds",
         "kind": "gap",
         "status": "open",
-        "scope": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10).",
+        "scope": "For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. Six-sheet maps are excluded by the separate coupled slice argument.",
         "sources": [
           {
             "path": "hessian/hc4-triangular-graphs/RAMIFIED_FOLD_VALUATIONS_AND_COMMON_COORDINATE_POLES.md",
@@ -262584,7 +262733,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/KELLER_IMMERSED_FOLD_DEGREE_PAIR.md",
-            "sha256": "dcf86f25533f4b18b285f7c24ab5b685aceccd929a09b8ddd2008f0e2a249d4d",
+            "sha256": "dae2a6f6b9dc88bc3429932291be3ee5c9622aba35339e25f52ecd681a7ee5c7",
             "locator": "SixSheetImmersedFoldDegreePair"
           }
         ],
@@ -272806,7 +272955,7 @@
       {
         "id": "JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION",
         "title": "Alternating generic monodromy for polynomial plane Keller maps",
-        "scope": "Construct a complex polynomial plane Keller map with nontrivial generic geometric alternating group, or exclude every such map. Every faithful transitive A4 and A5 action is excluded. Only natural A_N on N>=6 original sheets remains. At six sheets one 3-cycle curve is necessary. A threshold of nine uses the separate conditional degree-eight route.",
+        "scope": "Construct a complex polynomial plane Keller map with nontrivial generic geometric alternating group, or exclude every such map. Every faithful transitive A4 and A5 action is excluded. Only natural A_N on N>=7 original sheets remains by the coupled slice exclusion. A threshold of nine uses the separate conditional degree-eight route.",
         "topic": "jacobian",
         "kind": "gap",
         "status": "open",
@@ -272827,12 +272976,12 @@
           },
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Theorem (five- and six-sheet branch profiles)"
           },
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, alternating groups, small actions and the product transfers"
           }
         ]
@@ -273299,7 +273448,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Finite check and source boundary"
           }
         ],
@@ -277827,7 +277976,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Moh’s inclusive degree-100 result and author summary"
           }
         ],
@@ -277847,7 +277996,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
           }
         ],
@@ -277870,7 +278019,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
           }
         ]
@@ -281430,7 +281579,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, paragraphs from the Wick-pair padding formula through the cubic-image obstruction"
           }
         ],
@@ -281466,7 +281615,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, independent Wick-pair contraction and its nonzero factorials"
           }
         ],
@@ -281484,7 +281633,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization using the last nonzero moment"
           }
         ],
@@ -281502,7 +281651,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, Wick-pair padding, linear-vacuum normalization, and rescaling by 1/a!"
           }
         ],
@@ -281520,7 +281669,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, unrestricted complex quantifier"
           }
         ],
@@ -281538,7 +281687,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization and radial padding"
           }
         ],
@@ -281556,7 +281705,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, heat order and recovery of all Taylor coefficients by Hermite markers"
           }
         ],
@@ -281574,7 +281723,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, the unrestricted safety condition"
           }
         ],
@@ -281592,7 +281741,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, the Hermite-coordinate order condition"
           }
         ],
@@ -281610,7 +281759,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, transported product and the Wick-pair example"
           }
         ],
@@ -281628,7 +281777,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, imaginary-Gaussian formula, Hu–Yan Theorem 5.3"
           }
         ],
@@ -281648,7 +281797,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, canonical Wick correlation after Hu–Yan Theorem 5.3"
           }
         ],
@@ -281666,7 +281815,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, displayed S_a(R), Wick-power factorization and positive falling-factorial multiplier"
           }
         ],
@@ -281684,7 +281833,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, unresolved canonical-marker variant and exact radial padding test"
           },
           {
@@ -281710,7 +281859,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, full original-marker identity for the independent null multiplier"
           }
         ],
@@ -281728,7 +281877,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, A=1+V and the ensuing full original-marker identity"
           }
         ],
@@ -281746,7 +281895,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, Gaussian-preserving shear and heat transform with squared gradient −10"
           }
         ],
@@ -281764,7 +281913,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, explicit coupled phase, squared gradient 35 and the fixed-k polynomiality obstruction"
           }
         ],
@@ -281782,7 +281931,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, complete-functional tilt obstruction by the evaluation span of preserving derivations"
           }
         ],
@@ -281800,7 +281949,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, independent seed and pure power, followed by the cubic raw-moment bound"
           }
         ],
@@ -281843,7 +281992,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Gaussian safety-to-purity, the exact positive radial multiplier and rescaling"
           },
           {
@@ -363556,7 +363705,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           }
         ],
@@ -363578,7 +363727,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           }
         ],
@@ -363599,7 +363748,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           },
           {
@@ -363623,7 +363772,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
           }
         ],
@@ -363649,7 +363798,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
           }
         ],
@@ -364400,7 +364549,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Polynomial product structure"
           }
         ],
@@ -364418,7 +364567,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Hessian gradients and Weyl position assignments"
           }
         ],
@@ -364435,7 +364584,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Hessian gradients and Weyl position assignments"
           }
         ],
@@ -364452,7 +364601,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364469,7 +364618,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364488,7 +364637,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364500,7 +364649,8 @@
             "quantity": "generic field degree",
             "domain": "Noninvertible polynomial plane Keller maps over characteristic-zero fields",
             "sense": "lower",
-            "value": 5
+            "value": 5,
+            "superseded_by": "JC2-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -364513,7 +364663,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364525,7 +364675,8 @@
             "quantity": "generic field degree",
             "domain": "Noninvertible gradients of complex four-variable polynomial potentials with nonzero constant Hessian determinant",
             "sense": "lower",
-            "value": 5
+            "value": 5,
+            "superseded_by": "HESS-HC4-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -364538,7 +364689,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364550,7 +364701,8 @@
             "quantity": "generic field degree",
             "domain": "Ordered-symbol polynomial maps associated to nonsurjective positional rank-two Weyl endomorphisms over characteristic-zero fields",
             "sense": "lower",
-            "value": 5
+            "value": 5,
+            "superseded_by": "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -364563,7 +364715,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -364580,7 +364732,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
             "locator": "Low generic degrees and the A4 exclusion"
           }
         ],
@@ -392032,7 +392184,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Santibáñez-Leal's coefficient-system exclusions"
           }
         ],
@@ -392057,7 +392209,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Niedbala Giraudin's normalized Newton exclusions"
           }
         ],
@@ -392082,7 +392234,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Theorem 1.2 of the degree-147 preprint"
           }
         ],
@@ -399676,7 +399828,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Opening comparison and Sections The weighted boundary identity, The sole branch curve and its normalization, Finite check and source boundary"
           }
         ],
@@ -399697,7 +399849,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "The weighted boundary identity"
           }
         ],
@@ -399716,7 +399868,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "The sole branch curve and its normalization"
           }
         ],
@@ -399735,7 +399887,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Theorem (five- and six-sheet branch profiles)"
           }
         ],
@@ -399754,7 +399906,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Corollary (absence of a proper intermediate field)"
           }
         ],
@@ -399773,7 +399925,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Corollary (six sheets with an unramified boundary)"
           }
         ],
@@ -399785,14 +399937,14 @@
       },
       {
         "id": "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
-        "title": "Polynomial admission in the surviving six-sheet profiles",
+        "title": "Polynomial admission in the six-sheet profiles",
         "kind": "gap",
         "status": "open",
-        "scope": "Exclude actual polynomial plane Keller maps of generic sheet degree six. Retain the refined S6 and A6 affine cusp profiles and the full normalization. The two saturated S6 profiles and the A6 case with two unramified primes require nonabelian Orevkov invariant. With one unramified prime A6 requires a unique A1 source singularity over an ordinary cusp, and with zero its sole intrinsic cusp is (2,5). All cases have no proper intermediate field. In the smooth six-sheet cases, the S₆ directional bounds are 7, 7 and 8, with weighted total-degree bounds 8, 8 and 9. A sole-transposition exceptional fold has original longitudinal degree at least 48. The immersed sole-transposition slice strengthens the fold bound to 60, with restriction degrees (8,10) at equality. The immersed A₆ sole 3-cycle branch has composite width at least six and genus at least two. At width six the remaining genus and pole-count pairs are (2,4) and (3,2). In both cuspidal alternating profiles, every width is composite and at least six, the ordinary degree of the ramified curve is at least eight, and no polynomial target frame has coprime widths. The singular width-five genus-two profile is excluded. Marked admission of the mixed symmetric elliptic slices remains open. The new Puiseux routes are conditional. The separate boundary-profile method remains open.",
+        "scope": "Exclude all complex polynomial plane Keller maps of generic sheet degree six, including every symmetric and alternating boundary profile.",
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Monodromy and the six-sheet cases with an unramified prime"
           },
           {
@@ -399807,7 +399959,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-            "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+            "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
             "locator": "SixSheetProjectionWidths, including the coalescing-meridian argument and SixSheetExceptionalFoldDegree"
           },
           {
@@ -399822,12 +399974,12 @@
           },
           {
             "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-            "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+            "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
             "locator": "SixSheetLowWidthWeierstrassResidual"
           },
           {
             "path": "jacobian/monodromy-theory/KELLER_IMMERSED_FOLD_DEGREE_PAIR.md",
-            "sha256": "dcf86f25533f4b18b285f7c24ab5b685aceccd929a09b8ddd2008f0e2a249d4d",
+            "sha256": "dae2a6f6b9dc88bc3429932291be3ee5c9622aba35339e25f52ecd681a7ee5c7",
             "locator": "SixSheetImmersedFoldDegreePair"
           },
           {
@@ -399917,8 +400069,13 @@
           },
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A shorter six-sheet reduction using primitivity"
+          },
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "PlaneSixSheetExclusion, both paired lists"
           }
         ],
         "topics": [
@@ -399928,8 +400085,7 @@
         "origin": "internal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "assessment": "Boundary profiles and field primitivity are necessary restrictions. Excluding the actual maps needs additional geometry.",
-        "next_action": "Audit the two pole profiles, the lower bounds 14 and 36 and the approximate-root estimate in Jaswal v1 through Corollary 6.3. The primitivity argument then suffices."
+        "assessment": "Resolved internally by the paired pole classification and a degree-two pencil. The separate routes via Jaswal retain their hypotheses."
       },
       {
         "id": "JAC-FIXED-A3-CRITICAL-SECTION-FAMILIES",
@@ -402848,7 +403004,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-            "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+            "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
             "locator": "SixSheetExceptionalFoldDegree"
           }
         ]
@@ -485660,7 +485816,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Four-variable Hessians"
           }
         ],
@@ -486562,7 +486718,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Independent Puiseux inputs and their scope"
           }
         ]
@@ -486579,7 +486735,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A genus bound from the pole divisor"
           }
         ],
@@ -486597,7 +486753,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A genus bound from the pole divisor"
           }
         ],
@@ -486622,8 +486778,13 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Checking the pole count"
+          },
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "PlaneReducedRatioSheetBound, 5<6"
           }
         ]
       },
@@ -486639,7 +486800,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Checking the pole count"
           }
         ]
@@ -486656,7 +486817,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A nine-sheet test and the ratio three to eight"
           }
         ],
@@ -486678,7 +486839,7 @@
       {
         "id": "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION",
         "title": "Nine sheets exclude normalized ratio three to eight",
-        "scope": "A normalized complex plane Keller map of generic degree nine cannot have coprime component-degree ratio 3/8. The single vertex forces separation, k-l<=18 and k-l>=21.",
+        "scope": "A normalized complex plane Keller map of generic degree nine cannot have coprime component-degree ratio 3/8.",
         "kind": "claim",
         "status": "open",
         "topic": "jacobian",
@@ -486687,8 +486848,13 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A nine-sheet test and the ratio three to eight"
+          },
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "PlaneReducedRatioSheetBound, 9<16"
           }
         ]
       },
@@ -486704,12 +486870,17 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Separation for three pole vertices at nine sheets"
+          },
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "PlanePoleSeparation, identical groups and the zero coefficient at the last split"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Audit the tree inputs through Jaswal v1 Lemma 5.7, especially the multiplicity divisibility of Lemma 5.1. The conditional separation argument does not use Proposition 6.2."
+        "assessment": "Direct closest-separation proof for the specified list. The argument does not assume a complete classification of nine-sheet maps."
       },
       {
         "id": "GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT",
@@ -486723,12 +486894,12 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Independent Puiseux inputs and their scope"
           }
         ],
         "gap_kind": "verification",
-        "next_action": "Start with Lemma 5.1 and Proposition 6.2, then the degree-six inputs. Check the exceptional merge in Section 10 separately."
+        "next_action": "Check the full tree propagation and the higher-sheet arguments, including the exceptional merge in Section 10. The independent internal exclusion through six does not audit the preprint."
       },
       {
         "id": "JC2-GENERIC-DEGREE-THROUGH-FIVE",
@@ -486742,8 +486913,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486751,7 +486922,8 @@
             "quantity": "generic field degree",
             "domain": "Noninvertible polynomial plane Keller maps over characteristic-zero fields",
             "sense": "lower",
-            "value": 6
+            "value": 6,
+            "superseded_by": "JC2-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -486767,8 +486939,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486776,7 +486948,8 @@
             "quantity": "generic field degree",
             "domain": "Noninvertible gradients of complex four-variable polynomial potentials with nonzero constant Hessian determinant",
             "sense": "lower",
-            "value": 6
+            "value": 6,
+            "superseded_by": "HESS-HC4-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -486792,8 +486965,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486801,7 +486974,8 @@
             "quantity": "generic field degree",
             "domain": "Ordered-symbol polynomial maps associated to nonsurjective positional rank-two Weyl endomorphisms over characteristic-zero fields",
             "sense": "lower",
-            "value": 6
+            "value": 6,
+            "superseded_by": "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-SIX"
           }
         ]
       },
@@ -486817,8 +486991,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486842,8 +487016,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486867,8 +487041,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486892,8 +487066,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486917,8 +487091,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486942,8 +487116,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-            "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-            "locator": "Conditional extensions beyond four sheets"
+            "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+            "locator": "Extensions beyond four sheets"
           }
         ],
         "bounds": [
@@ -486967,7 +487141,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
             "locator": "Using both deck cases for plane inversion"
           }
         ]
@@ -486984,7 +487158,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "A shorter six-sheet reduction using primitivity"
           }
         ]
@@ -487178,7 +487352,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-            "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+            "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
             "locator": "Separation for three pole vertices at nine sheets"
           }
         ],
@@ -494904,7 +495078,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M2, primitive alternatives and generation by meridians with disjoint partners"
           }
         ],
@@ -494922,7 +495096,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, alternating groups, small actions and the product transfers"
           }
         ],
@@ -494948,7 +495122,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, conditional bounds from Jaswal v1"
           }
         ],
@@ -494980,7 +495154,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, alternating groups, small actions and the product transfers"
           }
         ],
@@ -494998,7 +495172,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, alternating groups, small actions and the product transfers"
           }
         ],
@@ -495016,7 +495190,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M5, odd inertia and all-odd cubic regularity"
           }
         ],
@@ -495042,7 +495216,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M5, odd inertia and all-odd cubic regularity"
           }
         ],
@@ -495060,7 +495234,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M5, odd inertia and all-odd cubic regularity"
           }
         ],
@@ -495080,7 +495254,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M5, odd inertia and all-odd cubic regularity"
           }
         ],
@@ -495100,7 +495274,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M7, directional costs and deformation with transitive meridian images"
           }
         ],
@@ -495120,7 +495294,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M7, directional costs and deformation with transitive meridian images"
           }
         ],
@@ -495140,7 +495314,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-            "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+            "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
             "locator": "M4, alternating groups, small actions and the product transfers"
           }
         ],
@@ -556267,7 +556441,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
             "locator": "Theorem PlaneSliceGenusBounds."
           }
         ],
@@ -556286,7 +556460,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
             "locator": "Theorem PlaneEllipticPoleProfiles."
           }
         ],
@@ -556305,7 +556479,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
             "locator": "Proposition PlaneSliceDifferentialJets."
           }
         ],
@@ -556324,7 +556498,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
             "locator": "Lemma PlaneSliceRotation."
           }
         ],
@@ -556343,8 +556517,160 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-            "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+            "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
             "locator": "Lemma PlaneSmallPoleCompanions."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIX-SHEET-ROTATION-COST",
+        "title": "Evidence for Six-sheet directional ramification costs at least ten in every coordinate",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical six-sheet complex plane Keller map, every polynomial target coordinate has finite ramification sum at least ten. Equality requires genus two, two poles and reduced denominator two or five. In particular mixed symmetric cost eight is excluded before the pencil argument.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Corollary SixSheetRotationCost."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PAIRED-POLE-GROUPS",
+        "title": "Evidence for Simultaneous pole groups of two plane Keller components",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair in a frame with coprime total degree ratio p/q and p,q≥2, the full fields of the two general slices have the paired pole lists of (3)–(5). Every group contributes pqkθ/s sheets and has gcd(s,kθ)=1.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Lemma PlanePairedPoleGroups."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION",
+        "title": "Evidence for Cyclic quotient data and a common genus correction for opposite slices",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the paired groups of a complex plane Keller pair reduced on both sides, the two full capped covers have models (6), the indicated stabilizers, multipliers and cyclotomic multiplicities. Both ramification sums obey (7) with the same correction c≥R−1. No realization or action on the uncut slice is assumed.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Theorem PlaneCoupledSliceRotation."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-POLE-SEPARATION",
+        "title": "Evidence for Closest separation of Puiseux groups from the opposite pole data",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the paired groups in a twice reduced complex plane Keller frame, a failure of (9) with θ=1 and k≤p+q forces a distinct group satisfying (10), strictly for k>1. A lone such group or any number of identical groups with θ=k=1 satisfy (9). For the latter the closest split cannot be through zero with a denominator jump.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Lemma PlanePoleSeparation."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SEPARATED-PENCIL",
+        "title": "Evidence for A polynomial pencil on each separated slice",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In a complex plane Keller pair with p,q≥2 coprime and (9) at every group, the two polynomial parts of the indicated roots give nonconstant pencils, with the pole and leading coefficient bounds of (11) in both directions. Each has degree at least two.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Proposition PlaneSeparatedPencil."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COUPLED-PENCIL-GENUS",
+        "title": "Evidence for Joint genus test for separated slices with generating pencils",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime pencil degree suffices. Composite degree alone does not.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Corollary PlaneCoupledPencilGenus."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+        "title": "Evidence for Sheet degree is at least twice the larger reduced degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame where the coprime total degree ratio p/q has p,q≥2, N≥2 max(p,q). Such a frame exists. This excludes N=2 through 5 and ratio 3/8 at N=9.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Theorem PlaneReducedRatioSheetBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIX-SHEET-EXCLUSION",
+        "title": "Evidence for Exclusion of six-sheet plane Keller maps by coupled slices",
+        "kind": "source",
+        "status": "proved",
+        "scope": "No complex polynomial plane Keller map has generic field degree six. After reduction the ratio is 3/2. Odd genus excludes two groups and simultaneous leading-term cancellation excludes the single group. Together with the reduced ratio bound every counterexample has at least seven sheets.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "locator": "Theorem PlaneSixSheetExclusion."
           }
         ],
         "dependency_coverage": "complete",
@@ -558501,7 +558827,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Nguyen, Theorem 3.6 and its appeal to Theorem 3.4; recorded in Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
         },
         "dependency_coverage": "partial"
@@ -603339,7 +603665,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Moh’s inclusive degree-100 result and author summary"
         },
         "dependency_coverage": "partial"
@@ -603353,7 +603679,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
         },
         "dependency_coverage": "partial"
@@ -603369,7 +603695,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
         },
         "dependency_coverage": "partial"
@@ -603383,7 +603709,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds; restriction of planar maximum component degree from at most 107 to at most 104"
         },
         "dependency_coverage": "partial"
@@ -603397,7 +603723,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds; restriction of four-variable total potential degree from at most 108 to at most 105"
         },
         "dependency_coverage": "partial"
@@ -605258,7 +605584,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, displayed Wick-pair factorization and its power version"
         }
       },
@@ -605273,7 +605599,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, the −P^L/μ_L construction; safe recomposition at root zero"
         }
       },
@@ -605291,7 +605617,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, high-order padding after the linear-vacuum normalization"
         }
       },
@@ -605306,7 +605632,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, Hermite coefficient recovery; iterated Gaussian integration by parts"
         }
       },
@@ -605320,7 +605646,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, both Wick-pair powers tend to zero and their product has constant term m!"
         }
       },
@@ -605335,7 +605661,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, apply the polynomial imaginary-copy formula to (HP)^k"
         }
       },
@@ -605350,7 +605676,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, canonical Wick factorization and exact radial moment multiplier"
         }
       },
@@ -605366,7 +605692,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, normalize a safe nonpure phase to unit 1−t and use that all original Wick-power markers are polynomial under safety"
         }
       },
@@ -605381,7 +605707,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, displayed Wick contraction for all original markers and time-Weyl stability"
         }
       },
@@ -605398,7 +605724,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, unweighted seed 1−t, null multiplier, and coefficient identity Φ[A^k]=1+(k−1)t"
         }
       },
@@ -605414,7 +605740,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, displayed HP for the safe shear and selected action −5t²+O(t³)"
         }
       },
@@ -605431,7 +605757,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, safe shear, imaginary-copy period formula and the coupled critical action"
         }
       },
@@ -605446,7 +605772,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, Gaussian integration by parts, divisorial tangency and full evaluation span"
         }
       },
@@ -605462,7 +605788,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Gaussian safety-to-purity, product of independent unit periods and Stirling comparison for raw moments"
         }
       },
@@ -663036,7 +663362,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -663050,7 +663376,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -663064,7 +663390,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -663726,7 +664052,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
           "locator": "Hessian gradients and Weyl position assignments"
         },
         "dependency_coverage": "partial"
@@ -663742,7 +664068,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
           "locator": "Hessian gradients and Weyl position assignments"
         },
         "dependency_coverage": "partial"
@@ -663756,7 +664082,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
           "locator": "Low generic degrees and the A4 exclusion"
         },
         "dependency_coverage": "partial"
@@ -663772,7 +664098,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
           "locator": "Low generic degrees and the A4 exclusion"
         },
         "dependency_coverage": "partial"
@@ -723069,7 +723395,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "The weighted boundary identity"
         },
         "dependency_coverage": "complete"
@@ -723085,7 +723411,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "The sole branch curve and its normalization"
         },
         "dependency_coverage": "complete"
@@ -723100,7 +723426,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Theorem and section Monodromy and the six-sheet cases with an unramified prime"
         },
         "dependency_coverage": "complete"
@@ -723114,7 +723440,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Theorem (five- and six-sheet branch profiles)"
         },
         "dependency_coverage": "complete"
@@ -723128,7 +723454,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Corollary (absence of a proper intermediate field)"
         },
         "dependency_coverage": "complete"
@@ -723145,7 +723471,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Corollary (six sheets with an unramified boundary)"
         },
         "dependency_coverage": "complete"
@@ -724186,7 +724512,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-          "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+          "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
           "locator": "KellerDirectionalRamification and Meridians and polar ends"
         }
       },
@@ -724203,7 +724529,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-          "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+          "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
           "locator": "SixSheetProjectionWidths, including the coalescing-meridian argument"
         }
       },
@@ -724218,7 +724544,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-          "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+          "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
           "locator": "SixSheetExceptionalFoldDegree"
         }
       },
@@ -728230,7 +728556,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-          "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+          "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
           "locator": "SixSheetAlternatingCuspProjectionGenus"
         }
       },
@@ -728246,7 +728572,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-          "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+          "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
           "locator": "SixSheetSingularAlternatingWidthFourFibre"
         }
       },
@@ -728263,7 +728589,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-          "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+          "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
           "locator": "SixSheetMixedEqualityEllipticFibre"
         }
       },
@@ -728279,7 +728605,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-          "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+          "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
           "locator": "SixSheetLowWidthWeierstrassResidual"
         }
       },
@@ -734007,7 +734333,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/monodromy-theory/KELLER_IMMERSED_FOLD_DEGREE_PAIR.md",
-          "sha256": "dcf86f25533f4b18b285f7c24ab5b685aceccd929a09b8ddd2008f0e2a249d4d",
+          "sha256": "dae2a6f6b9dc88bc3429932291be3ee5c9622aba35339e25f52ecd681a7ee5c7",
           "locator": "SixSheetImmersedFoldDegreePair"
         }
       },
@@ -798403,7 +798729,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
         },
         "dependency_coverage": "partial"
@@ -798417,7 +798743,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
         },
         "dependency_coverage": "partial"
@@ -798431,7 +798757,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
         },
         "dependency_coverage": "partial"
@@ -799151,7 +799477,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "A genus bound from the pole divisor, count H^i g^j for 0<=j<m in one space of sections"
         },
         "dependency_coverage": "partial"
@@ -799165,7 +799491,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Checking the pole count, a lone contribution of five would force s alpha=5 or 2 beta<=5"
         },
         "dependency_coverage": "partial"
@@ -799181,7 +799507,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "A shorter six-sheet reduction using primitivity, rank specialization produces a forbidden intermediate field of degree three"
         },
         "dependency_coverage": "partial"
@@ -799195,7 +799521,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Independent Puiseux inputs and their scope, six is below nine and automorphisms have degree one"
         },
         "dependency_coverage": "partial"
@@ -799209,7 +799535,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Checking the pole count, partitions of nine, divisibility and the congruence at zero"
         },
         "dependency_coverage": "partial"
@@ -799227,7 +799553,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "A nine-sheet test and the ratio three to eight, compare ramification with the linear series and exclude a cubic polynomial factor"
         },
         "dependency_coverage": "partial"
@@ -799243,7 +799569,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "A nine-sheet test and the ratio three to eight, single split forces separation, a degree-one H and contradictory bounds on k-l. No factor obstruction is needed."
         },
         "dependency_coverage": "partial"
@@ -799258,8 +799584,8 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-          "locator": "Conditional extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+          "locator": "Extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
         },
         "dependency_coverage": "partial"
       },
@@ -799273,8 +799599,8 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-          "locator": "Conditional extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+          "locator": "Extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
         },
         "dependency_coverage": "partial"
       },
@@ -799287,8 +799613,8 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-          "locator": "Conditional extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+          "locator": "Extensions beyond four sheets, finite coefficient field descent with the indicated exclusion"
         },
         "dependency_coverage": "partial"
       },
@@ -799301,7 +799627,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Using both deck cases for plane inversion. Using both deck cases for plane inversion, exclusion satisfies the first disjunct of coverage"
         },
         "dependency_coverage": "partial"
@@ -799318,7 +799644,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Using both deck cases for plane inversion. Using both deck cases for plane inversion, minimize the generic degree and use the cyclic atlas in the nontrivial case"
         },
         "dependency_coverage": "partial"
@@ -799332,7 +799658,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "locator": "Canonical finite étale receivers. Forget the dimension bound, retaining the canonical coupling and degree control."
         },
         "dependency_coverage": "partial"
@@ -799346,7 +799672,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "A shorter six-sheet reduction using primitivity, excludes all actual six-sheet maps"
         },
         "dependency_coverage": "partial"
@@ -799410,7 +799736,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Separation for three pole vertices at nine sheets, a zero-root edge forces z at least four on its sibling and at most three at the same split"
         },
         "dependency_coverage": "partial"
@@ -799425,7 +799751,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "locator": "Separation for three pole vertices at nine sheets, all six arithmetic shapes satisfy the separation condition"
         },
         "dependency_coverage": "partial"
@@ -805675,7 +806001,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M1, projection of meridians and local degree count in the original normalization"
         },
         "dependency_coverage": "partial"
@@ -805690,7 +806016,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M2, primitive alternatives and generation by meridians with disjoint partners"
         },
         "dependency_coverage": "partial"
@@ -805705,7 +806031,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M3, faithfulness on blocks and exclusion of proper refinements"
         },
         "dependency_coverage": "partial"
@@ -805720,7 +806046,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805735,7 +806061,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805753,7 +806079,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805768,7 +806094,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, conditional bounds from Jaswal v1"
         },
         "dependency_coverage": "partial"
@@ -805784,7 +806110,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805801,7 +806127,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805816,7 +806142,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M5, odd inertia and all-odd cubic regularity"
         },
         "dependency_coverage": "partial"
@@ -805831,7 +806157,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M5, odd inertia and all-odd cubic regularity"
         },
         "dependency_coverage": "partial"
@@ -805849,7 +806175,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M6, rank-one local calculation and excess count"
         },
         "dependency_coverage": "partial"
@@ -805867,7 +806193,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M7, directional costs and deformation with transitive meridian images"
         },
         "dependency_coverage": "partial"
@@ -805884,7 +806210,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M7, directional costs and deformation with transitive meridian images"
         },
         "dependency_coverage": "partial"
@@ -805898,7 +806224,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805913,7 +806239,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M4, alternating groups, small actions and the product transfers"
         },
         "dependency_coverage": "partial"
@@ -805930,7 +806256,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M5, odd inertia and all-odd cubic regularity"
         },
         "dependency_coverage": "partial"
@@ -805946,7 +806272,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
           "locator": "M7, directional costs and deformation with transitive meridian images"
         },
         "dependency_coverage": "partial"
@@ -858310,7 +858636,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "locator": "Theorem PlaneSliceGenusBounds."
         },
         "dependency_coverage": "complete"
@@ -858327,7 +858653,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "locator": "Theorem PlaneEllipticPoleProfiles."
         },
         "dependency_coverage": "complete"
@@ -858343,7 +858669,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "locator": "Proposition PlaneSliceDifferentialJets."
         },
         "dependency_coverage": "complete"
@@ -858359,7 +858685,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "locator": "Lemma PlaneSliceRotation."
         },
         "dependency_coverage": "complete"
@@ -858374,10 +858700,224 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "locator": "Lemma PlaneSmallPoleCompanions."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIX-SHEET-ROTATION-COST",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIX-SHEET-ROTATION-COST",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-KELLER-DIRECTIONAL-RAMIFICATION",
+          "JAC-PLANE-SLICE-ROTATION",
+          "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+          "JAC-PLANE-SLICE-GENUS-BOUNDS"
+        ],
+        "conclusion": "JAC-PLANE-SIX-SHEET-ROTATION-COST",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Corollary SixSheetRotationCost."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PAIRED-POLE-GROUPS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-PAIRED-POLE-GROUPS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Lemma PlanePairedPoleGroups."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COUPLED-SLICE-ROTATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-SLICE-ROTATION",
+          "JAC-PLANE-KELLER-DIRECTIONAL-RAMIFICATION",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-COUPLED-SLICE-ROTATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Theorem PlaneCoupledSliceRotation."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-POLE-SEPARATION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-PAIRED-POLE-GROUPS"
+        ],
+        "conclusion": "JAC-PLANE-POLE-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Lemma PlanePoleSeparation."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SEPARATED-PENCIL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS"
+        ],
+        "conclusion": "JAC-PLANE-SEPARATED-PENCIL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Proposition PlaneSeparatedPencil."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COUPLED-PENCIL-GENUS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COUPLED-PENCIL-GENUS",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE"
+        ],
+        "conclusion": "JAC-PLANE-COUPLED-PENCIL-GENUS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Corollary PlaneCoupledPencilGenus."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-CRITICAL-SCALE"
+        ],
+        "conclusion": "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Theorem PlaneReducedRatioSheetBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIX-SHEET-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIX-SHEET-EXCLUSION",
+          "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-COUPLED-PENCIL-GENUS",
+          "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+          "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE"
+        ],
+        "conclusion": "JAC-PLANE-SIX-SHEET-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "Theorem PlaneSixSheetExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "PAIRED-SLICES-TO-SIX-SHEET-ADMISSION",
+        "premises": [
+          "JAC-PLANE-SIX-SHEET-EXCLUSION"
+        ],
+        "conclusion": "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "PlaneSixSheetExclusion, unconditional exclusion for all boundary profiles"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "REDUCED-RATIO-TO-FIVE-SHEET-EXCLUSION",
+        "premises": [
+          "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+        ],
+        "conclusion": "JAC-PUISEUX-FIVE-SHEET-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "PlaneReducedRatioSheetBound, 5<6"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "REDUCED-RATIO-TO-NINE-SHEET-THREE-EIGHTHS",
+        "premises": [
+          "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+        ],
+        "conclusion": "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "PlaneReducedRatioSheetBound, 9<16"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "PAIRED-POLES-TO-THREE-VERTEX-SEPARATION",
+        "premises": [
+          "JAC-PLANE-POLE-SEPARATION"
+        ],
+        "conclusion": "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "locator": "PlanePoleSeparation, last split through zero for identical groups"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "COUPLED-SLICES-TO-CHARACTERISTIC-ZERO-SIX",
+        "premises": [
+          "JC2-GENERIC-DEGREE-THROUGH-FIVE",
+          "JAC-PLANE-SIX-SHEET-EXCLUSION"
+        ],
+        "conclusion": "JC2-GENERIC-DEGREE-THROUGH-SIX",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+          "locator": "Extensions beyond four sheets, coefficient field descent with the paired slice exclusion"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -858776,7 +859316,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessians, unbounded version of the same exclusion"
             },
             "dependency_coverage": "partial",
@@ -859115,7 +859655,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, purity of every safe phase excludes unit 1−t"
             }
           },
@@ -859130,7 +859670,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, normalize and pad a hypothetical counterexample to the specified order"
             }
           },
@@ -859598,7 +860138,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -859613,7 +860153,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -859658,7 +860198,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 100"
             },
             "dependency_coverage": "partial"
@@ -859716,7 +860256,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
             },
             "dependency_coverage": "partial"
@@ -859731,7 +860271,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -859776,7 +860316,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 104"
             },
             "dependency_coverage": "partial"
@@ -859834,7 +860374,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
             },
             "dependency_coverage": "partial"
@@ -859849,7 +860389,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -859894,7 +860434,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 107"
             },
             "dependency_coverage": "partial"
@@ -861041,7 +861581,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, take the maximum cutoff over the finite Hermite degree packet"
             }
           },
@@ -861056,7 +861596,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, each fixed marker belongs to a finite Hermite degree packet"
             }
           }
@@ -861080,7 +861620,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, restrict the unresolved canonical-marker assertion to phases of sufficiently high order"
             }
           },
@@ -861095,7 +861635,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Gaussian safety-to-purity, take Q=P(ZW)^a/a! and reflect every fixed canonical period through the nonzero multiplier"
             }
           }
@@ -866133,7 +866673,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
             },
             "dependency_coverage": "partial"
@@ -866148,7 +866688,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
             },
             "dependency_coverage": "partial"
@@ -866193,7 +866733,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+              "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 124"
             },
             "dependency_coverage": "partial"
@@ -866296,7 +866836,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866311,7 +866851,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866326,7 +866866,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866341,7 +866881,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866368,7 +866908,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866383,7 +866923,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866398,7 +866938,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -866413,7 +866953,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
               "locator": "Low generic degrees and the A4 exclusion"
             },
             "dependency_coverage": "partial"
@@ -868552,8 +869092,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868567,8 +869107,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868582,8 +869122,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868597,8 +869137,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           }
@@ -868624,8 +869164,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868639,8 +869179,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868654,8 +869194,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868669,8 +869209,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           }
@@ -868696,8 +869236,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868711,8 +869251,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868726,8 +869266,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           },
@@ -868741,8 +869281,8 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-              "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
-              "locator": "Conditional extensions beyond four sheets"
+              "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
+              "locator": "Extensions beyond four sheets"
             },
             "dependency_coverage": "partial"
           }
@@ -869091,7 +869631,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M5, odd inertia and all-odd cubic regularity"
             },
             "dependency_coverage": "partial"
@@ -869107,7 +869647,7 @@
             "status": "proved",
             "proof": {
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
-              "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
+              "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9",
               "locator": "M5, odd inertia and all-odd cubic regularity"
             },
             "dependency_coverage": "partial"
@@ -969699,6 +970239,17 @@
                 "JAC-PLANE-DEGREE-180-SHIFTED-LAYERS",
                 "JAC-PLANE-DEGREE-180-BRANCH-BOUNDS"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+              "locator": "Introduction and PlaneSeparatedPencil. Comparison with Proposition 4.1, separation (6.1), and adaptation of the contour proof of Proposition 6.2. Theorem 1.1 and Corollary 1.2 are prior claims only.",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-PAIRED-POLE-GROUPS",
+                "JAC-PLANE-POLE-SEPARATION",
+                "JAC-PLANE-SEPARATED-PENCIL",
+                "JAC-PLANE-SIX-SHEET-EXCLUSION"
+              ]
             }
           ],
           "local_sources": [
@@ -969770,6 +970321,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-PLANE-DEGREE-176-NINE-SHEETS"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+              "locator": "PlaneCoupledPencilGenus and PlaneSixSheetExclusion, large degree on the smooth projective curve, Lemma 53.5.2 and duality",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-COUPLED-PENCIL-GENUS",
+                "JAC-PLANE-SIX-SHEET-EXCLUSION"
               ]
             }
           ],
@@ -1005803,6 +1006363,27 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Read the statement of the classical Wiman bound for genus at least two in the introduction. The fixed point estimates needed here, including genus one and the improvement for two fixed points, are proved in the note."
+        },
+        {
+          "id": "REF-JAC-PARSAD-RAJEEVSARATHY-SANKI-CYCLIC-ACTIONS",
+          "title": "Geometric realizations of cyclic actions on surfaces",
+          "citation": "S. Parsad, K. Rajeevsarathy and B. Sanki, arXiv:1705.10206v2, Definition 2.1, p. 5.",
+          "urls": [
+            "https://arxiv.org/pdf/1705.10206#page=5"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+              "locator": "Cyclic data and a direct cost bound, inverse rotation convention in Definition 2.1. Formulas (1) and (2) derived here.",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIX-SHEET-ROTATION-COST",
+                "JAC-PLANE-COUPLED-SLICE-ROTATION"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1029296,7 +1029877,7 @@
         },
         {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+          "sha256": "aef23fcc29c048d41878187e7b0ae2a04969d0142fc7af52e33662ab282d6e2d",
           "role": "documentation",
           "claims": [
             "HESS-HC4-JC2-DEGREE-TRANSFER",
@@ -1196103,7 +1196684,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
-          "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
+          "sha256": "ebc61050be960b4f71336793de92496487a7f8fd33bafab91a1cf520b2774863",
           "role": "proof",
           "claims": [
             "JAC-COTANGENT-PRODUCT-FIBRES-AND-MONODROMY",
@@ -1196138,7 +1196719,9 @@
             "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
             "EXT-JASWAL-V1-GENERIC-DEGREE-NINE",
             "JC2-GENERIC-DEGREE-THROUGH-FOUR",
-            "JAC-SIX-SHEET-PENCIL-PRIMITIVITY-EXCLUSION"
+            "JAC-SIX-SHEET-PENCIL-PRIMITIVITY-EXCLUSION",
+            "JAC-PLANE-SIX-SHEET-EXCLUSION",
+            "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
           ],
           "gaps": [],
           "statements": [
@@ -1214524,7 +1215107,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md",
-          "sha256": "2322145687c00c82c91c7924e803c6ce062d81dd89800fab3f634d0cf925d782",
+          "sha256": "715fa229476b8c02cfbfc65e1c83bdf6410469749d7d056d03a5c27eaf1c7e7c",
           "role": "proof",
           "claims": [
             "JAC-PLANE-REFINED-DICRITICAL-BUDGET",
@@ -1220886,7 +1221469,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/KELLER_DIRECTIONAL_RAMIFICATION_AND_POLAR_ENDS.md",
-          "sha256": "dfcb7446059e635a1f8ed7cd08bb1b80ccbff6be1a38ea97d1e995fa338282a9",
+          "sha256": "c62362296d7dda78ed5f29135ca6c9b420c024d529524cbcf49c2bbcad4e3051",
           "role": "proof",
           "claims": [
             "JAC-PLANE-KELLER-DIRECTIONAL-RAMIFICATION",
@@ -1225150,7 +1225733,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/KELLER_SIX_SHEET_CUSP_SLICE_GENUS.md",
-          "sha256": "f5666c458f84db8fc32527894b1ba98f6b7251bd9ad5527fa459e2ffff69f5f5",
+          "sha256": "8a622940416af828ca7be5e1c79b6fa720a6c4d61781032626510578ef660aa1",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIX-SHEET-ALTERNATING-CUSP-PROJECTION-GENUS",
@@ -1230824,7 +1231407,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/KELLER_IMMERSED_FOLD_DEGREE_PAIR.md",
-          "sha256": "dcf86f25533f4b18b285f7c24ab5b685aceccd929a09b8ddd2008f0e2a249d4d",
+          "sha256": "dae2a6f6b9dc88bc3429932291be3ee5c9622aba35339e25f52ecd681a7ee5c7",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE60"
@@ -1324765,7 +1325348,7 @@
           ],
           "role": "proof",
           "explanation": "Disjoint meridians after passage to blocks, primitive group restrictions, the all-odd trace criterion and geometry of half-support transpositions.",
-          "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9"
+          "sha256": "8e6b7aa619d84763203a68a4753ae1c36769e438f607d107b86c763605dba5e9"
         },
         {
           "path": "jacobian/monodromy-theory/verify_disjoint_meridians.py",
@@ -1381375,7 +1381958,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_SLICE_DIFFERENTIALS.md",
-          "sha256": "0fe6d1a831f7e37ddc4bf2885022ae134ba46acfaa66941516851799daf6f862",
+          "sha256": "5919c10f2ca2e6dfbf79ddb3d43158848469c828a0d093b55c4164160fd5da35",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SLICE-GENUS-BOUNDS",
@@ -1381432,6 +1382015,103 @@
           ],
           "gaps": [],
           "explanation": "Adjunction, coefficient estimates and a cyclic action on capped surfaces give genus bounds for all intermediate slices. An additional Puiseux orbit calculation restricts the elliptic case for the full source. The application to rational members leaves unrestricted selection open."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIX-SHEET-ROTATION-COST",
+            "JAC-PLANE-PAIRED-POLE-GROUPS",
+            "JAC-PLANE-COUPLED-SLICE-ROTATION",
+            "JAC-PLANE-POLE-SEPARATION",
+            "JAC-PLANE-SEPARATED-PENCIL",
+            "JAC-PLANE-COUPLED-PENCIL-GENUS",
+            "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "JAC-PLANE-SIX-SHEET-EXCLUSION",
+            "JAC-PUISEUX-FIVE-SHEET-EXCLUSION",
+            "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIX-SHEET-ROTATION-COST",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-KELLER-DIRECTIONAL-RAMIFICATION",
+            "JAC-PLANE-SLICE-ROTATION",
+            "JAC-PLANE-ELLIPTIC-POLE-PROFILES",
+            "JAC-PLANE-SLICE-GENUS-BOUNDS",
+            "EVIDENCE-JAC-PLANE-PAIRED-POLE-GROUPS",
+            "JAC-PLANE-SLICE-POLES",
+            "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION",
+            "JAC-PLANE-PAIRED-POLE-GROUPS",
+            "EVIDENCE-JAC-PLANE-POLE-SEPARATION",
+            "EVIDENCE-JAC-PLANE-SEPARATED-PENCIL",
+            "JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "EVIDENCE-JAC-PLANE-COUPLED-PENCIL-GENUS",
+            "JAC-PLANE-SEPARATED-PENCIL",
+            "JAC-PLANE-COUPLED-SLICE-ROTATION",
+            "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE",
+            "EVIDENCE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "JAC-PLANE-POLE-SEPARATION",
+            "EVIDENCE-JAC-PLANE-SIX-SHEET-EXCLUSION",
+            "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "JAC-PLANE-COUPLED-PENCIL-GENUS",
+            "JAC-PLANE-SIX-SHEET-EXCLUSION"
+          ],
+          "statements": [
+            {
+              "locator": "Corollary SixSheetRotationCost.",
+              "nodes": [
+                "JAC-PLANE-SIX-SHEET-ROTATION-COST"
+              ]
+            },
+            {
+              "locator": "Lemma PlanePairedPoleGroups.",
+              "nodes": [
+                "JAC-PLANE-PAIRED-POLE-GROUPS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneCoupledSliceRotation.",
+              "nodes": [
+                "JAC-PLANE-COUPLED-SLICE-ROTATION"
+              ]
+            },
+            {
+              "locator": "Lemma PlanePoleSeparation.",
+              "nodes": [
+                "JAC-PLANE-POLE-SEPARATION"
+              ]
+            },
+            {
+              "locator": "Proposition PlaneSeparatedPencil.",
+              "nodes": [
+                "JAC-PLANE-SEPARATED-PENCIL"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneCoupledPencilGenus.",
+              "nodes": [
+                "JAC-PLANE-COUPLED-PENCIL-GENUS"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneReducedRatioSheetBound.",
+              "nodes": [
+                "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneSixSheetExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIX-SHEET-EXCLUSION"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
+            "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
+          ],
+          "explanation": "Both full coordinate slices from common Puiseux groups, explicit cyclic models, separation and a polynomial pencil. Written proof independent of the proposed exclusion through eight."
         }
       ]
     },

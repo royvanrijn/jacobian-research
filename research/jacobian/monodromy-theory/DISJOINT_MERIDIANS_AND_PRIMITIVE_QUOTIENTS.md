@@ -206,7 +206,10 @@ and the fixed-sheet condition excluding regular cyclic actions,
 this reduces the nontrivial alternating realization question to
 natural \(A_N\) for \(N\ge6\). The
 [six-sheet census](SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md)
-requires one 3-cycle curve at \(N=6\). Accepting
+requires one 3-cycle curve at \(N=6\). The separate
+[coupled slice exclusion](PLANE_COUPLED_SLICE_ROTATION.md#closing-six-sheets)
+raises the minimum for actual maps to seven original sheets. It
+does not exclude six blocks in a larger action. Accepting
 [Jaswal v1, Corollary 1.2](sources/jaswal-hexagon-2612.01596v1.pdf)
 would give at least nine sheets for the alternating case and sixteen
 for primitive affine monodromy, whose next possible degree is a

@@ -79,18 +79,23 @@ components, then by the quotient dimension and finally the function-field
 degree. Apply it in characteristic zero to \(F-b\) for each target \(b\).
 Over \(\mathbb C\), étaleness makes every nonempty fibre reduced of
 dimension zero, so the first three counts agree. The deficit at a cusp is a length identity by finite flatness of the
-normalization. A more restrictive test for
-**GAP-JAC-PLANE-SIX-SHEET-ADMISSION** is now available.
+normalization. The [coupled coordinate slices](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
+give an internal exclusion through six sheets. In every frame reduced
+on both sides the sheet count is at least twice the larger coprime
+degree. At six sheets the two remaining lists of poles contradict
+the genus constraints on a degree-two pencil.
 [Jaswal, Theorem 1.1 and Corollary 1.2](https://hexagonmath.org/pdf/2612.01596v1)
 claims exclusion through eight sheets. The [shorter six-sheet route](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-shorter-six-sheet-reduction-using-primitivity)
 combines his earlier pole and genus data with the repository's
 primitivity theorem. Check the edge propagation and approximate-root
 estimates before relying on this input. At nine sheets the
 [pole-divisor test](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-nine-sheet-test-and-the-ratio-three-to-eight)
-conditionally excludes the normalized ratio \(3/8\). The
+conditionally excludes the normalized ratio \(3/8\), already
+excluded by the reduced ratio bound. The
 [three-vertex argument](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#separation-for-three-pole-vertices-at-nine-sheets)
-now gives separation in the last row using just the pole and split
-data. With the additional ramification, approximate-root and
+gives separation in the last row using the pole and split
+data. The same separation follows directly from the closest
+separation estimate for identical groups. With the additional ramification, approximate-root and
 factorization inputs, the genus is at most seven and \(k-l\le48\)
 across all six rows. For the three equal vertices impose this last
 bound at each merge and trace the surviving splits to the terminal
@@ -249,9 +254,9 @@ specified normalized Newton shapes.
 
 **Repository evidence.** The explicit characteristic-zero Keller collision
 in dimension three has an internal proof. In the plane, birational inversion
-and the exclusions through generic degree four force at least five generic
-sheets for any counterexample. The conditional Puiseux routes above
-raise this to six, seven or nine with separate hypotheses. Cotangent doubling preserves the whole scheme
+and the coupled slice proof force at least seven generic sheets
+for any counterexample. The improvement to nine remains conditional.
+Cotangent doubling preserves the whole scheme
 fibres, finite locus, normalization and geometric permutation action. The
 same lower bound transfers to positional rank-two Weyl assignments and,
 under Tang's structural alternative, complex four-variable Hessian gradients.

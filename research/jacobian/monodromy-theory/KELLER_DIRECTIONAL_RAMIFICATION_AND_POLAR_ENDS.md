@@ -189,8 +189,12 @@ The width-five transposition examples investigated in the
 [comparison note](https://github.com/alok/jacobian-two/blob/ded8e67fb47c155f83ec9bd68af6014499fc2d61/docs/research-log.md#2026-07-21-the-smallest-width-five-s6-near-miss-is-cyclic)
 test the existence of a transitive complement representation.
 The width-six lower bound here uses the actual original
-polynomial source. The bounds leave higher-width curves and
-the full degree-six admission problem open.
+polynomial source. These bounds alone leave higher widths. The
+[rotation argument](PLANE_COUPLED_SLICE_ROTATION.md#cyclic-data-and-a-direct-cost-bound)
+gives cost at least ten in every coordinate, and the
+[paired pole and pencil argument](PLANE_COUPLED_SLICE_ROTATION.md#closing-six-sheets)
+excludes all six-sheet maps. The profile bounds here isolate what
+follows from the earlier geometric inputs.
 
 **Corollary SixSheetExceptionalFoldDegree.**
 If a six-sheet complex plane Keller map with only one ramified

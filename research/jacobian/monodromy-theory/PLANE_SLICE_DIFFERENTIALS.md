@@ -63,7 +63,11 @@ In particular \(N\ge7\) in genus one. For \(N=6\)
 every target coordinate has full slice genus at least two and
 finite ramification sum at least nine. Indeed the table gives the
 sheet bound by addition, and Riemann–Hurwitz gives
-\(N+2g+r-2\) for the finite sum.
+\(N+2g+r-2\) for the finite sum. The
+[coupled slice argument](PLANE_COUPLED_SLICE_ROTATION.md)
+raises nine to ten by cyclotomic multiplicity alone and excludes
+six sheets using a polynomial pencil. It also identifies both
+capped covers in every frame reduced on both sides.
 
 The argument has three parts. A holomorphic differential varying
 over the base gives a polynomial on the original plane. Integrating

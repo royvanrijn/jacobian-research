@@ -8,6 +8,13 @@ means the action on the \(N\) sheets of this finite map off its reduced
 branch locus. The Zariski main theorem identifies the polynomial
 source with an open subset of \(W\).
 
+The profile census below uses only the boundary and monodromy inputs.
+The [coupled slice argument](PLANE_COUPLED_SLICE_ROTATION.md)
+now excludes actual maps at both five and six sheets. It also excludes
+ratio \(3/8\) at nine sheets by the reduced ratio bound and proves
+separation for three identical groups directly. The conditional
+arguments below retain their own hypotheses.
+
 **Theorem (five- and six-sheet branch profiles).** If \(N=5\), every
 irreducible branch curve has a transposition meridian and the
 monodromy is \(S_5\). There are at most two ramified target curves.

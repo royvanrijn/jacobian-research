@@ -99,4 +99,5 @@ of \(P\) with \(u\)-degree \(d\) has weight at least \(-23\),
 since its weight-\(-24\) coefficient has degree forty-eight.
 Hence \(\operatorname{ord}_b A\ge2d-23>3d/2\), impossible.
 This proves \(d=48\). The argument imposes the displayed
-necessary form and leaves its polynomial admission open.
+necessary form. Its [six-sheet admission](PLANE_COUPLED_SLICE_ROTATION.md#closing-six-sheets)
+is excluded by the separate slice argument.

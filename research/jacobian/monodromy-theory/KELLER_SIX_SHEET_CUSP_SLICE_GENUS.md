@@ -299,7 +299,8 @@ to satisfy the original polynomial-source conditions.
 
 The [width-five lower bound](KELLER_ALTERNATING_ELLIPTIC_TRIPLE_POLES.md#directional-and-total-degree-bounds)
 excludes the singular alternating width-four residual.
-The mixed symmetric cases continue to require marked admission.
+The [direct rotation bound](PLANE_COUPLED_SLICE_ROTATION.md#cyclic-data-and-a-direct-cost-bound)
+excludes both mixed cost-eight cases before marked admission.
 
 Write \(S_0\) for the finite-base model obtained by the indicated
 contractions. The original pole sections descend to sections. A
