@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3279 cited resources; 1225 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3280 cited resources; 1225 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -3000,6 +3000,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Stein's method and Palm theory](https://doi.org/10.1214/009117904000000027) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Stein's method and the rank distribution of random matrices over finite fields](https://arxiv.org/abs/1211.0504) | paper | source_read | not retained; citation/application boundary recorded | 6 uses; ARITH-HECKE-MS-SELMER-LAW, ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS |
 | [Stein's method and the zero bias transformation with application to simple random sampling](https://dornsife.usc.edu/larry-goldstein/wp-content/uploads/sites/221/2023/06/zer.pdf) | paper | source_read | [factorial/image-rigidity/sources/goldstein_reinert_zero_bias_author2001.pdf](factorial/image-rigidity/sources/goldstein_reinert_zero_bias_author2001.pdf) :: Definition1.1 and Lemma2.1, printed2--4: centered transform existence/uniqueness, translated back | 1 uses; GAMMA-TILT-CLASSICAL-ZERO-BIAS-LAW-CLOSURE, SRC-GAMMA-TILT-CLASSICAL-ZERO-BIAS-IDENTIFICATION |
+| [Steiner symmetrization is continuous in W1,p](https://www.math.utoronto.ca/almut/preprints/steiner.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY |
 | [Stiefel–Whitney classes for real representations of GL₂(F_q)](https://arxiv.org/pdf/2011.13245) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [Stiefel–Whitney classes of representations of SL(2,q)](https://arxiv.org/pdf/2208.05813) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [Stieltjes functions of finite order and hyperbolic monotonicity](https://doi.org/10.1090/tran/7123) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-COMPARABLE-FIRST-SECTOR-HCM-RADIAL-COMPARISON |

@@ -51436,7 +51436,8 @@
         "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.",
         "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.",
         "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.",
-        "AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles."
+        "AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.",
+        "MC1–MC6 couple the first angular moments to the heat flow. Each nonsimplex maximizer must have angular centre motion on every open smoothing interval. Near equal widths, MC6 compares the actual deficits across a compact band and transfers second-order angular optimality from one rate to the whole band. The unrestricted sign remains open."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -442374,7 +442375,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -443621,6 +443622,11 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
             "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
             "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC1–MC6 charge one moment and gradient comparison, give individual-axis rigidity and a common second-order curve. Finite-distance domination remains open."
           }
         ],
         "gap_kind": "mathematical",
@@ -449074,7 +449080,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -450321,6 +450327,11 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
             "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
             "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC1–MC6 charge one moment and gradient comparison, give individual-axis rigidity and a common second-order curve. Finite-distance domination remains open."
           }
         ],
         "next_action": "Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
@@ -489206,7 +489217,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -489503,10 +489514,15 @@
             "path": "plurality-stability/THREE_CELL_ANGULAR_HEAT_LOSS.md",
             "sha256": "763b4c1cb92ee511710ef9bd5153cfcf05ccbbe201125669d110bd977ef0d832",
             "locator": "AHL1–AHL3 give the exact continuous angular loss and nested necessary comparison (9). The universal lower bound is open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC1–MC6 charge one moment and gradient comparison, give individual-axis rigidity and a common second-order curve. Finite-distance domination remains open."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Quantify MC4 at finite distance, using (4) and (10)–(11) with the same input moments at all radii and times. Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -566131,6 +566147,121 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Use the companion equation to seek a sublinear bound on the coefficient rank of a nonzero relation in a single coordinate algebra. The rectangle count alone gives only a linear bound."
+      },
+      {
+        "id": "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
+        "title": "Transport of a common angular moment and mixed heat energy",
+        "kind": "claim",
+        "scope": "For planar measurable three-colourings, MC1 transports the first angular moment through any time h in (0,T) leaving a rearrangeable residual. MC2 expresses the gradient comparison by the original widths and transported moments, with the explicit continuum weight bound (6)–(7) for .9335 <= r < 1.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC1–MC2 (1)–(7)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
+        "title": "Additive angular cost and slope tests at a minimum ratio",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, (9) holds for all actual colourings. At a worst ratio one family of laws must satisfy (10)–(11) for every admissible test. The benchmark calculation leaves positive margin after allocating a time interval to further costs. The global sign is open.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC3 (8)–(11), finite-amplitude check"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md",
+            "sha256": "7f0a8da1c5062f6026b78980554510159090813531a96d545dd70bf99604401d",
+            "locator": "Refined witness, ordinary rank-one bound and EP5 margin"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_equal_pair_aligned.py",
+            "sha256": "69ed01dbb7ecaaba3753f727891fd64f17254b09402a095109100252613013e9",
+            "locator": "shared_first_mode_loss with original scale"
+          },
+          {
+            "path": "plurality-stability/three_cell_equal_pair_aligned_refined_inputs.json",
+            "sha256": "17c5e1cfc7fe542e8a941c64f87d61b6106dd68d2698712f0cc404db92034ccb",
+            "locator": "140-annulus input"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_weighted_angular_prices.py",
+            "sha256": "ccbdb94f16ca2b3ea7543cef9103d63dde8d66574cfe725c4d5d68a259ff4cca",
+            "locator": "check_cone, refined gain and amplitude allowance"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+        "title": "Rigidity from individual reflection axes and strictly moving angular centres",
+        "kind": "claim",
+        "scope": "A balanced planar global maximizer with each cell invariant under its own reflection through zero is the tripod for 0 < r < 1. Every nonsimplex maximizer has strictly positive centre-motion cost on each open smoothing interval inside (0,T).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC4 (12)–(14), individual reflection axes"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MOVING-CENTRES-SHARP-LIMIT",
+        "title": "Sharp second-order angular cost from heat level centres",
+        "kind": "claim",
+        "scope": "At fixed 0 < r < 1 under strong convergence of the rescaled width deviations in the kernel row norm, the optimal ordinary angular cost divided by squared amplitude tends to the 1/12 difference form of MC5. Includes inverse-radius directions. The finite estimate on a compact patch depends on the patch and correlation.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC5, patch estimate and exhaustion"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE",
+        "title": "Simultaneous comparison and limiting cost curve on compact noise bands",
+        "kind": "claim",
+        "scope": "For any compact interval K inside (1/3,1), (15) compares the actual deficits of a balanced planar colouring across K for sufficiently small weighted width error. Formula (18) retains one error measure for the whole band. Under MC5 strong convergence, attaining minimal angular loss up to little-o of squared amplitude at one rate implies the same uniformly on K. The neighbourhood size is existential.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+            "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+            "locator": "MC6 (15)–(19) and consequences"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_EXACT_ALIGNED_HESSIAN.md",
+            "sha256": "ddb8a1172416273941966db1ee2bd071e28d25c80bc5df95575892d055948849",
+            "locator": "EA1 endpoint derivatives only"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md",
+            "sha256": "e89474bfd58d9d07382339220145d4f93e862984e137e10be0b639b44c5570db",
+            "locator": "LO3–LO4 and diagonal formula"
+          }
+        ]
       }
     ],
     "implications": [
@@ -808342,7 +808473,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -808357,7 +808488,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -872146,6 +872277,93 @@
           "locator": "Corollary PlaneSublinearRankReduction."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+          "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+          "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+          "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "locator": "MC1–MC2 (1)–(7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
+          "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+          "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+          "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "locator": "MC3 (8)–(11), finite-amplitude check"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+        "premises": [
+          "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+          "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-REFLECTION-ORBIT-COMPARISON",
+          "PIS-THREE-CELL-SIMULTANEOUS-ANGULAR-ASSIGNMENT-TRANSFER",
+          "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "locator": "MC4 (12)–(14), individual reflection axes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MOVING-CENTRES-SHARP-LIMIT",
+        "premises": [
+          "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+          "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
+          "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-CENTRES-SHARP-LIMIT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "locator": "MC5, patch estimate and exhaustion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE",
+        "premises": [
+          "PIS-THREE-CELL-MOVING-CENTRES-SHARP-LIMIT",
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "locator": "MC6 (15)–(19) and consequences"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1023564,6 +1023782,29 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "The hypotheses on the derivation and the equivalence in Theorem 4.3 were checked for comparison."
+        },
+        {
+          "id": "REF-PIS-BURCHARD-STEINER-SOBOLEV",
+          "title": "Steiner symmetrization is continuous in W1,p",
+          "title_status": "source_title",
+          "citation": "A. Burchard, Geometric and Functional Analysis 7 (1997), Steiner symmetrization is continuous in W1,p.",
+          "identifiers": {},
+          "urls": [
+            "https://www.math.utoronto.ca/almut/preprints/steiner.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+              "locator": "MC2, conditional transverse derivatives. Lemma 5.1 concerns Euclidean fibres. The angular calculation here follows directly from AHL2.",
+              "role": "context",
+              "nodes": [
+                "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY"
+              ]
+            }
+          ],
+          "verification": "source_read"
         }
       ],
       "internal_citations": [
@@ -1319791,7 +1320032,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1cfa39d76bee61b375f64ba409c1e3ab5f5ed4efd1a7d8429726b602fc843d59",
+          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1320356,7 +1320597,10 @@
             "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
             "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
             "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
-            "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST"
+            "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+            "PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
+            "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+            "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1403901,6 +1404145,42 @@
             "GAP-JAC-PLANE-SUBLINEAR-COORDINATE-RANK"
           ],
           "explanation": "Ordinary tangencies bound slopes with a polynomial primitive. Higher contacts separate arbitrary powers in level-dependent period relations. A rectangle dimension count gives a linear upper bound."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
+          "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ANGULAR-HEAT-MIXED-ENERGY",
+            "PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
+            "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
+            "PIS-THREE-CELL-MOVING-CENTRES-SHARP-LIMIT",
+            "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-ANGULAR-HEAT-LOSS-MEASURE",
+            "PIS-THREE-CELL-ANGULAR-HEAT-GRADIENT-COST",
+            "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
+            "PIS-THREE-CELL-GLOBAL-FIRST-MOMENT-COMPATIBILITY",
+            "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-GAIN-CURVE",
+            "PIS-THREE-CELL-FINITE-AMPLITUDE-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-ALIGNED-AMPLITUDE-COMPARISON",
+            "PIS-THREE-CELL-WEIGHTED-ANGULAR-OBSTRUCTION-CONES",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-REFLECTION-ORBIT-COMPARISON",
+            "PIS-THREE-CELL-SIMULTANEOUS-ANGULAR-ASSIGNMENT-TRANSFER",
+            "PIS-THREE-CELL-CIRCULAR-BALANCE-RIGIDITY",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "MC1–MC3 give joint quantitative necessary conditions, MC4 gives individual-axis rigidity, and MC5–MC6 prove sharp local and simultaneous cost comparisons."
         }
       ]
     },

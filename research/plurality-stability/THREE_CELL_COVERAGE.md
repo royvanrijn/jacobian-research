@@ -112,6 +112,19 @@ endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_
 
 ## A test over the whole open interval
 
+[Moving angular centres MC1–MC6](THREE_CELL_MOVING_ANGULAR_CENTRES.md)
+charge the original first moments and a continuous cost for the
+smoothed scores in the same inequality. Tests (10)–(11) use only
+widths and one set of unknown moments shared across all times.
+A nonsimplex maximizer must spend positive angular cost on centre
+motion in every open time interval. For sufficiently small width
+error, (15) compares the actual deficits across a whole compact band.
+At second order the same colouring that minimizes angular loss at one
+rate minimizes it throughout the band, up to a smaller order error.
+The common limiting curve (18) includes the sharp translation cost
+and one nonnegative measure for errors on exceptional radii. The
+finite-distance lower bound for all competitors is open.
+
 [Angular heat loss AHL1–AHL3](THREE_CELL_ANGULAR_HEAT_LOSS.md)
 express the exact angular loss at every rate using the same positive
 measures on time, radius and angular rank. Higher correlations

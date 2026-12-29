@@ -2322,6 +2322,7 @@ Scope limits:
 - Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.
 - For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.
 - AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.
+- MC1–MC6 couple the first angular moments to the heat flow. Each nonsimplex maximizer must have angular centre motion on every open smoothing interval. Near equal widths, MC6 compares the actual deficits across a compact band and transfers second-order angular optimality from one rate to the whole band. The unrestricted sign remains open.
 
 Tracked obligations (computed states):
 
