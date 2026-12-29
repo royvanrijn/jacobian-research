@@ -185305,7 +185305,7 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_TWO.md",
-              "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+              "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
               "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
             }
           ],
@@ -185334,11 +185334,63 @@
           "sources": [
             {
               "path": "arithmetic/CONTI_GRAF_TWO.md",
-              "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+              "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
               "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
             }
           ],
           "verification_note": "Internal proof. The checker replays the T₃ finite differences, both signed polynomials at 50 with precision bounds, full splitting at 50 and the two degree-17 polynomials with the exact difference count at 398. No independent review."
+        },
+        {
+          "id": "ARITH-CONTI-GRAF-LOCAL",
+          "title": "Counterexample to the Conti–Gräf local congruence conjecture",
+          "state": "proved",
+          "scope": "CG-L. In the standard semistable normalization at k=4 and p≥5 every opposite-sign pair with both invariant valuations negative has exact Galois trace depth one. At five the parameters ±1/3125 satisfy v1 Conjecture 2.1 but fail modulo 25 instead of reaching 5⁶. The global conjecture is separate.",
+          "canonical_source": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/CONTI_GRAF_LOCAL.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+              "locator": "CG-L and its proof, (1)–(2) and the explicit denominator 3125"
+            }
+          ],
+          "verification_note": "Internal proof. Uses the standard normalization of the filtered module. The finite obstruction does not use the Conti–Torti display. Independent review pending."
+        },
+        {
+          "id": "ARITH-CONTI-GRAF-SEVENTEEN",
+          "title": "Two modular twin pairs at level 17 in weight 14",
+          "state": "proved",
+          "scope": "CG-L4. All 18 newforms have completely split Hecke fields at 17. Exactly four are admissible, of invariant valuation −5. The two cancelling pairs are unique and have exact spherical Hecke and local trace depth six. At level five in weight four no form is admissible.",
+          "canonical_source": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "checker": "arithmetic/check_conti_graf_local.py",
+          "artifact_hash": "sha256:a89ac520ca05cf3936015ca68095bd50a5803f857940fd623a779c40d4cbc6ce",
+          "evidence": [
+            "arithmetic/check_conti_graf_local.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+              "locator": "CG-L4, complete signed bases, Sturm comparison and the two depth-six pairs"
+            }
+          ],
+          "verification_note": "Internal proof. Local exact Fourier and Hensel replay. The code does not establish the Galois comparison. Independent review pending."
         },
         {
           "id": "ARITH-BUZZARD-QUARTIC",
@@ -189572,6 +189624,18 @@
           "source": "arithmetic/CONTI_GRAF_TWO.md"
         },
         {
+          "node": "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS",
+          "kind": "mathematical",
+          "question": "Prove or disprove CG-A. For every admissible split level-p newform, is there an actual opposite-sign newform giving the predicted cancellation and local trace depth h+1 at the same weight? For k<p in (4), test whether a modular partner lies in the single possible class.",
+          "source": "arithmetic/CONTI_GRAF_LOCAL.md"
+        },
+        {
+          "node": "VERIFY-ARITH-CONTI-GRAF-LOCAL",
+          "kind": "verification",
+          "question": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
+          "source": "arithmetic/CONTI_GRAF_LOCAL.md"
+        },
+        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -190102,6 +190166,7 @@
         "EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. These domains exclude classical integral weights.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.",
+        "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
@@ -190614,6 +190679,8 @@
         "VERIFY-ARITH-L-INVARIANT-FIELDS",
         "VERIFY-ARITH-CONTI-GRAF-TWO",
         "GAP-ARITH-CONTI-GRAF-TWO-REPEATED",
+        "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS",
+        "VERIFY-ARITH-CONTI-GRAF-LOCAL",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
@@ -557949,7 +558016,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+            "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
             "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
           }
         ],
@@ -557967,7 +558034,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+            "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
             "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
           }
         ],
@@ -557985,7 +558052,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+            "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
             "locator": "Weight 50 and exact controls and the degree-17 difference resultant at 398"
           },
           {
@@ -558023,7 +558090,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+            "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
             "locator": "Remaining scope and CG2.1"
           }
         ],
@@ -558042,7 +558109,7 @@
         "sources": [
           {
             "path": "arithmetic/CONTI_GRAF_TWO.md",
-            "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+            "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
             "locator": "CG2 and CG2.1–CG2.3"
           },
           {
@@ -558054,6 +558121,239 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398."
+      },
+      {
+        "id": "EXT-ARITH-LIU-TORSION-COMPARISON",
+        "title": "Liu’s torsion comparison and Kisin lattices",
+        "scope": "Liu (2007) §§2.4, 4.2, 5.4 and §6. At e=1 the height r modules of two lattices with isomorphic mod pⁿ restrictions to the root tower agree modulo p^(n−c) for n>c, with c=0 for r<p−1. Rational specialization at zero gives module Frobenius.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L1, Liu Theorems 2.4.2, 5.4.1, Corollary 4.2.5(2) and start of §6"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BLL-LARGE-INVARIANT",
+        "title": "Bergdall–Levin–Liu large-invariant reduction",
+        "scope": "BLL v2 Theorem 1.1, including BM for k=4, p≥5. For odd p, even k≥4, v(L)<2−k/2−v((k−2)!) gives the induced reduction of inertia exponent k−1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L, BLL (1.1)–(1.2), Theorem 1.1 and the small-weight qualification"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+        "title": "Breuil–Mézard lattices and residual types in small even weight",
+        "scope": "BM §§3.2, 4.2.4, 4.3. Strongly divisible lattices and reduction compatibility for k<p, induced exterior and nonsplit reducible integral negative cases, sign and unit dependence. Ordinary residual description also in weight p+1 by Remark 4.3.2.2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L2–CG-L4, BM §§3.1–3.2, 4.2.4 and 4.3"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-BREUIL-MEZARD-DISC",
+        "title": "Individual Breuil–Mézard deformation branch",
+        "scope": "BM §5.2.3(viii), Proposition 5.2.4.1 and proof of Theorem 5.3.1(ii). For even k<p, 1≤h≤k/2−2, nonsplit orientation and fixed determinant, the universal deformation ring surjects onto the individual branch with parameter p^h L−[α]. The disc tangent calculation is stated by analogy in BM.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L3, BM §5.2.3(viii), Proposition 5.2.4.1 and Theorem 5.3.1 proof (i)–(ii)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-LOCAL-BOUND",
+        "title": "Frobenius bound on the physical depth",
+        "scope": "CG-L1. For odd p, even k>2 over Qp, opposite signs have physical congruence depth at most (k−2)/2+c(1,k−1), with zero loss if k<p. Also bounds traces for absolutely irreducible reduction.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L1 and (2), restriction to the root tower and specialization at zero"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-LOCAL-LIMIT",
+        "title": "Integral convergence to the crystalline endpoint",
+        "scope": "CG-L2. At p≥5, k=4 over Qp, h=−v(L)≥1, lattice reductions agree with the corresponding signed crystalline endpoint modulo p^h.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L2, (3), divided Frobenius on w and the basis x,Y"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-LOCAL-CLASS",
+        "title": "Exact same-sign distance and the single possible opposite class",
+        "scope": "CG-L3. Even 4≤k<p, Qp parameters of valuation −h, 1≤h≤k/2−2. Same-sign trace depth equals v(p^h(L−L′)). Opposite parameters reaching h+1 for a fixed point form at most one class modulo pZp.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L3, (4)–(6), nonsplit lattices and the individual BM branch"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-CONTI-GRAF-LOCAL-SHIFT",
+        "title": "A realized valuation alone cannot repair Conjecture 2.1",
+        "scope": "At (17,14) moving either modular partner by one preserves admissibility and cancellation at valuation −5 and changes the depth from six to five. The shifted parameter is outside that signed modular set.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L4, last paragraph, and (6) applied to the shift by one"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EVIDENCE-ARITH-CONTI-GRAF-SEVENTEEN",
+        "title": "Level-five and level-seventeen Fourier evidence",
+        "scope": "Exact level-five weight-four comparison through six and the signed level-17 weight-14 spaces of dimensions 8 and 10. Certified split T₂ roots, residual twist matches through the indicated bounds and six-digit comparisons.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L4 table and exact comparison, and weight four at five"
+          },
+          {
+            "path": "arithmetic/check_conti_graf_local.py",
+            "sha256": "a89ac520ca05cf3936015ca68095bd50a5803f857940fd623a779c40d4cbc6ce",
+            "locator": "basis, hecke, roots, vector, targets, level_five and run"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "GOAL-ARITH-CONTI-GRAF-LOCAL-V1",
+        "title": "Unrestricted Conti–Gräf local conjecture in v1",
+        "scope": "All admissible Qp parameters with v(L+L′)≥−C give opposite-sign trace congruence through 1−v(L) in the standard semistable normalization. CG-L contradicts this already at (5,4).",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "falsified",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L, Which signs and which traces, Conjecture 2.1 of v1"
+          }
+        ],
+        "evidence_type": "mathematical_goal",
+        "gap_kind": "mathematical",
+        "opposes": "ARITH-CONTI-GRAF-LOCAL"
+      },
+      {
+        "id": "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS",
+        "title": "Existence of local partners among modular points",
+        "scope": "Prove or disprove CG-A. For every admissible split level-p newform, is there an actual opposite-sign newform giving the predicted cancellation and local trace depth h+1 at the same weight? For k<p in (4), test whether a modular partner lies in the single possible class.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-A and the local class criterion (6)"
+          }
+        ],
+        "evidence_type": "mathematical_goal",
+        "gap_kind": "mathematical",
+        "next_action": "Prove or disprove CG-A. For every admissible split level-p newform, is there an actual opposite-sign newform giving the predicted cancellation and local trace depth h+1 at the same weight? For k<p in (4), test whether a modular partner lies in the single possible class."
+      },
+      {
+        "id": "VERIFY-ARITH-CONTI-GRAF-LOCAL",
+        "title": "Audit the local obstruction and modular partners",
+        "scope": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+            "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+            "locator": "CG-L and CG-L1–CG-L4"
+          },
+          {
+            "path": "arithmetic/check_conti_graf_local.py",
+            "sha256": "a89ac520ca05cf3936015ca68095bd50a5803f857940fd623a779c40d4cbc6ce",
+            "locator": "Full checker"
+          }
+        ],
+        "evidence_type": "verification_task",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments."
       },
       {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
@@ -862788,7 +863088,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+          "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
           "locator": "CG2.1, the annulus (3)–(5), Hensel lifting and projection at two independent Gauss variables"
         }
       },
@@ -862807,7 +863107,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+          "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
           "locator": "CG2.2, left block after tilting, two digits of the signed determinants and the quadratic root distances"
         }
       },
@@ -862827,7 +863127,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+          "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
           "locator": "CG2, (1)–(2), CG2.1–CG2.2, (9)–(10) and the two projections for T₃"
         }
       },
@@ -862847,8 +863147,99 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+          "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
           "locator": "CG2.3 and the splitting and precision certificates at 50 and 398"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL-BOUND",
+        "premises": [
+          "EXT-ARITH-LIU-TORSION-COMPARISON"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L1 and (2), restriction to the root tower and specialization at zero"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL",
+        "premises": [
+          "ARITH-CONTI-GRAF-LOCAL-BOUND",
+          "EXT-ARITH-BLL-LARGE-INVARIANT"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L and its proof, (1)–(2) and the explicit denominator 3125"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL-LIMIT",
+        "premises": [
+          "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L2, (3), divided Frobenius on w and the basis x,Y"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL-CLASS",
+        "premises": [
+          "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+          "EXT-ARITH-BREUIL-MEZARD-DISC",
+          "ARITH-CONTI-GRAF-LOCAL-BOUND"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL-CLASS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L3, (4)–(6), nonsplit lattices and the individual BM branch"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-SEVENTEEN",
+        "premises": [
+          "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+          "EXT-ARITH-BLL-LARGE-INVARIANT",
+          "ARITH-CONTI-GRAF-LOCAL-BOUND",
+          "EVIDENCE-ARITH-CONTI-GRAF-SEVENTEEN"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-SEVENTEEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L4, complete signed bases, Sturm comparison and the two depth-six pairs"
+        }
+      },
+      {
+        "id": "RULE-ARITH-CONTI-GRAF-LOCAL-SHIFT",
+        "premises": [
+          "ARITH-CONTI-GRAF-SEVENTEEN",
+          "ARITH-CONTI-GRAF-LOCAL-CLASS"
+        ],
+        "conclusion": "ARITH-CONTI-GRAF-LOCAL-SHIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "locator": "CG-L4, last paragraph, and (6) applied to the shift by one"
         }
       },
       {
@@ -981658,7 +982049,9 @@
           },
           "urls": [
             "https://arxiv.org/abs/2602.15211",
-            "https://arxiv.org/pdf/2602.15211#page=2"
+            "https://arxiv.org/pdf/2602.15211#page=2",
+            "https://arxiv.org/pdf/2602.15211v1#page=4",
+            "https://arxiv.org/pdf/2602.15211v1#page=8"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -981686,10 +982079,118 @@
               "nodes": [
                 "ARITH-THREE-FAMILY-LIMIT"
               ]
+            },
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "locator": "Definitions 1.3, 1.4, 1.6, conventions in §§1.1–1.2 and Conjectures 1.9 and 2.1",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-CONTI-GRAF-LOCAL-V1",
+                "ARITH-CONTI-GRAF-LOCAL",
+                "ARITH-CONTI-GRAF-SEVENTEEN",
+                "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read v1 Conjecture 1 on page 2 and Definition 1.6, Theorem 1.7, Assumption 1.8, Conjecture 1.9 and §2.2. Target and comparison only. The earlier slice profile citation is for context.",
+          "verification_basis": "Read v1 Conjecture 1 on page 2 and Definition 1.6, Theorem 1.7, Assumption 1.8, Conjecture 1.9 and §2.2. Target and comparison only. The earlier slice profile citation is for context. For CG-L read v1 §§1.1–1.4 and 2.1 including the displayed Frobenius normalization issue.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-BLL-LARGE-INVARIANT",
+          "title": "Reductions of 2-dimensional semi-stable representations with large L-invariant",
+          "citation": "John Bergdall, Brandon Levin and Tong Liu, arXiv:2006.16294v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2006.16294v2#page=1",
+            "https://arxiv.org/pdf/2006.16294v2#page=2",
+            "https://arxiv.org/pdf/2006.16294v2#page=3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "locator": "BLL §§1.1–1.3, (1.1)–(1.2), Theorem 1.1 with the BM exception and Table 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BLL-LARGE-INVARIANT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected BLL §§1.1–1.3, (1.1)–(1.2), Theorem 1.1 with the BM exception and Table 1.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-LIU-TORSION-COMPARISON",
+          "title": "Torsion p-adic Galois representations and a conjecture of Fontaine",
+          "citation": "Tong Liu, Annales scientifiques de l’École normale supérieure 40 (2007), 633–674.",
+          "urls": [
+            "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0.pdf#page=22",
+            "https://www.numdam.org/item/ASENS_2007_4_40_4_633_0.pdf#page=28"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "locator": "Theorems 2.4.2 and 5.4.1, proof of Corollary 4.2.5(2), §5.4 comparison and §6 reduction to torsion",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LIU-TORSION-COMPARISON"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected Theorems 2.4.2 and 5.4.1, proof of Corollary 4.2.5(2), §5.4 comparison and §6 reduction to torsion.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+          "title": "Multiplicités modulaires et représentations de GL₂(ℤₚ) et de Gal(Q̄ₚ/Qₚ) en ℓ = p",
+          "citation": "Christophe Breuil and Ariane Mézard, Duke Mathematical Journal 115 (2002), main article.",
+          "urls": [
+            "https://www.imo.universite-paris-saclay.fr/~christophe.breuil/PUBLICATIONS/multiplicite.pdf"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "locator": "BM Example 3.1.2.2, §§3.2 and 4.3, Proposition 4.2.4.6 and Theorem 4.2.4.7, §5.2.3(viii), Proposition 5.2.4.1 and the individual surjection in the proof of Theorem 5.3.1, where the one-variable calculation is left to the reader",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+                "EXT-ARITH-BREUIL-MEZARD-DISC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected BM Example 3.1.2.2, §§3.2 and 4.3, Proposition 4.2.4.6 and Theorem 4.2.4.7, §5.2.3(viii), Proposition 5.2.4.1 and the individual surjection in the proof of Theorem 5.3.1, where the one-variable calculation is left to the reader.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-CONTI-TORTI-LATTICES",
+          "title": "Lattices in rigid analytic representations",
+          "citation": "Andrea Conti and Emiliano Torti, arXiv:2403.20232v4.",
+          "urls": [
+            "https://arxiv.org/pdf/2403.20232v4#page=37",
+            "https://arxiv.org/pdf/2403.20232v4#page=38"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+              "locator": "§7.3, Proposition 7.10 and Theorem 7.11 and its proof, with CG-L2 giving an independent argument at weight four",
+              "role": "context",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL-LIMIT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected §7.3, Proposition 7.10 and Theorem 7.11 and its proof, with CG-L2 giving an independent argument at weight four.",
           "local_sources": []
         },
         {
@@ -1389344,7 +1389845,7 @@
         },
         {
           "path": "arithmetic/CONTI_GRAF_TWO.md",
-          "sha256": "7262f40b838c277e1a604b012e6415962fc59be26fa1b2db8e2e042d90c32367",
+          "sha256": "f5ff135c31cf540eaad83fa103b74e3c1c20ece191c8ed9d53099688ced3a360",
           "role": "proof",
           "claims": [
             "ARITH-CONTI-GRAF-TWO",
@@ -1389388,7 +1389889,7 @@
             {
               "locator": "Lemma CG2.1 (Precision on a branch).",
               "kind": "lemma",
-              "line": 155,
+              "line": 156,
               "title": "Lemma CG2.1 (Precision on a branch).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-BRANCH"
@@ -1389398,7 +1389899,7 @@
             {
               "locator": "Lemma CG2.2 (Two digits on the left block).",
               "kind": "lemma",
-              "line": 341,
+              "line": 342,
               "title": "Lemma CG2.2 (Two digits on the left block).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-BLOCK"
@@ -1389408,7 +1389909,7 @@
             {
               "locator": "Corollary CG2.3 (A range and two infinite sequences).",
               "kind": "corollary",
-              "line": 575,
+              "line": 576,
               "title": "Corollary CG2.3 (A range and two infinite sequences).",
               "nodes": [
                 "ARITH-CONTI-GRAF-TWO-WEIGHTS"
@@ -1389435,6 +1389936,111 @@
           ],
           "statements": [],
           "explanation": "T₃ difference rows, signed weight-50 valuations and unit roots, Hensel checks and the weight-398 cross resultant."
+        },
+        {
+          "path": "arithmetic/CONTI_GRAF_LOCAL.md",
+          "sha256": "d1af30e8ed577bab55e3ae240c74550a70774f067f3867234bf58eb0f5882e4d",
+          "role": "proof",
+          "claims": [
+            "ARITH-CONTI-GRAF-LOCAL",
+            "ARITH-CONTI-GRAF-LOCAL-BOUND",
+            "ARITH-CONTI-GRAF-LOCAL-LIMIT",
+            "ARITH-CONTI-GRAF-LOCAL-CLASS",
+            "ARITH-CONTI-GRAF-SEVENTEEN",
+            "ARITH-CONTI-GRAF-LOCAL-SHIFT",
+            "GOAL-ARITH-CONTI-GRAF-LOCAL-V1"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LIU-TORSION-COMPARISON",
+            "EXT-ARITH-BREUIL-MEZARD-SMALL-WEIGHT",
+            "EXT-ARITH-BLL-LARGE-INVARIANT",
+            "EXT-ARITH-BREUIL-MEZARD-DISC",
+            "EVIDENCE-ARITH-CONTI-GRAF-SEVENTEEN",
+            "ARITH-CONTI-GRAF-TWO",
+            "ARITH-CONTI-GRAF-TWO-WEIGHTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS",
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem CG-L (Counterexample).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem CG-L (Counterexample).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma CG-L1 (Frobenius bound).",
+              "kind": "lemma",
+              "line": 78,
+              "title": "Lemma CG-L1 (Frobenius bound).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma CG-L2 (Integral limit at weight four).",
+              "kind": "lemma",
+              "line": 162,
+              "title": "Lemma CG-L2 (Integral limit at weight four).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition CG-L3 (One possible class).",
+              "kind": "proposition",
+              "line": 251,
+              "title": "Proposition CG-L3 (One possible class).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-LOCAL-CLASS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem CG-L4 (All modular points at \\(p=17,k=14\\)).",
+              "kind": "theorem",
+              "line": 367,
+              "title": "Theorem CG-L4 (All modular points at \\(p=17,k=14\\)).",
+              "nodes": [
+                "ARITH-CONTI-GRAF-SEVENTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Conjecture CG-A (Local partners on the modular set).",
+              "kind": "conjecture",
+              "line": 504,
+              "title": "Conjecture CG-A (Local partners on the modular set).",
+              "nodes": [
+                "GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Finite torsion obstruction, integral convergence, same-sign precision and arithmetic specialization at 17. CG2 is used only for the dyadic comparison."
+        },
+        {
+          "path": "arithmetic/check_conti_graf_local.py",
+          "sha256": "a89ac520ca05cf3936015ca68095bd50a5803f857940fd623a779c40d4cbc6ce",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-CONTI-GRAF-SEVENTEEN",
+            "ARITH-CONTI-GRAF-SEVENTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-CONTI-GRAF-LOCAL"
+          ],
+          "statements": [],
+          "explanation": "Level-five comparison and level-17 signed T₂ polynomials, certified roots, unit normalization, twist and Fourier tests."
         },
         {
           "path": "arithmetic/BUZZARD_FIELDS.md",

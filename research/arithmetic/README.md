@@ -3764,6 +3764,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | First weights for degrees of deep signed L-invariant residues | Internal result | proved | [Source](L_INVARIANT_FIELDS.md) |
 | Conti–Gräf twins at two for single and double valuations | Internal result | proved | [Source](CONTI_GRAF_TWO.md) |
 | Conti–Gräf at two below 794 and in two infinite weight sequences | Internal result | proved | [Source](CONTI_GRAF_TWO.md) |
+| Counterexample to the Conti–Gräf local congruence conjecture | Internal result | proved | [Source](CONTI_GRAF_LOCAL.md) |
+| Two modular twin pairs at level 17 in weight 14 | Internal result | proved | [Source](CONTI_GRAF_LOCAL.md) |
 | An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | First slope multiplicities through ten and their local factors | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
 | Unbounded unramified coefficient degrees in level one | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
@@ -3835,7 +3837,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 424 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 426 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4165,6 +4167,7 @@ Scope limits:
 - EM2 computes geometric étale monodromy S_N for the first N cuspidal sheets on explicit connected weight affinoids at two, tame level one, for N=2^m and 2^m−1 with N≥2. The new pairs share a quadratic extension while earlier pairs split. The proof uses G2.1 and the BC1 factors directly. These domains exclude classical integral weights.
 - BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.
 - CG2 pairs every admissible dyadic valuation of multiplicity one or two in a sign, including nonsplit lines. CG2.1 also covers simple residues. All weights below 794 and both sequences 4·2^R+2e are covered. At 50 the sum valuation is −4. The remaining higher multiplicities are open.
+- CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.
 - LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
@@ -4485,6 +4488,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Audit LF1–LF3, especially the linear reduction (4), the Fredholm tail, cancellation in (6), Galois descent and intermediate blocks. Replay the signed and corner computations.](L_INVARIANT_FIELDS.md) — VERIFY-ARITH-L-INVARIANT-FIELDS
 - **verification / open:** [Independently audit CG2 and CG2.1–CG2.3, especially the annulus bounds, the integral projector comparison, mod-four specialization, T₃ separation and the complete splitting argument. Replay the checks for 50 and 398.](CONTI_GRAF_TWO.md) — VERIFY-ARITH-CONTI-GRAF-TWO
 - **mathematical / open:** [Resolve Conti–Gräf Conjecture 1 at two for the remaining admissible groups of at least three lines per sign with multiple unit residue under complete splitting. Control the loss from the derivative of the signed polynomial and exclude other partners.](CONTI_GRAF_TWO.md) — GAP-ARITH-CONTI-GRAF-TWO-REPEATED
+- **mathematical / open:** [Prove or disprove CG-A. For every admissible split level-p newform, is there an actual opposite-sign newform giving the predicted cancellation and local trace depth h+1 at the same weight? For k<p in (4), test whether a modular partner lies in the single possible class.](CONTI_GRAF_LOCAL.md) — GAP-ARITH-CONTI-GRAF-MODULAR-PARTNERS
+- **verification / open:** [Independently audit CG-L and CG-L1–CG-L4. Check the normalization, Kisin comparison, integral limit, BM single-branch surjectivity and local trace step. Replay both modular calculations and check the Sturm and inertia arguments.](CONTI_GRAF_LOCAL.md) — VERIFY-ARITH-CONTI-GRAF-LOCAL
 - **verification / open:** [Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.](MAEDA_SQUARE_ZERO.md) — VERIFY-ARITH-MAEDA-SQUARE-ZERO
 - **verification / open:** [Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.](MAEDA_TRACE_SIEVE.md) — VERIFY-ARITH-MAEDA-TRACE-SIEVE
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI

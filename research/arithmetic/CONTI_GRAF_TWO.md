@@ -38,8 +38,9 @@ their review limitations. Conti–Gräf's Theorem 1.7 concerns
 \(p\ge11\) with local genericity and gives a valuation match and a
 residual representation match. Their §2.2 includes two but requires
 a local conjecture for its global deduction. We use no such conjecture.
-We leave arbitrary higher multiplicities, other primes, and
-Conjecture 2 on local representations open.
+Arbitrary higher multiplicities at two remain open. The
+[local comparison](CONTI_GRAF_LOCAL.md) disproves unrestricted
+Conjecture 2 and treats the modular pairs at level 17 in weight 14.
 
 ## Why the derivative can identify a twin
 
