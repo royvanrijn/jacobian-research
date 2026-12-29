@@ -3459,6 +3459,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniqueness of the hyperelliptic cube and a genus-one base change obstruction | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Exact dyadic conductor, inertia and two-division triples | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Signed edge coinvariants at conductor exponent three | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
+| Two good curves give a parameter on the supersingular disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Simple modules on the dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Spherical coinvariants over the full characteristic-two trace disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Integral comparison of local traces with completed Hecke operators | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |

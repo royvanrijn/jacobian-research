@@ -170609,7 +170609,7 @@
           "scope": "At good supersingular reduction over Q_2 the fixed-determinant crystalline tangent maps onto the Kummer image in H¹(Q_2,E[2]) under projection from trace-zero matrices modulo scalars.",
           "canonical_source": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
           "proof_type": "written",
-          "verification_note": "Written local calculation comparing the cyclic order-four subgroups of two explicit lifts with the formal parameter 2. Uses the KW irreducible weight-two ring.",
+          "verification_note": "The local comparison of cyclic subgroups of order four and a point of formal parameter two is independent of the tangent dimension. The research note uses the Khare–Wintenberger chart for this dimension. The manuscript obtains it separately in the proof of the supersingular disk.",
           "state": "proved",
           "checker": null,
           "artifact_hash": null,
@@ -170675,7 +170675,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "squarefree"
             }
           ]
@@ -173255,7 +173255,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Theorem (Tame cubic inertia and its twists)."
             }
           ]
@@ -173284,7 +173284,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "fields (Lemma 11.2), the two layers and strict local conditions for the cyclic component argument"
             }
           ]
@@ -173536,9 +173536,43 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK",
+          "title": "Two good curves give a parameter on the supersingular disk",
+          "scope": "At irreducible supersingular residue over Q₂ in weight two with cyclotomic determinant, the spherical central quotient is the full unframed crystalline disk. The trace of crystalline Frobenius on the dual period module belongs to its integral ring.",
+          "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "proof_type": "written",
+          "verification_note": "The order-four comparison on the curves y²+y=x³+i x², i=0,1, supplies a trace difference of two modulo four before any use of the tangent dimension. The spherical coordinate is integral by formal inversion. The period trace is integral by evaluation at points of arbitrarily small positive parameter valuation. This route uses the generic crystalline ring and no integral coordinate from Khare–Wintenberger.",
+          "state": "proved",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "independent_replay": false,
+          "external_review": false,
+          "formal_verification": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
+              "locator": "Two curves determine the supersingular disk."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
+              "locator": "Two curves determine the supersingular disk."
+            },
+            {
+              "path": "../unpublished/watkins/main.tex",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
+              "locator": "The supersingular crystalline tangent projects onto the Kummer line"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
           "title": "Simple modules on the dyadic trace disks",
-          "scope": "For the projective summand omitting character simples and the KW or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.",
+          "scope": "For the projective summand omitting character simples and the supersingular crystalline or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.",
           "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
           "proof_type": "written",
           "verification_note": "The argument needs the PT block inputs and the spherical computation. Lean checks the simultaneous kernel for any family of commuting square-zero operators. The Galois action, disk and integral comparison remain written proofs.",
@@ -173554,12 +173588,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Lemma (Simple spherical fibres)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "spherical"
             }
           ]
@@ -173567,7 +173601,7 @@
         {
           "id": "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
           "title": "Spherical coinvariants over the full characteristic-two trace disk",
-          "scope": "On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.",
+          "scope": "On the supersingular crystalline special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.",
           "canonical_source": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
           "proof_type": "written",
           "verification_note": "Stronger calculation retained separately from the compact-open test. The square-class twist of the Steinberg dual proves sharpness. Dualizing functions on the projective line gives annihilation of the omitted quotient. Lean checks the matrix kernel and ideal identities with the stated hypotheses.",
@@ -173583,7 +173617,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Lemma (Spherical quotient)."
             }
           ]
@@ -173607,12 +173641,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Lemma (Integral product comparison)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "From classical vectors to the integral action"
             }
           ]
@@ -173636,12 +173670,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Lemma (Growth on a Hecke component)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "How large is this summand?"
             }
           ]
@@ -173665,12 +173699,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-              "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+              "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
               "locator": "Lemma (Independent trace disks)."
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "independent"
             }
           ]
@@ -174083,7 +174117,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "detcut"
             }
           ]
@@ -174112,7 +174146,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "Finding the ramified self-twist"
             }
           ]
@@ -174151,7 +174185,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "Both divisions in one trace."
             },
             {
@@ -174209,7 +174243,7 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "A parity test for both supercuspidal cases"
             }
           ]
@@ -174334,27 +174368,27 @@
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "main and Corollary 1.2, transitive Selmer estimate and conditional rank consequence"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "vertical (Lemma 11.1), characteristic-two support used in the proof of the rank bound"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "residue (Lemma 3.1), integral functional on the weight-zero Koszul complex"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "gain (Corollary 14.1), stronger transitive estimate after dyadic twisting"
             },
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "detcut (Lemma 9.1), specialization of the framed cycle relations to cyclotomic determinant"
             }
           ]
@@ -534037,17 +534071,17 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "From classical vectors to the integral action"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "The size of a Hecke component"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "A single compact-open test"
           }
         ]
@@ -534065,7 +534099,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Spherical calculation"
           }
         ]
@@ -534134,7 +534168,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "From classical vectors to the integral action"
           }
         ]
@@ -534169,6 +534203,29 @@
             "path": "arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md",
             "sha256": "11f49afb4fd2673ab0965c0060f8a1e9b6aa1a9ecaaa998b8ea6da3aae213327",
             "locator": "Proof of the degree bound"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-WATKINS-CRYSTALLINE-PERIODS",
+        "title": "Generic crystalline periods at two",
+        "scope": "Kisin gives the weight-two generic framed crystalline deformation ring, its dimension, formal smoothness and a projective period module with Frobenius compatible with specialization. Brinon–Conrad Theorem 9.3.4 and Proposition 9.1.11 give weak admissibility and full faithfulness, including the contravariant convention.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
+            "locator": "Two curves determine the supersingular disk."
+          },
+          {
+            "path": "arithmetic/HECKE_WATKINS_STRICT.md",
+            "sha256": "1321ff0e0acb943a6a543370db9581a370d87adbe356b1e4ea57e6dc17288e70",
+            "locator": "A strict comparison using a canonical class"
           }
         ]
       },
@@ -536087,7 +536144,7 @@
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Theorem (Tame cubic inertia and its twists)."
           },
           {
@@ -537239,7 +537296,7 @@
       {
         "id": "SRC-HECKE-WATKINS-TAME-TWO",
         "title": "Proof of Watkins for S3 image at dyadic defects three and six",
-        "scope": "Internal proof of the spherical branch calculation and identification of trace disks from one elliptic point per residual block using Kisin smoothness. Uses FM, PT, KW, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The article uses simple modules on each spherical fibre and one compact-open test. The sharper algebra calculation is separate.",
+        "scope": "The order-four comparison gives a trace parameter for the supersingular disk. Kisin gives its generic dimension, and boundedness gives the integral period trace. The other trace disks use one elliptic germ per block. The ordinary charts retain the Khare–Wintenberger input. Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The article uses simple modules on each spherical fibre and one compact-open test. The sharper algebra calculation is separate.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -537249,42 +537306,42 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "The two compact types"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Spherical calculation"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "From the compact modules to trace disks"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Varying the framed lattice"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Saturation and Kummer conditions"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Global comparison and twisting"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "A single compact-open test"
           },
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Lemma (Simple spherical fibres)."
           }
         ]
@@ -537302,7 +537359,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-            "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+            "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
             "locator": "Global comparison and twisting"
           }
         ]
@@ -831787,6 +831844,22 @@
         }
       },
       {
+        "id": "RULE-HECKE-WATKINS-SUPERSINGULAR-PLANE-VIA-DISK",
+        "premises": [
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "SRC-HECKE-WATKINS-RAMIFIED-TWO"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/watkins/main.tex",
+          "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
+          "locator": "The supersingular crystalline tangent projects onto the Kummer line"
+        }
+      },
+      {
         "id": "RULE-HECKE-WATKINS-SUPERSINGULAR-PLANE",
         "premises": [
           "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
@@ -831837,7 +831910,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+          "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
           "locator": "squarefree"
         }
       },
@@ -834219,7 +834292,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Theorem (Tame cubic inertia and its twists)."
         }
       },
@@ -834477,21 +834550,42 @@
         }
       },
       {
+        "id": "RULE-HECKE-WATKINS-SUPERSINGULAR-DISK",
+        "premises": [
+          "SRC-HECKE-WATKINS-TAME-TWO",
+          "SRC-HECKE-WATKINS-RAMIFIED-TWO",
+          "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+          "EXT-HECKE-WATKINS-CRYSTALLINE-PERIODS",
+          "EXT-HECKE-WATKINS-PT-BLOCK",
+          "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
+          "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
+          "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION"
+        ],
+        "conclusion": "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
+          "locator": "Two curves determine the supersingular disk."
+        }
+      },
+      {
         "id": "RULE-HECKE-WATKINS-SIMPLE-FIBRES",
         "premises": [
           "SRC-HECKE-WATKINS-TAME-TWO",
           "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
-          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
           "EXT-HECKE-WATKINS-PT-BLOCK",
           "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
-          "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION"
+          "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION",
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Lemma (Simple spherical fibres)."
         }
       },
@@ -834500,17 +834594,17 @@
         "premises": [
           "SRC-HECKE-WATKINS-TAME-TWO",
           "EXT-HECKE-WATKINS-CENTRAL-FIBRES",
-          "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
           "EXT-HECKE-WATKINS-PT-BLOCK",
           "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
-          "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
+          "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Lemma (Spherical quotient)."
         }
       },
@@ -834525,7 +834619,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Lemma (Integral product comparison)."
         }
       },
@@ -834541,7 +834635,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Lemma (Growth on a Hecke component)."
         }
       },
@@ -834559,7 +834653,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "locator": "Lemma (Independent trace disks)."
         }
       },
@@ -834573,7 +834667,8 @@
           "EXT-HECKE-WATKINS-CRYSTALLINE-TWO",
           "ARITH-HECKE-WATKINS-DYADIC-TRIPLES",
           "SRC-HECKE-WATKINS-WILD-TWO",
-          "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION"
+          "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION",
+          "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
         ],
         "conclusion": "ARITH-HECKE-WATKINS-SIGNED-TRACE-DISKS",
         "status": "proved",
@@ -974522,12 +974617,21 @@
               "locator": "bibitem Kis08 Sections 5 and 6 for smoothness, Sections 6 and 12 for infinitesimal points and Sections 5 and 13 for Weil traces",
               "role": "application_unverified",
               "nodes": [
-                "ARITH-HECKE-WATKINS-RANK"
+                "ARITH-HECKE-WATKINS-RANK",
+                "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Two curves determine the supersingular disk.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-CRYSTALLINE-PERIODS"
               ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the author’s version, §§2.5 and 2.7 and p. 30. Checked the projective period module, specialization and commuting semilinear descent action for the Weil trace argument. Corollary 2.7.7 tests potential crystallinity of specified types on finite coefficient algebras. Theorem 3.3.8 gives formal smoothness and dimension of the entire framed generic fibre. The scalar endomorphism hypothesis applies only to the unframed statement. The determinant restriction is a separate formal disk argument in characteristic zero.",
+          "verification_basis": "Read the author’s version, §§2.5 and 2.7 and p. 30. Checked the projective period module, specialization and commuting semilinear descent action for the Weil trace argument. Corollary 2.7.7 tests potential crystallinity of specified types on finite coefficient algebras. Theorem 3.3.8 gives formal smoothness and dimension of the entire framed generic fibre. The scalar endomorphism hypothesis applies only to the unframed statement. The determinant restriction is a separate formal disk argument in characteristic zero. In the supersingular case the period trace uses Theorem 2.5.5(2) over Q₂. Removing the determinant and three framing directions from Theorem 3.3.8 leaves dimension one.",
           "local_sources": []
         },
         {
@@ -974728,7 +974832,7 @@
         {
           "id": "REF-HECKE-BRINON-CONRAD-KUMMER",
           "title": "CMI Summer School Notes on p-adic Hodge Theory",
-          "citation": "Olivier Brinon and Brian Conrad, preliminary version, Lemma 8.3.9 and Examples 9.2.8–9.",
+          "citation": "Olivier Brinon and Brian Conrad, preliminary version, Lemma 8.3.9 and Examples 9.2.8–9, Proposition 9.1.11 and Theorem 9.3.4.",
           "urls": [
             "https://math.stanford.edu/~conrad/papers/notes#page=125",
             "https://math.stanford.edu/~conrad/papers/notes"
@@ -974749,7 +974853,8 @@
               "locator": "bibitem r2853",
               "role": "application_unverified",
               "nodes": [
-                "ARITH-HECKE-WATKINS-RANK"
+                "ARITH-HECKE-WATKINS-RANK",
+                "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
               ]
             },
             {
@@ -974775,10 +974880,18 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-SEMISTABLE-KUMMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
+              "locator": "Two curves determine the supersingular disk.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-WATKINS-CRYSTALLINE-PERIODS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the all-prime statement and the proof via Kummer units and the noncrystalline semistable extension of a Tate curve. Applied at p=2, with scalar extension and an unramified sign twist.",
+          "verification_basis": "Read the all-prime statement and the proof via Kummer units and the noncrystalline semistable extension of a Tate curve. Applied at p=2, with scalar extension and an unramified sign twist. Checked Proposition 9.1.11 for full faithfulness in both conventions and Theorem 9.3.4 for weak admissibility. In the proof of the supersingular disk, restriction of coefficients multiplies both Hodge and Newton numbers of a line by the same field degree.",
           "local_sources": []
         },
         {
@@ -992769,7 +992882,7 @@
           "proof_sources": [
             {
               "path": "../unpublished/watkins/main.tex",
-              "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+              "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
               "locator": "Theorem 1.1, Sections 2–3 and 14–15"
             }
           ]
@@ -998984,7 +999097,7 @@
         },
         {
           "path": "../unpublished/watkins/README.md",
-          "sha256": "1d897f0d6e97599a58b1597d06a5f8b22be5ebc2a8695dd9097db953c78e5ce1",
+          "sha256": "19d3ba7537c80e7b6bc9197780e8c1949e46dd1d0ec1324f012e543d8db2bf75",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -998998,7 +999111,7 @@
         },
         {
           "path": "../unpublished/watkins/SHA256SUMS.txt",
-          "sha256": "3a69f710c0480f64612dd53aebdb9387c597fe70e1acc42911bc3b8e3b91c0a6",
+          "sha256": "cddd9857b75337896e91689ff2424040353621430c10c32eda5fb6f2b9979ec8",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999292,7 +999405,7 @@
         },
         {
           "path": "../unpublished/watkins/main.tex",
-          "sha256": "6a2020338deba10ad266b941b359a45e93e526341f0b8f4957bf3449da12ca17",
+          "sha256": "54076560ae4ff12c54b590c75901513ff1f23f26fae507a7ecb664f34f7996f8",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -999308,7 +999421,8 @@
             "ARITH-HECKE-WATKINS-WILD-LENGTHS",
             "ARITH-HECKE-WATKINS-HECKE-GROWTH",
             "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT",
-            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST"
+            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST",
+            "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -999333,7 +999447,7 @@
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
             "VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE"
           ],
-          "explanation": "Conditional Selmer estimate and rank corollary. A separate two-isogeny argument includes rank zero at squarefree level. Tang supplies the remaining rank case. Signed trace disks, the two determinant weights and the inseparable trace test, the three-division self-twist, scalar tangents and two divisions by one trace, the integral trace identity at every depth, a tree proof of the component dimension and the characteristic-two crossing count, four seed traces, strict Selmer bounds at cubic characters, and the simple module test over every geometric point of the mod-two disks. Independent trace disks at Iwahori level with one integral block convention. One Hecke operator for the Néron lattice via restriction to the fixed scheme. Allen comparison, exact projectors and a marked example.",
+          "explanation": "Conditional Selmer estimate and rank corollary. A separate two-isogeny argument includes rank zero at squarefree level. Tang supplies the remaining rank case. The supersingular disk from two good curves, signed trace disks, the two determinant weights and the inseparable trace test, the three-division self-twist, scalar tangents and two divisions by one trace, the integral trace identity at every depth, a tree proof of the component dimension and the characteristic-two crossing count, four seed traces, strict Selmer bounds at cubic characters, and the simple module test over every geometric point of the mod-two disks. Independent trace disks at Iwahori level with one integral block convention. One Hecke operator for the Néron lattice via restriction to the fixed scheme. Allen comparison, exact projectors and a marked example.",
           "statements": [
             {
               "locator": "main",
@@ -999407,7 +999521,7 @@
         },
         {
           "path": "../unpublished/watkins/metadata.json",
-          "sha256": "9f6686f796fa4266ace2cc1dd507217c9f5c4045780f173b5016a289723cfba5",
+          "sha256": "caa5bd89a6f4f3ab37fb9a556e2a278bb9edb21019bcf3df8d2dc4a72aa02834",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK"
@@ -999778,7 +999892,7 @@
         },
         {
           "path": "../unpublished/watkins/watkins.pdf",
-          "sha256": "83be74896000a675a1ec54fea8eb9888a7a196977bcb32999fb6a65beffe628c",
+          "sha256": "5cc4e83d328bfc1958c05619ad28e091c0a9f39f0accbacea1148bee981c6222",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-WATKINS-RANK",
@@ -999794,7 +999908,8 @@
             "ARITH-HECKE-WATKINS-WILD-LENGTHS",
             "ARITH-HECKE-WATKINS-HECKE-GROWTH",
             "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT",
-            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST"
+            "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST",
+            "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK"
           ],
           "dependencies": [
             "EXT-HECKE-WATKINS-FM-PROPAGATION",
@@ -1344784,7 +1344899,7 @@
         },
         {
           "path": "arithmetic/HECKE_WATKINS_TAME_TWO.md",
-          "sha256": "4aac9747aba4cad14c821cb2952b43c2394ac862fc1267f541960e2dac7df7f6",
+          "sha256": "2f7fb5661118c9194626d9c021df63e85cc7b22f9adaed00b70a60683def6ac0",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-WATKINS-TAME-TWO",
@@ -1344794,7 +1344909,9 @@
             "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS",
             "ARITH-HECKE-WATKINS-SIMPLE-FIBRES",
             "ARITH-HECKE-WATKINS-HECKE-GROWTH",
-            "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT"
+            "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT",
+            "ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK",
+            "EXT-HECKE-WATKINS-CRYSTALLINE-PERIODS"
           ],
           "dependencies": [
             "ARITH-HECKE-WATKINS-DYADIC-TEST",
@@ -1344810,13 +1344927,15 @@
             "EXT-HECKE-WATKINS-LOCALLY-ALGEBRAIC",
             "EXT-HECKE-WATKINS-PT-BLOCK",
             "EXT-HECKE-WATKINS-FM-FORMS",
-            "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION"
+            "EXT-HECKE-WATKINS-SPHERICAL-CLASSIFICATION",
+            "ARITH-HECKE-WATKINS-SPLIT-DESCENT",
+            "SRC-HECKE-WATKINS-RAMIFIED-TWO"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-WATKINS-ADDITIVE-TWO",
             "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE"
           ],
-          "explanation": "Internal proof of the spherical branch calculation and identification of trace disks from one elliptic point per residual block using Kisin smoothness. Uses FM, PT, KW, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The local quotient over the full special fibre and the Iwahori test on independent trace disks are used for characteristic-two support in the article.",
+          "explanation": "The order-four comparison gives a trace parameter for the supersingular disk. Kisin gives its generic dimension, and boundedness gives the integral period trace. The other trace disks use one elliptic germ per block. The ordinary charts retain the Khare–Wintenberger input. Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests. The local quotient over the full special fibre and the Iwahori test on independent trace disks are used for characteristic-two support in the article.",
           "statements": [
             {
               "locator": "Theorem (Tame cubic inertia and its twists).",
@@ -1344834,7 +1344953,7 @@
                 "ARITH-HECKE-WATKINS-SIMPLE-FIBRES"
               ],
               "kind": "lemma",
-              "line": 365,
+              "line": 405,
               "title": "Lemma (Simple spherical fibres).",
               "mapping_kind": "exact-statement"
             },
@@ -1344844,7 +1344963,7 @@
                 "ARITH-HECKE-WATKINS-SPHERICAL-QUOTIENT"
               ],
               "kind": "lemma",
-              "line": 407,
+              "line": 447,
               "title": "Lemma (Spherical quotient).",
               "mapping_kind": "exact-statement"
             },
@@ -1344854,7 +1344973,7 @@
                 "ARITH-HECKE-WATKINS-INTEGRAL-PRODUCT"
               ],
               "kind": "lemma",
-              "line": 812,
+              "line": 852,
               "title": "Lemma (Integral product comparison).",
               "mapping_kind": "exact-statement"
             },
@@ -1344864,7 +1344983,7 @@
                 "ARITH-HECKE-WATKINS-HECKE-GROWTH"
               ],
               "kind": "lemma",
-              "line": 951,
+              "line": 991,
               "title": "Lemma (Growth on a Hecke component).",
               "mapping_kind": "exact-statement"
             },
@@ -1344874,7 +1344993,7 @@
                 "ARITH-HECKE-WATKINS-INDEPENDENT-DISKS"
               ],
               "kind": "lemma",
-              "line": 1071,
+              "line": 1111,
               "title": "Lemma (Independent trace disks).",
               "mapping_kind": "exact-statement"
             }
@@ -1364716,13 +1364835,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 4524",
+          "locator": "proof of vertical; reference fields at line 4519",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4426",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4421",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]
@@ -1364730,13 +1364849,13 @@
         {
           "entrypoint": "../unpublished/watkins/main.tex",
           "source_path": "../unpublished/watkins/main.tex",
-          "locator": "proof of vertical; reference fields at line 5020",
+          "locator": "proof of vertical; reference fields at line 5015",
           "conclusion": "ARITH-HECKE-WATKINS-RANK",
           "conclusion_path": "../unpublished/watkins/main.tex",
           "dependency": "ARITH-HECKE-WATKINS-CUBIC-FIELDS",
           "dependency_path": "../unpublished/watkins/main.tex",
           "reference": "fields",
-          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4426",
+          "proof_locator": "proof of vertical beginning at ../unpublished/watkins/main.tex:4421",
           "routes": [
             "RULE-HECKE-WATKINS-RANK"
           ]

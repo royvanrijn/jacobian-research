@@ -116248,7 +116248,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written local calculation comparing the cyclic order-four subgroups of two explicit lifts with the formal parameter 2. Uses the KW irreducible weight-two ring.
+**Verification limits:** The local comparison of cyclic subgroups of order four and a point of formal parameter two is independent of the tangent dimension. The research note uses the Khare–Wintenberger chart for this dimension. The manuscript obtains it separately in the proof of the supersingular disk.
 
 ### ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON
 
@@ -117654,11 +117654,25 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The norm from vertex invariants is bijective onto unoriented edge invariants by a finite-length pushout. The scalar block uses the Steinberg corner.
 
+### ARITH-HECKE-WATKINS-SUPERSINGULAR-DISK
+
+[Two good curves give a parameter on the supersingular disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
+
+**Exact scope:** At irreducible supersingular residue over Q₂ in weight two with cyclotomic determinant, the spherical central quotient is the full unframed crystalline disk. The trace of crystalline Frobenius on the dual period module belongs to its integral ring.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The order-four comparison on the curves y²+y=x³+i x², i=0,1, supplies a trace difference of two modulo four before any use of the tangent dimension. The spherical coordinate is integral by formal inversion. The period trace is integral by evaluation at points of arbitrarily small positive parameter valuation. This route uses the generic crystalline ring and no integral coordinate from Khare–Wintenberger.
+
 ### ARITH-HECKE-WATKINS-SIMPLE-FIBRES
 
 [Simple modules on the dyadic trace disks](arithmetic/HECKE_WATKINS_TAME_TWO.md)
 
-**Exact scope:** For the projective summand omitting character simples and the KW or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.
+**Exact scope:** For the projective summand omitting character simples and the supersingular crystalline or either unramified special-fibre disk, every simple right module on a geometric fibre pairs nontrivially with the spherical coinvariants on that fibre. Includes the double root.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -117672,7 +117686,7 @@ Tracked obligations from the catalogue:
 
 [Spherical coinvariants over the full characteristic-two trace disk](arithmetic/HECKE_WATKINS_TAME_TWO.md)
 
-**Exact scope:** On the KW special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.
+**Exact scope:** On the supersingular crystalline special fibre the noncharacter endomorphism algebra is the base. For the unramified trace disks the spherical module is the regular quadratic quotient by the inertia ideal J, with J³ = 0 and τJ² = 0 for Frobenius trace τ. At scalar residue the closed algebra is the group algebra of the eight square classes and J² has dimension two. The central Frobenius trace kills the character quotient of the full reduced block.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

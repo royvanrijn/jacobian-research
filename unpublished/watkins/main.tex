@@ -107,7 +107,7 @@ local Selmer coordinates we really need to kill.
 \paragraph{Inputs and scope.}
 The transitive case uses neither Tang's rank theorem nor Allen's
 complete intersection theorem. For local calculations at two we
-use the crystalline rings of Khare--Wintenberger and Kisin,
+use the ordinary charts of Khare--Wintenberger, Kisin's rings,
 the block and compatibility results of Pašk\=unas--Tung and
 Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
 as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
@@ -1037,11 +1037,10 @@ multiplicative reduction of odd depth or with split torus in the
 strict case. In local computations
 \(F\) also denotes a Frobenius lift when it is a group element.
 
-We use fixed cyclotomic determinant, written \(\chi\), and the
-weight-two crystalline condition of
-Khare--Wintenberger II, \S\S3.2.2--5~\cite{r2418}
-(KW). The Serre weight at 2 is two by good reduction. We give
-the framed charts and the binary tangent calculations needed here.
+Fix cyclotomic determinant \(\chi\) and weight two. For ordinary
+reduction we use Khare--Wintenberger II (KW),
+\S\S3.2.2--5~\cite{r2418}. The Serre weight at 2 is two by
+good reduction.
 
 \subsection{Good ordinary reduction with scalar residue}
 Take inertia \(\tau\) over \(-1\) and arithmetic Frobenius \(F\)
@@ -1261,14 +1260,10 @@ to any desired \(B_0\), proving (O2).
 
 \subsection{Supersingular chart and its Kummer line}
 
-Use Khare--Wintenberger II (KW), \S\S3.2.3--4~\cite{r2418}. In the irreducible case of weight two at \(p=2\)
-they give the unframed smooth crystalline ring
-\(\mathbb Z_2[[\lambda]]\) with determinant fixed and framed
-relative dimension four. In the displayed filtered module of
-\S3.2.3 the trace of crystalline Frobenius is the integral parameter
-\(\lambda\), in the contravariant convention giving the weight-two
-Hecke eigenvalue. Equivalently take the dual when using the Tate
-module convention. This integral trace will supply \(T_2\).
+We will use two good curves twice. Their difference modulo four
+gives the Kummer line here. In Section~\ref{compact} it will
+also give an integral parameter for the unframed crystalline
+ring, proving this ring is a disk. Framing adds three variables.
 There is no ordinary mark.
 
 \paragraph{Lemma (The supersingular crystalline tangent projects onto the Kummer line).}
@@ -1332,11 +1327,10 @@ Now compare the good supersingular curves
 \[
               E_i:\quad y^2+y=x^3+i x^2,\qquad i=0,1 .
 \]
-Their discriminants are \(-27,-43\). Choose bases of the Tate
-modules matching the residual representations. The difference
-of their two maps to \(\mathbb Z/4\) on the crystalline ring,
-divided by two, is a binary derivation since the maps agree modulo
-two. Its cocycle is \((\rho_1\rho_0^{-1}-I)/2\bmod2\).
+Their discriminants are \(-27,-43\). Work first over \(\Z_2\)
+and match residual bases. The difference of their crystalline
+maps modulo four, divided by two, is a binary derivation with
+cocycle \((\rho_1\rho_0^{-1}-I)/2\bmod2\).
 On \(G_L\) the pairing of its plane projection with \(v\)
 is the lower left entry in a basis starting with \(v\), by the
 plane section.
@@ -1360,8 +1354,17 @@ projection is exactly the nonzero Kummer class. Changing a frame
 does not affect it in plane cohomology. Indeed trace-zero
 coboundaries give plane coboundaries, and conjugation by a
 trace-one matrix of order three gives the scalar sign cocycle.
-The one-dimensional crystalline tangent therefore has the claimed
-image. \(\square\)
+This proves the claim given the tangent dimension.
+
+Independently, on \(G_L\) write \(Z\) for the difference
+cocycle and \(\xi\) for the residual upper entry. Then
+\[
+        (\operatorname{tr}\rho_1-\operatorname{tr}\rho_0)/2
+                    =\xi Z_{21}\pmod 2
+\]
+by trace zero of \(Z\). Both characters are nonzero, \(\xi\)
+by the transposition and \(Z_{21}\) by the computation above.
+Some element has both values one. \(\square\)
 
 \subsection{The good reduction count}
 At scalar ordinary two the connected--\'etale sequence of
@@ -1907,10 +1910,11 @@ This pairing descends to diagonal coinvariants, kills the
 central character relations by precomposition, and is nonzero
 since the annihilator of the image of \(f\) in \(\Pi\) is a
 proper closed invariant subspace. This proves
-nonvanishing for the sign of the permutation action at cubic
-inertia and for the spherical line on the supersingular
-crystalline disk of Khare--Wintenberger II,
-\S3.2.3~\cite{r2418} (KW).
+nonvanishing for the permutation sign at cubic inertia and
+for the spherical line at crystalline points with distinct
+Frobenius roots of slopes strictly between zero and one.
+Indeed the roots cannot have ratio \(2^{\pm1}\), so the
+unramified smooth principal series is irreducible.
 
 \subsection{Spherical calculation}
 
@@ -1949,33 +1953,55 @@ by every power of two by torsion freeness. Each branch is
 therefore free of rank one. The action of \(E'\) commutes
 with \(T\) and so is by scalars on each branch.
 
-For supersingular residue the only root is zero. We identify
-the image of the pseudo ring with the KW disk,
-without needing a normalization for the spherical eigenvalue.
-Each KW point with \(\lambda\in2O\) gives a nonzero pairing
-which is an eigenfunctional for \(T\), say of eigenvalue
-\(t_\lambda\), since the smooth spherical line has dimension
-one. In fact \(t_\lambda\in2O\). It is small since a polynomial
-over \(O\) with unit constant term is invertible on \(O[[T]]\)
-(use the minimal polynomial, scaled to be integral, if
-\(|t_\lambda|\ge1\)). It belongs to \(\operatorname{Frac}O\)
-because after finite Galois extension every conjugate completion has
-the same parameter \(V\) by PT Proposition 6.11. By CDP
-Theorem 1.3(i) the smooth spherical representation giving that
-completion is determined by the period module via classical
-local Langlands. Thus all conjugate eigenvalues agree.
+\paragraph{Two curves determine the supersingular disk.}
+Here the only residual root is zero. The curves \(E_0,E_1\)
+of Section~\ref{good} have Frobenius traces \(0,-2\) by point
+counting, hence distinct roots of slope \(1/2\) in each case.
+The pairing gives continuous eigenfunctionals for \(T\) with
+eigenvalues in \(2O\). Indeed \(T^n\to0\), and conjugate
+completions have the same Galois parameter by PT Proposition
+6.11, hence the same smooth representation by CDP Theorem 1.3(i).
+At these two arguments the central trace series for the element
+with \(\xi Z_{21}=1\) takes values distinct modulo four. Its
+linear term is a unit. Thus \(R^{\rm ps}\to O[[T]]\) is onto
+by formal inversion, independently of Satake normalization.
 
-Lift \(\lambda\) to the central pseudo ring by trace generation
-at absolutely irreducible residue, and let \(f(T)\) be its
-action. The continuous eigenfunctional evaluates power series
-at \(t_\lambda\), so \(f(t_\lambda)=\lambda\). Already \(\lambda=0,2\)
-force the linear coefficient to be a unit, since otherwise the
-two values would agree modulo four. Thus \(f\) is an integral
-parameter by formal inversion. In this parameter every central
-element agrees with its KW image on \(2O\), hence identically.
-Consequently \(C_{\mathrm{sgn}}/2\) is cyclic over the central
-ring with exactly the KW special fibre as annihilator locus,
-including scheme structure.
+Let \(D\) be the reduced flat unframed crystalline closure.
+Its generic fibre is pure of dimension one by Section~\ref{weiltraces}
+after removing the three framing directions. In the dual
+period convention the slopes are nonnegative with sum one.
+A slope-zero line would have filtration weight zero and give
+an unramified constituent, impossible by residual irreducibility.
+Here we use weak admissibility and full faithfulness
+\cite[Theorem 9.3.4 and Proposition 9.1.11]{r2853}, restricting
+scalars for finite coefficients. Thus the filtration line cannot
+be stable. A vector on it and its Frobenius image give a basis,
+so the trace determines the filtered module and hence the
+representation. Scale an intertwiner to have nonzero reduction.
+It then reduces to a scalar unit by absolute irreducibility,
+so rescaling gives strict conjugacy. Thus repeated roots give at
+most two geometric points and distinct roots are dense.
+
+Traces generate \(D\). Indeed choose four group elements
+giving a residual matrix basis. The perfect trace pairing
+determines coordinates and multiplication from traces of
+products. Equal traces thus give conjugate lifts by lifting
+matrix units. Apply this to tangent vectors.
+At each point in the dense set the pairing evaluates central
+series at its spherical eigenvalue. Thus the kernel of the
+central action vanishes in \(D\). The resulting surjection
+\(O[[T]]\to D\) is an isomorphism by dimension. In particular
+\(C_{\mathrm{sgn}}/2=C_1/2\) as central modules on this entire
+special fibre.
+
+The period trace of Section~\ref{weiltraces}, giving \(T_2\)
+in Section~\ref{generic}, lies in \(D[1/2]\) with integral
+values. It lies in \(D\). Indeed for \(2^{-m}f(T)\) with
+\(m>0\) and \(f\) primitive, at sufficiently small positive
+valuation of \(T\) the first unit coefficient of \(f\) gives
+a unique least term of valuation less than one.
+
+\paragraph{Ordinary spherical lines.}
 
 For each nonzero root we can read the central action from
 ordinary principal series. Take \(u\in O^\times\) reducing to
@@ -2085,7 +2111,7 @@ characteristic two. Thus \(x=0\). The simultaneous image is
 \(M_2\) and so is every nonzero quotient.
 
 \paragraph{What the spherical module sees.}
-Let \(A=k_0[[s]]\) be the special fibre of the KW disk
+Let \(A=k_0[[s]]\) be the special fibre of the crystalline disk
 in the supersingular case. In the other two cases take the
 unramified trace disk of determinant one with \(s=S\) and
 Frobenius trace \(\tau=s+\bar s_0'\). The map
@@ -2102,52 +2128,31 @@ At every geometric point of \(\operatorname{Spec}A\), with field
 \]
 \end{lemma}
 \begin{proof}
-In the supersingular case reduce (CH) at \(s=0\). Its target
-\(M_2((H/sH)^{\rm op})\) is nonzero since \(C_1/2\) is free
-of rank one over \(A\). By (P) it has dimension four. Nakayama
-gives \(A\twoheadrightarrow H\), and the free line makes the
-map injective. This proves (K) on that disk.
+At supersingular residue \(M_2((H/sH)^{\rm op})\) has dimension
+four by (CH) and (P), since it acts on two copies of the dual
+of a free line reduced at \(s=0\). Thus \(A\to H\) is onto by
+Nakayama and injective by the free line.
 
-On either unramified disk, (CH) acts on \(S\) through
-\(H_\Omega^{\rm op}\). Every inertia element squares to one
-by its trace and determinant. The image of inertia is
-therefore abelian and the differences \(i-1\) are commuting
-square-zero operators. They have a common nonzero kernel.
-Indeed on a minimal nonzero subspace stable under all of them,
-each kernel is nonzero and stable, hence the whole subspace.
-The common kernel is Galois stable by normality of inertia.
-Group elements span the algebra, so simplicity makes inertia
-trivial on \(S\).
+Otherwise every inertia element on \(S\) squares to one by
+(CH), so the inertia image is abelian. The commuting square-zero
+operators \(i-1\) have a common nonzero kernel. On a minimal
+nonzero inertia submodule each kernel is nonzero and stable.
+By normality the common kernel is Galois stable, hence all of
+\(S\) since group elements span.
 
 The quotient of \(H^{\rm op}\) killing inertia is generated by
-Frobenius \(F\). This holds modulo \(s\) by density since the
-unramified group is procyclic, then over \(A\) by Nakayama.
-Thus \(S\) is a character given by a root of
-\(Z^2+\tau Z+1\). On \(C_1/2\) inertia acts trivially
-and both roots occur by the spherical calculation.
-On the scalar branch use the cyclic vector \(1\), on the two
-distinct branches use \((1,1)\). Evaluation on this vector
-identifies \(C_1/2\) with the regular module of
-\(A[Z]/(Z^2+\tau Z+1)\), since both are free of rank two.
-The tensor in (K) is thus \(S\) itself, even at the double root.
+Frobenius, first modulo \(s\) by procyclicity and density, then
+over \(A\) by Nakayama. Thus it is a quotient of
+\(A[Z]/(Z^2+\tau Z+1)\). The spherical calculation identifies
+\(C_1/2\) with the regular module of this quadratic algebra by
+the cyclic vector \(1\) or \((1,1)\) and equality of ranks.
+Hence (K) gives \(S\) itself, even at the double root.
 \end{proof}
 
-\paragraph{The rank constraint.}
-Let \(M\) denote the sign module for cubic inertia, or
-one of the two modules \(C_\eta\) in (E) below. All we use
-is its freeness of rank \(2/d\) over \(B=O[[s]]\), with
-\(s\) coming from \(R^{\rm ps}\), and the nonzero pairing for
-every lift of the specified type and sign. In the supersingular
-case take \(s\) lifting the KW coordinate. In the other cases
-take \(s=S\) as above. Freeness for cubic inertia follows from
-the spherical calculation by reduction and lifting a basis.
-
 \paragraph{One elliptic point per block.}
-The curve \(92.\mathrm a1\) from the opening pair supplies
-the starting point for the unramified cubic block at exponent
-two. We give all six choices, writing \(E:y^2=x^3+ax+b\).
-Here \(U\) in the image column denotes the unramified quadratic
-image, with scalar semisimplification.
+The opening curve \(92.\mathrm a1\) supplies one of the six
+points. Write \(E:y^2=x^3+ax+b\) and \(U\) for unramified
+quadratic image, with scalar semisimplification.
 
 \begin{center}\small
 \begin{tabular}{ccllll}\toprule
@@ -2170,20 +2175,20 @@ Fix one such point and initially keep its residual matrices.
 Its fixed-determinant framed germ is smooth of dimension four
 in characteristic zero by Section~\ref{weiltraces}. All lifts
 here are absolutely irreducible since their Weil representations
-are irreducible. A stable line would be potentially crystalline
-and give a Weil line by exactness. Infinitely many distinct traces occur, allowing
-finite coefficient extensions. Indeed if only finitely many
-occurred, every trace would be constant on the component through
-the point by reducedness and density. Here and below coefficient
-points are dense after inverting two, by complete local Noether
-normalization on horizontal primes. A trace-preserving variation
-is inner. Four group matrices giving a basis have invertible
-trace pairing, so the traces determine all coordinates and
-structure constants. Varying the basis then gives a derivation
-of the matrix algebra, hence an inner one. This would give at
-most three tangent directions.
+are irreducible. A stable line would give a Weil line by exactness.
+Infinitely many traces occur. Otherwise every trace is constant
+on the component through the point by density of coefficient
+points (complete local Noether normalization on horizontal
+primes). The matrix basis argument above over dual numbers
+would leave only three conjugation directions.
 
 \paragraph{Filling the disk.}
+Take \(M=C_{\rm sgn}\) for cubic inertia or \(M=C_\eta\)
+in (E) below. Lift the spherical coordinate to \(s\in R^{\rm ps}\)
+at supersingular residue and take \(s=S\) otherwise. Then \(M\)
+is free of rank \(2/d\) over \(B=O[[s]]\) by lifting a basis
+modulo two from the spherical calculation or (E).
+
 For any lift of the prescribed type, let \(L\) be its coefficient
 field with the corresponding map \(R^{\rm ps}\to L\). The
 pairing says \(M_L=M\otimes_{R^{\rm ps}}L\ne0\). By (CH),
@@ -2197,35 +2202,25 @@ Equality says that imposing the remaining trace equations
 kills nothing. In particular different traces have different
 values of \(s\).
 
-It follows that the whole centre coming from \(R^{\rm ps}\)
-acts by scalars over \(B\). For each element the off-diagonal
-entries and diagonal differences vanish at infinitely many
-values of \(s\) in the open unit disk, hence vanish by Weierstrass
-preparation. The image is \(B\) since it contains the parameter
-and is closed. On \(d\) copies of the \(B\)-dual we obtain a
-continuous representation \(\rho_0\) of rank two. Its trace
-and determinant have the prescribed values by the same density
-argument, since at each of these points it is the unique simple
-matrix module.
-
-Finally take the framed deformation ring at the reduction of
-\(\rho_0\) itself. The equations for the reduced flat closure
-of the chosen type and sign map to zero in \(B\). Indeed at
-the infinitely many parameters above the representation is
-isomorphic over the coefficient field to the lift used to
-produce the parameter, so these equations vanish regardless
-of the change of lattice. They vanish identically by Weierstrass
-preparation. Thus every coefficient point of the disk has the
-required type and sign. This proves the converse using only
-the original pairing and one smooth germ.
+By Weierstrass preparation these infinitely many parameters
+are dense. Thus \(R^{\rm ps}\) acts by scalars over \(B\),
+since off-diagonal entries and diagonal differences vanish
+on this set. Its closed image contains the parameter, so is
+\(B\). On \(d\) copies of the \(B\)-dual we obtain a continuous
+representation \(\rho_0\) of rank two. At each of these parameters
+it is isomorphic over the coefficient field to the original
+lift by uniqueness of the simple matrix module. Density now
+gives its trace and determinant and the converse. Indeed
+take the framed ring at the reduction of \(\rho_0\) itself.
+The equations for the closure of the given type and sign
+vanish on the dense set, regardless of the change of lattice,
+so vanish in \(B\).
 
 At absolutely irreducible residue the unframed ring for the
-type and sign is this disk. Traces determine the unframed lift
-over local rings by the matrix basis and lifting matrix units.
-The parameter is a trace-ring element, so the disk gives a
+type and sign is this disk. The trace parameter gives a
 closed immersion. Every coefficient point lies on it, which
 proves equality by reducedness and density. Its
-binary tangent is the KW tangent by the equality of the central
+binary tangent is the crystalline tangent by the equality of the central
 actions modulo two. Framing adds three variables. In the other
 two cases the disk has unramified reduction on the entire
 special fibre, with cyclic Frobenius even at the closed point.
@@ -2353,7 +2348,7 @@ All equations and ambient volume have weight zero in the
 conjugate slicing basis. The unrestricted cost is three.
 At quadratic or \(S_3\) image we use (D).
 
-\smallskip\noindent(\textit{1})\ For \(S_3\) the smooth chart has the KW special fibre, hence
+\smallskip\noindent(\textit{1})\ For \(S_3\) the smooth chart has the crystalline special fibre, hence
    its projected tangent is the good supersingular line. The
    point with \(x=5\) in the depressed model exists since
    \(f(5)\equiv1\bmod8\). The square-norm representative
@@ -2566,7 +2561,7 @@ be tested on the actual curve.
 
 \smallskip\noindent\(\bullet\)\ At \(G_2=S_3\) the unframed ring is \(B=O[[X]]\) by the
   signed trace disk calculation. By (E) its tangent has the
-  same map into cohomology as the KW crystalline tangent.
+  same map into cohomology as the good crystalline tangent.
   Consequently \(g=0\) and \(pW\) is the line of
   \(1+\pi^5\bmod\pi^6\) in the square-norm description for
   \(\pi^3=2\), by the supersingular calculation.
@@ -3784,7 +3779,7 @@ Their reductions lie on the disk since the finite characters
 have two-power order. Taking the union with the compact support,
 reducedness and density prove the assertion on every component.
 
-At local \(S_3\) this leaves just the framed KW special fibre
+At local \(S_3\) this leaves just the framed crystalline special fibre
 by absolute irreducibility. It is smooth of dimension four
 and occurs with length one for \(D_3\). Thus at exponent five
 the one-sign length is two by (Det) and (BM). This gives
@@ -4450,7 +4445,7 @@ they would be constant.
 The local alternatives at two are now explicit. For
 semistable two the reduced representation is ordinary with
 unramified semisimplification or in the supersingular crystalline
-disk of KW. For cubic inertia use the trace disk of
+disk. For cubic inertia use the trace disk of
 Section~\ref{compact}, and for exponent three the same conclusion
 follows from (E). For the other wild types the compact
 calculation in Section~\ref{cycles} gives the same trace supports. In particular at a quadratic
@@ -5655,7 +5650,7 @@ irreducible fields using these packets and the depleted vectors.
 Its image lies in the image of \(A_0\). At good odd primes use
 traces, at multiplicative primes the signs, and at additive
 primes zero. At good ordinary two use \(\alpha+2/\alpha\), and
-at supersingular two use the KW trace parameter. Products of
+at supersingular two use the integral period trace of Section~\ref{compact}. Products of
 these operators generate by the Hecke relations. Consequently
 the integral functional constructed above restricts to the full
 Hecke order. We have used no assertion that this order generates

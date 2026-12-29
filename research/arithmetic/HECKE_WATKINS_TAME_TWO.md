@@ -180,10 +180,11 @@ This pairing descends to diagonal coinvariants, kills the
 central character relations by precomposition, and is nonzero
 since the annihilator of the image of \(f\) in \(\Pi\) is a
 proper closed invariant subspace. This proves
-nonvanishing for the sign of the permutation action at cubic
-inertia and for the spherical line on the supersingular
-crystalline disk of [Khare–Wintenberger II,
-§3.2.3](sources/khare-wintenberger-serre-ii.pdf) (KW).
+nonvanishing for the permutation sign at cubic inertia and
+for the spherical line at crystalline points with distinct
+Frobenius roots of slopes strictly between zero and one.
+Indeed the roots cannot have ratio \(2^{\pm1}\), so the
+unramified smooth principal series is irreducible.
 
 ### Spherical calculation
 
@@ -222,33 +223,72 @@ by every power of two by torsion freeness. Each branch is
 therefore free of rank one. The action of \(E'\) commutes
 with \(T\) and so is by scalars on each branch.
 
-For supersingular residue the only root is zero. We identify
-the image of the pseudo ring with the KW disk,
-without needing a normalization for the spherical eigenvalue.
-Each KW point with \(\lambda\in2O\) gives a nonzero pairing
-which is an eigenfunctional for \(T\), say of eigenvalue
-\(t_\lambda\), since the smooth spherical line has dimension
-one. In fact \(t_\lambda\in2O\). It is small since a polynomial
-over \(O\) with unit constant term is invertible on \(O[[T]]\)
-(use the minimal polynomial, scaled to be integral, if
-\(|t_\lambda|\ge1\)). It belongs to \(\operatorname{Frac}O\)
-because after finite Galois extension every conjugate completion has
-the same parameter \(V\) by PT Proposition 6.11. By CDP
-Theorem 1.3(i) the smooth spherical representation giving that
-completion is determined by the period module via classical
-local Langlands. Thus all conjugate eigenvalues agree.
+**Two curves determine the supersingular disk.**
+Here the only residual root is zero. The curves \(E_0,E_1\)
+of [the Kummer calculation](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-chart-and-its-kummer-line) have Frobenius traces \(0,-2\) by point
+counting, hence distinct roots of slope \(1/2\) in each case.
+The pairing gives continuous eigenfunctionals for \(T\) with
+eigenvalues in \(2O\). Indeed \(T^n\to0\), and conjugate
+completions have the same Galois parameter by PT Proposition
+6.11, hence the same smooth representation by CDP Theorem 1.3(i).
+For clarity we only use the order-four comparison in that
+calculation. On \(G_L\) in the basis starting with \(v\),
+let \(\xi\) be the residual upper entry and \(Z\) the
+difference cocycle \((\rho_1\rho_0^{-1}-I)/2\bmod 2\).
+By fixed determinant \(\operatorname{tr}Z=0\), so
+\[
+  (\operatorname{tr}\rho_1-\operatorname{tr}\rho_0)/2
+               =\xi Z_{21}\pmod 2 .
+\]
+Both characters are nonzero, \(\xi\) by the transposition and
+\(Z_{21}\) by the nonsquare class \(1+\pi^5\bmod\pi^6\).
+Since two proper subgroups cannot cover a group, some
+element has both values one. Its central trace series
+takes values distinct modulo four at two arguments in \(2O\). Its
+linear term is a unit. Thus \(R^{\rm ps}\to O[[T]]\) is onto
+by formal inversion, independently of Satake normalization.
 
-Lift \(\lambda\) to the central pseudo ring by trace generation
-at absolutely irreducible residue, and let \(f(T)\) be its
-action. The continuous eigenfunctional evaluates power series
-at \(t_\lambda\), so \(f(t_\lambda)=\lambda\). Already \(\lambda=0,2\)
-force the linear coefficient to be a unit, since otherwise the
-two values would agree modulo four. Thus \(f\) is an integral
-parameter by formal inversion. In this parameter every central
-element agrees with its KW image on \(2O\), hence identically.
-Consequently \(C_{\mathrm{sgn}}/2\) is cyclic over the central
-ring with exactly the KW special fibre as annihilator locus,
-including scheme structure.
+Let \(D\) be the reduced flat unframed crystalline closure.
+Its generic fibre is pure of dimension one by [the period argument](HECKE_WATKINS_STRICT.md#a-strict-comparison-using-a-canonical-class)
+after removing the three framing directions. In the dual
+period convention the slopes are nonnegative with sum one.
+A slope-zero line would have filtration weight zero and give
+an unramified constituent, impossible by residual irreducibility.
+Here we use weak admissibility and full faithfulness
+[Brinon–Conrad, Theorem 9.3.4 and Proposition 9.1.11](https://math.stanford.edu/~conrad/papers/notes), restricting
+scalars for finite coefficients. Thus the filtration line cannot
+be stable. A vector on it and its Frobenius image give a basis,
+so the trace determines the filtered module and hence the
+representation. Scale an intertwiner to have nonzero reduction.
+It then reduces to a scalar unit by absolute irreducibility,
+so rescaling gives strict conjugacy. Thus repeated roots give at
+most two geometric points and distinct roots are dense.
+
+Traces generate \(D\). Indeed choose four group elements
+giving a residual matrix basis. The perfect trace pairing
+determines coordinates and multiplication from traces of
+products. Equal traces thus give conjugate lifts by lifting
+matrix units. Apply this to tangent vectors.
+At each point in the dense set the pairing evaluates central
+series at its spherical eigenvalue. Thus the kernel of the
+central action vanishes in \(D\). The resulting surjection
+\(O[[T]]\to D\) is an isomorphism by dimension. In particular
+\(C_{\mathrm{sgn}}/2=C_1/2\) as central modules on this entire
+special fibre.
+
+Apply [Kisin, Theorem 2.5.5(2)](https://doi.org/10.1090/S0894-0347-07-00576-0)
+to the universal unframed family, which exists by residual
+absolute irreducibility. The theorem applies to a free family
+over a complete local Noetherian coefficient ring. Choosing a
+basis does not affect the trace. In the contravariant convention
+the Frobenius trace, giving \(T_2\) in
+[the generic comparison](#generic-comparison), lies in \(D[1/2]\)
+with integral values. It lies in \(D\). Indeed for \(2^{-m}f(T)\) with
+\(m>0\) and \(f\) primitive, at sufficiently small positive
+valuation of \(T\) the first unit coefficient of \(f\) gives
+a unique least term of valuation less than one.
+
+**Ordinary spherical lines.**
 
 For each nonzero root we can read the central action from
 ordinary principal series. Take \(u\in O^\times\) reducing to
@@ -356,7 +396,7 @@ characteristic two. Thus \(x=0\). The simultaneous image is
 \(M_2\) and so is every nonzero quotient.
 
 **What the spherical module sees.**
-Let \(A=k_0[[s]]\) be the special fibre of the KW disk
+Let \(A=k_0[[s]]\) be the special fibre of the crystalline disk
 in the supersingular case. In the other two cases take the
 unramified trace disk of determinant one with \(s=S\) and
 Frobenius trace \(\tau=s+\bar s_0'\). The map
@@ -518,7 +558,7 @@ one of the two modules \(C_\eta\) of [the edge calculation (E)](HECKE_WATKINS_WI
 is its freeness of rank \(2/d\) over \(B=O[[s]]\), with
 \(s\) coming from \(R^{\rm ps}\), and the nonzero pairing for
 every lift of the specified type and sign. In the supersingular
-case take \(s\) lifting the KW coordinate. In the other cases
+case take \(s\) lifting the spherical coordinate. In the other cases
 take \(s=S\) as above. Freeness for cubic inertia follows from
 the spherical calculation by reduction and lifting a basis.
 
@@ -597,7 +637,7 @@ over local rings by the matrix basis and lifting matrix units.
 The parameter is a trace-ring element, so the disk gives a
 closed immersion. Every coefficient point lies on it, which
 proves equality by reducedness and density. Its
-binary tangent is the KW tangent by the equality of the central
+binary tangent is the crystalline tangent by the equality of the central
 actions modulo two. Framing adds three variables. In the other
 two cases the disk has unramified reduction on the entire
 special fibre, with cyclic Frobenius even at the closed point.
@@ -727,7 +767,7 @@ of \(W\) in plane cohomology modulo Kummer. Full framing
 coboundaries have zero plane class by the calculation in the
 [supersingular proof](HECKE_WATKINS_RAMIFIED_TWO.md#supersingular-chart-and-its-kummer-line).
 
-1. For \(S_3\) the smooth chart has the KW special fibre, hence
+1. For \(S_3\) the smooth chart has the crystalline special fibre, hence
    its projected tangent is the good supersingular line. The
    point with \(x=5\) in the depressed model exists since
    \(f(5)\equiv1\bmod8\). The square-norm representative
@@ -803,7 +843,7 @@ coboundaries have zero plane class by the calculation in the
 Use the [equation count and FM propagation](HECKE_WATKINS_ADDITIVE.md#the-equation-count)
 with this dyadic factor and no mark at 2. At \(U=\varnothing\)
 use the deferred sign argument of (9). At two the residual trace lies
-on the KW special fibre for supersingular residue and on the
+on the crystalline special fibre for supersingular residue and on the
 unramified trace disk otherwise. The same compact modules give
 a lower bound on the size of the starting component and a
 finite test at the end of propagation.
