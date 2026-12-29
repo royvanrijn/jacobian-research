@@ -500,7 +500,7 @@ The CM nonsplitting hypothesis above fails after every base change
 when \(D<0,\ D\equiv1\bmod8\). Here is a different finiteness
 argument. It uses results of the October 2026 preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
-abbreviated FM, in particular Propositions 4.1–2 and 4.4 and
+abbreviated FM, in particular Propositions 4.1–2 and
 Theorem 5.1. We take those results as inputs. We have not
 independently verified the preprint's patching argument.
 
@@ -545,12 +545,15 @@ globally invariant line by normality. Include all bad primes of
 the curve in the allowed set. Use the cyclic totally real field
 \(F_0\) of FM §6.1, split at two and totally ramified at one new
 odd prime. The allowed odd primes are inert, so their number \(u\)
-does not grow with \(d=[F_0:\mathbb Q]\). Take \(d>u+2\). The field
+does not grow with \(d=[F_0:\mathbb Q]\). Take \(d>u+1\). The field
 is disjoint from the residual field. Forget our local marks.
-The seed construction of FM §7.4 (base change, transfer and
-Proposition 4.4) gives a completed Hecke component of dimension
-at least \(1+2d\). Cutting by two and the residual Frobenius
-trace at each allowed odd place leaves dimension at least
+Base change and transfer as in FM §7.4 give a completed
+Hecke summand. Its components have special-fibre dimension
+at least \(2d\) by the [tree calculation](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component).
+Here the central character is \(\varepsilon^2\), obtained by
+multiplying the weight-two form by \(\varepsilon\) of reduced
+norm. Reduction and the simple blocks are unchanged. Fixing
+the residual Frobenius trace at each allowed odd place leaves
 \(2d-u>d\). The [curve test](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 using any one allowed odd prime gives a supported curve
 with non-virtually-solvable generic image and finite images at
@@ -563,14 +566,14 @@ scheme in characteristic two. Its residual fibre is a single
 conjugacy orbit, so the two curves can be framed at the same
 residual point. In the completion each real place contributes
 two variables net of equations. The global count relative to
-the real places contributes at least two more since an element
-with distinct eigenvalues fixes just one dimension modulo
-scalars. By [connectedness](https://stacks.math.columbia.edu/tag/0ECR),
+the real places contributes at least three more. Restriction
+on \(H^2\) is onto since an omitted dyadic summand surjects
+onto the dual of the global invariants by local duality. By [connectedness](https://stacks.math.columbia.edu/tag/0ECR),
 components can be joined through intersections of dimension at
-least \(2d+1\). Every representation here is absolutely
+least \(2d+2\). Every representation here is absolutely
 irreducible by the residue. Contract to the finite-type scheme
 before forgetting the frame. The trace image loses at most
-three dimensions, leaving at least \(2d-2-u>d\) after cutting
+three dimensions, leaving at least \(2d-1-u>d\) after cutting
 the odd Frobenius traces. Thus we can choose another such curve
 in the closed trace image of each intersection. FM Theorem 5.1
 applied first to the component containing the seed and then to

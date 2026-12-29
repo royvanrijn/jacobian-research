@@ -1,4 +1,4 @@
-"""Finite checks of the two Hilbert functions and Hom dimensions in Section 9.
+"""Finite checks of the Hilbert functions, Hom dimensions and tree in Sections 9 and 11.
 
 Use the actual action of the upper triangular group on projective lines
 in the induced module. All character values in this test are signs.
@@ -110,9 +110,62 @@ def check_weights():
     print("Common cone ", cone_values)
 
 
+def tree_quotient(depth, eigenvalue, translation=None, kill_last=False):
+    """Dimension over F4 after killing the root and its neighbours, one branch.
+
+    Impose adjacency only at interior vertices. A vertex at distance j
+    is indexed by i in Z/2^(j-1), the line coordinate divided by two.
+    Work over F2 in the basis 1,t of F4 with t^2=t+1.
+    """
+    rows = {}
+
+    def add(row):
+        while row:
+            pivot = row.bit_length() - 1
+            if pivot not in rows:
+                rows[pivot] = row
+                return
+            row ^= rows[pivot]
+
+    def entry(size, i, a):
+        if size <= 1:
+            return 0
+        return a << (2 * (size - 2 + i % size))
+
+    for j in range(1, depth + 1):
+        size = 1 << (j - 1)
+        for i in range(size):
+            for unit, scalar in ((1, eigenvalue), (2, (0, 2, 3, 1)[eigenvalue])):
+                if j < depth:
+                    add(entry(size, i, scalar) ^ entry(size//2, i, unit)
+                        ^ entry(2*size, i, unit) ^ entry(2*size, i + size, unit))
+                if translation is not None:
+                    add(entry(size, i, unit) ^ entry(size, i + translation, unit))
+                if kill_last and j >= depth - 1:
+                    add(entry(size, i, unit))
+    if len(rows) % 2:
+        raise ArithmeticError("F4 relations have odd binary rank")
+    return (1 << depth) - 2 - len(rows)//2
+
+
+def check_tree():
+    for depth in range(2, 11):
+        for a in range(4):
+            dim = tree_quotient(depth, a)
+            if dim != (1 << (depth - 1)) - 1 or tree_quotient(depth, a, kill_last=True):
+                raise ArithmeticError((depth, a, dim))
+            for n in range(1, depth + 1):
+                b = 1 << (n - 1)
+                # The kernel and cokernel of u^b - 1 have the same dimension.
+                fixed = tree_quotient(depth, a, translation=b)
+                if fixed > min(dim, 2*b) or (n == depth and fixed != dim):
+                    raise ArithmeticError((depth, a, n, dim, fixed))
+    print("Tree branches, depths 2 to 10, all four eigenvalues and 216 translations")
+
 
 def main():
     check_weights()
+    check_tree()
     print(" j   lines    first   second")
     for j in range(3, 13):
         for sign in (-1, 1):

@@ -561,15 +561,41 @@ theorem diagonalCut {k : Type*} [Field k] (a b : k) (V : Matrix (Fin 2) (Fin 2) 
   simp [Matrix.det_fin_two, Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h
   linear_combination h
 
+/-- In a finite part of a branch, the last two levels generate
+modulo the translation difference X. Bound the fixed vectors of
+a higher translation by applying successive powers to this sum. -/
+theorem branchKernel {k V : Type*} [Field k] [AddCommGroup V] [Module k V]
+    [FiniteDimensional k V] (X : Module.End k V) (P : Submodule k V)
+    (gens : LinearMap.range X ⊔ P = ⊤) (small : Module.finrank k P ≤ 2) (n : ℕ) :
+    Module.finrank k (LinearMap.ker (X^n)) ≤ 2*n := by
+  induction n with
+  | zero =>
+    simp
+    exact LinearMap.ker_eq_bot.mpr (fun x y h => h)
+  | succ n ih =>
+    have step : LinearMap.range (X^n) =
+        LinearMap.range (X^(n+1)) ⊔ P.map (X^n) := by
+      conv_lhs => rw [← Submodule.map_top, ← gens, Submodule.map_sup]
+      rw [pow_succ, ← LinearMap.range_comp]
+      rfl
+    have bound := Submodule.finrank_sup_add_finrank_inf_eq
+        (LinearMap.range (X^(n+1))) (P.map (X^n))
+    rw [← step] at bound
+    have h := Submodule.finrank_map_le (X^n) P
+    have h₀ := LinearMap.finrank_range_add_finrank_ker (X^n)
+    have h₁ := LinearMap.finrank_range_add_finrank_ker (X^(n+1))
+    omega
+
+
 /-- Count (C) and the two strict margins for crossing an intersection.
 The cohomological, connectedness and dimension bounds are hypotheses. -/
-theorem crossingCount (d m u inv rel n h red tr : ℤ)
-    (hd : 2*m+u+2 < d) (hi : inv ≤ 1)
-    (hr : 3*(1-d-m) + 3*d - 3*m - inv ≤ rel)
+theorem crossingCount (d m u rel n h red tr : ℤ)
+    (hd : 2*m+u+1 < d)
+    (hr : 3*(1-d-m) + 3*d - 3*m ≤ rel)
     (hn : 2*d + (1+6-2)*m + rel ≤ n) (hc : n-1 ≤ h)
-    (hb : (m = 0 ∧ red ≤ d+u+3) ∨ (u+2 < m ∧ red ≤ 2*d-3*m+u+3+m))
+    (hb : (m = 0 ∧ red ≤ d+u+3) ∨ (u+1 < m ∧ red ≤ 2*d-3*m+u+3+m))
     (ht : h-3-m-u ≤ tr) :
-    2*d-m+2 ≤ n ∧ red < h ∧ d < tr := by
+    2*d-m+3 ≤ n ∧ red < h ∧ d < tr := by
   omega
 
 end Support
@@ -663,6 +689,7 @@ end Homology
 #print axioms commutatorCut
 #print axioms jordanCut
 #print axioms diagonalCut
+#print axioms branchKernel
 #print axioms crossingCount
 #print axioms fourTorsionSign
 #print axioms projectorIdentity

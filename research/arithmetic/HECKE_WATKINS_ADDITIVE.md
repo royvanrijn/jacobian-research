@@ -182,6 +182,15 @@ one on reduction. The original deformation problem still
 has cyclotomic determinant. Include 11 only in the allowed
 set for support before choosing fields.
 
+The [tree calculation](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component)
+gives special-fibre dimension at least twice the field degree
+on each Hecke component in these blocks. The determinant-one
+congruence subgroups have three generators per place, whereas
+on each branch of the tree the last two levels generate
+the finite truncation under one translation. This supplies
+the dimension for the initial supported curve using FM
+Propositions 4.1 and 4.2.
+
 Here is the test in [Lemma 11.1](../../unpublished/watkins/main.tex)
 for finding curves to which FM Theorem 5.1 applies. Let \(L\) be
 one of our totally real abelian two-extensions of degree \(d\).
@@ -232,10 +241,10 @@ vertical component.
 For \(S_3\) take the [single cyclic field and unmarked
 calculation](HECKE_WATKINS_LOCAL_DEFECT.md#the-split-imaginary-case-and-characteristic-two-support).
 The residue stays absolutely irreducible. With \(u\) allowed
-odd places and degree \(d>u+2\), the completed framed chart
-has at least \(2d+2\) more variables than equations. Each
+odd places and degree \(d>u+1\), the completed framed chart
+has at least \(2d+3\) more variables than equations. Each
 successive intersection leaves trace dimension at least
-\(2d-2-u>d\) after the odd Frobenius cuts. Hence FM Theorem 5.1
+\(2d-1-u>d\) after the odd Frobenius cuts. Hence FM Theorem 5.1
 propagates support to our curve, with the original marks forgotten.
 After further solvable totally real base change split at 2 the trace
 is supported on completed forms of fixed tame level. It stays

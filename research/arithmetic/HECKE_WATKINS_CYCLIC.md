@@ -352,7 +352,8 @@ they would be constant.
 For clarity, use [FM, Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf),
 with the modular seed \(F\), in the **marked** case. As in the
 [additive comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
-use the seed side of §7.4. At the distinguished dyadic
+use the seed side of §7.4 with the [tree estimate](HECKE_WATKINS_TAME_TWO.md#the-size-of-a-hecke-component)
+for its dimension. At the distinguished dyadic
 place only a common line is needed. Take three generators
 \(x,y,z\) of the local maximal pro-two quotient by Kummer theory
 and the Frattini quotient. Impose on lifts the four conditions
@@ -396,18 +397,20 @@ transporting the line gives all marked lines as in §7.4.
 Here is the dimension check from
 [Lemma 11.1](../../unpublished/watkins/main.tex). Write \(d,m,u\)
 for the degree of the second field, number of marks and number
-of allowed odd places there. Take \(d>2m+u+2,\ m>u+2\) when
+of allowed odd places there. Take \(d>2m+u+1,\ m>u+1\) when
 marked. The residual action is trivial at a mark because a
 global line and its transverse local line split that restriction.
 Moving the marked line and lifting the determinant-one upper
 triangular matrices gives one slope and six tangent parameters
 with at most two obstruction equations by local duality. The
 relative global count over the real and marked places gives
-at least \(2-6m\) more generators than relations by the two
-obstruction tests and the distinct eigenvalues. Thus the
+at least \(3-6m\) more generators than relations. In the two
+obstruction tests, restriction on \(H^2\) is onto since an
+omitted place over 11 can cancel the global invariant obstruction
+by local duality. Thus the
 completed chart has a presentation with net count at least
-\(2d+5m+2-6m=2d-m+2\). By [connectedness](https://stacks.math.columbia.edu/tag/0ECR)
-the intersections needed have dimension at least \(2d-m+1\).
+\(2d+5m+3-6m=2d-m+3\). By [connectedness](https://stacks.math.columbia.edu/tag/0ECR)
+the intersections needed have dimension at least \(2d-m+2\).
 
 In the reducible locus, fix the diagonal characters and the
 global line. A moving transverse line at a mark forces the
@@ -415,11 +418,11 @@ upper extension to vanish locally in the relative tangent.
 The [strict Selmer bound](#fields-for-the-strict-selmer-bound), one
 coboundary, the character dimension at most one by the same
 unit argument and \(1+m\) line parameters give at most
-\(2d-2m+u+3<2d-m+1\). Without marks use \(d+u+3<2d+1\).
+\(2d-2m+u+3<2d-m+2\). Without marks use \(d+u+3<2d+2\).
 Thus the generic point of each chosen intersection is
 absolutely irreducible. Forgetting the frame, the lines
 and then imposing the \(u\) odd traces leaves dimension at
-least \(2d-2m-2-u>d\) on the closed trace image. This gives
+least \(2d-2m-1-u>d\) on the closed trace image. This gives
 the curves required to iterate FM Theorem 5.1. The two
 orientations of a residual extension meet at the split point
 by scaling the cocycle to zero and letting the marked lines
