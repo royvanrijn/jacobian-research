@@ -180444,7 +180444,7 @@
           "scope": "For E:Y²=X³+1, h=t⁶+1 and E:Y²=X(X−120)(X+8), h=D(t) of Long §3, the ranks of E^(h) over Q(t)(√q) for any rational binary quadratic q with two distinct roots, including nonsplit conics are at most three and five respectively. A gain requires a repeated root of primitive q modulo 5 and 7 respectively. Specialization jumps and subsequent arbitrary steps remain open.",
           "canonical_source": "arithmetic/QUADRATIC_RANK_STEPS.md",
           "checker": "arithmetic/verify_quadratic_rank_steps.py",
-          "artifact_hash": "sha256:5bd39288222a7e2994132e154c2d388c48efdb5db0d866043763989407f201e6",
+          "artifact_hash": "sha256:be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
           "evidence": [
             "arithmetic/verify_quadratic_rank_steps.py"
           ],
@@ -180457,7 +180457,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
               "locator": "QR1, What the quadratic step contributes through Excluding the residual cubic for the sextic"
             }
           ],
@@ -180497,7 +180497,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
               "locator": "QR2, the two maps and Why the power tower stops"
             }
           ],
@@ -180530,7 +180530,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
               "locator": "QR3 and the regular resolution in Reduction with distinct new branches"
             }
           ],
@@ -180543,7 +180543,7 @@
           "scope": "In both QR1 rows every split conic defined by a binary quadratic with primitive coefficient maximum at most 128 preserves the rank, with unrestricted scalar. Up to reflection and squares the only gains on arbitrary conics in that box are −(16t²+7) and −(79t²+10t+23) in the Long row. Neither has a real point.",
           "canonical_source": "arithmetic/QUADRATIC_RANK_STEPS.md",
           "checker": "arithmetic/verify_quadratic_rank_steps.py",
-          "artifact_hash": "sha256:5bd39288222a7e2994132e154c2d388c48efdb5db0d866043763989407f201e6",
+          "artifact_hash": "sha256:be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
           "evidence": [
             "arithmetic/verify_quadratic_rank_steps.py"
           ],
@@ -180556,7 +180556,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
               "locator": "QR4, Looking for a single gain"
             }
           ],
@@ -180596,7 +180596,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
               "locator": "QR5, All even quadratics for Long"
             }
           ],
@@ -180608,6 +180608,76 @@
               "sense": "exact",
               "value": 3,
               "units": "rank"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+          "title": "Every quadratic step from the sextic preserves rank two",
+          "state": "proved",
+          "scope": "For E:Y²=X³+1, h=t⁶+1 the generic rank of E^(h) over Q(t)(√q) for any rational binary quadratic q with two distinct roots, including nonsplit conics is exactly two. This also excludes gains in rational Klein four composites. Later arbitrary rational steps and specialized ranks remain open.",
+          "canonical_source": "arithmetic/QUADRATIC_RANK_STEPS.md",
+          "checker": "arithmetic/verify_quadratic_rank_steps.py",
+          "artifact_hash": "sha256:be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
+          "evidence": [
+            "arithmetic/verify_quadratic_rank_steps.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
+              "locator": "QR6, The sextic admits no first gain through Two small unit equations and the Klein four consequence"
+            }
+          ],
+          "verification_note": "Internal proof and exact SageMath 10.9 replay. Standard background is partially mapped. Independent review remains open.",
+          "bounds": [
+            {
+              "quantity": "generic Mordell–Weil rank",
+              "domain": "E:Y²=X³+1, h=t⁶+1 over Q(t)(√q) for any rational binary quadratic q with two distinct roots, including nonsplit conics",
+              "sense": "exact",
+              "value": 2,
+              "units": "rank"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LONG-QUADRATIC-PENCILS",
+          "title": "Long’s octic needs a map of degree at least six for a rational gain",
+          "state": "proved",
+          "scope": "For E:Y²=X(X−120)(X+8), h=D(t) of Long §3 and a disjoint new pair q, a rational map from C_(Dq) of degree at most five to the isogeny class forces −(16t²+7) or −(79t²±10t+23) up to squares. All three have degree-four maps and no real parameter. Odd optimal degree forces rational new branches at distinct rational labels on E_6.",
+          "canonical_source": "arithmetic/QUADRATIC_RANK_STEPS.md",
+          "checker": "arithmetic/verify_quadratic_rank_steps.py",
+          "artifact_hash": "sha256:be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
+          "evidence": [
+            "arithmetic/verify_quadratic_rank_steps.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
+              "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
+              "locator": "QR7, How large must a new map for Long be through Exhausting the pencils through degree five"
+            }
+          ],
+          "verification_note": "Internal proof and exact SageMath 10.9 replay. Standard background is partially mapped. Independent review remains open.",
+          "bounds": [
+            {
+              "quantity": "degree of a nonconstant elliptic map",
+              "domain": "C_(Dq) to the rational isogeny class of Long’s E over Q for a disjoint new pair with split parameter conic",
+              "sense": "lower",
+              "value": 6,
+              "units": "degree"
             }
           ]
         },
@@ -185478,13 +185548,13 @@
         {
           "node": "GAP-ARITH-QUADRATIC-RANK-GAIN",
           "kind": "mathematical",
-          "question": "Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback.",
+          "question": "Can a split conic increase Long’s generic rank three? Can a rank-preserving first step from the sextic be followed by a gain outside the Klein four case?",
           "source": "arithmetic/QUADRATIC_RANK_STEPS.md"
         },
         {
           "node": "VERIFY-ARITH-QUADRATIC-RANK-STEPS",
           "kind": "verification",
-          "question": "Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently.",
+          "question": "Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination and specialization bridge. Replay QR1–QR7 independently.",
           "source": "arithmetic/QUADRATIC_RANK_STEPS.md"
         },
         {
@@ -186128,7 +186198,7 @@
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
-        "QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.",
+        "QR1–QR7 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least six. General later steps and specialization jumps remain open.",
         "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open."
       ],
       "gap_ids": [
@@ -547838,7 +547908,7 @@
       {
         "id": "SRC-ARITH-QUADRATIC-RANK-STEPS",
         "title": "Residue and torsion tests for two rational quadratic steps",
-        "scope": "Exact matrix multiplicities, torsion minors, primitive coefficient search through height 128 and multiplier and section checks for QR1 and QR4.",
+        "scope": "Exact residue and divisor tests, height 128 and multiplier checks, the quartic and unit calculations and the projective elimination through degree five for QR1, QR4, QR6 and QR7.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "internal",
@@ -547848,15 +547918,15 @@
         "sources": [
           {
             "path": "arithmetic/verify_quadratic_rank_steps.py",
-            "sha256": "5bd39288222a7e2994132e154c2d388c48efdb5db0d866043763989407f201e6",
+            "sha256": "be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
             "locator": "All functions and deterministic inputs in main"
           }
         ]
       },
       {
         "id": "GAP-ARITH-QUADRATIC-RANK-GAIN",
-        "title": "First rational gain in the two quadratic towers",
-        "scope": "Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback.",
+        "title": "First rational gain from Long’s octic or after a preliminary step from the sextic",
+        "scope": "Can a split conic increase Long’s generic rank three? Can a rank-preserving first step from the sextic be followed by a gain outside the Klein four case?",
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
@@ -547864,11 +547934,11 @@
         "status": "open",
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use a disjoint pair of height above 128 colliding at 5 or 7 respectively. For Long exclude even pairs and their images by symmetries preserving the octic squareclass.",
+        "next_action": "For Long seek a disjoint pair above height 128 colliding at 7 outside the even symmetries and a map of degree at least six. For the sextic study a second step on the actual pullback.",
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-            "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+            "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
             "locator": "Replay and open steps"
           }
         ]
@@ -547876,7 +547946,7 @@
       {
         "id": "VERIFY-ARITH-QUADRATIC-RANK-STEPS",
         "title": "Review the quadratic rank steps",
-        "scope": "Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently.",
+        "scope": "Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination and specialization bridge. Replay QR1–QR7 independently.",
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
@@ -547884,11 +547954,11 @@
         "status": "open",
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the prime-to-p lifts in QR3 and compare the torsion orders at 19 and 71 by independent divisor arithmetic.",
+        "next_action": "Check prime-to-p lifts in QR3, the inert-prime and collision arguments in QR6 and the degenerate pencil ideals in QR7. Recompute the exact tests independently.",
         "sources": [
           {
             "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-            "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+            "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
             "locator": "Replay and open steps"
           }
         ]
@@ -849948,7 +850018,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "locator": "QR1, What the quadratic step contributes through Excluding the residual cubic for the sextic"
         }
       },
@@ -849962,7 +850032,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "locator": "QR2, the two maps and Why the power tower stops"
         }
       },
@@ -849979,7 +850049,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "locator": "QR3 and the regular resolution in Reduction with distinct new branches"
         }
       },
@@ -849995,7 +850065,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "locator": "QR4, Looking for a single gain"
         }
       },
@@ -850011,8 +850081,51 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "locator": "QR5, All even quadratics for Long"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+        "premises": [
+          "ARITH-QUADRATIC-RANK-STEP",
+          "ARITH-BOUNDED-QUADRATIC-RANK-STEPS",
+          "SRC-ARITH-QUADRATIC-RANK-STEPS",
+          "EXT-CREMONA-TWO-ISOGENY-SQUAREFREE-DIVISOR-RANK",
+          "EXT-ARITH-MILNE-MORDELL-WEIL",
+          "EXT-ARITH-NODAL-JACOBIAN-DUALITY",
+          "EXT-ARITH-LONG-NERON-EXTENSION",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+          "ARITH-LONG-SEXTIC-NEIGHBOURS"
+        ],
+        "conclusion": "ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
+          "locator": "QR6, The sextic admits no first gain through Two small unit equations and the Klein four consequence"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LONG-QUADRATIC-PENCILS",
+        "premises": [
+          "ARITH-QUADRATIC-RANK-STEP",
+          "ARITH-BOUNDED-QUADRATIC-RANK-STEPS",
+          "SRC-ARITH-QUADRATIC-RANK-STEPS",
+          "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+          "ARITH-LONG-TWO-BRANCH-MAPS",
+          "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+          "SRC-ARITH-LONG-TWO-BRANCH-CHECKS",
+          "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES"
+        ],
+        "conclusion": "ARITH-LONG-QUADRATIC-PENCILS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
+          "locator": "QR7, How large must a new map for Long be through Exhausting the pencils through degree five"
         }
       },
       {
@@ -944287,6 +944400,15 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
+              "locator": "QR6, Labels and the inert prime and The class of two colliding points",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+                "EXT-CREMONA-TWO-ISOGENY-SQUAREFREE-DIVISOR-RANK"
+              ]
             }
           ]
         },
@@ -994915,7 +995037,7 @@
             },
             {
               "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-              "locator": "QR1 and QR4, octic isogeny, reflected map and the height argument following QR5",
+              "locator": "QR1 and QR4, octic isogeny and reflected map. Specialization after QR7.",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-QUADRATIC-RANK-STEP",
@@ -1370260,24 +1370382,33 @@
         },
         {
           "path": "arithmetic/QUADRATIC_RANK_STEPS.md",
-          "sha256": "4e2612893b1bfb3bd46600f9ca409c98579d914bad3440009d9e0597f3bc7c2f",
+          "sha256": "3a31ad4d697961505ed0575f63bb7b5db73c68d7f4838bf59f5ea1ab414a4b9c",
           "role": "proof",
           "claims": [
             "ARITH-QUADRATIC-RANK-STEP",
             "ARITH-SEXTIC-POWER-RANK",
             "ARITH-ELLIPTIC-QUOTIENT-NODE",
             "ARITH-BOUNDED-QUADRATIC-RANK-STEPS",
-            "ARITH-LONG-EVEN-QUADRATIC-STEPS"
+            "ARITH-LONG-EVEN-QUADRATIC-STEPS",
+            "ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+            "ARITH-LONG-QUADRATIC-PENCILS"
           ],
           "dependencies": [
             "ARITH-LONG-OCTIC-SIGN",
             "ARITH-LONG-SEXTIC-NEIGHBOURS",
+            "ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT",
+            "ARITH-LONG-TWO-BRANCH-MAPS",
             "EXT-ARITH-LONG-FIVE-TWISTS",
+            "EXT-ARITH-LONG-NERON-EXTENSION",
             "EXT-ARITH-MILNE-ABELIAN-COMPLETE-REDUCIBILITY",
             "EXT-ARITH-MILNE-JACOBIAN-MAPS-AND-TRACES",
+            "EXT-ARITH-MILNE-MORDELL-WEIL",
             "EXT-ARITH-NODAL-JACOBIAN-DUALITY",
             "EXT-ARITH-PRINCIPAL-TORUS-AND-ABEL-JACOBI",
+            "EXT-CREMONA-TWO-ISOGENY-SQUAREFREE-DIVISOR-RANK",
             "EXT-FALTINGS-SATZ7",
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-TWO-BRANCH-CHECKS",
             "SRC-ARITH-QUADRATIC-RANK-STEPS"
           ],
           "gaps": [
@@ -1370289,7 +1370420,7 @@
             {
               "locator": "Theorem QR1 (One quadratic step).",
               "kind": "theorem",
-              "line": 11,
+              "line": 17,
               "title": "Theorem QR1 (One quadratic step).",
               "nodes": [
                 "ARITH-QUADRATIC-RANK-STEP"
@@ -1370299,7 +1370430,7 @@
             {
               "locator": "Theorem QR2 (Power substitutions).",
               "kind": "theorem",
-              "line": 20,
+              "line": 26,
               "title": "Theorem QR2 (Power substitutions).",
               "nodes": [
                 "ARITH-SEXTIC-POWER-RANK"
@@ -1370309,7 +1370440,7 @@
             {
               "locator": "Lemma QR3 (A complementary elliptic curve at one node).",
               "kind": "lemma",
-              "line": 220,
+              "line": 226,
               "title": "Lemma QR3 (A complementary elliptic curve at one node).",
               "nodes": [
                 "ARITH-ELLIPTIC-QUOTIENT-NODE"
@@ -1370319,7 +1370450,7 @@
             {
               "locator": "Proposition QR4 (Bounded branch pairs).",
               "kind": "proposition",
-              "line": 454,
+              "line": 460,
               "title": "Proposition QR4 (Bounded branch pairs).",
               "nodes": [
                 "ARITH-BOUNDED-QUADRATIC-RANK-STEPS"
@@ -1370329,15 +1370460,35 @@
             {
               "locator": "Corollary QR5 (Even quadratic covers).",
               "kind": "corollary",
-              "line": 513,
+              "line": 519,
               "title": "Corollary QR5 (Even quadratic covers).",
               "nodes": [
                 "ARITH-LONG-EVEN-QUADRATIC-STEPS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QR6 (All quadratic steps from the sextic).",
+              "kind": "theorem",
+              "line": 556,
+              "title": "Theorem QR6 (All quadratic steps from the sextic).",
+              "nodes": [
+                "ARITH-SEXTIC-QUADRATIC-RIGIDITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QR7 (Low degrees over the octic).",
+              "kind": "theorem",
+              "line": 832,
+              "title": "Theorem QR7 (Low degrees over the octic).",
+              "nodes": [
+                "ARITH-LONG-QUADRATIC-PENCILS"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Quadratic character decomposition, rank bounds using one-node reduction, power substitutions and the search for a first gain. The rank-six goal remains open."
+          "explanation": "Exact first-step rigidity for the sextic by two-torsion descent and collision on a quartic. One-node rank bounds and low-degree elliptic maps for Long’s octic. Rank six remains open."
         },
         {
           "path": "arithmetic/LONG_TWO_BRANCHES.md",
@@ -1370477,17 +1370628,22 @@
         },
         {
           "path": "arithmetic/verify_quadratic_rank_steps.py",
-          "sha256": "5bd39288222a7e2994132e154c2d388c48efdb5db0d866043763989407f201e6",
+          "sha256": "be8d474d8cde698fadbda383f5ad59f03ec5af5c8667004d3a564d9c5902eeb6",
           "role": "evidence",
           "claims": [
             "SRC-ARITH-QUADRATIC-RANK-STEPS",
             "ARITH-QUADRATIC-RANK-STEP",
-            "ARITH-BOUNDED-QUADRATIC-RANK-STEPS"
+            "ARITH-BOUNDED-QUADRATIC-RANK-STEPS",
+            "ARITH-SEXTIC-QUADRATIC-RIGIDITY",
+            "ARITH-LONG-QUADRATIC-PENCILS"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "SRC-ARITH-LONG-LATTICE-AND-BRANCH-CHECKS",
+            "SRC-ARITH-LONG-TWO-BRANCH-CHECKS"
+          ],
           "gaps": [],
           "statements": [],
-          "explanation": "Finite-field and divisor tests, bounded primitive pairs, signs and the reflected section in QR1 and QR4."
+          "explanation": "Residue, divisor and height tests in QR1 and QR4, the fixed quartics, unit equations and prime 67 in QR6 and the projective pencil elimination in QR7."
         },
         {
           "path": "arithmetic/verify_long_unramified.py",

@@ -9,6 +9,12 @@ including infinity. Consider the following two starting twists.
 | Sextic | \(X^3+1\) | \(t^6+1\) | 2 |
 | Long | \(X(X-120)(X+8)\) | \(D=-2(3t^2+1)(5t^2+3)(4t^2-t+1)(4t^2+t+1)\) | 3 |
 
+**Every first quadratic step from the sextic preserves rank two.**
+[QR6](#the-sextic-admits-no-first-gain) proves this by descent to
+a fixed quartic and reduction of the new branch pair at 5. For Long
+a first gain with a rational parameter remains open. Any such gain
+requires a map of degree at least six by [QR7](#how-large-must-a-new-map-for-long-be).
+
 **Theorem QR1 (One quadratic step).**
 Let \(q\) be any rational binary quadratic with two distinct roots,
 with any nonzero rational multiplier. Over
@@ -546,6 +552,408 @@ requires \(MB=A\) up to a square with the notation of QR4.
 This is exactly \(q=-(16t^2+7)\) up to squares on the \(t\)-line,
 with contribution one by LT8. \(\square\)
 
+## The sextic admits no first gain
+
+**Theorem QR6 (All quadratic steps from the sextic).**
+For \(E:Y^2=X^3+1\), every binary quadratic \(q\) over \(\mathbb Q\)
+with distinct geometric roots gives
+\[
+ \operatorname{rk} E^{(t^6+1)}\big(\mathbb Q(t)(\sqrt{q(t,1)})\big)=2 .
+\]
+This includes every scalar, linear affine representatives and conics
+without a rational point. Hence every degree-two rational substitution
+preserves the two original independent sections and adds no rank.
+
+The key is to lift the **branch pair** to a fixed quartic of rank
+zero. Reduction at 5 then detects the class of the pair on that
+quartic. This forces an involution even though no symmetry of the
+proposed cover was assumed.
+
+### Labels and the inert prime
+
+Suppose there is a gain. By (1) and the collision at 5 in QR1
+we have a nonzero elliptic quotient of the Jacobian of
+\[
+ C:y^2=hq,\qquad h=t^6+1=(t^2+1)F(t),\qquad F=t^4-t^2+1 .
+\]
+The two new roots \(u,v\) are disjoint from the old ones. Indeed
+any common root would give the factor \(t^2+1\), separable modulo 5.
+Take the quotient \(\pi:J(C)\to U\) with connected kernel obtained
+by dividing out the identity component of the original kernel.
+Then \(U\) is rationally isogenous to \(E\).
+
+Every such \(U\) has precisely one rational nonzero point \(T\)
+of order two and its other two labels \(R,S\) are conjugate over
+a quadratic field of discriminant squareclass \(3\) or \(-3\).
+Indeed factor an isogeny from \(E\) into its two-primary part
+followed by an odd isogeny, which preserves the two-torsion module.
+Remove full two-torsion from the kernel by factoring out doubling
+whenever possible. Otherwise the nonzero two-torsion of the kernel
+gives a rational point and one factors out that point. The only
+two-edges starting from the translated model with coefficients
+\((-3,3)\) alternate between it and \((6,-3)\) up to isomorphism,
+by the formula
+\[
+ (a,b)\longmapsto(-2a,a^2-4b)
+ \quad\text{for}\quad Y^2=X(X^2+aX+b).
+\]
+Both have just one rational nonzero two-torsion point. Applying
+the same argument to the quotient of \(U\) by \(T\) shows that in
+these coordinates on \(U\) with \(T=(0,0)\), **\(b\) has squareclass
+\(3\) or \(-3\)**. Indeed the remaining quadratic of that quotient
+has discriminant \(16b\). See
+[Cremona, §3.6, pp. 84–86](sources/cremona-modular-elliptic-curves-chapter3.pdf)
+for the isogeny and descent formulas.
+
+Point \(C\) at the branch over \(i=\sqrt{-1}\) and compose Abel–Jacobi
+with \(\pi\). This gives an odd map \(P:C\to U\) over \(\mathbb Q(i)\),
+sending the branches to \(O,T,R,S\). The labels generate \(U[2]\).
+In fact the branch differences generate \(J(C)[2]\), and a lift of
+a two-torsion point under \(\pi\) can be corrected by a half in
+the connected kernel. For the first assertion send the base branch
+to infinity. The other seven differences have sum zero by the divisor
+of \(y\) on the resulting degree-seven model. Any further relation
+would involve at most three by taking complements, impossible since
+a function with poles only at infinity of order at most three is
+linear in the line coordinate and has even vanishing at branches.
+
+The label at \(-i\) is rational since the difference of these two
+branches is rational two-torsion. Write \(G=hq\) and consider
+\(D=G X(P)\in\mathbb Q(i)(t)^\times\). Its squareclass is supported
+on precisely the branches labelled \(R,S\). Indeed away from
+branches the zeros and poles of the elliptic coordinate are even.
+At a branch with label \(O\) or \(T\) the vanishing order of \(X(P)\)
+on the line is odd, and the value of \(D\) after removing an even
+order is respectively \(1\) or \(b\) modulo squares in the residue
+field. To see this, use \(y\) as uniformizer and \(X/Y\) on \(U\)
+at either \(O\) or \(T\). The latter pulls back to an odd series
+with leading term \(c y^k\), \(k\) odd. The leading terms of
+\(X\) are respectively \((X/Y)^{-2}\) and \(b(X/Y)^2\).
+Multiplication by \(y^2\) now gives the claims. At infinity use
+the degree-eight binary chart, which only changes \(D\) by a square.
+
+Galois acts on the labels by its linear action followed by translation
+by the label of the conjugate base point. Translation by \(T\)
+preserves \(\{R,S\}\), so the support is rational. Write
+\(D=\lambda L(t)\) modulo squares with \(L\) the rational product
+of the finite linear factors of that support and
+\(\lambda\in\mathbb Q(i)^\times\).
+If \(-i\) had label \(T\), then \(L(-i)/L(i)\) would have class
+\(b\) over \(\mathbb Q(i)\). Its valuation at the inert prime 3
+is zero by conjugation, whereas that of \(b\) is odd. This excludes
+the translation.
+
+Thus \(P\) descends to \(\mathbb Q\). The four primitive twelfth
+roots form one orbit, so their labels are all equal or two each
+of \(R,S\). In either case their sum is zero. Since all branch
+labels sum to zero, \(u,v\) have the same rational label. Generation
+forces the primitive roots to carry \(R,S\), and now
+\(D=\lambda F\) modulo squares over \(\mathbb Q(t)\).
+As \(F(i)=3\), \(3\lambda\) is square in \(\mathbb Q(i)\).
+At \(u,v\) the value class is \(1\) or \(b\), the same choice at
+both. It follows that for one \(d\in\{1,-1,3,-3\}\) **both new roots
+lift over their own fields** to
+\[
+                       W_d:s^2=d F(t).
+\]
+Use the binary quartic value for infinity. Choose the lifts
+\(P_u,P_v\) conjugately if the roots are conjugate.
+
+### The class of two colliding points
+
+The Jacobian of \(W_d\) has rank zero. The degree-two map
+\((t,s)\mapsto(d t^2,d t s)\) to
+\(A_d:Y^2=X(X^2-dX+d^2)\) induces an isogeny of degree two on
+Jacobians, by push-pull and duality. For clarity, use the two-isogeny
+formula (3.6.2) of Cremona cited above with the partner
+\(B_d:Y^2=X(X-d)(X+3d)\).
+The two descent image sizes multiply to \(2^{2+\mathrm{rk}}\).
+The classes are represented by \(X\) off \(O,(0,0)\), and by
+\(1,b\) there. They are supported on the signed prime divisors
+of the respective linear coefficients \(d^2,-3d^2\).
+
+* On \(A_d\), positivity leaves just \(1\) for \(d=\pm1\)
+  and \(1,3\) otherwise. For \(d=3\), \(X=3z^2\ne0\) would make
+  \(3(z^4-z^2+1)\) square, impossible by its odd valuation at 3
+  for integral and nonintegral \(3\)-adic \(z\).
+* On \(B_d\) there are at most four classes. For \(d=-3\),
+  \(X=3z^2\ne0\) would make \(3(z^2+1)(z^2-3)\) square.
+  For \(v_3(z)\le0\) its valuation is odd, and for \(v_3(z)>0\)
+  division by 9 leaves a unit equal to \(-1\bmod3\).
+  Thus the subgroup misses 3 and has size at most two.
+
+This proves rank zero in all four cases. The Jacobian has good
+reduction at 5 by the smooth quartic model. Reduction there is
+injective on its rational points. Indeed these are torsion by
+Mordell–Weil, and each \(A_d\) has eight points at 7 by direct
+count, so there is no rational 5-torsion. Here we use only
+prime-to-residue torsion injectivity at good reduction, since
+multiplication by such an order is étale.
+
+Let \(H\) be the fibre class of the double cover \(W_d\to\mathbb P^1\).
+The rational class \(\xi=[P_u+P_v-H]\) is nonzero. Otherwise
+\(P_v\) would be the hyperelliptic conjugate of \(P_u\) by
+injectivity of the degree-one Abel map, contradicting \(u\ne v\).
+The following involutions of \(W_d\) are translations by nonzero
+two-torsion, also after reduction at 5.
+\[
+    (-t,-s),\qquad (1/t,-s/t^2),\qquad (-1/t,s/t^2).
+\]
+Indeed each preserves \(W_d\) and interchanges the sheets at every
+fixed point of its line involution, hence has no fixed point.
+On a genus-one curve a fixed-point-free automorphism is a translation,
+since subtracting any nonidentity linear part from the identity gives
+a surjective endomorphism. The translation classes are rational by
+taking the difference between the translated point and the point.
+
+By QR1 the new pair reduces to a single \(c\in\mathbb P^1(\mathbb F_5)\).
+Every such \(c\) is fixed by one of the three line involutions,
+respectively \(0,\infty\), \(1,-1\), or \(2,-2\). None is a root
+of \(F\). Over the residue algebraic closure, opposite lifts would
+give \(\bar\xi=0\). Equal lifts give the difference between one
+sheet and the other, precisely the indicated translation class.
+Injectivity on rational points now identifies \(\xi\) with that
+class in characteristic zero. Thus \(P_v\) is the corresponding
+translate of the hyperelliptic conjugate of \(P_u\). The two roots
+are exchanged by one of
+\[
+                       -t,\qquad 1/t,\qquad -1/t.                 \tag{3}
+\]
+
+### Excluding the three involutions
+
+For \(-1/t\), \(q\) belongs to the pencil \(a(t^2-1)+bt\).
+The [checker](verify_quadratic_rank_steps.py) applies the QR1 matrix
+test at 67. All 68 projective members there are separable and disjoint
+from \(h\), including \(t\). None has \(16\) or \(-16\) as a matrix
+eigenvalue, whereas \(a_{67}(E)=-16\). This handles every scalar.
+
+For the other two involutions the complementary rank splits once
+more by (1). Here \(\delta\) is the original rational multiplier.
+The two tests are for \(\delta f\) and \(\delta f k\) in the \(x\)
+coordinate.
+
+| Involution | \(q/\delta\) | \(x\) | \(f\) | \(k\) |
+|---|---|---|---|---|
+| \(-t\) | \(t^2-a\) | \(t^2\) | \((x^3+1)(x-a)\) | \(x\) |
+| \(1/t\) | \(t^2-at+1\) | \(t+1/t\) | \(x(x^2-3)(x-a)\) | \(x^2-4\) |
+
+Indeed in the second row \(hq=\delta t^4 f\). The root \(a\)
+is finite, avoids the fixed branches and differs from the two
+branch values of the parameter map. It reduces at 5 to one of
+these last two values by collision. By exchanging \(0,\infty\)
+in the first row via \(t\mapsto1/t\), and changing the sign of
+\(t\) in the second, take the reduction to be \(\infty\) and
+\(2\) respectively. These changes preserve \(h\) up to squares.
+
+The first test in either row has genus one, the second genus two.
+For any contribution repeat the connected-kernel quotient argument,
+pointing at \(a\). At least three of the fixed branches have nonzero
+label. Indeed their labels generate all of \(U[2]\) and sum to zero.
+In genus two, the generation argument on a quintic is the same as
+above with subsets of size at most two, and in genus one the three
+other labels are exactly the three nonzero points.
+
+At every \(p>3\) the fixed branches stay distinct and \(U\) has
+good reduction. Consequently \(a\) avoids each nonzero-labelled
+branch modulo every such prime. This is the
+[separation argument of LT8](LONG_TWIST_OBSTRUCTIONS.md#specialization-separates-unequal-labels).
+In a chart where the colliding points are finite, rescale their
+difference to one after passing to a splitting field. The other
+factors reduce to units, so the two sections lie on a smooth affine
+chart with rational geometric special fibre. The map to the good
+elliptic curve extends there and is constant on that fibre. Distinct
+two-torsion cannot specialize together.
+
+The fixed set is contained in the three rational points
+\(0,-1,\infty\) or \(0,-2,2\), respectively, together with the
+conjugate pair cut out by \(x^2-x+1\) or \(x^2-3\).
+The point of collision at 5 cannot be a nonzero label. Therefore
+both members of the conjugate pair and at least one rational
+\(r\) have nonzero label, since the nonzero set is Galois stable.
+With \(v=1/(a-r)\) we get the following alternatives.
+
+| Row | \(r\) | \(y\) | \(D_0\) |
+|---|---:|---|---:|
+| First | \(0\) | \(2v-1\) | \(-3\) |
+| First | \(-1\) | \(6v-3\) | \(-3\) |
+| Second | \(0\) | \(3v\) | \(3\) |
+| Second | \(-2\) | \(v-2\) | \(3\) |
+
+The transformations send \(r\) to infinity and the pair to
+\(\pm\sqrt{D_0}\). They are invertible outside 2 and 3. Thus
+\(y\) is integral and \(y^2-D_0\) a unit away from 2 and 3.
+
+### Two small unit equations
+
+Set \(z=(y+\sqrt{D_0})/(y-\sqrt{D_0})\). It has norm one and
+both \(z,1-z\) are units outside 2 and 3. Neither prime splits,
+so \(z\) is an ordinary unit by its norm. For \(D_0=-3\) these
+are the sixth roots of unity by the norm form. For \(D_0=3\)
+they are \(\pm e^n\) with \(e=2+\sqrt3\), since \(e\) is the
+least norm-one unit above one in \(\mathbb Z[\sqrt3]\) and we
+can divide by powers of it.
+
+For \(n\ne0\), \(1-z\) divides \(1-e^{12|n|}\). Now
+\(1-e^{12}\) is divisible by 12 with absolute norm
+\(7300800=2^6 3^3 65^2\). For \(p=2,3\) the valuation of
+the norm of \(1-e^{12|n|}\) increases over that initial value by
+\(2v_p(n)\). Indeed raising a principal unit to a prime-to-\(p\)
+power leaves the valuation of its difference from one unchanged,
+and raising it to \(p\) increases it by \(v(p)\), by binomial
+expansion starting with a multiple of \(4\) or \(3\) respectively.
+Consequently
+\[
+  3^{|n|}-2 < |N(1-z)| \le 2^6 3^3 n^2 .
+\]
+This fails at 12 and thereafter by the growth ratio. Testing
+\(|n|\le11\) and the imaginary torsion, omitting \(z=1\), gives
+the following lists up to sign.
+
+| \(D_0\) | \(|y|\) |
+|---:|---|
+| \(-3\) | \(0,1,3\) |
+| \(3\) | \(0,1,3/2,5/3,7/4,2,3\) |
+
+Recover \(a=r+1/v\) for nonzero \(v\) and impose the reduction at 5.
+The first row has no candidate. The second leaves \(a=-3,-7/4\)
+after excluding \(a=2\). These give \(t^2+3t+1\) and
+\(4t^2+7t+4\) up to scalar. Both are excluded for **all** scalars
+by the sextic part of QR4, which had no surviving primitive triple
+even before testing rationality. This finishes QR6. \(\square\)
+
+In particular, two quadratic steps from this sextic cannot add rank
+if the composite parameter extension is rational and Galois with
+group \((\mathbb Z/2)^2\). Each of the three intermediate double
+covers has genus zero by Riemann–Hurwitz from the rational top
+curve, so QR6 kills each nontrivial character by (1).
+
+## How large must a new map for Long be?
+
+**Theorem QR7 (Low degrees over the octic).**
+For the Long row, let the two new branches be disjoint from \(D\).
+If \(C_{Dq}\) admits a nonconstant rational map of degree at most
+five to any elliptic curve in the rational isogeny class of \(E\),
+then, modulo squares and \(t\mapsto-t\), the class of \(q\) is
+\[
+             -(16t^2+7)\quad\text{or}\quad -(79t^2+10t+23).
+\]
+Each gives a degree-four map, and neither parameter conic has a real
+point. For a rational first gain the least degree must therefore be
+at least six. A common branch cannot give a gain since a common
+quadratic stays separable at 7, by QR1.
+
+### Pointing the map over the rationals
+
+Take an elliptic quotient with connected kernel as in QR6.
+The degree of its pointed map over the algebraic closure divides
+the original degree, since the original map factors through it up
+to translation by the universal property of the Jacobian. Put the
+first branch of \(A=3t^2+1\) at label \(O\). The ten labels in
+\(U[2]\) sum to zero and generate, as before. In the degree-nine
+odd model the relation argument uses subsets of size at most four
+and polynomials of degree at most two, which still have even
+vanishing at the finite branches.
+
+The other member of \(A\) has label \(T\in U[2](\mathbb Q)\).
+In fact \(T=O\). Otherwise the action on labels is the linear
+action followed by translation by \(T\) when the two roots of
+\(A\) are exchanged. Choose an element of Galois fixing
+\(K=\mathbb Q(\sqrt{-15})\) and exchanging the roots of \(A\).
+It interchanges \(O,T\), so all six old branches defined over \(K\)
+must lie over the two remaining labels. These two labels are
+either interchanged or fixed together by every Galois element.
+They cannot both be fixed by all of Galois, since the differences
+between them and \(O\) under the linear action would then transform
+with the same exchange character as the roots of \(A\). This would
+require two-torsion field \(\mathbb Q(\sqrt{-3})\), absent in the
+[isogeny table of LT3](LONG_TWIST_OBSTRUCTIONS.md#isogeny-and-galois-data).
+Thus each of the three conjugate pairs occupies both remaining
+labels. The old sum is \(T+3T=0\). The two new labels must then
+coincide and be fixed by all of Galois, impossible.
+
+The pointed map is therefore rational. Take the models \(E_j\)
+of LT3. Only \(j=0,1,2,6\) need be considered. The first three
+have full rational two-torsion, and the last has two-torsion field
+\(K\). For any other target the six \(K\)-branches would all
+carry rational labels. A generating configuration would need both
+nonrational labels, once each on the new pair, contrary to the
+zero sum since the four old pairs then have sum zero.
+
+In particular, at **any odd degree** the connected-kernel map
+can only use \(E_6\), with two individually rational new roots
+mapping to the two distinct rational labels. Indeed the numbers
+over all four labels have the parity of the degree by pullback
+of the target double cover. Each old pair contributes evenly to
+the rational labels, so every rational label must receive a new
+branch in odd degree.
+
+### Exhausting the pencils through degree five
+
+The pointed map is odd, with line coordinate \(P/Q\) of the same
+degree \(n\). In binary forms of degree \(n\), the odd-multiplicity
+zeros in the four target fibres are exactly the branches of \(Dq\).
+Thus \(4n\ge10\), leaving \(n=3,4,5\) here. Use the
+[checker](verify_quadratic_rank_steps.py), adapting the
+[incidence tests of LT13](LONG_TWO_BRANCHES.md#enumerating-the-maps).
+Write \(w=\sqrt{-15}\). Assign each of
+\[
+           w/5,\quad (1+w)/8,\quad (-1+w)/8
+\]
+to any of the four labels and their conjugates accordingly.
+Assign the new pair by any Galois-stable multiset of size two.
+Require each total at most \(n\), with parity \(n\bmod 2\),
+and at least three occupied labels. In particular no restriction
+on the root field of a pair mapping to a single label is needed.
+
+Write \(Q=A U_0\). Use the two rational components over \(K\)
+of each of the three linear conditions on \(P,U_0\). At label
+\(e\) take the fibre \(P-eQ\), or \(Q\) at infinity, and divide
+out one linear factor per assigned old root. For residual binary
+degree \(r\) and \(b\) assigned new roots this leaves a form of
+degree \(b\) times a square up to scalar. Apply the following
+necessary equations on the rational kernel in projective coordinates.
+
+* For \(r=b\) impose nothing. For \(r-b=2\) impose zero binary
+  discriminant (degrees two through four).
+* For \(r=4,b=0\) the residual \(H\) admits a nonzero quadratic
+  \(V\) with \(2V'H-VH'=0\). Impose vanishing of the maximal
+  minors of this linear system for \(V\).
+* For \(r=5\) the only case here is \(b=1\). Omit this test
+  and check the full factorization at the end.
+
+Split coefficients over \(K\). Six systems have affine cone
+dimension two. In each, one residual quadratic must have exactly
+the two new roots. Both rational components of its discriminant
+belong to the equation ideal, contradicting distinctness.
+Every other nonempty projective solution set is finite.
+Normalize the first nonzero coordinate to one and set earlier
+ones to zero. A lexicographic Gröbner basis of each nonempty
+chart contains a leading pure power of each variable by dimension
+zero. Solve these equations from last to first by taking all
+rational roots after substitution, retaining only common zeros.
+
+| Degree | \(j\) | Systems | Zero linear kernel | Forced repeated pair | Rational projective points left | Maps |
+|---:|---:|---:|---:|---:|---:|---:|
+| 3 | 6 | 8 | 8 | 0 | 0 | 0 |
+| 4 | 0 | 150 | 0 | 0 | 18 | 3 |
+| 4 | 1 | 150 | 0 | 0 | 9 | 0 |
+| 4 | 2 | 150 | 0 | 0 | 0 | 0 |
+| 4 | 6 | 62 | 0 | 6 | 0 | 0 |
+| 5 | 6 | 26 | 0 | 0 | 0 | 0 |
+
+Finally require coprimality including infinity and factor
+\[
+      P Q (P^2+l_j P Q+m_j Q^2).
+\]
+Its squareclass must be \(D q\). Divide the monic odd part by
+the monic octic, permitting affine degrees one and two, and restore
+the ratio of leading coefficients modulo squares. The three
+residual classes are the first displayed quadratic and both signs
+of the linear term in the second. The checker verifies the exact
+square identities. The reflected section and parameter symmetry in
+QR4 also give these three maps directly. \(\square\)
+
 ## From a tower to rational twists
 
 At any finite stage with a rational parameter \(z\), let \(b(z)\)
@@ -588,18 +996,26 @@ sage -python research/arithmetic/verify_long_branch_units.py
 The internal exact replay checks the 25 and 49 distinct pairs at
 5 and 7, the four full residue tables, the old matrix polynomials
 as positive controls, the torsion tests including infinity, and the
-QR4 sieve, changes of variable and reflected section. The second
+QR4 sieve, changes of variable and reflected section. For QR6 it also
+checks the point counts at 7, the centres at 5, all 68 anti-reciprocal
+forms at 67 and the two unit lists with their final candidates.
+For QR7 it checks the incidence table, the six forced discriminants
+and the three squareclasses. The second
 command replays the LT8 unit calculation used only in QR5. It returns
 the same three LT6 rows among 10020 proposals.
 The test at 19 with \(N=4\) returns no centre. The written arguments,
-including the Néron specialization and the cubic pencil, still need
-independent review. There is no independent replay or formal verification.
+including the Néron specialization, cubic pencil, label descent and
+quartic translation argument, still need independent review.
+There is no independent replay or formal verification.
 
-One open step is whether even **one** new section occurs for the
-sextic. It would have to come from a disjoint pair colliding at 5.
-For Long the analogous gain is at most two and requires collision
-at 7. A rational step increasing rank needs height above 128 in
-these coordinates, and for Long it must also leave the even case.
+QR6 excludes a strictly increasing tower starting at the sextic.
+A first rank-preserving change followed by a gain remains open.
+For Long the first gain is at most two and requires collision at 7.
+A rational step increasing rank needs height above 128 in these
+coordinates and must also leave the even case. QR7 requires a map of
+degree at least six. In odd optimal degree the two new branches
+must both be rational and carry distinct labels on \(E_6\)
+of LT3.
 These are necessary conditions. After a general change of
 parameter the new branch set need not have either special form.
 For example if \(q\) shares \(s\) geometric roots with \(h\), the
@@ -607,7 +1023,7 @@ pullback to the conic has \(2(2g+2-s)\) branches, hence genus
 \(2g+1-s\) for its untwisting curve. A later gain need not use all
 but one dimension of the new complementary Jacobian, as required by
 QR3. The next construction problem is to find a rational conic and
-an odd map for one of the surviving complements, then test a second
+an odd map for one of the surviving Long complements, then test a second
 step on that actual pullback. Neither arbitrarily long increasing
 towers nor infinitely many distinct rational twists of rank at least
 six follow. The bounds concern generic ranks and do not control

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23734 claim/source nodes, 18841 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 926; proved: 22484.
+The graph contains 23736 claim/source nodes, 18843 implication rules and 154 documented equivalence components. conditional: 274; falsified: 50; open: 926; proved: 22486.
 
 The complete endpoint inventory contains 1130 records. Curated topic obligation lists omit 155 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9575,7 +9575,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 
-**Authored scope assessment:** QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
+**Authored scope assessment:** QR1–QR7 give exact rank two for every quadratic step from the sextic and every rational Klein four composite. For Long a rational first gain requires height above 128, collision at 7, a non-even pair and elliptic degree at least six. General later steps and specialization jumps remain open.
 
 **Authored scope assessment:** Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.
 
@@ -13196,6 +13196,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ELLIPTIC-QUOTIENT-NODE](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
 | [ARITH-BOUNDED-QUADRATIC-RANK-STEPS](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-EVEN-QUADRATIC-STEPS](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-SEXTIC-QUADRATIC-RIGIDITY](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-QUADRATIC-PENCILS](arithmetic/QUADRATIC_RANK_STEPS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-UNRAMIFIED-DOUBLE-COVERS](arithmetic/LONG_TWO_BRANCHES.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-QUOTIENT-DENSITY](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [ARITH-PRESCRIBED-QUOTIENT-DENOMINATORS](arithmetic/PRESCRIBED_ABELIAN_QUOTIENTS.md) | proved | partial | none in declared routes |
@@ -13466,7 +13468,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION | mathematical | open | partial | Determine defined and sufficient reduced central-extension data for every actual group and branch-class list in the minimal polynomial domain. D3 gives zero reduced multiplier for Sn with a transposition; D4 resolves A7 DT classes with C3; D5 supplies genuine H576 cubic separation; D6 propagates it to all-b C_b-wr-A7 sectors; D7 gives a strict-class quadratic criterion and genuine primitive A15 separation. F6–F7 distinguish the split single-cycle family in every block degree by intrinsic classes or, for matching classes, a reduced quadratic invariant. Other groups and completeness remain open. | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION (open) |
 | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR | mathematical | open | partial | For unequal fixed offsets u>v, improve the error in the aligned common-neighbor graph argument itself from O_(u,v)(r^(-11/5)) to O_(u,v)(r^(-5/2)) after the leading saving 2/r^2. The numerical count at that threshold follows from the stronger abc endpoint bound. | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR (open) |
 | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | mathematical | open | partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT (open) |
-| GAP-ARITH-QUADRATIC-RANK-GAIN | mathematical | open | partial | Does either QR1 row admit a split conic over Q yielding a strict rank gain? Seek an odd elliptic map on the complementary cover, then test the next rational step on the pullback. | GAP-ARITH-QUADRATIC-RANK-GAIN (open) |
+| GAP-ARITH-QUADRATIC-RANK-GAIN | mathematical | open | partial | Can a split conic increase Long’s generic rank three? Can a rank-preserving first step from the sextic be followed by a gain outside the Klein four case? | GAP-ARITH-QUADRATIC-RANK-GAIN (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY | mathematical | open | partial | For the critical model, cutoff and countable geometric grids of equation (6), prove almost-sure empirical convergence for clipped conditional intensities μ_n at fixed integer cutoffs and on a countable convergence-determining bounded Lipschitz class. Prove vanishing empirical and Haar clipping errors as the cutoffs tend to infinity, along the same grids. The finite k=2 one- and two-root moment comparison and arithmetic tail estimate are the initial test. | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP | mathematical | open | partial | For every fixed k>=2 at gamma=1-1/k, lambda=1, 2 admitted, fix 0<b<1 and expose primes through exp((log X)^b). Almost surely on a countable geometric-grid family with ratios decreasing to 1, prove X^-1 sum_{n<=X} Delta_n=o(1), where Delta_n sums conditional joint probabilities over distinct unordered representations of n with intersecting unexposed prime supports, as in (6). | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-TWO-COPY-ENERGY-UPPER | mathematical | open | partial | In the same independent critical model, fixed k, cutoff F_Y and geometric grids as the empirical conditional intensity obligation, prove almost surely limsup_X X^-1 E[sum_{n<=X}r_k^(1)(n)r_k^(2)(n)\|F_Y]<=B^2 E_U S^2. The two completions are independent above Y and share the exposed primes. The constant is the exact product (11). This is sufficient for the empirical intensity law. | GAP-ARITH-RANDOM-PRIME-CRITICAL-TWO-COPY-ENERGY-UPPER (open) |
@@ -13632,7 +13634,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION | verification | open | partial | Reconstruct E1-E3 unrestricted proof, cycle-label transport, mixed-braid generators, zero-offset normalization, equal-length quotient, identical3cycle exception, gcd block construction and actual alternating direct-product normal closure. Independently replay exact controls; current audit/replay is internal. | VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION (open) |
 | VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS | verification | open | partial | Independently audit the fixed-map normal equations and approximation, the Weierstrass tangent and descent argument, equality in the marked dimension bound and the common section retaining the marked configuration. | VERIFY-ARITH-PRESCRIBED-QUOTIENT-ARGUMENTS (open) |
 | VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS | verification | open | partial | Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input. | VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS (open) |
-| VERIFY-ARITH-QUADRATIC-RANK-STEPS | verification | open | partial | Audit the Néron specialization, both divisibilities at a node, the cubic degeneration, Fourier argument, LT8 application and specialization bridge. Replay the residue, torsion and height tests independently. | VERIFY-ARITH-QUADRATIC-RANK-STEPS (open) |
+| VERIFY-ARITH-QUADRATIC-RANK-STEPS | verification | open | partial | Audit the Néron specialization, both divisibilities at a node, cubic degeneration, Fourier argument, LT8 application, quartic translation, label descent, pencil elimination and specialization bridge. Replay QR1–QR7 independently. | VERIFY-ARITH-QUADRATIC-RANK-STEPS (open) |
 | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS | verification | open | partial | Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds. | VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS (open) |
 | VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE | verification | open | partial | Independently audit the graph incidence weights, inert conductor count, self-dual cubic lattices, cusp estimates, v1 inputs, Haar normalization, lower bound and finite adelic class sum for fixed multipliers. Check the two ramified strata at three, complementary tests and subtraction of the identity lift in (31). | VERIFY-ARITH-QUADRATIC-UNITARY-AVERAGE (open) |
 | VERIFY-ARITH-SERRE-ADELIC | verification | open | partial | Independently audit the limiting kernel, conjugate coefficient spaces, small-prime depth and CM integral comparisons for the surface theorem. | VERIFY-ARITH-SERRE-ADELIC (open) |
@@ -14364,7 +14366,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8798 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8800 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
