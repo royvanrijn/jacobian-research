@@ -184896,6 +184896,56 @@
           "verification_note": "Internal written proof using the Gauss estimates before the classical restriction in BC1. A polynomial chart comparison through 16 rows and 32 columns and 13 exact slope checks with tail bounds passed, including both ten-index mergers. Separate review of G2 is open."
         },
         {
+          "id": "ARITH-SPECTRAL-TWO",
+          "title": "Geometric irreducibility of the cuspidal spectral curve at two",
+          "state": "proved",
+          "scope": "S2. For p=2 and tame level one the whole cuspidal U₂ spectral curve on the even weight disc is positive-slope, reduced and geometrically irreducible. Over C₂ the restriction to any closed disc of rational depth in weight space containing v₂(w−w₆)≥5 is already reduced and irreducible.",
+          "canonical_source": "arithmetic/SPECTRAL_TWO.md",
+          "checker": "arithmetic/check_spectral_two.py",
+          "artifact_hash": "sha256:412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+          "evidence": [
+            "arithmetic/check_spectral_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+              "locator": "S2, the analytic family, (1)–(6), Proof of S2 and descent"
+            }
+          ],
+          "verification_note": "Written proof from G2 and adjacent collisions. S2.3 supplies a second obstruction from the matrix. Internal exact checks cover five discs per pair through n=64 and the symbolic face up to spectral scaling through n=8. No independent review."
+        },
+        {
+          "id": "ARITH-EIGENCURVE-TWO",
+          "title": "The two geometric components of the level-one 2-adic eigencurve",
+          "state": "proved",
+          "scope": "S2.4. For p=2 and tame level one the finite-slope cuspidal eigencurve of the Hecke algebra construction is geometrically irreducible. The full eigencurve on even weights has exactly two geometric components, the cuspidal curve and the disjoint Eisenstein section.",
+          "canonical_source": "arithmetic/SPECTRAL_TWO.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+              "locator": "S2.4, Transfer to Hecke eigenvalues, finite maps, generic centralizers and contraction of ideals"
+            }
+          ],
+          "verification_note": "Separate internal proof using the reduced spectral pieces and the Hecke algebra inside the endomorphisms of a projective module. No identification at singularities or assertion for other primes or levels."
+        },
+        {
           "id": "ARITH-BERGDALL-POLLACK-TWO",
           "title": "Signed Bergdall–Pollack distribution in tame level one at two",
           "state": "proved",
@@ -188563,6 +188613,12 @@
           "source": "arithmetic/GHOST_TWO.md"
         },
         {
+          "node": "VERIFY-ARITH-SPECTRAL-TWO",
+          "kind": "verification",
+          "question": "Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.",
+          "source": "arithmetic/SPECTRAL_TWO.md"
+        },
+        {
           "node": "VERIFY-ARITH-L-INVARIANTS-SIGNS",
           "kind": "verification",
           "question": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.",
@@ -189065,6 +189121,7 @@
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
+        "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
@@ -189564,6 +189621,7 @@
         "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
+        "VERIFY-ARITH-SPECTRAL-TWO",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
@@ -555463,6 +555521,157 @@
         "next_action": "Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks."
       },
       {
+        "id": "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+        "title": "The cuspidal analytic U₂ family at tame level one",
+        "scope": "Buzzard–Calegari math/0503362v1 §7 and Buzzard, Eigenvarieties, Lemma 2.13 and §§5–7. On even weight affinoids at p=2, N=1 and sufficiently small overconvergence radius, the compact determinant is compatible with specialization and changes of radius. The constant-term quotient contributes 1−X.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "The family and its Gauss polygons, pp. 15–17 of Buzzard–Calegari and specialization of the determinant"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SPECTRAL-TWO-HECKE",
+        "title": "Riesz summands and the finite Hecke map at two",
+        "scope": "At p=2, tame level one, Buzzard, Eigenvarieties, Theorems 3.3, 4.6 and §5 through Lemma 5.3, §7, and Buzzard–Calegari §7, Lemma 7.4. The admissible spectral pieces of degree d have rank-d projective Riesz summands with the indicated determinant. Their inverse images are the finite image algebras of the Hecke operators. For disjoint U₂ spectra the Eisenstein section splits off.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "Transfer to Hecke eigenvalues, S2.4, first two paragraphs and the disjoint case of Lemma 7.4"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SPECTRAL-TWO-COMPONENTS",
+        "title": "Fredholm divisors, irreducibility and extension of scalars",
+        "scope": "Conrad, Irreducible components of rigid spaces, Lemmas 1.1.5(1), 2.2.3 and Theorems 3.4.2(1), 4.2.2(1)–(2). An irreducible nontrivial Fredholm series over a Tate disc cuts out a reduced irreducible space. Affinoid field extension is faithfully flat and compatible with finite modules. Quasi-separated rigid spaces with finitely many components acquire geometrically irreducible components over a finite separable extension.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "Proof of S2 and S2.4, Tate discs, closed analytic subsets, finite modules and descent"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-SPECTRAL-TWO-RATIOS",
+        "title": "The weight divisors of consecutive ghost ratios at two",
+        "scope": "Bergdall–Pollack, arXiv:1611.03804v2, Definition 2.1 and Example 2.2(i)–(ii). At p=2, N=1 and every i≥1, gᵢ/gᵢ₋₁ has simple zeros indexed by half-weights [4i+2,6i−1] and 6i+1, and simple poles at [3i+1,4i−1].",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "S2.1 before (4), with the dimension derivation in G2 (21)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-SPECTRAL-TWO-ADJACENT",
+        "title": "An isolated ghost collision for every adjacent pair",
+        "scope": "S2.1. At tame level one in the k=4Z′+2 chart, for every n≥1 the dyadic ghost positions n,n+1 are singletons from depth 1 up to E=1+v₂(n(n+1)(n+2)) about 2n+1. Their final gap is 2(E−s). They merge at E alone between the preserved cuts n−1,n+1, in every inward direction through depth strictly below E+1.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "S2.1, (2)–(5), direct interval estimates from the ghost ratios of G2 (21)–(22)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-SPECTRAL-TWO-FACTORS",
+        "title": "Factor rigidity from the dyadic ghost polygons",
+        "scope": "S2.2. On any closed C₂ weight disc of rational depth in the even disc containing v₂(w−w₆)≥5, a normalized entire series with the pointwise tame-level-one dyadic ghost polygons has no nontrivial normalized entire factorization.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "The family and its Gauss polygons (1) and S2.2, counts across the cuts and the four-coefficient quotient (6)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-SPECTRAL-TWO-RESIDUE",
+        "title": "The adjacent quadratic over the Gauss residue field",
+        "scope": "S2.3. At each collision of S2.1, substituting X=T/Dₙ in the actual cuspidal Fredholm series, normalizing at degree n−1 and stripping T^(n−1) gives 1+T+u^(−2)T² over the rational function field in the residue parameter over the algebraic closure of F₂. It is irreducible there.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "S2.3, (7)–(9), the two-row pole subtraction, initial minors and Artin–Schreier translation"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-SPECTRAL-TWO",
+        "title": "Review the slope collisions and geometric component proofs",
+        "scope": "Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SPECTRAL_TWO.md",
+            "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+            "locator": "S2–S2.4 and Exact controls and review scope"
+          },
+          {
+            "path": "arithmetic/check_spectral_two.py",
+            "sha256": "412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+            "locator": "adjacent, determinant, face and the fixed input ranges"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces."
+      },
+      {
         "id": "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
         "title": "Local Coleman family factors in the cuspidal determinant",
         "scope": "ABGT 1807.10082v2, §3, Propositions 3.2–3.3 and Bergdall 1708.03663v2, Proposition 2.6. For p=2, N=1 and an even integer k≥12, the linear factors from the Coleman germs for the p-new eigenlines of either fixed sign divide the Fredholm determinant locally in weight, with multiplicity.",
@@ -859381,6 +859590,103 @@
         }
       },
       {
+        "id": "RULE-ARITH-SPECTRAL-TWO-ADJACENT",
+        "premises": [
+          "EXT-ARITH-SPECTRAL-TWO-RATIOS"
+        ],
+        "conclusion": "ARITH-SPECTRAL-TWO-ADJACENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "S2.1, (2)–(5), direct interval estimates from the ghost ratios of G2 (21)–(22)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SPECTRAL-TWO-FACTORS",
+        "premises": [
+          "ARITH-SPECTRAL-TWO-ADJACENT"
+        ],
+        "conclusion": "ARITH-SPECTRAL-TWO-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "The family and its Gauss polygons (1) and S2.2, counts across the cuts and the four-coefficient quotient (6)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SPECTRAL-TWO-RESIDUE",
+        "premises": [
+          "ARITH-SPECTRAL-TWO-ADJACENT",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS",
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-GHOST-TWO-FREDHOLM",
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY"
+        ],
+        "conclusion": "ARITH-SPECTRAL-TWO-RESIDUE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "S2.3, (7)–(9), the two-row pole subtraction, initial minors and Artin–Schreier translation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SPECTRAL-TWO",
+        "premises": [
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+          "ARITH-GHOST-TWO",
+          "ARITH-SPECTRAL-TWO-FACTORS",
+          "EXT-ARITH-SPECTRAL-TWO-COMPONENTS"
+        ],
+        "conclusion": "ARITH-SPECTRAL-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "S2, the analytic family, (1)–(6), Proof of S2 and descent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-TWO",
+        "premises": [
+          "ARITH-SPECTRAL-TWO",
+          "EXT-ARITH-SPECTRAL-TWO-HECKE",
+          "EXT-ARITH-SPECTRAL-TWO-COMPONENTS"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "S2.4, Transfer to Hecke eigenvalues, finite maps, generic centralizers and contraction of ideals"
+        }
+      },
+      {
+        "id": "RULE-ARITH-SPECTRAL-TWO-VIA-RESIDUE",
+        "premises": [
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+          "ARITH-GHOST-TWO",
+          "ARITH-SPECTRAL-TWO-ADJACENT",
+          "ARITH-SPECTRAL-TWO-RESIDUE",
+          "EXT-ARITH-SPECTRAL-TWO-COMPONENTS"
+        ],
+        "conclusion": "ARITH-SPECTRAL-TWO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "locator": "Second obstruction following (9), S2.2 count argument and Proof of S2"
+        }
+      },
+      {
         "id": "RULE-ARITH-L-INVARIANTS-TWO-DEPTHS",
         "premises": [
           "ARITH-GHOST-TWO",
@@ -1008022,6 +1008328,16 @@
               "nodes": [
                 "ARITH-GOUVEA-MAZUR-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "Theorem 1.16 and §9, especially Theorem 9.6, Definition-Lemma 9.10 and §9.11, comparison and method for S2.1–S2.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-SPECTRAL-TWO-ADJACENT",
+                "ARITH-SPECTRAL-TWO-FACTORS",
+                "ARITH-SPECTRAL-TWO"
+              ]
             }
           ]
         },
@@ -1008180,6 +1008496,15 @@
                 "ARITH-GHOST-TWO",
                 "ARITH-GHOST-TWO-SPECIALIZATION"
               ]
+            },
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "S2.1, Definition 2.1 and Example 2.2(i)–(ii), zero and pole lists at p=2, N=1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-RATIOS",
+                "ARITH-SPECTRAL-TWO-ADJACENT"
+              ]
             }
           ]
         },
@@ -1008226,6 +1008551,16 @@
                 "EXT-ARITH-GHOST-TWO-OPERATOR",
                 "ARITH-GHOST-TWO-FREDHOLM"
               ]
+            },
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "The family and its Gauss polygons and S2.4, math/0503362v1 §7, pp. 15–17, including the disjoint case of Lemma 7.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+                "EXT-ARITH-SPECTRAL-TWO-HECKE",
+                "ARITH-EIGENCURVE-TWO"
+              ]
             }
           ]
         },
@@ -1008271,6 +1008606,76 @@
               "nodes": [
                 "EXT-ARITH-GHOST-TWO-HALO",
                 "ARITH-GHOST-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SPECTRAL-TWO-CONRAD",
+          "title": "Irreducible components of rigid spaces",
+          "citation": "Brian Conrad, Ann. Inst. Fourier 49 (1999), 473–541, Lemmas 1.1.5(1), 2.2.3 and Theorems 3.4.2(1), 4.2.2(1)–(2).",
+          "urls": [
+            "https://math.stanford.edu/~conrad/papers/irredpaper.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the relative factoriality of Tate discs, the reduced Fredholm divisor, the analytic subset characterization and the finite-extension criterion for quasi-separated spaces.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "Proof of S2 and S2.4, Fredholm hypersurfaces over closed discs, extension of scalars and descent",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-COMPONENTS",
+                "ARITH-SPECTRAL-TWO",
+                "ARITH-EIGENCURVE-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SPECTRAL-TWO-BUZZARD",
+          "title": "Eigenvarieties",
+          "citation": "Kevin Buzzard, Eigenvarieties, Lemma 2.13, Theorems 3.3 and 4.6, §5 through Lemma 5.3 and §7.",
+          "urls": [
+            "https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/eigenvarieties.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked specialization of the compact determinant, rank and characteristic polynomial of the summand, the admissible cover, finite image algebra and application to all primes and tame levels.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "The family and its Gauss polygons and S2.4, the small-radius modules and finite Hecke map",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+                "EXT-ARITH-SPECTRAL-TWO-HECKE",
+                "ARITH-EIGENCURVE-TWO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SPECTRAL-TWO-CHENEVIER",
+          "title": "Quelques courbes de Hecke se plongent dans l’espace de Colmez",
+          "citation": "Gaëtan Chenevier, arXiv:0708.2046, main theorem in the introduction, p. 2.",
+          "urls": [
+            "https://arxiv.org/pdf/0708.2046"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the strict-transform statement for tame level one at 2, 3, 5 and 7. The local algebra proof uses no blow-up comparison.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SPECTRAL_TWO.md",
+              "locator": "Comparison after S2.4, strict transform at special points",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-TWO"
               ]
             }
           ]
@@ -1383725,6 +1384130,100 @@
           ],
           "statements": [],
           "explanation": "Polynomial change of basis and exact quadratic-field slope controls at 13 inputs with explicit bounds for omitted minors."
+        },
+        {
+          "path": "arithmetic/SPECTRAL_TWO.md",
+          "sha256": "e2b894fb1a0ace8984b9ce429ed1d87ee30416a6de538241afdcea1434903e1f",
+          "role": "proof",
+          "claims": [
+            "ARITH-SPECTRAL-TWO-ADJACENT",
+            "ARITH-SPECTRAL-TWO-FACTORS",
+            "ARITH-SPECTRAL-TWO-RESIDUE",
+            "ARITH-SPECTRAL-TWO",
+            "ARITH-EIGENCURVE-TWO"
+          ],
+          "dependencies": [
+            "ARITH-GHOST-TWO",
+            "EXT-ARITH-SPECTRAL-TWO-RATIOS",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+            "EXT-ARITH-SPECTRAL-TWO-HECKE",
+            "EXT-ARITH-SPECTRAL-TWO-COMPONENTS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-SPECTRAL-TWO"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem S2 (Spectral curve).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem S2 (Spectral curve).",
+              "nodes": [
+                "ARITH-SPECTRAL-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma S2.1 (Adjacent collisions).",
+              "kind": "lemma",
+              "line": 91,
+              "title": "Lemma S2.1 (Adjacent collisions).",
+              "nodes": [
+                "ARITH-SPECTRAL-TWO-ADJACENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S2.2 (Factor rigidity).",
+              "kind": "proposition",
+              "line": 204,
+              "title": "Proposition S2.2 (Factor rigidity).",
+              "nodes": [
+                "ARITH-SPECTRAL-TWO-FACTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S2.3 (Residual face).",
+              "kind": "proposition",
+              "line": 289,
+              "title": "Proposition S2.3 (Residual face).",
+              "nodes": [
+                "ARITH-SPECTRAL-TWO-RESIDUE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary S2.4 (Eigencurve).",
+              "kind": "corollary",
+              "line": 381,
+              "title": "Corollary S2.4 (Eigencurve).",
+              "nodes": [
+                "ARITH-EIGENCURVE-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Direct ghost estimates for the adjacent cuts, harmonicity of a quotient, the generic quadratic from BC1 and a separate proof for the finite Hecke map."
+        },
+        {
+          "path": "arithmetic/check_spectral_two.py",
+          "sha256": "412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+          "role": "evidence",
+          "claims": [
+            "ARITH-SPECTRAL-TWO-ADJACENT",
+            "ARITH-SPECTRAL-TWO-RESIDUE",
+            "ARITH-SPECTRAL-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-SPECTRAL-TWO"
+          ],
+          "statements": [],
+          "explanation": "Exact ghost supporting lines through n=64 and full polynomial interpolation of the order-24 Fredholm truncation through the first eight adjacent faces with tail bounds."
         },
         {
           "path": "arithmetic/L_INVARIANTS_TWO.md",

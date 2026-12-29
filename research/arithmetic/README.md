@@ -3754,6 +3754,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Quantitative dyadic slope distribution and sharp multiplicity growth | Internal result | proved | [Source](BUZZARD_SLOPES.md) |
 | Classical level-two spectrum and the moving central atom | Internal result | proved | [Source](BUZZARD_SLOPES.md) |
 | The ghost polygon on the even 2-adic weight disc | Internal result | proved | [Source](GHOST_TWO.md) |
+| Geometric irreducibility of the cuspidal spectral curve at two | Internal result | proved | [Source](SPECTRAL_TWO.md) |
+| The two geometric components of the level-one 2-adic eigencurve | Internal result | proved | [Source](SPECTRAL_TWO.md) |
 | Signed Bergdall–Pollack distribution in tame level one at two | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
 | Sign refinement of An’s distribution theorem | Internal result | proved | [Source](L_INVARIANTS_TWO.md) |
 | An unramified quartic in level one at weight 4158 | Internal result | proved | [Source](BUZZARD_FIELDS.md) |
@@ -3810,7 +3812,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 408 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 409 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4130,6 +4132,7 @@ Scope limits:
 - GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
 - G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
+- S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.
 - BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
@@ -4437,6 +4440,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Obtain external mathematical scrutiny of BC1–BC4, including the exterior cuts, reflected residues, specialization, binary suffix inequality, large multiplicities and full level-two law.](BUZZARD_SLOPES.md) — VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL
 - **verification / open:** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](GOUVEA_MAZUR.md) — VERIFY-ARITH-GOUVEA-MAZUR-TWO
 - **verification / open:** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](GHOST_TWO.md) — VERIFY-ARITH-GHOST-TWO
+- **verification / open:** [Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces.](SPECTRAL_TWO.md) — VERIFY-ARITH-SPECTRAL-TWO
 - **verification / open:** [Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.](L_INVARIANTS_TWO.md) — VERIFY-ARITH-L-INVARIANTS-SIGNS
 - **verification / open:** [Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.](MAEDA_SQUARE_ZERO.md) — VERIFY-ARITH-MAEDA-SQUARE-ZERO
 - **verification / open:** [Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions.](MAEDA_TRACE_SIEVE.md) — VERIFY-ARITH-MAEDA-TRACE-SIEVE
