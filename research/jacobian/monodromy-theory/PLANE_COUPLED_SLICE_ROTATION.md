@@ -17,7 +17,10 @@ The sum of degrees decreases and a linear pair would have \(N=1\).
 Our conclusions are
 
 * In every frame reduced on both sides,
-  \(N\ge 2\max(p,q)\).
+  \(N\ge 2\max(p,q)+1\). Equality in the earlier weak bound
+  would give a degree-two polynomial pencil over which the
+  opposite component is integral. We exclude such pencils in
+  every genus.
 * In these frames the capped surfaces in
   [PlaneSliceRotation](PLANE_SLICE_DIFFERENTIALS.md#a-cyclic-action-after-cutting-out-the-critical-values)
   come in explicit pairs. Both genera are determined up to **one**
@@ -42,6 +45,19 @@ the single-vertex restriction of Lemma 5.3, the estimates of
 Lemma 5.16 or the preprint's degree theorem. The
 [other routes and their audit boundaries](SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#independent-puiseux-inputs-and-their-scope)
 remain separate.
+
+For the single group \(q=2,\ k=\theta=s=1\) there is an
+important prior restriction. In the normalized frame of Jaswal,
+Lemma 5.3 already forces his \(s\), our \(k\), to be at least
+two for a lone vertex. See also
+[Sigray, Proposition 8.4](sources/sigray-jacobian-trees-2008.pdf)
+on propagation of multiplicity one. Jaswal's Lemma 6.5 counts
+fixed points against poles of the anti-invariant difference.
+Here we control its complementary trace by a Jacobian identity
+on the finite double cover. The proof works in the given reduced
+frame without transporting a vertex through a source normalization.
+It also eliminates equality with two groups or a single double
+pencil pole.
 
 ## Cyclic data and a direct cost bound
 
@@ -465,12 +481,19 @@ into Puiseux roots. This proves the claim.
 **Corollary PlaneCoupledPencilGenus.**
 For a separated list set \(m=\deg H_B\), \(D_H=(H_B)_\infty\), and
 \(E=((A)_\infty-pD_H)_+\), so \(\deg E=N-pm\) by (11).
-If \(m\) is prime, \(A\) and \(H_B\) generate the generic curve
-field over \(\mathbb C(B)\). Indeed \(A\in\mathbb C(B,H_B)\)
-would give a rational intermediate slice of degree \(N/m>1\),
-contrary to PlanePositiveSliceGenus. Thus the
+Write \(K=\mathbb C(B)\), \(L_0=\mathbb C(x,y)\) and
+\(M=K(A,H_B)\). By the tower law,
+\[
+           [L_0:M]\mid [L_0:K(A)]=N,\qquad
+           [L_0:M]\mid [L_0:K(H_B)]=m.
+\]
+Thus \(\gcd(N,m)=1\) suffices for generation, including for
+composite \(m\). Prime \(m\) also suffices. The only other index
+then would be \(m\), giving \(M=K(H_B)\) and a rational
+intermediate slice of degree \(N/m\ge p>1\), contrary to
+PlanePositiveSliceGenus. The
 [pole-divisor genus argument](SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-genus-bound-from-the-pole-divisor)
-gives the following test for arbitrary prime \(m\), and in fact
+therefore gives the following test in both cases and in fact
 whenever the two functions generate:
 \[
   2g_B=2-N-r_B+q\left(\sum(\theta L/s-l)+2c\right)
@@ -487,8 +510,232 @@ and the degree of the map onto the joint image persist on an
 open set by spreading out the finite maps and divisors. The exchanged
 inequality, when applicable, uses exactly the same \(c\).
 These tests can be used without knowing \(m\) if the interval
-in (11) is short. For composite \(m\) generation must be checked
-or the test restricted accordingly.
+in (11) is short. For composite \(m\) with \(\gcd(N,m)>1\),
+generation still needs a proof.
+
+## The involution on a finite double cover
+
+The [width-five divisor argument](KELLER_WIDTH_FIVE_ALTERNATING_GENUS_TWO_POLES.md#the-hyperelliptic-fibre-test)
+tests a canonical class against components of special fibres. A
+polynomial of slice degree two offers another way to control that
+class. When the opposite component is integral over the pencil,
+the double cover has an explicit canonical form. Its pullback to
+the plane cannot acquire a divisor even over an exceptional level.
+
+**Theorem PlaneIntegralDoublePencil.**
+Let \(A,B,H\in\mathbb C[x,y]\), with \(J(A,B)\in\mathbb C^\times\),
+where \(J\) denotes the Jacobian determinant in \(x,y\). If
+\[
+ [\mathbb C(x,y):\mathbb C(B,H)]=2,\qquad
+ A\text{ is integral over }\mathbb C[B,H],
+\]
+then \(\mathbb C(x,y)=\mathbb C(A,B)\) and
+\[
+           H=\alpha(A-T(B))^2+\beta(B),\qquad
+           \alpha\in\mathbb C^\times,\quad T,\beta\in\mathbb C[b].
+\]
+Here we allow \(N=1\). The example \(A=x,\ B=y,\ H=x^2\)
+realizes this case.
+
+Write \(b,h\) for the variables corresponding to \(B,H\).
+By completing a square and removing square factors in the fraction
+field, the extension has a generator \(Z\) with
+\[
+ Z^2=D(B,H),\qquad D\in\mathbb C[b,h]\text{ squarefree}.
+\]
+In particular \(Z\in\mathbb C[x,y]\) by integral closedness. The
+integral closure of \(\mathbb C[b,h]\) in the extension is exactly
+\(\mathbb C[b,h]\oplus Z\mathbb C[b,h]\). Indeed for any integral
+element its half trace is polynomial by normality, and the remaining
+part \(Zr\) has polynomial square. A prime in the denominator of
+\(r\) in lowest terms would have to occur at least twice in \(D\).
+Thus the invariant and anti-invariant parts give
+\[
+               A=T(B,H)+Z R(B,H),\qquad T,R\in\mathbb C[b,h].
+                                                                    \tag{13}
+\]
+On this normal surface the involution \(Z\mapsto-Z\) is regular
+over **every** finite \(b\), including on singular or reducible
+fibres. Its fixed scheme is \(Z=0\), isomorphic to \(D=0\).
+This assertion concerns the normalization. An automorphism of
+the original affine plane is not assumed.
+
+The map \((B,H)\) contracts no affine curve. On a contracted
+curve the monic equation would give only finitely many values of
+\(A\), contradicting the nonvanishing Jacobian of \((A,B)\).
+No \(b-b_0\) divides \(D\). Otherwise on each component of
+\(B=b_0\), the other factors are generically nonzero by
+noncontraction and \(B-b_0\) has order one by smoothness. This
+contradicts the square identity. Hence \(D\) has positive
+\(h\)-degree and \(\gcd(D,D_h)=1\) by squarefreeness in
+characteristic zero. Their common zero set is finite, so no
+irreducible factor of \(Z\) on the plane divides \(D_h(B,H)\).
+
+Differentiating the square identity gives
+\(2ZJ(Z,B)=D_h(B,H)J(H,B)\). Consequently
+\(U=J(H,B)/Z\) is a polynomial, with full divisibility even
+along multiple factors of the pullback of \(Z\). This is the
+coefficient of \(dH\wedge dB/Z\) relative to \(dx\wedge dy\).
+At a smooth branch point the same form is given by
+\(2\,dZ\wedge dB/D_h\) if \(D_h\ne0\), or by
+\(2\,dH\wedge dZ/D_b\) if \(D_b\ne0\). From (13),
+\[
+ J(A,B)=U\left(ZT_h+D R_h+\tfrac12 D_h R\right).                 \tag{14}
+\]
+Both factors are polynomials on the plane. Each is therefore a
+nonzero constant. The anti-invariant part of the second factor
+gives \(T_h=0\), and its invariant part gives
+\(D R_h+D_h R/2\in\mathbb C^\times\). In particular \(R\ne0\).
+For \(d_0=\deg_h D>0,\ e=\deg_h R\), the latter expression has
+degree \(d_0+e-1\), since the top coefficient is the product of
+the two leading coefficients times \(e+d_0/2\). Thus \(d_0=1\)
+and \(e=0\). Writing \(D=a(b)h+d(b)\) gives \(aR/2\) a
+nonzero constant, so both \(a\) and \(R\) are nonzero constants.
+Now \(Z=(A-T(B))/R\) and \(H=(Z^2-d(B))/a\) give the asserted
+field equality and polynomial form.
+
+In fact the constant factor in (14) also gives the restriction
+\(D_h R/2\in\mathbb C^\times\) on the entire fixed curve, by
+setting \(Z=0\) in the normalization. In particular a singular
+branch point or a multiple root of \(D(b_0,h)\) cannot be hidden
+in the omitted boundary. The argument allows such points until
+the polynomial identity has been obtained.
+
+### From the two pole divisors to integrality
+
+**Lemma PlaneFullPencilIntegrality.**
+Suppose \(H\) is a polynomial and on general full \(B\)-levels
+\[
+       (A)_\infty=p(H)_\infty,\qquad \deg H=2,\qquad
+       A/H^p\longrightarrow\lambda_i\in\mathbb C^\times
+                   \quad\text{at each pole }P_i,                 \tag{15}
+\]
+where \(p\) is a positive integer and the constants, with their
+pole multiplicities, are independent of the level. Then \(H\)
+is integral over \(\mathbb C[A,B]\) and \(A\) is integral over
+\(\mathbb C[B,H]\). In particular (15) is impossible for \(N>1\).
+
+Write the characteristic polynomial of \(H\) over
+\(\mathbb C(A,B)\), of degree \(N=2p\), as
+\[
+      W^N+\sum_{j=1}^N C_j(A,B) W^{N-j}.
+\]
+First \(C_j(a,b)\in\mathbb C(b)[a]\). On a general level its
+coefficients are the signed elementary symmetric functions over
+the \(A\)-sheets, and no value over finite \(a\) is a pole of
+\(H\). Equivalently, on the generic curve \(H\) has nonnegative
+order at every place over a finite place of \(a\), so the same
+holds for the symmetric functions. The sheet description follows
+on the dense open of distinct sheets by taking the determinant
+of multiplication and extends as a rational identity.
+
+There is no denominator even at a special \(b_0\).
+By [PlaneCriticalScale](PLANE_RATIONAL_TARGET_CURVES.md#the-scale-of-the-nonproper-values)
+the nonproper set meets that line in finitely many points.
+Near any other point all inverse images stay bounded, so the
+symmetric functions are bounded on the dense open. A pole along
+\(b=b_0\) would be unbounded near a general point of that line.
+This proves polynomiality in \(a,b\), hence the first integrality.
+
+As \(a\to\infty\) at general fixed \(b\), every sheet has
+\(H=O(|a|^{1/p})\). Thus \(\deg_a C_j\le\lfloor j/p\rfloor\).
+Only \(C_N\) can have an \(a^2\) term. Its coefficient \(c_2(b)\)
+satisfies
+\[
+     c_2(b)^p=\lim_{a\to\infty}\frac{C_N(a,b)^p}{a^N}
+                 =\prod_i\lambda_i^{-m_i},
+        \qquad m_i=-\operatorname{ord}_{P_i}(A) ,
+\]
+since \(m_i\) sheets approach that pole. Hence \(c_2\) is a
+nonzero constant. Setting \(W=H\) now gives a monic quadratic
+equation for \(A\) after division by this constant. The degree
+of the pencil is the field index over \(\mathbb C(B,H)\), so
+PlaneIntegralDoublePencil applies.
+
+In particular the two finite normalizations coincide inside
+\(\mathbb C(x,y)\), by integrality in both directions. The
+constant leading coefficient is important. A relation over
+\(\mathbb C(B)\) alone would leave the vertical divisors in
+(14) uncontrolled.
+
+### One unshortened group for every odd numerator
+
+**Corollary PlaneOddTwoPoleExclusion.**
+There is no complex plane Keller pair with \(q=2\), odd \(p\ge3\),
+and a single group \(k=\theta=s=1\).
+
+The two lists are \((p,p)\) and \(p\) copies of \(2\). Thus
+\(N=2p\), and (7) gives
+\[
+ \frac{R_B}{2}=\frac{R_A}{p}=p+2c,\qquad
+ g_B=2c,\qquad g_A=\frac{(p-1)(p-2)}2+pc .
+\]
+Positive genus forces \(c\ge1\). By separation and (11),
+\(H=H_B\) has two simple poles exactly at the poles of \(A\).
+Its involution exchanges them, whereas the rotation of the
+\(B\)-cap fixes them.
+
+Centre \(Q=C(w^2-a)\), \(a\ne0\), by a translation. The even
+part \(P_e\) of \(P\) satisfies \(pP_e Q'-2P_e'Q=0\) by (4),
+taking the odd part. A nonzero \(P_e\) would have
+\(P_e^2\) proportional to \(Q^p\), impossible at a simple
+root. Thus \(P\) is odd. The leading part of \(H\) is
+\(t C''w\), \((C'')^2=C\), with \(x=t^d\). At the two roots
+of \(Q\) we get the **same** nonzero constant
+\[
+           \lambda=\frac{P(\sqrt a)}{(C''\sqrt a)^p}
+                    =\frac{P(-\sqrt a)}{(-C''\sqrt a)^p}.
+\]
+It is independent of \(b\), since neither leading polynomial
+changes on subtracting \(b\). This gives (15), so the integrality
+lemma supplies (13) on the common finite normalization. We detail
+the geometry and the trace contradiction in this case.
+
+More explicitly, on the generic curve the fixed points are the
+\(2g_B+2=4c+2\) finite branch points by Riemann–Hurwitz. The
+squarefree \(D\) in (13) therefore has \(h\)-degree \(2g_B+2\),
+as infinity is unramified. The differential \(dH/Z\) has divisor
+\((g_B-1)(P_1+P_2)\). Indeed it is a unit at every finite
+point, using \(Z\) as local parameter at a branch point, and
+\(Z\) has pole order \(g_B+1\) at each infinity. This realizes
+the canonical class tested in the genus-two argument.
+
+The involution also exchanges the two pole sections over every
+finite \(b\). In the chart \(v=1/t\), the equation
+\(v^2(B-b)=0\) after substitution is \(Q(w)+O(v)=0\).
+The simple roots give two holomorphic solutions near any finite
+\(b_0\), depending on \(v,b\). Each has \(1/H\) equal to \(v\)
+times a unit, so these are two separate charts over \(1/H=0\).
+For \(v\ne0\) they give distinct inverse branches for large \(H\)
+by the centre stabilizer \(s=1\). Indeed any change of the
+\(d\)-th root of \(x\) moving the centre changes a term above
+\(\delta\), and the unchanged determination distinguishes the
+two roots of \(Q\).
+
+To check the extension on the normal model, put \(u=1/H\) and
+\(Z'=u^{g_B+1}Z\). Near infinity the equation is
+\[
+                 (Z')^2=u^{2g_B+2}D(b,1/u).
+\]
+Its right side is squarefree, since it is squarefree off \(u=0\)
+and is not divisible by \(u\). Hence it gives the normalization
+by the same half-trace argument. In either inverse chart just
+constructed, \(Z'\) is holomorphic in \(u,b\) across \(u=0\).
+Indeed it is meromorphic there by polynomiality of \(Z\) in
+the plane coordinates, and its square is holomorphic. The right
+side therefore cannot vanish at \((0,b_0)\). A reduced curve
+through that point would have nearby smooth points with simple
+vanishing, impossible for a holomorphic square. Thus the two
+points stay separate and are exchanged over every finite level.
+The fixed curve misses both sections, including at the
+exceptional levels.
+
+Finally (13) gives \(T=(A+A\circ\iota)/2\) for this involution
+\(\iota\). Both summands have leading term \(\lambda H^p\)
+at either pole. Thus \(T\) has \(h\)-degree \(p\), whereas
+\(ZR=(A-A\circ\iota)/2\) has pole order at most \(p-1\).
+Already \(T_h=0\) in (14) contradicts this leading term.
+No bound on \(c\) is needed.
 
 ## Sheet degree and the reduced ratio
 
@@ -507,13 +754,96 @@ This estimate concerns the ratio in a frame
 reduced **on both sides**. A triangular shear can make one of
 the reduced integers equal to one and the other arbitrarily large.
 
+### Equality in the sheet bound
+
+**Theorem PlaneStrictReducedRatioSheetBound.**
+In every frame reduced on both sides,
+\[
+                         \boxed{N\ge2\max(p,q)+1.}                \tag{16}
+\]
+
+Order \(p>q\) and suppose \(N=2p\). We show that (15) always
+holds with \(H=H_B\), even when (9) is unavailable. Each group
+costs at least \(p\theta\). A group with \(s>1,\ s\mid p\)
+would cost strictly more than \(p\), since \(qk\equiv1\bmod s\)
+and \(qk\ge2\). It would be alone with \(\theta=1,\ qk=2s\),
+a contradiction. Hence \(s\mid q\), including \(s=1\), in
+every group. There are \(qk/s\) poles of order \(p\theta\)
+and the sum of \((q/s)k\theta\) is two.
+
+If all \(\theta=1\), either there is a lone group with \(k\le2\)
+or there are two with \(s=q,\ k=1\). These lists satisfy (9)
+by PlanePoleSeparation. In (11) the upper divisor consists of
+two distinct simple poles, so equality holds throughout. At a
+lifted root \(\gamma\) of \(Q\), the leading coefficient
+\(h_0(\gamma)\) of \(H\) at exponent \(1/d\) must then be
+nonzero. Thus \(A/H^p\) tends to \(P(\gamma)/h_0(\gamma)^p\),
+independent of the level. This proves (15).
+
+The remaining case is one group with
+\[
+           \theta=2,\qquad k=1,\qquad s=q.
+\]
+There is one pole of order \(2p\). Here \(q\) is odd by (5),
+so \(q\ge3\), and \(Q=C(w^q-a)\) with \(a\ne0\) by the
+rotation and simplicity of its roots. We only need
+\[
+                            \mu_G-\delta\ge1/d .                \tag{17}
+\]
+Indeed if the gap were smaller, no centre term could occur at
+the separation or strictly between it and \(\delta\), since
+their exponents and \(\delta\) belong to \(d^{-1}\mathbb Z\).
+The separating root would have a nonzero term there. As in
+PlanePoleSeparation, the exponent at this split is
+\(b_F=q(2/d+\mu_G-\delta)\), so its stop satisfies
+\[
+      1+\delta'\ge 1+\mu_G-b_F/q=2(p+q-1)/d>0 .
+\]
+Thus it is polar. Its centre cannot be conjugate to the given
+one because of the new term. This contradicts the single group.
+
+To see why (17) suffices, use the disks of PlaneSeparatedPencil.
+On a polar circle in the rescaled variable \(w'\), the chosen
+root of \(B-b_*\) satisfies
+\[
+ x^{-2/d}(B-b_*)^{1/q}=F(w')+O(x^{-1/d}),\qquad
+ F(w')=C^{1/q}w'(1-a/(w')^q)^{1/q}.
+\]
+The error is uniform because all exponents lie in
+\(d^{-1}\mathbb Z\) and \(Q\) is nonzero on the circle. Choose
+the root of unity to match there. Crucially \(F\) has **no**
+\((w')^{-1}\) coefficient for \(q\ge3\), so its integral against
+\(dw'\) is zero. At an evaluation point in another half disk
+let \(\Delta=y_0-y\), of size at least a constant times
+\(x^{\delta+1/d}\). In the integral from this polar circle use
+\[
+  \frac{x^\delta}{\Delta+x^\delta w'}
+       =\frac{x^\delta}{\Delta}+O(x^{-2/d}).
+\]
+The constant term integrates to zero against \(F\,dw'\).
+The remaining contribution is
+\(O(x^{2/d}(x^{-1/d}x^{-1/d}+x^{-2/d}))=O(1)\).
+This works for each conjugate circle separately.
+
+Therefore the same contour gives bounded \(H\) at the nonpolar
+ends, and its own polar circle gives leading part
+\(x^{2/d}C^{1/q}w\). This is nonzero at every root of \(Q\).
+They form one orbit with no shortening on this slice. Thus
+\(H\) has a single double pole and \(A/H^p\) again has a
+nonzero constant limit there. In all cases (15) contradicts
+PlaneFullPencilIntegrality, proving (16).
+
 ## Closing six sheets
 
 **Theorem PlaneSixSheetExclusion.**
 No complex polynomial plane
 Keller map has generic field degree six.
 
-Reduce both sides and order them by \(p>q\). The sheet bound forces
+This follows immediately from (16) since the larger reduced
+integer is at least three. Here is the separate proof using (12)
+and the weak bound alone for the sheet estimate.
+
+Reduce both sides and order them by \(p>q\). The weak bound forces
 \((p,q)=(3,2)\). With \(s=3\) one would have \(2k\equiv1\bmod3\)
 and \(n=2k\theta\), hence \(n\ge4\). It would have to be the sole
 group, but \(k\theta=3\) is then impossible. With \(s=1\) one
@@ -571,7 +901,9 @@ The common correction counts topology inside the deleted disks.
 The cyclic data do not determine it. For larger lists the first
 uncontrolled cases of (9) include a close conjugate when
 \(\theta>1\), and a close distinct group when (10) permits one.
-Even under separation a composite pencil may generate a proper
-intermediate curve together with \(A\). Positive genus rules out
-a rational intermediate curve only. These are restrictions on
-hypothetical maps, not a proof of plane inversion in general.
+If \(N>2p\), a double pencil can leave poles of \(A\) where
+\(H_B\) is finite. Then \(A\) cannot be integral over
+\(\mathbb C[B,H_B]\), and (14) need not have polynomial factors.
+For composite \(m\) sharing a factor with \(N\), the tower test
+alone can leave a proper intermediate curve of positive genus.
+Plane inversion in general remains open.

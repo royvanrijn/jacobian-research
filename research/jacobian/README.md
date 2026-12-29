@@ -629,7 +629,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Closest separation of Puiseux groups from the opposite pole data | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | A polynomial pencil on each separated slice | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | Joint genus test for separated slices with generating pencils | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
+| Classification of integral degree-two pencils for plane Keller pairs | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
+| Integrality from proportional pole divisors and constant leading ratios | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
+| Exclusion of a single unshortened group at every odd ratio p/2 | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | Sheet degree is at least twice the larger reduced degree | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
+| Sheet degree strictly exceeds twice the larger reduced degree | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | Exclusion of six-sheet plane Keller maps by coupled slices | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 
 **Computed obligations:** 34 unresolved; 19 resolved within their exact scope.
@@ -679,7 +683,7 @@ Scope limits:
 - On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.
 - Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 - Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
-- Every noninvertible complex plane Keller map requires at least seven sheets under the internal proof. In a target frame reduced on both sides the sheet count is at least twice the larger coprime degree. The direct bound of ten on six-sheet directional cost excludes the mixed elliptic residual even before the full exclusion. The cyclic actions are on capped surfaces only. The proposed exclusion through eight sheets remains conditional.
+- In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
 Tracked obligations (computed states):
 

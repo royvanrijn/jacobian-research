@@ -1495,9 +1495,15 @@ class RetainedDependencyTests(unittest.TestCase):
         six = "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
         cost = "JAC-PLANE-SIX-SHEET-ROTATION-COST"
         ratio = "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+        strict = "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
+        double = "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL"
+        integral = "JAC-PLANE-FULL-PENCIL-INTEGRALITY"
+        odd = "JAC-PLANE-ODD-TWO-POLE-EXCLUSION"
+        genus = "JAC-PLANE-COUPLED-PENCIL-GENUS"
         separation = "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
         state = self.graph.evaluate(external)
-        for key in (cost, ratio, six, separation, "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION",
+        for key in (cost, ratio, strict, double, integral, odd, genus, six, separation,
+                    "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION",
                     "JC2-GENERIC-DEGREE-THROUGH-SIX", "HESS-HC4-GENERIC-DEGREE-THROUGH-SIX",
                     "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-SIX"):
             self.assertEqual(state[key]["state"], "proved", key)
@@ -1508,14 +1514,25 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertTrue(rows)
         self.assertTrue(all(r["domain_excluded"] for r in rows))
         no_pencil = self.graph.evaluate({**external, "EVIDENCE-JAC-PLANE-SEPARATED-PENCIL": "open"})
-        for key in (cost, separation, "JAC-PLANE-COUPLED-SLICE-ROTATION"):
+        for key in (cost, separation, double, integral, "JAC-PLANE-COUPLED-SLICE-ROTATION"):
             self.assertEqual(no_pencil[key]["state"], "proved", key)
-        for key in (ratio, six):
+        for key in (ratio, strict, odd, genus, six):
             self.assertEqual(no_pencil[key]["state"], "open", key)
-        no_caps = self.graph.evaluate({**external, "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION": "open"})
-        self.assertEqual(no_caps[ratio]["state"], "proved")
-        self.assertEqual(no_caps[six]["state"], "open")
-        self.assertEqual(no_caps[cost]["state"], "proved")
+        # Either the cap/genus argument or the integral double cover suffices at six.
+        caps = "EVIDENCE-JAC-PLANE-COUPLED-SLICE-ROTATION"
+        no_caps = self.graph.evaluate({**external, caps: "open"})
+        for key in (cost, ratio, strict, six):
+            self.assertEqual(no_caps[key]["state"], "proved", key)
+        self.assertEqual(no_caps[genus]["state"], "open")
+        for missing in ("EVIDENCE-" + double, "EVIDENCE-" + integral):
+            no_double = self.graph.evaluate({**external, missing: "open"})
+            for key in (integral, strict, odd):
+                self.assertEqual(no_double[key]["state"], "open", key)
+            for key in (genus, ratio, six):
+                self.assertEqual(no_double[key]["state"], "proved", key)
+            neither = self.graph.evaluate({**external, caps: "open", missing: "open"})
+            self.assertEqual(neither[six]["state"], "open")
+            self.assertEqual(neither[cost]["state"], "proved")
 
     def test_orevkov_series_is_separate_from_general_plane_degree(self):
         finite = "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"

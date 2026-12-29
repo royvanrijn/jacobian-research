@@ -63529,7 +63529,58 @@
         {
           "id": "JAC-PLANE-COUPLED-PENCIL-GENUS",
           "title": "Joint genus test for separated slices with generating pencils",
-          "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime pencil degree suffices. Composite degree alone does not.",
+          "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime m or gcd(N,m)=1 suffices in either direction, including composite m coprime to N.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+          "title": "Classification of integral degree-two pencils for plane Keller pairs",
+          "scope": "For complex plane polynomials A,B,H with nonzero constant J(A,B), if [ℂ(x,y):ℂ(B,H)]=2 and A is integral over ℂ[B,H], then ℂ(x,y)=ℂ(A,B) and H=α(A−T(B))²+β(B) for a nonzero constant α and polynomials T,β. The involution acts on the finite normalization over every level.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+          "title": "Integrality from proportional pole divisors and constant leading ratios",
+          "scope": "For a complex plane Keller pair and a polynomial H of degree two on general B-levels, (A)∞=p(H)∞ with integer p≥1 and level-independent nonzero leading ratios A/H^p as in (15) give integrality in both directions. Such data are impossible for N>1.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+          "title": "Exclusion of a single unshortened group at every odd ratio p/2",
+          "scope": "No complex plane Keller pair with odd p≥3, q=2 and N=2p has one group k=θ=s=1. The hyperelliptic involution exchanges the poles, and the common leading ratio forces a trace of degree p in the pencil, contrary to (14).",
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
           "checker": null,
@@ -63564,14 +63615,40 @@
               "quantity": "generic field degree",
               "domain": "Complex plane Keller pair with more than one sheet and reduced degree ratio p/q, p,q≥2",
               "sense": "lower",
-              "expression": "2 max(p,q)"
+              "expression": "2 max(p,q)",
+              "also_bounded_by": "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
+            }
+          ]
+        },
+        {
+          "id": "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+          "title": "Sheet degree strictly exceeds twice the larger reduced degree",
+          "scope": "For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame with coprime total degree ratio p/q and p,q≥2, N≥2 max(p,q)+1. The double pencil excludes equality for two simple poles and for one double pole, including the latter case without assuming (9).",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification.",
+          "bounds": [
+            {
+              "quantity": "generic field degree",
+              "domain": "Complex plane Keller pair with more than one sheet and reduced degree ratio p/q, p,q≥2",
+              "sense": "lower",
+              "expression": "2 max(p,q) + 1"
             }
           ]
         },
         {
           "id": "JAC-PLANE-SIX-SHEET-EXCLUSION",
           "title": "Exclusion of six-sheet plane Keller maps by coupled slices",
-          "scope": "No complex polynomial plane Keller map has generic field degree six. After reduction the ratio is 3/2. Odd genus excludes two groups and simultaneous leading-term cancellation excludes the single group. Together with the reduced ratio bound every counterexample has at least seven sheets.",
+          "scope": "No complex polynomial plane Keller map has generic field degree six. This follows from the strict reduced ratio bound. A separate proof at ratio 3/2 uses odd genus for two groups and simultaneous leading-term cancellation for one group.",
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
           "checker": null,
@@ -63751,7 +63828,7 @@
         "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.",
         "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
         "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
-        "Every noninvertible complex plane Keller map requires at least seven sheets under the internal proof. In a target frame reduced on both sides the sheet count is at least twice the larger coprime degree. The direct bound of ten on six-sheet directional cost excludes the mixed elliptic residual even before the full exclusion. The cyclic actions are on capped surfaces only. The proposed exclusion through eight sheets remains conditional."
+        "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -400328,7 +400405,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "PlaneSixSheetExclusion, both paired lists"
           }
         ],
@@ -487037,7 +487114,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "PlaneReducedRatioSheetBound, 5<6"
           }
         ]
@@ -487107,7 +487184,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "PlaneReducedRatioSheetBound, 9<16"
           }
         ]
@@ -487129,7 +487206,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "PlanePoleSeparation, identical groups and the zero coefficient at the last split"
           }
         ],
@@ -556991,7 +557068,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Corollary SixSheetRotationCost."
           }
         ],
@@ -557010,7 +557087,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Lemma PlanePairedPoleGroups."
           }
         ],
@@ -557029,7 +557106,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Theorem PlaneCoupledSliceRotation."
           }
         ],
@@ -557048,7 +557125,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Lemma PlanePoleSeparation."
           }
         ],
@@ -557067,7 +557144,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Proposition PlaneSeparatedPencil."
           }
         ],
@@ -557082,12 +557159,69 @@
         "title": "Evidence for Joint genus test for separated slices with generating pencils",
         "kind": "source",
         "status": "proved",
-        "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime pencil degree suffices. Composite degree alone does not.",
+        "scope": "For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime m or gcd(N,m)=1 suffices in either direction, including composite m coprime to N.",
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Corollary PlaneCoupledPencilGenus."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+        "title": "Evidence for Classification of integral degree-two pencils for plane Keller pairs",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For complex plane polynomials A,B,H with nonzero constant J(A,B), if [ℂ(x,y):ℂ(B,H)]=2 and A is integral over ℂ[B,H], then ℂ(x,y)=ℂ(A,B) and H=α(A−T(B))²+β(B) for a nonzero constant α and polynomials T,β. The involution acts on the finite normalization over every level.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "locator": "Theorem PlaneIntegralDoublePencil."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+        "title": "Evidence for Integrality from proportional pole divisors and constant leading ratios",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair and a polynomial H of degree two on general B-levels, (A)∞=p(H)∞ with integer p≥1 and level-independent nonzero leading ratios A/H^p as in (15) give integrality in both directions. Such data are impossible for N>1.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "locator": "Lemma PlaneFullPencilIntegrality."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+        "title": "Evidence for Exclusion of a single unshortened group at every odd ratio p/2",
+        "kind": "source",
+        "status": "proved",
+        "scope": "No complex plane Keller pair with odd p≥3, q=2 and N=2p has one group k=θ=s=1. The hyperelliptic involution exchanges the poles, and the common leading ratio forces a trace of degree p in the pencil, contrary to (14).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "locator": "Corollary PlaneOddTwoPoleExclusion."
           }
         ],
         "dependency_coverage": "complete",
@@ -557105,8 +557239,27 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Theorem PlaneReducedRatioSheetBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+        "title": "Evidence for Sheet degree strictly exceeds twice the larger reduced degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame with coprime total degree ratio p/q and p,q≥2, N≥2 max(p,q)+1. The double pencil excludes equality for two simple poles and for one double pole, including the latter case without assuming (9).",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "locator": "Theorem PlaneStrictReducedRatioSheetBound."
           }
         ],
         "dependency_coverage": "complete",
@@ -557120,11 +557273,11 @@
         "title": "Evidence for Exclusion of six-sheet plane Keller maps by coupled slices",
         "kind": "source",
         "status": "proved",
-        "scope": "No complex polynomial plane Keller map has generic field degree six. After reduction the ratio is 3/2. Odd genus excludes two groups and simultaneous leading-term cancellation excludes the single group. Together with the reduced ratio bound every counterexample has at least seven sheets.",
+        "scope": "No complex polynomial plane Keller map has generic field degree six. This follows from the strict reduced ratio bound. A separate proof at ratio 3/2 uses odd genus for two groups and simultaneous leading-term cancellation for one group.",
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
             "locator": "Theorem PlaneSixSheetExclusion."
           }
         ],
@@ -859491,7 +859644,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Corollary SixSheetRotationCost."
         },
         "dependency_coverage": "complete"
@@ -859507,7 +859660,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Lemma PlanePairedPoleGroups."
         },
         "dependency_coverage": "complete"
@@ -859525,7 +859678,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Theorem PlaneCoupledSliceRotation."
         },
         "dependency_coverage": "complete"
@@ -859540,7 +859693,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Lemma PlanePoleSeparation."
         },
         "dependency_coverage": "complete"
@@ -859557,7 +859710,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Proposition PlaneSeparatedPencil."
         },
         "dependency_coverage": "complete"
@@ -859575,8 +859728,60 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Corollary PlaneCoupledPencilGenus."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-INTEGRAL-DOUBLE-PENCIL"
+        ],
+        "conclusion": "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "locator": "Theorem PlaneIntegralDoublePencil."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+          "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES"
+        ],
+        "conclusion": "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "locator": "Lemma PlaneFullPencilIntegrality."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+          "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+          "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS"
+        ],
+        "conclusion": "JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "locator": "Corollary PlaneOddTwoPoleExclusion."
         },
         "dependency_coverage": "complete"
       },
@@ -859593,8 +859798,27 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Theorem PlaneReducedRatioSheetBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+          "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+          "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL"
+        ],
+        "conclusion": "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "locator": "Theorem PlaneStrictReducedRatioSheetBound."
         },
         "dependency_coverage": "complete"
       },
@@ -859615,8 +859839,22 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "Theorem PlaneSixSheetExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "STRICT-REDUCED-RATIO-TO-SIX-SHEETS",
+        "premises": [
+          "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
+        ],
+        "conclusion": "JAC-PLANE-SIX-SHEET-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "locator": "PlaneSixSheetExclusion, direct consequence of (16) after reduction"
         },
         "dependency_coverage": "complete"
       },
@@ -859629,7 +859867,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "PlaneSixSheetExclusion, unconditional exclusion for all boundary profiles"
         },
         "dependency_coverage": "complete"
@@ -859643,7 +859881,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "PlaneReducedRatioSheetBound, 5<6"
         },
         "dependency_coverage": "complete"
@@ -859657,7 +859895,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "PlaneReducedRatioSheetBound, 9<16"
         },
         "dependency_coverage": "complete"
@@ -859671,7 +859909,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "locator": "PlanePoleSeparation, last split through zero for identical groups"
         },
         "dependency_coverage": "complete"
@@ -971226,13 +971464,15 @@
             },
             {
               "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-              "locator": "Introduction and PlaneSeparatedPencil. Comparison with Proposition 4.1, separation (6.1), and adaptation of the contour proof of Proposition 6.2. Theorem 1.1 and Corollary 1.2 are prior claims only.",
+              "locator": "Introduction, PlaneSeparatedPencil, PlaneOddTwoPoleExclusion and (17). Compare Proposition 4.1, the normalized lone vertex in Lemma 5.3, the contour argument of Proposition 6.2 under (6.1), and the fixed points in Lemma 6.5. Theorem 1.1 and Corollary 1.2 are prior claims only.",
               "role": "context",
               "nodes": [
                 "JAC-PLANE-PAIRED-POLE-GROUPS",
                 "JAC-PLANE-POLE-SEPARATION",
                 "JAC-PLANE-SEPARATED-PENCIL",
-                "JAC-PLANE-SIX-SHEET-EXCLUSION"
+                "JAC-PLANE-SIX-SHEET-EXCLUSION",
+                "JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+                "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
               ]
             }
           ],
@@ -971262,13 +971502,21 @@
               "nodes": [
                 "JAC-SOURCE-SIGRAY-DEGREE-FIVE"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
+              "locator": "Introduction, comparison with Proposition 8.4 for a normalized counterexample with one pole vertex",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-ODD-TWO-POLE-EXCLUSION"
+              ]
             }
           ],
           "local_sources": [
             {
               "path": "jacobian/monodromy-theory/sources/sigray-jacobian-trees-2008.pdf",
               "sha256": "9bf9f0320497dd8d5da6d7fe68ec900c1879663e6f11c121853482ca7e1623ae",
-              "locator": "Definition 5.1, Proposition 9.1, Statement 9.12 and Theorem 9.1"
+              "locator": "Definition 5.1, Proposition 8.4, Proposition 9.1, Statement 9.12 and Theorem 9.1"
             }
           ],
           "resource_type": "paper"
@@ -1383408,7 +1383656,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "c82a15baaacd9a347827e30582dbd1dc85a8787788407653badf40475240621a",
+          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIX-SHEET-ROTATION-COST",
@@ -1383417,7 +1383665,11 @@
             "JAC-PLANE-POLE-SEPARATION",
             "JAC-PLANE-SEPARATED-PENCIL",
             "JAC-PLANE-COUPLED-PENCIL-GENUS",
+            "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+            "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+            "JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
             "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
             "JAC-PLANE-SIX-SHEET-EXCLUSION",
             "JAC-PUISEUX-FIVE-SHEET-EXCLUSION",
             "JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"
@@ -1383440,11 +1383692,18 @@
             "JAC-PLANE-SEPARATED-PENCIL",
             "JAC-PLANE-COUPLED-SLICE-ROTATION",
             "EXT-RIEMANN-ROCH-SMOOTH-CURVE-LARGE-DEGREE",
-            "EVIDENCE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "EVIDENCE-JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+            "EVIDENCE-JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+            "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+            "EVIDENCE-JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
+            "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
             "JAC-PLANE-POLE-SEPARATION",
-            "EVIDENCE-JAC-PLANE-SIX-SHEET-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "EVIDENCE-JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
             "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND",
+            "EVIDENCE-JAC-PLANE-SIX-SHEET-EXCLUSION",
             "JAC-PLANE-COUPLED-PENCIL-GENUS",
+            "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
             "JAC-PLANE-SIX-SHEET-EXCLUSION"
           ],
           "statements": [
@@ -1383485,9 +1383744,33 @@
               ]
             },
             {
+              "locator": "Theorem PlaneIntegralDoublePencil.",
+              "nodes": [
+                "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL"
+              ]
+            },
+            {
+              "locator": "Lemma PlaneFullPencilIntegrality.",
+              "nodes": [
+                "JAC-PLANE-FULL-PENCIL-INTEGRALITY"
+              ]
+            },
+            {
+              "locator": "Corollary PlaneOddTwoPoleExclusion.",
+              "nodes": [
+                "JAC-PLANE-ODD-TWO-POLE-EXCLUSION"
+              ]
+            },
+            {
               "locator": "Theorem PlaneReducedRatioSheetBound.",
               "nodes": [
                 "JAC-PLANE-REDUCED-RATIO-SHEET-BOUND"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneStrictReducedRatioSheetBound.",
+              "nodes": [
+                "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
               ]
             },
             {
@@ -1383501,7 +1383784,7 @@
             "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
             "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
           ],
-          "explanation": "Both full coordinate slices from common Puiseux groups, explicit cyclic models, separation and a polynomial pencil. Written proof independent of the proposed exclusion through eight."
+          "explanation": "The paired Puiseux groups give cyclic models and a polynomial pencil. A Jacobian identity on the finite double cover excludes equality in the sheet bound. Both this and the separate genus proof at six sheets are independent of the proposed exclusion through eight."
         },
         {
           "path": "arithmetic/LEHMER_E8_INCIDENCES.md",

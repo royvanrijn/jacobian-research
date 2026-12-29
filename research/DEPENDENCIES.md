@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23904 claim/source nodes, 18952 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 943; proved: 22645.
+The graph contains 23912 claim/source nodes, 18957 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 943; proved: 22653.
 
 The complete endpoint inventory contains 1147 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -3329,7 +3329,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 
-**Authored scope assessment:** Every noninvertible complex plane Keller map requires at least seven sheets under the internal proof. In a target frame reduced on both sides the sheet count is at least twice the larger coprime degree. The direct bound of ten on six-sheet directional cost excludes the mixed elliptic residual even before the full exclusion. The cyclic actions are on capped surfaces only. The proposed exclusion through eight sheets remains conditional.
+**Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3954,7 +3954,11 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-POLE-SEPARATION](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SEPARATED-PENCIL](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-COUPLED-PENCIL-GENUS](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-INTEGRAL-DOUBLE-PENCIL](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-FULL-PENCIL-INTEGRALITY](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-ODD-TWO-POLE-EXCLUSION](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-REDUCED-RATIO-SHEET-BOUND](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SIX-SHEET-EXCLUSION](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
@@ -4499,7 +4503,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1725 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1733 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

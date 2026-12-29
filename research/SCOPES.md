@@ -34297,7 +34297,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 
-**Authored scope assessment:** Every noninvertible complex plane Keller map requires at least seven sheets under the internal proof. In a target frame reduced on both sides the sheet count is at least twice the larger coprime degree. The direct bound of ten on six-sheet directional cost excludes the mixed elliptic residual even before the full exclusion. The cyclic actions are on capped surfaces only. The proposed exclusion through eight sheets remains conditional.
+**Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
 
 ### JACOBIAN-MONODROMY
 
@@ -42983,7 +42983,49 @@ Tracked obligations from the catalogue:
 
 [Joint genus test for separated slices with generating pencils](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
 
-**Exact scope:** For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime pencil degree suffices. Composite degree alone does not.
+**Exact scope:** For separated full complex plane Keller slices with p,q≥2, (12) bounds the common correction whenever the pencil and opposite component generate the generic curve field. Prime m or gcd(N,m)=1 suffices in either direction, including composite m coprime to N.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-INTEGRAL-DOUBLE-PENCIL
+
+[Classification of integral degree-two pencils for plane Keller pairs](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
+
+**Exact scope:** For complex plane polynomials A,B,H with nonzero constant J(A,B), if [ℂ(x,y):ℂ(B,H)]=2 and A is integral over ℂ[B,H], then ℂ(x,y)=ℂ(A,B) and H=α(A−T(B))²+β(B) for a nonzero constant α and polynomials T,β. The involution acts on the finite normalization over every level.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-FULL-PENCIL-INTEGRALITY
+
+[Integrality from proportional pole divisors and constant leading ratios](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
+
+**Exact scope:** For a complex plane Keller pair and a polynomial H of degree two on general B-levels, (A)∞=p(H)∞ with integer p≥1 and level-independent nonzero leading ratios A/H^p as in (15) give integrality in both directions. Such data are impossible for N>1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
+### JAC-PLANE-ODD-TWO-POLE-EXCLUSION
+
+[Exclusion of a single unshortened group at every odd ratio p/2](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
+
+**Exact scope:** No complex plane Keller pair with odd p≥3, q=2 and N=2p has one group k=θ=s=1. The hyperelliptic involution exchanges the poles, and the common leading ratio forces a trace of degree p in the pencil, contrary to (14).
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -43007,11 +43049,25 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. No external review or formal verification.
 
+### JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND
+
+[Sheet degree strictly exceeds twice the larger reduced degree](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
+
+**Exact scope:** For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame with coprime total degree ratio p/q and p,q≥2, N≥2 max(p,q)+1. The double pencil excludes equality for two simple poles and for one double pole, including the latter case without assuming (9).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No external review or formal verification.
+
 ### JAC-PLANE-SIX-SHEET-EXCLUSION
 
 [Exclusion of six-sheet plane Keller maps by coupled slices](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md)
 
-**Exact scope:** No complex polynomial plane Keller map has generic field degree six. After reduction the ratio is 3/2. Odd genus excludes two groups and simultaneous leading-term cancellation excludes the single group. Together with the reduced ratio bound every counterexample has at least seven sheets.
+**Exact scope:** No complex polynomial plane Keller map has generic field degree six. This follows from the strict reduced ratio bound. A separate proof at ratio 3/2 uses odd genus for two groups and simultaneous leading-term cancellation for one group.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
