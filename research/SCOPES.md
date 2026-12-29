@@ -68658,7 +68658,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 350 open; 104 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 351 open; 104 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -69229,6 +69229,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
 
 **Authored scope assessment:** An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
+
+**Authored scope assessment:** For the 431 gluing, a cubic first parameter forces t = ±s for the second parameter. Together with the quadratic obstruction this requires both degrees at least four for a surjection to JD². The criterion for individual local density at all sufficiently large primes remains open as a construction problem.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -120414,6 +120416,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 replay of the parameter model, descent exclusions, orders, binary classes, lifted digits and ten exits. The geometric, rank, counting and local arguments are written proofs. No independent review or replay.
 
+### ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY
+
+[A cubic map to the 431 gluing curve determines the second map](arithmetic/HECKE_KUMMER_CUBIC.md)
+
+**Exact scope:** For s,t in Q(z) with deg s = 3, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. For two maps over Q to the original gluing curve D from a hyperelliptic curve, one of degree three, the Jacobian image lies in a graph in JD². The other degree is unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The (3,3) obstruction is a written proof. Internal PARI/GP 2.15.4 replay of the sextic, critical values and three residual cases in degrees six and seven at 11. Specialization and completeness are written arguments. No independent review or replay.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -123934,6 +123950,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL** (mathematical; open): Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR** (mathematical; open): Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO** (verification; open): Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.
+- **VERIFY-ARITH-HECKE-KUMMER-431-CUBIC** (verification; open): Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.
 
 Tracked obligations from the catalogue:
 
@@ -124212,6 +124229,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL — mathematical; open.** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR — mathematical; open.** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO — verification; open.** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](arithmetic/HECKE_KUMMER_TWISTS.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-CUBIC — verification; open.** [Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.](arithmetic/HECKE_KUMMER_CUBIC.md)
 
 ## Combinatorics
 

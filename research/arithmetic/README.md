@@ -3653,8 +3653,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full residual images and polarization types of the inert level-334 pair | Internal result | proved | [Source](HECKE_WATKINS_INERT.md) |
 | Simultaneous rank-two twists and local density at the split prime 12373 | Internal result | proved | [Source](HECKE_KUMMER_TWISTS.md) |
 | A parameter criterion for individual local density at large primes | Internal result | proved | [Source](HECKE_KUMMER_TWISTS.md) |
+| A cubic map to the 431 gluing curve determines the second map | Internal result | proved | [Source](HECKE_KUMMER_CUBIC.md) |
 
-**Computed obligations:** 352 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 353 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -3944,6 +3945,7 @@ Scope limits:
 - At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
 - Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
 - An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
+- For the 431 gluing, a cubic first parameter forces t = ±s for the second parameter. Together with the quadratic obstruction this requires both degrees at least four for a surjection to JD². The criterion for individual local density at all sufficiently large primes remains open as a construction problem.
 
 Tracked obligations (computed states):
 
@@ -4222,5 +4224,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL
 - **mathematical / open:** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR
 - **verification / open:** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](HECKE_KUMMER_TWISTS.md) — VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO
+- **verification / open:** [Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.](HECKE_KUMMER_CUBIC.md) — VERIFY-ARITH-HECKE-KUMMER-431-CUBIC
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

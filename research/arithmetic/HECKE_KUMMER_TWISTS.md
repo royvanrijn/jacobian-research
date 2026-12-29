@@ -24,7 +24,8 @@ at two, with the same external input as the
 The parameter curve is elliptic. The double cover carrying the four
 maps has genus seven and is **not hyperelliptic**. We give an obstruction
 to replacing the base by a rational line with one projection of degree
-two. We also give a sufficient condition for other individual primes
+two. The [cubic classification](HECKE_KUMMER_CUBIC.md) excludes degree
+three as well. We also give a sufficient condition for other individual primes
 and show precisely what a rational parametrization with primitive
 maps would imply. These results leave the all-large-prime prediction
 and simultaneous density in the full Brauer–Manin set open. No assertion
@@ -243,9 +244,11 @@ be the two residual points in the fibre, giving a nonconstant
 map of the \(z\)-line to (1). This is impossible by Riemann–Hurwitz.
 \(\square\)
 
-Degree one already forces the source to have genus two. The argument
-leaves degrees at least three on **both** maps, and leaves constructions
-of elliptic maps that do not factor in pairs through \(D\).
+Degree one already forces the source to have genus two. For a
+[cubic first parameter](HECKE_KUMMER_CUBIC.md), the only solutions are
+\(t=\pm s\), whatever the second degree. Thus both maps through \(D\)
+must have degree at least four for independence. The obstruction leaves
+open constructions of elliptic maps outside the paired gluing.
 
 ## The rational points of the parameter curve
 

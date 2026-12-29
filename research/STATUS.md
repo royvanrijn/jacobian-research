@@ -4654,7 +4654,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 352 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 353 unresolved; 106 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8303,6 +8303,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Full residual images and polarization types of the inert level-334 pair](arithmetic/HECKE_WATKINS_INERT.md) | proved | proved | The new orbits 334B and 334D with signs as specified in DK have common residual system of image SL₂(F₄), field Q(√5), polarization types (4,20) and (12,132), and m_f=80 and 1584. Each full length is two. Neither admits the equivariant adjoint section. |
 | [Simultaneous rank-two twists and local density at the split prime 12373](arithmetic/HECKE_KUMMER_TWISTS.md) | proved | proved | For the pair of conductors 431 and 228442499, infinitely many common quadratic twists have both rational ranks at least two. On each unit class at 12373 infinitely many also give density on both elliptic groups. The Kummer surface has individual local density there, including both ramified classes. Uses the accepted low-corank converse at two. The parameter is elliptic. |
 | [A parameter criterion for individual local density at large primes](arithmetic/HECKE_KUMMER_TWISTS.md) | proved | proved | For the 431 surface at each sufficiently large good prime, the elliptic parameter suffices if its rational image has reduction index at most √log p and contains the first formal group in its closure. Over the full finite parameter curve both reductions can be generated simultaneously on each non-anomalous row. A primitive hyperelliptic pair as specified would give individual density at every sufficiently large prime. Its existence and uniform parameter control remain open. |
+| [A cubic map to the 431 gluing curve determines the second map](arithmetic/HECKE_KUMMER_CUBIC.md) | proved | proved | For s,t in Q(z) with deg s = 3, F(x(s))/F(x(t)) is a nonzero square exactly for t = ±s. For two maps over Q to the original gluing curve D from a hyperelliptic curve, one of degree three, the Jacobian image lies in a graph in JD². The other degree is unrestricted. |
 
 Tracked obligations (computed states):
 
@@ -8581,6 +8582,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL
 - **mathematical / open:** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](arithmetic/HECKE_KUMMER_TWISTS.md) — GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR
 - **verification / open:** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](arithmetic/HECKE_KUMMER_TWISTS.md) — VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO
+- **verification / open:** [Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.](arithmetic/HECKE_KUMMER_CUBIC.md) — VERIFY-ARITH-HECKE-KUMMER-431-CUBIC
 
 ## Combinatorics
 
