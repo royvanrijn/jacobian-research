@@ -129225,7 +129225,7 @@ Tracked obligations from the catalogue:
 
 **Computed obligation progress:** 4 open.
 
-The order-52 result does not establish that these are the smallest counterexamples.
+Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
 The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 
@@ -129247,7 +129247,7 @@ At each length one span and finitely many signed prime sums suffice for consecut
 
 ### COMB-PETERSEN-52
 
-[Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
+[Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
 
 **Exact scope:** For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.
 
@@ -129257,7 +129257,21 @@ At each length one span and finitely many signed prime sums suffice for consecut
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Two internal C++20 implementations agreed on the region and partition counts and exact survivors for all eight joins. Both use the same odd-fibre reduction. External census through 34, external review, independent replay and formal verification remain separate.
+**Verification limits:** The drawings and House of Graphs records agree with both C++ inputs. All eight switches give three surviving partitions each. All 27,205,766 listed weak snarks through 34 passed the star test. Census completeness remains external.
+
+### COMB-PETERSEN-FOLDS
+
+[Odd-fibre colourings of larger Petersen counterexamples by smaller graphs](../unpublished/petersen-rigidity/main.tex)
+
+**Exact scope:** From either order-52 graph the construction of Goedgebeur et al. admits choices at 64, 68, 72 and every even order at least 76 with an odd-fibre colouring by a smaller connected bridgeless cubic graph. No classification of all choices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two local maps fix the ports. Exact checks give nontrivial fibre sizes 3, 3, 9 and eight threes. The written substitution argument gives the unbounded orders.
 
 ### COMB-CUTS-CODES
 

@@ -1,0 +1,395 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[hmargin=1.18in,vmargin=1.02in]{geometry}
+\usepackage{amssymb,booktabs,tikz}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Rigidity of the two Petersen colouring counterexamples of order 52},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Hb}{\mathcal H_b}
+\newcommand{\bd}{\partial}
+\title[Rigidity at order 52]{Rigidity of the two Petersen colouring\\
+counterexamples of order 52}
+\author{Roy van Rijn}
+\subjclass[2020]{05C15, 05C75, 05C85}
+\keywords{Petersen colouring, cubic graph, snark, edge colouring}
+\begin{document}
+\begin{abstract}
+Goedgebeur and coauthors asked whether their two counterexamples of
+order 52 to the Petersen Colouring Conjecture are colourable only by
+themselves among connected bridgeless cubic graphs. We prove that every
+such colouring is induced by an isomorphism. The census through order 34
+and a parity argument confine a possible obstruction to a connected set
+of at most 24 source vertices. An exhaustive search leaves three partitions
+per graph, each ruled out by two incompatible matchings. In the same
+authors' infinite construction we exhibit non-isomorphic colourings
+with odd fibres at orders 64, 68, 72 and every even order at least 76.
+\end{abstract}
+\maketitle
+
+\section{The question}
+
+A cubic graph $H$ \emph{colours} a cubic graph $G$ if there is a map
+$f:E(G)\to E(H)$ taking the three edges at each vertex bijectively
+onto a star (the three edges at a vertex) of $H$. We call $f$ an
+\emph{$H$-colouring} and its values \emph{labels}. Graphs are finite
+and loopless. Parallel edges are allowed and count as distinct labels.
+Write $P$ for the Petersen graph.
+
+Goedgebeur, Jooken, M\'a\v cajov\'a, Mattiolo, Mazzuoccolo and Ulyanov
+gave two graphs of order 52 without a $P$-colouring
+\cite[Theorem~6 and the switch following it]{G}. In \cite[\S5.4]{G}
+they ask if these graphs belong to the unique inclusion-minimal family
+$\Hb$ of connected bridgeless cubic graphs that together colour every
+connected bridgeless cubic graph. Throughout, families are taken up
+to isomorphism.
+
+\begin{theorem}\label{rigid}
+Let $G$ be either graph in Figures~6 and~8 of \cite{G}. For every
+connected bridgeless cubic graph $H$, each $H$-colouring of $G$ is
+induced by an isomorphism $G\to H$. In particular both graphs belong
+to $\Hb$.
+\end{theorem}
+
+Ma, Mattiolo, Steffen and Wolf \cite[Theorems~3.4, 3.7 and Corollary~3.8]{M}
+reduce the problem to excluding smaller targets. Explicitly, their
+Theorem~3.4 says that if no smaller 3-graph colours a class-two
+3-graph, then \emph{every} colouring by a connected 3-graph,
+of any order, induces an isomorphism on vertices and edges.
+Their 3-graphs
+are precisely the bridgeless cubic graphs, since the cut of an odd
+vertex set has odd size and either side of a bridge has odd order.
+Our sources are of class two (chromatic index greater than three), as a proper
+three-edge-colouring could be sent to a single star of $P$. A disconnected
+target for a connected source can be restricted to one component.
+
+The difficulty is that both ends of a source edge can use the same
+target star. We group vertices using each star into a fibre. In a
+smallest target all fibres will have odd size. A singleton fibre then
+fixes one crossing for each incident label. Consequently a connected
+cluster of larger fibres has a connected preimage with few exits.
+We can look for this preimage in $G$ without generating any targets.
+This leaves open the minimum order of a graph without a
+$P$-colouring.
+
+\section{Locating the larger fibres}
+
+Suppose there is a smaller connected bridgeless cubic target $H$ and
+choose one of least order. Since colourings compose, $H$ has no
+$P$-colouring. We may assume $H$ simple. Three parallel edges would
+give a three-edge-colourable component. If $x,y$ are joined twice,
+their other neighbours $u,v$ are distinct, since a common neighbour
+would have a bridge. Replace the piece by a new edge $uv$. Connectivity
+and bridgelessness persist, as cycles through the piece shorten to
+cycles through $uv$. The new graph colours $H$ by labelling $ux,yv$
+with $uv$, the two parallel edges with the other two labels at $u$,
+and all remaining edges with themselves. This contradicts minimality.
+
+We use the computational result of Brinkmann, Goedgebeur, H\"agglund
+and Markstr\"om \cite[Observation~8.3]{B} through order 34. Hence
+\begin{equation}\label{range}
+                    36\le |V(H)|\le 50 .
+\end{equation}
+Only the weak-snark census is needed. To recall the reduction, a
+least counterexample has no two-edge cut. Otherwise close each
+shore with an edge, colour the two smaller bridgeless cubic graphs
+by $P$, and match the new edge labels by an automorphism. The two
+cut edges have distinct ends on each shore, since a shared end would
+give a bridge. Similarly, for a nontrivial three-edge cut, contract
+each shore in turn and match the ordered stars of the new vertices.
+In both constructions every remaining edge stays on a cycle, by
+shortening a cycle across the cut. The required symmetries follow
+by representing $P$ on the two-subsets of a five-set with disjointness
+as adjacency. Permutations act transitively on vertices and the
+stabilizer permutes the three neighbours arbitrarily. Thus a least
+counterexample is cyclically four-edge-connected and triangle-free
+(a triangle would give such a cut, apart from the colourable $K_4$).
+Being uncolourable with three colours, it is a weak snark in the sense of \cite[\S2]{B}. The separate assertion
+for snarks of order 36 is unnecessary.
+
+Fix an $H$-colouring $f$ of $G$. Since the stars of $H$ are distinct, $f$ induces a map $h:V(G)\to V(H)$.
+Write $F_x=h^{-1}(x)$ and $m_x=|F_x|$. For $xy\in E(H)$, the edges
+between $F_x$ and $F_y$ all have label $xy$ and form a matching.
+Call these edges \emph{crossings}. If there are $c_{xy}$ of them, counting at $F_x$ gives
+\begin{equation}\label{parity}
+ m_x=c_{xy}+2|\{e\in E(G[F_x]):f(e)=xy\}|.
+\end{equation}
+Thus $m_x\equiv m_y\pmod 2$ and all sizes have the same parity.
+
+If the sizes are even, at most 26 stars are used. Contract the nonempty
+set of unused vertices to one vertex and lift pairs of edges there
+as in \cite[Theorem~3.3 and proof of Theorem~3.4, Claim~1]{M}.
+This gives a connected 3-graph on the used vertices and at most one
+additional vertex. Each lift replaces two edges to distinct neighbours
+by the edge joining them. Give both old labels this new value. The
+stars at used vertices stay bijective since no lift identifies two
+edges at the same neighbour. Edges between unused vertices were
+never labels. This would give a target of order at most 27,
+contradicting minimality and \eqref{range}.
+
+It follows that every $m_x$ is odd and every $c_{xy}$ is positive
+and odd. Put
+\[
+  a=\sum_{x\in V(H)}(m_x-1)/2=(52-|V(H)|)/2,\qquad 1\le a\le8 .
+\]
+In particular there are both singleton and larger fibres.
+
+\begin{lemma}\label{region}
+For an odd-fibre colouring between connected cubic graphs with simple
+target, suppose some fibre is a singleton. Let $D$ be a component of the subgraph
+induced by the target vertices with $m_x\ge3$ and put
+$S=h^{-1}(V(D))$. Then $G[S]$ is connected. With $d=|V(D)|$,
+$n=|S|$, $b=|\bd_G S|$ and $a=\sum_x(m_x-1)/2$, we have
+\[
+  1\le d\le a,\qquad 3d\le n\le d+2a,\qquad
+  1\le b\le d+2,\qquad n\equiv b\equiv d\pmod2 .
+\]
+\end{lemma}
+
+\begin{proof}
+Every edge leaving $D$ goes to a singleton fibre, so has exactly
+one crossing by \eqref{parity}. In particular $b=|\bd_H V(D)|$.
+Take a component $U$ of $G[S]$. For each internal edge of $D$,
+the count \eqref{parity} applies within $U$, since none of its
+crossings or internal labelled edges can join different components.
+Thus $|U\cap F_x|$ has common parity over $x\in V(D)$. As $S$ is
+proper, $U$ has an exit. Counting its label in $U$ gives odd parity.
+Now every exit label must occur on a crossing out of $U$. Each has
+only one crossing in all of $G$, so there is only one component.
+The size bounds follow by counting excess pairs, and the cut bounds
+follow from $b=3d-2|E(D)|$ and $|E(D)|\ge d-1$.
+\end{proof}
+
+\section{The finite calculation}
+
+\paragraph{Reading the two drawings.}
+Orient each arm as the upper arm in Figure~6 of \cite{G}, with its
+outer end at the top. In each of the two squares $W$ join consecutive vertices around
+the perimeter and opposite side midpoints across the square. The crossing of the two crossbars is unmarked. Use the local
+numbers
+\[
+\begin{array}{ccc}
+ 2&1&0\\ 7&&5\\4&6&3
+\end{array}
+\quad\text{(outer)},\qquad
+\begin{array}{ccc}
+ 10&9&8\\15&&13\\12&14&11
+\end{array}
+\quad\text{(inner)} .
+\]
+Join $4$ directly to $10$ and join $3$ to $8$ through $16$. Use offsets $0,17,34$
+in clockwise order, joining each $16$ to the common vertex $51$.
+From each arm join $(0,11)$ to $(2,12)$ in the next arm in that
+order. For Figure~8 reverse just the pairing from the second arm
+to the third. The resulting graphs have diameters 8 and 7 respectively
+and correspond to House of Graphs entries 57278 and 57244
+\cite[p.~12, footnote~2]{G}. The supplement gives the vertex
+permutations.
+
+\paragraph{Search.}
+Apply Lemma~\ref{region} with $a\le8$. Enumerate connected $S$
+with $n\le24$ and each $d$ allowed by the displayed bounds using
+$a=8$. Partition $S$ into $d$ parts of odd size at least three.
+Individual parts may be disconnected. Test the following conditions.
+\begin{enumerate}
+\item Every vertex outside a part has at most one neighbour in it.
+Between adjacent parts the number of edges is odd.
+\item For each part, the number of adjacent parts plus the number
+of edges from it to $V(G)\setminus S$ is three.
+\end{enumerate}
+Indeed, crossings for each label form a matching, and simplicity
+allows just one label between two fibres. Each exit gives a distinct label, and equation \eqref{parity} ensures all three labels occur.
+
+For each part and each of its three labels, delete the vertices
+incident with crossings of that label from the part. The remaining
+vertices must admit a perfect matching of internal edges with that
+label. Reject the partition if any such remainder has an isolated
+vertex. Table~\ref{counts} gives the exhaustive counts.
+
+\begin{table}[ht]
+\caption{Connected sets and surviving partitions. The last two columns
+apply separately to each graph.}\label{counts}
+\centering
+\begin{tabular}{rrrrr}
+\toprule
+$d$ & Sets, Fig.~6 & Sets, Fig.~8 & After (1)--(2) & After isolation test\\
+\midrule
+1 &0&0&0&0\\
+2 &6&6&24&0\\
+3 &27&27&36&3\\
+4 &48&48&144&0\\
+5 &291&279&0&0\\
+6 &930&744&0&0\\
+7 &3136&2298&0&0\\
+8 &7586&5712&0&0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Reproducing the enumeration.}
+Fix the least vertex of $S$, forbidding smaller vertices. At each
+step take the least undecided neighbour of the current set. Include
+it or permanently forbid it. Test the set at its creation and after
+each inclusion. A connected proper prefix of a desired set always
+has a neighbour in the rest of that set, so this gives each connected
+set once. Stop growing at size 24 or when more than ten edges already
+meet the forbidden set from inside.
+
+For each eligible $d$, list candidate parts of odd size from 3 to
+$n-3(d-1)$ satisfying the neighbour condition. If a part of size $m$
+has $3-t$ exits, require $0\le t<d$ and between $t$ and $tm$ neighbours
+in the rest of $S$, by the matching property. Branch on the part
+containing a fixed uncovered vertex. Check odd crossing counts between
+chosen parts. If a chosen part has $z$ uncovered neighbours and $w$
+parts remain, it can gain between $\min(1,z)$ and $\min(z,w)$
+adjacent parts. Discard a branch if this interval cannot give the
+required degree. At completion the interval is exact.
+
+A second enumeration
+decides membership in vertex order and assigns part numbers in order
+of first occurrence. Both give exactly the same surviving partitions.
+
+\paragraph{The conflict.}
+The three survivors are exactly the three individual arms, each with parts
+\[
+ A=\{0,1,2\},\qquad B=\{11,12,14\},\qquad
+ C=\{3,4,5,6,7,8,9,10,13,15,16\}.
+\]
+In $C$ the label leading to the centre requires a matching after
+deleting $16$. The two pentagons $(3,5,7,4,6)$ and $(8,9,10,15,13)$
+are then joined only by $4\!-\!10$. As both have odd order, that edge
+is forced. For the label leading to $A$ delete $5,6,7$ instead.
+Now $4$ has only neighbour $10$, forcing the same edge a second time.
+The two labels are distinct. This contradiction proves
+Theorem~\ref{rigid}.
+
+\section{Odd fibres in the infinite construction}
+
+In \cite[Figure~9 and Theorem~8]{G}, a square $W$ with its four incident external edges is replaced by one
+of four poles $M_1,\ldots,M_4$, then further copies of $W$ may be
+replaced by $M_1$. Each replacement preserves the set of ordered
+boundary labels for $P$-colourings \cite[Lemma~7]{G}. For a colouring back to the smaller graph it suffices to label
+the replacement by edges of $W$, fixing its four ports individually.
+We call such a map a fold onto $W$.
+
+\begin{proposition}\label{folds}
+Starting with either graph of order 52, the construction admits
+choices at orders $64,68,72$ and every even order at least $76$
+for which a smaller connected bridgeless cubic graph colours the
+result with all fibres odd.
+\end{proposition}
+
+\begin{proof}
+Use the orientation of Figure~9 of \cite{G}. Number a square clockwise
+from its upper left corner by $0,\ldots,7$, with ports $i_1,i_2,o_1,o_2$
+at $6,0,2,4$. A port denotes the edge to the exterior. We describe
+two replacements that can be coloured back to $W$. Keep the exterior
+fixed in each case.
+
+\smallskip
+\noindent\textit{Two successive $M_1$ replacements.}
+The first gives two squares side by side, joined in the two rows,
+with the right ports interchanged. Replace the right square in the
+same orientation. The two interchanges cancel, leaving three squares
+in a row with the original external order. Map the first and third
+identically to $W$ and reflect the middle one left to right. At
+each join the two facing corners correspond to the same corner of
+$W$. Give the joining edge its port label. Every star is now correct
+and each vertex of $W$ has three preimages.
+
+\smallskip
+\noindent\textit{One $M_3$ replacement.}
+Keep the left square fixed as in Figure~\ref{diagram}. The upper and lower paths from it to
+the right square each have two intermediate vertices. On the upper
+path use, in order, the labels $o_1,12,23$, writing $ij$ for the
+edge between $i$ and $j$ in $W$. The first intermediate vertex also
+joins the bottom right corner of the right square with label $23$,
+and the second carries the external port $o_1$. On the lower path
+use $o_2,45,34$, with the extra edge to the top right corner labelled
+$34$ and the external port labelled $o_2$.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=8mm,y=8mm,every node/.style={font=\small},
+  lab/.style={fill=white,inner sep=1.1pt,text=ink}]
+% Left W in the target numbering, right W with all stars mapped to 3.
+\foreach \x in {0,7}{
+ \draw (\x,0) rectangle ++(2,2);
+ \draw (\x,1)--++(2,0) (\x+1,0)--++(0,2);
+ \foreach \i/\j in {0/0,0/1,0/2,1/0,1/2,2/0,2/1,2/2}
+    \fill (\x+\i,\j) circle (1.65pt);
+}
+\foreach \x/\y/\n/\pos in {0/2/0/above,1/2/1/above,2/2/2/above,2/1/3/right,
+                            2/0/4/below,1/0/5/below,0/0/6/below,0/1/7/left}
+    \node[\pos] at (\x,\y) {$\n$};
+\draw (0,0)--++(-.7,0) node[left] {$i_1$}
+      (0,2)--++(-.7,0) node[left] {$i_2$};
+\draw (2,2)--node[lab]{$o_1$}(3.5,2)--node[lab]{$12$}(5.4,2)--node[lab]{$23$}(7,2)
+      (2,0)--node[lab]{$o_2$}(3.5,0)--node[lab]{$45$}(5.4,0)--node[lab]{$34$}(7,0);
+\draw (5.4,2)--++(0,.56) node[right]{$o_1$}
+      (5.4,0)--++(0,-.56) node[right]{$o_2$};
+\draw (3.5,2) .. controls (5,4.4) and (11.7,3.8) .. node[lab,pos=.72]{$23$}(9,0);
+\draw[preaction={draw=white,line width=2.4pt}]
+      (3.5,0) .. controls (5,-2.4) and (11.7,-1.8) .. node[lab,pos=.72]{$34$}(9,2);
+\fill (9,2) circle (1.65pt);
+\foreach \x in {3.5,5.4} \foreach \y in {0,2} \fill (\x,\y) circle (1.65pt);
+\end{tikzpicture}
+\caption{A fold of $M_3$. The left square gives the target numbering.
+The labels on the connecting edges send the two upper intermediate
+vertices to $2$ and the two lower ones to $4$. All eight vertices on
+the right use the star at $3$.}\label{diagram}
+\end{figure}
+
+The upper left and lower right corners of the right square receive $23$ and the
+other two receive $34$. Send every vertex of this square to the star
+at $3$. In clockwise order from the upper left corner give the rim
+the labels
+\[
+             34,\ 37,\ 23,\ 37,\ 34,\ 37,\ 23,\ 37 .
+\]
+Give the vertical crossbar $23$ and the horizontal one $34$.
+Each star uses all three labels. The fibres of $2,4,3$ have sizes
+$3,3,9$ respectively and all others are singletons.
+
+The first construction adds 16 vertices. Apply it to the original
+graph or to a member of any even order at least 60 containing $W$,
+as supplied by \cite[Theorem~8]{G}. This gives order 68 and all
+even orders at least 76. The second adds 12 vertices, giving 64.
+For 72, also replace a disjoint original square by $M_1$ in both
+source and target. The two disjoint replacements commute, so the
+source is obtained by $M_3$ followed by $M_1$ as required.
+\end{proof}
+
+The triple square attains $d=a=8$ and $n=24$ in
+Lemma~\ref{region}. Thus even the size bounds used at order 52
+permit an actual colouring on a larger source. The proposition makes
+no assertion about all choices at a given order.
+
+\paragraph{Computational evidence.}
+The supplement includes both enumerations, the graph identifications,
+and a check of the four-pole boundary sets. It also finds and checks
+a $P$-colouring on each of the $27\,205\,766$ weak snarks listed
+through order 34 in the House of Graphs census \cite[Table~2]{B}.
+Completeness of the census remains an external input.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+\bibitem{B} G. Brinkmann, J. Goedgebeur, J. H\"agglund and K. Markstr\"om,
+\emph{Generation and properties of snarks}, J. Combin. Theory Ser. B
+\textbf{103} (2013), 468--488. \href{https://arxiv.org/abs/1206.6690v3}{arXiv:1206.6690v3}.
+\bibitem{G} J. Goedgebeur, J. Jooken, E. M\'a\v cajov\'a, D. Mattiolo,
+G. Mazzuoccolo and N. Ulyanov, \emph{Disproving the Petersen Coloring
+Conjecture: Theoretical Analysis and an Infinite Family of Counterexamples},
+\href{https://arxiv.org/abs/2608.10028v4}{arXiv:2608.10028v4} (2026).
+\bibitem{M} Y. Ma, D. Mattiolo, E. Steffen and I. H. Wolf,
+\emph{Sets of $r$-graphs that color all $r$-graphs},
+Combinatorica \textbf{45} (2025), Article~16.
+Numbering from \href{https://arxiv.org/abs/2305.08619v1}{arXiv:2305.08619v1}.
+\end{thebibliography}
+\end{document}

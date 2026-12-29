@@ -191407,7 +191407,7 @@
       "title": "Combinatorics",
       "readme": "combinatorics/README.md",
       "summary": "Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.",
-      "status": "The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.",
+      "status": "Both order-52 Petersen counterexamples admit only isomorphisms as colourings by connected bridgeless cubic targets. The short paper includes nonrigid examples in the infinite construction. Figure reconstructions, two searches and colourings of all listed weak snarks through order 34 were checked internally. Census completeness remains external.",
       "results": [
         {
           "checker": "combinatorics/replay/check_petersen_52.cpp",
@@ -191417,22 +191417,89 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "canonical_source": "combinatorics/PETERSEN_52.md",
+          "canonical_source": "../unpublished/petersen-rigidity/main.tex",
           "state": "proved",
           "evidence": [
             "combinatorics/replay/check_petersen_52.cpp",
-            "combinatorics/replay/check_petersen_words.cpp"
+            "combinatorics/replay/check_petersen_words.cpp",
+            "combinatorics/replay/check_petersen_figures.py",
+            "combinatorics/replay/check_petersen_census.cpp",
+            "combinatorics/replay/replay_petersen_census.sh",
+            "combinatorics/replay/check_petersen_poles.py"
           ],
           "id": "COMB-PETERSEN-52",
           "title": "Rigidity of the two Petersen counterexamples of order 52",
           "scope": "For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.",
           "proof_type": "written+exact_certificate",
-          "verification_note": "Two internal C++20 implementations agreed on the region and partition counts and exact survivors for all eight joins. Both use the same odd-fibre reduction. External census through 34, external review, independent replay and formal verification remain separate.",
+          "verification_note": "The drawings and House of Graphs records agree with both C++ inputs. All eight switches give three surviving partitions each. All 27,205,766 listed weak snarks through 34 passed the star test. Census completeness remains external.",
           "sources": [
             {
               "path": "combinatorics/PETERSEN_52.md",
-              "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
+              "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
               "locator": "Theorem (The two graphs of order 52)."
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
+              "locator": "rigid"
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
+              "locator": "region"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_petersen_words.cpp",
+              "sha256": "45294ecfafd2ed5301c0f11c4174e6a8826f3470a4e745523d4bdbd7bc8996f0"
+            },
+            {
+              "path": "combinatorics/replay/check_petersen_figures.py",
+              "sha256": "88b8257c5ec461c5d4e1ed65adb8ffa2e7809d74a5e1b0e1ba302c92d3d4bc00"
+            },
+            {
+              "path": "combinatorics/replay/check_petersen_census.cpp",
+              "sha256": "83b7f1f8a89e2bbb048956ef0eb9b5ac083db57de53632d2ec48ce455b66335a"
+            },
+            {
+              "path": "combinatorics/replay/replay_petersen_census.sh",
+              "sha256": "652c34ce197064535e8525dfc52b61a1f871aec21964b8950090a62a54682df5"
+            },
+            {
+              "path": "combinatorics/replay/check_petersen_poles.py",
+              "sha256": "fb02a596cdaa0ff8b4a3f94116c441bd5ee9dfb2c4a9e67a59822098178c1f60"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_petersen_poles.py",
+          "artifact_hash": "sha256:fb02a596cdaa0ff8b4a3f94116c441bd5ee9dfb2c4a9e67a59822098178c1f60",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "../unpublished/petersen-rigidity/main.tex",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_petersen_poles.py"
+          ],
+          "id": "COMB-PETERSEN-FOLDS",
+          "title": "Odd-fibre colourings of larger Petersen counterexamples by smaller graphs",
+          "scope": "From either order-52 graph the construction of Goedgebeur et al. admits choices at 64, 68, 72 and every even order at least 76 with an odd-fibre colouring by a smaller connected bridgeless cubic graph. No classification of all choices.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The two local maps fix the ports. Exact checks give nontrivial fibre sizes 3, 3, 9 and eight threes. The written substitution argument gives the unbounded orders.",
+          "sources": [
+            {
+              "path": "combinatorics/PETERSEN_52.md",
+              "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+              "locator": "Proposition (Nonrigid replacements)."
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
+              "locator": "folds"
             }
           ]
         },
@@ -194694,7 +194761,7 @@
         "GAP-COMB-THETA-CONSECUTIVE"
       ],
       "scope_notes": [
-        "The order-52 result does not establish that these are the smallest counterexamples.",
+        "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
         "The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.",
         "The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.",
         "For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.",
@@ -518986,7 +519053,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
+            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
             "locator": "Reduction to odd fibres"
           }
         ],
@@ -518995,7 +519062,7 @@
       {
         "id": "EXT-COMB-PETERSEN-CENSUS",
         "title": "Petersen colourings through order 34",
-        "scope": "Every bridgeless cubic graph of order at most 34 admits a Petersen colouring. External computational input.",
+        "scope": "Every bridgeless cubic graph of order at most 34 admits a Petersen colouring. Observation 8.3 is imported. Colourings were rechecked on the lists, whose completeness is external.",
         "topic": "combinatorics",
         "kind": "source",
         "status": "proved",
@@ -519004,8 +519071,8 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
-            "locator": "Reduction to odd fibres"
+            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "locator": "Census through order 34"
           }
         ],
         "evidence_type": "external_theorem"
@@ -519022,7 +519089,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
+            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
             "locator": "Reduction to odd fibres"
           }
         ],
@@ -519031,7 +519098,7 @@
       {
         "id": "SRC-COMB-PETERSEN-52",
         "title": "Connected vertex regions on the two graphs of order 52",
-        "scope": "Generate all eight switch choices and enumerate connected regions and odd partitions subject to the stated order, boundary, degree and matching conditions. Only three named single-block partitions on each graph pass the isolate test.",
+        "scope": "Identify Figures 6 and 8 with the two C++ inputs and check the ordered pole traces. For all eight join masks only the three stated single-arm partitions survive the region search and isolation test.",
         "topic": "combinatorics",
         "kind": "source",
         "status": "proved",
@@ -519047,6 +519114,16 @@
             "path": "combinatorics/replay/check_petersen_words.cpp",
             "sha256": "45294ecfafd2ed5301c0f11c4174e6a8826f3470a4e745523d4bdbd7bc8996f0",
             "locator": "Numerical cut scan and restricted growth words for all eight joins"
+          },
+          {
+            "path": "combinatorics/replay/check_petersen_figures.py",
+            "sha256": "88b8257c5ec461c5d4e1ed65adb8ffa2e7809d74a5e1b0e1ba302c92d3d4bc00",
+            "locator": "Figures 6–8, both graph constructors and graph6 permutations"
+          },
+          {
+            "path": "combinatorics/replay/check_petersen_poles.py",
+            "sha256": "fb02a596cdaa0ff8b4a3f94116c441bd5ee9dfb2c4a9e67a59822098178c1f60",
+            "locator": "check_blocks and ordered boundary traces"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -564049,6 +564126,42 @@
             "locator": "Enumeration of symmetric boundary columns before restriction, not the rank"
           }
         ]
+      },
+      {
+        "id": "EXT-COMB-PETERSEN-FAMILY",
+        "title": "Four-pole replacements in the Petersen counterexample construction",
+        "scope": "Figure 9, Lemma 7 and Theorem 8 of Goedgebeur et al. give the ordered replacements and connected bridgeless counterexamples containing W at all even orders from 60.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PETERSEN_52.md",
+            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "locator": "Odd fibres in the infinite construction"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-COMB-PETERSEN-FOLDS",
+        "title": "Two port-preserving colourings onto the Petersen four-pole",
+        "scope": "M3 and the row obtained from two aligned M1 replacements each map onto W preserving every external label. The extra fibres have odd sizes.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_petersen_poles.py",
+            "sha256": "fb02a596cdaa0ff8b4a3f94116c441bd5ee9dfb2c4a9e67a59822098178c1f60",
+            "locator": "check_fold and its explicit edge labels"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -831902,7 +832015,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PETERSEN_52.md",
-          "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
+          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
           "locator": "Theorem (The two graphs of order 52)."
         }
       },
@@ -869138,6 +869251,22 @@
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
           "sha256": "2f3f7bf9d5b061aeda559c084055f3c7c09e178300093866615b40eb06381908",
           "locator": "UP5, (17)–(19), divisor descent and the duality argument for (16)"
+        }
+      },
+      {
+        "id": "RULE-COMB-PETERSEN-FOLDS",
+        "premises": [
+          "EXT-COMB-PETERSEN-EXAMPLES",
+          "EXT-COMB-PETERSEN-FAMILY",
+          "SRC-COMB-PETERSEN-FOLDS"
+        ],
+        "conclusion": "COMB-PETERSEN-FOLDS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PETERSEN_52.md",
+          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+          "locator": "Proposition (Nonrigid replacements)."
         }
       }
     ],
@@ -1000177,14 +1000306,17 @@
           "id": "REF-COMB-PETERSEN-EXAMPLES",
           "title": "Disproving the Petersen Coloring Conjecture: Theoretical Analysis and an Infinite Family of Counterexamples",
           "title_status": "source_title",
-          "citation": "J. Goedgebeur, J. Jooken, E. Máčajová, D. Mattiolo, G. Mazzuoccolo and N. Ulyanov, arXiv:2608.10028v4, §§2–3 and 5.4.",
+          "citation": "J. Goedgebeur, J. Jooken, E. Máčajová, D. Mattiolo, G. Mazzuoccolo and N. Ulyanov, arXiv:2608.10028v4, §§2–4 and 5.4.",
           "identifiers": {
             "arxiv": "2608.10028"
           },
           "urls": [
             "https://arxiv.org/pdf/2608.10028v4#page=8",
             "https://arxiv.org/pdf/2608.10028v4#page=10",
-            "https://arxiv.org/pdf/2608.10028v4#page=14"
+            "https://arxiv.org/pdf/2608.10028v4#page=14",
+            "https://arxiv.org/abs/2608.10028v4",
+            "https://arxiv.org/pdf/2608.10028v4",
+            "https://arxiv.org/pdf/2608.10028v4#page=11"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -1000212,10 +1000344,19 @@
               "nodes": [
                 "EXT-COMB-PETERSEN-EXAMPLES"
               ]
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "locator": "bibitem G",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-PETERSEN-EXAMPLES",
+                "EXT-COMB-PETERSEN-FAMILY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the port conventions, construction, Theorem 6, the paragraph after its proof on the switched join and the question in §5.4."
+          "verification_basis": "Read §§2–4 and 5.4. Reconstructed Figures 6–8 from the vector strokes and checked the switch. Verified ordered traces on Figure 9, Lemma 7 and the three-block obstruction of Theorem 6. Theorem 8 supplies the unbounded construction."
         },
         {
           "id": "REF-COMB-PETERSEN-CENSUS",
@@ -1000226,14 +1000367,23 @@
             "arxiv": "1206.6690"
           },
           "urls": [
-            "https://arxiv.org/pdf/1206.6690#page=25"
+            "https://arxiv.org/pdf/1206.6690#page=25",
+            "https://arxiv.org/abs/1206.6690v3"
           ],
           "local_sources": [],
           "resource_type": "paper",
           "uses": [
             {
               "path": "combinatorics/PETERSEN_52.md",
-              "locator": "Reduction to odd fibres",
+              "locator": "Census through order 34",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-PETERSEN-CENSUS"
+              ]
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "locator": "bibitem B",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-COMB-PETERSEN-CENSUS"
@@ -1000241,7 +1000391,7 @@
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read Conjecture 8.1 and Observation 8.3. Only the unrestricted bound through 34 is used. No regeneration of that census."
+          "verification_basis": "Read §§2–4, Table 2 and Observation 8.3 in v3. Applied only through 34. Rechecked Petersen colourings on all listed graphs, without regenerating the census."
         },
         {
           "id": "REF-COMB-PETERSEN-MINIMAL",
@@ -1000252,7 +1000402,8 @@
             "arxiv": "2305.08619"
           },
           "urls": [
-            "https://arxiv.org/pdf/2305.08619#page=12"
+            "https://arxiv.org/pdf/2305.08619#page=12",
+            "https://arxiv.org/abs/2305.08619v1"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -1000264,10 +1000415,18 @@
               "nodes": [
                 "EXT-COMB-PETERSEN-MINIMAL"
               ]
+            },
+            {
+              "path": "../unpublished/petersen-rigidity/main.tex",
+              "locator": "bibitem M",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-PETERSEN-MINIMAL"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the splitting counts in Theorem 3.3, their use at unused stars in Claim 1 of Theorem 3.4, and the isomorphism and family conclusions. Apply with r = 3."
+          "verification_basis": "Read Lemma 3.2 and the proof of Theorem 3.3, the unused-star construction and map conclusion in Theorem 3.4, Theorem 3.7 and Corollary 3.8. Applied to connected class-two 3-graphs."
         },
         {
           "id": "REF-COMB-PENTAD-DEFECTS",
@@ -1019611,6 +1019770,40 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-PETERSEN-HOG",
+          "title": "House of Graphs",
+          "title_status": "source_title",
+          "citation": "House of Graphs, entries 57278 and 57244 and the weak-snark lists through order 34, accessed 2026-12-29.",
+          "identifiers": {},
+          "urls": [
+            "https://houseofgraphs.org/graphs/57278",
+            "https://houseofgraphs.org/graphs/57244",
+            "https://houseofgraphs.org/meta-directory/snarks"
+          ],
+          "local_sources": [],
+          "resource_type": "database",
+          "uses": [
+            {
+              "path": "combinatorics/PETERSEN_52.md",
+              "locator": "Identifying the published graphs",
+              "role": "mathematical_input",
+              "nodes": [
+                "SRC-COMB-PETERSEN-52"
+              ]
+            },
+            {
+              "path": "combinatorics/PETERSEN_52.md",
+              "locator": "Census through order 34",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-PETERSEN-CENSUS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the two canonical graph6 records by explicit permutations. Tested all ten nonempty files, pinned by SHA-256 in the driver."
         }
       ],
       "internal_citations": [
@@ -1038161,14 +1038354,16 @@
             "ARITH-HECKE-WATKINS-RANK",
             "ARITH-COMPACT-TYPE-GORENSTEIN",
             "ARITH-CONTI-GRAF-LOCAL",
-            "ARITH-FROBENIUS-TRACE-DENSITY"
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "e540f63c79cfbb4e76268c5fd220b79ebdb4a02fafd4c2fff6fe1f16d6d3396d",
+          "sha256": "b78f139dea6747da5cf43c14ff80935ddaf9643be8ac11f986bd3a3dd7c30027",
           "unmapped_statements": []
         },
         {
@@ -1364255,19 +1364450,22 @@
         },
         {
           "path": "combinatorics/PETERSEN_52.md",
-          "sha256": "7746101ab05e74eb22d94b60e5a8d396449c00ff3e39383f3ff6dd76aef55923",
+          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
           "role": "evidence",
           "claims": [
-            "COMB-PETERSEN-52"
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
           ],
           "dependencies": [
             "SRC-COMB-PETERSEN-52",
             "EXT-COMB-PETERSEN-EXAMPLES",
             "EXT-COMB-PETERSEN-CENSUS",
-            "EXT-COMB-PETERSEN-MINIMAL"
+            "EXT-COMB-PETERSEN-MINIMAL",
+            "SRC-COMB-PETERSEN-FOLDS",
+            "EXT-COMB-PETERSEN-FAMILY"
           ],
           "gaps": [],
-          "explanation": "The two Petersen counterexamples of order 52 admit only isomorphisms from their star colourings by connected bridgeless cubic graphs. A local census and a forced matching conflict exclude the smaller targets.",
+          "explanation": "Rigidity by a connected region search and a matching conflict. Includes input certificates, census replay and two folds in the infinite construction.",
           "statements": [
             {
               "locator": "Theorem (The two graphs of order 52).",
@@ -1364276,6 +1364474,16 @@
               "title": "Theorem (The two graphs of order 52).",
               "nodes": [
                 "COMB-PETERSEN-52"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Nonrigid replacements).",
+              "kind": "proposition",
+              "line": 330,
+              "title": "Proposition (Nonrigid replacements).",
+              "nodes": [
+                "COMB-PETERSEN-FOLDS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1398799,6 +1399007,147 @@
             "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD"
           ],
           "explanation": "Generates the symmetric nonseparating columns before the two-node pullback. Includes graph and symmetry controls. No intersection matrix or nonvanishing check.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_petersen_figures.py",
+          "sha256": "88b8257c5ec461c5d4e1ed65adb8ffa2e7809d74a5e1b0e1ba302c92d3d4bc00",
+          "role": "evidence",
+          "claims": [
+            "COMB-PETERSEN-52"
+          ],
+          "dependencies": [
+            "SRC-COMB-PETERSEN-52"
+          ],
+          "gaps": [],
+          "explanation": "Vector stroke extraction, two explicit graph6 permutations and edge comparisons with both C++ inputs.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_petersen_census.cpp",
+          "sha256": "83b7f1f8a89e2bbb048956ef0eb9b5ac083db57de53632d2ec48ce455b66335a",
+          "role": "evidence",
+          "claims": [
+            "COMB-PETERSEN-52"
+          ],
+          "dependencies": [
+            "EXT-COMB-PETERSEN-CENSUS"
+          ],
+          "gaps": [],
+          "explanation": "Positive Petersen-colouring witnesses on all listed weak snarks through 34, with corruption controls. List completeness is external.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_petersen_poles.py",
+          "sha256": "fb02a596cdaa0ff8b4a3f94116c441bd5ee9dfb2c4a9e67a59822098178c1f60",
+          "role": "evidence",
+          "claims": [
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
+          ],
+          "dependencies": [
+            "SRC-COMB-PETERSEN-52",
+            "SRC-COMB-PETERSEN-FOLDS"
+          ],
+          "gaps": [],
+          "explanation": "Ordered traces, cyclic obstruction and direct local star checks of two port-preserving maps.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/petersen-rigidity/main.tex",
+          "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
+          "role": "manuscript",
+          "claims": [
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
+          ],
+          "dependencies": [
+            "SRC-COMB-PETERSEN-52",
+            "EXT-COMB-PETERSEN-EXAMPLES",
+            "EXT-COMB-PETERSEN-CENSUS",
+            "EXT-COMB-PETERSEN-MINIMAL",
+            "SRC-COMB-PETERSEN-FOLDS",
+            "EXT-COMB-PETERSEN-FAMILY"
+          ],
+          "gaps": [],
+          "explanation": "Theorem 1 on order 52, connected region lemma and Proposition 3 on selected larger examples.",
+          "statements": [
+            {
+              "locator": "rigid",
+              "kind": "theorem",
+              "line": 50,
+              "title": "rigid",
+              "nodes": [
+                "COMB-PETERSEN-52"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "region",
+              "kind": "lemma",
+              "line": 140,
+              "title": "region",
+              "nodes": [
+                "COMB-PETERSEN-52"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "folds",
+              "kind": "proposition",
+              "line": 278,
+              "title": "folds",
+              "nodes": [
+                "COMB-PETERSEN-FOLDS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/petersen-rigidity/petersen-rigidity.pdf",
+          "sha256": "7580116d8e516a679b3b5c50458812625050e6c8dda895775035a0530463f538",
+          "role": "manuscript",
+          "claims": [
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
+          ],
+          "dependencies": [
+            "SRC-COMB-PETERSEN-52",
+            "EXT-COMB-PETERSEN-EXAMPLES",
+            "EXT-COMB-PETERSEN-CENSUS",
+            "EXT-COMB-PETERSEN-MINIMAL",
+            "SRC-COMB-PETERSEN-FOLDS",
+            "EXT-COMB-PETERSEN-FAMILY"
+          ],
+          "gaps": [],
+          "explanation": "Five-page review edition with the region counts and the M3 diagram.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/petersen-rigidity/README.md",
+          "sha256": "544bc46ac707cee4706d396093c82d3341094316a3808368a903c2a2f9780372",
+          "role": "documentation",
+          "claims": [
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Build, scope, source comparison and isolated PDF reading.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/petersen-rigidity/metadata.json",
+          "sha256": "ab845bd091658ca21b930510da660338e801959a2672973c487851c5a46dd562",
+          "role": "documentation",
+          "claims": [
+            "COMB-PETERSEN-52",
+            "COMB-PETERSEN-FOLDS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Edition hashes, verification scope and remaining specialist review.",
           "statements": []
         }
       ]

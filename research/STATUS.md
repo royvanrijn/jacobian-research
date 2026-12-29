@@ -8997,7 +8997,7 @@ Tracked obligations (computed states):
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
+**Authored assessment:** Both order-52 Petersen counterexamples admit only isomorphisms as colourings by connected bridgeless cubic targets. The short paper includes nonrigid examples in the infinite construction. Figure reconstructions, two searches and colourings of all listed weak snarks through order 34 were checked internally. Census completeness remains external.
 
 [Topic guide](combinatorics/README.md)
 
@@ -9005,7 +9005,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
-| [Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md) | proved | proved | For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample. |
+| [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex) | proved | proved | For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample. |
+| [Odd-fibre colourings of larger Petersen counterexamples by smaller graphs](../unpublished/petersen-rigidity/main.tex) | proved | proved | From either order-52 graph the construction of Goedgebeur et al. admits choices at 64, 68, 72 and every even order at least 76 with an odd-fibre colouring by a smaller connected bridgeless cubic graph. No classification of all choices. |
 | [Every binary code as a marked Selmer ramification space](combinatorics/SELMER_CUTS.md) | proved | proved | Any binary subspace on m coordinates is the entire two-Selmer space of a twist of the conductor-431 curve in designated ramification coordinates. Odd codimension needs one additional zero coordinate within the alternating graph-kernel construction. |
 | [The chromatic polynomial from Selmer supports](combinatorics/SELMER_CUTS.md) | proved | proved | For the cut space of a finite simple graph with c components, the number of ordered t-tuples of Selmer classes covering all designated edge primes equals P_G(2^t)/2^(tc). |
 | [One rank-zero twist for all edge subsets](combinatorics/SELMER_CUTS.md) | proved | proved | For k at least five congruent to one modulo four, infinitely many twists of 431 with elementary two-primary Sha of dimension k-1 realise the complete cut space. For every spanning subgraph G the count of covering t-tuples on its primes is P_G(2^t)/2^t. |

@@ -4,11 +4,12 @@
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
+**Authored assessment:** Both order-52 Petersen counterexamples admit only isomorphisms as colourings by connected bridgeless cubic targets. The short paper includes nonrigid examples in the infinite construction. Figure reconstructions, two searches and colourings of all listed weak snarks through order 34 were checked internally. Census completeness remains external.
 
 | Current result | Evidence / publication | Graph status | Main source |
 |---|---|---|---|
-| Rigidity of the two Petersen counterexamples of order 52 | Internal result | proved | [Source](PETERSEN_52.md) |
+| Rigidity of the two Petersen counterexamples of order 52 | Unpublished; independent review pending | proved | [Source](../../unpublished/petersen-rigidity/README.md) |
+| Odd-fibre colourings of larger Petersen counterexamples by smaller graphs | Unpublished; independent review pending | proved | [Source](../../unpublished/petersen-rigidity/README.md) |
 | Every binary code as a marked Selmer ramification space | Internal result | proved | [Source](SELMER_CUTS.md) |
 | The chromatic polynomial from Selmer supports | Internal result | proved | [Source](SELMER_CUTS.md) |
 | One rank-zero twist for all edge subsets | Internal result | proved | [Source](SELMER_CUTS.md) |
@@ -114,7 +115,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 Scope limits:
 
-- The order-52 result does not establish that these are the smallest counterexamples.
+- Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 - The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
 - The m+2 prime bound covers every pair in the marked graph. Subset queries on the Penrose cube have separate bounds. Pair readings use the internal ordinary comparison or rank-zero BSD. The subset results state their BSD inputs separately. No conductor bound is asserted.
 - For the weight-3/2 form at level 1724, a common square gives unconditional syndrome weights. For squarefree indices the ordinary comparison at 431 gives the pair test modulo four and all Gram nullities independently of general BSD.
