@@ -2,7 +2,7 @@
   "venue": "Hexagon",
   "submissionUrl": "https://hexagonmath.org/submit",
   "requirementsUrl": "https://hexagonmath.org/about",
-  "status": "submission-pending",
+  "status": "published",
   "fields": {
     "title": "Minimal cones and interior regularity for planar fractional perimeter",
     "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
@@ -60,6 +60,8 @@
     "sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513"
   },
   "reviewRecord": "verification.json",
-  "reservedIdentifier": "hexagon:2612.11065",
-  "recordScope": "The contributor reported the pending identifier. The fields describe local preparation. The final form entries and server files have not been verified."
+  "recordScope": "The fields describe the local form draft. See published/hexagon-metadata.json for the public declarations and license. The archive hashes cover the original upload and locally built PDF.",
+  "identifier": "hexagon:2612.11065v1",
+  "publicationDate": "2026-12-29",
+  "recordUrl": "https://hexagonmath.org/2612.11065v1"
 }

@@ -14,6 +14,15 @@ url: "https://github.com/royvanrijn/jacobian-research"
 
 # Deposited editions from results/<paper>/published/metadata.json, in README order.
 references:
+  - type: article
+    status: preprint
+    title: "Minimal cones and interior regularity for planar fractional perimeter"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2612.11065v1"
+
   - type: book
     title: "Hecke Algebras and Arithmetic at 2"
     authors:

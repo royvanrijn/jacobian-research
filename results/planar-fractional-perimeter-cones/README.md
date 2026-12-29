@@ -2,7 +2,7 @@
 
 [Paper](planar-fractional-perimeter-cones.pdf) · [LaTeX](main.tex) · [Source archive](planar-fractional-perimeter-cones-hexagon-source.zip) · [Technical companion](VERIFICATION.md)
 
-**Roy van Rijn** · Hexagon submission pending · `hexagon:2612.11065`
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.11065v1) · 29 December 2026 · [Deposited files](published/)
 
 How many regions can meet at a point in a partition that minimizes fractional perimeter? The paper treats finitely many phases in the plane, with equal weights for every pair of phases and no prescribed areas. The interaction between points $x$ and $y$ in different phases has weight $|x-y|^{-2-s}$.
 
@@ -18,4 +18,4 @@ A single phase may occupy several sectors. In the cyclic pattern $A,B,A,C$, movi
 
 The cone classification alone leaves open whether the three rays could rotate as the scale shrinks. [Sections 8 and 9](planar-fractional-perimeter-cones.pdf#page=9) bound the normalized extension energy excess by $O(r^s)$. This gives a unique limiting orientation and a unique assignment of the phase labels to the three sectors.
 
-[Cone classification](../../research/plurality-stability/PLANAR_FRACTIONAL_CONES.md) · [Interior regularity](../../research/plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md) · [Review record](verification.json) · [Submission metadata](metadata.json)
+[Cone classification](../../research/plurality-stability/PLANAR_FRACTIONAL_CONES.md) · [Interior regularity](../../research/plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md) · [Review record](verification.json) · [Publication metadata](metadata.json)

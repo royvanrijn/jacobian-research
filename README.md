@@ -6,7 +6,7 @@ Mathematical research by Roy van Rijn, developed with AI research assistants, es
 
 ## Released and submitted papers
 
-Each title opens a guide to the result, its proof and its sources. The [catalogue](results/) lists the public editions and pending submissions by date.
+Each title opens a guide to the result, its proof and its sources. The [catalogue](results/) lists public editions by date.
 
 ### Arithmetic geometry and modular forms
 
@@ -31,7 +31,7 @@ Each title opens a guide to the result, its proof and its sources. The [catalogu
 
 | Paper | Main result | Read |
 |---|---|---|
-| [Minimal cones and interior regularity for planar fractional perimeter](results/planar-fractional-perimeter-cones/) | For every $0<s<1$, the only nonconstant minimizing cones with equal weights and no area constraints are two half-planes or three $120^\circ$ sectors. Interior interfaces are smooth except at isolated triple points. | [PDF](results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf) · Hexagon pending · `hexagon:2612.11065` |
+| [Minimal cones and interior regularity for planar fractional perimeter](results/planar-fractional-perimeter-cones/) | For every $0<s<1$, the only nonconstant minimizing cones with equal weights and no area constraints are two half-planes or three $120^\circ$ sectors. Interior interfaces are smooth except at isolated triple points. | [PDF](results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf) · [Hexagon v1](https://hexagonmath.org/2612.11065v1) |
 
 ### Gaussian partitions and voting
 

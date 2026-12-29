@@ -6,7 +6,7 @@
     "affiliation": "Independent researcher"
   },
   "summary": "Classifies locally minimizing planar fractional perimeter cones for every 0<s<1 and proves full interior regularity of finite equal-weight free-volume minimizing partitions. The junction proof gives exactly three C^{1,alpha} arcs, 120-degree angles, a unique labelled tangent tripod and O(r^s) extension energy excess.",
-  "status": "submission-pending",
+  "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-12",
   "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
@@ -42,13 +42,19 @@
     "formal_verification": false
   },
   "next_steps": [
-    "Independent specialist review of the paired-face comparison, the annular regularity reduction, and the spherical energy and radial filling estimates.",
-    "When the Hexagon edition is public, verify the version and archive its exact files, metadata and checksums."
+    "Independent specialist review of the paired-face comparison, the annular regularity reduction, and the spherical energy and radial filling estimates."
   ],
   "submission": {
     "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2612.11065",
-    "status": "pending",
-    "source": "Contributor report"
-  }
+    "identifier": "hexagon:2612.11065v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2612.11065v1",
+    "publication_date": "2026-12-29",
+    "public_record_verified": true,
+    "verified_on": "2026-12-29"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.11065v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2026-12-29"
 }

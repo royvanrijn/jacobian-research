@@ -20,4 +20,8 @@ Both proofs are analytic. The [internal review](verification.json) covers the ci
 - [Section 6](planar-fractional-perimeter-cones.pdf#page=6) reduces the interface on small annuli to three smooth arcs.
 - [Sections 7–9](planar-fractional-perimeter-cones.pdf#page=8) estimate the spherical energy and radial filling, then derive uniqueness of the labelled tangent and regularity up to the junction.
 
-The [Hexagon record](hexagon-metadata.json) contains the locally prepared fields and the pending identifier reported by the contributor. The checksums apply to the local package. A public edition has yet to be verified.
+## Hexagon preprint
+
+[Hexagon v1](https://hexagonmath.org/2612.11065v1) · [Deposited files and checksums](published/) · [Public metadata](published/hexagon-metadata.json)
+
+Hexagon published the preprint on 29 December 2026 under CC BY 4.0. The [prepared fields](hexagon-metadata.json), [review record](verification.json) and [checksums](SHA256SUMS.txt) describe the local package. Hexagon compiled the [public PDF](published/paper.pdf) separately.

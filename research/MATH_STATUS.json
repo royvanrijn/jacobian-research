@@ -1010931,8 +1010931,8 @@
           "gaps": [],
           "statements": [],
           "role": "documentation",
-          "explanation": "Paper catalogue with pending submissions, edition links and deposit archives.",
-          "sha256": "dea719b22bdbe5b62ffb0279d2dca6bccb80081a6f8fa02a1c8f25231246860a"
+          "explanation": "Paper catalogue with public edition links and deposit archives.",
+          "sha256": "e48fbae82b8778b409ffb604bc4ac70c6060374076d631fee9b5d536dfea8b8b"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1020893,7 +1020893,7 @@
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/README.md",
-          "sha256": "e20383c71fa681ca36105248f7e10044a191ccf5b4fe9fdf7b17bc799ee0e5f9",
+          "sha256": "277efe80abdc6d2e6ccc51abfd18bed61c95c5e29f6064596e1b2178b6b72eea",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1020906,7 +1020906,7 @@
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/VERIFICATION.md",
-          "sha256": "7cc64944280080348795d7677a0279e91b8f6eeac49000d9c542b3e703b41f6b",
+          "sha256": "0e6c70c05e15dfb8eb8ebeb93b6b77ec8936ed08d208adfd2f6e624389794aad",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1020919,7 +1020919,7 @@
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/SHA256SUMS.txt",
-          "sha256": "defe2c4d36ce21d046db59d1da01dc417d9bee219f73e08080b43cbed27fa159",
+          "sha256": "eb906f7f7f49922ac49895cd77901c5064199a695e3688efe7bc6039b8837007",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1020932,7 +1020932,7 @@
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/hexagon-metadata.json",
-          "sha256": "4e45ddf43e63442551f8635c61d50eee96b2f6c4f117f99deeb95c411ef1f51d",
+          "sha256": "2b57b72bf26c4394c233c3c889c6644b1ad39315f7f762dd50e33a07ab833c8b",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1020941,7 +1020941,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Contributor-reported pending identifier, locally prepared fields and archive and PDF hashes."
+          "explanation": "Published Hexagon identifier, locally prepared fields and local archive and PDF hashes."
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/main.tex",
@@ -1020987,7 +1020987,7 @@
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/metadata.json",
-          "sha256": "3797a89dc3440cdd365f941e3178cdf4cfd28fbc4c223f9d2b5c91392eb351f0",
+          "sha256": "636e08e79b478b6a80786238992c689be5dbabc3f6f8ebb3977757315942378c",
           "role": "documentation",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
@@ -1020996,7 +1020996,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Pending Hexagon submission, manuscript edition, build and review scope."
+          "explanation": "Hexagon v1 publication record, manuscript edition, build and review scope."
         },
         {
           "path": "../results/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones-hexagon-source.zip",

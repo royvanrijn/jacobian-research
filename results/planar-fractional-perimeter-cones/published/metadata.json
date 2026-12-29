@@ -1,0 +1,37 @@
+{
+  "title": "Minimal cones and interior regularity for planar fractional perimeter",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Classifies locally minimizing planar fractional perimeter cones for every 0<s<1 and proves full interior regularity of finite equal-weight free-volume minimizing partitions. The junction proof gives exactly three C^{1,alpha} arcs, 120-degree angles, a unique labelled tangent tripod and O(r^s) extension energy excess.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-29",
+  "hexagon": "https://hexagonmath.org/2612.11065v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "original_upload": "uploaded-source.zip",
+  "source_member_sha256": {
+    "main.tex": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466"
+  },
+  "verification": {
+    "scope": "The public PDF, original upload and main.tex match the sizes and SHA-256 digests in Hexagon’s v1 record.",
+    "limits": "These checks establish file identity only. Independent specialist review and formal verification remain open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json",
+      "../VERIFICATION.md"
+    ]
+  },
+  "publication_record_checked": "2026-12-29",
+  "current_edition": "../",
+  "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}
