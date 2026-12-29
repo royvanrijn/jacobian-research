@@ -1,0 +1,57 @@
+[2, 15, 4]
+y^2 = x^3-139x-634 is the curve [1,-1,1,-9,-8]: 1
+Lemma 6.1 at t=0: -f(0)(x-gamma(0)) f(x) = (1/4)(2536x+19321) f(x): 1;  d(0) = -A^3-8B^2 = -530029 (nonzero, so t=0 is not a cusp)
+A = Jacobian of y^2 = (2536x+19321)(x^3-139x-634), minimal model [1, 1, 1, -7139512, -280704426840]
+conductor of A: 228442499 = [61, 431, 8689; 1, 1, 1];  [p, Kodaira, a_p]: [[61, 8, -1], [431, 5, 1], [8689, 8, -1]]
+#E(F_7), #A(F_7): 6 10;  a_19(E), a_19(A): 7 3
+good primes below 20000: 2258; a_p(E) != a_p(A) mod 4 at 0; mod 8 at 957
+2-division fields: x^3 - x - 8 x^3 - x - 8
+d=1: [0, 0, 0, 0]
+split primes p < 22000, locally square: [p, row]
+  1753 [0, 0, 0, 0]
+  3041 [0, 0, 0, 0]
+  3457 [2, 2, 2, 0]
+  4129 [0, 0, 0, 0]
+  4273 [0, 0, 0, 0]
+  6353 [2, 2, 2, 0]
+  7121 [0, 0, 0, 0]
+  7393 [0, 0, 0, 0]
+  7681 [2, 0, 2, 0]
+  8369 [2, 0, 2, 0]
+  8537 [0, 0, 0, 0]
+  9857 [2, 2, 2, 2]
+  9929 [0, 0, 0, 0]
+  11833 [2, 0, 2, 0]
+  12097 [0, 0, 0, 0]
+  14713 [0, 0, 0, 0]
+  15737 [0, 0, 0, 0]
+  17321 [0, 0, 0, 0]
+  17921 [2, 2, 2, 0]
+  18121 [0, 0, 0, 0]
+  18913 [2, 0, 2, 2]
+  20089 [0, 0, 0, 0]
+  20857 [2, 2, 2, 2]
+  21569 [0, 0, 0, 0]
+  21713 [2, 0, 2, 0]
+  P1 base p=3457: differ at all 10 q;  rank b_E = 0 at 5, = 2 at 5
+  P1 base p=6353: differ at all 10 q;  rank b_E = 0 at 5, = 2 at 5
+  P1 base p=7681: agree at all 10 q;  rank b_E = 0 at 6, = 2 at 4
+  P1 base p=8369: agree at all 10 q;  rank b_E = 0 at 6, = 2 at 4
+  P1 base p=9857: agree at all 10 q;  rank b_E = 0 at 6, = 2 at 4
+  P1 base p=11833: agree at all 10 q;  rank b_E = 0 at 3, = 2 at 7
+  P1 base p=17921: differ at all 10 q;  rank b_E = 0 at 7, = 2 at 3
+  P1 base p=18913: differ at all 10 q;  rank b_E = 0 at 7, = 2 at 3
+  P1 base p=20857: agree at all 10 q;  rank b_E = 0 at 7, = 2 at 3
+  P1 base p=21713: agree at all 10 q;  rank b_E = 0 at 5, = 2 at 5
+P1: 100 twists, violations 0
+rows at d = p for the primes of the P2 bases, [p, roots of f mod p, locally square, row]: [[17921, 3, 1, [2, 2, 2, 0]], [114217, 3, 1, [2, 0, 2, 2]], [35521, 3, 1, [2, 2, 2, 0]], [115793, 3, 1, [2, 2, 2, 0]], [106121, 3, 1, [2, 0, 2, 2]], [106921, 3, 1, [2, 2, 2, 0]]]
+  P2 base d0 = 17921*114217 = 2046882857: [4, 0, 4, 4]
+    q=6329 [4, 0, 4, 4]
+  P2 base d0 = 35521*115793 = 4113083153: [4, 4, 4, 4]
+    q=57193 [4, 0, 4, 4]
+    q=115561 [4, 4, 4, 0]
+  P2 base d0 = 106121*106921 = 11346563441: [4, 2, 4, 2]
+    q=78241 [4, 4, 4, 0]
+    q=117241 [4, 0, 4, 4]
+  P2 base d0 = 106121*115793 = 12288068953: [4, 4, 4, 2]
+P2: 190 twists, 5 with a zero pairing, violations 0

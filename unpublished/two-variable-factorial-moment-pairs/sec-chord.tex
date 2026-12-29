@@ -1,0 +1,263 @@
+\section{The chord criterion}\label{sec:chord}
+
+Let $c$ be a common root of $P_m$ and $P_{m+1}$. In the scaled variable it
+gives two points,
+\[
+ z=1+\frac c{mD}\qquad\text{and}\qquad z'=1+\frac c{(m+1)D}=1+\frac m{m+1}\,(z-1),
+\]
+and $z'$ lies on the segment from $1$ to $z$, at the distance $|z-1|/(m+1)$
+from $z$. The point $z$ solves \eqref{eq:level} at the order $m$ and the
+point $z'$ solves it at the order $m+1$. Consider the function
+\begin{equation}\label{eq:Phi}
+ \Phi(\zeta)=\frac1{m+2}\log\frac{|\det(\zeta-A_{m+1})|}{\det(1-A_{m+1})}
+ =\log|\zeta|-\Re\bigl(L_{m+1}(1)-L_{m+1}(1/\zeta)\bigr)
+\end{equation}
+of the order $m+1$. It vanishes at $z'$. At $z$ it is small, of the size
+$|z-1|^2/(mD)$, because the same expression at the order $m$ vanishes at
+$z$ and the coefficients of $L_{m+1}-L_m$ are small. But along the chord
+from $z'$ to $z$ the function $\Phi$ is close to $\log|\zeta|$, and
+$\log|\zeta|$ increases along the chord at a rate of about
+$\frac12|z-1|^2$ per unit of the parameter: the rate at the end point $z$ is
+$\Re\bigl((z-1)/z\bigr)$, which equals $\frac12|z-1|^2$ when $|z|=1$, and
+the scaled roots lie close to the unit circle. So $\Phi(z)-\Phi(z')$ is about
+$|z-1|^2/(2m)$, which is too large by a factor of the size $D$. The theorem
+of this section turns this into an inequality between explicit sums.
+
+\begin{theorem}[The chord criterion]\label{thm:chord}
+Let $D\ge24$ be a real number, $m_0\ge4$ an integer,
+$\frac12\le\rhos<\varrho<1$, $R=1/\varrho$ and $0<h\le\log R$. Let
+$\mu_k\ge0$ and $\eta_k\ge0$, for $k\ge1$, be numbers with
+\begin{equation}\label{eq:mueta}
+ D\,|\ell_k(m)|\le\mu_k,\qquad m\,D\,|\ell_k(m+1)-\ell_k(m)|\le\eta_k
+ \qquad\text{for every integer }m\ge m_0 .
+\end{equation}
+Put
+\begin{gather*}
+ s_1=\sum_k\mu_k,\quad s_2=\sum_k\mu_kR^k,\quad s_3=\sum_kk^2\mu_k,\quad
+ s_4=\sum_kk\,\mu_kR^k,\\
+ s_5=\sum_kk\,\mu_k\,\rhos^{-k},\quad s_6=\sum_{k\ge2}k^2\mu_k\,\rhos^{-k},\quad
+ s_7=\sum_kk^2\eta_k,\quad s_8=\sum_kk\,\eta_kR^k,
+\end{gather*}
+and suppose that these sums are finite and that
+\begin{equation}\label{eq:cond}
+ \rhos\le\varrho-\frac{1+R}{m_0+1},\qquad s_1+s_2<D\,h,\qquad s_4<D,\qquad s_5<D.
+\end{equation}
+Put $\sigma=s_3/(D-s_4)$, $\kappa=(R^2-1)\,\sigma/(2h\varrho)$ and
+\[
+ v_1=\Bigl(\frac{1-\kappa}2-\frac1{m_0+1}\Bigr)\Bigl(1-\frac{s_5}D\Bigr)\frac1{R^2},\qquad
+ v_2=\frac{\max\bigl(0,\,s_6-(1-\frac2{m_0+1})\,\varrho\bigr)}{D\,\rhos^3},\qquad
+ v_3=\frac{s_7+\sigma\,s_8}{2\varrho D}.
+\]
+If $\frac{1-\kappa}2>\frac1{m_0+1}$ and
+\begin{equation}\label{eq:margin}
+ \frac{m_0}{m_0+1}\,(v_1-v_2)>v_3,
+\end{equation}
+then $P_m$ and $P_{m+1}$ have no common complex root for every integer
+$m\ge m_0$.
+\end{theorem}
+
+The numbers have the following roles. The annulus $\varrho<|z|<R$ contains
+the scaled roots, and $\rhos$ is a lower bound for $|\zeta|$ on the chord.
+The number $\sigma$ bounds the radial error of a root by its angle,
+$\kappa$ turns this into a bound for $|z|^2-1$, the number $v_1-v_2$ is a
+lower bound for the growth of $\Phi$ along the chord, in units of
+$|z-1|^2$, and $v_3/m$ is an upper bound for $|\Phi(z)|$ in the same units.
+
+\begin{proof}
+Let $m\ge m_0$. By Lemma \ref{lem:size} the eigenvalues of $A_m$ and of
+$A_{m+1}$ have absolute value at most $\eps<\frac12$. So \eqref{eq:logdet}
+holds at both orders for $|\zeta|\ge\frac12$.
+
+\emph{The annulus.} One has
+$|\Re(L_m(1)-L_m(1/\zeta))|\le\sum_k|\ell_k(m)|\,(1+|\zeta|^{-k})$. On
+$|\zeta|=R$ this is at most $2s_1/D\le(s_1+s_2)/D<h\le\log R$, so
+$|\det(\zeta-A_m)|>\det(1-A_m)$ there by \eqref{eq:logdet}. On
+$|\zeta|=\varrho$ it is at most $(s_1+s_2)/D<h\le-\log\varrho$, so
+$|\det(\zeta-A_m)|<\det(1-A_m)$ there. By the theorem of Rouch\'e the
+polynomial $\det(\zeta-A_m)-\det(1-A_m)$ of degree $m+1$ has $m+1$ zeros in
+$|\zeta|<R$, as $\det(\zeta-A_m)$ has, and no zero in
+$|\zeta|\le\varrho$, as a nonzero constant has none. So all its zeros lie
+in $\varrho<|\zeta|<R$.
+
+Let $c$ be a root of $P_m$, $z=1+c/(mD)$ and $z=e^{t+i\varphi}$ with real
+$t$ and $\varphi$. By \eqref{eq:level}, $z$ is such a zero. So
+$\varrho<|z|<R$, $|t|<\log R$, and \eqref{eq:t} holds.
+
+\emph{The radial error.} Write $\ell_k=\ell_k(m)$. Taking real parts in
+\eqref{eq:t} term by term,
+\[
+ t=\sum_k\ell_k\,(1-\cos k\varphi)+\sum_k\ell_k\cos k\varphi\,(1-e^{-kt}),
+\]
+with $0\le1-\cos k\varphi\le k^2(1-\cos\varphi)$ and
+$|1-e^{-kt}|\le k\,|t|\,e^{k|t|}\le k\,|t|\,R^k$. So
+$|t|\le(s_3/D)(1-\cos\varphi)+(s_4/D)\,|t|$, that is
+\begin{equation}\label{eq:sigma}
+ |t|\le\sigma\,(1-\cos\varphi).
+\end{equation}
+
+\emph{The distance from the unit circle.} The function
+$u\mapsto(e^{2u}-1)/u$ increases, so
+$|e^{2t}-1|\le|t|\,(R^2-1)/\log R\le|t|\,(R^2-1)/h$. And
+$|z-1|^2=(e^t-1)^2+2e^t(1-\cos\varphi)\ge2\varrho\,(1-\cos\varphi)$. With
+\eqref{eq:sigma} and $|z|^2=e^{2t}$,
+\begin{equation}\label{eq:kappa}
+ |e^{2t}-1|\le\kappa\,|z-1|^2,\qquad
+ \Re(z-1)=\tfrac12\bigl(|z|^2-1-|z-1|^2\bigr)\ge-\frac{1+\kappa}2\,|z-1|^2 .
+\end{equation}
+
+\emph{The value of $\Phi$ at $z$.} Write $\ell_k'=\ell_k(m+1)$. By
+\eqref{eq:t}, $\Phi(z)=\Re\sum_k(\ell_k'-\ell_k)(z^{-k}-1)$, and
+\[
+ |\Re(z^{-k}-1)|\le(1-\cos k\varphi)+|1-e^{-kt}|\le(k^2+k\,R^k\sigma)\,(1-\cos\varphi).
+\]
+So, by \eqref{eq:mueta},
+\begin{equation}\label{eq:Phiz}
+ |\Phi(z)|\le\frac{s_7+\sigma\,s_8}{mD}\,(1-\cos\varphi)\le\frac{v_3}m\,|z-1|^2 .
+\end{equation}
+
+\emph{The chord.} Let $\zeta(s)=1+s\,(z-1)$ for $\frac m{m+1}\le s\le1$.
+Then $\zeta(1)=z$ and $\zeta(\frac m{m+1})=z'$. The point $\zeta(s)$ lies
+between $1$ and $z$, so $|\zeta(s)|<R$. And
+$|\zeta(s)|\ge|z|-|z-1|/(m+1)>\varrho-(1+R)/(m_0+1)\ge\rhos$. Write
+$\zeta(s)=e^{x+i\psi}$ with real $x$ and $\psi$. Then
+\[
+ \Phi(\zeta(s))=x+\sum_k\ell_k'\,e^{-kx}\cos k\psi-L_{m+1}(1),
+\]
+and the series may be differentiated term by term, because $s_5$ and $s_6$
+are finite. One has
+\begin{equation}\label{eq:dx}
+ \frac{dx}{ds}=\Re\frac{z-1}{\zeta}=\frac{\Re(z-1)+s\,|z-1|^2}{|\zeta|^2}
+ \ge\Bigl(\frac{1-\kappa}2-\frac1{m_0+1}\Bigr)\frac{|z-1|^2}{R^2}>0,
+\end{equation}
+by \eqref{eq:kappa} and $s\ge1-\frac1{m_0+1}$. With
+$\cos\psi=(1+s\Re(z-1))/|\zeta|$ and
+$|\zeta|^2=1+2s\Re(z-1)+s^2|z-1|^2$, a direct computation gives
+\[
+ \frac{d\cos\psi}{ds}=-\frac{s\,(\Im z)^2}{|\zeta|^3}.
+\]
+Also $\cos k\psi=C_k(\cos\psi)$ with the Chebyshev polynomial $C_k$, for
+which $C_1'=1$ and $|C_k'|\le k^2$ on $[-1,1]$. So
+\[
+ \frac{d}{ds}\Phi(\zeta(s))=\frac{dx}{ds}\Bigl(1-\sum_kk\,\ell_k'\,e^{-kx}\cos k\psi\Bigr)
+ -\frac{s\,(\Im z)^2}{|\zeta|^3}\sum_k\ell_k'\,e^{-kx}\,C_k'(\cos\psi).
+\]
+In the first term $\sum_kk\,|\ell_k'|\,|\zeta|^{-k}\le s_5/D<1$, so the
+term is at least $v_1|z-1|^2$ by \eqref{eq:dx}. In the second term the
+summand with $k=1$ is $\ell_1'/|\zeta|$. By part 1 of Lemma \ref{lem:coeff},
+$-D\,\ell_1'=1-\frac2{m+1}\ge1-\frac2{m_0+1}$, and $1/|\zeta|>\varrho$. The
+summands with $k\ge2$ are together at most $s_6/D$ in absolute value. So
+the sum over $k$ is at most $(s_6-(1-\frac2{m_0+1})\varrho)/D$, and the
+second term is at least $-v_2|z-1|^2$, because $s\le1$,
+$(\Im z)^2\le|z-1|^2$ and $|\zeta|>\rhos$. Hence
+\begin{equation}\label{eq:growth}
+ \frac{d}{ds}\Phi(\zeta(s))\ge(v_1-v_2)\,|z-1|^2 .
+\end{equation}
+
+\emph{The end.} Suppose that $c$ is also a root of $P_{m+1}$. Then
+$\Phi(z')=0$, by \eqref{eq:level} at the order $m+1$, and $z\ne1$. By
+\eqref{eq:margin} the number $v_1-v_2$ is positive. Integrating
+\eqref{eq:growth} over the chord, whose parameter runs over an interval of
+length $1/(m+1)$,
+\[
+ \Phi(z)=\Phi(z)-\Phi(z')\ge\frac{v_1-v_2}{m+1}\,|z-1|^2 .
+\]
+With \eqref{eq:Phiz} this gives $\frac m{m+1}(v_1-v_2)\le v_3$. Since
+$\frac m{m+1}\ge\frac{m_0}{m_0+1}$, this contradicts \eqref{eq:margin}.
+\end{proof}
+
+The summand with $k=1$ in the second term of the derivative has a sign,
+and this sign is used in $v_2$: the main part $-1/D$ of $\ell_1$ makes
+$\Re L_{m+1}(1/\zeta)$ grow as $\cos\psi$ decreases along the chord.
+
+\subsection{The top degrees from 24 to 99}
+
+For an integer $D$ the matrix $W_m$ has the characteristic polynomial, and
+so the traces of powers, of the integer matrix with the same diagonal, the
+entries $1$ above the diagonal and the entries $-j\,(Dm+3-j)$ below it. So
+the polynomials $\pi_k$ of Lemma \ref{lem:traces} can be computed in integer
+arithmetic.
+
+\begin{proposition}[The certificate for $24\le D\le99$]\label{prop:certificate}
+Let $D$ be an integer with $24\le D\le99$. Let $m_0=200$,
+$\varrho=43/50$, $\rhos=849/1000$ and $h=14/93$. With
+the numbers $\ell_{k,j}$ of Lemma \ref{lem:traces} put, for $k\le16$,
+\[
+ \mu_k=D\sum_{j=0}^{k}\frac{|\ell_{k,j}|}{200^j},\qquad
+ \eta_k=D\sum_{j=1}^{k}\frac{j\,|\ell_{k,j}|}{200^j}.
+\]
+Let $\bar a$, $\bar e_1$ and $\bar\eps$ be the values of $a$, $e_1$ and
+$\eps$ in \eqref{eq:constants} with $\sqrt D$ replaced by the largest
+multiple of $10^{-30}$ that is not above it, and $\sqrt{D+\frac1{16}}$ by
+the least multiple of $10^{-30}$ above it. They are rational upper bounds
+for $a$, $e_1$ and $\eps$. Put, for $k\ge17$,
+\[
+ \mu_k=\frac{D f\,\bar\eps^2\,\bar a^{k-2}}k,\qquad
+ \eta_k=\Bigl(D\,\bar e_1\bar a+\frac{D f\,\bar\eps^2}{17}\Bigr)\bar a^{k-2}.
+\]
+Then the hypotheses of Theorem \ref{thm:chord} hold. The left side of
+\eqref{eq:margin} exceeds the right side by more than $0.0129$ for $D=24$
+and by more than $0.033$ for $25\le D\le99$.
+\end{proposition}
+
+\begin{proof}
+For $k\le16$ the numbers $\mu_k$ and $\eta_k$ satisfy \eqref{eq:mueta} by
+Lemma \ref{lem:traces} with $m_0=200$. For $k\ge17$ they satisfy it by
+parts 2 and 3 of Lemma \ref{lem:coeff}, because $\eps\le a$,
+$1/k\le\frac1{17}$ and $m/(m+2)\le1$; here
+$a^2-\eps^2=4/D^2+8/D^{3/2}-1/(4D^2)>0$.
+
+The rest is an exact computation in rational arithmetic, described in
+Section \ref{sec:computations}, for each $D$ by itself. It finds the
+polynomials $\pi_k$ for $k\le16$ by interpolation. It forms upper bounds for
+the eight sums: it adds the terms with $k\le16$, and it sums the terms with
+$k\ge17$ in closed form, with $1/k\le\frac1{17}$ in $s_1$ and $s_2$ and
+with the sums of $u^k$, $k\,u^k$ and $k^2u^k$ over $k\ge17$ for
+$u=\bar a$, $\bar aR$ and $\bar a/\rhos$, which are below $1$. Upper bounds
+suffice, because a larger value of a sum makes each of the conditions
+harder to meet. It then checks \eqref{eq:cond},
+$\frac{1-\kappa}2>\frac1{201}$ and \eqref{eq:margin}. Finally
+$e^{14/93}<50/43$, which is $h<\log R$, by
+$e^u\le\sum_{j\le24}u^j/j!+u^{25}/(25!\,(1-u))$ for $0\le u<1$, and
+$\varrho-(1+R)/201=122333/144050\ge\rhos\ge\frac12$.
+\end{proof}
+
+Table \ref{tab:certificate} lists the numbers of the certificate at five
+top degrees. The margin, the left side of \eqref{eq:margin} minus the right
+side, increases with $D$ in this range. At $D=24$ the bound $v_1-v_2$ keeps
+only a small part of the growth of $\Phi$: at the roots of $P_{200}$ the
+derivative in \eqref{eq:growth}, computed in floating point, is at least
+$0.474\,|z-1|^2$, against the bound $0.017\,|z-1|^2$. The loss is in $v_2$,
+where the sum $s_6$ is bounded term by term. With $m_0=60$ in place of
+$200$ the margin at $D=24$ is negative.
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rcccccccc}
+$D$ & $s_1$ & $s_2$ & $s_3$ & $s_4$ & $s_5$ & $s_6$ & $s_7$ & $s_8$\\ \hline
+24 & 1.542154 & 1.917465 & 3.714722 & 2.839544 & 2.907694 & 4.186733 & 0.144303 & 0.125595\\
+25 & 1.541042 & 1.914985 & 3.685902 & 2.826868 & 2.894194 & 4.120229 & 0.103114 & 0.089400\\
+26 & 1.540004 & 1.912691 & 3.659581 & 2.815304 & 2.881902 & 4.061580 & 0.076205 & 0.065984\\
+62 & 1.523411 & 1.877466 & 3.277642 & 2.646792 & 2.703635 & 3.281642 & 0.012925 & 0.013285\\
+99 & 1.518520 & 1.867484 & 3.176260 & 2.601488 & 2.655879 & 3.086128 & 0.011845 & 0.012670
+\end{tabular}
+
+\medskip
+\begin{tabular}{rcccccc}
+$D$ & $\sigma$ & $\kappa$ & $v_1$ & $v_2$ & $v_3$ & margin\\ \hline
+24 & 0.1755502 & 0.2387107 & 0.2441832 & 0.2270907 & 0.0040298 & 0.0129776\\
+25 & 0.1662328 & 0.2260411 & 0.2498225 & 0.2136601 & 0.0027436 & 0.0332389\\
+26 & 0.1578447 & 0.2146350 & 0.2549645 & 0.2017563 & 0.0019369 & 0.0510065\\
+62 & 0.0552227 & 0.0750910 & 0.3235972 & 0.0640512 & 0.0001281 & 0.2581267\\
+99 & 0.0329493 & 0.0448039 & 0.3401744 & 0.0368857 & 0.0000720 & 0.3017078
+\end{tabular}
+\caption{The certificate of Proposition \ref{prop:certificate} at five top
+degrees: the eight sums and the numbers formed from them, with the digits
+printed by the second implementation in Python (Section
+\ref{sec:computations}). The margin is $\frac{200}{201}(v_1-v_2)-v_3$.}
+\label{tab:certificate}
+\end{table}
+
+\begin{corollary}\label{cor:chord}
+Let $D$ be an integer with $24\le D\le99$. For every order $m\ge200$ the
+polynomials $P_m$ and $P_{m+1}$ have no common complex root.
+\end{corollary}

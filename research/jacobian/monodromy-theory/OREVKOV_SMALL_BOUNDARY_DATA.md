@@ -1,11 +1,12 @@
-# Small Orevkov data and conditional bounds through twenty-four sheets
+# Small Orevkov data and conditional bounds through twenty-five sheets
 
 For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
 the boundary theorem and numerical relations of I imply \(N\ge15\).
 With the extra coordinate and inversion hypotheses
-[below](#the-next-two-profiles) one gets [\(N\ge24\)](#the-new-counts)
+[below](#the-next-two-profiles) one gets [\(N\ge25\)](#the-new-counts)
 using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md),
-the [rulings](OREVKOV_TWENTY_ONE_RULINGS.md) and
+the rulings [at twenty-one](OREVKOV_TWENTY_ONE_RULINGS.md) and
+[at twenty-four sheets](OREVKOV_TWENTY_FOUR_RULING.md) and
 [the simple pole and differential](OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md).
 The key steps are a strict determinant bound on the contracted affine
 chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
@@ -451,28 +452,47 @@ exclude G and H, SP excludes J, EQ excludes the sole remaining
 row at 22 and there is no label at 23. This route uses neither
 the minimum of IV nor the three local exclusions of III.
 
-**Open question (the row at twenty-four).** Can one exclude the
-actual profile
+The sole label at 24 is
 \[
 \begin{aligned}
  &(n,m,d_H,n_1,m_1,n_2,m_2)=(2,1,1,2,12,1,8),\\
  &(d_R,d_D,d_2,d_Q,p_2)=(4,11,7,100,208),\\
  &(i_D,k_R,k_D,i_Q,k_Q,i_2,k_2,i_\Lambda)=(1,3,1,4,8,1,1,2),\\
- &(t_1,t_D,t_2,t_Q,L)=(2,11,7,25,1)?
+ &(t_1,t_D,t_2,t_Q,L)=(2,11,7,25,1).
 \end{aligned}
 \]
 Already the chain and coprimality tests followed by DD leave just
 this label at 24. Both other markings have \(d_2=9,p_2=16,n=3\)
 and violate DD. The displayed row has total degrees \(308,112\)
 and common partial degrees \(77,28\). It passes both degree tests
-and the minimum.
+and the minimum. The [ruling at twenty-four sheets](OREVKOV_TWENTY_FOUR_RULING.md)
+excludes it as actual data, without any of the conditional inputs.
+In both final lists it is the only label below 25. So the two counts
+above become at most **341** labels without the minimum and **333**
+with it.
 
-By LD the normalization polynomials of degrees \(77,28\) would
-satisfy \(\deg\gcd(P',Q')=21\). Thus after dividing the two derivatives
-by their gcd one gets coprime polynomials of degrees \(55,6\).
-Each root of the gcd of multiplicity \(r\) gives an individual
-branch of characteristic pair \((r+1,r+2)\). These constraints
-must hold together with the order \(d_Q=100\) at infinity.
+**Corollary (conditional twenty-five sheets).** Under the same
+hypotheses as the corollary for twenty-four sheets, \(N\ge25\).
+Indeed the ruling excludes the sole remaining label at 24.
 
-Excluding this label would give \(N\ge25\) under the same
-hypotheses. No realization is asserted.
+**Open question (the rows at twenty-five).** Can one exclude the
+two actual profiles at 25 sheets? Both have
+\((n,m,d_H,n_1,n_2)=(3,1,2,1,1)\), \(d_R=5\), \(k_R=5\),
+\(i_D=1\), \(i_2=1,\ k_2=2\), \(i_\Lambda=3\) and \(t_1=L=1\).
+The rest of the labels is
+\[
+\begin{aligned}
+ &(m_2,d_D,d_2,d_Q,p_2,k_D,i_Q,k_Q,t_D,t_2,t_Q)=(17,2,8,51,29,12,17,8,2,8,3),\\
+ &(m_2,d_D,d_2,d_Q,p_2,k_D,i_Q,k_Q,t_D,t_2,t_Q)=(7,12,3,49,131,2,7,18,12,3,7).
+\end{aligned}
+\]
+Their total degrees are \(112,280\) and \(252,105\) and their
+common partial degrees \(32,80\) and \(72,30\). Both pass the
+degree tests, SP, DD and the minimum. Here \(d_H=2\), so the affine
+tail is not empty and the rulings above do not apply as they stand.
+
+Excluding both would give \(N\ge28\) under the same hypotheses.
+Indeed no label has 26 sheets, and the only one at 27 is excluded
+[as actual data](OREVKOV_INDEX_THREE_FAMILY.md). The checker of the
+ruling at twenty-four sheets verifies this list from 24 through 27.
+No realization is asserted.

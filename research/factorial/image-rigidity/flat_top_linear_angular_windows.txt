@@ -1,0 +1,67 @@
+PARI/GP [2, 15, 4]
+A1 moment = constant times P_m, against direct expansion (n = 2, 3): 25 cases, 0 failures
+A2 closed formula = constant times P_m, n = 2..6, D = 2..8, m <= 30: 1050 cases, 0 failures
+A3 (m+1) c L(f^m) = I(A,B) - (Dm+2)!, D = 2..8, m <= 30: 210 cases, 0 failures
+A4 normalised linear and quadratic coefficients, n = 2..6, D = 2..8, m <= 30: 1050 cases, 0 failures
+B1 the polynomial identity behind the comparison of quadratic coefficients: 1 cases, 0 failures
+B2 P_(m+1) mod P_m is not zero, n = 2..6, D = 2..8, m <= 60: 2100 cases, 0 failures
+C1 P_m has no real root for even m <= 40, n = 2..4, D = 2..8: 420 cases, 0 failures
+D1 unit roots and common valuations at a prime p > m + max(n, D-1) dividing q+j, 0 <= j <= 2D+2: 8365 cases, 0 failures
+D2 n = 2, D = 3, p = 2m+3 prime, m = 2..300: valuations 0,0,1,...,1 for R_m and 0,...,0 for R_(m+1): 107 cases, 0 failures
+D3 P_m irreducible when a prime p > m+n-1 exactly divides q (Eisenstein), m <= 60: 482 cases, 0 failures
+D4 P_m irreducible when m is even and a prime p > m+n-1 exactly divides q+1, m <= 60: 262 cases, 0 failures
+D5 n = 2, odd D = 3..11, M = 2^K <= 512: 2-adic coefficient valuations, one root valuation (M-1)/M, irreducible for M <= 64: 45 cases, 0 failures
+D6 for comparison, root valuations at 2 of P_8 for D = 4, 6, 8: [[1, 6], [3/2, 2]] [[1, 8]] [[1, 6], [2, 2]]
+E1 root valuations of P_m and P_(m+1) at an admissible prime dividing m+1, D = 3..8, m <= 300: 815 cases, 0 failures
+E2 root valuations of P_m and P_(m+1) at an admissible prime dividing m+2, D = 3..8, m <= 300: 817 cases, 0 failures
+E3 gcd(P_m, P_(m+1)) = 1 at the orders m <= 300 certified by the theorem on certified orders: 1758 cases, 0 failures
+E4 D = 3: orders m <= 20000 certified by divisors of (m+1)(m+2): 10690; by primes above m+D-1: 7811; by both together: 18677; first order not certified: 23
+E4 D = 4: orders m <= 20000 certified by divisors of (m+1)(m+2): 10218; by primes above m+D-1: 8412; by both together: 18480; first order not certified: 31
+E4 D = 5: orders m <= 20000 certified by divisors of (m+1)(m+2): 9867; by primes above m+D-1: 13702; by both together: 19229; first order not certified: 79
+E4 D = 6: orders m <= 20000 certified by divisors of (m+1)(m+2): 9597; by primes above m+D-1: 14541; by both together: 19140; first order not certified: 48
+E4 D = 7: orders m <= 20000 certified by divisors of (m+1)(m+2): 9409; by primes above m+D-1: 12915; by both together: 18930; first order not certified: 2
+E4 D = 8: orders m <= 20000 certified by divisors of (m+1)(m+2): 9222; by primes above m+D-1: 15085; by both together: 19127; first order not certified: 258
+F1 transfer matrices for (I(a,b), I(a+1,b)), D = 2..8, m <= 8: 56 cases, 0 failures
+F2 three-term recurrence for E_m and the polynomial T_m, D = 2..8, m = 2..10: 63 cases, 0 failures
+F3 T_m = c^2 times a constant for D = 2; order 1 at c = 0, content m(m+1), degree 2D-3 for D = 3..10: 9 cases, 0 failures
+F4 D = 3: the cubic; its discriminant, computed twice, has positive coefficients in m-1 (degree 14): 3 cases, 0 failures
+F5 D = 3: three real roots of the cubic at m = 2..3000 (Sturm): 2999 cases, 0 failures
+F6 D = 3: resultant of T~_m and T~_(m+1) has degree 16 in m; rational roots [-4/3]; rational roots of the leading coefficient [-2, -1/2]
+F6 D = 4: resultant of T~_m and T~_(m+1) has degree 48 in m; rational roots [-5/4, -3/4]; rational roots of the leading coefficient [-2, -1/3, 1/3]
+F6 D = 5: resultant of T~_m and T~_(m+1) has degree 96 in m; rational roots [-6/5, -4/5, -3/5]; rational roots of the leading coefficient [-2, -1/4, 1/4, 1/2]
+F6 D = 6: resultant of T~_m and T~_(m+1) has degree 160 in m; rational roots [-7/6, -5/6, -2/3, -1/2]; rational roots of the leading coefficient [-2, -1/5, 1/5, 2/5, 3/5]
+F6 D = 7: resultant of T~_m and T~_(m+1) has degree 240 in m; rational roots [-8/7, -6/7, -5/7, -4/7, -3/7]; rational roots of the leading coefficient [-2, -1/6, 1/6, 1/3, 1/2, 2/3]
+F6 D = 8: resultant of T~_m and T~_(m+1) has degree 336 in m; rational roots [-9/8, -7/8, -3/4, -5/8, -1/2, -3/8]; rational roots of the leading coefficient [-2, -1/7, 1/7, 2/7, 3/7, 4/7, 5/7]
+F6 D = 9: resultant of T~_m and T~_(m+1) has degree 448 in m; rational roots [-10/9, -8/9, -7/9, -2/3, -5/9, -4/9, -1/3]; rational roots of the leading coefficient [-2, -1/8, 1/8, 1/4, 3/8, 1/2, 5/8, 3/4]
+F6 D = 10: resultant of T~_m and T~_(m+1) has degree 576 in m; rational roots [-11/10, -9/10, -4/5, -7/10, -3/5, -1/2, -2/5, -3/10]; rational roots of the leading coefficient [-2, -1/9, 1/9, 2/9, 1/3, 4/9, 5/9, 2/3, 7/9]
+F6 no rational root m >= 1 of the resultant or of the leading coefficient, D = 3..10: 8 cases, 0 failures
+F8 T~_m and T~_(m+1) are coprime of degree 2D-3 at each m = 2..300, D = 3..10: 2392 cases, 0 failures
+F7 D = 4: number of real roots of T~_m for m = 2..40: [1]
+F7 D = 5: number of real roots of T~_m for m = 2..40: [3]
+F7 D = 6: number of real roots of T~_m for m = 2..40: [1]
+F7 D = 7: number of real roots of T~_m for m = 2..40: [3]
+F7 D = 8: number of real roots of T~_m for m = 2..40: [1]
+F7 D = 9: number of real roots of T~_m for m = 2..40: [3]
+F7 D = 10: number of real roots of T~_m for m = 2..40: [1]
+G1 D = 3, m <= 150, all primes: gcd(P_m, P_(m+1)) = 1 certified at 150 orders; P_m irreducible certified at 134
+   not certified irreducible [m, admissible degrees]: [[3, [1, 2]], [5, [1, 4]], [7, [1, 6]], [15, [1, 14]], [17, [1, 16]], [23, [1, 22]], [31, [1, 30]], [35, [1, 34]], [47, [1, 46]], [53, [1, 52]], [63, [1, 62]], [71, [1, 70]], [95, [1, 94]], [107, [1, 106]], [127, [1, 126]], [143, [1, 142]]]
+G1 D = 4, m <= 150, all primes: gcd(P_m, P_(m+1)) = 1 certified at 150 orders; P_m irreducible certified at 150
+   not certified irreducible [m, admissible degrees]: []
+G1 D = 5, m <= 150, all primes: gcd(P_m, P_(m+1)) = 1 certified at 150 orders; P_m irreducible certified at 150
+   not certified irreducible [m, admissible degrees]: []
+G1 D = 6, m <= 150, all primes: gcd(P_m, P_(m+1)) = 1 certified at 150 orders; P_m irreducible certified at 148
+   not certified irreducible [m, admissible degrees]: [[5, [1, 4]], [29, [1, 28]]]
+G2 D = 3, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in []
+G3 D = 3: prime powers with p > 4D-5: 643; exceptions to H1: 30; of these with N/p^e <= p: 0; [m, p, N/p^e]: [[131, 11, 12], [142, 11, 13], [153, 11, 14], [181, 13, 14], [186, 11, 17], [194, 13, 15], [197, 11, 18], [207, 13, 16], [220, 13, 17], [252, 11, 23], [259, 13, 20], [263, 11, 24], [272, 13, 21], [274, 11, 25], [305, 17, 18], [307, 11, 28], [318, 11, 29], [322, 17, 19], [339, 17, 20], [350, 13, 27], [356, 17, 21], [363, 13, 28], [373, 11, 34], [373, 17, 22], [376, 13, 29], [379, 19, 20], [384, 11, 35], [389, 13, 30], [395, 11, 36], [398, 19, 21]]
+G2 D = 4, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in []
+G3 D = 4: prime powers with p > 4D-5: 571; exceptions to H1: 16; of these with N/p^e <= p: 0; [m, p, N/p^e]: [[181, 13, 14], [194, 13, 15], [207, 13, 16], [233, 13, 18], [246, 13, 19], [285, 13, 22], [305, 17, 18], [322, 17, 19], [339, 17, 20], [350, 13, 27], [356, 17, 21], [363, 13, 28], [376, 13, 29], [379, 19, 20], [390, 17, 23], [398, 19, 21]]
+G2 D = 5, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in []
+G3 D = 5: prime powers with p > 4D-5: 511; exceptions to H1: 7; of these with N/p^e <= p: 0; [m, p, N/p^e]: [[305, 17, 18], [322, 17, 19], [339, 17, 20], [373, 17, 22], [379, 19, 20], [390, 17, 23], [398, 19, 21]]
+G2 D = 6, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in [2]
+G3 D = 6: prime powers with p > 4D-5: 423; exceptions to H1: 0; of these with N/p^e <= p: 0; [m, p, N/p^e]: []
+G2 D = 7, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in [6]
+G3 D = 7: prime powers with p > 4D-5: 389; exceptions to H1: 0; of these with N/p^e <= p: 0; [m, p, N/p^e]: []
+G2 D = 8, m <= 400, primes dividing (m+1)(m+2) only: not certified at m in []
+G3 D = 8: prime powers with p > 4D-5: 389; exceptions to H1: 0; of these with N/p^e <= p: 0; [m, p, N/p^e]: []
+Z1 negative controls rejected: 6 of 6
+total failures: 0

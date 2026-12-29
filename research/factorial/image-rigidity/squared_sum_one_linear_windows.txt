@@ -1,0 +1,67 @@
+PARI/GP [2, 15, 4]
+A1 closed formula, n = 2, D <= 5, m <= 5, three families: 60 cases, 0 failures
+A2 closed formula, n = 3, D <= 3, m <= 4, three families: 24 cases, 0 failures
+A3 degree of the moment polynomial is m (n <= 8, D <= 8, m <= 40): 2240 cases, 0 failures
+B1 B_n = n! 2^n/(2n)! z^n y_n(1/z), n <= 220: 220 cases, 0 failures
+B2 B_(n+1) = B_n + z^2 B_(n-1)/((2n+1)(2n-1)), n <= 220: 220 cases, 0 failures
+B3 L_2(f^m) = (2m+1)! (B_(m+1) - 1)/z, m <= 200: 200 cases, 0 failures
+B4 constant and linear coefficients and degrees of B_m and (B_(m+1)-1)/z, m <= 200: 200 cases, 0 failures
+B5 (r+1) c M_r^(n) = M_(r+1)^(n-1) - (2r+n)!/(n-2)!, n = 2..8, r <= 60: 420 cases, 0 failures
+B6 M_r^(n) is a multiple of z^(1-n) Tail_(n-1) B_(r+n-1), n = 1..8, r <= 60: 480 cases, 0 failures
+B7 the same reduction for S^D + c x_1, D = 3..6, n = 2..5, r <= 20: 320 cases, 0 failures
+B8 M_r^(n) = kappa(n,r) z^(1-n) Tail_(n-1) B_(r+n-1) with the stated kappa, n = 1..8, r <= 60: 480 cases, 0 failures
+B9 two variables: M_(r+1)/kappa - M_r/kappa = z B_r/((2r+3)(2r+1)), r <= 200: 200 cases, 0 failures
+B10 n >= 3: linear relation between M_(r+1)^(n), M_r^(n) and M_(r+1)^(n-2), n = 3..8, r <= 60: 360 cases, 0 failures
+C1 coprime consecutive moment polynomials, D = 2, n = 2, 3, m <= 200: 400 cases, 0 failures
+C2 B_m irreducible, m <= 60 (Filaseta-Trifonov prove all m): 60 cases, 0 failures
+D1 (prediction P1) coprime consecutive moment polynomials, D = 2, n = 4..8, m <= 200: 1000 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 3, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 3, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 3, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 3, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 3, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 3, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 4, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 4, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 4, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 4, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 4, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 4, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 5, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 5, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 5, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 5, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 5, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 5, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 6, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 6, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 6, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 6, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 6, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 6, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 7, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 7, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 7, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 7, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 7, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 7, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G1, D = 8, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G1, D = 8, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G2, D = 8, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G2, D = 8, m <= 30: 30 cases, 0 failures
+E1 (prediction P2) coprime consecutive, G3, D = 8, m <= 80: 80 cases, 0 failures
+E2 (prediction P3) irreducible, G3, D = 8, m <= 30: 30 cases, 0 failures
+E3 (prediction P3) irreducible, D = 2, n = 2, m <= 60: 60 cases, 0 failures
+E3 (prediction P3) irreducible, D = 2, n = 3, m <= 60: 60 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 3, orders m <= 80 covered: 0: 0 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 4, orders m <= 80 covered: 38: 38 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 5, orders m <= 80 covered: 33: 33 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 6, orders m <= 80 covered: 41: 41 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 7, orders m <= 80 covered: 36: 36 cases, 0 failures
+F1 (statement P4) prime criterion, G1, D = 8, orders m <= 80 covered: 41: 41 cases, 0 failures
+G1 coprime consecutive, D = 2, n = 2..8, 201 <= m <= 400: 1400 cases, 0 failures
+G2 coprime consecutive, n = 2, three families, D = 3..8 with 81 <= m <= 200 and D = 9, 10 with m <= 200: 3360 cases, 0 failures
+G3 coprime consecutive, n = 3, three families, D = 3..6, m <= 100: 1200 cases, 0 failures
+G4 irreducible, n = 2, three families, D = 3..8, 31 <= m <= 60: 540 cases, 0 failures
+Z1 negative controls rejected: 6 of 6
+total failures: 0

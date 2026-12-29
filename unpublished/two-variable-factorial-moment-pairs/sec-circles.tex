@@ -1,0 +1,281 @@
+\section{Large top degrees}\label{sec:circles}
+
+For a large top degree no trace has to be computed. The bounds of Lemma
+\ref{lem:coeff} suffice, and they hold for every real $D\ge24$ and every
+order $m\ge4$. The comparison of this section is cruder than the chord
+criterion: it compares the squared radii of the two circles
+$|u+m|=m$ and $|u+m+1|=m+1$ in the variable $u=c/D$, near which a common
+root would have to lie, and it bounds all errors by absolute values. In
+exchange it gives a single number $X(D,m)$ that decreases in $D$ and in
+$m$, so that one evaluation settles a quadrant of pairs $(D,m)$.
+
+\subsection{The constants}
+
+Let $a$, $e_1$, $\eps$, $f$ be as in \eqref{eq:constants}. For $0\le u<1$
+put
+\begin{gather*}
+ U_1(u)=\sum_{k\ge3}u^k=\frac{u^3}{1-u},\qquad
+ U_2(u)=\sum_{k\ge3}k\,u^k=\frac{u^3(3-2u)}{(1-u)^2},\\
+ U_3(u)=\sum_{k\ge3}k^2u^k=\frac{u^3(9-11u+4u^2)}{(1-u)^3},
+\end{gather*}
+and for a real number $\rho\ge1$ with $\eps\rho<1$
+\[
+ \theta_2=\frac2{mD}+\frac4{D^2}+f\,U_2(\eps),\qquad
+ \theta_1(\rho)=\frac2{mD}+\frac{2\rho}{D^2}+\frac{f\,U_1(\eps\rho)}\rho,\qquad
+ \tau(\rho)=\frac{(1+\rho)^2/(2D)+2\theta_2}{1-\rho\,\theta_1(\rho)} .
+\]
+Let $r_0=1/(1-2\eps)$, let $r_{i+1}=\min\bigl(r_i,e^{\tau(r_i)}\bigr)$ for
+$i=0,1,2,3$, and $r=r_4$. Put
+\begin{gather*}
+ \beta=\frac{r^2/(2D)+r\theta_2/2}{1-r\theta_1(r)},\qquad\gamma=2\beta r^2,\qquad
+ \omega=\frac12+\beta r,\qquad r'=\Bigl(\frac1r-\frac{1+r}{m+1}\Bigr)^{-1},\\
+ \delta_2=\frac2{m(m+1)D}+\frac{12}{m^2D^2}+\frac1{m+2}\Bigl(\frac{e_1U_3(a)}a+f\,U_2(\eps)\Bigr),\\
+ \delta_1=\frac2{m(m+1)D}+\frac{6r}{m^2D^2}+\frac1{m+2}\Bigl(\frac{e_1U_2(ar)}{ar}+\frac{f\,U_1(\eps r)}r\Bigr),\\
+ \nu_1=\frac2{(m+1)D}+\frac2{D^2}+f\,U_1(\eps),\\
+ \nu_2=\frac{4r'^2}{(m+1)D}+\frac{6r'^3}{D^2}+f\,r'\bigl(U_2(\eps r')+U_1(\eps r')\bigr),\\
+ \chi=\frac{r\,\delta_2}2+r\,\beta\,\delta_1+\frac1{m+1}\Bigl(\frac{r'^3}D+\nu_1\omega+\nu_2\Bigr),\\
+ X=X(D,m)=\frac{2(m+1)^2}m\,\chi\,r^2+\Bigl(3+\frac1m\Bigr)\gamma .
+\end{gather*}
+These numbers are defined when
+\begin{equation}\label{eq:Xcond}
+ \eps<\tfrac13,\qquad r_0\,\theta_1(r_0)<1,\qquad a\,r<1,\qquad
+ \frac{1+r}{m+1}<\frac1r,\qquad\eps\,r'<1.
+\end{equation}
+The first condition is $\eps r_0<1$. The function $\theta_1$ increases and
+$r_i\le r_0$, so \eqref{eq:Xcond} gives $r_i\theta_1(r_i)<1$ for every $i$.
+
+\subsection{One root at two orders}
+
+\begin{lemma}[The roots in the scaled variable]\label{lem:roots}
+Let $m\ge4$ be an integer and $D\ge24$ a real number with
+\eqref{eq:Xcond}. Let $c$ be a complex root of $P_m$, $z=1+c/(mD)$ and
+$t=\log|z|$. Then:
+\begin{enumerate}
+\item $1/r\le|z|\le r$, and $t=\Re\bigl(L_m(1)-L_m(1/z)\bigr)$.
+\item $|t|\le\beta\,|z-1|^2$.
+\item $|e^{2t}-1|\le\gamma\,|z-1|^2$ and $|\Re(z-1)|\le\omega\,|z-1|^2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:level}, $\prod_j|z-\alpha_j|=\prod_j|1-\alpha_j|$, and
+$|\alpha_j|\le\eps$. If $|z|>1+2\eps$, every factor on the left exceeds
+$1+\eps\ge|1-\alpha_j|$. If $|z|<1-2\eps$, every factor on the left is
+below $1-\eps\le|1-\alpha_j|$. Both are impossible. So
+$1/r_0=1-2\eps\le|z|\le1+2\eps\le r_0$.
+
+Let $\rho\ge1$ be a number with $\eps\rho<1$, $\rho\,\theta_1(\rho)<1$ and
+$1/\rho\le|z|\le\rho$. Put $w=1/z$. Then $|w\,\alpha_j|<1$, and
+\eqref{eq:t} holds: $t=\Re(L_m(1)-L_m(w))$. Write $z=e^{t+i\varphi}$ and
+$L_m=L^0+\tilde L$ with $L^0(s)=(-s+\frac12s^2)/D$ and
+$\tilde L(s)=\sum_k\tilde\ell_ks^k$. By Lemma \ref{lem:coeff},
+$\tilde\ell_1=2/(mD)$, $|\tilde\ell_2|\le1/D^2$, and
+$|\tilde\ell_k|=|\ell_k|\le f\eps^k/k$ for $k\ge3$. So
+\[
+ \sum_kk^2\,|\tilde\ell_k|\le\theta_2,\qquad\sum_kk\,|\tilde\ell_k|\,\rho^{k-1}\le\theta_1(\rho).
+\]
+One has $L^0(1)-L^0(w)=-(1-w)^2/(2D)$ and $|1-w|=|z-1|/|z|$. Taking real
+parts term by term, as in Section \ref{sec:chord},
+\[
+ \Re\bigl(\tilde L(1)-\tilde L(w)\bigr)
+ =\sum_k\tilde\ell_k\,(1-\cos k\varphi)+\sum_k\tilde\ell_k\cos k\varphi\,(1-e^{-kt}),
+\]
+with $1-\cos k\varphi\le k^2(1-\cos\varphi)$ and
+$|1-e^{-kt}|\le k\,|t|\,e^{k|t|}\le k\,|t|\,\rho^k$. Hence
+\begin{equation}\label{eq:tbound}
+ |t|\le\frac{|z-1|^2}{2D\,|z|^2}+\theta_2\,(1-\cos\varphi)+\rho\,\theta_1(\rho)\,|t| .
+\end{equation}
+With $|z-1|/|z|=|1-w|\le1+\rho$ and $1-\cos\varphi\le2$ this gives
+$|t|\le\tau(\rho)$, so $e^{-\tau(\rho)}\le|z|\le e^{\tau(\rho)}$. So the
+number $\min(\rho,e^{\tau(\rho)})$ has the three properties of $\rho$
+again. By \eqref{eq:Xcond} the number $r_0$ has them. Hence so do
+$r_1,\dots,r_4=r$. This is part 1.
+
+For part 2 use \eqref{eq:tbound} with $\rho=r$, $|z|^{-2}\le r^2$ and
+\[
+ |z-1|^2=(e^t-1)^2+2e^t(1-\cos\varphi)\ge2e^t(1-\cos\varphi),
+\]
+which gives $1-\cos\varphi\le\frac r2|z-1|^2$. For part 3,
+$|e^{2t}-1|\le2|t|\max(1,e^{2t})\le2\beta r^2|z-1|^2$. And
+$\Re(z-1)=(e^t-1)-e^t(1-\cos\varphi)$, where
+$|e^t-1|\le|t|\max(1,e^t)\le\beta r\,|z-1|^2$ and
+$e^t(1-\cos\varphi)\le\frac12|z-1|^2$.
+\end{proof}
+
+\begin{lemma}[Two consecutive orders at one root]\label{lem:twoorders}
+Let $m\ge4$ be an integer and $D\ge24$ a real number with
+\eqref{eq:Xcond}. Let $c$ be a complex root of $P_m$, $z=1+c/(mD)$,
+$t=\log|z|$ and $z'=1+c/((m+1)D)$. Then $1/r'\le|z'|\le r$, and the real number
+\[
+ \Delta=\Re\bigl(L_{m+1}(1)-L_{m+1}(1/z')\bigr)-t
+\]
+satisfies $|\Delta|\le\chi\,|z-1|^2$, that is
+$-\chi\,|z-1|^2\le\Delta\le\chi\,|z-1|^2$.
+\end{lemma}
+
+\begin{proof}
+Since $z'-1=\frac m{m+1}(z-1)$, the point $z'=z-(z-1)/(m+1)$ lies on the
+segment from $1$ to $z$. So $|z'|\le\max(1,|z|)\le r$. Every point $\zeta$
+of the segment from $z'$ to $z$ satisfies $|\zeta-1|\le|z-1|$ and
+\[
+ |\zeta|\ge|z|-\frac{|z-1|}{m+1}\ge\frac1r-\frac{1+r}{m+1}=\frac1{r'} .
+\]
+For $j=m$ and $j=m+1$ put $\Psi_j(\zeta)=L_j(1)-L_j(1/\zeta)$ for
+$|\zeta|\ge1/r'$. The series converge because $\eps r'<1$; Lemma
+\ref{lem:size} applies at both orders. By Lemma \ref{lem:roots},
+$t=\Re\Psi_m(z)$. So $\Delta=\Re\Psi_{m+1}(z')-\Re\Psi_m(z)=\Delta_1+\Delta_2$ with
+\[
+ \Delta_1=\Re\bigl(\Psi_{m+1}(z)-\Psi_m(z)\bigr),\qquad
+ \Delta_2=\Re\bigl(\Psi_{m+1}(z')-\Psi_{m+1}(z)\bigr).
+\]
+We bound the absolute values of $\Delta_1$ and of $\Delta_2$.
+
+\emph{The change of the order.} Put $g_k=\ell_k(m+1)-\ell_k(m)$,
+$w=1/z$ and $z=e^{t+i\varphi}$ with real $\varphi$. Then $\Psi_{m+1}(z)-\Psi_m(z)=\sum_kg_k\,(1-w^k)$. By part 3 of
+Lemma \ref{lem:coeff}, $\sum_kk^2|g_k|\le\delta_2$ and
+$\sum_kk\,|g_k|\,r^{k-1}\le\delta_1$; the series converge because $a\,r<1$.
+As for \eqref{eq:tbound}, and with parts 1 and 2 of Lemma \ref{lem:roots},
+\[
+ |\Delta_1|\le\delta_2\,(1-\cos\varphi)+r\,\delta_1\,|t|
+ \le\Bigl(\frac{r\,\delta_2}2+r\,\beta\,\delta_1\Bigr)|z-1|^2 .
+\]
+
+\emph{The change of the point.} Write $\Psi_{m+1}=\Psi^0+\tilde\Psi$ with
+$\Psi^0(\zeta)=-(1-1/\zeta)^2/(2D)$ and
+$\tilde\Psi(\zeta)=\tilde L(1)-\tilde L(1/\zeta)$, where
+$\tilde L=\sum_k\tilde\ell_ks^k$ now belongs to the order $m+1$:
+$\tilde\ell_1=2/((m+1)D)$, $|\tilde\ell_2|\le1/D^2$ and
+$|\tilde\ell_k|\le f\eps^k/k$ for $k\ge3$. Let $\zeta$ be on the segment
+from $z'$ to $z$.
+\begin{itemize}
+\item $\Psi^{0\prime}(\zeta)=-(\zeta-1)/(D\zeta^3)$, so
+$|\Psi^{0\prime}(\zeta)|\le r'^3\,|z-1|/D$.
+\item $\tilde\Psi'(\zeta)=\sum_kk\,\tilde\ell_k\,\zeta^{-k-1}$. The number
+$\tilde\Psi'(1)=\sum_kk\,\tilde\ell_k$ is real, and
+$|\tilde\Psi'(1)|\le\nu_1$.
+\item Put $\xi=1/\zeta$. Then $|\xi|\le r'$,
+$|\xi-1|=|\zeta-1|/|\zeta|\le r'\,|z-1|$ and
+$|\xi^{k+1}-1|\le(k+1)\,r'^k\,|\xi-1|$. So
+$|\tilde\Psi'(\zeta)-\tilde\Psi'(1)|\le|z-1|\sum_kk(k+1)\,|\tilde\ell_k|\,r'^{k+1}\le\nu_2\,|z-1|$.
+\end{itemize}
+Integrate $\Psi_{m+1}'$ along the segment from $z$ to $z'$, where
+$z'-z=-(z-1)/(m+1)$. The real number $\tilde\Psi'(1)$ multiplies
+$\Re(z'-z)$. So
+\[
+ |\Delta_2|
+ \le\frac{|z-1|}{m+1}\cdot\frac{r'^3\,|z-1|}D+\frac{\nu_1\,|\Re(z-1)|}{m+1}+\frac{|z-1|}{m+1}\cdot\nu_2\,|z-1| ,
+\]
+and by part 3 of Lemma \ref{lem:roots} this is at most
+$(r'^3/D+\nu_1\omega+\nu_2)\,|z-1|^2/(m+1)$. By the definition of $\chi$,
+$|\Delta|\le|\Delta_1|+|\Delta_2|\le\chi\,|z-1|^2$.
+\end{proof}
+
+\begin{theorem}[The criterion $X<1$]\label{thm:X}
+Let $m\ge4$ be an integer and $D\ge24$ a real number with
+\eqref{eq:Xcond} and $X(D,m)<1$. Then $P_m$ and $P_{m+1}$ have no common
+complex root.
+\end{theorem}
+
+\begin{proof}
+Let $c$ be a common root and $u=c/D$. Then $u\ne0$. Let $z$, $z'$ and $t$
+be as in Lemma \ref{lem:twoorders}, and $t'=\log|z'|$. Since $c$ is a root
+of $P_{m+1}$, and $|z'|\ge1/r'>\eps$, equation \eqref{eq:t} at the order
+$m+1$ gives $t'=\Re\bigl(L_{m+1}(1)-L_{m+1}(1/z')\bigr)$, and Lemma
+\ref{lem:twoorders}, where $\Delta=t'-t$, gives $|t'-t|\le\chi\,|z-1|^2$.
+
+Put $N_k=|u+k|^2-k^2=|u|^2+2k\Re u$. Then $N_m=m^2(e^{2t}-1)$,
+$N_{m+1}=(m+1)^2(e^{2t'}-1)$ and
+\[
+ 2\Re u=N_{m+1}-N_m=(m+1)^2\bigl(e^{2t'}-e^{2t}\bigr)+(2m+1)\bigl(e^{2t}-1\bigr).
+\]
+Since $|z|\le r$ and $|z'|\le r$, one has
+$|e^{2t'}-e^{2t}|\le2r^2|t'-t|$. With $|z-1|=|u|/m$ and part 3 of Lemma
+\ref{lem:roots},
+\[
+ |2\Re u|\le\bigl(2(m+1)^2\chi\,r^2+(2m+1)\,\gamma\bigr)\frac{|u|^2}{m^2}.
+\]
+On the other hand $2m\Re u=N_m-|u|^2\le-(1-\gamma)|u|^2$, so
+$|2\Re u|\ge(1-\gamma)|u|^2/m$. Dividing by $|u|^2/m$ gives
+$1-\gamma\le2(m+1)^2\chi r^2/m+(2+1/m)\gamma$, that is $X\ge1$.
+\end{proof}
+
+\begin{proposition}[The number $X$ at three pairs]\label{prop:X}
+\begin{enumerate}
+\item If \eqref{eq:Xcond} holds at a pair $(D_0,m_0)$ with $D_0\ge24$ and
+$m_0\ge4$, then it holds at every pair $(D,m)$ with a real $D\ge D_0$ and
+an integer $m\ge m_0$, and $X(D,m)\le X(D_0,m_0)$.
+\item At the pairs $(105,4)$, $(65,30)$ and $(63,200)$ the conditions
+\eqref{eq:Xcond} hold, and
+\[
+ X(105,4)\le0.994520,\qquad X(65,30)\le0.979960,\qquad X(63,200)\le0.988800 .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+1. The numbers $a$, $e_1$, $\eps$ and $f=\frac14+\frac{11}{4(16D+1)}$
+decrease as $D$ grows. The functions $U_i$ are power series with
+nonnegative coefficients, and so are $U_1(\eps\rho)/\rho$, $U_3(a)/a$ and
+$U_2(ar)/(ar)$ in their arguments. So $\theta_2$ and $\theta_1(\rho)$ do
+not increase when $D$ or $m$ grows, and $\theta_1(\rho)$ and $\tau(\rho)$
+increase with $\rho$. By induction on $i$ the numbers $r_i$ do not increase
+when $D$ or $m$ grows. Each condition of \eqref{eq:Xcond} is an upper bound
+for a number that does not increase, given the conditions before it, so
+\eqref{eq:Xcond} holds at the larger pair, and $\beta$ and $r'$ are defined
+there. Then $\beta$, $\gamma$, $\omega$, $r'$, $\nu_1$ and $\nu_2$ do not
+increase either. In
+\[
+ X=\frac{(m+1)^2}m\bigl(r\,\delta_2+2r\beta\,\delta_1\bigr)r^2
+ +\frac{2(m+1)}m\Bigl(\frac{r'^3}D+\nu_1\omega+\nu_2\Bigr)r^2+\Bigl(3+\frac1m\Bigr)\gamma
+\]
+the order enters the first term, apart from $r$ and $\beta$, through the
+factors $(m+1)/m^2$, $(m+1)^2/m^3$ and $(m+1)^2/(m(m+2))$, which decrease,
+and the other two terms through $(m+1)/m$, $1/m$, $r'$, $\nu_1$ and
+$\nu_2$. So $X$ does not increase when $D$ or $m$ grows.
+
+2. As long as the conditions \eqref{eq:Xcond} hold, each of the numbers
+$r_0$, $\theta_2$, $\theta_1(r_i)$, $\tau(r_i)$, $r_{i+1}$, $\beta$,
+$\gamma$, $\omega$, $r'$, $\delta_2$, $\delta_1$, $\nu_1$, $\nu_2$, $\chi$
+and $X$ is a non-decreasing function of $a$, $e_1$, $\eps$ and of the
+numbers before it. If \eqref{eq:Xcond} holds with upper bounds in the
+places of these numbers, it holds for the numbers themselves. The chain is
+evaluated at the three pairs in exact rational arithmetic (Section
+\ref{sec:computations}). The evaluation starts from rational upper bounds
+for $a$, $e_1$ and $\eps$, which come from rational bounds for the two
+square roots, and $f$ is exact. For a rational $0\le u<1$ it uses
+$e^u\le\sum_{j\le24}u^j/j!+u^{25}/(25!\,(1-u))$, and it rounds every
+intermediate result up to $30$ decimals. The conditions \eqref{eq:Xcond}
+hold for the upper bounds, and the results are the three upper bounds for
+$X$.
+\end{proof}
+
+Table \ref{tab:X} lists the numbers of the chain at the three pairs. The
+margins are small, and the three pairs are, in floating point, the least
+integers $D$ with \eqref{eq:Xcond} and $X<1$ at the orders $4$, $30$ and
+$200$. The largest loss is in part 3 of Lemma \ref{lem:coeff}.
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{rrccccccccccc}
+$D$ & $m$ & $a$ & $e_1$ & $\eps$ & $f$ & $r$ & $\beta D$ & $\gamma D$ & $\omega$ & $r'$ & $\chi Dm$ & $X$\\ \hline
+105 & 4 & 0.215 & 0.303 & 0.196 & 0.252 & 1.047 & 1.254 & 2.748 & 0.513 & 1.832 & 27.893 & 0.995\\
+65 & 30 & 0.279 & 0.395 & 0.249 & 0.253 & 1.075 & 1.254 & 2.896 & 0.521 & 1.158 & 22.273 & 0.980\\
+63 & 200 & 0.284 & 0.402 & 0.253 & 0.253 & 1.076 & 1.241 & 2.872 & 0.522 & 1.089 & 22.947 & 0.989
+\end{tabular}
+\caption{The chain of constants of Section \ref{sec:circles} at three
+pairs, in floating point and rounded up to three decimals.}
+\label{tab:X}
+\end{table}
+
+\begin{corollary}\label{cor:X}
+The polynomials $P_m$ and $P_{m+1}$ have no common complex root for every
+real $D\ge105$ and every order $m\ge4$, for every real $D\ge65$ and every
+order $m\ge30$, and for every real $D\ge63$ and every order $m\ge200$.
+\end{corollary}
+
+\begin{proof}
+Theorem \ref{thm:X} and Proposition \ref{prop:X}.
+\end{proof}
+
+Corollaries \ref{cor:chord} and \ref{cor:X} together give Theorem
+\ref{thm:large}. For $63\le D\le99$ both apply.

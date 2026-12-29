@@ -1,0 +1,353 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\newcommand{\Lam}{\Lambda}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\rhos}{\varrho_*}
+\newcommand{\Lag}{\mathcal L}
+\newcommand{\ab}{{\mathbf a}}
+\newcommand{\bb}{{\mathbf b}}
+\newcommand{\gb}{{\boldsymbol\gamma}}
+\newcommand{\tg}{{\tilde{\boldsymbol\gamma}}}
+\newcommand{\hQ}{{\widehat Q}}
+\newcommand{\kk}{{\varkappa}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Res}{Res}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+
+\title{Consecutive factorial moments of the polynomials
+$(x+y)^D+c\,x(x+y)^{D-2}$}
+\author{Roy van Rijn}
+\date{}
+\hypersetup{pdftitle={Consecutive factorial moments of the polynomials (x+y)\textasciicircum D + c x (x+y)\textasciicircum(D-2)},
+  pdfauthor={Roy van Rijn}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $\Lam$ be the linear functional on polynomials in two variables with
+$\Lam(x^iy^j)=i!\,j!$. For an integer $D\ge2$ and an element $c$ of a field
+of characteristic zero put $F=(x+y)^D+c\,x(x+y)^{D-2}$. We prove that
+$\Lam(F^m)$ and $\Lam(F^{m+1})$ are not both zero, for every such $D$, every $c$
+and every $m\ge1$. The moment of order $m$ is a constant times a polynomial
+$P_m(c)$, and $c\,P_m(c)$ plus a constant is a Laguerre polynomial with a
+large negative parameter, hence the characteristic polynomial of a complex
+symmetric tridiagonal matrix. After scaling, the roots of $P_m$ are the
+solutions $z\ne1$ of $\det(z-A_m)=\det(1-A_m)$ for a matrix $A_m$ of small
+norm. A common root of $P_m$ and $P_{m+1}$ gives two such points, for two
+consecutive orders, on one chord through the point $1$, and the derivative
+of the logarithm of the determinant along the chord excludes this. For the
+integers $24\le D\le99$ and the orders $m\ge200$ this is made exact through
+the traces of the first sixteen powers of the matrix, which are
+polynomials in the order, with one certificate in rational arithmetic for
+each $D$. For real $D\ge63$ and $m\ge200$ a cruder comparison with general
+bounds suffices. The orders $m\le200$ are settled for all these $D$ at
+once by one prime for each order, and the top degrees $D\le23$ by an
+arithmetic argument with primes that divide one of the integers
+$(D-1)m+2+j$. The proof relies on exact computations, which are described.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection*{The problem}
+
+Let $K$ be a field of characteristic zero. The factorial functional on a
+polynomial ring over $K$ is the $K$-linear map $\Lam$ that sends a monomial
+$x_1^{e_1}\cdots x_n^{e_n}$ to $e_1!\cdots e_n!$. The Strong Factorial
+Conjecture of Edo and van den Essen \cite{EE} asserts that a polynomial
+with $r$ nonzero terms has a nonzero factorial moment $\Lam(f^m)$ in every
+run of $r$ consecutive positive orders $m$. For two terms in one variable
+the conjecture concerns pairs of consecutive orders; Rocks \cite{R} studied
+this case, and Filaseta and Rocks \cite{FR} proved the irreducibility of
+the moment polynomials of the support $\{0,d\}$ on a set of orders of
+positive lower density. For every binomial in one variable the conclusion
+was proved in \cite{vR}: no two consecutive positive factorial moments of
+a nonzero binomial vanish.
+
+The family treated here comes from the work of Long and Le Blanc
+\cite{LL}, which prompted this paper. Let $f=S^D+f_{D-1}+\dots+f_0$ be a
+polynomial in $n$ variables with complex coefficients, where
+$S=x_1+\dots+x_n$ and $f_j$ is homogeneous of degree $j$. Their radial
+theorem \cite[Theorem~2.1]{LL} states that $\Lam(f^m)/\Gamma(Dm+n)$ tends,
+as $m\to\infty$, to the integral of $\exp(f_{D-1}/D)$ over the simplex
+$t_i\ge0$, $t_1+\dots+t_n=1$. If the integral is not zero, every
+sufficiently large moment of $f$ is nonzero. The integral can vanish: for
+$(x+y)^2+2zx$ it is $(e^z-1)/z$, and \cite[Example~2.4]{LL} treats
+$z=2\pi i$ by a first correction. A limit of this kind gives no bound for
+the order from which the moments are nonzero, and it says nothing about
+two given consecutive orders. For the polynomial $F$ below the limit is
+$(e^h-1)/h$ with $h=c/D$, which vanishes at $c=2\pi ikD$ for every nonzero
+integer $k$. Here we ask for a statement at every order and for every $c$.
+
+This paper treats a one-parameter family in two variables. Put $S=x+y$, let
+$D\ge2$ be an integer, and
+\[
+ F=S^D+c\,x\,S^{D-2},\qquad c\in K .
+\]
+For $c\ne0$ the polynomial $F$ has $2D$ monomials, so the conjecture asks
+for a nonzero moment in every run of $2D$ consecutive orders. We prove
+that every run of two orders contains one.
+
+\begin{theorem}\label{thm:main}
+Let $K$ be a field of characteristic zero, $D\ge2$ an integer, $c\in K$ and
+$F=(x+y)^D+c\,x(x+y)^{D-2}$. For every integer $m\ge1$ at least one of
+$\Lam(F^m)$ and $\Lam(F^{m+1})$ is not zero.
+\end{theorem}
+
+The moment $\Lam(F^m)$ is a positive constant times
+\[
+ P_m(c)=\sum_{k=0}^{m}\binom{m+1}{k}\bigl((D-1)m+2\bigr)_k\,c^{\,m-k},
+\]
+where $(u)_k=u(u+1)\cdots(u+k-1)$ (Lemma \ref{lem:moments}). So Theorem
+\ref{thm:main} says that the monic integer polynomials $P_m$ and $P_{m+1}$
+have no common root. The coefficients of $P_m$ are polynomials in $D$, and
+the first three parts of the next theorem hold for a real number $D$.
+
+\begin{theorem}\label{thm:large}
+Let $D$ be a real number and $m$ an integer. The polynomials $P_m$ and
+$P_{m+1}$ have no common complex root in each of the following cases:
+\begin{enumerate}
+\item $D\ge105$ and $m\ge4$;
+\item $D\ge65$ and $m\ge30$;
+\item $D\ge63$ and $m\ge200$;
+\item $D$ is an integer with $24\le D\le99$, and $m\ge200$.
+\end{enumerate}
+In particular this holds for every integer $D\ge24$ and every $m\ge200$.
+\end{theorem}
+
+\subsection*{The idea}
+
+Adding a constant to $c\,P_m(c)$ completes it to a classical polynomial:
+\[
+ H_m(c)=c\,P_m(c)+K_m,\qquad K_m=\bigl((D-1)m+2\bigr)_{m+1},
+\]
+is, up to a constant factor, the Laguerre polynomial of degree $m+1$ with
+the negative parameter $-(Dm+3)$. The three-term recurrence of the Laguerre
+polynomials makes $H_m$ the characteristic polynomial of a tridiagonal
+matrix $T_m$, which for a negative parameter is complex symmetric and not
+Hermitian. The roots of $P_m$ are the points $c\ne0$ at which $H_m$ takes
+its value at the origin: $H_m(c)=H_m(0)$. They form a level set of a
+Laguerre polynomial, not its zero set.
+
+The eigenvalues of $T_m$ lie within about $2m\sqrt D$ of the point $-Dm$,
+which is far from the origin when $D$ is large. Put
+\[
+ z=1+\frac c{mD},\qquad A_m=1+\frac{T_m}{mD}.
+\]
+Then $c$ is a root of $P_m$ exactly when $z\ne1$ and
+$\det(z-A_m)=\det(1-A_m)$, and $A_m$ has norm about $2/\sqrt D$. Since
+$\det(z-A_m)$ is close to $z^{m+1}$, the scaled roots lie near the unit
+circle. More precisely
+\[
+ \frac1{m+1}\log\frac{|\det(z-A_m)|}{\det(1-A_m)}
+ =\log|z|-\Re\bigl(L_m(1)-L_m(1/z)\bigr),\qquad
+ L_m(s)=-\sum_{k\ge1}\frac{\tr(A_m^k)}{k\,(m+1)}\,s^k,
+\]
+and the coefficients of $L_m$ are of the size $1/D$.
+
+Now let $c$ be a common root of $P_m$ and $P_{m+1}$. It gives the point $z$
+for the order $m$ and the point $z'=1+c/((m+1)D)$ for the order $m+1$, and
+\[
+ z'=1+\frac m{m+1}\,(z-1)
+\]
+lies on the chord from $1$ to $z$, at the distance $|z-1|/(m+1)$ from $z$.
+The point $z$ lies on the level curve of the order $m$ and $z'$ on the
+level curve of the order $m+1$. The two curves almost agree: the
+coefficients of $L_{m+1}-L_m$ are of the size $1/(mD)$, so the function
+that vanishes on the curve of the order $m+1$ is at most of the size
+$|z-1|^2/(mD)$ at $z$. But both curves are close to the unit circle, and a
+chord of a circle that starts at the point $1$ of the circle crosses it
+transversally at its other end: from $z'$ to $z$ the logarithm of the
+absolute value grows by about $|z-1|^2/(2m)$. This is larger by a factor of
+the size $D$. So for a large $D$ the point $z'$ cannot lie on the curve of
+the order $m+1$.
+
+To turn this into a proof one needs the size of the coefficients of $L_m$
+and of their change from $m$ to $m+1$. Section \ref{sec:log} gives two
+kinds of bounds. General bounds, from norms of $A_m$ and of
+$A_{m+1}-A_m$, hold for every real $D\ge24$ and every $m\ge4$. And the
+traces $\tr\bigl((mD\,A_m)^k\bigr)$ are polynomials in $m$ of degree at
+most $k+1$, by a count of closed walks, so that for a given $D$ the first
+coefficients can be computed exactly for all orders at once. The chord
+criterion of Section \ref{sec:chord} takes such bounds as its input and
+reduces the absence of common roots at all orders $m\ge m_0$ to one
+inequality between eight sums. With exact traces for $k\le16$ and the
+general bounds for $k\ge17$ this inequality holds for each integer
+$24\le D\le99$ at $m_0=200$. At $D=24$ the margin is small. For
+$D\ge63$ the general bounds alone suffice, in a cruder comparison that
+gives one number $X(D,m)$, decreasing in $D$ and in $m$ (Section
+\ref{sec:circles}).
+
+\subsection*{The other ranges}
+
+The analytic argument leaves the orders $m<200$ for $D\ge24$, and the top
+degrees $D\le23$.
+
+For a fixed order the resultant $R_m(D)$ of $P_m$ and $P_{m+1}$ is a
+polynomial in $D$ with integer coefficients, and a prime $p$ settles every
+integer $D$ in a residue class modulo $p$ at once. The class of $0$ needs
+care, because $R_m$ is divisible by $D^2$. Section \ref{sec:orders}
+computes the lowest coefficient of $R_m$ in closed form, from the
+resultant of two consecutive classical Laguerre polynomials, and finds
+that its prime factors are at most $m+2$. So one prime $p>m+2$, with
+$p-1$ greatest common divisors over $\FF_p$, settles an order for all
+integers $D\ne0$. Such a prime was found for every $m\le200$.
+
+For $D\le23$ the proof is arithmetic (Sections \ref{sec:window} and
+\ref{sec:shifts}). Modulo a prime that divides one of the integers
+$(D-1)m+2+j$ with $D-1\le j\le m$, the polynomials $P_m$ and $P_{m+1}$
+reduce to two polynomials of one hypergeometric family, and a contiguous
+relation confines their common roots to the zeros of an explicit
+polynomial $\bb$ of degree $D-2$. A common factor over $\QQ$ would have a
+resultant with $\bb$ that is divisible by all these primes and is small.
+This needs that $\bb$ is coprime to a second explicit polynomial, which is
+proved for $4\le D\le23$ from a three-term recurrence in the shift $D-1$,
+its Casoratian and a finite list of divisibility conditions, and it needs
+enough primes, which come from the bounds of
+Rosser and Schoenfeld \cite{RS} and from counts.
+
+\subsection*{The proofs of the two theorems}
+
+Parts 1 to 3 of Theorem \ref{thm:large} are Corollary \ref{cor:X}, and part
+4 is Corollary \ref{cor:chord}.
+
+\begin{proof}[Proof of Theorem \ref{thm:main}]
+By Lemma \ref{lem:moments} it suffices that $P_m$ and $P_{m+1}$ have no
+common root. For $2\le D\le10$ this is Corollary \ref{cor:D10}, for $D=11$
+and $D=12$ it is Corollary \ref{cor:D1112}, and for $13\le D\le23$ it is
+Corollary \ref{cor:D1323}. Let $D\ge24$. For $m\le200$ it is Corollary
+\ref{cor:orders}. For $m\ge200$ it is Corollary \ref{cor:chord} if
+$D\le99$, and Corollary \ref{cor:X} if $D\ge100$.
+\end{proof}
+
+\subsection*{Related work}
+
+For a positive integer $u$ the polynomials $G(N,u)$ of Section
+\ref{sec:matrix} are, up to normalization, generalized Laguerre
+polynomials with a negative integral parameter, whose algebraic properties
+were studied by Hajir \cite{H}. The asymptotic behaviour of Laguerre
+polynomials of degree $n$ with a negative parameter proportional to $n$,
+and of their zeros, has been studied by Kuijlaars and McLaughlin: for a
+ratio above $1$, which is the case here, in \cite{KM1}, and for a ratio
+between $0$ and $1$ in \cite{KM2}. That work concerns the polynomials
+themselves and their zeros, here the eigenvalues of $T_m$, for which we
+need only the crude localization of Lemma \ref{lem:tridiagonal}. We
+consulted this literature through titles and abstracts only. We did not find the level sets $H_m=H_m(0)$ at two
+consecutive orders, or the resultant of Section \ref{sec:orders}, treated
+there. The search was not exhaustive, and no novelty is claimed for the
+individual lemmas. The tools are classical: the theorem of Rouch\'e, the
+inequality of Schur for eigenvalues, traces as sums over closed walks,
+Newton polygons, Hensel's lemma, contiguous relations of confluent
+hypergeometric functions, and explicit bounds for the Chebyshev function.
+
+\input{sec-matrix}
+\input{sec-log}
+\input{sec-chord}
+\input{sec-circles}
+\input{sec-orders}
+\input{sec-window}
+\input{sec-shifts}
+\input{sec-computations}
+
+\section{Limits and open questions}\label{sec:limits}
+
+Theorem \ref{thm:main} is assembled from separate arguments for five
+ranges of $D$, namely $2\le D\le10$, $D=11,12$, $13\le D\le23$,
+$24\le D\le99$ and $D\ge100$, and for $D\ge24$ from two ranges of $m$. Each
+of them uses a computation of Section \ref{sec:computations}. The computations were run with one
+installation of PARI/GP and were not replayed independently.
+
+For a real $D$ that is not an integer this paper proves nothing beyond
+parts 1 to 3 of Theorem \ref{thm:large}. Proposition \ref{prop:oneprime}
+and the arithmetic of Sections \ref{sec:window} and \ref{sec:shifts} are
+statements about integers $D$.
+
+The chord criterion was applied only for $D\ge24$. Its margin at $D=24$ is
+$0.013$, while at the roots of $P_{200}$ the quantities that it bounds are
+far from their bounds, so sharper estimates might extend the range
+downward. We did not try this, and we do not know whether an
+analytic argument of this kind can reach the smallest top degrees, where
+the matrix $A_m$ is not small.
+
+We have no proof that a prime as in Proposition \ref{prop:oneprime} exists
+for every order, and no proof that $\bb$ and $\tg$ are coprime at every
+order for every $D$. Either statement would replace a finite computation
+by an argument.
+
+In $n\ge3$ variables the moments of $S^D+c\,x_1S^{D-2}$, with
+$S=x_1+\dots+x_n$, lead to a Laguerre polynomial from which the $n-1$
+lowest terms are removed, and not only the constant term. This case is not
+treated here.
+
+\paragraph{Electronic supplement.}
+The electronic supplement accompanying this article contains the PARI/GP
+program of Section \ref{sec:computations} with its output, and the second
+implementations of the two analytic certificates with their outputs.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{KM2}
+
+\bibitem[EE]{EE} E. Edo and A. van den Essen,
+\emph{The Strong Factorial Conjecture},
+\href{https://arxiv.org/abs/1304.3956v2}{arXiv:1304.3956v2}, 2013.
+
+\bibitem[FR]{FR} M. Filaseta and B. Rocks,
+\emph{On the irreducibility of a polynomial associated with the Strong
+Factorial Conjecture}, Colloq. Math. \textbf{145} (2016), 307--314.
+\href{https://doi.org/10.4064/cm6761-3-2016}{doi:10.4064/cm6761-3-2016}.
+
+\bibitem[H]{H} F. Hajir,
+\emph{Algebraic properties of a family of generalized Laguerre
+polynomials}, Canad. J. Math. \textbf{61} (2009), 583--603.
+\href{https://doi.org/10.4153/CJM-2009-031-6}{doi:10.4153/CJM-2009-031-6},
+\href{https://arxiv.org/abs/math/0406307}{arXiv:math/0406307}.
+
+\bibitem[KM1]{KM1} A. B. J. Kuijlaars and K. T-R McLaughlin,
+\emph{Riemann--Hilbert analysis for Laguerre polynomials with large
+negative parameter}, Comput. Methods Funct. Theory \textbf{1} (2001),
+205--233.
+\href{https://arxiv.org/abs/math/0204248}{arXiv:math/0204248}.
+
+\bibitem[KM2]{KM2} A. B. J. Kuijlaars and K. T-R McLaughlin,
+\emph{Asymptotic zero behavior of Laguerre polynomials with negative
+parameter}, Constr. Approx. \textbf{20} (2004), 497--523.
+\href{https://arxiv.org/abs/math/0205175}{arXiv:math/0205175}.
+
+\bibitem[LL]{LL} C. D. Long and A.-A. Le Blanc,
+\emph{Exponential Periods and Factorial Moments}, December 2026,
+\href{https://hexagonmath.org/pdf/2612.00058v3}{Hexagon 2612.00058v3}.
+
+\bibitem[R]{R} B. Rocks,
+\emph{On the incompatibility of diophantine equations arising from the
+Strong Factorial Conjecture}, J. Algebra \textbf{478} (2017), 341--352.
+\href{https://doi.org/10.1016/j.jalgebra.2017.01.039}{doi:10.1016/j.jalgebra.2017.01.039}.
+
+\bibitem[RS]{RS} J. B. Rosser and L. Schoenfeld,
+\emph{Approximate formulas for some functions of prime numbers},
+Illinois J. Math. \textbf{6} (1962), 64--94.
+\href{https://doi.org/10.1215/ijm/1255631807}{doi:10.1215/ijm/1255631807}.
+
+\bibitem[vR]{vR} R. van Rijn,
+\emph{The Strong Factorial Conjecture for Univariate Binomials},
+Hexagon 2611.01063v1, November 2026.
+
+\end{thebibliography}
+\end{document}

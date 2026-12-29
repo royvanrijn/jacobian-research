@@ -1,0 +1,86 @@
+{
+  "scope": "Theorem 1 of the manuscript: for every integer D at least 2, every order m at least 1 and every c in a field of characteristic zero, the factorial moments of order m and m+1 of (x+y)^D + c x (x+y)^(D-2) are not both zero. Theorem 2: four ranges of a real D and of m in which the moment polynomials of two consecutive orders have no common complex root. The mathematics is that of the research note research/factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md, restricted to two variables and reordered. The manuscript adds no statement to the note.",
+  "analytic_review": [
+    "Sections 2 to 6 were written from the research note and compared with it statement by statement: the moment formula, the Laguerre identity for the completed polynomial, the contiguous relation and the tridiagonal determinant, the four parts of the lemma on the size of the scaled matrix, the coefficients of the logarithm and their changes, the closed-walk proof that the traces are polynomials in the order, every step of the chord criterion, the chain of constants of Section 5 and its monotonicity, and the lowest coefficient of the resultant with the case n = 2 of the lemma on the lowest term.",
+    "Sections 7 and 8 were transcribed from the research note with the number of variables set to 2. Rechecked by hand in this form: the two root-valuation statements at a window prime, the two congruences of the theorem on a common factor, the shift lemma and its constants, the exact contiguity identity including the term with the factor N, the examples of the polynomial b for D = 3 and D = 4, the companion polynomial for the shift 2, the count of primes behind each corollary, and the valuations in the theorem on exponent bounds.",
+    "For the shift 2 the companion polynomial is (M-q)(q+M+1). One remark of the research note had the opposite sign; it was corrected in the note on 25 December 2026, and the pins of the note were moved to the corrected file. The remark only uses that the polynomial vanishes at q = M, and no proof depends on the sign.",
+    "Two numerators in the lemma on primes in the windows were adapted to two variables: after the bound for the logarithm they are 3m+4 and 5m+5. The first edition of the manuscript had kept 3m+24 and 5m+25, which are the bounds of the research note for up to twelve variables. The note is correct as it stands, the inequalities hold with either numerator, and no proof depends on the difference.",
+    "The table of the chord certificate at five top degrees was compared with the recorded output of the second implementation, and the three bounds for the number X with the recorded outputs of both implementations. In the revised edition the table prints the eight sums and the numbers sigma, kappa, v1, v2, v3 and the margin with the digits of the recorded output of the second implementation in Python; nothing was computed for the revision."
+  ],
+  "finite_replay": {
+    "environment": "PARI/GP 2.15.4 and Python 3, Ubuntu 24.04 WSL",
+    "location": "research/factorial/image-rigidity/",
+    "commands": [
+      "gp -q -s 3000000000 flat_top_linear_angular_two_window.gp",
+      "gp -q -s 2000000000 flat_top_linear_angular_two_window_chord_second.gp",
+      "python3 -I flat_top_linear_angular_two_window_chord_second.py",
+      "python3 -I flat_top_linear_angular_two_window_circles_second.py"
+    ],
+    "parts_used": "T2, T6, T8 (certificate for 24 <= D <= 99), S4 (number X at three pairs), P4 (one prime for each order up to 200), B2, D1, E1, F1, G1 (top degrees up to 10), M2 (coprimality of b and its companion for 4 <= D <= 23), L4 and N2 (counts of primes for 11 <= D <= 23).",
+    "outcome": "The recorded output of the main program, of 25 December 2026, reports no failure in these parts. The three second implementations were rerun on 25 December 2026 from the retained files and agree with it: the margins 0.0129776 at D = 24 and 0.0332389 at D = 25, increasing up to D = 99, and the bounds 0.994520, 0.979960 and 0.988800 for X. The main program was not rerun for this manuscript.",
+    "second_implementations": "Written by separate agents of this project that did not read the main program or its output. They cover the chord certificate and the number X only. They are not independent replays.",
+    "independent_replay": false
+  },
+  "pdf": {
+    "command": "SOURCE_DATE_EPOCH=1798156800 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=two-variable-factorial-moment-pairs main.tex",
+    "engine": "TeX Live 2023/Debian, pdfTeX 1.40.25, latexmk 4.83, Ubuntu 24.04 WSL",
+    "present_pdf_sha256": "79cc39782e5f9839c48d35427d7d953cea9f2bb4e0000bc5d980048c6a577b4c",
+    "review": "The present edition has 35 pages and was built without LaTeX warnings and without overfull or underfull boxes. Inspected as images: page 1 of the present edition, with the paragraph on the work of Long and Le Blanc, and part of page 13, with the inequality for e^(14/93); pages 10, 14, 26 and 35 of the edition before it: the reworded paragraph on the chord, the table of the certificate in two parts, the preamble of Section 8 and the reference list. Of the first edition, pages 1, 2, 3, 13, 17, 21, 28, 32 and 34 had been inspected as images. The other pages were not inspected again.",
+    "author_reading": {
+      "date": "2026-12-25",
+      "edition_pdf_sha256": "ac7e8b27e91a29fa37c67e6fbfedc5481eea3b9cdbfc22b69d9c25dce162be60",
+      "notes": [
+        "The inequality for e^(14/93) on pages 13 and 33 was read as a comparison with 43/50. The source and the rendered page had 50/43; the text layer of the PDF gives the two parts of a stacked fraction in the wrong order.",
+        "Lemma 13 was read as a one-sided bound, while Theorem 14 uses a bound for the absolute value. The source had the absolute value between tall bars, which the text layer of the PDF drops.",
+        "A request to cite the paper of Long and Le Blanc, which prompted the work, and the earlier result for binomials in one variable."
+      ],
+      "revisions": [
+        "The numbers of the certificate and the inequality are written with a slash, and the inequality is identified as h < log R.",
+        "Lemma 13 names the difference Delta and states both sides of the bound; its proof splits Delta into two parts, bounds the absolute value of each and adds them. No tall bars around a formula remain in the paper: the three logarithms of an absolute value of a quotient of determinants have the bars in the numerator, where the denominator is positive.",
+        "The introduction has a paragraph on the radial theorem and Example 2.4 of Long and Le Blanc and a sentence on the result for binomials in one variable, both with entries in the reference list. The statement of the radial theorem was compared with the retained source of an earlier edition of that paper and with the notes of this project on its third edition."
+      ]
+    },
+    "blind_reader": {
+      "performed": true,
+      "kind": "Internal review by an AI agent of this project. It is not an external review and not a human review.",
+      "date": "2026-12-25",
+      "initial_pdf_sha256": "a789d5416d508d0de13c14c50f2a6779e45ae09b61237c69512be4c0c821042a",
+      "reviewer": "A fresh AI agent started for this read, without the conversation, the research history or any explanation of the work.",
+      "supplied_context": "The path of the compiled PDF of the first edition, 34 pages, copied alone into an otherwise empty directory; the five reader questions of the paper guide; a request to list mathematical errors or gaps, notation clashes and misleading sentences with page numbers. The brief forbade opening any other file or directory, the web, running programs and writing files. The isolation was by instruction: the agent had file tools and reported that it read only the PDF, all 34 pages.",
+      "initial_answers": {
+        "novelty": "Theorem 1 for every integer D at least 2, every order and every c in characteristic zero, in its equivalent form that the moment polynomials of two consecutive orders have no common root; Theorem 2 with its four ranges of a real D; as supporting results the chord criterion, the criterion X < 1, the lowest term of the resultant in D, and the theorems of Sections 7 and 8. The reader noted that the paper disclaims novelty for the individual lemmas and consulted the literature through titles and abstracts only.",
+        "conceptual_reason": "The completed polynomial is a Laguerre polynomial and the characteristic polynomial of a complex symmetric tridiagonal matrix, and the roots are a level set of it. After scaling, a common root gives one point on the level curve of each of two consecutive orders, on one chord through 1; the two curves differ by a quantity of the size |z-1|^2/(mD), while the level function grows along the chord by about |z-1|^2/(2m). For the orders up to 200 one prime for each order, with the class of 0 handled by the lowest term of the resultant. For D up to 23 the reduction modulo a window prime, a contiguous relation that forces a common factor to divide an explicit polynomial b, and a resultant that is divisible by all window primes and bounded.",
+        "hardest_step": "The chord criterion with its instantiation in the certificate for 24 <= D <= 99, where the margin at D = 24 is 0.0129 on quantities 0.244 and 0.227 and needs the exact trace polynomials up to k = 16; and the coprimality of b and its companion for 4 <= D <= 23, by the theorem on exponent bounds and a divisor enumeration.",
+        "limitations": "One special one-parameter family in two variables. Nothing for a real D below 63 that is not an integer. The thresholds 24, 200 and 16 are fitted to where the certificates pass. No proof that a prime as in the proposition on one prime exists for every order, and none that b and its companion are coprime for general D. Computer-assisted throughout, with one installation of PARI/GP, no independent replay, and second implementations for two propositions only, from the same project. The literature check is thin.",
+        "verification_obstacles": "The supplement is not in the PDF, and the PDF prints almost none of the certificate data: not the trace polynomials, the table for 5 of the 76 top degrees only, the primes for the orders up to 15 only, and none of the counts of primes, resultants, divisor lists or modular tests behind the corollaries for D up to 23. The theorem of Rosser and Schoenfeld and the statement of the conjecture cannot be checked from the PDF. The reader therefore could not confirm Theorem 1."
+      },
+      "initial_findings": {
+        "verdict": "Every written proof step that the reader checked by hand is correct. The errors found are minor and all in remarks. The reader reported redoing the algebra of Sections 2 to 7 and of most of Section 8, recomputing kappa, v1 and v2 of the table from the listed sums, evaluating the chain for X in floating point at two of the three pairs, and computing the resultant at the order 2 directly.",
+        "errors_in_remarks": [
+          "The remark that the zeros of the completed polynomial are not real is wrong for even orders, where the degree is odd.",
+          "The remark after the chord criterion had the wrong sign for the real part that grows along the chord; the proof has the right sign.",
+          "The introduction of Section 6 derived divisibility of the resultant by D^2 from a fact that gives only its vanishing at D = 0.",
+          "The preamble of Section 8 cited the proof of the contiguity identity for the integrality of the companion polynomial at general parameters, which that proof does not cover as written.",
+          "A remark in the corollary for the top degrees up to ten said that the coprimality step is not needed for D = 4, although the criterion has it as a hypothesis.",
+          "The remark after the theorem on exponent bounds omitted the reason why the valuation of M+1 is zero.",
+          "A bound for the entries next to the diagonal was stated before the standing assumption on the order that it needs.",
+          "Two numerators in the lemma on primes in the windows were leftovers of the case of twelve variables, 3m+24 and 5m+25 for 3m+4 and 5m+5."
+        ],
+        "notation_and_wording": "Twenty-one notes on notation, among them the letter q for the trace polynomials and for the parameter of the moment polynomials, the letter e for a constant and for local entries in one proof, the letters d and v reused in one proof, the sentence that a prime denotes a derivative, the angle used without introduction in one proof, and the table without the sums s2, s4, s8. Thirteen notes on wording, among them the word forms in the title for polynomials that are not homogeneous, a recurrence described as a recurrence in D, the sentence that the matrix is not small enough for D up to 23, the sentence that the analytic part does not use that D is an integer, Kuijlaars and McLaughlin named but absent from the reference list, all integers D where D = 0 is excluded, and the statement on floating-point arithmetic."
+      },
+      "revisions": [
+        "All eight errors in remarks were corrected or the remark was removed. The integrality of the companion polynomial now has its direct reason in the text.",
+        "Title: polynomials in place of forms. Abstract and introduction: every such D; the first three parts of Theorem 2 hold for a real D; the recurrence is in the shift; nonzero integers D in Section 6; the five ranges of D are listed in Section 10.",
+        "Notation: the trace polynomials are now written with the letter pi; the local entries and the local variable in the proof of the lemma on the size of the matrix, and the diagonal weights in the lemma on traces, have their own letters; the derivative notation is introduced for a polynomial G; the angle is introduced in the proof that uses it; the number m_s(D) is defined.",
+        "The table of the certificate now prints all eight sums and sigma, kappa, v1, v2, v3 and the margin.",
+        "The two papers of Kuijlaars and McLaughlin are in the reference list. Their identity was checked on the arXiv abstract pages; the papers were not read, as the text says.",
+        "The statement on floating-point arithmetic is restricted to theorems, propositions, lemmas and corollaries, and names the remarks whose numbers are illustrations."
+      ],
+      "not_revised": "The remaining reused letters listed by the reader, for example gamma, kappa, a, r, Q, mu, s, g and w in different sections, were left. The hypotheses that hold by a section convention were not repeated in each statement. The certificate data are still not printed in the PDF: the obstacle that the theorem cannot be confirmed from the PDF alone remains, and the supplement must be read with it.",
+      "revised_pdf_sha256": "ac7e8b27e91a29fa37c67e6fbfedc5481eea3b9cdbfc22b69d9c25dce162be60",
+      "recheck": "The revised passages were reread in the source against the reader's notes and the research note by the agent that made the revisions, which has full workspace context. Neither the revised edition nor the present one was given to a second PDF-only reader."
+    }
+  },
+  "external_review": false,
+  "formal_verification": false
+}

@@ -1244,11 +1244,18 @@ class RetainedDependencyTests(unittest.TestCase):
             self.assertEqual(missing[updated + "334"]["state"], "open")
         next_floor = "JAC-OREVKOV-TWENTY-FIVE-SHEETS"
         gap = "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
-        self.assertEqual(state[gap]["state"], "open")
-        self.assertEqual(state[next_floor]["state"], "open")
-        future = self.graph.evaluate({gap: "proved"}, distinct_blockers=True)
-        self.assertEqual(future[next_floor]["state"], "conditional")
-        self.assertIn(gap, future[next_floor]["assumptions"])
+        # The ruling at twenty-four sheets closes the gap. The floor keeps
+        # the conditional inputs of the earlier floors.
+        self.assertEqual(state[gap]["state"], "proved")
+        self.assertEqual(state[next_floor]["state"], "conditional")
+        self.assertEqual(state[next_floor]["assumptions"], state[higher]["assumptions"])
+        for source in ("SRC-OREVKOV-TWENTY-FOUR-RULING",
+                       "SRC-OREVKOV-TWENTY-FOUR-POLYNOMIAL-SYSTEM"):
+            missing = self.graph.evaluate({source: "open"})
+            self.assertEqual(missing[gap]["state"], "open")
+            self.assertEqual(missing[next_floor]["state"], "open")
+            self.assertEqual(missing[higher]["state"], "conditional")
+        self.assertEqual(state["GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES"]["state"], "open")
 
     def test_laurent_averages_and_displaced_square_have_distinct_inputs(self):
         average = "MOM-LAURENT-EXPONENTIAL-LINEAR-SPECIALIZATION"

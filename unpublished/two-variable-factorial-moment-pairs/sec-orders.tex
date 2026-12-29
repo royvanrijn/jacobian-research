@@ -1,0 +1,208 @@
+\section{The orders up to 200}\label{sec:orders}
+
+The analytic comparison needs an order $m\ge200$ for the top degrees near
+$24$. The orders below are settled for all nonzero integers $D$ at once by
+a congruence. The coefficients of $P_m$ and $P_{m+1}$ are polynomials in $D$
+with integer coefficients, so
+\[
+ R_m(D)=\Res_c(P_m,P_{m+1})\in\ZZ[D],
+\]
+and $P_m$ and $P_{m+1}$ have a common root at a number $D$ exactly when
+$R_m(D)=0$. For a prime $p$ and an integer $D$ the value $R_m(D)$ modulo $p$
+depends only on $D$ modulo $p$. So a prime $p$ for which $R_m$ has no zero
+in $\FF_p$ would settle the order $m$ for every integer $D$. There is no
+such prime when $m\ge2$: $R_m(0)=0$, because at $D=0$ both polynomials are
+divisible by $c^2$. In fact $R_m$ is divisible by $D^2$ (Theorem
+\ref{thm:lowest}). The coefficient of $D^2$ can be computed in closed form,
+and its prime factors are at most $m+2$. This takes care of the residue $0$
+for a nonzero integer $D$.
+
+\begin{lemma}[The lowest term of a resultant]\label{lem:lowest}
+Let $\FF$ be a field, $\mathcal O=\FF[[\varpi]]$ and $n\ge1$. Let
+$\mathcal P,\mathcal Q\in\mathcal O[c]$ be monic in $c$ with
+\[
+ \mathcal P\equiv c^n\mathcal A+\varpi\,\mathcal U,\qquad
+ \mathcal Q\equiv c^n\mathcal B+\varpi\,\mathcal V\pmod{\varpi^2},
+\]
+where $\mathcal A,\mathcal B,\mathcal U,\mathcal V\in\FF[c]$, $\mathcal A$
+and $\mathcal B$ are monic and $\mathcal A(0)\ne0$. Then
+\[
+ \Res_c(\mathcal P,\mathcal Q)\equiv(-1)^{n\deg\mathcal A}\,
+ \bigl(\mathcal A(0)\mathcal V(0)-\mathcal B(0)\mathcal U(0)\bigr)^n\,
+ \Res_c(\mathcal A,\mathcal B)\;\varpi^n\pmod{\varpi^{n+1}}.
+\]
+\end{lemma}
+
+\begin{proof}
+For a monic polynomial $\mathcal F$ the resultant
+$\Res(\mathcal F,\mathcal G)$ is the product of $\mathcal G$ over the roots
+of $\mathcal F$, with multiplicity. It is multiplicative in $\mathcal F$,
+it depends only on $\mathcal G$ modulo $\mathcal F$, and for monic
+polynomials it commutes with the reduction modulo $\varpi$. Modulo $\varpi$
+the polynomial $\mathcal P$ is $c^n\mathcal A$, a product of two coprime
+factors. By Hensel's lemma $\mathcal P=\mathcal P_0\mathcal P_1$ with monic
+$\mathcal P_0,\mathcal P_1\in\mathcal O[c]$, $\mathcal P_0\equiv c^n$ and
+$\mathcal P_1\equiv\mathcal A$ modulo $\varpi$.
+
+First, modulo $\varpi$,
+$\Res(\mathcal P_1,\mathcal Q)\equiv\Res(\mathcal A,c^n\mathcal B)
+=\bigl((-1)^{\deg\mathcal A}\mathcal A(0)\bigr)^n\Res(\mathcal A,\mathcal B)$,
+because the product of the roots of $\mathcal A$ is
+$(-1)^{\deg\mathcal A}\mathcal A(0)$.
+
+Second, divide $\mathcal Q$ by $\mathcal P_0$:
+$\mathcal Q=\mathcal P_0\mathcal S+\mathcal T$ with
+$\mathcal S,\mathcal T\in\mathcal O[c]$ and $\deg\mathcal T<n$. Modulo
+$\varpi$ this is the division of $c^n\mathcal B$ by $c^n$, so
+$\mathcal S\equiv\mathcal B$ and $\mathcal T\equiv0$. Write
+$\mathcal T=\varpi\,\mathcal T_1$. The $n$ roots of $\mathcal P_0$ lie in an
+algebraic closure of the field of fractions of $\mathcal O$, and they have
+positive valuation because $\mathcal P_0\equiv c^n$. So at each root
+$\xi$ the value $\mathcal T_1(\xi)$ differs from $\mathcal T_1(0)$ by an
+element of positive valuation. The product
+$\prod_\xi\mathcal T_1(\xi)=\Res(\mathcal P_0,\mathcal T_1)$ lies in
+$\mathcal O$, so it is congruent to $\mathcal T_1(0)^n$ modulo $\varpi$, and
+$\Res(\mathcal P_0,\mathcal Q)=\varpi^n\prod_\xi\mathcal T_1(\xi)\equiv
+\varpi^n\,\mathcal T_1(0)^n$ modulo $\varpi^{n+1}$. To find
+$\mathcal T_1(0)$ modulo $\varpi$, put $c=0$ in the division:
+$\mathcal T(0)=\mathcal Q(0)-\mathcal P_0(0)\mathcal S(0)$. Here
+$\mathcal Q(0)\equiv\varpi\mathcal V(0)$ modulo $\varpi^2$. From
+$\mathcal P(0)=\mathcal P_0(0)\mathcal P_1(0)$, with
+$\mathcal P(0)\equiv\varpi\,\mathcal U(0)$ modulo $\varpi^2$,
+$\mathcal P_0(0)\equiv0$ and $\mathcal P_1(0)\equiv\mathcal A(0)$ modulo
+$\varpi$, one gets
+$\mathcal P_0(0)\equiv\varpi\,\mathcal U(0)/\mathcal A(0)$ modulo
+$\varpi^2$. So
+$\mathcal T_1(0)\equiv\bigl(\mathcal A(0)\mathcal V(0)-\mathcal B(0)\mathcal U(0)\bigr)/\mathcal A(0)$
+modulo $\varpi$. Multiply the two resultants.
+\end{proof}
+
+\begin{lemma}[The resultant of consecutive Laguerre polynomials]\label{lem:laguerre}
+For integers $N\ge0$ and $\tau\ge0$ put
+\[
+ \Lag_N(c)=\sum_{k=0}^{N}(-1)^k\binom{N+\tau}k\frac{N!}{(N-k)!}\,c^{N-k}.
+\]
+Then $\Lag_{N+1}=(c-2N-\tau-1)\,\Lag_N-N(N+\tau)\,\Lag_{N-1}$ for $N\ge1$,
+and for $N\ge0$
+\[
+ \Res_c(\Lag_N,\Lag_{N+1})=(-1)^{N(N+1)/2}\prod_{k=1}^{N}\bigl(k(k+\tau)\bigr)^k .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $u(N,k)$ be the coefficient of $c^{N-k}$ in $\Lag_N$. Fix $N\ge1$ and
+$0\le k\le N+1$, and put
+$\Theta=(-1)^k\,\dfrac{(N+\tau)!\,N!}{k!\,(N+\tau+1-k)!\,(N+1-k)!}$. Then
+\begin{gather*}
+ u(N+1,k)=\Theta\,(N+\tau+1)(N+1),\qquad u(N,k)=\Theta\,(N+\tau+1-k)(N+1-k),\\
+ u(N,k-1)=-\Theta\,k,\qquad N(N+\tau)\,u(N-1,k-2)=\Theta\,k(k-1).
+\end{gather*}
+A coefficient with an index out of range is zero, and so is the right side
+in that case. The coefficient of $c^{N+1-k}$ in the recurrence is
+$u(N+1,k)=u(N,k)-(2N+\tau+1)\,u(N,k-1)-N(N+\tau)\,u(N-1,k-2)$. After
+division by $\Theta$ this is the identity
+$(N+\tau+1)(N+1)=(N+\tau+1-k)(N+1-k)+(2N+\tau+1)k-k(k-1)$.
+
+At a root $\xi$ of $\Lag_N$ the recurrence gives
+$\Lag_{N+1}(\xi)=-N(N+\tau)\,\Lag_{N-1}(\xi)$. So
+$\Res(\Lag_N,\Lag_{N+1})=\bigl(-N(N+\tau)\bigr)^N\Res(\Lag_N,\Lag_{N-1})$,
+and $\Res(\Lag_N,\Lag_{N-1})=\Res(\Lag_{N-1},\Lag_N)$ because $N(N-1)$ is
+even. Since $\Res(\Lag_0,\Lag_1)=1$, the formula follows by induction.
+\end{proof}
+
+Here $\Lag_N=(-1)^NN!\,L_N^{(\tau)}$ is the monic Laguerre polynomial with a
+classical parameter, and the recurrence is the classical one.
+
+\begin{theorem}[The lowest term of $R_m$]\label{thm:lowest}
+Let $m\ge2$ be an integer. Then $R_m$ is divisible by $D^2$ in $\ZZ[D]$, and
+\begin{gather*}
+ R_m\equiv(-1)^{(m-2)(m-1)/2}\,E_m\,D^2\pmod{D^3},\\
+ E_m=\Bigl(\frac{(m-2)!\,(m-1)!\,m\,(m+1)^2(m+2)}6\Bigr)^2\prod_{k=1}^{m-2}\bigl(k(k+3)\bigr)^k .
+\end{gather*}
+The integer $E_m$ is positive and all its prime factors are at most $m+2$.
+\end{theorem}
+
+\begin{proof}
+Put $N=m-2$. Then $q_m=-N+mD$ and $q_{m+1}=-(N+1)+(m+1)D$. At $D=0$ one has
+$(-N)_k=(-1)^kN!/(N-k)!$ for $k\le N$ and $(-N)_k=0$ for $k>N$. Since
+$m+1=N+3$, this gives $P_m=c^2\Lag_N$ at $D=0$, with $\tau=3$, and in the
+same way $P_{m+1}=c^2\Lag_{N+1}$. So Lemma \ref{lem:lowest} applies with
+$\FF=\QQ$, $\varpi=D$, $n=2$, $\mathcal A=\Lag_N$, $\mathcal B=\Lag_{N+1}$,
+and with $\mathcal U$ and $\mathcal V$ the derivatives of $P_m$ and
+$P_{m+1}$ in $D$ at $D=0$. The constant terms are
+\[
+ \mathcal A(0)=(-1)^N\binom{m+1}{3}N!,\qquad
+ \mathcal B(0)=(-1)^{N+1}\binom{m+2}{3}(N+1)! ,
+\]
+and $\mathcal A(0)\ne0$. The constant term of $P_m$ is $(m+1)(q_m)_m$. Among
+the factors $q_m+i=i-N+mD$ with $0\le i\le m-1$ only $i=N$ vanishes at
+$D=0$. So the derivative of $(q_m)_m$ at $D=0$ is
+$m\prod_{i\ne N}(i-N)=m\,(-1)^NN!$. In the same way for $P_{m+1}$,
+\[
+ \mathcal U(0)=(m+1)\,m\,(-1)^NN!,\qquad
+ \mathcal V(0)=(m+2)\,(m+1)\,(-1)^{N+1}(N+1)! .
+\]
+Hence
+\[
+ \mathcal A(0)\mathcal V(0)-\mathcal B(0)\mathcal U(0)
+ =-N!\,(N+1)!\,(m+1)\Bigl[\tbinom{m+1}{3}(m+2)-\tbinom{m+2}{3}\,m\Bigr].
+\]
+Since $\binom{m+2}3=\binom{m+1}3\frac{m+2}{m-1}$, the bracket is
+$-\binom{m+1}3(m+2)/(m-1)$, and $(N+1)!/(m-1)=N!$. Therefore
+\begin{align*}
+ \mathcal A(0)\mathcal V(0)-\mathcal B(0)\mathcal U(0)
+ &=(N!)^2\binom{m+1}{3}(m+1)(m+2)\\
+ &=\frac{(m-2)!\,(m-1)!\,m\,(m+1)^2(m+2)}6>0 .
+\end{align*}
+By Lemma \ref{lem:laguerre},
+$\Res(\mathcal A,\mathcal B)=(-1)^{N(N+1)/2}\prod_{k=1}^{N}(k(k+3))^k$.
+Lemma \ref{lem:lowest} gives the congruence in $\QQ[[D]]$, and $R_m$ is a
+polynomial with integer coefficients. The first factor of $E_m$ is the
+square of the integer $(N!)^2\binom{m+1}3(m+1)(m+2)$, and $k+3\le m+1$ in
+the product. So every prime factor of $E_m$ is at most $m+2$.
+\end{proof}
+
+For example $E_2=144$, $E_3=25600$ and $E_4=576000000$.
+
+\begin{proposition}[One prime for an order]\label{prop:oneprime}
+Let $m\ge2$, and let $p>m+2$ be a prime. Suppose that for every integer
+$1\le D_0\le p-1$ the reductions modulo $p$ of $P_m$ and $P_{m+1}$ at
+$D=D_0$ are coprime in $\FF_p[c]$. Then for every nonzero integer $D$ the
+polynomials $P_m$ and $P_{m+1}$ have no common root.
+\end{proposition}
+
+\begin{proof}
+Both polynomials are monic, and the resultant of monic polynomials commutes
+with the reduction modulo $p$. Let $D$ be a nonzero integer. If
+$p\nmid D$, let $D_0$ be its residue. The reductions at $D$ and at $D_0$ are
+equal, so $R_m(D)$ is not zero modulo $p$. If $p\mid D$, write
+$R_m=D^2\tilde R$ with $\tilde R\in\ZZ[D]$ and $\tilde R(0)=\pm E_m$, by
+Theorem \ref{thm:lowest}. Then $\tilde R(D)\equiv\pm E_m$ modulo $p$, and
+this is not zero because $p>m+2$. So $R_m(D)=D^2\tilde R(D)\ne0$.
+\end{proof}
+
+\begin{corollary}\label{cor:orders}
+Let $1\le m\le200$. For every integer $D\ge2$ the polynomials $P_m$ and
+$P_{m+1}$ have no common root.
+\end{corollary}
+
+\begin{proof}
+For $m=1$ the reductions of $P_1$ and $P_2$ modulo $7$ are coprime at
+every residue $D_0$ modulo $7$, zero included, so $R_1$ has no integer zero.
+For each $2\le m\le200$ a prime $p>m+2$ that satisfies the hypothesis of
+Proposition \ref{prop:oneprime} was found by computation (Section
+\ref{sec:computations}).
+\end{proof}
+
+The proposition needs no resultant. It asks for $p-1$ greatest common
+divisors of polynomials of degrees $m$ and $m+1$ over $\FF_p$. For
+$m=1,\dots,15$ the least primes are $7$, $11$, $23$, $11$, $19$, $41$,
+$59$, $43$, $47$, $53$, $109$, $89$, $67$, $103$, $107$. For $m\le200$ the
+least prime is at most $3121$, which occurs at $m=173$. A prime
+$m+2<p\le2m-1$ never works: the constant terms $(m+1)(q_m)_m$ and
+$(m+2)(q_{m+1})_{m+1}$ then vanish together at some residue
+$D_0\not\equiv0$, so that $c=0$ is a common root there. Among the first
+$20$ primes above $m^2+1$, for $5\le m\le40$, the proportion that satisfies
+the hypothesis is $0.40$. So a prime is expected at every order, but this
+is not proved, and the proposition says nothing about a $D$ that is not an
+integer.

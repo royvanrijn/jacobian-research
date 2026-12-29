@@ -1,0 +1,156 @@
+\section{The moment polynomials and the Laguerre matrix}\label{sec:matrix}
+
+Throughout, $x,y$ are the two variables, $S=x+y$, and $\Lam$ is the linear
+functional on polynomials in $x,y$ with $\Lam(x^iy^j)=i!\,j!$. For a number
+$u$ and an integer $k\ge0$ write $(u)_k=u(u+1)\cdots(u+k-1)$. The letter $m$
+always denotes an integer $m\ge1$, the \emph{order}. The \emph{top degree}
+$D$ is an integer $D\ge2$ in the statements about moments. The polynomials
+defined next make sense for every real number $D$, and Sections
+\ref{sec:log}--\ref{sec:circles} work with a real $D\ge24$.
+
+\subsection{From moments to polynomials}
+
+For an order $m$ put
+\begin{equation}\label{eq:P}
+ q_m=(D-1)m+2,\qquad
+ P_m(c)=\sum_{k=0}^{m}\binom{m+1}{k}(q_m)_k\,c^{\,m-k},\qquad
+ K_m=(q_m)_{m+1}.
+\end{equation}
+So $P_m$ is monic of degree $m$ in $c$, with positive integer coefficients
+when $D$ is an integer, and $P_m(0)=(m+1)(q_m)_m\ne0$.
+
+\begin{lemma}\label{lem:moments}
+Let $D\ge2$ be an integer and $F=S^D+c\,xS^{D-2}$. For every order $m$,
+\[
+ \Lam(F^m)=\frac{\bigl((D-1)m+1\bigr)!}{m+1}\,P_m(c).
+\]
+Consequently the following are equivalent for an order $m$: there are a
+field $K$ of characteristic zero and an element $c\in K$ with
+$\Lam(F^m)=\Lam(F^{m+1})=0$; the polynomials $P_m$ and $P_{m+1}$ have a
+common complex root; $P_m$ and $P_{m+1}$ have a common factor of positive
+degree in $\QQ[c]$.
+\end{lemma}
+
+\begin{proof}
+For integers $k,N\ge0$,
+\begin{align*}
+ \Lam(x^kS^N)&=\sum_{i=0}^{N}\binom Ni(k+i)!\,(N-i)!
+ =N!\,k!\sum_{i=0}^{N}\binom{k+i}{k}\\
+ &=N!\,k!\binom{N+k+1}{k+1}
+ =\frac{k!\,(N+k+1)!}{(k+1)!}.
+\end{align*}
+Since $F^m=S^{(D-2)m}(S^2+cx)^m=\sum_k\binom mkc^kx^kS^{Dm-2k}$, this gives
+\[
+ \Lam(F^m)=\sum_{k=0}^{m}\binom mk\frac{(Dm-k+1)!}{k+1}\,c^k
+ =\frac1{m+1}\sum_{k=0}^{m}\binom{m+1}{k+1}(Dm-k+1)!\,c^k .
+\]
+The coefficient of $c^k$ in $P_m$ is $\binom{m+1}{k+1}(q_m)_{m-k}$, and
+$(q_m)_{m-k}=(Dm-k+1)!/((D-1)m+1)!$. This is the formula. The polynomials
+$P_m$ have rational coefficients, so a common root in some field of
+characteristic zero exists exactly when their greatest common divisor in
+$\QQ[c]$ is not constant, and exactly when they have a common complex root.
+\end{proof}
+
+From here on the subject is the pair $P_m$, $P_{m+1}$.
+
+\subsection{The completed polynomial}
+
+For an integer $N\ge0$ and a number $u$ put
+\[
+ G(N,u)(c)=\sum_{k=0}^{N}\binom Nk(u)_k\,c^{\,N-k}.
+\]
+It is monic of degree $N$ in $c$. By the explicit formula for the Laguerre
+polynomials, $G(N,u)=(-1)^NN!\,L_N^{(-N-u)}$. The \emph{completed
+polynomial} of the order $m$ is
+\begin{equation}\label{eq:H}
+ H_m(c)=c\,P_m(c)+K_m=G(m+1,q_m)(c).
+\end{equation}
+It is, up to a constant factor, the Laguerre polynomial of degree $m+1$ with
+the negative parameter $-(Dm+3)$. A number $c$ is a root of $P_m$ exactly
+when $c\ne0$ and $H_m(c)=H_m(0)$. The roots of $P_m$ are in this sense a
+level set of a Laguerre polynomial, and the level is its constant term.
+
+\begin{lemma}\label{lem:contiguous}
+For every integer $k\ge1$ and every number $u$,
+\begin{equation}\label{eq:threeterm}
+ G(k+1,u-1)=(c+u-k-1)\,G(k,u)+k\,u\,G(k-1,u+1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Compare the coefficients of $c^{\,k+1-j}$, reading binomial coefficients
+outside their range as zero. For $j=0$ both sides give $1$. Let $j\ge1$. On
+the left the coefficient is $\binom{k+1}j(u-1)_j=\binom{k+1}j(u-1)(u)_{j-1}$.
+On the right it is
+\[
+ \binom kj(u)_j+(u-k-1)\binom k{j-1}(u)_{j-1}+k\,u\binom{k-1}{j-2}(u+1)_{j-2}.
+\]
+With $u\,(u+1)_{j-2}=(u)_{j-1}$ and $k\binom{k-1}{j-2}=(j-1)\binom k{j-1}$
+this is $(u)_{j-1}$ times $\binom kj(u+j-1)+(u-k+j-2)\binom k{j-1}$. In the
+last expression the coefficient of $u$ is $\binom kj+\binom k{j-1}=\binom{k+1}j$,
+and the rest is $(j-1)\binom kj-(k-j+2)\binom k{j-1}$, which equals
+$-\binom{k+1}j$ because $(k-j+1)\binom k{j-1}=j\binom kj$.
+\end{proof}
+
+\subsection{The Laguerre matrix}
+
+Put $Q=Dm+2=q_m+m$. For $1\le k\le m$ the number $k(Q+1-k)$ is positive,
+because $Q+1-m=q_m+1$. Let $T_m$ be the complex symmetric tridiagonal
+matrix with rows and columns $0,1,\dots,m$ and the entries
+\begin{equation}\label{eq:T}
+ (T_m)_{kk}=2k-Q\quad(0\le k\le m),\quad
+ (T_m)_{k-1,k}=(T_m)_{k,k-1}=i\sqrt{k\,(Q+1-k)}\quad(1\le k\le m).
+\end{equation}
+
+\begin{lemma}\label{lem:tridiagonal}
+Let $D\ge2$ be a real number and $m\ge1$ an integer.
+\begin{enumerate}
+\item $H_m(c)=\det(c-T_m)$.
+\item Let $\lambda$ be an eigenvalue of $T_m$, let $v=(v_0,\dots,v_m)$ be an
+eigenvector for it with $\sum_k|v_k|^2=1$, and put $\mu=\sum_kk\,|v_k|^2$.
+Then $0\le\mu\le m$,
+\[
+ \Re\lambda=2\mu-Q\qquad\text{and}\qquad|\Im\lambda|\le2\sqrt{\mu\,(Q-\mu)} .
+\]
+In particular $|\lambda|\le Q$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. Put $\eta_k=G(k,Q+1-k)$ for $0\le k\le m+1$. Then $\eta_0=1$,
+$\eta_1=c+Q$ and $\eta_{m+1}=G(m+1,q_m)=H_m$, and \eqref{eq:threeterm} with
+$u=Q+1-k$ reads
+\[
+ \eta_{k+1}=(c+Q-2k)\,\eta_k+k\,(Q+1-k)\,\eta_{k-1}\qquad(1\le k\le m).
+\]
+Let $\delta_k$ be the determinant of $c-T_m$ restricted to the rows and
+columns $0,\dots,k-1$, with $\delta_0=1$. Then $\delta_1=c+Q$, and
+expansion along the last row gives
+$\delta_{k+1}=(c+Q-2k)\,\delta_k-\bigl(i\sqrt{k(Q+1-k)}\bigr)^2\delta_{k-1}$,
+which is the same recurrence. So $\delta_{m+1}=\eta_{m+1}$.
+
+2. Write $s_k=\sqrt{k(Q+1-k)}$. Since $T_m$ is symmetric,
+\[
+ \lambda=\sum_{j,k}\bar v_j\,(T_m)_{jk}\,v_k
+ =\sum_k(2k-Q)\,|v_k|^2+2i\sum_{k=1}^{m}s_k\,\Re(\bar v_{k-1}v_k),
+\]
+and both sums are real. So $\Re\lambda=2\mu-Q$. By the Cauchy--Schwarz
+inequality
+\begin{align*}
+ |\Im\lambda|&\le2\sum_{k=1}^{m}\sqrt k\,|v_k|\cdot\sqrt{Q+1-k}\,|v_{k-1}|\\
+ &\le2\Bigl(\sum_{k=1}^{m}k\,|v_k|^2\Bigr)^{1/2}
+ \Bigl(\sum_{k=0}^{m-1}(Q-k)\,|v_k|^2\Bigr)^{1/2}
+ \le2\sqrt{\mu\,(Q-\mu)} .
+\end{align*}
+For the last step, $\sum_{k=0}^{m}(Q-k)|v_k|^2=Q-\mu$, and the term $k=m$
+that is missing in the second sum is $(Q-m)|v_m|^2=q_m|v_m|^2\ge0$. Hence
+$|\lambda|^2\le(2\mu-Q)^2+4\mu(Q-\mu)=Q^2$.
+\end{proof}
+
+The recurrence in the proof is the three-term recurrence of the monic
+Laguerre polynomials with the parameter $-(Q+1)$, and $T_m$ is its Jacobi
+matrix. For a classical parameter the recurrence coefficients are negative
+and the Jacobi matrix is real symmetric. Here they are positive, the
+entries next to the diagonal are imaginary, and the zeros of $H_m$ need not
+be real. They lie in the disc $|\lambda|\le Dm+2$ and in the half-plane
+$\Re\lambda\le-(D-2)m-2$.

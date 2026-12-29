@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23408 claim/source nodes, 18641 implication rules and 154 documented equivalence components. conditional: 276; falsified: 50; open: 892; proved: 22190.
+The graph contains 23516 claim/source nodes, 18729 implication rules and 154 documented equivalence components. conditional: 277; falsified: 50; open: 892; proved: 22297.
 
-The complete endpoint inventory contains 1093 records. Curated topic obligation lists omit 153 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1095 records. Curated topic obligation lists omit 153 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,16 +32,16 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 147 | 40 | 20 | 87 | 22 | 72 |
-| Jacobian and Keller maps | 66 | 18 | 0 | 48 | 16 | 21 |
+| Jacobian and Keller maps | 67 | 19 | 0 | 48 | 16 | 22 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
-| Factorial moments and rigidity | 205 | 84 | 2 | 119 | 34 | 32 |
+| Factorial moments and rigidity | 206 | 84 | 2 | 120 | 34 | 33 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 573 | 149 | 2 | 422 | 65 | 244 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1093 | 308 | 29 | 756 | 153 | 410 |
+| **Distinct endpoints** | 1095 | 309 | 29 | 757 | 153 | 412 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -3243,7 +3243,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 31 open; 17 proved / discharged.
+**Computed obligation progress:** 1 conditional; 31 open; 18 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -3685,6 +3685,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-HALF-SUPPORT-COMPOSITE-WIDTH](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-PRIMITIVE-AFFINE-WIDTH](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
 | [JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION](jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md) | proved | partial | none in declared routes |
+| [JAC-OREVKOV-TWENTY-FOUR-PROFILE-EXCLUSION](jacobian/monodromy-theory/OREVKOV_TWENTY_FOUR_RULING.md) | proved | partial | none in declared routes |
 | [JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) | proved | complete | none in declared routes |
@@ -3913,7 +3914,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION | mathematical | open | partial | For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10). | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION (open) |
 | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES | mathematical | open | partial | Decide existence of any determinant-one Witt lift at p=3, modulus 81 and maximum ordinary total degree at most 81, allowing every first correction. All Frobenius shifts of the radial first lift are excluded, with sharp scoped degree 109. The unrestricted degree lies in [81,109] and the all-branch kernel-to-cokernel test at cap 81 remains unresolved. | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES (open) |
 | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT | verification | open | partial | Check the Puiseux normalization, propagation of multiplicities, general-fiber root estimate, and the individual cases in Sections 8–10 of hexagon:2612.01596v1. No full proof replay is claimed. | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT (open) |
-| GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE | mathematical | open | partial | Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100. | GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE (open) |
+| GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES | mathematical | open | partial | Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49). | GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES (open) |
 | GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING | mathematical | open | partial | In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees. | GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING (open) |
 | GAP-JAC-PLANE-GGV-REMAINING-INDICES | mathematical | open | partial | Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form. | GAP-JAC-PLANE-GGV-REMAINING-INDICES (open) |
 | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION | mathematical | open | partial | Exclude actual complex polynomial plane Keller maps with primitive affine geometric monodromy of degree at least eight in the two M6 profiles satisfying M7. This would remove the affine alternative on the original sheets. | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION (open) |
@@ -3947,6 +3948,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GOAL-JAC-INDEX-FOUR-UNIFORM-207 | mathematical | open | partial | For every characteristic-zero field and every dimension, every homogeneous cubic H with (JH)^4=0 gives I-H a polynomial inverse of degree at most 207. | EQUIV-JAC-INDEX-FOUR-BOUND207-AND-FINITE-WEIGHTED-INTERVAL (open) |
 | GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT | verification | proved / discharged | partial | Establish from the full hypotheses of Adachi II Definition 3.1, for every positive index prime to three, the reduction to (1) with g of degree 4e, psi monic of degree e and C nonzero, including the geometric prerequisites from Adachi I. | none in declared routes |
 | GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F | mathematical | proved / discharged | partial | Rule out a complex plane Orevkov map with the full marked data F, including n=3,dH=2,dR=3,dD=7 and d2=3. | none in declared routes |
+| GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE | mathematical | proved / discharged | partial | Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100. | none in declared routes |
 | GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES | mathematical | proved / discharged | partial | Exclude complex plane Orevkov maps with either actual profile G or H in the table for N=21. | none in declared routes |
 | GAP-JAC-INDEX-FOUR-WEIGHTED-GRADE104 | mathematical | open | partial | Decide rational membership of U_104 in the complete recursively reduced length-four ternary shuffle relation space. Nonmembership gives an exact-index-four triangular inverse of degree 209. Membership leaves the other 102 grades. The literal 58-variable example has a sharp single-parallel-layer barrier at 207 even with all its coordinates allowed. The complete grade-104 recursive scan would enumerate at least 2829774 columns and over 5.21e24 root substitutions. | EQUIV-JAC-INDEX-FOUR-BOUND207-AND-FINITE-WEIGHTED-INTERVAL (open) |
 | GAP-JAC-OREVKOV-EIGHTEEN-PROFILES | mathematical | proved / discharged | partial | Exclude complex plane Orevkov maps with either full eighteen-sheet profile in the table, with transverse index two, d2=13, dQ=56 and first determinants 2 and 3 up to order. | none in declared routes |
@@ -3975,12 +3977,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 ```mermaid
 flowchart LR
   subgraph e120["JC2-HC4-POSITIONAL-<br/>DIX-A4-EXCLUSION-EQUIVALENCE<br/>independent grounding required"]
-  n38["DIX-POSITIONAL-<br/>RANK2-GEOMETRIC-A4-EXCLUDED<br/>proved"]
-  class n38 proved
-  n39["HESS-HC4-GEOMETRIC-A4-EXCLUDED<br/>proved"]
+  n39["DIX-POSITIONAL-<br/>RANK2-GEOMETRIC-A4-EXCLUDED<br/>proved"]
   class n39 proved
-  n40["JAC-PLANE-A4-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
+  n40["HESS-HC4-GEOMETRIC-A4-EXCLUDED<br/>proved"]
   class n40 proved
+  n41["JAC-PLANE-A4-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
+  class n41 proved
   r0{"AND<br/>DIX-POSITIONAL-A4-TO-JC2-A4<br/>+1 omitted proof premise<br/>proved"}
   class r0 proved
   r1{"AND<br/>HC4-A4-TO-JC2-A4<br/>+1 omitted proof premise<br/>proved"}
@@ -4064,43 +4066,43 @@ flowchart LR
   class n35 proved
   n36["JAC-OREVKOV-SERIES-REDUCTION<br/>proved"]
   class n36 proved
-  n37["JAC-OREVKOV-SIX-POLYNOMIAL-<br/>OBSTRUCTIONS<br/>proved<br/>OR routes"]
+  n37["JAC-OREVKOV-TWENTY-FOUR-<br/>PROFILE-EXCLUSION<br/>proved"]
   class n37 proved
-  n41["JAC-ALPOGE-GALLAGHER-SEPARATE-<br/>COORDINATE-DEGREE-OBSTRUCTIONS<br/>proved"]
-  class n41 proved
-  n42["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-SIMULTANEOUS-AFFINE-MATES<br/>proved"]
+  n38["JAC-OREVKOV-SIX-POLYNOMIAL-<br/>OBSTRUCTIONS<br/>proved<br/>OR routes"]
+  class n38 proved
+  n42["JAC-ALPOGE-GALLAGHER-SEPARATE-<br/>COORDINATE-DEGREE-OBSTRUCTIONS<br/>proved"]
   class n42 proved
-  n43["JAC-CUBIC-CUBE-ZERO-GRADE29<br/>proved"]
+  n43["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-SIMULTANEOUS-AFFINE-MATES<br/>proved"]
   class n43 proved
-  n44["JAC-CUBIC-INDEX-FOUR-FIBRE-<br/>OBSTRUCTIONS<br/>proved"]
+  n44["JAC-CUBIC-CUBE-ZERO-GRADE29<br/>proved"]
   class n44 proved
-  n45["JAC-KELLER-HIGHER-CONTACT-<br/>QUARTIC-LOCAL-TESTS<br/>proved"]
+  n45["JAC-CUBIC-INDEX-FOUR-FIBRE-<br/>OBSTRUCTIONS<br/>proved"]
   class n45 proved
-  n46["JAC-KELLER-QUARTIC-ORDINARY-<br/>TRIPLE-BOUNDARY-EXCLUSION<br/>proved"]
+  n46["JAC-KELLER-HIGHER-CONTACT-<br/>QUARTIC-LOCAL-TESTS<br/>proved"]
   class n46 proved
-  n47["JAC-KELLER-QUADRATIC-MATE-<br/>FULL-EXCEPTIONAL-FIBRE<br/>proved"]
+  n47["JAC-KELLER-QUARTIC-ORDINARY-<br/>TRIPLE-BOUNDARY-EXCLUSION<br/>proved"]
   class n47 proved
-  n48["JAC-OREVKOV-TWENTY-TWO-<br/>EQUALITY-EXCLUSION<br/>proved"]
+  n48["JAC-KELLER-QUADRATIC-MATE-<br/>FULL-EXCEPTIONAL-FIBRE<br/>proved"]
   class n48 proved
-  n49["JAC-OREVKOV-TWO-PENCIL-<br/>EXCLUSIONS<br/>proved"]
+  n49["JAC-OREVKOV-TWENTY-TWO-<br/>EQUALITY-EXCLUSION<br/>proved"]
   class n49 proved
-  n50["JAC-ALPOGE-GALLAGHER-FLAG-<br/>TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"]
+  n50["JAC-OREVKOV-TWO-PENCIL-<br/>EXCLUSIONS<br/>proved"]
   class n50 proved
-  n51["JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"]
+  n51["JAC-ALPOGE-GALLAGHER-FLAG-<br/>TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"]
   class n51 proved
-  n52["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
+  n52["JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"]
   class n52 proved
-  n53["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
+  n53["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
   class n53 proved
-  n54["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
+  n54["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
   class n54 proved
-  n55["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
+  n55["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
   class n55 proved
-  n56["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
+  n56["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
   class n56 proved
-  n57["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
+  n57["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
   class n57 proved
-  n58["JAC-PLANE-A5-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
+  n58["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
   class n58 proved
   n59["JAC-DEGREE-SIX-KELLER-LOW-<br/>DEGREE-TARGET-COMPONENT<br/>proved"]
   class n59 proved
@@ -4148,29 +4150,29 @@ flowchart LR
   class n80 proved
   n81["JAC-KELLER-QUARTIC-AFFINE-<br/>SOURCE-REDUCTION-THROUGH-SEVEN<br/>proved"]
   class n81 proved
-  n38 --> r0
-  r0 --> n40
-  n39 --> r1
-  r1 --> n40
-  n40 --> r2
-  r2 --> n38
-  n40 --> r3
-  r3 --> n39
+  n39 --> r0
+  r0 --> n41
+  n40 --> r1
+  r1 --> n41
+  n41 --> r2
+  r2 --> n39
+  n41 --> r3
+  r3 --> n40
   r4{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>FLAG-TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"}
   class r4 proved
-  n41 --> r4
-  r4 --> n50
+  n42 --> r4
+  r4 --> n51
   r5{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"}
   class r5 proved
-  n41 --> r5
-  r5 --> n51
+  n42 --> r5
+  r5 --> n52
   r6{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>SEPARATE-COORDINATE-DEGREE-<br/>OBSTRUCTIONS<br/>proved"}
   class r6 proved
   n27 --> r6
-  r6 --> n41
+  r6 --> n42
   r7{"AND<br/>DERIVE-JAC-ALTERNATING-<br/>GENERIC-ARCHITECTURE-AUDIT<br/>+3 omitted proof premises<br/>proved"}
   class r7 proved
-  r7 --> n52
+  r7 --> n53
   r8{"AND<br/>DERIVE-JAC-BGV-CRITICAL-GENUS-<br/>RATIONAL-CORRECTION-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r8 proved
   r8 --> n12
@@ -4188,10 +4190,10 @@ flowchart LR
   r12 --> n62
   r13{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>EXPLICIT48<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r13 proved
-  r13 --> n53
+  r13 --> n54
   r14{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>GRADE29<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r14 proved
-  r14 --> n43
+  r14 --> n44
   r15{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>ONE-GENERATOR-ALGEBRA<br/>+5 omitted proof premises<br/>proved"}
   class r15 proved
   r15 --> n69
@@ -4206,19 +4208,19 @@ flowchart LR
   r18 --> n79
   r19{"AND<br/>DERIVE-JAC-SYZYGY58-PRINCIPAL<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n54
+  r19 --> n55
   r20{"AND<br/>DERIVE-JAC-ENGEL-FOUR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r20 proved
-  r20 --> n44
+  r20 --> n45
   r21{"AND<br/>DERIVE-JAC-JOINT-SCALAR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+11 omitted proof premises<br/>proved"}
   class r21 proved
   r21 --> n64
   r22{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r22 proved
-  r22 --> n55
+  r22 --> n56
   r23{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>ONE-GENERATOR-OBSTRUCTION<br/>+3 omitted proof premises<br/>proved"}
   class r23 proved
-  r23 --> n57
+  r23 --> n58
   r24{"AND<br/>DERIVE-JAC-RESET-PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r24 proved
   r24 --> n63
@@ -4233,7 +4235,7 @@ flowchart LR
   r27 --> n67
   r28{"AND<br/>DERIVE-JAC-CUBIC-TENSOR-PRICE-<br/>ENGEL-CANCELLATION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
   class r28 proved
-  r28 --> n56
+  r28 --> n57
   r29{"AND<br/>DERIVE-JAC-DEGREE-SIX-KELLER-<br/>LOW-DEGREE-TARGET-COMPONENT<br/>+1 omitted proof premise<br/>proved"}
   class r29 proved
   r29 --> n59
@@ -4266,7 +4268,7 @@ flowchart LR
   class r38 proved
   n33 --> r38
   n17 --> r38
-  r38 --> n45
+  r38 --> n46
   r39{"AND<br/>DERIVE-JAC-KELLER-LEADING-<br/>PAIR-BASEPOINT-OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r39 proved
   r39 --> n5
@@ -4291,7 +4293,7 @@ flowchart LR
   n72 --> r45
   n35 --> r45
   n22 --> r45
-  n47 --> r45
+  n48 --> r45
   r45 --> n73
   r46{"AND<br/>DERIVE-JAC-KELLER-PARALLEL-<br/>SCALAR-SEXTIC-QUARTIC-LEADING-<br/>POWER-EXCLUSION<br/>+2 pinned sources<br/>proved"}
   class r46 proved
@@ -4308,7 +4310,7 @@ flowchart LR
   r50{"AND<br/>DERIVE-JAC-KELLER-QUADRATIC-<br/>MATE-FULL-EXCEPTIONAL-FIBRE<br/>proved"}
   class r50 proved
   n35 --> r50
-  r50 --> n47
+  r50 --> n48
   r51{"AND<br/>DERIVE-JAC-KELLER-QUADRATIC-<br/>SUSPENSION-PLANE-MATE<br/>+1 pinned source<br/>proved"}
   class r51 proved
   r51 --> n20
@@ -4319,11 +4321,11 @@ flowchart LR
   r53{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>CONTACT-FOUR-CONIC-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r53 proved
   n61 --> r53
-  n45 --> r53
+  n46 --> r53
   r53 --> n65
   r54{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>DOUBLE-LINE-IRREDUCIBLE-CONIC<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r54 proved
-  n45 --> r54
+  n46 --> r54
   r54 --> n76
   r55{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>MILD-BOUNDARY-EXCLUSION<br/>proved"}
   class r55 proved
@@ -4333,10 +4335,10 @@ flowchart LR
   class r56 proved
   n33 --> r56
   n19 --> r56
-  r56 --> n46
+  r56 --> n47
   r57{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>REDUCED-LINE-PAIR-CUBIC-<br/>VANISHING<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r57 proved
-  n45 --> r57
+  n46 --> r57
   r57 --> n75
   r58{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TANGENT-LINE-CONIC-SCALAR-<br/>RESTRICTION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r58 proved
@@ -4355,8 +4357,8 @@ flowchart LR
   r60 --> n34
   r61{"AND<br/>DERIVE-JAC-KELLER-REDUCED-<br/>QUARTIC-REQUIRED-JET<br/>+1 omitted proof premise<br/>proved"}
   class r61 proved
-  n45 --> r61
   n46 --> r61
+  n47 --> r61
   n17 --> r61
   r61 --> n61
   r62{"AND<br/>DERIVE-JAC-KELLER-REPEATED-<br/>PARALLEL-COEFFICIENT-RESIDUE<br/>+1 pinned source<br/>proved"}
@@ -4389,7 +4391,7 @@ flowchart LR
   r70{"AND<br/>DERIVE-JAC-KELLER-SQUAREFREE-<br/>QUARTIC-NO-SIMULTANEOUS-<br/>AFFINE-MATES<br/>+1 pinned source<br/>proved"}
   class r70 proved
   n28 --> r70
-  r70 --> n42
+  r70 --> n43
   r71{"AND<br/>DERIVE-JAC-KELLER-WEIGHTED-<br/>CUSP-NONPURE-QUINTIC-EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r71 proved
   r71 --> n9
@@ -4417,29 +4419,26 @@ flowchart LR
   r78 --> n36
   r79{"AND<br/>DERIVE-JAC-OREVKOV-SIX-<br/>POLYNOMIAL-OBSTRUCTIONS<br/>+1 pinned source<br/>proved"}
   class r79 proved
-  r79 --> n37
+  r79 --> n38
   r80{"AND<br/>UNIFORM-TO-JAC-OREVKOV-SIX-<br/>POLYNOMIAL-OBSTRUCTIONS<br/>proved"}
   class r80 proved
   n26 --> r80
-  r80 --> n37
-  r81{"AND<br/>JAC-OREVKOV-TWENTY-TWO-<br/>EQUALITY-EXCLUSION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r80 --> n38
+  r81{"AND<br/>DERIVE-JAC-OREVKOV-TWENTY-<br/>FOUR-PROFILE-EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r81 proved
-  r81 --> n48
-  r82{"AND<br/>DERIVE-JAC-OREVKOV-TWO-PENCIL-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
+  r81 --> n37
+  r82{"AND<br/>JAC-OREVKOV-TWENTY-TWO-<br/>EQUALITY-EXCLUSION-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r82 proved
   r82 --> n49
-  r83{"AND<br/>DERIVE-JAC-OREVKOV-UNIFORM-<br/>POLYNOMIAL-OBSTRUCTION<br/>+1 pinned source<br/>proved"}
+  r83{"AND<br/>DERIVE-JAC-OREVKOV-TWO-PENCIL-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
   class r83 proved
-  r83 --> n26
-  r84{"AND<br/>DERIVE-JAC-PLANE-A4-ALL-<br/>ACTIONS-EXCLUDED<br/>+2 omitted proof premises<br/>proved"}
+  r83 --> n50
+  r84{"AND<br/>DERIVE-JAC-OREVKOV-UNIFORM-<br/>POLYNOMIAL-OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r84 proved
-  r84 --> n40
-  r85{"AND<br/>JAC-ALMOST-SIMPLE-AND-NATURAL-<br/>TO-ALL-A5<br/>+2 omitted proof premises<br/>proved"}
+  r84 --> n26
+  r85{"AND<br/>DERIVE-JAC-PLANE-A4-ALL-<br/>ACTIONS-EXCLUDED<br/>+2 omitted proof premises<br/>proved"}
   class r85 proved
-  r85 --> n58
-  r86{"AND<br/>JAC-PLANE-A5-ALL-ACTIONS-<br/>EXCLUDED-PROOF<br/>+2 omitted proof premises<br/>proved"}
-  class r86 proved
-  r86 --> n58
+  r85 --> n41
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -4448,7 +4447,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 87 routes (1637 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1648 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -5113,7 +5112,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 85 open; 53 proved / discharged.
+**Computed obligation progress:** 2 falsified; 86 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -6651,6 +6650,70 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | partial | none in declared routes |
 | [FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | partial | none in declared routes |
 | [FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | partial | none in declared routes |
+| [FACTORIAL-SQUARED-SUM-ONE-LINEAR-BESSEL-TAILS](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-SQUARED-SUM-ONE-LINEAR-ALL-DIMENSION-WINDOWS](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIME-CRITERION](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-SQUARED-SUM-ONE-LINEAR-WINDOW-COMPUTATION](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PARITY-AND-NONDIVISIBILITY](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-LARGE-PRIME-CRITERIA](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-IRREDUCIBLE-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CERTIFIED-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-THREE-TERM-RECURRENCE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-FOUR-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-THREE-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-NEWTON-POLYGON-COMPUTATION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW-UP-TO-TWELVE-VARIABLES](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREE-AT-MOST-TEN](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-DENSITY-LOG-TWO](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-COMPUTATION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ALL-LARGE-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-UPPER-SHIFTED-FACTORS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWELVE-AND-FOURTEEN](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-ELEVEN-AND-TWELVE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRODUCT-BOUND-AND-FREE-SHIFT](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWENTY-THREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIMES-LARGE-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-THIRTEEN-TO-TWENTY-THREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-NONNEGATIVE-AT-REAL-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-THIRTY-EVERY-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TEN-EVERY-DIMENSION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-LOWEST-TERM-AT-TOP-DEGREE-ZERO](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-BELOW-LARGEST-PRIME-FACTOR-OF-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ONE-PRIME-FOR-AN-ORDER-ALL-INTEGER-TOP-DEGREES](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TWO-HUNDRED-EVERY-INTEGER-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ALL-WINDOW-PRIMES-PRODUCT-FROM-SIXTEEN-TIMES-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIXTEEN-TIMES-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-TWENTY-FOUR-TO-ONE-HUNDRED](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-REAL-TOP-DEGREE-AT-LEAST-128-TIMES-ORDER-PLUS-ONE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CRITERION-WITH-PRIMES-BELOW-THE-WINDOW](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-DISC-FOR-THE-ROOTS-OF-A-MOMENT-POLYNOMIAL](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CRITERION-WITH-THE-DISC-FOR-THE-ROOTS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIMES-ABOVE-ORDER-PLUS-DEGREE-PRODUCT-FROM-SIX-TIMES-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIX-TIMES-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-OF-TWO-CONSECUTIVE-ORDERS-CRITERION](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-NUMBER-X-BELOW-ONE-AT-THREE-PAIRS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREE-AT-LEAST-SIXTY-THREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRACES-OF-MATRIX-POWERS-POLYNOMIAL-IN-THE-ORDER](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CRITERION-FOR-TWO-CONSECUTIVE-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CERTIFICATE-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-EVERY-INTEGER-TOP-DEGREE-IN-TWO-VARIABLES](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-COMPLETED-POLYNOMIAL-MATRIX-AND-TRACE-POLYNOMIALS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NORMALIZED-TRACES-AT-CONSECUTIVE-ORDERS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-OUTSIDE-A-DISC](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-A-BOUNDED-DISC](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-EVERY-ROOT-AT-LEAST-N-D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-LOGARITHM-OF-THE-DETERMINANT-TO-THE-SECOND-ORDER](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-THE-DISC-AT-ORDERS-OF-POLYNOMIAL-SIZE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-LARGE-TOP-DEGREE](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
+| [FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-CHECKS](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md) | proved | complete | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-DEGREE-FINITENESS](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-DEGREES-TWO-THROUGH-FIVE](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-ORDER-BOUND](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
@@ -6716,6 +6779,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER | mathematical | open | partial | Exhibit one actual chain in the cusp active-cycle/global-error problem as a bounded-complexity semialgebraic torus-chain family, with the required form, dimension, bounded Laurent phase and stable Newton-polytope interiority, so that the DvK sublevel, logarithmic-integrability and endpoint-primitive estimates can be applied. Smooth ODE transport alone does not give such representatives. The source gives neither numerical constants nor a first-nonzero-moment bound and cannot supply an explicit SFC cutoff as is. | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER (open) |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION | mathematical | open | partial | For every rational prime p>=5 and every residue-field specialization with integral t=1/(3xi), multiplication by ell^p is an invertible linear operation on the two-dimensional elliptic twisted quotient in characteristic p. Consequently reduction of the remainder at k=ap+j vanishes exactly when reduction at j does, for 0<=j<p. | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION (open) |
 | GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW | mathematical | open | partial | For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights? | GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW (open) |
+| GAP-FACTORIAL-FLAT-TOP-RELATED-EXTENSIONS | mathematical | open | partial | For nonintegral real D>=2, do the flat-top moment polynomials remain coprime at every order? What analogues hold for other lower terms or for irreducibility? (2) For f=S^D+c x S^(D-2) in two variables: settled for every integer D>=2 at every order, by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-EVERY-INTEGER-TOP-DEGREE-IN-TWO-VARIABLES, an internal result that was not reviewed outside the project; what is open in two variables is stated at the end of this item. The partial results that preceded it: proved at every order for 2<=D<=23. For every D>=3: a common factor has degree at most D-2 at every order with a window prime, and coprimality holds on a set of orders of lower density at least ln 2. For every D>=13 coprimality holds at every order with (D-1)m+D>=e^D where the explicit polynomials b and gamma~ are coprime. Where b and gamma~ share a root, v_p(Dm+3+i)<=t_p(i) at every prime for i=0 and every D/2<i<=D-1, i!=D-3; then the product of these integers divides an explicit integer and one of them divides a much smaller one. The list of such orders was computed for D<=23 and contains no common root. For every real D>=2 coprimality holds at the orders m<=30, by an exact computation of the resultant as a polynomial in D for each order; for every integer D>=2 at the orders m<=200, by one prime for each order, and at the orders m<=p_D-3 with p_D the largest prime factor of D, because a common root at a nonzero integer D forces D to divide an explicit integer whose prime factors are at most m+2. For every D>=24 coprimality holds at every order m>=16D where b and gamma~ are coprime, by the product of all window primes, and for 24<=D<=100 also at every order m<16D, by modular certificates. For every real D>=128(m+1) the two polynomials have no common root, because their roots divided by D lie near the circles \|u+m\|=m and \|u+m+1\|=m+1, which meet only at 0; so for every D the orders m<=D/128-1 are settled. Every root of P_m lies in the disc \|c\|<=2Dm+4; with this and with every prime above m+D-1 dividing (q_m)_(m+1), coprimality holds for every D>=24 at every order m>=6D where b and gamma~ are coprime, and for D>=100 at every such order m>=4D. For every real D>=63 at the orders m>=200, and for every real D>=105 at the orders m>=4, the two polynomials have no common root: the radial errors of the root circles of the orders m and m+1 are compared through the traces of a tridiagonal matrix, and an explicit number X(D,m) is below 1, by an exact evaluation. For every integer 24<=D<=99 at the orders m>=200 they have no common root: the traces of the powers of the matrix mD A_m are polynomials in m, computed exactly for k<=16, and the logarithm of \|det(zeta-A_(m+1))/det(1-A_(m+1))\| grows along the chord from z' to z by more than its value at z allows, by an exact certificate for each D with least margin 0.0129 at D=24. With the orders up to 200 this settles every integer D>=2. Open in two variables: a proof for all D at once, without the ranges of D and their finite computations; real D<63 that are not integers at the orders above 30, and real 63<=D<65 at the orders 30<m<200. (4) The families S^D+c x^(D-1) and S^D+c x of the earlier experiment, and several perturbation terms: nothing proved. (5) Irreducibility of the moment polynomials: proved only at the orders of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-IRREDUCIBLE-ORDERS; no longer needed for (2) when D<=23. No failure of coprimality or irreducibility in the ranges of the three computation records. | GAP-FACTORIAL-FLAT-TOP-RELATED-EXTENSIONS (open) |
 | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN | mathematical | open | partial | For every common integer profile r,u ≥ 0 and every n ≥ 1, the monic Euclidean chain of the actual J_(n+1), J_n has consecutive degrees down to zero and every required multiplier is nonzero. This is a sufficient condition for coprimality. The first four remainders are proved in all eligible orders, and the full chains are proved through starting order 9. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open) |
 | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING | mathematical | open | partial | For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. Starts n=1,...,5 are proved, as are the first four positive Euclidean pivots at every start. The integer slot shifts must be retained. This limit comparison alone would not prove unrestricted ordinary linked-array coprimality, full dimension-two SFC, or support-three SFC. | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING (open) |
 | GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-ABSOLUTE-PRIVATE | goal | open | partial | For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/10<S_sh below 7, 27/4, 13/2, 11/2 for N<=90, 91<=N<=240, 241<=N<=1000000, N>=1000001 respectively, and for P=1 with 1/2<S_sh below 4, 7/2, 13/4, 3, 29/10, 57/20, 15/8 for N<=80, 81<=N<=150, 151<=N<=1000, 1001<=N<=1500, 1501<=N<=3000, 3001<=N<=1000000000, N>=1000000001 respectively. For P=1 oriented with private row (1,0), put Y=sum (b_i-a_i)^2/b_i over shared rows. At Y>1 put tau=min(1,Y-1) and also exclude (N-1) tau^4>=10^13(1+log(5/(2 tau))) and the range S_sh<=15/8, (N-1) h^4>=10^9(1+log(1/(4h))) with h from (4) of the directed curvature theorem. For P=1 with 9/20<=S_sh<=15/8, put n=N-1 and w_n=10^8 sqrt((log n)/n). Retain only physical common roots with absolute principal angle below w_n, both normalized log radii in (ell_0-64w_n,ell_0+w_n) as in (1) and (3) of the moving cutoff theorem, and absolute total-degree difference below 65Nw_n. For P=1 with Y<1 also exclude (N-1)(1-Y)^3>=2400Y. For P=1 with Y<=1 retain only N-1<10^51. For P=1 with unequal total degrees exclude Y<=1+1/(5 (N-1)^(1/3)). For P=1 with N-1>=10^51 exclude Y<=1+1/(5 (N-1)^(1/3)) for all degrees. Also exclude profiles passing either radius test (3) of the supercritical root radius theorem. For P=1 retain only N-1<10^72 for all Y. For fully shared profiles use the following additional exclusion. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i. Exclude X0<=1/9. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. For P=1 after dropping equal rows also exclude all-increasing shared rows with sum a_i<=3D, all-decreasing shared rows with sum b_i<=2D+3, and the pair (1,d+1),(e+1,1) with 1<=d<=e, where D=sum \|b_i-a_i\| on shared rows. For P=1 at N=25 also exclude the shared list (1,2),(1,2),(H,H-2) with H>=3. Also exclude all-increasing shared rows with d_i=b_i-a_i for which the sum of d_i over a_i<=d_i exceeds the sum of min(d_i,max(a_i-2d_i,0)), or which pass the alternative Newton division test (2). For P=1 also exclude all-increasing lists with d_i=b_i-a_i, R=sum of d_i over a_i<=d_i at least two and sum min(d_i,max(a_i-3d_i,0))<=2(R-1), or passing the weighted test (2) for split shifts. For P=1 with one increasing row (1,1+d), d>=1, and a nonempty decreasing list put e_i=a_i-b_i, X=sum e_i^2/a_i, h=max e_i/a_i on the decreasing rows. Exclude sum b_i<=2 sum e_i+3 there with X+2h>=1 for d=1 or X+h>=d for d>=2. For P=1 also exclude (L,L+1) for every L>=1 with any decreasing shared list of total gap two and no other unequal shared rows. With P=1 oriented as (1,0), at Y=sum_shared (b-a)^2/b<=1 retain only mixed lists with equal total degrees, i.e. sum_shared (b-a)=1. Sums are over unequal shared rows. For fully shared profiles also exclude a single shared gap one or two, or two cooriented shared unit gaps with sum of smaller heights at most 40, in each case allowing added shared rows of combined curvature below tau_* of the two-Gamma twist theorem. Exclude every profile with sum of absolute differences at most two, including both orientations of two unit gaps at arbitrary heights. Up to column reversal and equal rows, exclude (J+1,J) for every integer J>=1 together with either (h,h+2) for 1<=h<=5 or (H,H+1),(K,K+1) for (H,K) in {(0,1),(1,1),(1,2),(2,2),(2,3)}. Exclude every profile with a private variable and sum of absolute shared gaps at most two, allowing equal rows and column reversal. Thus any remaining profile at total absolute gap three is fully shared. The integer profiles are unbounded. Work over any characteristic-zero field. | GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-ABSOLUTE-PRIVATE (open) |
@@ -6894,12 +6958,12 @@ flowchart LR
   class r5 proved
   end
   subgraph e129["EQ-BIF-INITIAL-WINDOW-FINITE-<br/>AND-FINITE-FREE-MOMENT-MAPS<br/>independent grounding required"]
-  n30["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-ACTUAL-SUPPORT-WINDOW<br/>proved<br/>OR routes"]
+  n29["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-ACTUAL-SUPPORT-WINDOW<br/>proved<br/>OR routes"]
+  class n29 proved
+  n30["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-MOMENT-MAPS-FINITE<br/>proved"]
   class n30 proved
-  n31["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-MOMENT-MAPS-FINITE<br/>proved"]
+  n31["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-MOMENT-MAPS-FINITE-<br/>FREE<br/>proved"]
   class n31 proved
-  n32["FACTORIAL-BINARY-QUADRATIC-<br/>INITIAL-MOMENT-MAPS-FINITE-<br/>FREE<br/>proved"]
-  class n32 proved
   r1{"AND<br/>RULE-BIF-FINITE-TO-EXISTING-<br/>INITIAL<br/>+1 omitted proof premise<br/>proved"}
   class r1 proved
   r2{"AND<br/>RULE-BIF-FINITE-FREE-TO-FINITE<br/>proved"}
@@ -6939,15 +7003,15 @@ flowchart LR
   class n14 proved
   n15["FACTORIAL-D1-TRIANGLE-SHIFTED-<br/>PRIME-POWER-WINDOWS<br/>proved"]
   class n15 proved
-  n16["FACTORIAL-COMMON-POWER-LINEAR-<br/>TRANSFER<br/>proved"]
+  n16["FACTORIAL-CUBIC-FLAT-TOP-<br/>LINEAR-ANGULAR-THREE-WINDOW<br/>proved"]
   class n16 proved
-  n17["FACTORIAL-D1-TRIANGLE-BEFORE-<br/>DYADIC-RESIDUE-AND-LIFT<br/>proved"]
+  n17["FACTORIAL-COMMON-POWER-LINEAR-<br/>TRANSFER<br/>proved"]
   class n17 proved
-  n18["FACTORIAL-D1-TRIANGLE-LAYERS-<br/>FIVE-AND-SIX-BEFORE-DYADIC<br/>proved"]
+  n18["FACTORIAL-D1-TRIANGLE-BEFORE-<br/>DYADIC-RESIDUE-AND-LIFT<br/>proved"]
   class n18 proved
-  n19["FACTORIAL-D1-TRIANGLE-LOW-<br/>DEGREE-COEFFICIENT-FIELDS<br/>proved"]
+  n19["FACTORIAL-D1-TRIANGLE-LAYERS-<br/>FIVE-AND-SIX-BEFORE-DYADIC<br/>proved"]
   class n19 proved
-  n20["FACTORIAL-D1-TRIANGLE-START-<br/>DYADIC-MINUS-5<br/>proved"]
+  n20["FACTORIAL-D1-TRIANGLE-LOW-<br/>DEGREE-COEFFICIENT-FIELDS<br/>proved"]
   class n20 proved
   n21["FACTORIAL-D1-TRIANGLE-<br/>INDIVIDUAL-ROOT-FROBENIUS-<br/>WINDOWS<br/>proved"]
   class n21 proved
@@ -6957,16 +7021,16 @@ flowchart LR
   class n23 proved
   n24["FACTORIAL-D1-TRIANGLE-DYADIC-<br/>PREFIX-RESIDUE-RESTRICTION<br/>proved"]
   class n24 proved
-  n25["FACTORIAL-D1-TRIANGLE-START-<br/>DYADIC-MINUS-6<br/>proved"]
+  n25["FACTORIAL-D1-TRIANGLE-FOURTH-<br/>SHIFT-WINDOWS<br/>proved"]
   class n25 proved
-  n26["FACTORIAL-D1-TRIANGLE-FOURTH-<br/>SHIFT-WINDOWS<br/>proved"]
+  n26["BINOMIAL-IRREDUCIBILITY-<br/>REDUCTIONS<br/>proved"]
   class n26 proved
-  n27["BINOMIAL-IRREDUCIBILITY-<br/>REDUCTIONS<br/>proved"]
+  n27["FACTORIAL-BILINEAR-<br/>UNRESTRICTED-FIRST-THREE-<br/>STARTS<br/>proved"]
   class n27 proved
-  n28["FACTORIAL-BILINEAR-<br/>UNRESTRICTED-FIRST-THREE-<br/>STARTS<br/>proved"]
+  n28["FACTORIAL-BILINEAR-BAD-PRIME-<br/>LIFT-SQUARE-CLUSTER-REDUCTION<br/>proved"]
   class n28 proved
-  n29["FACTORIAL-BILINEAR-BAD-PRIME-<br/>LIFT-SQUARE-CLUSTER-REDUCTION<br/>proved"]
-  class n29 proved
+  n32["FACTORIAL-CUBIC-FLAT-TOP-<br/>LINEAR-ANGULAR-TWO-WINDOW<br/>proved"]
+  class n32 proved
   n33["FACTORIAL-COALESCING-LOCAL-<br/>GEOMETRY-AND-HERMITE-BULK<br/>proved"]
   class n33 proved
   n34["FACTORIAL-D1-TRIANGLE-DYADIC-<br/>PREFIX-ROOT-OF-UNITY-TESTS<br/>proved"]
@@ -7061,12 +7125,12 @@ flowchart LR
   class n81 proved
   n52 --> r0
   r0 --> n51
-  n31 --> r1
-  r1 --> n30
-  n32 --> r2
-  r2 --> n31
-  n30 --> r3
-  r3 --> n32
+  n30 --> r1
+  r1 --> n29
+  n31 --> r2
+  r2 --> n30
+  n29 --> r3
+  r3 --> n31
   n53 --> r4
   r4 --> n52
   n51 --> r5
@@ -7088,7 +7152,7 @@ flowchart LR
   r10 --> n66
   r11{"AND<br/>SOURCE-ROUTE-BINOMIAL-<br/>IRREDUCIBILITY-REDUCTIONS<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r11 proved
-  r11 --> n27
+  r11 --> n26
   r12{"AND<br/>SOURCE-ROUTE-BINOMIAL-<br/>RESIDUAL-ARITHMETIC<br/>+2 pinned sources<br/>+10 omitted proof premises<br/>proved"}
   class r12 proved
   r12 --> n36
@@ -7133,7 +7197,7 @@ flowchart LR
   r25 --> n9
   r26{"AND<br/>RULE-BPT-BAD-LIFT-SQUARE-<br/>CLUSTER-PRINCIPAL<br/>+1 omitted proof premise<br/>proved"}
   class r26 proved
-  r26 --> n29
+  r26 --> n28
   r27{"AND<br/>RULE-BPT-DOUBLED-PRIME-<br/>PRINCIPAL<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r27 proved
   r27 --> n48
@@ -7151,7 +7215,7 @@ flowchart LR
   r31 --> n78
   r32{"AND<br/>RULE-BPC-INITIAL-PRINCIPAL<br/>+1 omitted proof premise<br/>proved"}
   class r32 proved
-  r32 --> n28
+  r32 --> n27
   r33{"AND<br/>RULE-NPG-28<br/>+1 omitted proof premise<br/>proved"}
   class r33 proved
   r33 --> n55
@@ -7181,7 +7245,7 @@ flowchart LR
   r41 --> n81
   r42{"AND<br/>RULE-BQI-INITIAL-ACTUAL-<br/>SUPPORT-PRINCIPAL<br/>+1 omitted proof premise<br/>proved"}
   class r42 proved
-  r42 --> n30
+  r42 --> n29
   r43{"AND<br/>RULE-BIF-SHARP-WINDOW-WITH-<br/>FIELD-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r43 proved
   r43 --> n58
@@ -7232,7 +7296,7 @@ flowchart LR
   r58 --> n33
   r59{"AND<br/>PROVE-FACTORIAL-COMMON-POWER-<br/>LINEAR-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r59 proved
-  r59 --> n16
+  r59 --> n17
   r60{"AND<br/>DERIVE-REGIONAL-BINOMIAL-<br/>PRINCIPAL-COMPACT-RATIO<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r60 proved
   r60 --> n59
@@ -7242,96 +7306,91 @@ flowchart LR
   r62{"AND<br/>DERIVE-FACTORIAL-CONSTANT-<br/>TERM-DENOMINATOR-SMOOTH-<br/>WINDOWS<br/>+1 omitted proof premise<br/>proved"}
   class r62 proved
   r62 --> n8
-  r63{"AND<br/>DERIVE-QUARTIC-STATIONARY-<br/>PRINCIPAL<br/>+1 pinned source<br/>+15 omitted proof premises<br/>proved"}
+  r63{"AND<br/>RULE-FACTORIAL-CUBIC-FLAT-TOP-<br/>LINEAR-ANGULAR-THREE-WINDOW<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n57
-  r64{"AND<br/>PROVE-FACTORIAL-CYCLIC-<br/>DISJOINT-MONOMIAL-EXACT-<br/>SEMIGROUP-ZERO-SETS<br/>+1 pinned source<br/>proved"}
+  r63 --> n16
+  r64{"AND<br/>RULE-FACTORIAL-CUBIC-FLAT-TOP-<br/>LINEAR-ANGULAR-TWO-WINDOW<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r64 proved
-  r64 --> n10
-  r65{"AND<br/>RULE-CYC-COMPRESSED-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r64 --> n32
+  r65{"AND<br/>DERIVE-QUARTIC-STATIONARY-<br/>PRINCIPAL<br/>+1 pinned source<br/>+15 omitted proof premises<br/>proved"}
   class r65 proved
-  r65 --> n70
-  r66{"AND<br/>RULE-CYC-EXPLICIT-SHARPNESS-<br/>PRINCIPAL<br/>+2 omitted proof premises<br/>proved"}
+  r65 --> n57
+  r66{"AND<br/>PROVE-FACTORIAL-CYCLIC-<br/>DISJOINT-MONOMIAL-EXACT-<br/>SEMIGROUP-ZERO-SETS<br/>+1 pinned source<br/>proved"}
   class r66 proved
-  r66 --> n75
-  r67{"AND<br/>RULE-CYC-DOUBLING-GCD-<br/>PRINCIPAL<br/>+1 omitted proof premise<br/>proved"}
+  r66 --> n10
+  r67{"AND<br/>RULE-CYC-COMPRESSED-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r67 proved
-  r67 --> n71
-  r68{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>ALL-ORDER-DYADIC-RESTRICTION<br/>+1 omitted proof premise<br/>proved"}
+  r67 --> n70
+  r68{"AND<br/>RULE-CYC-EXPLICIT-SHARPNESS-<br/>PRINCIPAL<br/>+2 omitted proof premises<br/>proved"}
   class r68 proved
-  n1 --> r68
-  r68 --> n13
-  r69{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>BEFORE-DYADIC-LEADING-<br/>REDUCTIONS<br/>proved"}
+  r68 --> n75
+  r69{"AND<br/>RULE-CYC-DOUBLING-GCD-<br/>PRINCIPAL<br/>+1 omitted proof premise<br/>proved"}
   class r69 proved
-  n0 --> r69
-  r69 --> n12
-  r70{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>BEFORE-DYADIC-RESIDUE-AND-LIFT<br/>+1 omitted proof premise<br/>proved"}
+  r69 --> n71
+  r70{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>ALL-ORDER-DYADIC-RESTRICTION<br/>+1 omitted proof premise<br/>proved"}
   class r70 proved
-  n12 --> r70
-  n13 --> r70
-  r70 --> n17
-  r71{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-BOUNDARY-REDUCTIONS<br/>+1 omitted proof premise<br/>proved"}
+  n1 --> r70
+  r70 --> n13
+  r71{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>BEFORE-DYADIC-LEADING-<br/>REDUCTIONS<br/>proved"}
   class r71 proved
-  r71 --> n0
-  r72{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-PREFIX-RESIDUE-<br/>RESTRICTION<br/>+2 omitted proof premises<br/>proved"}
+  n0 --> r71
+  r71 --> n12
+  r72{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>BEFORE-DYADIC-RESIDUE-AND-LIFT<br/>+1 omitted proof premise<br/>proved"}
   class r72 proved
+  n12 --> r72
   n13 --> r72
-  n19 --> r72
-  r72 --> n24
-  r73{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-PREFIX-ROOT-OF-UNITY-<br/>TESTS<br/>+1 pinned source<br/>proved"}
+  r72 --> n18
+  r73{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-BOUNDARY-REDUCTIONS<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  n24 --> r73
-  r73 --> n34
-  r74{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-SECOND-PREFIX-FAMILY<br/>+1 pinned source<br/>proved"}
+  r73 --> n0
+  r74{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-PREFIX-RESIDUE-<br/>RESTRICTION<br/>+2 omitted proof premises<br/>proved"}
   class r74 proved
-  n34 --> r74
-  r74 --> n47
-  r75{"AND<br/>D1-TRIANGLE-ORBIT-CRITERION-<br/>TO-FIFTH-SHIFT<br/>proved"}
+  n13 --> r74
+  n20 --> r74
+  r74 --> n24
+  r75{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-PREFIX-ROOT-OF-UNITY-<br/>TESTS<br/>+1 pinned source<br/>proved"}
   class r75 proved
-  n14 --> r75
-  n26 --> r75
-  r75 --> n35
-  r76{"AND<br/>D1-TRIANGLE-ORBIT-CRITERION-<br/>TO-FOURTH-SHIFT<br/>proved"}
+  n24 --> r75
+  r75 --> n34
+  r76{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>DYADIC-SECOND-PREFIX-FAMILY<br/>+1 pinned source<br/>proved"}
   class r76 proved
-  n14 --> r76
-  n21 --> r76
-  r76 --> n26
-  r77{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>GENERAL-OFFSET-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
+  n34 --> r76
+  r76 --> n47
+  r77{"AND<br/>D1-TRIANGLE-ORBIT-CRITERION-<br/>TO-FIFTH-SHIFT<br/>proved"}
   class r77 proved
-  n1 --> r77
-  r77 --> n14
-  r78{"AND<br/>D1-TRIANGLE-SYMMETRIC-TO-<br/>INDIVIDUAL-ROOT-TEST<br/>proved"}
+  n14 --> r77
+  n25 --> r77
+  r77 --> n35
+  r78{"AND<br/>D1-TRIANGLE-ORBIT-CRITERION-<br/>TO-FOURTH-SHIFT<br/>proved"}
   class r78 proved
   n14 --> r78
-  n15 --> r78
-  r78 --> n21
-  r79{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>LAYERS-FIVE-AND-SIX-BEFORE-<br/>DYADIC<br/>proved"}
+  n21 --> r78
+  r78 --> n25
+  r79{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>GENERAL-OFFSET-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r79 proved
-  n13 --> r79
-  r79 --> n18
-  r80{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>LOW-DEGREE-COEFFICIENT-FIELDS<br/>+1 omitted proof premise<br/>proved"}
+  n1 --> r79
+  r79 --> n14
+  r80{"AND<br/>D1-TRIANGLE-SYMMETRIC-TO-<br/>INDIVIDUAL-ROOT-TEST<br/>proved"}
   class r80 proved
-  n13 --> r80
-  n1 --> r80
-  r80 --> n19
-  r81{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>FACTORIAL-WINDOWS<br/>+1 omitted proof premise<br/>proved"}
+  n14 --> r80
+  n15 --> r80
+  r80 --> n21
+  r81{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>LAYERS-FIVE-AND-SIX-BEFORE-<br/>DYADIC<br/>proved"}
   class r81 proved
-  r81 --> n1
-  r82{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>SHIFTED-PRIME-POWER-WINDOWS<br/>+1 omitted proof premise<br/>proved"}
+  n13 --> r81
+  r81 --> n19
+  r82{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>LOW-DEGREE-COEFFICIENT-FIELDS<br/>+1 omitted proof premise<br/>proved"}
   class r82 proved
+  n13 --> r82
   n1 --> r82
-  r82 --> n15
-  r83{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>START-DYADIC-MINUS-5<br/>+1 omitted proof premise<br/>proved"}
+  r82 --> n20
+  r83{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>FACTORIAL-WINDOWS<br/>+1 omitted proof premise<br/>proved"}
   class r83 proved
-  n13 --> r83
-  n12 --> r83
-  r83 --> n20
-  r84{"AND<br/>DERIVE-FACTORIAL-D1-TRIANGLE-<br/>START-DYADIC-MINUS-6<br/>+2 omitted proof premises<br/>proved"}
+  r83 --> n1
+  r84{"AND<br/>D1-TRIANGLE-RECURRENCE-TO-<br/>SHIFTED-PRIME-POWER-WINDOWS<br/>+1 omitted proof premise<br/>proved"}
   class r84 proved
-  n13 --> r84
-  n12 --> r84
-  n18 --> r84
-  r84 --> n25
+  n1 --> r84
+  r84 --> n15
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -7340,7 +7399,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (4294 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (4367 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -9322,13 +9381,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For a product Kummer surface with geometrically nonisogenous elliptic factors over a number field, Q_n on geometric Brauer 2-power torsion is minus the Weil determinant. Value one on invariants detects optimal genus-two gluing. The 431 and 228442499 pair is direct at four. Its sign character detects an optimal (4,4)-splitting after twisting one factor by −431, with an explicit sextic and both maps over Q.
 
+**Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+
 **Authored scope assessment:** By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.
 
 **Authored scope assessment:** Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.
 
-**Authored scope assessment:** Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.
-
-**Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+**Authored scope assessment:** Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.
 
 **Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.
 
@@ -9398,6 +9457,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The universal Selmer bound uses the same transitive inputs. With rational two-torsion the proposed proof gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
 
+**Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
+
+**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
+
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
 **Authored scope assessment:** For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
@@ -9405,10 +9468,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** For arbitrary elliptic curves over a number field, near-companionship at 2^h and one bounded logarithmic Selmer size difference on all common quadratic twists both detect Galois isomorphism at 2^(h+1). For [K:Q]≤d and h≥floor(log_4((ad)^a)), a=ack(6,11), both detect odd-degree K-isogeny. The written proofs await independent review.
 
 **Authored scope assessment:** At three over Q, a split residual module gives full Selmer dimension twice the corresponding quadratic three-rank up to bounded error. For y²=x³+16 and its twist by two the Mazur–Rubin implication is equivalent to unbounded rank gaps at d and 2d, still open here. Pagano’s second moment gives a bounded mean full group size for each rational three-isogeny twist family, including nonsplit modules.
-
-**Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
-
-**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
@@ -9430,11 +9489,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.
 
+**Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
+
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
 **Authored scope assessment:** With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.
-
-**Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
 **Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.
 
@@ -9456,9 +9515,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 
-**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.
-
 **Authored scope assessment:** At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
+
+**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.
 
 **Authored scope assessment:** Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
 
@@ -12605,6 +12664,22 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-SCALAR-SURVEY](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-4481-DEFECT](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-WATKINS-11321-DEFECT](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-FIRST-PAIRING-DIFFERENCE](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-FOUR-SELMER-DETECTS-EIGHT-TORSION](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-EIGHT-SELMER-NEAR-COMPANIONS](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-EIGHT-TORSION-PAIR-431](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-DESCENT](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-DEGREE](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-SELMER-FORM](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-NEGATIVE-PRIME-FAMILY](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-ATKIN-LEHNER-CONDITIONAL](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-SURVEY](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-BLOCKS](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-TWO-FORMS](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-EXPONENT-POSITIVE](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-BASE-PRIMES](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-WEIGHT-ONE-TEST](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-WATKINS-RAISES-REAL-BLOCKS](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-RADO-SELMER](arithmetic/HECKE_RADO_VALUES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-VALUES](arithmetic/HECKE_RADO_VALUES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-MATCHINGS](arithmetic/HECKE_RADO_VALUES.md) | proved | partial | none in declared routes |
@@ -12756,6 +12831,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-K3-FREY-MAZUR](arithmetic/K3_FREY_MAZUR.md) | proved | partial | none in declared routes |
 | [ARITH-K3-FREY-MAZUR-SHARPNESS](arithmetic/K3_FREY_MAZUR.md) | proved | partial | none in declared routes |
 | [ARITH-K3-HODGE-PARTNERS](arithmetic/K3_FREY_MAZUR.md) | proved | partial | none in declared routes |
+| [ARITH-LOMBARDO-VERZOBIO](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
+| [ARITH-LV-NONCM-EIGENVALUE](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
+| [ARITH-LV-QUARTIC-CRITERION](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
+| [ARITH-LV-EVEN-DEGREE-EXAMPLES](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
+| [ARITH-LV-EXACT-DEGREE](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
 | [ARITH-K3-UNIFORM-IMAGE](arithmetic/K3_UNIFORM_IMAGE.md) | proved | partial | none in declared routes |
 | [ARITH-K3-TWO-SMALL-PRIMES](arithmetic/K3_SMALL_PRIMES.md) | proved | partial | none in declared routes |
 | [ARITH-K3-COMMON-SMALL-PRIMES](arithmetic/K3_SMALL_PRIMES.md) | proved | partial | none in declared routes |
@@ -12780,11 +12860,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-K3-PICARD-NONUNIQUENESS](arithmetic/K3_POINT_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-K3-HODGE-ORDER](arithmetic/K3_MUMFORD_TATE.md) | proved | partial | none in declared routes |
 | [ARITH-K3-MUMFORD-TATE-INDEX](arithmetic/K3_MUMFORD_TATE.md) | proved | partial | none in declared routes |
-| [ARITH-LOMBARDO-VERZOBIO](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
-| [ARITH-LV-NONCM-EIGENVALUE](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
-| [ARITH-LV-QUARTIC-CRITERION](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
-| [ARITH-LV-EVEN-DEGREE-EXAMPLES](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
-| [ARITH-LV-EXACT-DEGREE](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-UNIFORM-SELMER-HEIGHT](arithmetic/HECKE_FREY_MAZUR_TWISTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-WITNESSES](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-TWISTS](arithmetic/HECKE_KUMMER_DIAGONAL.md) | proved | partial | none in declared routes |
@@ -12849,10 +12924,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-K3-HODGE-LOCUS-DEGREE](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
 | [ARITH-K3-HODGE-PENCIL-COUNT](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
 | [ARITH-K3-ZHENG-HODGE-COUNT](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-TORIC-RANK](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-MODULAR-FACTOR](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-TAME-DESCENT](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
-| [ARITH-SERRE-ONE-SMALL-ADDITIVE](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-ADDITIVE](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-ODD-ADDITIVE-COMPARISON](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TWIST-TANGENT](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
@@ -12861,15 +12932,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-CYCLIC-CLASS](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-FIXED-DYADIC](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-DYADIC-TEST](arithmetic/HECKE_WATKINS_ADDITIVE.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-TORIC-RANK](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-MODULAR-FACTOR](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-TAME-DESCENT](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
+| [ARITH-SERRE-ONE-SMALL-ADDITIVE](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-ZERO-REGIONS](arithmetic/HECKE_KUMMER_ZERO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-ZERO-MARKS](arithmetic/HECKE_KUMMER_ZERO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-PERMUTATIONS](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SHARED-ORDERS](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-ZERO-THREE](arithmetic/HECKE_KUMMER_PERMUTATIONS.md) | proved | partial | none in declared routes |
-| [ARITH-ZHENG-VOLUME-CRITERION](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | partial | none in declared routes |
-| [ARITH-ZHENG-INTEGRAL-POWERS](arithmetic/ZHENG_INTEGRAL_POWERS.md) | conditional | partial | EXT-ZHENG-GENERIC-VOLUME (open) |
-| [ARITH-ZHENG-UNIFORM-CORRESPONDENCES](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | partial | none in declared routes |
-| [ARITH-ZHENG-INTEGRAL-PRODUCTS](arithmetic/ZHENG_INTEGRAL_POWERS.md) | conditional | partial | EXT-ZHENG-GENERIC-VOLUME (open) |
 | [ARITH-SERRE-FROBENIUS-ORDERS](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-BOUNDARY-359](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-WEIGHTED-RANGES](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md) | proved | partial | none in declared routes |
@@ -12902,6 +12973,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SERRE-MARKED-OPEN-FOUR](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-PRESCRIBED](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
 | [ARITH-SERRE-MARKED-DENSITY](arithmetic/ABELIAN_THREEFOLD_MOVING_WITNESSES.md) | proved | partial | none in declared routes |
+| [ARITH-ZHENG-VOLUME-CRITERION](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | partial | none in declared routes |
+| [ARITH-ZHENG-INTEGRAL-POWERS](arithmetic/ZHENG_INTEGRAL_POWERS.md) | conditional | partial | EXT-ZHENG-GENERIC-VOLUME (open) |
+| [ARITH-ZHENG-UNIFORM-CORRESPONDENCES](arithmetic/ZHENG_INTEGRAL_POWERS.md) | proved | partial | none in declared routes |
+| [ARITH-ZHENG-INTEGRAL-PRODUCTS](arithmetic/ZHENG_INTEGRAL_POWERS.md) | conditional | partial | EXT-ZHENG-GENERIC-VOLUME (open) |
 | [ARITH-ZHENG-MIXED-INDIVIDUAL](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-GROUPS](arithmetic/ZHENG_MIXED.md) | proved | partial | none in declared routes |
 | [ARITH-ZHENG-MIXED-CYCLES](arithmetic/ZHENG_MIXED.md) | conditional | partial | EXT-ZHENG-MIXED-CHOW (open) |
@@ -12917,9 +12992,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ZHENG-PERIOD-VALUES](arithmetic/ZHENG_PERIODS.md) | conditional | partial | EXT-ZHENG-PERIOD-ORBIT (open) |
 | [ARITH-ZHENG-PERIOD-THRESHOLDS](arithmetic/ZHENG_PERIODS.md) | conditional | partial | EXT-ZHENG-PERIOD-ORBIT (open) |
 | [ARITH-ZHENG-PERIOD-CONTAINMENT](arithmetic/ZHENG_PERIODS.md) | proved | partial | none in declared routes |
-| [ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
-| [ARITH-LONG-FOUR-CHARACTER-CEILING](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
-| [ARITH-LONG-OCTIC-RIGIDITY](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-DYADIC-TRIPLES](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-EDGE-COINVARIANTS](arithmetic/HECKE_WATKINS_WILD_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-INDUCTION-DUAL](arithmetic/HECKE_WATKINS_TAME_TWO.md) | proved | partial | none in declared routes |
@@ -12984,11 +13056,18 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-TORSION-QUOTIENT](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-TORSION-SELMER](../unpublished/watkins/main.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-UNIVERSAL-SELMER](../unpublished/watkins/main.tex) | conditional | partial | The support and base change, local correspondence, deformation and adjoint vanishing inputs of Watkins Theorem 1.1 for trivial rational two-torsion (open) |
+| [ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-FOUR-CHARACTER-CEILING](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-OCTIC-RIGIDITY](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SHARED-PARTS](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SMALL-TORSION](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-UNIT-ESCAPE](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-ONE-ORIENTATION](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-RESERVATION-DENSITY](arithmetic/HECKE_KUMMER_ESCAPE.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-UNIFORM-MARKED-LIFT](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-UNIFORM-ODD-ISOGENY](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-LAST-PAIRING-VARIATION](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-FOUR-FACTORS](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
@@ -12997,10 +13076,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-KUMMER-431-POWER-CRITERION](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-COMMON-PRIME](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-RECTANGLE-COLLISIONS](arithmetic/HECKE_KUMMER_BOUNDARY.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-UNIFORM-MARKED-LIFT](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-UNIFORM-ODD-ISOGENY](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-LAST-PAIRING-VARIATION](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES](arithmetic/HECKE_ODD_ISOGENY_SELMER.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-DISJOINT-EVEN-QUARTICS](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-OCTIC-SIGN](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LONG-FOUR-SEXTIC-MAPS](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
@@ -13014,8 +13089,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-FLAG-EXPONENTIAL-RANK](arithmetic/FLAG_EXPONENTIALS.md) | conditional | partial | EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open) |
 | [ARITH-FLAG-KUMMER-LOGARITHMS](arithmetic/FLAG_EXPONENTIALS.md) | conditional | partial | EXT-GOEL-PAIR-COMPARISON-TORSOR (open) |
 | [ARITH-ELLIPTIC-MARKED-POLES](arithmetic/FLAG_EXPONENTIALS.md) | conditional | partial | EXT-GOEL-PAIR-COMPARISON-TORSOR (open); EXT-LLB-ORDINARY-PERIOD-EXPONENTIALS (open) |
-| [ARITH-LONG-CUBIC-INCIDENCE](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
-| [ARITH-LONG-SEXTIC-NEIGHBOURS](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-SELMER-UNIT-FORMULA](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-LI-SEXTIC-THREE-RANKS](arithmetic/HECKE_THREE_SELMER_DOUBLING.md) | proved | partial | none in declared routes |
@@ -13025,6 +13098,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-QUADRATIC-FIXED-MULTIPLIER](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) | proved | partial | none in declared routes |
 | [ARITH-QUADRATIC-REFLECTED-MIXED-MOMENT](arithmetic/QUADRATIC_UNITARY_AVERAGE.md) | proved | partial | none in declared routes |
 | [ARITH-QUADRATIC-MIXED-CUBIC-CENSUS](arithmetic/QUADRATIC_MIXED_CUBIC_MOMENT.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-CUBIC-INCIDENCE](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
+| [ARITH-LONG-SEXTIC-NEIGHBOURS](arithmetic/LONG_TWIST_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-LEAST-ELLIPTIC-DEGREE](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
 | [ARITH-SPLIT-PENCIL-INTERSECTIONS](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
 | [ARITH-UNIFORM-SPLIT-SPECIALIZATION](arithmetic/UNIFORM_SPLIT_SPECIALIZATION.md) | proved | partial | none in declared routes |
@@ -14147,7 +14222,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8585 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8609 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

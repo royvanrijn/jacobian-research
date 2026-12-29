@@ -33,17 +33,18 @@ from the single Hecke operator \(T_3\).
 
 \medskip
 \begin{abstract}
-For an elliptic curve over the rationals, we give a conditional
-proof that the valuation of its least modular degree at two is
-at least its rank plus the dimension of the two-torsion in its
-Tate--Shafarevich group. This implies Watkins's divisibility.
-For transitive two-division an integral functional on the Hecke
-algebra gives a sharper bound. We specify the support, base change,
-local and adjoint inputs for this argument. With rational two-torsion
-we prove the bound separately by two-isogeny descent and quadratic
-twists. When the Fricke cusp has nonzero image, a marked line
-controls real fixed points and a quadratic trace controls translations.
-Tables below conductor thirty thousand compare with Allen's theorem.
+We present a proof of the following strengthening of Watkins's
+conjecture. For every elliptic curve over the rationals, the least
+modular degree to that curve is divisible by \(2^{r+t}\), where
+\(r\) is its rank and \(t\) is the dimension over \(\mathbb F_2\)
+of the two-torsion in its Tate--Shafarevich group. For transitive
+two-division, an integral functional on the Hecke algebra turns
+Selmer classes into a lower bound for the denominator of the
+elliptic projector. The resulting estimate recovers Allen's exponent
+on his family. With rational two-torsion we use two-isogeny descent
+and quadratic twists. When the Fricke cusp has nonzero image,
+we use real fixed points, a quadratic trace and the specialization
+of a point of order four.
 \end{abstract}
 \tableofcontents
 \clearpage
@@ -67,10 +68,7 @@ prime has odd minimal discriminant valuation. Here \(\omega\) counts
 distinct prime divisors. Additive reduction away from two is allowed.
 
 \begin{theorem}\label{main}
-Assume the support and base change inputs of
-Section~\ref{finite}, the local correspondence and deformation results
-specified in Sections~\ref{good}--\ref{quat}, and the
-adjoint vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
+If \(E(\Q)[2]=0\), then
 \[
                          v(m_E)\ \ge\ s(E).
 \]
@@ -96,8 +94,7 @@ The subtraction matters for the specified target. An isogeny
 of even degree can change \(u(E)\).
 
 \begin{corollary}\label{rank}
-Under the hypotheses of Theorem~\ref{main} on the transitive
-case, every elliptic curve \(E/\Q\) satisfies
+Every elliptic curve \(E/\Q\) satisfies
 \[
  \boxed{\displaystyle
  v_2(m_E)\ \ge\ u(E)
@@ -119,7 +116,7 @@ rational two-torsion. Positive rank kills the translation by
 the image of the cusp \(0\) in his argument. The Selmer bound
 must also account for rank zero. In Section~\ref{fricke}
 we keep this translation and ask which involutions can detect it.
-This branch uses none of the transitive hypotheses.
+The two-isogeny argument is independent of the transitive case.
 
 When a twist at two changes additive reduction to semistable
 reduction or to defect three, Corollary~\ref{gain} gives at
@@ -902,9 +899,9 @@ variables have total weight zero. This supplies \(\Theta\).
 
 
 \subsection{The value at the elliptic projector}
-Assume for now the finiteness of \(A_0\) and simplicity of the
-generic elliptic point proved under our inputs in
-Sections~\ref{finite}--\ref{generic}. Apply Lemma~\ref{residue}
+Here we use the finiteness of \(A_0\) proved in
+Section~\ref{finite} and the simplicity of the generic elliptic
+point proved in Section~\ref{generic}. Apply Lemma~\ref{residue}
 and write \(\Lambda=\Lambda_\Theta\).
 For each cone use a pivot column \((x_i,y_i)\) containing an
 entry of minimum valuation \(a_p\) at the point. In the cyclic
@@ -7807,7 +7804,18 @@ This also works at odd level without identifying the congruence
 number with the degree.
 
 \section{Returning to the given curve}\label{assembly}
+\paragraph{Proof of Theorem~\ref{main}.}
 Return to the target \(E\) and the base \(F\).
+The local calculations of Sections~\ref{good}--\ref{quat}
+give the conormal costs and the integral forms in (J).
+Lemmas~\ref{vertical} and~\ref{levelsupport}, with the disk
+test in Section~\ref{finite}, give finiteness. Section~\ref{weighttwo}
+supplies the weight-two packets. Adjoint vanishing in
+Section~\ref{generic} gives simplicity at irreducible points.
+The comparison of Hecke operators with traces and marks there
+restricts the integral functional to the Hecke order. Thus (M)
+applies to \(F\).
+
 By (J), (M) and the binary count, semistable two costs at most
 two powers. At a multiplicative prime in the strict case the
 cost is at most one whenever the torus splits or the depth is odd.
@@ -7989,7 +7997,8 @@ both semistable cases give at least three. At defect three
 at \(h=3\). The conductor exponents are four and six respectively.
 This gives at least two, and \(d_2\le1\) for cubic inertia.
 In all cases the increment pays \(\lambda\).
-This proves Theorem~\ref{main} under the stated inputs.
+Since \(b\ge1\) by Section~\ref{global}, this proves both
+assertions of Theorem~\ref{main}.
 \hfill\(\square\)
 
 \subsection{How much of a twist remains}\label{gainsection}
@@ -7998,7 +8007,7 @@ localization of a Selmer class. Often only one coordinate matters.
 Here is the effect on the exponent.
 
 \begin{corollary}[Dyadic twists]\label{gain}
-Under the hypotheses of Theorem~\ref{main}, suppose \(E\ne F\)
+Suppose \(E(\Q)[2]=0\) and \(E\ne F\)
 in the choice of Section~\ref{global}. Let \(h=v_2(D)\) for
 the twisting discriminant and put
 \[

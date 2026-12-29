@@ -1,0 +1,547 @@
+\section{The top degrees up to 23: the coprimality of
+\texorpdfstring{$\bb$ and $\tg$}{b and its companion}}\label{sec:shifts}
+
+Theorem \ref{thm:criterion} needs $\bb$ and $\tg$ to be coprime. For
+$D\le10$ this was read off a resultant. This section proves it at every
+order for $4\le D\le23$ by another route. They belong to two sequences of
+polynomials, indexed by the shift $r=D-1$ at fixed parameters, that satisfy
+one three-term recurrence whose Casoratian is a monomial. From it, a
+common root forces each of about $D/2$ nearly consecutive integers,
+$Dm+3$ and $Dm+3+i$ for the upper half of the shifts $i$, to divide an
+explicit integer that depends only on $D$. These divisibility conditions
+leave a short list of orders for each $D$, and at those the greatest common
+divisor is computed.
+
+In Subsections \ref{sub:casoratian}--\ref{sub:exponents}, $q\ge1$,
+$M\ge0$ and $r\ge1$ are arbitrary integers and $\hQ=q+M$. Let $\ab_r$,
+$\bb_r\in\ZZ[c]$ be $\mathfrak a_r$, $\mathfrak b_r$ at $N=-q$, $u=-M$, and
+put $\ab_0=1$, $\bb_0=-1$,
+\[
+ \kk_r=(-1)^r(\hQ)_{r+1},\qquad
+ \tg_r=\bigl(\kk_r-c\,\ab_r+\hQ\,\bb_r\bigr)/c .
+\]
+The polynomials $\bb$ and $\tg$ of Section \ref{sec:window} are $\bb_r$ and
+$\tg_r$ at $r=D-1$, $M=m+1$, $q=(D-1)m+2$, where $\hQ=Dm+3$. The numerator of
+$\tg_r$ vanishes at $c=0$, because $\bb_r(0)=(-1)^{r+1}(\hQ+1)_r$ by part 3
+of the next lemma and $(\hQ)_{r+1}=\hQ\,(\hQ+1)_r$. So $\tg_r\in\ZZ[c]$.
+
+\subsection{A recurrence in the shift and its Casoratian}\label{sub:casoratian}
+
+\begin{lemma}\label{lem:casoratian}
+\begin{enumerate}
+\item For $r\ge1$, with $N$ and $u$ indeterminates and
+$(\mathfrak a_0,\mathfrak b_0)=(1,-1)$,
+\[
+ (\mathfrak a_{r+1},\mathfrak b_{r+1})=(c+u+N-r-1)\,(\mathfrak a_r,\mathfrak b_r)-c\,(N-r+1)\,(\mathfrak a_{r-1},\mathfrak b_{r-1}).
+\]
+So $\bb_{r+1}=(c-\hQ-r-1)\,\bb_r+c\,(q+r-1)\,\bb_{r-1}$, and the same
+recurrence holds for the $\ab_r$. Here $\ab_1=-q$ and $\bb_1=\hQ+1$.
+\item $\ab_r\,\bb_{r-1}-\ab_{r-1}\,\bb_r=(-1)^r(M+1)\,(q)_{r-1}\,c^{\,r-1}$.
+\item $\bb_r(0)=(-1)^{r+1}(\hQ+1)_r$. For $r\ge2$ the polynomial $\bb_r$ has
+degree $r-1$ and leading coefficient $M+1$.
+\item $\|\bb_r\|_1\le\bigl(2(\hQ+r)\bigr)^r$.
+\item If $\xi$ is a common root of $\bb_r$ and $\tg_r$, then $\xi\ne0$,
+$\xi\,\ab_r(\xi)=\kk_r$ and
+\begin{equation}\label{eq:casoratian}
+ \kk_r\,\bb_{r-1}(\xi)=(-1)^r(M+1)\,(q)_{r-1}\,\xi^{\,r}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. Put $s=u+N$. For $r\ge2$ use
+$\mathfrak a_r=c\mathfrak A_r-\mathfrak A_{r+1}$ and the recurrence
+$\mathfrak A_{k+2}=(c+s-1-k)\mathfrak A_{k+1}-(N-k)c\mathfrak A_k$ at $k=r$
+and at $k=r-1$. The second gives
+$c^2(N-r+1)\mathfrak A_{r-1}=c(c+s-r)\mathfrak A_r-c\mathfrak A_{r+1}$. So
+the right side of the claim is
+\begin{multline*}
+ (c+s-r-1)(c\mathfrak A_r-\mathfrak A_{r+1})-c(c+s-r)\mathfrak A_r+c\mathfrak A_{r+1}+c(N-r+1)\mathfrak A_r\\
+ =c(N-r)\mathfrak A_r+c\mathfrak A_{r+1}-(c+s-r-1)\mathfrak A_{r+1},
+\end{multline*}
+which is $c\mathfrak A_{r+1}-\mathfrak A_{r+2}$ by the recurrence at $k=r$.
+The same computation holds for $\mathfrak B$. For $r=1$:
+$\mathfrak a_1=N$, $\mathfrak b_1=1-s$, $\mathfrak A_3=-N(c+s-2)$,
+$\mathfrak B_3=(c+s-2)(c+s-1)-(N-1)c$, so
+$\mathfrak a_2=N(s-2)=(c+s-2)N-cN$ and
+$\mathfrak b_2=(c+s-1)(2-s)+(N-1)c=(c+s-2)(1-s)+cN$. At $N=-q$, $u=-M$ one
+has $s=-\hQ$.
+
+2. Let $w_r$ be the left side. By part 1,
+$w_{r+1}=c(q+r-1)(\ab_{r-1}\bb_r-\ab_r\bb_{r-1})=-c\,(q+r-1)\,w_r$, and
+$w_1=\ab_1\bb_0-\ab_0\bb_1=q-\hQ-1=-(M+1)$.
+
+3. At $c=0$ the recurrence is $\bb_{r+1}(0)=-(\hQ+r+1)\,\bb_r(0)$. The
+polynomial
+$\bb_2=(M+1)c-(\hQ+1)(\hQ+2)$ has degree $1$. If $\bb_r$ has degree $r-1$
+and leading coefficient $M+1$ and $\bb_{r-1}$ has degree at most $r-2$, the
+recurrence gives the same for $\bb_{r+1}$.
+
+4. $\|\bb_0\|_1=1$ and $\|\bb_1\|_1=\hQ+1$. By part 1,
+$\|\bb_{r+1}\|_1\le(\hQ+r+2)\|\bb_r\|_1+(q+r-1)\|\bb_{r-1}\|_1$. With the
+bound for $r$ and $r-1$, and $\hQ+r+2\le\tfrac32(\hQ+r+1)$,
+$q+r-1\le\hQ+r$, this is at most
+$\bigl(\tfrac32+\tfrac12\bigr)(\hQ+r+1)\bigl(2(\hQ+r+1)\bigr)^r$.
+
+5. $\bb_r(0)\ne0$ by part 3, so $\xi\ne0$. Then
+$\xi\,\tg_r(\xi)=\kk_r-\xi\,\ab_r(\xi)=0$. By part 2 at $\xi$,
+$\ab_r(\xi)\bb_{r-1}(\xi)=(-1)^r(M+1)(q)_{r-1}\xi^{r-1}$. Multiply by
+$\xi$.
+\end{proof}
+
+A common root does not propagate along the recurrence: by part 2 two
+consecutive $\bb_r$ have no common root. The Casoratian, however, is known
+at every shift: its value is $-(M+1)$ at $r=1$, the case $D=2$, and each
+step multiplies it by $-c\,(q+r-1)$. Part 5 is the form
+in which it is used. With part 4 the criterion takes a form that needs only
+a count of primes.
+
+\begin{proposition}[Enough primes]\label{prop:enough}
+Let $D\ge4$ and $m\ge1$. If $\bb$ and $\tg$ are coprime and the interval
+\eqref{eq:window} contains at least $4D-6$ primes, then
+$\gcd(P_m,P_{m+1})=1$.
+\end{proposition}
+
+\begin{proof}
+Every prime of the interval is a window prime and is at least
+$p_0=(D-1)m+D+1\ge2D\ge8$. Now $B=(m+1)q_m<p_0^2$, and
+$2(\hQ+r)=2(Dm+D+2)\le8p_0\le p_0^2$ with $r=D-1$. By part 4 of Lemma
+\ref{lem:casoratian},
+$\|\bb\|_1B^{D-2}<p_0^{2(D-1)+2(D-2)}=p_0^{4D-6}\le\mathcal W$. Theorem
+\ref{thm:criterion} applies.
+\end{proof}
+
+\subsection{The shift zero}
+
+\begin{theorem}[A prime-power criterion]\label{thm:primepower}
+Let $q\ge1$, $M\ge0$, $r\ge2$ be integers and $p$ a prime. If
+\begin{equation}\label{eq:star}
+ v_p(\hQ)>(r-1)\,v_p\bigl((\hQ+1)_r\bigr)+(r-1)\,v_p(M+1)+v_p\bigl((q)_{r-1}\bigr),
+\end{equation}
+then $\bb_r$ and $\tg_r$ have no common root.
+\end{theorem}
+
+\begin{proof}
+Write $e$, $s$, $w$, $h$ for the four valuations in \eqref{eq:star}, in
+this order. Let $\xi$ be a common root and $v$ an extension of $v_p$ to
+$\QQ(\xi)$. Since $\bb_r$ has integer coefficients and leading coefficient
+$M+1$, the number $(M+1)\xi$ is an algebraic integer, so $v(\xi)\ge-w$. As
+$\bb_{r-1}$ has degree at most $r-2$, $v(\bb_{r-1}(\xi))\ge-(r-2)w$. Also
+$v(\kk_r)=e+s$. By \eqref{eq:casoratian},
+\[
+ r\,v(\xi)=v(\kk_r)+v(\bb_{r-1}(\xi))-w-h\ \ge\ e+s-(r-1)w-h\ >\ r\,s .
+\]
+So $v(\xi)>s\ge0$. Now $\bb_r(0)=-\xi\,k(\xi)$ with
+$k=(\bb_r-\bb_r(0))/c\in\ZZ[c]$, and $v(k(\xi))\ge0$. Hence
+$s=v(\bb_r(0))\ge v(\xi)>s$, a contradiction.
+\end{proof}
+
+Some hypothesis is needed: $\ab_2=q(\hQ+2)$ and
+$\bb_2=(M+1)c-(\hQ+1)(\hQ+2)$ give $\tg_2=(M-q)(\hQ+1)$, which is the zero
+polynomial at $q=M$.
+
+For $D\ge4$ put $r=D-1$ and, for each prime $p$,
+\begin{equation}\label{eq:T0}
+ T_p(D,0)=(r-1)\,v_p(r!)+(r-1)\,v_p(2D-3)+\sum_{i=0}^{D-3}v_p\bigl(D(i-1)+3\bigr),
+ \qquad Q_{D,0}=\prod_pp^{T_p(D,0)} .
+\end{equation}
+The integers $D(i-1)+3$ are not zero, since $D\ge4$. The exponent
+$T_p(D,0)$ is zero for every prime $p\ge D^2$, because
+$|D(i-1)+3|\le D^2-4D+3$.
+
+\begin{corollary}\label{cor:shiftzero}
+Let $D\ge4$ and $m\ge1$. If $Dm+3$ does not divide $Q_{D,0}$, then $\bb$
+and $\tg$ are coprime.
+\end{corollary}
+
+\begin{proof}
+Here $\hQ=Dm+3$, $M+1=m+2$ and $q+i=(D-1)m+2+i$. There is a prime $p$ with
+$e=v_p(\hQ)>T_p(D,0)$. Since $D(m+2)-\hQ=2D-3$ and $e>v_p(2D-3)$, one has
+$v_p(m+2)\le v_p(2D-3)$. Since $D(q+i)-(D-1)\hQ=D(i-1)+3$, in the same way
+$v_p(q+i)\le v_p(D(i-1)+3)$ for $0\le i\le D-3$. For $1\le i\le r$,
+$e>v_p(i)$: this is clear if $p>r$, and otherwise
+$e>(r-1)v_p(r!)\ge v_p(i)$. So $v_p(\hQ+i)=v_p(i)$ and
+$v_p((\hQ+1)_r)=v_p(r!)$. These three bounds give \eqref{eq:star}.
+\end{proof}
+
+\subsection{The coefficients of \texorpdfstring{$\bb_r$}{b} in closed form}
+
+The integer $\kk_r=(-1)^r\hQ(\hQ+1)\cdots(\hQ+r)$ is a product of $r+1$
+consecutive integers, and \eqref{eq:star} uses only the primes dividing its
+first factor. A prime dividing $\hQ+i$ with $i\ge1$ divides the constant
+term of $\bb_r$, so $\bb_r$ has roots of positive valuation, and their
+valuation is read from the lower coefficients of $\bb_r$. For integers
+$r\ge1$ and $k\ge1$ put
+\[
+ V_{r,k}=\sum_{j\ge0}(-1)^j\binom{k-1}{j}\binom{r-1-j}{k}\,(q)_j\,(\hQ+2+j)_{r-k-1-j}.
+\]
+The product of binomial coefficients is zero unless
+$0\le j\le\min(k-1,\,r-k-1)$, so the sum is finite, every factor
+$(\hQ+2+j)_{r-k-1-j}$ in it has a length at least zero, and $V_{r,k}=0$ for
+$k\ge r$.
+
+\begin{lemma}[The coefficients of $\bb_r$]\label{lem:closedform}
+For $r\ge1$ and $k\ge1$ the coefficient of $c^k$ in $\bb_r$ is
+$(-1)^{r-k+1}(M+1)\,V_{r,k}$.
+\end{lemma}
+
+\begin{proof}
+Let $u_{r,k}$ be the coefficient of $c^k$ in $\bb_r$. The recurrence of
+Lemma \ref{lem:casoratian} gives, for $r\ge1$ and $k\ge1$,
+\[
+ u_{r+1,k}=u_{r,k-1}-(\hQ+r+1)\,u_{r,k}+(q+r-1)\,u_{r-1,k-1}.
+\]
+The claim holds for $r=1$ and $r=2$, because $\bb_1=\hQ+1$ and
+$\bb_2=(M+1)c-(\hQ+1)(\hQ+2)$, while $V_{1,k}=0$, $V_{2,1}=1$ and
+$V_{2,k}=0$ for $k\ge2$. Let $r\ge2$ and assume the claim for $r$ and
+$r-1$.
+
+For $k=1$, $V_{r,1}=(r-1)(\hQ+2)_{r-2}$ and
+$u_{r,0}=(-1)^{r+1}(\hQ+1)_r$. So
+$u_{r,0}+(q+r-1)u_{r-1,0}=(-1)^r(\hQ+1)_{r-1}\bigl(-(\hQ+r)+(q+r-1)\bigr)=(-1)^{r+1}(M+1)(\hQ+1)_{r-1}$,
+and
+\[
+ u_{r+1,1}=(-1)^{r+1}(M+1)(\hQ+2)_{r-2}\bigl((\hQ+1)+(r-1)(\hQ+r+1)\bigr)
+ =(-1)^{r+1}(M+1)\,r\,(\hQ+2)_{r-1},
+\]
+because $(\hQ+1)+(r-1)(\hQ+r+1)=r(\hQ+r)$.
+
+For $k\ge2$ the recurrence reads, after division by $(-1)^{r-k}(M+1)$,
+\begin{equation}\label{eq:Vrec}
+ V_{r+1,k}=V_{r,k-1}+(\hQ+r+1)\,V_{r,k}-(q+r-1)\,V_{r-1,k-1}.
+\end{equation}
+Put $n=r-k$ and $\mathcal E^l_j=(q)_j(\hQ+2+j)_{l-j}$. Then $V_{r+1,k}$ and
+$V_{r,k-1}$ are combinations of the $\mathcal E^n_j$, and $V_{r,k}$ and
+$V_{r-1,k-1}$ of the $\mathcal E^{n-1}_j$. Three elementary identities
+bring the right side of \eqref{eq:Vrec} to the same shape:
+\begin{gather*}
+ (\hQ+r+1)\mathcal E^{n-1}_j=\mathcal E^n_j+k\,\mathcal E^{n-1}_j,\\
+ (q+r-1)\mathcal E^{n-1}_j=(r-1-j)\mathcal E^{n-1}_j+(q)_{j+1}(\hQ+2+j)_{n-1-j},\\
+ (q)_{j+1}(\hQ+2+j)_{n-1-j}=\mathcal E^n_{j+1}-(n-1-j)\,\mathcal E^{n-1}_{j+1}.
+\end{gather*}
+The first holds because $\hQ+r+1=(\hQ+n+1)+k$ and $\hQ+n+1$ is the next
+factor of $(\hQ+2+j)_{n-1-j}$; the second because $q+r-1=(q+j)+(r-1-j)$;
+the third because $(t)_l=(t+1)_l-l\,(t+1)_{l-1}$ for every number $t$. After these substitutions
+the coefficient of $\mathcal E^n_j$ on the right of \eqref{eq:Vrec} is
+$(-1)^j$ times
+\[
+ \Bigl(\tbinom{k-2}{j}+\tbinom{k-2}{j-1}\Bigr)\tbinom{r-1-j}{k-1}+\tbinom{k-1}{j}\tbinom{r-1-j}{k}
+ =\tbinom{k-1}{j}\tbinom{r-j}{k},
+\]
+which is its coefficient in $V_{r+1,k}$. The coefficient of
+$\mathcal E^{n-1}_j$ on the right is $(-1)^j$ times
+\[
+ k\tbinom{k-1}{j}\tbinom{r-1-j}{k}-(r-1-j)\tbinom{k-2}{j}\tbinom{r-2-j}{k-1}-(n-j)\tbinom{k-2}{j-1}\tbinom{r-1-j}{k-1}.
+\]
+Since $(r-1-j)\binom{r-2-j}{k-1}=k\binom{r-1-j}{k}$ and
+$(r-k-j)\binom{r-1-j}{k-1}=k\binom{r-1-j}{k}$, this is
+$k\binom{r-1-j}{k}\bigl(\binom{k-1}{j}-\binom{k-2}{j}-\binom{k-2}{j-1}\bigr)=0$.
+This proves \eqref{eq:Vrec}.
+\end{proof}
+
+\begin{lemma}[The coefficients at $\hQ=-i$]\label{lem:Vat}
+Let $r\ge2$, let $i$ be an integer with $(r+1)/2<i\le r$, and $\mu=r-i+1$.
+As polynomials in $q$ and $\hQ$,
+\[
+ V_{r,k}(q,-i)=0\ \ (1\le k<\mu),\qquad
+ V_{r,\mu}(q,-i)=(-1)^i\frac{(i-1)!}{\mu!}\,(q+i)_{\mu-1}.
+\]
+\end{lemma}
+
+\begin{proof}
+For $1\le k\le\mu-1$ every term of $V_{r,k}$ has the factor
+$(\hQ+2+j)_{r-k-1-j}$, which runs over $\hQ+t$ for $2+j\le t\le r-k$. It
+contains $\hQ+i$, because $2+j\le k+1\le\mu\le i$ and $k\le\mu-1=r-i$. For
+$k=\mu$ and $\hQ=-i$ the factor $(\hQ+2+j)_{i-2-j}$ becomes
+$(-1)^{i-j}(i-2-j)!$, and
+$\binom{r-1-j}{\mu}(i-2-j)!=\frac{(i-1)!}{\mu!}(i)_{\mu-1-j}$ because
+$r-1-j=i+\mu-2-j$. So
+\[
+ V_{r,\mu}(q,-i)=(-1)^i\frac{(i-1)!}{\mu!}\sum_{j=0}^{\mu-1}\binom{\mu-1}{j}(q)_j(i)_{\mu-1-j}
+ =(-1)^i\frac{(i-1)!}{\mu!}\,(q+i)_{\mu-1}
+\]
+by the binomial theorem for rising factorials.
+\end{proof}
+
+Since $V_{r,k}$ is a polynomial in $q$ and $\hQ$ with integer coefficients,
+$V_{r,k}(q,\hQ)\equiv V_{r,k}(q,-i)$ modulo $\hQ+i$ for integers $q$, $\hQ$.
+If $\mu\ge2$, then $i\le r-1$ and $(r-1+1)/2<i$, so the lemma also applies
+with $r-1$ and $\mu-1$ in place of $r$ and $\mu$.
+
+\subsection{Exponent bounds at the upper shifts}\label{sub:exponents}
+
+Fix $r\ge2$, an integer $i$ with $(r+1)/2<i\le r$, $\mu=r-i+1$, and a prime
+$p$. All valuations are at $p$. Put
+\begin{gather*}
+ e=v(\hQ+i),\quad w=v(M+1),\quad w_q=v\bigl((q)_{r-1}\bigr),\quad
+ l=\max_{1\le t\le i}v(t),\\
+ g=v\Bigl(\tfrac{(i-1)!}{\mu!}(q+i)_{\mu-1}\Bigr),\qquad
+ k_0=v\bigl((i-1)!\,(r-i)!\bigr),\qquad k_1=v\bigl(i!\,(r-i)!\bigr),
+\end{gather*}
+and $d=w+g$. If $\mu\ge2$ put
+$g'=v\bigl(\tfrac{(i-1)!}{(\mu-1)!}(q+i)_{\mu-2}\bigr)$,
+$k_0'=v((i-1)!\,(r-1-i)!)$ and $d'=w+g'$. If $\mu=1$ put $g'=0$ and
+$d'=v((r-1)!)$. Let $g_*=\max(g,g',k_0)$ and
+\[
+ \Omega=i\,(d-k_0)+\mu\,(k_1+d'-w-w_q).
+\]
+
+\begin{theorem}[Exponent bounds at the upper shifts]\label{thm:exponents}
+Suppose that
+\[
+ e>\max\bigl(l,\ g,\ g',\ w,\ r\,g_*+w+w_q-k_1\bigr),
+\]
+that $e>\mu(d'-k_0')+(\mu-1)(k_0-d)$ if $\mu\ge2$, and that
+$(i-\mu)\,e\ne\Omega$. Then $\bb_r$ and $\tg_r$ have no common root.
+\end{theorem}
+
+Here $i-\mu=2i-r-1\ge1$, so the conclusion holds for every $e$ above an
+explicit bound. For a prime $p>r$ that does not divide $(q)_r$ and divides
+$\hQ+i$ all the quantities other than $e$ are zero; for $w$ because a prime
+that divides $\hQ+i$ and $M+1$ divides their difference $q+i-1$, a factor
+of $(q)_r$. So the theorem says that such a prime excludes a common root.
+
+\begin{proof}
+Since $e>l$, $v(\hQ+j)=v(j-i)$ for $0\le j\le r$, $j\ne i$. So the constant
+term of $\bb_r$ has valuation $e+k_0$, and $v(\kk_r)=e+k_1$. By Lemmas
+\ref{lem:closedform} and \ref{lem:Vat} the coefficient of $c^k$ in $\bb_r$
+has valuation at least $w+e$ for $1\le k<\mu$, valuation $d=w+g$ for
+$k=\mu$ because $e>g$, and valuation at least $w$ for $k>\mu$. The leading
+coefficient is $M+1$, and $e+k_0\ge w$, so $\bb_r/(M+1)$ is monic with
+coefficients integral at $p$. Let $\xi$ be a common root of $\bb_r$ and
+$\tg_r$. It is integral, and so is $\bb_{r-1}(\xi)$. Put $\nu=v(\xi)$. By
+\eqref{eq:casoratian},
+\begin{equation}\label{eq:exp1}
+ e+k_1+v\bigl(\bb_{r-1}(\xi)\bigr)=w+w_q+r\,\nu,
+\end{equation}
+so $r\,\nu\ge e+k_1-w-w_q>r\,g_*$ and $\nu>g_*$.
+
+In $\bb_r(\xi)=0$ the constant term has valuation $e+k_0$; a term of degree
+$1\le k<\mu$ has valuation at least $w+e+k\,\nu>e+k_0$, because $\nu>k_0$; the
+term of degree $\mu$ has valuation $d+\mu\,\nu$; a term of degree $k>\mu$ has
+valuation at least $w+k\,\nu>d+\mu\,\nu$, because $\nu>g$. The least valuation is
+attained twice, so
+\begin{equation}\label{eq:exp2}
+ e+k_0=d+\mu\,\nu.
+\end{equation}
+
+If $\mu=1$, the constant term of $\bb_{r-1}$ is $\pm(\hQ+1)_{r-1}$, of
+valuation $d'=v((r-1)!)=k_0$, and every other term of $\bb_{r-1}(\xi)$ has
+valuation at least $w+\nu>d'$. If $\mu\ge2$, then in $\bb_{r-1}(\xi)$ the
+constant term has valuation $e+k_0'$, a term of degree $1\le k\le\mu-2$ has
+valuation at least $w+e+k\,\nu>e+k_0'$, the term of degree $\mu-1$ has
+valuation $d'+(\mu-1)\,\nu$ because $e>g'$, and a term of degree $k\ge\mu$ has
+valuation at least $w+k\,\nu>d'+(\mu-1)\,\nu$ because $\nu>g'$. By
+\eqref{eq:exp2} the inequality $d'+(\mu-1)\,\nu<e+k_0'$ is the second
+hypothesis on $e$. So in both cases
+\[
+ v\bigl(\bb_{r-1}(\xi)\bigr)=d'+(\mu-1)\,\nu .
+\]
+With \eqref{eq:exp1} this gives $i\,\nu=e+k_1+d'-w-w_q$, and with
+\eqref{eq:exp2}, after multiplication by $\mu$, $(i-\mu)\,e=\Omega$.
+\end{proof}
+
+Now let $D\ge4$, $m\ge1$, $r=D-1$, $\hQ=Dm+3$, $M+1=m+2$ and
+$q+j=(D-1)m+2+j$. Let $I_D$ be the set of integers $i$ with
+$D/2<i\le D-1$ and $i\ne D-3$. One has
+\[
+ D(m+2)=(\hQ+i)+(2D-3-i),\qquad D(q+j)=(D-1)(\hQ+i)+N_{i,j},\quad
+ N_{i,j}=D(j-i-1)+i+3 .
+\]
+For $i\in I_D$ the integers $2D-3-i$ and $N_{i,j}$, $0\le j\le D-2$, are
+not zero and are below $D^2$ in absolute value: $N_{i,j}=0$ would force
+$D\mid i+3$, and $D/2+3<i+3\le D+2<2D$ gives $i=D-3$. Let $A$ be the
+largest of their valuations. If $e>A$ then $w=v(2D-3-i)-v(D)$ and
+$v(q+j)=v(N_{i,j})-v(D)$, so $w$, $w_q$, $g$, $g'$ depend only on $D$, $i$
+and $p$. With these values let $T$ be the largest of the lower bounds for
+$e$ in Theorem \ref{thm:exponents}, and define
+\begin{equation}\label{eq:Ti}
+ T_p(D,i)=\max\bigl(A,\ T,\ \lfloor\Omega/(i-\mu)\rfloor\bigr),\qquad
+ Q_{D,i}=\prod_pp^{T_p(D,i)} .
+\end{equation}
+If one of the values $v(2D-3-i)-v(D)$, $v(N_{i,j})-v(D)$ is negative, then
+$e>A$ is impossible, and $T_p(D,i)=A$. For $p\ge D^2$ all the quantities are
+zero, so $T_p(D,i)=0$ and the product is finite.
+
+\begin{corollary}[The divisor conditions]\label{cor:divisor}
+Let $D\ge4$ and $m\ge1$. If $\bb$ and $\tg$ have a common root, then
+$Dm+3+i$ divides $Q_{D,i}$ for every $i\in J_D=\{0\}\cup I_D$.
+\end{corollary}
+
+\begin{proof}
+For $i=0$ this is Corollary \ref{cor:shiftzero}. Let $i\in I_D$. If
+$Dm+3+i$ does not divide $Q_{D,i}$, some prime has $e>T_p(D,i)$. Then
+$e>A$, the quantities of Theorem \ref{thm:exponents} have the values used
+in the definition, $e>T$, and $(i-\mu)e>\Omega$. The theorem applies.
+\end{proof}
+
+\subsection{The product bound and the list of orders}
+
+The integers $Q_{D,i}$ are large and have many divisors: the smallest of
+them has $93$ digits and $69312000$ divisors for $D=13$. The orders that
+meet all the divisor conditions can be found from much shorter lists.
+
+For $i\in J_D$ put $n_i=Dm+3+i$, and for a prime $p$ let $t_p(i)=T_p(D,i)$,
+replaced by $\min(T_p(D,i),v_p(3+i))$ whenever $v_p(3+i)<v_p(D)$. At an
+order where $\bb$ and $\tg$ have a common root,
+\begin{equation}\label{eq:divcond}
+ v_p(n_i)\le t_p(i)\qquad\text{for every prime }p\text{ and every }i\in J_D,
+\end{equation}
+by Corollary \ref{cor:divisor}, and because $v_p(Dm+3+i)=v_p(3+i)$ when
+$v_p(3+i)<v_p(D)$. All $t_p(i)$ are zero for $p\ge D^2$.
+
+\begin{lemma}\label{lem:shiftsval}
+Let $n$ be an integer, $J$ a finite set of integers with $n+i\ne0$ for
+$i\in J$, and $p$ a prime. Let $i_0\in J$ be such that $v_p(n+i_0)$ is
+largest. Then $v_p(n+i)\le v_p(i-i_0)$ for every $i\in J$, $i\ne i_0$.
+\end{lemma}
+
+\begin{proof}
+$v_p(i-i_0)=v_p\bigl((n+i)-(n+i_0)\bigr)\ge\min\bigl(v_p(n+i),v_p(n+i_0)\bigr)=v_p(n+i)$.
+\end{proof}
+
+\begin{proposition}[The product bound]\label{prop:product}
+Let $m\ge1$ be an order at which $\bb$ and $\tg$ have a common root, and
+let $S$ be a nonempty subset of $J_D$. Put
+\[
+ B_p(S)=\max_{i_0\in S}\Bigl(t_p(i_0)+\sum_{i\in S,\ i\ne i_0}
+ \min\bigl(t_p(i),\,v_p(i-i_0)\bigr)\Bigr),\qquad \Pi_S=\prod_pp^{B_p(S)} .
+\]
+Then $\prod_{i\in S}(Dm+3+i)$ divides $\Pi_S$, and
+$Dm+3+\min S\le\Pi_S^{1/|S|}$.
+\end{proposition}
+
+\begin{proof}
+Fix a prime $p$ and choose $i_0\in S$ with $v_p(n_{i_0})$ largest. By
+\eqref{eq:divcond}, $v_p(n_{i_0})\le t_p(i_0)$, and by \eqref{eq:divcond}
+and Lemma \ref{lem:shiftsval},
+$v_p(n_i)\le\min(t_p(i),v_p(i-i_0))$ for the other $i\in S$. So the sum of
+the $v_p(n_i)$ over $S$ is at most $B_p(S)$. The least of the $|S|$
+positive integers $n_i$, $i\in S$, is at most the $|S|$-th root of their
+product.
+\end{proof}
+
+\begin{corollary}[A shift free of chosen primes]\label{cor:freeshift}
+Let $m$ be as in the proposition and let $\mathcal H$ be a set of fewer
+than $|J_D|$ primes. For $a\in J_D$ put
+$\lambda_p(a)=\max\{v_p(a-i):i\in J_D,\ i\ne a\}$ and
+\[
+ Q^{\mathcal H}_a=\prod_{p\in\mathcal H}p^{\min(t_p(a),\,\lambda_p(a))}\prod_{p\notin\mathcal H}p^{t_p(a)} .
+\]
+Then $Dm+3+a$ divides $Q^{\mathcal H}_a$ for at least one $a\in J_D$.
+\end{corollary}
+
+\begin{proof}
+For each $p\in\mathcal H$ choose $i_p\in J_D$ with $v_p(n_{i_p})$ largest.
+There are fewer than $|J_D|$ of these shifts, so some $a\in J_D$ is none of
+them. By Lemma \ref{lem:shiftsval},
+$v_p(n_a)\le v_p(a-i_p)\le\lambda_p(a)$ for every $p\in\mathcal H$, and
+$v_p(n_a)\le t_p(a)$ for every $p$ by \eqref{eq:divcond}.
+\end{proof}
+
+So every order with a common root is among the $m=(d-3-a)/D$ with
+$a\in J_D$ and $d$ a divisor of $Q^{\mathcal H}_a$. A small prime can have
+a large exponent $t_p(a)$: for $D=13$ the exponent of $2$ at the shift $0$
+is $122$. In $Q^{\mathcal H}_a$ a prime of $\mathcal H$ has exponent at
+most $\log_pD$. For $D=13$ and $\mathcal H=\{2,3,5,7,11\}$ the six integers
+$Q^{\mathcal H}_a$ have $13856$ divisors together.
+
+\begin{corollary}[Coprimality of $\bb$ and $\tg$]\label{cor:coprime}
+Let $4\le D\le23$. Then $\bb$ and $\tg$ are coprime at every order
+$m\ge1$.
+\end{corollary}
+
+\begin{proof}
+By an exact computation (Section \ref{sec:computations}). For each $D$ it
+fixes a set $\mathcal H$ of $|J_D|-1$ primes and a subset $S$ with the least
+bound in Proposition \ref{prop:product}. It lists the divisors $d$ of the
+integers $Q^{\mathcal H}_a$, $a\in J_D$, discards those above
+$\Pi_S^{1/|S|}+D+1$, and keeps the orders $m=(d-3-a)/D\ge1$ that meet
+\eqref{eq:divcond} at every shift. By \eqref{eq:divcond}, Proposition
+\ref{prop:product} and Corollary \ref{cor:freeshift} every order with a
+common root is kept. The orders kept are $m=6$ for $D=4$ and $m=1$ for
+$D=7,10,12,13,16,17,19,22$, and at these nine $\gcd(\bb,\tg)=1$.
+\end{proof}
+
+The divisor conditions do not by themselves give the coprimality for all
+$D$: by a computation for $7\le D\le120$, the order $m=1$ meets them
+exactly when $2D+1$ is composite. At such an order the proof above takes
+the coprimality from the exact greatest common divisor. We have no proof of
+the coprimality of $\bb$ and $\tg$ at every order for a general $D$.
+
+\subsection{Counting primes}
+
+\begin{corollary}[Top degrees eleven and twelve]\label{cor:D1112}
+Let $D=11$ or $D=12$. For every order $m\ge1$ the polynomials $P_m$ and
+$P_{m+1}$ are coprime.
+\end{corollary}
+
+\begin{proof}
+By Corollary \ref{cor:coprime} and Proposition \ref{prop:enough} this holds
+at every order with at least $4D-6$ primes in the interval
+\eqref{eq:window}; here $4D-6\le42$. Let $m\ge25000$. Put $U=Dm+2$ and
+$V=(D-1)m+D\ge250011$, so $2\ln V>24.85$. By \eqref{eq:RS},
+\[
+ \vartheta(U)-\vartheta(V)>(m-D+2)-\frac{(2D-1)m+D+2}{2\ln V}
+ \ge m-10-\frac{23m+14}{24.85}\ge0.074\,m-11 .
+\]
+Each prime in $(V,U]$ contributes at most $\ln(12m+2)$, so there are at
+least $(0.074m-11)/\ln(12m+2)$ of them. This function increases for
+$m\ge25000$ and exceeds $145$ at $m=25000$. For $400<m<25000$ there are at
+least $4D-6$ primes by a count, and for each $m\le400$ there is a prime
+modulo which $P_m$ and $P_{m+1}$ are coprime (Section
+\ref{sec:computations}).
+\end{proof}
+
+\begin{lemma}[Primes in the window at large orders]\label{lem:largeorders}
+Let $D\ge13$ and $m\ge1$ with $(D-1)m+D\ge e^D$. Then the interval
+\eqref{eq:window} contains at least $4D-6$ primes.
+\end{lemma}
+
+\begin{proof}
+Put $U=Dm+2$ and $V=(D-1)m+D$. Here $m\ge D-2$, so $U\ge V$,
+$\ln U\ge\ln V\ge D$ and $U\ge563$. By \eqref{eq:RS},
+\[
+ \vartheta(U)-\vartheta(V)>(U-V)-\frac{U+V}{2\ln V}
+ \ge(m-D+2)-\frac{(2D-1)m+D+2}{2D}>\frac m{2D}-D .
+\]
+Each prime in $(V,U]$ contributes at most $\ln U$, so their number exceeds
+$\Xi(m)=(m/(2D)-D)/\ln(Dm+2)$. The derivative of $\Xi$ has the sign of
+$\ln(Dm+2)-(m-2D^2)D/(Dm+2)$, which exceeds $\ln(Dm+2)-1>0$. So $\Xi$
+increases. Let $m_*=(e^D-D)/(D-1)$; then $m\ge m_*$. Now
+$Dm_*+2<2e^D+2<e^{D+1}$, so $\ln(Dm_*+2)<D+1$. The inequality
+$m_*/(2D)-D\ge(4D-6)(D+1)$ is the same as $e^D\ge D+2D(D-1)(4D^2-D-6)$. The
+right side equals $8D^4-10D^3-10D^2+13D\le8D^4$. And $e^D\ge8D^4$ for
+$D\ge13$: at $D=13$ one has $e^{13}>442413$ and $8\cdot13^4=228488$, and
+from $D$ to $D+1$ the right side grows by the factor $(1+1/D)^4<1.35<e$. So
+the number of primes exceeds $\Xi(m)\ge\Xi(m_*)\ge4D-6$.
+\end{proof}
+
+\begin{corollary}[Top degrees thirteen to twenty-three]\label{cor:D1323}
+Let $13\le D\le23$. For every order $m\ge1$ the polynomials $P_m$ and
+$P_{m+1}$ are coprime.
+\end{corollary}
+
+\begin{proof}
+By Corollary \ref{cor:coprime} and Proposition \ref{prop:enough} this holds
+at every order with at least $4D-6$ primes in the interval
+\eqref{eq:window}. Put $M_0=\lfloor e^D/(D-1)\rfloor+1$. For $m\ge M_0$
+Lemma \ref{lem:largeorders} gives these primes. A computation (Section
+\ref{sec:computations}) covers the other orders. It covers the orders
+$20000\le m<M_0$ by consecutive blocks $m_k\le m<m_k+s_k$ with
+$s_k=\lfloor m_k/(2D)\rfloor$, and for each block it finds $4D-6$ primes in
+$((D-1)(m_k+s_k-1)+D,\;Dm_k+2]$. This interval is contained in the interval
+\eqref{eq:window} of every order of the block. For $m<20000$ it counts the
+primes of the interval at each order. Let $m_s(D)$ be the largest of these
+orders at which the count is below $4D-6$. It is $m_s(D)=421$, $453$, $505$, $542$, $596$, $663$, $657$, $738$,
+$923$, $885$, $867$ for $D=13,\dots,23$. For every $m\le m_s(D)$ it
+exhibits a prime modulo which $P_m$ and $P_{m+1}$ are coprime.
+\end{proof}
+
+Corollaries \ref{cor:D10}, \ref{cor:D1112} and \ref{cor:D1323} together
+give:
+
+\begin{theorem}\label{thm:small}
+Let $D$ be an integer with $2\le D\le23$. For every order $m\ge1$ the
+polynomials $P_m$ and $P_{m+1}$ are coprime.
+\end{theorem}

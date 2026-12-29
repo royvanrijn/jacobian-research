@@ -34211,7 +34211,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 31 open; 17 proved / discharged.
+**Computed obligation progress:** 1 conditional; 31 open; 18 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -39383,6 +39383,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument with the indicated inputs. No formal verification or independent review.
 
+### JAC-OREVKOV-TWENTY-FOUR-PROFILE-EXCLUSION
+
+[Exclusion of the marked profile at twenty-four sheets](jacobian/monodromy-theory/OREVKOV_TWENTY_FOUR_RULING.md)
+
+**Exact scope:** No complex plane Orevkov map has as actual data the label at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100. This exclusion does not assume the numerical exhaustion, the degree inputs or the pencil minimum.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written surface argument with exact SymPy 1.14.0 and Singular calculations for the bookkeeping and for the solutions at infinity. The last step is also checked by hand. No independent replay, formal verification or external review.
+
 ### JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS
 
 [Partial degrees (16,24) force an even number of roots, each of multiplicity 28](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md)
@@ -42676,7 +42690,10 @@ Tracked obligations from the catalogue:
 | JAC-OREVKOV-RULED-SURFACE | claim | proved / partial | Either full marked profile at eighteen gives polynomials P,Q of fiber degrees three and two whose Jacobian is a nonzero constant times x-f(y), deg f=4, with sextic D and the bounds of the quartic graph lemma. | [jacobian/monodromy-theory/OREVKOV_EIGHTEEN_RULED_SURFACE.md](jacobian/monodromy-theory/OREVKOV_EIGHTEEN_RULED_SURFACE.md): The ruling and its two charts |
 | JAC-OREVKOV-SIMPLE-POLE-PENCIL | claim | proved / partial | For actual data with the stated relations, t1=kD=1, dD>dR, tD>n+dH, L>=2 and t2>=2 are incompatible. Includes D at fourteen and J at twenty-one. | [jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md](jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md): Theorem SP, A pencil with one simple pole |
 | JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION | claim | proved / partial | The complete twelve-sheet profile C cannot occur. | [jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md](jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md): Twelve sheets |
+| JAC-OREVKOV-TWENTY-FOUR-INFINITY-FAMILY | claim | proved / partial | Complex polynomials P=x^2y^6+..., Q=xy^2-x^4+... of weighted degrees 14 and 5 for weights (1,2), with 2a+3b at most 22 and 8 on their monomials, normalized as stated, whose Jacobian has the Newton shape of the pair (7,16) with constant term one, are exactly the displayed pairs with theta^5=-2 and a complex parameter t. | [jacobian/monodromy-theory/OREVKOV_TWENTY_FOUR_RULING.md](jacobian/monodromy-theory/OREVKOV_TWENTY_FOUR_RULING.md): Lemma (the solutions at infinity) |
 | JAC-OREVKOV-TWENTY-ONE-NEWTON-OBSTRUCTION | claim | proved / partial | With the stated weights, top coefficients, coprime leading polynomials and vanishing below the segment, the constant term of the Jacobian vanishes in both charts. | [jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md](jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md): Lemma (no constant term) |
+| JAC-OREVKOV-INDEX-THREE-FAMILY-REDUCTION | claim | proved / partial | An Orevkov map whose actual data is one of the forty-one labels, with k_D=3a-1 and d_D=3n_0+1, gives P=x*y^3+... and Q=x^a*y^(3a-1)+... of weighted degrees d_D,d_R for weights (1,n_0), with coprime leading polynomials, whose Jacobian satisfies the Newton restrictions of the pair (d2,tQ) with nonzero constant term. No exclusion follows without the polynomial lemma for that member. | [jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md): Proposition (uniform reduction) |
+| JAC-OREVKOV-TWENTY-SEVEN-NEWTON-OBSTRUCTION | claim | proved / partial | Over C, P=x*y^3+... and Q=x*y^2+... of y-degrees 3,2 and weighted degrees 13,9 for weights (1,4), with coprime leading polynomials and Jacobian vanishing below the Newton segment of Y^4=s^17, have Jacobian with zero constant term. | [jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md): Lemma (no constant term at thirteen and nine) |
 | JAC-ODD-SHEAR-UNIFORM-POLYNOMIAL-LIFT | claim | proved / partial | For every odd m>=3, C1=1+cΛ^p w^m,C2=w+dΛ^p C1^m,c=m(m-i)/(m²-1),d=(1-c)^-m, and finite sums in equation1 give F_m polynomial overQ(i) with det-1. The m3 primaryA12 model is verified exactly including full expandedJacobian. | [jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md](jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md): Sections1-3: uniform formula and polynomial lift proof |
 | JAC-STRUCTURE | claim | proved / partial | For char!=2,h degreeN>=3,hprime(0)!=0, h(S)+BS^2-C has geometric/arithmetic group S_N. Allowed profiles are stably atomic; Pi=0 fibres are explicit. When group order is invertible, no marked equivariant map affine-linear in moving variables realizes the natural N-point set. | [jacobian/universal-keller-structure/PROOF.md](jacobian/universal-keller-structure/PROOF.md): Main statement and complete proof |
 | JAC-CANONICAL-FILTER | claim | proved / partial | For rankN>=2 finite etale algebra A over the stated Z[1/(2N)!] base, invariant filtering gives a canonical marked determinant-one polynomial self-map of V_A=A^3+O^3, full fibre SpecA, dimension3N+3 and generic degree3^(N+1). It is non-atomic and all subgroup-fixed restrictions are explicit. | [jacobian/universal-keller-canonical-filter/PROOF.md](jacobian/universal-keller-canonical-filter/PROOF.md): Main statement and complete proof |
@@ -42752,6 +42769,7 @@ Tracked obligations from the catalogue:
 | JAC-OREVKOV-FOURTEEN-PROFILE-EXCLUSION | claim | proved / partial | The complete fourteen-sheet profile D cannot occur. | [jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md](jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md): Fourteen sheets |
 | JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION | claim | proved / partial | Over C the prescribed (3,1) faces, (1,-1) forms and Jacobian of Guccione, Guccione and Valqui, Theorem 8.12 at j=3 are incompatible with nonzero constant term. No conclusion for other j or arbitrary gcd-16 pairs. | [jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md](jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md): Corollary (the normal form at j=3) |
 | JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION | claim | proved / partial | No complex plane Orevkov map has the specified actual marked data G or H. This exclusion does not assume the numerical exhaustion or the pencil minimum. | [jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md](jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md): Theorem (two profile exclusions) and proof of the theorem |
+| JAC-OREVKOV-TWENTY-SEVEN-PROFILE-EXCLUSION | claim | proved / partial | No complex plane Orevkov map has as actual data the label at N=27 with n=2, m=dH=1, n1=n2=1, dR=9, dD=13, d2=4, dQ=85. The count tables and the conditional floor of twenty-four sheets are unchanged. | [jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_FAMILY.md): Theorem (the profile at twenty-seven sheets) |
 | JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION | claim | proved / partial | Over C for all e>0, (Cf1)–(Cf5) of Adachi II with the unique point and multiplicity of (Cf6) are impossible even without the normalization condition. | [jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md](jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md): Transfer to Orevkov maps |
 | JAC-ODD-SHEAR-AMBIENT-ALTERNATING-AND-CONSTANTS | claim | proved / partial | N=m(m+1),poles(m²,m),N/2 distinct individual3cycle branches. Critical parameterization is birational by its uniquezero/coprime valuations. Disc(X^m(P-T)) has constant class(-1)^((m-1)/2)m. GeometricA_N; overQ(i), arithmeticA_N iff m square, elseS_N with exact constantsQ(i,√m). | [jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md](jacobian/monodromy-theory/UNIFORM_ALTERNATING_SHEAR_KELLER_MAPS.md): Sections4-6: critical-curve birationality and equations12-13 |
 | JAC-OREVKOV-COMMON-PARTIAL-DEGREE-FORMULA | claim | conditional / partial | In the two-point coordinates for a complex plane Orevkov map, after a linear source change the common-axis partial degrees are m dH d2 (dD,dR) and the complementary pair is m(n+dH)d2 (dD,dR). | [jacobian/monodromy-theory/OREVKOV_PARTIAL_DEGREES.md](jacobian/monodromy-theory/OREVKOV_PARTIAL_DEGREES.md): Why these are partial degrees |
@@ -43010,7 +43028,7 @@ Tracked obligations from the catalogue:
 | JAC-OREVKOV-TWENTY-ONE-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 21. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The partial-degree filter |
 | JAC-OREVKOV-TWENTY-TWO-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 22. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): At twenty-one sheets |
 | JAC-OREVKOV-TWENTY-FOUR-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 24. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts |
-| JAC-OREVKOV-TWENTY-FIVE-SHEETS | claim | open / partial | Every complex plane Orevkov map has topological degree at least 25. This route needs the separate exclusion at 24. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts |
+| JAC-OREVKOV-TWENTY-FIVE-SHEETS | claim | conditional / partial | Every complex plane Orevkov map has topological degree at least 25. This route uses the exclusion of the marked profile at 24 by a ruling. | [jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md): The new counts, Corollary (conditional twenty-five sheets) |
 
 ### Topic obligations
 
@@ -43060,7 +43078,8 @@ Tracked obligations from the catalogue:
 - **GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23** (mathematical; open): For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.
 - **GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM** (mathematical; proved / discharged): Exclude the actual J profile at N=21 without the positive-genus minimum of Adachi IV.
 - **GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE** (mathematical; proved / discharged): Exclude the full labeled profile at N=22 with n=6, dH=5, n2=3, d2=5 and dQ=24.
-- **GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE** (mathematical; open): Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.
+- **GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE** (mathematical; proved / discharged): Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.
+- **GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES** (mathematical; open): Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49).
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES** (mathematical; open): Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING** (mathematical; open): In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.
 
@@ -43081,7 +43100,7 @@ Tracked obligations from the catalogue:
 - **GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION — mathematical; open.** [Prove inversion for three-variable characteristic-zero polynomial Keller maps of ordinary degree six all of whose nonzero linear combinations of target components have degree at least four. Degrees through five and sextic maps admitting a component of degree at most three are settled. A scalar of the form r=g(x)+A(x)v with A nonconstant in an affine source frame is also excluded. A quartic target combination of degree exactly one in an affine source direction also forces inversion. This closes the triple-line, parabolic, tangent-conic and squarefree forms in the quartic affine-source reduction. The ordinary minimum is seven for maps with a nontrivial one-parameter torus action diagonal in affine source and target coordinates. Independent sextic leading parts satisfy the closed-pencil restrictions from the rational leading-pair slice. Line pencils with birational outer map of degree at least four are settled. Cubic outer maps of a line pencil reduce to degree at most five or leading rank at most one. Coprime binary sextic parts reduce to leading rank at most one. For a line pencil with quadratic outer map, a binary quartic common factor reduces sextic leading rank to at most one. Closed pencils of ordinary degree three are excluded. A common divisor regularity argument excludes both ordinary cubic cube pencils and the weighted cube pencil in weights (2,2,3). Coprime leading pairs of mixed degrees satisfy the higher-member singular basepoint restriction and the disjoint tangent obstruction. For cubic outer maps of a tangent-conic pencil, the reduced singular member, immersive square branch and both cusps away from the square are excluded. The last cubic case in the classification has its cusp at the square, where the degree-five corrections are divisible by x^2 and x^3 in the second and third components, respectively. The highest tuple (P^3,P*x^4,x^6) persists in weights (4,5,6), and the next binary reduction in weights (10,15,18) is (y^6,x^4*y^2,x^6+k*x^3*y^2+e*y^4). In weights (10,15,20) the tuple returns to (P^3,P*x^4,x^6+k*x^3*P+e*P^2). The cubic-outer square-cusp sector with k nonzero is invertible. For e nonzero the exceptional constant affine-scalar plane is excluded by its planar degree pair. For e=0 the third component is affine in z. Two affine outputs give a bounded fibre completion; a quadratic middle output is excluded in the noninvertible branch by a residue and a signed weight on the generic fixed-third fibre. The k=0 sector is also invertible when e is nonzero, by axial descent to an affine middle output and the simple-component residue obstruction to its transverse parameter. For k=e=0 the (2,3,5) tuple is uncorrected and at (2,3,6) it is (x^3*z^3,x^5*z+sigma*x^2*z^2,x^6+delta*x^3*z). In particular the first and third z-degrees are 3 and at most 1. The k=e=0 sector with delta nonzero is invertible by the prime-support lift and the affine-coefficient residue analysis. The final k=e=delta=0 cases are settled by excluding the binary and repeated affine third outputs. Thus every tangent-conic cubic outer map in the stated class is invertible. For quadratic outer maps on a tangent-conic pencil, every squarefree common factor outside the pencil is excluded. The reduced in-pencil case g=q=xy is also excluded by a conic reference through degree five, weighted analysis and a collapsed affine line. The doubled common factor g=x^2 with a transverse binary member q(0,y) nonzero has no Keller completion by the transverse Veronese exclusion. The doubled common factor g=x^2 with the reduced binary member q=xy is also excluded, by comparing the quadratic transverse coefficient with the original sextic. The remaining normalized quadratic outer tangent-conic cases have p=xz+y^2, q=x^2, and g=p or g=q. The two binomial axial ties are excluded. The first possible axial ties are at z-weight two for g=p and at z-weight 3/2 for g=q. At these weights the highest tuples are binary of the recorded forms or yield the same complete highest z-tuple (y*z^4,x*y*z^3,x^2*y*z^2) after affine changes. In the shared nonbinary case the first lower z coefficients a,b,c satisfy x^2*a-2*x*b+c proportional to x^3*y, and the highest tuple in (0,-1,1) is (W*z^3,x*W*z^2,x^2*W*z) with W=y*z+a(x,0). For g=p a nontrivial binary tie at weight two is excluded by an elliptic relative differential and the divisorial regularity of a rational slice. When the weight-two tuple is binary, the original ordinary tuple returns in weights (2,3,4). The same binary branch has no tie at z-weight 5/2. The only candidate axial tie at weight three is i*x^2*z^2 in the third output, and i is forced to vanish by the transverse reduction, cusp exclusion and exact quadratic-level bracket. Hence the binary smooth-common-factor branch has no tie through axial weight three, and the tuple at (1,2,3) is (P^3,P^2*x^2,P*x^4). The binary smooth-common-factor branch is invertible. Its affine-in-z reduction has complete z-degrees (3,2,1); distinct quadratic parameters force inversion by restriction to a common-root plane. Coincident parameters have no Keller completion by the generic-level bracket and a critical-plane obstruction. A nontrivial binary tie for g=q would require the mixed tuple (x^2*P^2,x^4*P,x^6+j*x*P^2), with j nonzero, in weights (4,5,6). That tuple is excluded by a transverse-weight calculation and the generic-level bracket of the resulting affine-in-z output. The nonbinary doubled tie at weight 3/2 is also excluded by a divisor-regular slice. The doubled square-member frame with ordinary tuple (x^2*P^2,x^4*P,x^6) is invertible. The remaining axial weight-five corrections are excluded by the transverse lift, and the final transverse degree argument forces a bounded coordinate completion or a squarefree-factor contradiction. The third axial residue excludes the nonbinary smooth-common-factor branch. Together with the binary inversion theorem and the other exclusions, this proves inversion for all quadratic outer maps on a tangent-conic pencil. A nonbinary quartic common factor on a line pencil has transverse degree one, since the transverse-degree-three case collapses an affine line. Profile (6,5,4) is invertible with coprime squarefree lower leading forms, and profile (6,5,5) has no completion with coprime quintic leading forms. Profile (6,4,4) with coprime lower forms is invertible in the binary case or when the projective quartic ratio is closed. The closed-ratio case passes through (x^6,x^4,C) and the first weighted square. The coprime nonbinary case with nonclosed ratio reduces to quadratic outer forms on a closed conic pencil. In the reduced tangent-conic frame, the p^2*q term of the sextic vanishes. Profile (6,5,4) with an irreducible quintic leading form coprime to the quartic is invertible. The squarefree cusp argument excludes its shared quadratic-power alternative and the weighted boundary (W^2,W^3,y^3 z^2) with W=x^2+y. The weighted-square component has a coordinate completion of inverse degree at most four and forces inversion up to ordinary map degree 25 under the same weighted-square hypothesis. In binary profiles (6,5,4) and (6,5,5), ordinary cusps cannot account for all common derivative lines. A separate exclusion applies when both lower components give the fixed-level quadratic chart at every common line and the sextic first has odd contact of order three or five. Any simultaneous reduction of the retained degree-seven example to ordinary degree at most six requires a source automorphism outside the specified flag-triangular class and algebraically dependent highest forms of x_1, y_1, and 2-3*x_1*y_1-x_1^2*z_1. The unrestricted minimum is six or seven.](jacobian/monodromy-theory/SEXTIC_KELLER_CUBIC_COMPONENT.md)
 - **GAP-JC2-MAX11-COMMON-SOURCE-FRAME — mathematical; open.** [Find an actual common partial-degree-at-most-eleven polynomial source frame for a surviving plane Keller family.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md)
 - **GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23 — mathematical; open.** [For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.](jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md)
-- **GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE — mathematical; open.** [Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
+- **GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES — mathematical; open.** [Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49).](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
 - **GAP-JAC-PLANE-GGV-REMAINING-INDICES — mathematical; open.** [Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form.](jacobian/monodromy-theory/GGV_DIFFERENTIAL.md)
 - **GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING — mathematical; open.** [In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees.](jacobian/monodromy-theory/GGV_FREE_BOUNDARY.md)
 
@@ -44460,7 +44479,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 1/2 or at least four, or for fully shared profiles with curvature at most 1/10 or at least seven. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 85 open; 53 proved / discharged.
+**Computed obligation progress:** 2 falsified; 86 open; 53 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -60406,6 +60425,902 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument with the indicated arithmetic inputs. No formal verification or independent review.
 
+### FACTORIAL-SQUARED-SUM-ONE-LINEAR-BESSEL-TAILS
+
+[Factorial moments of S^2+2z x_1 are tails of Bessel polynomials; windows without irreducibility](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, f_z=S^2+2z x_1 with z in K, M_r^(n)(z)=Lambda_n(f_z^r), B_N(z)=sum_j binom(N,j)(2N-j)!(2z)^j/(2N)!. For n>=2, r>=0: 2z(r+1)M_r^(n)=M_(r+1)^(n-1)-(2r+n)!/(n-2)!. For n>=1: M_r^(n)=kappa*tau_(n-1)B_(r+n-1) with kappa=(2r+2n-2)! r!/(2^(n-1)(r+n-1)!), where tau_k removes the terms of degree below k and divides by z^k; in particular M_r^(2)=(2r+1)!(B_(r+1)-1)/z. B_(N+1)=B_N+z^2 B_(N-1)/((2N+1)(2N-1)). Two consecutive zero moments at orders r, r+1 force B_(r+n-2)(z)=0 for n=2,3, and a zero moment of order r+1 in n-2 variables for n>=4. Hence, with no irreducibility theorem, no floor(n/2)+2 consecutive positive moments of f_z vanish, for every n>=2 and z in K. Since floor(n/2)+2 is at most binom(n+1,2)+1, the number of monomials of f_z for z nonzero, this is the Strong Factorial Conjecture for f_z in every dimension. The same holds for a S^2+d x_i with a nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof, elementary. The identities were checked exactly for n<=8 and r<=60, and the two-variable formula for r<=200 (checks B1-B10 of the script). For n=2 the length three improves the length four of Lemma 2 of the note on a(x+y)^2+dx+ey+k in the stratum with one linear coefficient and no constant. For n>=3 a pattern search of the result records of this topic found only the uniform window for all quadratics (404 for n=3) for this family; the search was not exhaustive. No independent review.
+
+### FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW
+
+[No two consecutive zero factorial moments of S^2+2z x_1 in two and three variables](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, f_z=S^2+2z x_1 with z in K, M_r^(n)(z)=Lambda_n(f_z^r), B_N(z)=sum_j binom(N,j)(2N-j)!(2z)^j/(2N)!. For n=2 and n=3, every z in K and every r>=1, the moments of orders r and r+1 are not both zero. A single moment of order r vanishes at the roots of a polynomial of degree r (for example at z=-3 for n=2, r=1), so no shorter window holds. The family with n=2 and z=2 pi i is Example 2.4 of Long and Le Blanc, where the radial limit (e^z-1)/z vanishes and nonvanishing is known from some order on. The same holds for a S^2+d x_i with a nonzero. Uses the irreducibility of the Bessel polynomials.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Two consecutive zeros give B_(r+n-2)(z)=0 by the Bessel recurrence. For n=3 the moment polynomial has degree r, below the degree r+1 of the irreducible B_(r+1). For n=2 it has the same degree r as B_r, but the two are not proportional: both have constant term 1 after scaling and their linear coefficients are r/(2r+1) and 1. The theorem of Filaseta and Trifonov is used as stated in its introduction; its proof was not audited. Coprimality was confirmed directly for orders up to 400 (checks C1 and G1). The argument for n=2 was proposed by the repository owner on 25 December 2026 and checked here; the case n=3 was added in the check. Two web searches found no source relating the Factorial Conjecture to Bessel polynomials; this does not establish novelty and none is claimed. No independent review.
+
+### FACTORIAL-SQUARED-SUM-ONE-LINEAR-ALL-DIMENSION-WINDOWS
+
+[No floor(n/2)+1 consecutive zero factorial moments of S^2+2z x_1 in n variables](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, f_z=S^2+2z x_1 with z in K, M_r^(n)(z)=Lambda_n(f_z^r), B_N(z)=sum_j binom(N,j)(2N-j)!(2z)^j/(2N)!. For every n>=2 and z in K, no floor(n/2)+1 consecutive positive moments of f_z vanish. For z nonzero the Strong Factorial window of f_z is binom(n+1,2)+1. The length two holds for n<=12 by FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW-UP-TO-TWELVE-VARIABLES; for n>=13 it is not known whether the length two holds. Uses the irreducibility of the Bessel polynomials through the cases n=2,3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by induction on n in steps of two: for n>=4 two consecutive zero moments at orders r, r+1 give a zero moment of order r+1 in n-2 variables, by the linear relation M_(r+1)^(n)/kappa=M_r^(n)/kappa+M_(r+1)^(n-2)/((2N+1)(2N-1)kappa), N=r+n-1, checked exactly for n=3,...,8 and r<=60 (check B10). No independent review.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIME-CRITERION
+
+[A prime criterion for two consecutive moments of S^D+c x S^(D-2)](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md)
+
+**Exact scope:** K of characteristic zero, S=x+y, D>=3, f=S^D+c x S^(D-2) with c in K, m>=1. Lambda_2(x^i S^k)=(i+k+1)!/(i+1), and Lambda_2(f^m)=((D-1)m+1)!/(m+1)*P_m(c) with P_m monic with integer coefficients. If a prime p>m+D-1 divides (D-1)m+2, then Lambda_2(f^m) and Lambda_2(f^(m+1)) are not both zero. Such m exist in infinite number for every D>=4 and not at all for D=3; they have density zero. Nothing is claimed at other orders.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: P_m is c^m modulo p and the constant term of P_(m+1) is prime to p, so a common zero would lie in a prime above p and divide a unit. Checked at the 189 pairs with 4<=D<=8 and m<=80 to which it applies (check F1). No independent review.
+
+### FACTORIAL-SQUARED-SUM-ONE-LINEAR-WINDOW-COMPUTATION
+
+[No common zero of consecutive factorial moments in tested ranges for S^2+c x_1 in up to eight variables and for three families of degree three to ten](factorial/image-rigidity/SQUARED_SUM_ONE_LINEAR_TERM_BESSEL_WINDOWS.md)
+
+**Exact scope:** Exact computation. Consecutive moment polynomials in c are coprime: for S^2+c x_1 in n=2,...,8 variables at all orders m<=400; for S^D+c x S^(D-2), S^D+c x^(D-1) and S^D+c x in two variables with 3<=D<=10 at all orders m<=200 (4800 pairs); and for the same three families in three variables with 3<=D<=6 and m<=100 (1200 pairs). Every moment polynomial is irreducible over Q for S^2+c x_1 with n=2,3 and m<=60, and for the three families in two variables with 3<=D<=8 and m<=60. B_N is irreducible for N<=60. Nothing is claimed outside these ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 25 December 2026 with PARI/GP 2.15.4 under nice in 14 seconds. Predictions P1 (coprimality for D=2, n>=4), P2 (coprimality for D>=3) and P3 (irreducibility, stated with lower confidence) were written in the script header before the first run. The first run covered orders up to 200 for D=2, up to 80 for 3<=D<=8 and irreducibility up to order 30 for D>=3, and showed no failure. The wider ranges, the three-variable test for D>=3, the identity checks B8-B10 and six negative controls were added afterwards with the same predictions; the recorded output is from the third run of the script. For n=2,3 and D=2 coprimality is a theorem and the test guards against an error. gcd and polisirreducible of PARI are used as exact routines; no second implementation. No independent replay.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PARITY-AND-NONDIVISIBILITY
+
+[Consecutive moment polynomials of S^D+c x_1 S^(D-2): even common degree and no divisibility](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, n>=2, D>=2, f=S^D+c x_1 S^(D-2) with c in K, q_m=(D-1)m+n, (q)_k=q(q+1)...(q+k-1), P_m(c)=sum_(k=0..m) binom(m+n-1,k)(q_m)_k c^(m-k). Lambda_n(x_1^i S^k)=i!(i+k+n-1)!/(i+n-1)! and Lambda_n(f^m)=m!(q_m-1)!/(m+n-1)! P_m(c), so two consecutive moments have a common zero in some K exactly when gcd(P_m,P_(m+1)) is not 1. For even m, P_m has no real zero. A common divisor of P_m and P_(m+1) in Q[c] has even degree, and for even m every divisor of P_m has even degree. For every m>=1, P_m does not divide P_(m+1). Hence gcd(P_m,P_(m+1))=1 whenever P_m or P_(m+1) is irreducible over Q, and the two-moment window at all orders would follow from irreducibility of P_m for all even m, or for all odd m. P_m is the tail of degree at least n-1 of the generalized Laguerre polynomial L^<r>_N of Hajir with N=m+n-1 and r=q_m-1, divided by x^(n-1). No irreducibility is proved here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Positivity: Lambda_n is integration against exp(-S) on the positive orthant. Divisibility: after normalising the constant terms the linear coefficients fix the quotient 1+ac with a=(n-1)/(nA(A+D)), A=Dm+n-1, and the quadratic coefficients then differ by a polynomial in A with positive coefficients; this polynomial identity is check B1 of the script and is the only computed step. The case n=2 of this argument was proposed by the repository owner on 25 December 2026 and checked here. Checked numerically for n<=6, D<=8, m<=60 (A1-A4, B2, C1). No independent review.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-LARGE-PRIME-CRITERIA
+
+[Two consecutive moments of S^D+c x_1 S^(D-2) at orders with a prime above the order](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, n>=2, D>=2, f=S^D+c x_1 S^(D-2) with c in K, q_m=(D-1)m+n, (q)_k=q(q+1)...(q+k-1), P_m(c)=sum_(k=0..m) binom(m+n-1,k)(q_m)_k c^(m-k). Let m>=1, p a prime above m+max(n,D-1), j>=0 least with p dividing q_m+j, e the exponent of p in q_m+j. Then P_m has min(j,m) p-adic unit roots and, if j<m, m-j roots of valuation e/(m-j); P_(m+1) has only unit roots if j<=D-2, and min(j-D+1,m+1) unit roots with the others of valuation e/(m+D-j) if j>=D-1. Hence gcd(P_m,P_(m+1)) has degree at most b(j), with b(j)=j for j<=D-2 and b(j)=j-D+1 for j>=D-1. If p divides one of (D-1)m+n, (D-1)m+n+1, (D-1)(m+1)+n, (D-1)(m+1)+n+1, then Lambda_n(f^m) and Lambda_n(f^(m+1)) have no common zero in K. For n=2, D=3: at every order m with 2m+3 or 2m+5 prime. For D=2: at the pair (m,m+1) when m+n+1 or m+n+2 is prime, in every dimension. Nothing is claimed at other orders.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by Newton polygons of the reversed polynomial and the even degree of a common divisor. The case j=0, n=2 is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIME-CRITERION. The case j=1, n=2 and its use for D=3 with p=2m+3 were proposed by the repository owner on 25 December 2026 and checked here; the general statement and the cases j=D-1, D were added. Checked at 8365 triples (m,p,j) with n<=4, D<=8, m<=80 (D1) and for D=3, p=2m+3, m<=300 (D2). No independent review.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-IRREDUCIBLE-ORDERS
+
+[Irreducible moment polynomials of S^D+c x_1 S^(D-2) at orders with a prime above the order, and at powers of two for odd D in two variables](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, n>=2, D>=2, f=S^D+c x_1 S^(D-2) with c in K, q_m=(D-1)m+n, (q)_k=q(q+1)...(q+k-1), P_m(c)=sum_(k=0..m) binom(m+n-1,k)(q_m)_k c^(m-k). Let m>=1 and p a prime above m+n-1. If p divides q_m exactly once, P_m is an Eisenstein polynomial at p. If m is even and p divides q_m+1 exactly once, P_m is irreducible over Q. In both cases P_m is coprime to P_(m-1) (m>=2) and to P_(m+1), so the moments of orders m-1, m and of orders m, m+1 have no common zero. For D=2, f=S^2+c x_1 in n variables: P_m is irreducible whenever m+n is prime; for n>=13 these are orders at which the length two is not otherwise proved. In two variables and for odd D>=3: for M=2^K with K>=1 every root of P_M has 2-adic valuation (M-1)/M, so P_M is irreducible over Q and the moments of orders 2^K-1, 2^K and of orders 2^K, 2^K+1 have no common zero. Irreducibility at other orders is not claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: Eisenstein's criterion, and for the second case one unit root and m-1 roots of valuation 1/(m-1), so a proper factor is linear, which positivity at even order excludes. Uses the lemma on divisibility. Checked with polisirreducible at 482 and 262 orders with n<=4, D<=8, m<=60 (D3, D4). For M=2^K and odd D: v_2 of the k-th rising factorial is k+1-s(k+1) with s the binary digit sum, independently of D, and with Kummer's formula for the binomial coefficient the k-th coefficient of the reversed polynomial has valuation at least k for 0<k<M and exactly M-1 for k=M; found in a scratch run on 25 December 2026 and then proved. Checked for odd D<=11 and M<=512, with polisirreducible for M<=64 (D5). No independent review.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CERTIFIED-ORDERS
+
+[No common zero of two consecutive moments of (x+y)^D+c x (x+y)^(D-2) on a set of orders of positive density](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K of characteristic zero, n=2, S=x+y, D>=3, f=S^D+c x S^(D-2), m>=1, d the degree of gcd(P_m,P_(m+1)). A prime p is admissible for m+1 if m+1=ap with p>=2D-3 and Da<=p-1; then P_m has (a-1)p roots of valuation 1/p and p-1 of valuation 2/(p-1), and P_(m+1) has one unit root, (a-1)p roots of valuation 1/p and p-1 of valuation 1/(p-1). A prime p is admissible for m+2 if m+2=ap with p>=2D-1, Da<=p-1 and p not 4D-5; then P_m has 2D-4 unit roots, (a-1)p roots of valuation 1/p and p-2D+2 of valuation 1/(p-2D+2). Theorem: d is even; an admissible prime p for m+1 divides d and d<=m+1-p; an admissible prime for m+2 divides d and d<=m+2-p; a prime above m+D-1 dividing (D-1)m+2+j gives d<=b(j). Hence Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero in K when m+1 is a prime at least max(D+1,2D-3); when m+2 is a prime at least 2D-1 other than 4D-5; when m+1=2p, or m+2=2p with p not 4D-5, for a prime p>=2D+1; when both m+1 and m+2 have admissible primes; when an admissible prime p exists and some b(j)<2p; or when j is 0, 1, D-1 or D. The set of such orders has lower density at least 2 ln 2 - 1 for every D>=3. Nothing is claimed at other orders; for D=3 the first order not reached is m=23.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: Lucas' theorem and the count of multiples of p among the rising factors give the Newton polygons; the only common root valuation at an admissible prime is 1/p, and the valuations of the roots of a rational factor add up to an integer. Density by Mertens' theorem and inclusion-exclusion. The polygons were checked at 815 and 817 admissible primes for D<=8, m<=300 (E1, E2) and coprimality at the 1758 certified pairs with m<=300 (E3). The theorem certifies 18677, 18480, 19229, 19140, 18930 and 19127 of the orders m<=20000 for D=3,...,8 (E4). No independent review; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-THREE-TERM-RECURRENCE
+
+[A three-term recurrence for the factorial moments of (x+y)^D+c x (x+y)^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K of characteristic zero, n=2, D>=2, f=S^D+c x S^(D-2). With I(a,b)=Lambda_1(X^a(X+c)^b), A_m=(D-1)m+1, E_m=I(A_m,m+1) and e_m=(Dm+2)!: (m+1)c Lambda_2(f^m)=E_m-e_m. I(a,b+1)=I(a+1,b)+c I(a,b) and I(a,b)=a I(a-1,b)+b I(a,b-1). The pair (I(a,b),I(a+1,b)) is transported by T_b(a,b)=[[c,1],[(a+1)c,a+b+2]] in b and T_a(a,b)=[[0,1],[(a+1)c,a+b+2-c]] in a. With Phi_m=T_a(A_m+D-2,m+2)...T_a(A_m,m+2)T_b(A_m,m+1) =[[alpha,beta],[gamma,delta]] and Delta_m=det Phi_m: beta_(m-1)E_(m+1)=(alpha_m beta_(m-1)+beta_m delta_(m-1))E_m-beta_m Delta_(m-1)E_(m-1). If the moments of orders m-1, m, m+1 vanish at c (m>=2), then c is not 0 and T_m(c)=0, where T_m is the same combination of e_(m+1), e_m, e_(m-1). For D=2, T_m=-2(m+1)^2(m+2)(2m)! c^2, which gives again that no three consecutive positive moments of S^2+c x vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof, elementary. The transfer matrices and the recurrence were checked against the explicit sums for D<=8 and m<=10 (F1, F2). No independent review.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-FOUR-WINDOW
+
+[No four consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) for D=3,...,10](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K of characteristic zero, n=2, 3<=D<=10, f=(x+y)^D+c x (x+y)^(D-2), c in K. No four consecutive positive moments Lambda_2(f^m) vanish. For c nonzero f has 2D monomials, so the Strong Factorial Conjecture holds for f. Moreover T_m=lambda e_(m-1) m(m+1) c T~_m(c) with T~_m of degree 2D-3 in c, so three consecutive zero moments can occur only at c algebraic of degree at most 2D-3 over Q. Nothing is claimed for D>=11, and the shape of T_m is not proved for general D.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The recurrence is a written proof. The rest is exact symbolic computation in PARI/GP with m as a symbol: the factorisation of T_m, the resultant in c of T~_m and T~_(m+1), of degree 16, 48, 96, 160, 240, 336, 448 and 576 in m for D=3,...,10, and its rational zeros and those of the leading coefficient of T~_m from nfroots; all are below 1 (F3, F6). As a check, T~_m and T~_(m+1) are coprime of degree 2D-3 at each m=2,...,300 (F8). One implementation; no independent replay. Whether this case of the conjecture is contained in another note of this repository was checked only by a pattern search of result records.
+
+### FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-THREE-WINDOW
+
+[No three consecutive zero factorial moments of (x+y)^3+c x (x+y)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** K of characteristic zero, f=(x+y)^3+c x (x+y), c in K. No three consecutive positive moments Lambda_2(f^m) vanish. Three zero moments at orders m-1, m, m+1 would make c a zero of the cubic T~_m=-2(2m+1)(m+2)c^3+(63m^3+207m^2+194m+52)c^2-27(m+1)(m+2)(3m+1)(3m+2)c+9(3m+1)^2(3m+2)(3m+4), whose three zeros are real for every real m>=1, while a moment of even order has no real zero. The length two at every order is FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW, by a different argument.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The cubic and its discriminant were computed symbolically; the discriminant, of degree 14 in m, was computed by poldisc and by the classical formula, and has positive coefficients after m -> m+1 (F4). Sturm counts give three real zeros at each m=2,...,3000 (F5). For D=5,7,9 the polynomial T~_m has three real zeros of 7, 11, 15 at 2<=m<=40, and for even D one, so the argument does not extend (F7). One implementation; no independent replay.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-NEWTON-POLYGON-COMPUTATION
+
+[Newton polygon certification of coprime consecutive moment polynomials of (x+y)^D+c x (x+y)^(D-2) in tested ranges](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_WINDOWS.md)
+
+**Exact scope:** Exact computation in two variables. (1) For D=3,...,6 and m<=150 the root valuations of P_m and P_(m+1) at all primes up to D(m+1)+3, with the even degree of a common factor, leave no possible degree for a common factor: 600 pairs. They certify irreducibility of P_m at 134, 150, 150 and 148 of the 150 orders; at the others the degrees 1 and m-1 remain. (2) For D=3,...,8 and m<=400 the primes dividing (m+1)(m+2) alone, with the even degree, certify gcd=1 except at (D,m)=(6,2) and (7,6). (3) The statement that a prime power p^e exactly dividing N=m+1 or m+2 with p>4D-5 divides every admissible common degree is false: 30, 16 and 7 exceptions for D=3,4,5 and m<=400, none for D=6,7,8; every exception has N/p^e>p. Nothing is claimed outside these ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 25 December 2026 with PARI/GP 2.15.4 under nice in 23 seconds. Predictions Q1 (coprimality certified everywhere) and Q2 (irreducibility certified at 90 percent or more, low confidence) were written before the first run of a scratch script and held. H2 and H1 were formulated from that output; scratch runs covered H2 for m<=240 and H1 for m<=300, so those ranges are a replay. The predictions that H2 holds for 241<=m<=400 and that every exception to H1 with 301<=m<=400 has N/p^e>p were written in the script header before those orders were computed, and held. The recorded output is from the fifth run of the script: the first lost Part E to a syntax error, the second was complete, the third stopped on a syntax error after two checks were added, the fourth was complete, and check D5 was then added. Root valuations come from newtonpoly of PARI; no second implementation. No independent replay.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND
+
+[A common factor of consecutive moment polynomials of S^D+c x_1 S^(D-2) has degree at most D-2 at every order with a window prime](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, Lambda_n(x^e)=prod e_i!, S=x_1+...+x_n, n>=2, D>=2, f=S^D+c x_1 S^(D-2) with c in K, M=m+n-1, q_m=(D-1)m+n, (q)_k=q(q+1)...(q+k-1), P_m(c)=sum_(k=0..m) binom(M,k)(q_m)_k c^(m-k), so that Lambda_n(f^m) is a positive rational multiple of P_m(c). A window prime of (n,D,m) is a prime p>m+max(n,D-1) such that the least j>=0 with p dividing q_m+j satisfies D-1<=j<=m; every prime in [q_m+D-1, q_m+m] is one. Put G(N,y)(c)=sum_(k=0..N) binom(N,k)(y)_k c^(N-k). (1) G'=N G(N-1,y), G(N,y)-G(N,y-1)=N G(N-1,y), c G''-(c+y+N-1)G'+N G=0. (2) With (A_1,B_1)=(0,1), (A_2,B_2)=(-N,c+y+N-1), (A,B)_(k+2)=(c+y+N-1-k)(A,B)_(k+1)-(N-k)c(A,B)_k, alpha_r=cA_r-A_(r+1), beta_r=cB_r-B_(r+1): c^r N(N-1)...(N-r+1) G(N-r,y-1)=alpha_r G(N,y)+beta_r G'(N,y) for N>=r>=1; beta_1=-(y+N-1); for r>=2 beta_r has degree r-1 in c and leading coefficient 1-y; beta_r(0)=-prod_(i=1..r)(y+N-i). (3) For a prime p>N and integer y, G(N,y) modulo p has no repeated nonzero root. (4) Let p be a window prime with index j and b=beta_(D-1) at N=-q_m, y=-M. Modulo p, P_m=c^(m-j) G(j,-M) and P_(m+1)=c^(m+D-j) G(j-D+1,-M-1); every root of a monic common divisor g of P_m and P_(m+1) in Z[c] is a p-adic unit, and g modulo p is squarefree and divides b modulo p. For D=2, b=2(m+n) and g=1. For D>=3, b has degree D-2 and leading coefficient m+n, and deg g<=D-2. Nothing is claimed at orders without a window prime, and the bound does not by itself give coprimality for D>=4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The repository owner proposed on 25 December 2026 to bound the degree of a common factor prime by prime from shared Newton slopes and residual polynomials on shared sides; the statement and proof here use the residual polynomials on the horizontal side at a prime above the order. Checked exactly: the relations for N<=12, the shift identity for r<=9 with y symbolic, the shape of beta_r with N and y symbolic (A1-A4), and at all 22685 window primes with n<=5, D<=10, m<=60 the two congruences, simple roots and divisibility of b modulo p by the unit part of the gcd of the reductions, whose degree is 0 at 22460 primes and 1 at 225 (B1). At a prime outside the window the divisibility can fail (Z2: D=6, m=8, p=13). Outside the range of B1 the unit part can have degree 2 (B3: n=8, D=5, m=17, p=29). One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW-UP-TO-TWELVE-VARIABLES
+
+[No two consecutive zero factorial moments of S^2+c x_1 in up to twelve variables, and in every dimension at orders with a prime in (m+n, 2m+n\]](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, S=x_1+...+x_n, n>=2, f=S^2+c x_1 with c in K (the family S^2+2z x_1 with c=2z). If there is a prime p with m+n<p<=2m+n, then Lambda_n(f^m) and Lambda_n(f^(m+1)) have no common zero c in K. For 2<=n<=12 this holds at every order m>=1. The proof does not use the irreducibility of Bessel polynomials. For n>=13 the orders without such a prime are finitely many for each n and are not treated.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND: for D=2 the polynomial b is the constant 2(m+n). For n<=12 and m>=281 a prime in (m+n,2m+n] exists by Theorem 4 of Rosser and Schoenfeld. For m<=300 the script finds such a prime except at 13 pairs (n,m) with m<=3, where gcd(P_m,P_(m+1))=1 modulo 1000003 (B2). For n=2,3 this is a second proof of FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW
+
+[No two consecutive zero factorial moments of S^3+c x_1 S in up to twelve variables](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, S=x_1+...+x_n, n>=2, f=S^3+c x_1 S with c in K. If (n,3,m) has a window prime, in particular if there is a prime in [2m+n+2, 3m+n], then Lambda_n(f^m) and Lambda_n(f^(m+1)) have no common zero c in K. For 2<=n<=12 this holds at every order m>=1. In two variables: for every c in K, no two consecutive positive factorial moments of (x+y)^3+c x (x+y) vanish. For n>=13 the orders without a window prime are not treated.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: a common factor has degree at most 1 by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND and even degree by the positivity lemma of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PARITY-AND-NONDIVISIBILITY. For n<=12 and m>=187 a prime in [2m+n+2,3m+n] exists by Theorem 4 of Rosser and Schoenfeld. For m<=300 the script finds such a prime except at 26 pairs (n,m) with m<=6, where gcd(P_m,P_(m+1))=1 modulo 1000003 (B2). This contains FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-THREE-WINDOW. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION
+
+[An exact contiguity identity and a resultant criterion for the moment polynomials of (x+y)^D+c x (x+y)^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=2, m>=1, r=D-1, M=m+1, q=(D-1)m+2, sigma=q+M=Dm+3, K_m=(q)_(m+1); a(c), b(c) are alpha_r, beta_r of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND at N=-q, y=-M, and gamma~=((-1)^r (sigma)_(r+1)-c a+sigma b)/c, a polynomial with integer coefficients. (1) (-1)^r (q)_r P_(m+1)=(c a+(1-sigma) b) P_m+c b P_m'-K_m gamma~. More generally (-1)^r (q)_r G(M+1,q+r)=(c a-sigma b) G(M,q)+c b G'(M,q) for all integers M>=0, q>=1. At a common zero theta of P_m and P_(m+1): theta b(theta) P_m'(theta)=K_m gamma~(theta). (2) In n variables every complex root of P_m has absolute value at most M q_m. (3) Let D>=3, W the product of the window primes of (2,D,m) and |b|_1 the sum of the absolute values of the coefficients of b. If b and gamma~ are coprime in Q[c] and W>|b|_1 ((m+1) q_m)^(D-2), then gcd(P_m,P_(m+1))=1. For D=3: b=(m+2)c-(3m+4)(3m+5), gamma~=-(m+1)(3m+4). For D=4: b=(m+2)c^2-2(m+2)(4m+5)c+(4m+4)(4m+5)(4m+6), gamma~=(m+1)((m+2)c+4m(4m+5)). The coprimality of b and gamma~ is a hypothesis here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Identity: the shift relation divided by c^N is an identity of Laurent series in X=-1/c whose coefficients are polynomials in N and y, valid for all integers N>=r, hence identically; it is specialised at N=-q, y=-M using the symmetry of sum (u)_k (y)_k X^k/k!. Root bound: the coefficient ratios decrease, so (c-rho)P_m has no zero outside |c|<=rho=M q_m. Criterion: an irreducible common factor g of degree d does not divide b, and for each window prime p one has b=g u+p w, so p^d divides Res(g,b), while |Res(g,b)|<=(|b|_1 rho^(D-2))^d. Checked exactly: the general identity at 504 triples (r,M,q) and the identity for P at D<=10, m<=12 (C1, C2); the ratios for n<=4, D<=10, m<=40 (E2). One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREE-AT-MOST-TEN
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) for D=2,...,10](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, 2<=D<=10, f=(x+y)^D+c x (x+y)^(D-2), c in K. For every m>=1 the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) are not both zero; equivalently gcd(P_m,P_(m+1))=1 at every order. A single moment vanishes for suitable c, so the length two is optimal. Nothing is claimed for D>=11, for more than two variables when D>=4, or for other perturbation terms.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** D=2,3: FACTORIAL-SQUARED-SUM-ONE-LINEAR-TWO-WINDOW-UP-TO-TWELVE-VARIABLES and FACTORIAL-CUBIC-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW. D=4,...,10: the criterion of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION with (i) the resultant in c of b and gamma~, computed with m as a symbol, of degree 7, 14, 23, 34, 47, 62, 79 in m: its coefficients after m->m+1 all have the same sign, so it has no real root m>=1, and its rational roots from nfroots are all negative; b and gamma~ have leading coefficients m+2 and (m+1)(m+2) in c, so the resultant specializes (D1); for D=4 this step is not needed, because gamma~ is linear and a common factor has even degree; (ii) the inequality ((D-1)m+D+1)^(3D-4) > bhat(m)((m+1)q_m)^(D-2) for all m>=1, by the signs of the coefficients after m->m+1 (E1); (iii) at least 3D-4 primes in [(D-1)m+D+1, Dm+2]: for m>=25000 at least 273 by Theorem 4 of Rosser and Schoenfeld, and for 250<m<25000 by a sieve up to 250002 (F1; the largest orders with fewer are 41, 72, 99, 122, 160, 171, 223); (iv) for m<=250 gcd(P_m,P_(m+1))=1 modulo 1000003 (G1). The statement rests on the written proofs, on these exact computations in one PARI/GP installation, and on the external theorem, whose proof was not checked. The repository owner proposed on 25 December 2026 to bound the degree of a common factor prime by prime from shared Newton slopes and residual polynomials on shared sides; the statement and proof here use the residual polynomials on the horizontal side at a prime above the order. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-DENSITY-LOG-TWO
+
+[No common zero of two consecutive moments of (x+y)^D+c x (x+y)^(D-2) on a set of orders of lower density at least ln 2, for every D>=3](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=3. If m has a window prime and m+1=ap, or m+2=ap, with p admissible in the sense of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CERTIFIED-ORDERS, then Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero in K. The set of such orders has lower density at least ln 2 > 0.69. For D>=11 nothing is claimed at the other orders.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: an admissible prime p divides the degree d of the gcd by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CERTIFIED-ORDERS, and d<=D-2<p by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND. The orders with an admissible prime for m+1 have density ln 2 by Mertens' theorem, and all large orders have a window prime by Theorem 4 of Rosser and Schoenfeld. This improves the density 2 ln 2 - 1 of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CERTIFIED-ORDERS. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-COMPUTATION
+
+[Exact checks for the two-moment window of S^D+c x_1 S^(D-2): identities, reductions at window primes and finite ranges](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Exact computation with PARI/GP 2.15.4. A1-A4: contiguous relations (N<=12), derivative representation (k<=10), shift identity (r<=9), shape of beta_r. B1: 22685 window primes with n<=5, D<=10, m<=60; unit gcd of the reductions of degree 0 at 22460 and 1 at 225, always dividing b modulo p. B2: D=2,3, n<=12, m<=300: a prime in [q_m+D-1,q_m+m] or a modular certificate; the orders without a prime are at most 6. B3: a window prime (n=8, D=5, m=17, p=29) at which the unit gcd has degree 2. C1, C2: the exact identities. D1: b and gamma~ have degrees D-2 and D-3 in c and leading coefficients m+2 and (m+1)(m+2); Res_c(b,gamma~) has coefficients of one sign after m->m+1 and for D=3,...,10 is a product of linear factors with negative roots and one irreducible factor of degree 3, 7, 12, 18, 26, 35, 46 (D=4,...,10). E1, E2: size inequality and coefficient ratios. F1: prime counts for m<25000. G0, G1: modular certificates for D<=10, m<=250, first trial prime in every case. H1: for D=3 the 2-adic root valuations of P_23 are 15/16, 11/6, 2 and those of P_24 are 7/8, 1, 16/15, none shared. I (floating point, used in no proof; two variables, m<=60): every root of P_m has negative real part for D<=10; every root of b has positive real part for D=3,4,5; b has a root with real part at most zero at every order for D=6,...,10. J1: the recurrence in r, the Casoratian and the constant and leading terms with q, M symbols, r<=9. J2: 29325 integer triples (q,M,r), 80 with a common root of b_r and gamma~_r, the prime-power inequality failing at each of them. J3: Q_D for D=4,...,12 and the arithmetic implication for m<=3000; coprimality and the norm bound for m<=300. K1, K2: the closed form of the coefficients of b_r with q, M symbols for r<=12 and its values on the lines sigma=-i for r<=14. K3: 20063 integer triples (q,M,r), 60 with a common root, none of them among the 11299 where a prime p>r divides sigma+i for some (r+1)/2<i<=r and not (q)_r. K4: for D=4,...,12 the orders m<=200000 with Dm+3 dividing Q_D number 5, 58, 50, 284, 272, 220, 268, 625, 641, and the theorem on the upper shifted factors leaves m=3,6 for D=4 and m=1 for D=10 and D=12. L1: 18582 integer triples (q,M,r), 59 with a common root, none among the 12524 where the hypothesis of the theorem on exponents holds. L2: for D=4,...,12 and m<=20000 the exponents T_p(D,i) against that hypothesis. L3: for D=4,...,12 and 14 the integers Q_(D,i) and the complete list of orders with Dm+3+i dividing Q_(D,i) for every i in I_D; none has a common root of b and gamma~. L4: for D=11,12 the number of primes in the window for m<25000 (below 4D-6 only up to m=320 and 386) and modular certificates for m<=400. M1: the product bound and the free shift at 2000 random orders with exact valuations. M2: for D=4,...,23 the divisors of the integers Q^H_a (14434816 for D=23) and the complete list of orders meeting every divisor condition: m=6 for D=4 and m=1 for D=7, 10, 12, 13, 16, 17, 19, 22; none has a common root of b and gamma~. M3: for 7<=D<=120 the orders m<=2D meeting every divisor condition: m=1 exactly when 2D+1 is composite, 20 pairs (D,m) with 2<=m<=4, none with m>=D/2; for a prime D the prime D fails to divide (q)_r exactly at the orders m=1 mod D. M4: for D=13,...,23 and m<=3000 the exponents against the hypotheses of the two theorems, 253837 cases. N1: three elementary inequalities for 13<=D<=400 in floating point. N2: for D=13,...,23 the prime counts for all orders below floor(e^D/(D-1))+1, by exact counts below 20000 and by blocks above, and modular certificates for the orders up to the last one with fewer than 4D-6 primes (at most 923). O1: the interpolation of the resultant of P_m and P_(m+1) in D against the symbolic resultant (m<=7; n symbolic, m<=3) and against values at further points. O2: two variables, m<=30: degree m(m+1), gcd with the derivative 1 or D, all coefficients in D-2 positive except three at m=25, a nonpositive coefficient in D-1 at sixteen orders from m=8 on, no real root D>=1-2/(m+1) by polsturm. O3: m<=10 with n free: no negative coefficient in D-2 and n-2. O4: m<=5 with the two parameters u, w: no negative coefficient. P1: the recurrence and the resultant of consecutive monic Laguerre polynomials, and the lemma on the lowest term of a resultant on random examples. P2: the lowest term +-E D^n of the resultant (n=2, m<=30; n=3,4, m<=7) and its value at D=0 for m=n-1. P3: R_(2,m)/(D^2 content) is irreducible for 2<=m<=30. P4: for every m<=200 a prime with coprime reductions at every nonzero residue of D, the least such prime for m<=40; none up to 2m for m<=60; 291 of the first 720 primes above m^2+1 (5<=m<=40) qualify. P5: the lower bound for the product W of all window primes; Psi(D,16D) in floating point; W>=p_0^(4D-6) at every order from 16D to 16D+40 for 24<=D<=100, the last order below it between 9.9D and 10.21D; a prime modulus certifying every order m<16D for 24<=D<=100. P6: at D=40 the count of primes inside the interval is below 154 at 1766 orders up to 20000, the largest 1781. Q1, in floating point: the bounds of the proof of the lemma on the circle at 32 pairs (D,m) with D>=128m, where | |u+m|^2-m^2 | D/|u|^2 <= 1.055 at every root of P_m, and <= 1.212 at six pairs outside the hypothesis; exactly, the resultant of P_m and P_(m+1) is not zero at D=128(m+1) for m<=12. Q2: beta_r at N=j is G(j,y) times a polynomial for r<=9 and j<r; at the 1539 primes p>m+D-1 dividing q_m+j with j<=min(D-2,m), 4<=D<=14, m<=40, G(j,-M) divides b modulo p and the part prime to c of the gcd of the two reductions divides G(j,-M); for D=24, 40, 60, 100 the last order up to 12D with W<p_0^(4D-6) is 239, 405, 603, 1004 and with W+ it is 219, 362, 540, 902; with ||b||_1 rho^(D-2) as the bound these are 160, 272, 403, 668 and 132, 225, 342, 565. Q3, in floating point, an observation that no proof uses: |H_(m+1)|<K_(m+1) at every root of P_m for D=3, 4, 10, 100 and m<=30 and for D=4, m=200; it fails for D=2 at some m<=30 (ratio 6.29) and for D=3 at m=400 (ratio 1.43). R1: the recurrence eta_(k+1)=(c+Q-2k)eta_k+k(Q+1-k)eta_(k-1) gives H_m exactly for 2<=D<=12 and D=5/2, 7/3, 129/4 at m<=30; in floating point, at 42 pairs (D,m), every zero of H_m has |lambda|<=Q and Re lambda<=m-q_m and every root of P_m has |c|<=2Q, the largest ratios being 1.000, 0.991 (and 2.231 for |c|/q_m), rounded up. R2: the sum of the absolute values of the terms of b_r at 2 sigma is at most (3.6(sigma+r))^r for r<=9, q<=30, M<=30; the coefficients of b alternate in sign for 3<=D<=40 at four orders each. R3: the lower bound for ln W+ with exact theta and pi at six orders for each 3<=D<=60; in floating point the function Phi increases from 2D to 12D for 24<=D<=100, Phi(D,6D)>4D ln D-10.61D>0 for 24<=D<=5000 and Phi(D,4D)>2D ln D-8.82D>0 for 100<=D<=5000, and the last order in [2D,6D] with Phi<=0 is 119, 385, 3148, 8904, 28249 for D=24, 100, 1000, 3000, 10000; exactly, for 24<=D<=100 the last order up to 6D+40 with W+<=(3.6(Dm+D+2))^(D-1) lies between 2.333D and 2.643D, and for D=24, 40, 60, 100 the last orders up to 8D are 61, 95, 142, 235 for W+ and 82, 138, 202, 339 for W, and 53, 89, 134, 224 and 79, 129, 198, 324 with the maximum |b(-2Q)| of |b| on the disc as the bound. S1: exactly, for D=2, 3, 7, 24, 64, 110, 5/2, 129/4 and m<=14, (mD)^(m+1) det(z-A_m)=H_m(c) with z=1+c/(mD), the formulas for l_1, l_2 and their differences from one order to the next, the sum of the squares of the entries of A_m with its bound for m>=4, and the diagonal part of the trace norm. S2: in floating point at 25 pairs (D=24, 64, 110, 1000, 129/4 and m=4, 5, 12, 30, 60), ||A_m||<=a, the trace norm of A_(m+1)-(A_m+0) at most e_1, every eigenvalue at most eps, and the bounds for l_k and l_k(m+1)-l_k(m) for 3<=k<=24, with largest ratios 0.908, 0.833, 0.936, 0.492, 0.007. S3: in floating point at 20 pairs (D=64, 110, 1000, 257/4 and the same m), at every root of P_m the bounds with r, beta, gamma, omega, chi and the bound (X-gamma)|u|^2/m for V, with largest ratios 0.774 (for r-1), 0.823, 0.819, 1.000, 0.286, 0.407, and |V|/|2 Re u|<=0.078; the last ratio at D=24 (m=4, 60, 120: at most 0.158) and at m=60 for D=10 (0.345), D=4 (1.297) and D=3 (3.121). S4: upper bounds for X in rational arithmetic with every step rounded up, 0.994520, 0.979960, 0.988800, 0.080702 at (D,m)=(105,4), (65,30), (63,200), (512,4), within 10^-20 of the values in floating point; in floating point, X does not increase with m (D=64, 110, 1000, 8<=m<=600) or with D (m=4, 30, 200, 110<=D<=3000), and the least integer D with X<1 is 105, 89, 74, 65, 63 at m=4, 5, 8, 30, 200 and 63 at m=16D. T1: exactly at five pairs, det(c+mD-W_m)=H_m(c) with the integer matrix that has the characteristic polynomial of W_m=mD A_m (diagonal 2j-2, entries 1 above it and -j(Dm+3-j) below it), and the traces of W_m^k for k<=16 from the series of det(1-sW_m) against the matrix powers. T2: for the integers 24<=D<=99 and k<=16, the polynomial of degree at most k+1 through tr W_m^k at 16<=m<=17+k has the value of the trace at every other m<=60 and at m=200, 201, 1000 and is divisible by m+1 (1216 polynomials). T3: l_1 and l_2 from these polynomials (76 cases). T4: the closed forms of the sums of y^k, k y^k, k^2 y^k over k>=N. T5: the eight sums of the chord criterion with the tail constants 1.168, 0.492, 8.82 of the proposal, for D=24 and for the group 25<=D<=99, rounded up to six decimals, are the sixteen numbers of the proposal. T6: e^(14/93)<50/43, 0.86-(1+1/0.86)/201>=0.849>=1/2, and the last condition of the criterion with the numbers of the proposal, with margins 0.012333 at D=24 and 0.016679 at D=25 and not smaller for 26<=D<=99. T7: the tail constants follow from the lemmas for 24<=D<=99. T8: the conditions of the criterion for each D=24,...,99 by itself, with margins 0.012977 at D=24, at least 0.033238 for D>=25 and 0.301 at D=99. T9: in floating point with 700 digits, each step of the criterion at every root of P_200 for D=24 and D=99. Six negative controls rejected, four more in Part P, four in Part Q, four in Part R, five in Part S and four in Part T. Nothing is claimed outside these ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Run on 25 December 2026 under nice in about two seconds; the recorded output is from a later run with Parts J to T added and the stack raised to 3000000000 for the divisor lists; before that: the second followed a one-line simplification of check E2 that does not change what is computed; then both residual polynomials were tested in B1 and check B3, the degrees, leading coefficients and sign test of D1 and Part I were added, and a trial run to a scratch file preceded the recorded one. Scratch runs had shown the identities, the reduction for n<=4, D<=7, m<=90, the factorisation of the resultants, the inequality and the exception lists before the script was written; these are replays. Predictions written in the script header before its first run held: P1 (B1 in the wider range with unit gcd of degree at most one), P2 (exceptional orders in B2 below n+10), P3 (first trial prime in G1), P4 (a prime outside the window where the divisibility fails). Earlier scratch predictions: that the prime 2 alone suffices for odd D was wrong (it failed at 231 to 264 of the 300 orders tested); that the primes dividing (m+1)(m+2) with residual polynomials certify every m<=300 for D=3,...,8 held. For Part I the prediction that the roots of P_m and of b lie in opposite half-planes was written before a scratch run; it held for P_m in two variables and was wrong for b from D=6 on. B3 and the additions to D1 replay facts found by an internal second reading of the note with separate Python code that is not retained; that reading reported no error in the proofs and is not an independent review. Part J: the identities of J1 were derived by hand and confirmed in scratch first; the prediction for J2 (the inequality never holds where a common root exists) was written before the run and held. Part K: K1-K3 had run in scratch before the script and are replays. Part L: L1 and L3 had run in scratch before the script; L2 and L4 were first run in it. Parts M and N: M2 and the exact counts of N2 for D<=16 had run in scratch before the script; M1, M4 and the blocks of N2 were first run in it; three predictions for M3 were written to a file before its scratch run and held. An internal second reading of Parts M and N by a separate agent reproduced the lists of M2 (search over all m<=400000, another set H, no size bound) and the counts of N2, and found that the first label of M3 overlooked the prime D at the shift D-3; the label was corrected and a check added. Part O: O1 to O4 had run in scratch before the script; of three predictions written to a file before the orders 16 to 26 were computed, two held and one was wrong, as the note records. Part P: P1 to P6 ran in a test harness before the script, whose first run failed in P4 and P6 through two errors of the script; of seven predictions written to a file before the scratch runs six held and one was wrong, as the note records; no prediction preceded the scratch computation of the product of all window primes. An internal second reading of the two new sections by a separate agent with its own code, which did not read the script, found no error in the ten statements or their proofs, reproduced the lowest term from symbolic resultants, the least primes for every m<=200, the product of all window primes for 24<=D<=100 and a prime modulus for every order below 16D, and found inaccurate sentences in the commentary, which were corrected; it is not an independent review. Part Q: Q1 to Q4 ran in a test harness before the script; no prediction was written before the scratch runs; the inequality of Q3 was first seen to hold for D>=3 at the orders up to 30 and at eight larger pairs, then failed at real D between 2 and 3, and after a saddle-point estimate predicted it, a failure for D=3 was found at m=400. An internal second reading of the two new sections by a separate agent with its own code, which did not read the script, reproduced the numbers of Q1, Q2 and Q3, among them the 1539 primes, the four lists of last orders and the failure of the inequality for D=3 at m=400, and found seven inaccurate sentences in the note, one of them a maximum that Q1 had printed rounded down; the sentences were corrected, Q1 now rounds its maxima up, and the recorded output is from the run after that change; it is not an independent review. Part R: R1 to R4 ran in a test harness before the script; a scratch run had confirmed the recurrence and measured the last orders, and the constants 6 and 4 of the proposition were chosen after a scratch evaluation of Phi; no prediction was written before these runs. An internal second reading of the section on the disc by a separate agent with its own code, which did not read the script, reproduced the numbers of R1, R2 and R3 that the note quotes and the four controls of R4, and found eight loose or inaccurate points in the note, which were corrected; it is not an independent review. Part S: S1 to S5 ran in a test harness before the script; the chain of constants had been revised after scratch runs, and no prediction was written before them; the exact evaluation of X in S4 and a fifth control were added after the first run of Part S. An internal second reading of the section on the circles by a separate agent, which did not read the script or its output, reproduced the numbers quoted from S2, S3 and S4 with its own code; after it the pairs of S4 were changed to (105,4), (65,30), (63,200) and the script was run again. Part T: the sixteen sums and the two margins were given in the proposal of another agent and were to be reproduced; a scratch script gave them at its first run, and T1 to T10 ran in a test harness before the script. An internal second reading of the section on the chord by a separate agent, which did not read the script or its output, reproduced with its own code every number quoted from T5 to T9; after it four numbers quoted in the note were changed from rounded to truncated values, and the script was not changed. The recorded output is from the run with Part T. The example H1 was given by the repository owner. No second implementation. No independent replay.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION
+
+[A recurrence in the top degree with monomial Casoratian, and coprimality of b and gamma~ unless Dm+3 divides an explicit integer](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Integers q>=1, M>=0, sigma=q+M; a_r, b_r are alpha_r, beta_r of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIME-DEGREE-BOUND at N=-q, y=-M, with (a_0,b_0)=(1,-1); kappa_r=(-1)^r (sigma)_(r+1); gamma~_r=(kappa_r-c a_r+sigma b_r)/c. (1) x_(r+1)=(c-sigma-r-1)x_r+c(q+r-1)x_(r-1) for x=a and x=b, with a_1=-q, b_1=sigma+1; with N, y indeterminates (alpha,beta)_(r+1)=(c+y+N-r-1)(alpha,beta)_r-c(N-r+1)(alpha,beta)_(r-1). (2) a_r b_(r-1)-a_(r-1) b_r=(-1)^r (M+1)(q)_(r-1) c^(r-1). (3) a_r(0)=(-1)^r q(sigma+2)...(sigma+r), b_r(0)=(-1)^(r+1)(sigma+1)_r; for r>=2, b_r has degree r-1 and leading coefficient M+1; |b_r|_1<=(2(sigma+r))^r. (4) At a common root theta of b_r and gamma~_r: theta a_r(theta)=kappa_r and kappa_r b_(r-1)(theta)=(-1)^r (M+1)(q)_(r-1) theta^r. (5) Let r>=2 and p a prime with v_p(sigma)>(r-1)v_p((sigma+1)_r)+(r-1)v_p(M+1)+v_p((q)_(r-1)); then b_r and gamma~_r have no common root; in particular if p>r divides sigma and not (M+1)(q)_(r-1). (6) Two variables, D>=4, r=D-1, M=m+1, q=(D-1)m+2: with E_p=(r-1)v_p(r!)+(r-1)v_p(2D-3)+sum_(i=0..D-3) v_p(D(i-1)+3) and Q_D=prod p^(E_p), the polynomials b and gamma~ are coprime whenever Dm+3 does not divide Q_D, in particular for m>=Q_D and whenever Dm+3 has a prime factor p>=D^2. Coprimality at the orders with Dm+3 dividing Q_D is not claimed here (for D<=10 it is part of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREE-AT-MOST-TEN). The hypothesis in (5) is needed: gamma~_2 vanishes at q=M.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. (1) from the recurrence for A_k, B_k; (2) by induction from (1); (5) by valuations: (M+1)theta is integral, so (4) forces v(theta)>v_p(b_r(0)), while b_r(0) is divisible by theta. The repository owner proposed on 25 December 2026 to derive a recurrence in D for the pair b, gamma~ and to let a common root propagate back to D=2. The recurrence exists; a common root does not propagate (consecutive b_r have no common root), and what descends to D=2 is the Casoratian. Checked exactly: (1)-(3) and the polynomiality of gamma~_r with q and M symbols for r<=9 (J1); for all integers |q|,|M|<=40 and r<=6 with nonzero data, 29325 triples, the inequality fails at every prime dividing sigma at each of the 80 triples with a common root (J2); for D=4,...,12 and m<=3000 the implication from Dm+3 not dividing Q_D to the inequality, and for m<=300 coprimality and the norm bound (J3). A first hand-written recurrence had the index off by one and failed a scratch run. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ALL-LARGE-ORDERS
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at any order beyond an explicit bound, for every D>=4](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, D>=4, f=(x+y)^D+c x (x+y)^(D-2), c in K, Q_D the integer of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION. If Dm+3 does not divide Q_D and the interval [(D-1)m+D+1, Dm+2] contains at least 4D-6 primes, then Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero. For D>=11 both conditions hold for every m>=Q_D. For D>=11 nothing is claimed at the finitely many orders m<Q_D with Dm+3 dividing Q_D or with fewer than 4D-6 primes in the interval; they were not examined (Q_11 has 84 digits and 66675840 divisors). For D<=10 every order is covered by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREE-AT-MOST-TEN.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: coprimality of b and gamma~ by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION; then the criterion of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION, whose size condition follows from |b|_1<=(2(Dm+D+2))^(D-1) and 4D-6 primes of size at least (D-1)m+D+1; for m>=Q_D>=((D-1)!)^(D-2) the prime count follows from Theorem 4 of Rosser and Schoenfeld, whose proof was not checked. No computation enters the proof. The repository owner proposed on 25 December 2026 to derive a recurrence in D for the pair b, gamma~ and to let a common root propagate back to D=2. The recurrence exists; a common root does not propagate (consecutive b_r have no common root), and what descends to D=2 is the Casoratian. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-UPPER-SHIFTED-FACTORS
+
+[Closed form of the coefficients of b, and coprimality of b and gamma~ at a large prime of an upper shifted factor of kappa](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Notation of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION: integers q>=1, M>=0, sigma=q+M, (x)_n the rising factorial. (1) For r>=1 and k>=1 the coefficient of c^k in b_r is (-1)^(r-k+1) (M+1) V(r,k) with V(r,k)=sum_j (-1)^j C(k-1,j) C(r-1-j,k) (q)_j (sigma+2+j)_(r-k-1-j); in particular b_r'(0)=(-1)^r (r-1)(M+1)(sigma+2)...(sigma+r-1). (2) Let r>=2, (r+1)/2<i<=r, and p>r a prime dividing sigma+i and not dividing (q)_r=q(q+1)...(q+r-1); then b_r and gamma~_r have no common root. (3) Two variables, D>=4, r=D-1, M=m+1, q=(D-1)m+2, and I_D the set of i with D/2<i<=D-1, i!=D-3: if Dm+3+i has a prime factor p>=D^2 for some i in I_D, then b and gamma~ are coprime. Not claimed: anything at the shifts 1<=i<=(r+1)/2, where the first-order valuation argument decides nothing and a scratch factorisation of the resultant on sigma=-i shows further factors for 1<=i<=r-3 (r<=6); any bound on the exponents of primes p<=r or dividing (q)_r; finiteness of the set of exceptional orders from (3) alone; any lowering of the bound Q_D.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. (1) by induction on r from the recurrence of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION, the step being a termwise comparison of coefficients with two binomial identities. (2): modulo p the coefficients of c^k in b_r vanish for k<mu=r-i+1 and the coefficient of c^mu is (-1)^(r-mu+1+i)(M+1)((i-1)!/mu!)(q+i)_(mu-1), a unit; so a root of positive valuation has valuation e/mu with e=v_p(sigma+i), b_(r-1) there has valuation (mu-1)e/mu, and the Casoratian relation of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION would need 2 mu-1=r. The repository owner proposed on 25 December 2026 to use the shifted factors and gave this argument for i=r and for i=r-1, r>=4, in the normalisation B_r=(-1)^(r+1) b_r. Checked exactly: (1) with q, M symbols for r<=12 (K1); the values on sigma=-i for r<=14 (K2); for all integers |q|,|M|<=30 and r<=7 with nonzero data, 20063 triples, no common root at the 11299 triples where the hypothesis of (2) holds, while 60 triples have a common root (K3); the arithmetic of (3) for D<=60 and, for D<=12, m<=200000 (K4). K1-K3 had run in scratch first and test no prediction. The recurrence is that of associated Charlier polynomials; two preprints on their closed forms were found by title and not read. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS
+
+[Exponent bounds at the upper shifted factors: at an order where b and gamma~ share a root, Dm+3+i divides an explicit integer Q_(D,i)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Notation of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-UPPER-SHIFTED-FACTORS. (1) Integers q>=1, M>=0, r>=2, (r+1)/2<i<=r, mu=r-i+1, p any prime, valuations at p: e=v(sigma+i), w=v(M+1), H=v((q)_(r-1)), L=max v(t) over 1<=t<=i, g=v(((i-1)!/mu!)(q+i)_(mu-1)), K_B=v((i-1)!(r-i)!), K_kappa=v(i!(r-i)!), x=w+g; for mu>=2 g'=v(((i-1)!/(mu-1)!)(q+i)_(mu-2)), K_B'=v((i-1)!(r-1-i)!), x'=w+g'; for mu=1 g'=0, x'=v((r-1)!); G=max(g,g',K_B), R=i(x-K_B)+mu(K_kappa+x'-w-H). If e>max(L,g,g',w,rG+w+H-K_kappa), and e>mu(x'-K_B')+(mu-1)(K_B-x) when mu>=2, and (i-mu)e!=R, then b_r and gamma~_r have no common root. (2) Two variables, D>=4, i in I_D (the integers D/2<i<=D-1, i!=D-3): explicit exponents T_p(D,i), zero for p>=D^2, and Q_(D,i)=prod p^(T_p); if b and gamma~ have a common root at the order m, then Dm+3+i divides Q_(D,i) for every i in I_D and Dm+3 divides Q_D. Nothing is claimed at the shifts i<=(r+1)/2 or at i=D-3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the Newton polygons of b_r and of b_(r-1) at p from the closed form of the coefficients and the congruence V(q,sigma)=V(q,-i) modulo sigma+i, then the Casoratian relation of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION. The repository owner proposed on 25 December 2026 to bound the exponents in the shifted factors and gave the argument with the valuations of the first nonzero coefficients at sigma=-i and the relation (i-mu)e=i(h-K_B)+mu(K_kappa+h'-H_R). The proof here uses the congruence in place of the rational specialization and writes out the thresholds. Checked exactly: for all integers |q|,|M|<=30 and r<=7 with nonzero data, 18582 triples, no common root at the 12524 triples where the hypothesis holds at some upper shift and prime, while 59 triples have a common root (L1); for D<=12, m<=20000 the passage from v_p(Dm+3+i)>T_p(D,i) to the hypothesis of (1) (L2). L1 had run in scratch first; no prediction was recorded. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWELVE-AND-FOURTEEN
+
+[The polynomials b and gamma~ are coprime at every order for D=4,...,12 and D=14 in two variables](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Two variables, D in {4,...,12,14}, every order m>=1: b and gamma~ of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION have no common root. D=13 and D>=15 are not covered by this enumeration (the smallest Q_(13,i) has 69312000 divisors); FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWENTY-THREE covers 4<=D<=23 from shorter lists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** By FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS and FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION an order with a common root has Dm+3+i dividing Q_(D,i) for every i in I_D and Dm+3 dividing Q_D. Part L3 of the checker lists, for each D, every divisor d=3+i (mod D) of the Q_(D,i) with the fewest divisors, keeps the orders meeting all conditions for the shifts (2, 0, 1, 5, 5, 0, 1, 0, 1, 0 orders), then those with Dm+3 dividing Q_D (m=6 for D=4; m=1 for D=7, 10, 12), and finds gcd(b,gamma~)=1 at these four. For D<=10 this agrees with the symbolic resultant of part D1, a different method in the same script. The completeness of the list rests on PARI's fordiv and on the implementation of T_p, which L2 compares with the theorem for m<=20000. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-ELEVEN-AND-TWELVE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) for D=11 and D=12](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, D in {11,12}, f=(x+y)^D+c x (x+y)^(D-2), c in K. For every m>=1 the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) are not both zero; equivalently gcd(P_m,P_(m+1))=1 at every order. The degrees 13<=D<=23 are in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-THIRTEEN-TO-TWENTY-THREE. Nothing is claimed for D>=24 or for more than two variables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Coprimality of b and gamma~ at every order by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWELVE-AND-FOURTEEN. Then the criterion of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION with the size estimate from the proof of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ALL-LARGE-ORDERS, which needs 4D-6<=42 primes in [(D-1)m+D+1, Dm+2]: for m>=25000 at least 145 by Theorem 4 of Rosser and Schoenfeld (its proof was not checked), for 400<m<25000 by a count (L4; the count is below 4D-6 only at orders up to 320 and 386). For m<=400 a prime l with gcd(P_m,P_(m+1))=1 modulo l (L4; the first trial prime 1000003 works at all 800 orders). L4 was first run in the checker. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRODUCT-BOUND-AND-FREE-SHIFT
+
+[Product bound for the shifted integers and a shift free of chosen primes, at an order where b and gamma~ share a root](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Two variables, D>=4, J_D={0} with I_D (the integers D/2<i<=D-1, i!=D-3), x_i=Dm+3+i, t_p(0)=E_p(D) and t_p(i)=T_p(D,i) for i in I_D as in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION and FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS, each lowered to v_p(3+i) where v_p(3+i)<v_p(D). (1) For an integer x, a finite set J of integers with x+i nonzero and a prime p: if v_p(x+i0) is the largest over J, then v_p(x+i)<=v_p(i-i0) for the other i in J. (2) At an order m>=1 where b and gamma~ have a common root, for every nonempty subset S of J_D: the product of the x_i over S divides Pi_S=prod_p p^(B_p(S)), where B_p(S) is the maximum over i0 in S of t_p(i0) plus the sum over the other i in S of min(t_p(i),v_p(i-i0)); Pi_S divides (D-1)! times the lcm over S of prod_p p^(t_p(i)); and Dm+3+min S<=Pi_S^(1/|S|). (3) At such an order, for every set H of fewer than |J_D| primes there is a in J_D with x_a dividing Q^H_a, in which a prime p of H has the exponent min(t_p(a), max over i!=a of v_p(a-i)) and every other prime the exponent t_p(a). Not claimed: a bound uniform in D (the least bound of (2) has 32 digits for D=13 and 98 for D=23), or that the conditions exclude every order: they hold at m=1 for every 7<=D<=120 with 2D+1 composite and at some orders m=2,3,4 (checker part M3).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs of a few lines each, from the divisor conditions of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS and FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION. The repository owner proposed (2) with its proof on 25 December 2026: at each prime the shift of largest valuation, the other shifts bounded by the valuations of the differences, whose product divides (D-1)!. Part (3) applies (1) to several primes at once. Checked at 2000 random orders m<10^12 for D=13,...,16 with the exact valuations in place of t_p (M1, first run in the checker). Removing a term of largest valuation at each prime is a classical device for products of consecutive integers; no source was consulted. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWENTY-THREE
+
+[The polynomials b and gamma~ are coprime at every order for 4<=D<=23 in two variables](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Two variables, 4<=D<=23, every order m>=1: b and gamma~ of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION have no common root. D>=24 is not covered: the lists were not computed (about 10^8 divisors for D=24 by a scratch count).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** By FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-SHIFTED-EXPONENT-BOUNDS and FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRIME-POWER-CRITERION an order with a common root meets v_p(Dm+3+i)<=t_p(i) at every prime and every shift of J_D; by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-PRODUCT-BOUND-AND-FREE-SHIFT it then lies among the divisors of the integers Q^H_a below the product bound. Part M2 of the checker lists these divisors for one set H per degree (13856 divisors for D=13, 14434816 for D=23), keeps the orders meeting every condition (m=6 for D=4; m=1 for D=7, 10, 12, 13, 16, 17, 19, 22; none for the other degrees) and finds gcd(b,gamma~)=1 at these nine. For D<=12 and D=14 the orders agree with the enumeration of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWELVE-AND-FOURTEEN (L3), a different list in the same script, and for D<=10 with the symbolic resultant of part D1. Completeness rests on PARI's fordiv and on the implementation of the exponents; M4 compares them with the hypotheses of the two theorems for D=13,...,23 and m<=3000 (253837 cases), and M3 recomputes the orders m<=2D from factorizations. M2 had run in scratch first, with no prediction recorded; M4 was first run in the checker. An internal second reading by a separate agent with its own code reproduced the lists of M2 by a search over all m<=400000, with another set H for D<=19 except 18, and without the size bound; this is not an independent replay outside this project. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIMES-LARGE-ORDERS
+
+[For every D>=13 the interval \[(D-1)m+D+1, Dm+2\] contains at least 4D-6 primes once (D-1)m+D>=e^D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Integers D>=13 and m>=1 with (D-1)m+D>=e^D: the interval [(D-1)m+D+1, Dm+2] contains at least 4D-6 primes. Nothing is claimed for smaller m; in the range computed (13<=D<=23) the count is below 4D-6 at some orders up to 923.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from the two bounds for the Chebyshev function in Theorem 4 of Rosser and Schoenfeld (its proof was not checked): theta(Dm+2)-theta((D-1)m+D)>m/(2D)-D, then the monotonicity of (m/(2D)-D)/ln(Dm+2) and e^D>=8D^4 for D>=13. The elementary inequalities were evaluated in floating point for 13<=D<=400 (N1) and the lower bound at floor(e^D/(D-1))+1 for 13<=D<=23 (N2; at least 107). One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-THIRTEEN-TO-TWENTY-THREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) for 13<=D<=23](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, 13<=D<=23, f=(x+y)^D+c x (x+y)^(D-2), c in K. For every m>=1 the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) are not both zero; equivalently gcd(P_m,P_(m+1))=1 at every order. Nothing is claimed for D>=24 or for more than two variables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Coprimality of b and gamma~ at every order by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-COMPANION-COPRIMALITY-EVERY-ORDER-DEGREE-AT-MOST-TWENTY-THREE. Then the criterion of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CONTIGUITY-IDENTITY-AND-CRITERION with the size estimate from the proof of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ALL-LARGE-ORDERS, which needs 4D-6 primes in [(D-1)m+D+1, Dm+2]. For m>=M0=floor(e^D/(D-1))+1 by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-WINDOW-PRIMES-LARGE-ORDERS. For 20000<=m<M0 part N2 of the checker finds 4D-6 primes common to the intervals of each block of orders m_k<=m<m_k+floor(m_k/(2D)) (17 blocks for D=13, 466 for D=23). For m<20000 it counts the primes at each order; the count is below 4D-6 only up to m=421, 453, 505, 542, 596, 663, 657, 738, 923, 885, 867 for D=13,...,23, and for every order up to that one it finds a prime l with gcd(P_m,P_(m+1))=1 modulo l (the first trial prime 1000003 works in every case). The blocks were first run in the checker. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-NONNEGATIVE-AT-REAL-TOP-DEGREE
+
+[The resultant of consecutive moment polynomials of S^D+c x_1 S^(D-2) as a polynomial in D: degree bound and nonnegativity at real top degrees](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Integers n>=2 and m>=1; P_m(c)=sum_k binom(m+n-1,k)(q_m)_k c^(m-k) with q_m=(D-1)m+n and D an indeterminate; R_(n,m)=Res_c(P_m,P_(m+1)). (1) As a polynomial in D and n, R_(n,m) has total degree at most 2m(m+1) and degree at most m(m+1) in D. (2) For real D with q_m>0 and real c, the integral of (S^D+c x_1 S^(D-2))^m e^(-S) over the positive orthant equals m! Gamma(q_m)/(m+n-1)! times P_m(c); for even m, P_m has no real zero. (3) For real D>1-n/(m+1): R_(n,m)(D)>=0; it vanishes exactly when P_m and P_(m+1) have a common root; such a root is not real; and every zero of R_(n,m) in this interval has even multiplicity. Not claimed: that R_(n,m) has no zero in the interval for general m, or anything about the signs of its coefficients.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: the weight of the resultant in the coefficients; the integral in the coordinates x=s y with y on the simplex; the resultant as the product of the values of P_(m+1) at the roots of the monic P_m, grouped in conjugate pairs. For an integer D>=2 part (2) is the moment formula and the positivity lemma of the earlier note. The degree m(m+1) in D is attained for n=2 and m<=30 (O2), and the coefficient of (D-2)^i (n-2)^j is nonzero exactly for i+j<=2m(m+1) when m<=10 (O3). An internal second reading by a separate agent found no error in the proofs and one step not written out, that R_(n,m) is not the zero polynomial (it is positive at D=1-n/(m+1)); the step was added. It checked the integral formula numerically at three non-integer D. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-THIRTY-EVERY-TOP-DEGREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at the orders m<=30, for every D>=2](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, n=2, 1<=m<=30. For every real D>1-2/(m+1) the polynomials P_m and P_(m+1) have no common complex root. In particular for every integer D>=2 and every c in K the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) are not both zero. Nothing is claimed for m>=31. Not claimed: positivity of the coefficients of the resultant in D-2 at every order; three coefficients are negative at m=25.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** By FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-NONNEGATIVE-AT-REAL-TOP-DEGREE the resultant R_(2,m) is nonnegative on the interval, with only zeros of even multiplicity there. Part O2 of the checker finds R_(2,m) by Newton interpolation from its values at D-2=0,...,m(m+1), exact by the degree bound (compared in O1 with the symbolic resultant for m<=7 and with values at further points for 8<=m<=12), and finds gcd(R,R')=1 for m=1 and D for 2<=m<=30, so D=0 is the only multiple zero. A second certificate in O2: PARI's polsturm finds no real root D>=1-2/(m+1). All coefficients in D-2 are positive except those of (D-2)^24, (D-2)^25, (D-2)^26 at m=25, where the resultant has zeros near 2.0611+-0.0120i; the resultant at m=25 was recomputed directly modulo two primes. The repository owner proposed the resultant in D-2 and reported positive coefficients for m<=15, which a scratch run with the symbolic resultant reproduced. A prediction written before the orders 16 to 26 were computed, that positivity fails between 17 and 26, held; a prediction that a zero with positive real part in D-2 appears at m=16 or 17 was wrong. O2 had run in scratch before the script. An internal second reading by a separate agent with its own code computed the resultant symbolically, without interpolation, for m<=14, m=20 and m=25, compared it at m=25 with Sylvester determinants at 651 other values of D, and found the same negative coefficients, the same zero and the same gcd for m<=34; this is not an independent replay outside this project. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TEN-EVERY-DIMENSION
+
+[No two consecutive zero factorial moments of S^D+c x_1 S^(D-2) at the orders m<=10, for every D>=2 in every dimension](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, 1<=m<=10. For every integer n>=2 and every real D>=2 the polynomials P_m and P_(m+1) have no common complex root. In particular for all integers n>=2 and D>=2 and every c in K the moments Lambda_n(f^m) and Lambda_n(f^(m+1)) of f=S^D+c x_1 S^(D-2) are not both zero. Nothing is claimed for m>=11 when n>=3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Part O3 of the checker finds R_(n,m) as a polynomial in D-2 and n-2 by Newton interpolation on the grid D-2=0,...,m(m+1), n-2=0,...,2m(m+1), exact by the degree bound of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-NONNEGATIVE-AT-REAL-TOP-DEGREE (compared in O1 with the symbolic resultant for m<=3 and at four further points for m=4). The coefficient of (D-2)^i (n-2)^j is positive for i+j<=2m(m+1) and zero otherwise, so the polynomial is positive for D>=2 and n>=2. At n=2 it is the polynomial of O2. This positivity of coefficients fails at m=25, where it fails at n=2; the orders 11<=m<=24 were not computed in the checker with n free. O3 had run in scratch before the script, up to m=11. An internal second reading by a separate agent computed the resultant with n symbolic for m<=10 and found the same sign pattern; this is not an independent replay outside this project. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-LOWEST-TERM-AT-TOP-DEGREE-ZERO
+
+[The lowest term at D=0 of the resultant of consecutive moment polynomials of S^D+c x_1 S^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** Integers n>=2 and m>=n, N=m-n, R_(n,m)=Res_c(P_m,P_(m+1)) as a polynomial in D. (1) For a field F and monic P, Q in F[[e]][c] with P=c^n A+eU and Q=c^n B+eV modulo e^2, where A and B are monic and A(0)!=0: Res_c(P,Q)=(-1)^(n deg A) (A(0)V(0)-B(0)U(0))^n Res_c(A,B) e^n modulo e^(n+1). (2) For integers N>=0 and t>=0 and l_N(c)=sum_k (-1)^k binom(N+t,k) N!/(N-k)! c^(N-k): l_(N+1)=(c-2N-t-1) l_N-N(N+t) l_(N-1) and Res_c(l_N,l_(N+1))=(-1)^(N(N+1)/2) prod_{k=1}^N (k(k+t))^k. (3) At D=0, P_m=c^n l_N and P_(m+1)=c^n l_(N+1) with t=2n-1; D^n divides R_(n,m) in Z[D], and R_(n,m)=(-1)^(nN+N(N+1)/2) E_(n,m) D^n modulo D^(n+1), where E_(n,m)=((N!)^2 (n-1)! (n-1) binom(m+n-1,2n-1) binom(m+n-1,n-1) (m+n))^n prod_{k=1}^N (k(k+2n-1))^k is a positive integer with all prime factors at most m+n. For m=n-1: R_(n,n-1)(0)=(binom(2n-2,n-1)(n-1)!)^n. Nothing is claimed about higher terms or about m<n-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: Hensel factorisation of P at the root c=0 and division of Q by the factor congruent to c^n; the recurrence by comparison of coefficients; the derivatives of the constant terms at D=0. Part P1 of the checker tests (1) on 24 random integer examples and (2) with the parameter symbolic for N<=40; P2 compares (3) with the resultants for n=2, m<=30 and for n=3,4, m<=7, exactly. The formula was derived by hand and written down as a prediction before the first machine check, which it passed in 21 cases. The recurrence and the resultant of consecutive orthogonal polynomials are classical; no source was consulted, and a web search on 25 December 2026 returned no statement of (3). One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-BELOW-LARGEST-PRIME-FACTOR-OF-TOP-DEGREE
+
+[No two consecutive zero factorial moments of S^D+c x_1 S^(D-2) at the orders below the largest prime factor of D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, integers n>=2 and m>=n-1. If P_m and P_(m+1) have a common root at a nonzero integer D, then D divides E_(n,m) (or R_(n,n-1)(0) if m=n-1), so every prime factor of D is at most m+n. Hence for an integer D>=2 with largest prime factor p_D, f=S^D+c x_1 S^(D-2) and every order n-1<=m<=p_D-n-1, the moments Lambda_n(f^m) and Lambda_n(f^(m+1)) have no common zero c in K. In two variables these are the orders 1<=m<=p_D-3. The range is empty when p_D<=2n-1. Nothing is claimed for m>=p_D-n.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-LOWEST-TERM-AT-TOP-DEGREE-ZERO: an integer zero D!=0 of a polynomial in Z[D] divides its lowest nonzero coefficient. No computation is used. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ONE-PRIME-FOR-AN-ORDER-ALL-INTEGER-TOP-DEGREES
+
+[One prime settles an order for all integer top degrees: a congruence criterion for (x+y)^D+c x (x+y)^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, m>=2, p>m+2 a prime. If for every integer 1<=D_0<=p-1 the reductions modulo p of P_m and P_(m+1) at D=D_0 are coprime in F_p[c], then for every nonzero integer D the polynomials P_m and P_(m+1) have no common root; in particular for every integer D>=2 the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) have no common zero. Nothing is claimed about a D that is not an integer, or about the existence of such a prime at a given order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: for p not dividing D the resultant is nonzero modulo p; for p dividing D the cofactor of D^2 is congruent to +-E_(2,m), which is prime to p by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-RESULTANT-LOWEST-TERM-AT-TOP-DEGREE-ZERO. The repository owner proposed to test the resultant modulo small primes after removing the factor D, and found such primes for m<=15 from the resultants; here no resultant is needed. The note also shows that no prime p<=2m-1 can satisfy the hypothesis; the checker confirms it for m<=60. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TWO-HUNDRED-EVERY-INTEGER-TOP-DEGREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at the orders m<=200, for every integer D>=2](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, n=2, 1<=m<=200. For every integer D>=2 and every c in K the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) are not both zero. Nothing is claimed for m>=201, or for real D that are not integers when m>=31.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** By FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ONE-PRIME-FOR-AN-ORDER-ALL-INTEGER-TOP-DEGREES. Part P4 of the checker stores one prime p>m+2 for each 2<=m<=200 and verifies that the reductions of P_m and P_(m+1) are coprime at D_0=1,...,p-1 and have the gcd c^2 at D_0=0; for m=1 it verifies coprimality modulo 7 at all seven residues. The primes are the least ones for m<=40 and agree with the owner's list for m<=15; the largest is 3121, at m=173. The list was found in a scratch run. Predictions written to a file before that run: the owner's list is reproduced (held); the least prime is below m^2 for every 4<=m<=100 (wrong at m=6 and m=7). Whether such a prime exists at every order is not proved. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ALL-WINDOW-PRIMES-PRODUCT-FROM-SIXTEEN-TIMES-TOP-DEGREE
+
+[The product of all window primes of (2,D,m) exceeds ((D-1)m+D+1)^(4D-6) for D>=24 and m>=16D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=3, m>=D-1, p_0=(D-1)m+D+1, U=Dm+2, Y=m+D-1, L=m-D+2. (1) The window primes of (2,D,m) are the primes p>Y that divide an integer of [p_0,U]; each divides exactly one such integer, and only to the first power; their product W satisfies ln W>=L ln p_0-ln L!-theta(Y)-pi(sqrt U) ln U. (2) For D>=24 and m>=16D: W>p_0^(4D-6). Nothing is claimed for m<16D; for 24<=D<=100 the last order with W<p_0^(4D-6) lies between 9.9D and 10.21D.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: the part of the product of the L integers made of primes up to Y is at most L! U^(pi(sqrt U)) e^(theta(Y)); then L!<=e sqrt(L) (L/e)^L, theta(x)<1.01624x and pi(x)<1.25506x/ln x (Rosser and Schoenfeld, (3.32) and (3.6)) give a lower bound Psi(D,m) for ln W-(4D-6) ln p_0 that increases in m>=16D, and Psi(D,16D)>=7D ln D-22.9D+13.5 ln D+17>0 for D>=30. For 24<=D<=29 the six values Psi(D,16D), between 42 and 83, are floating-point evaluations in part P5 of the checker. P5 also checks the lemma with exact theta and pi at six orders for each 3<=D<=60, and W>=p_0^(4D-6) exactly at every order from 16D to 16D+40 for 24<=D<=100. The repository owner observed that the count of primes inside the interval fails at D=40, m=1760 (151 primes, 154 needed); there W has 3140 digits and p_0^154 has 745. No prediction was recorded before the scratch computation of W. The two formulas of Rosser and Schoenfeld were read only in a text extraction that loses the function symbols; the statements are those of the two external nodes. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIXTEEN-TIMES-TOP-DEGREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at the orders m>=16D where b and gamma~ are coprime, for every D>=24](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, D>=24, f=(x+y)^D+c x (x+y)^(D-2). At every order m>=16D at which the explicit polynomials b and gamma~ are coprime, in particular whenever Dm+3 does not divide Q_D, the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero c in K. Nothing is claimed at the orders m>=16D where b and gamma~ have a common factor (finitely many for each D, none known), or at the orders m<16D.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the criterion in two variables with the product of all window primes (FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ALL-WINDOW-PRIMES-PRODUCT-FROM-SIXTEEN-TIMES-TOP-DEGREE), and the inequality ||b||_1 rho^(D-2)<p_0^(4D-6) from the proof of the corollary on all large orders. This replaces the count of primes inside the interval, which was proved only for (D-1)m+D>=e^D and fails at orders near 44D. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-TWENTY-FOUR-TO-ONE-HUNDRED
+
+[Top degrees 24<=D<=100 in two variables: no two consecutive zero factorial moments at every order below 16D, and from 16D on where b and gamma~ are coprime](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, 24<=D<=100, f=(x+y)^D+c x (x+y)^(D-2), m>=1. If m<16D, or if b and gamma~ are coprime at the order m, then Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero c in K. Not claimed: the orders m>=16D at which b and gamma~ have a common factor; the lists that would exclude them were computed only for D<=23.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** For m>=16D by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIXTEEN-TIMES-TOP-DEGREE. For each of the 76307 pairs (D,m) with m<16D part P5 of the checker exhibits a prime l with gcd(P_m,P_(m+1))=1 modulo l; the first trial prime 1000003 works in every case. P5 was first run in a test harness. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-REAL-TOP-DEGREE-AT-LEAST-128-TIMES-ORDER-PLUS-ONE
+
+[Consecutive moment polynomials of (x+y)^D+c x (x+y)^(D-2) have no common root for every real D>=128(m+1): the roots lie near a circle](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, m>=1 an integer, D a real number, q_m=(D-1)m+2, P_m(c)=sum_{k=0}^m binom(m+1,k) (q_m)_k c^(m-k). (1) If D>=128m, every complex root c of P_m satisfies | |u+m|^2-m^2 | <= 27|u|^2/D with u=c/D. (2) If D>=128(m+1), then P_m and P_(m+1) have no common complex root; so the resultant R_(2,m) has no real zero D>=128(m+1). (3) For K a field of characteristic zero, an integer D>=256, f=(x+y)^D+c x (x+y)^(D-2) and 1<=m<=D/128-1, the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero c in K. Two variables only. Nothing is claimed for D<128(m+1). The constants 27 and 128 are not sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by a route that the repository owner stated on 25 December 2026 as a candidate lemma, with the hypothesis D>=128(m+1) and the constants 20, 30, 60: c P_m+(q_m)_(m+1) equals D^(m+1) E[(u+xi)^(m+1)] for a gamma variable xi of shape q_m and scale 1/D; the cumulants of xi-m bound sum_(k>=1) |E(xi-m)^k| 4^k/k! by exp(13m/D)-1<=14m/D; the logarithm of the normalised polynomial has weighted coefficient norm at most 16m/D at radius 2; the roots lie in 1/2<|1+u/m|<2 by a direct estimate; the absolute value of the root equation, split into an angular and a radial part, gives |t|<=18(1-cos phi)/D for 1+u/m=e^(t+i phi). The theorem compares the circles of the orders m and m+1; its last step needs only D>54m+27. Each step was checked by hand, and the constants 18, 27, 54 come from that check. No computation is used. Part Q1 of the checker confirms each intermediate bound in floating point at 32 pairs with D>=128m, where the conclusion holds with 1.055 in place of 27, and exactly that the resultant is not zero at D=128(m+1) for m<=12. An internal second reading by a separate agent with its own code, which did not read the script, redid each step and each constant by hand and numerically at 39 pairs with D>=128m, and found no error in the lemma, the theorem or the corollary; it is not an independent review. The proof has not been read outside this session. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CRITERION-WITH-PRIMES-BELOW-THE-WINDOW
+
+[A criterion in two variables with every prime above m+D-1 that divides (q_m)_(m+1), for (x+y)^D+c x (x+y)^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** (1) For integers r>=1 and 0<=j<=r-1 the polynomial beta_r at N=j is divisible by G(j,y) in Z[y][c], with quotient 1-y at j=r-1. (2) n=2, D>=3, m>=1, p>m+D-1 a prime dividing K_m=(q_m)_(m+1), g a monic common divisor of P_m and P_(m+1) in Z[c]: all roots of g are p-adic units, and the reduction of g modulo p divides that of b; if p divides q_m, then g=1. (3) With W+ the product of all such primes and rho=(m+1)q_m: if b and gamma~ are coprime in Q[c] and W+>||b||_1 rho^(D-2), then gcd(P_m,P_(m+1))=1. The product W of the window primes divides W+. For m<=D-2 the hypothesis of (3) never holds, because W+<=K_m<|b(0)|. No order is settled by this result alone, and nothing is claimed about the size of W+.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: alpha_r G+beta_r G'=c^r (G^(r)-G^(r+1)) for G=G(N,y) and every integer N>=0, which is zero for N=j<r, and G(j,y) has no repeated factor; for a prime dividing q_m+j with j<=D-2 the reduction of P_m is c^(m-j) G(j,-M) and the constant term of P_(m+1) is prime to p. Part Q2 of the checker tests (1) for r<=9 and (2) at 1539 primes (4<=D<=14, m<=40), and measures for D=24, 40, 60, 100 the last order up to 12D with W+ below the bound: about 9D with the exponent 4D-6 and about 5.6D with ||b||_1 rho^(D-2) itself, against about 10D and 6.7D for W. The divisibility modulo p was seen in a scratch run before it was proved. The same internal second reading found no error in the lemma or the theorem, proposed the direct proof of the lemma that the note gives in place of one through a power series, confirmed (1) for r<=12 and (2) at the 1539 primes with its own code, and reproduced the four lists of last orders; it corrected a remark that such primes exist at every order below D-1 (there is none at D=4, m=2); it is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-DISC-FOR-THE-ROOTS-OF-A-MOMENT-POLYNOMIAL
+
+[Every root of the moment polynomial P_m of (x+y)^D+c x (x+y)^(D-2) lies in the disc \|c\|<=2Dm+4](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, m>=1 an integer, D>=2 a real number, q_m=(D-1)m+2, Q=q_m+m=Dm+2, K_m=(q_m)_(m+1), P_m(c)=sum_{k=0}^m binom(m+1,k) (q_m)_k c^(m-k), H_m=c P_m+K_m. (1) Every complex zero lambda of H_m satisfies |lambda|<=Q and Re lambda<=m-q_m. (2) Every complex root c of P_m satisfies |c|<=2Q=2Dm+4. Two variables only. At m=1 the root is -2q_1 and the radius is 2q_1+2; nothing sharper is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof that the repository owner stated on 25 December 2026: H_m=G(m+1,q_m) is the last term of the sequence eta_k=G(k,Q+1-k), which satisfies eta_(k+1)=(c+Q-2k)eta_k+k(Q+1-k)eta_(k-1), the three-term recurrence of the monic Laguerre polynomials with the parameter -(Q+1), proved in the note by comparing coefficients; so H_m is the characteristic polynomial of a complex symmetric tridiagonal matrix with diagonal 2k-Q and off-diagonal entries i sqrt(k(Q+1-k)); for a unit eigenvector v and mu=sum k|v_k|^2 one has Re lambda=2mu-Q and |Im lambda|<=2 sqrt(mu(Q-mu)) by the Cauchy-Schwarz inequality; a root c of P_m has H_m(c)=H_m(0), which is impossible for |c|>2Q. The proof was checked by hand, and the bound for the real part came out of that check. No computation is used. Part R1 of the checker confirms the recurrence exactly for 2<=D<=12 and three rational D at m<=30, and the three bounds in floating point at 42 pairs, where the largest root of P_m is at 0.991 of the radius. A web search on the same day returned no statement of the disc, which is not evidence that there is none; the papers found on zeros of Laguerre polynomials with a negative parameter were read only as titles and summaries. An internal second reading by a separate agent with its own code, which did not read the script, redid each step of the proof, confirmed the recurrence exactly in 540 cases and the three bounds at about 700 further pairs with D up to 10^12 and m up to 130, and found no error and no counterexample; it is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CRITERION-WITH-THE-DISC-FOR-THE-ROOTS
+
+[A criterion in two variables with the disc \|c\|<=2Dm+4 and the bound (3.6(Dm+D+2))^(D-1) for b, for (x+y)^D+c x (x+y)^(D-2)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** (1) q>=1, M>=0, r>=0 integers and sigma=q+M: |b_r(c)|<=(3.6(sigma+r))^r for every complex c with |c|<=2 sigma. (2) n=2, D>=3, m>=1, W+ the product of all primes p>m+D-1 that divide K_m=(q_m)_(m+1): if b and gamma~ are coprime in Q[c] and W+>(3.6(Dm+D+2))^(D-1), or W+ exceeds the maximum of |b| on the disc |c|<=2Dm+4, then gcd(P_m,P_(m+1))=1. No order is settled by this result alone. A criterion that bounds |b| on a disc around 0 cannot apply where (m+1)(1+ln D)<=(D-1)ln(Dm), because W+ divides binom(Dm+2,m+1)<(eD)^(m+1) and |b(0)|=(Dm+4)_(D-1)>(Dm)^(D-1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: (1) by induction on r with b_(r+1)=(c-sigma-r-1)b_r+c(q+r-1)b_(r-1), where 3*3.6+2=12.8<3.6^2; (2) is the proof of the criterion with the primes below the window, with the disc of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-DISC-FOR-THE-ROOTS-OF-A-MOMENT-POLYNOMIAL in place of the bound (m+1)q_m for the roots. No computation is used. Part R2 of the checker confirms (1) exactly for r<=9, q<=30, M<=30, with the sum of the absolute values of the terms of b_r at 2 sigma. Part R3 measures, for D=24, 40, 60, 100, the last order up to 8D with W+ at most the bound (61, 95, 142, 235), with W+ at most the maximum of |b| on the disc (53, 89, 134, 224), the same for the window primes alone (82, 138, 202, 339 and 79, 129, 198, 324), and the last order with (m+1)(1+ln D)<=(D-1)ln(Dm) (36, 64, 99, 171). Observed and not proved: the coefficients of b alternate in sign, so that the maximum of |b| on the disc is |b(-2Dm-4)|. The same internal second reading found no error in the lemma or the theorem, confirmed (1) for all q, M, r<=40 and at 400 random triples, where the largest constant needed was about 2.95, and reproduced the lists of last orders; it is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIMES-ABOVE-ORDER-PLUS-DEGREE-PRODUCT-FROM-SIX-TIMES-TOP-DEGREE
+
+[The product of the primes above m+D-1 dividing (q_m)_(m+1) exceeds (3.6(Dm+D+2))^(D-1) for D>=24 and m>=6D, and for D>=100 and m>=4D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=3, m>=1, q_m=(D-1)m+2, U=Dm+2, Y=m+D-1. (1) Each prime p>Y dividing K_m=(q_m)_(m+1) divides exactly one integer of [q_m,U], and only to the first power; the product W+ of these primes satisfies ln W+>=(m+1)ln q_m-ln (m+1)!-theta(Y)-pi(sqrt U) ln U. (2) For D>=24 and m>=6D, and for D>=100 and m>=4D: W+>(3.6(Dm+D+2))^(D-1). Nothing is claimed for smaller m; for 24<=D<=100 the last order up to 6D+40 with W+ at most the bound lies between 2.333D and 2.643D, by an exact computation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: as for the product of all window primes, with the m+1 integers of [q_m,U]; then L!<=e sqrt(L) (L/e)^L, theta(x)<1.01624x and pi(x)<1.25506x/ln x (Rosser and Schoenfeld, (3.32) and (3.6)) give a lower bound Phi(D,m) for ln W+-(D-1)ln(3.6(Dm+D+2)) that increases in m>=2D for D>=24, with Phi(D,6D)>=4D ln D-10.61D>0 for D>=24 and Phi(D,4D)>=2D ln D-8.82D>0 for D>=100. No computation is used. Part R3 of the checker confirms the lemma with exact theta and pi at six orders for each 3<=D<=60, the monotonicity and the two lower bounds in floating point for D up to 5000, and exactly the last order with W+ at most the bound for 24<=D<=100. For a fixed t>2 the same estimate gives the inequality for m>=tD once D is large, since Phi(D,tD)=(t-2)D ln D+O(D); in floating point Phi>0 above 4.96D at D=24, 3.85D at D=100, 3.15D at D=1000, 2.97D at D=3000 and 2.83D at D=10000. The constants 6 and 4 were chosen after a scratch evaluation of Phi. The two formulas of Rosser and Schoenfeld are those of the two external nodes. The same internal second reading redid every inequality and constant of the proof and found no error, confirmed the lemma with exact theta and pi in about 2800 cases and the proposition exactly at m=4D for D=101, 150, 200, 300, 500, and reproduced the quoted orders; it noted that the statement for m>=tD is not uniform in t (with Phi it needs D above about 2400 for t=3 and about 2*10^6 for t=2.5); it did not compare the two formulas of Rosser and Schoenfeld with the source; it is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIX-TIMES-TOP-DEGREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at the orders m>=6D where b and gamma~ are coprime, for every D>=24, and at the orders m>=4D for D>=100](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** K a field of characteristic zero, D>=24, f=(x+y)^D+c x (x+y)^(D-2). At every order m>=6D, and for D>=100 at every order m>=4D, at which the explicit polynomials b and gamma~ are coprime, in particular whenever Dm+3 does not divide Q_D, the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) have no common zero c in K. Nothing is claimed at the orders where b and gamma~ have a common factor (finitely many for each D, none known), or at the orders below 6D, and below 4D for D>=100.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the criterion with the disc for the roots (FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CRITERION-WITH-THE-DISC-FOR-THE-ROOTS) and the product of the primes above m+D-1 (FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-PRIMES-ABOVE-ORDER-PLUS-DEGREE-PRODUCT-FROM-SIX-TIMES-TOP-DEGREE). This lowers the threshold 16D of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-FROM-SIXTEEN-TIMES-TOP-DEGREE. For 24<=D<=100 it settles no new order, because every order below 16D is settled there by modular certificates. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES
+
+[The matrix A_m=1+T_m/(mD) of the moment polynomial P_m of (x+y)^D+c x (x+y)^(D-2): norm, eigenvalues, trace norm of the change of order, and the coefficients of log det(1-sA_m)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, m>=4 an integer, D>=24 a real number, T_m the tridiagonal matrix of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-DISC-FOR-THE-ROOTS-OF-A-MOMENT-POLYNOMIAL at the order m, A_m=1+T_m/(mD), so that H_m(c)=(mD)^(m+1) det(z-A_m) with z=1+c/(mD). With a=2/D+2/sqrt(D), e_1=3/D+2.81/sqrt(D), eps=2 sqrt(D+1/16)/D and f=(4D+3)/(16D+1): (1) ||A_m||<=a; every eigenvalue of A_m has absolute value at most eps; the sum of the squares of the absolute values of its entries is at most (m+1) f eps^2; the trace norm of A_(m+1)-(A_m+0) is at most e_1. (2) For L_m(s)=log det(1-sA_m)/(m+1)=sum_k l_k s^k: the l_k are real, l_1=-1/D+2/(mD), l_2=1/(2D)-(m-1)(m-2)/(m^2 D^2), |l_k|<=f eps^k/k for k>=2, l_1(m+1)-l_1(m)=-2/(m(m+1)D), |l_2(m+1)-l_2(m)|<=3/(m^2 D^2), and |l_k(m+1)-l_k(m)|<=(e_1 a^(k-1)+f eps^k/k)/(m+2) for k>=3. Nothing is claimed for m<=3 or D<24. The bound for the differences is far from the values: at most 0.007 of it in the cases computed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: the norm from the diagonal part and the largest row sum of the off-diagonal part; the eigenvalues from the eigenvector estimates in the proof of the lemma on the disc; the entries by two sums; the trace norm by splitting the difference into a diagonal matrix and pieces of rank two, with the derivative in the order x of sqrt(k(Dx+3-k))/(xD) and the sum of sqrt(k); the coefficients from the traces, with Schur's inequality for |tr A^k| and with |tr Y^k-tr Z^k|<=k ||Y-Z||_1 max(||Y||,||Z||)^(k-1). The estimate of the change of the traces from one order to the next by a trace norm was proposed by the repository owner on 25 December 2026, with constants for D>=10000; the constants here were derived by hand. The three facts on matrices used are classical, their proofs are indicated in the note, and no source was consulted. No computation is used. Part S1 of the checker confirms exactly the determinant identity, l_1, l_2, their differences and the formula for the sum of squares for eight values of D at m<=14; Part S2 confirms the other bounds in floating point at 25 pairs, with largest ratios 0.908 (norm), 0.833 (trace norm), 0.936 (eigenvalues), 0.492 (l_k) and 0.007 (differences). An internal second reading by a separate agent with its own code redid the proofs of the two lemmas and found no error; in floating point, in double precision, it tested the bounds at about 1700 pairs with 24<=D<=10^6, m<=300 and k<=40, and it made 6510 exact checks of the identities for m<=22. Its code is not retained. This is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-OF-TWO-CONSECUTIVE-ORDERS-CRITERION
+
+[A criterion for consecutive moment polynomials of (x+y)^D+c x (x+y)^(D-2) to have no common root: the radial errors of the root circles of two consecutive orders, with an explicit number X(D,m)<1](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, m>=4 an integer, D>=24 a real number, z=1+c/(mD), t=log|z|, and the explicit numbers r, beta, gamma, omega, r', chi and X=X(D,m) of the note, defined from a, e_1, eps, f of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES when the five side conditions (10) of the note hold. (1) At every complex root c of P_m: 1/r<=|z|<=r, t=Re(L_m(1)-L_m(1/z)), |t|<=beta|z-1|^2, |e^(2t)-1|<=gamma|z-1|^2 and |Re(z-1)|<=omega|z-1|^2. (2) With z'=1+c/((m+1)D): |Re(L_(m+1)(1)-L_(m+1)(1/z'))-t|<=chi|z-1|^2. (3) If (10) holds and X(D,m)<1, then P_m and P_(m+1) have no common complex root. No pair (D,m) is settled by this result alone; the values of X are in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-NUMBER-X-BELOW-ONE-AT-THREE-PAIRS. With these constants X<1 fails for D<=62 at the orders computed, and nothing is claimed there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs along a route that the repository owner proposed on 25 December 2026: compare the radial errors of the root circles of the orders m and m+1, which have the same leading term, through the series of the logarithm of a determinant in traces. The owner gave explicit estimates for D>=10000 (||A||<=3/sqrt(D) and the constants 21, 42, 85, 151, 302, 84, 22, 23, 80, 254, 296, 376, 1300); each was derived again by hand and holds, so those estimates give the statement for every real D>=10000 at every order m>=4. The owner's first form, for the orders m<=CD with error terms depending on C, was read in outline only. The proofs here: the annulus from the bound for the eigenvalues, with four improvements of the radius; the root equation split into an angular and a radial part, with the exact l_1 and l_2 taken out; the change of the order at a fixed point by the bound for l_k(m+1)-l_k(m); the change of the point along the segment from z to z', where the derivative at 1 is real; and 2 Re u=C_(m+1)-C_m. No computation is used. Part S3 of the checker confirms in floating point at 20 pairs with D>=64 that the values at the roots are within the constants (largest ratios 0.823, 0.819, 1.000, 0.286 for beta, gamma, omega, chi), and that the quantity V which a common root would make equal to 2 Re u is at most 0.078|2 Re u|. Observed outside the range: that ratio is at most 0.158 for D=24 (m=4, 60, 120), 0.345 for D=10, m=60, and 1.297 and 3.121 for D=4 and D=3 at m=60, so the comparison at each root fails there at the order 60. The internal second reading redid the proofs of the two lemmas and of the theorem and each of the owner's constants, found no error, and tested the bounds of the two lemmas on the roots at 44 pairs in floating point without a counterexample. It pointed out that the owner's constants 23, 80 and 1300 follow with 2^k inside the sums and e^(84/D) for the factors outside, and not with the radius 2 in the places of r and r'. This is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-NUMBER-X-BELOW-ONE-AT-THREE-PAIRS
+
+[The number X(D,m) of the comparison of two consecutive root circles does not increase with D or m and is below 1 at (D,m)=(105,4), (65,30) and (63,200)](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** X(D,m) as in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-OF-TWO-CONSECUTIVE-ORDERS-CRITERION, for real D>=24 and integers m>=4. (1) If the side conditions (10) hold at (D_0,m_0), they hold at every real D>=D_0 and integer m>=m_0, and X(D,m)<=X(D_0,m_0). (2) The conditions (10) hold at the three pairs, and X(105,4)<=0.994520, X(65,30)<=0.979960, X(63,200)<=0.988800. Nothing else is claimed; in floating point the least integer D with X<1 is 105, 89, 74, 65, 63 at m=4, 5, 8, 30, 200 and 63 at m=16D. The margins are 0.6, 2.1 and 1.2 per cent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Part (1) is a written proof: each number of the chain is a non-decreasing function of a, e_1, eps and of the earlier numbers, these decrease in D, and the order enters through decreasing factors. Part (2) is the exact computation S4 of the checker: the chain in rational arithmetic, from rational upper bounds for a, e_1 and eps, with the exponential bounded by 25 terms of its series and a remainder, and every intermediate result rounded up to 30 decimals; by the monotonicity the results are upper bounds for X. S4 also gives the values in floating point with 38 digits (0.995, 0.980, 0.989, rounded), which the exact upper bounds exceed by less than 10^-20, and a control finds the exact bound at (62,200) not below 1. The chain of constants was revised after scratch runs, in which X<1 held from D=656, then 333, then 149 and then 105 on at the orders m>=4; no prediction was written before these runs. The exact evaluation was added after the first run of Part S. The internal second reading reproduced the table and the least integers D with X<1, obtained upper bounds with its own outward rounding that agree with those of S4, tested in floating point at about 315000 pairs that X does not increase, and pointed out that X<1 already at (63,200) and (65,30). The pairs were then changed from (110,4), (66,30), (64,200), where the bounds had been 0.903676, 0.946613, 0.953642, to the least integers D at the orders 4, 30 and 200, and the script was run again. This is not an independent review. Its exact evaluation of X is retained as a second implementation, in Python with every step rounded up to 40 decimals; run again in the repository it gives 0.9945199, 0.9799598 and 0.9887997 at the three pairs. It was written by an agent of this project without reading the script, and it is not an independent replay. One derivation, one PARI/GP implementation and this second implementation of the evaluation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREE-AT-LEAST-SIXTY-THREE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at any order for every integer D>=63; no common root of consecutive moment polynomials for real D>=105 at m>=4, for real D>=65 at every order, and for real D>=63 at m>=200](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2. (1) P_m and P_(m+1) have no common complex root for every real D>=105 and integer m>=4, for every real D>=65 and m>=1, and for every real D>=63 and m>=200. (2) K a field of characteristic zero: for every integer D>=63, every m>=1 and every c in K, the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) are not both zero. Hence for real D and m<=CD the statement of (1) holds for m>=max(200,63C), which is 315 for C=5. Not claimed here: the integers 24<=D<=62, which are the subject of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE; real D in [63,65) that are not integers at the orders 31<=m<=199, and real D<63 that are not integers at the orders m>=31; more than two variables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction: the criterion FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-OF-TWO-CONSECUTIVE-ORDERS-CRITERION with the values of X in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-ROOT-CIRCLES-NUMBER-X-BELOW-ONE-AT-THREE-PAIRS gives (1) at the orders m>=4, m>=30 and m>=200; the orders up to 30 for real D are FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-THIRTY-EVERY-TOP-DEGREE, and the orders up to 200 for integer D are FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TWO-HUNDRED-EVERY-INTEGER-TOP-DEGREE. So (2) rests on the exact evaluation S4 at (63,200) and on the primes of P4 for the orders up to 200; the statement for real D>=65 rests on S4 at (65,30) and on the resultants of O2; for real D>=512 only the value at (105,4) is used, the orders m<=3 being covered by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-REAL-TOP-DEGREE-AT-LEAST-128-TIMES-ORDER-PLUS-ONE. The internal second reading checked the deduction and its ranges; it did not read the computations P4 and O2 or the proofs of the earlier corollaries beyond their hypotheses. This is not an independent review. One derivation and one PARI/GP implementation; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRACES-OF-MATRIX-POWERS-POLYNOMIAL-IN-THE-ORDER
+
+[The trace of the k-th power of the matrix W_m=mD A_m is (m+1) times a polynomial in the order m of degree at most k; the coefficients of log det(1-sA_m) are polynomials in 1/m with explicit bounds from an order on](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=24 a real number, k>=1 an integer, W_m=mD A_m=T_m+mD with A_m as in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES: tridiagonal with rows 0,...,m, diagonal entries 2j-2 and product -j(Dm+3-j) of the two entries between j-1 and j, so with the characteristic polynomial of the matrix with that diagonal, the entries 1 above it and -j(Dm+3-j) below it, an integer matrix when D is an integer. (1) There is a polynomial q_k of degree at most k with tr W_m^k=(m+1) q_k(m) for every integer m>=1; so l_k(m)=sum_{j=0}^k lambda_(k,j) m^(-j), with -k D^k lambda_(k,j) the coefficient of m^(k-j) in q_k. (2) For integers m>=m_0>=1: |l_k(m)|<=sum_j |lambda_(k,j)|/m_0^j and m|l_k(m+1)-l_k(m)|<=sum_j j|lambda_(k,j)|/m_0^j. The polynomials themselves are not given in closed form; Part T2 of the checker computes them for the integers 24<=D<=99 and k<=16.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the diagonal entry of W_m^k at j is the sum of the weights of the closed walks of length k from j inside {0,...,m}; on the whole line the sum is a polynomial in j and m of total degree at most k; walks that pass the edge {-1,0} have weight 0, and the walks that pass {m,m+1} give finitely many polynomials in m, each with the factor -(m+1)((D-1)m+2); the sum over j of a polynomial vanishes at m=-1. Part (2) by m^(-j)<=m_0^(-j) and the inequality of Bernoulli. The polynomiality and the proof by closed walks were indicated in the proposal of another agent that the repository owner passed on on 25 December 2026; the two ends of the path and the divisibility by m+1 were worked out here. No computation is used. Part T2 of the checker confirms it in 1216 cases: the polynomial through the traces at 16<=m<=17+k has the value of the trace at every other order m<=60 and at m=200, 201, 1000, and is divisible by m+1; T3 confirms l_1 and l_2. An internal second reading by a separate agent with its own code, which did not read the script or its output, redid the proof and found no error; it computed the 1216 polynomials from matrix powers with other interpolation points, and they agree with the closed-walk formula of the proof, evaluated in symbolic form, and with direct traces at 58368 values. This is not an independent review. That computation is retained with the second implementations listed in FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CERTIFICATE-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE. The argument and its sixteen sums were proposed by another agent, whose code was not seen, and passed on by the repository owner on 25 December 2026; the derivation here and the PARI/GP implementation are one each. The agreement with the numbers of the proposal is an agreement of two computations inside the project, not an independent replay. No independent review; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CRITERION-FOR-TWO-CONSECUTIVE-ORDERS
+
+[The chord criterion: consecutive moment polynomials of (x+y)^D+c x (x+y)^(D-2) have no common root from an order m_0 on when eight sums of bounds for the coefficients of log det(1-sA_m) satisfy two explicit conditions](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D>=24 real, m_0>=4 an integer, 1/2<=rho_*<rho<1, R=1/rho, 0<h<=log R, and numbers mu_k, eta_k>=0 with D|l_k(m)|<=mu_k and mD|l_k(m+1)-l_k(m)|<=eta_k for every integer m>=m_0. With the sums s_1=sum mu_k, s_2=sum mu_k R^k, s_3=sum k^2 mu_k, s_4=sum k mu_k R^k, s_5=sum k mu_k rho_*^(-k), s_6=sum_{k>=2} k^2 mu_k rho_*^(-k), s_7=sum k^2 eta_k, s_8=sum k eta_k R^k, sigma=s_3/(D-s_4), kappa=(R^2-1)sigma/(2 h rho), v_1=((1-kappa)/2-1/(m_0+1))(1-s_5/D)/R^2, v_2=max(0,s_6-(1-2/(m_0+1))rho)/(D rho_*^3) and v_3=(s_7+sigma s_8)/(2 rho D): if rho_*<=rho-(1+R)/(m_0+1), s_1+s_2<Dh, s_4<D, s_5<D, (1-kappa)/2>1/(m_0+1) and (m_0/(m_0+1))(v_1-v_2)>v_3, then P_m and P_(m+1) have no common complex root for every integer m>=m_0. No pair (D,m_0) is settled by this result alone; the certificate is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CERTIFICATE-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof, following the proposal of another agent that the repository owner passed on on 25 December 2026; each step was derived again by hand. By the theorem of Rouche on |zeta|=rho and |zeta|=R the zeros of det(zeta-A_m)-det(1-A_m) lie in rho<|zeta|<R; the root equation split into an angular and a radial part gives |t|<=sigma(1-cos phi) and ||z|^2-1|<=kappa|z-1|^2; the function G(zeta)=log|zeta|-Re(L_(m+1)(1)-L_(m+1)(1/zeta)) is at most (v_3/m)|z-1|^2 in absolute value at z, vanishes at z'=1+c/((m+1)D) when c is also a root of P_(m+1), and has derivative at least (v_1-v_2)|z-1|^2 along the chord 1+s(z-1), m/(m+1)<=s<=1, where the derivative of the cosine of the argument is -s(Im z)^2/|zeta|^3, the Chebyshev polynomials satisfy |C_k'|<=k^2 on [-1,1], and the term with k=1 has a sign because l_1<0. Added here to the proposal: the maximum with 0 in v_2 and the hypotheses rho_*>=1/2, rho_*<=rho-(1+R)/(m_0+1), s_4<D, s_5<D and (1-kappa)/2>1/(m_0+1), which the proposal used without stating them. The facts used are classical and no source was consulted. No computation is used. Part T9 of the checker confirms each step in floating point at every root of P_200 for D=24 and D=99: the quantities are at most 0.242, 0.178, 0.058 of their bounds at D=24 and 0.310, 0.228, 0.717 at D=99, and the derivative along the chord is at least 0.474|z-1|^2 and 0.489|z-1|^2 against v_1-v_2=0.017 and 0.303. The internal second reading redid every step, including the two counts of zeros and the derivative of the cosine, and found no error; in floating point it tested each inequality at every root at 26 pairs with 24<=D<=99 and 200<=m<=800 without a failure, the nearest being the bound for |G(z)| at 0.717 of its value (D=99, m=200). This is not an independent review. The argument and its sixteen sums were proposed by another agent, whose code was not seen, and passed on by the repository owner on 25 December 2026; the derivation here and the PARI/GP implementation are one each. The agreement with the numbers of the proposal is an agreement of two computations inside the project, not an independent replay. No independent review; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CERTIFICATE-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE
+
+[The hypotheses of the chord criterion hold for every integer 24<=D<=99 with m_0=200, rho=0.86, rho_*=0.849 and h=14/93: an exact certificate for each D](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** For each integer 24<=D<=99, with m_0=200, rho=43/50, rho_*=849/1000, h=14/93, with mu_k and eta_k for k<=16 the sums of the absolute values of the coefficients of l_k as a polynomial in 1/m at m_0=200 (FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRACES-OF-MATRIX-POWERS-POLYNOMIAL-IN-THE-ORDER), and for k>=17 the bounds D f eps^2 a^(k-2)/k and (D e_1 a+D f eps^2/17) a^(k-2) from FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES with rational upper bounds for a, e_1, eps: all hypotheses of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CRITERION-FOR-TWO-CONSECUTIVE-ORDERS hold. The left side of its last condition exceeds the right side by more than 0.0129 at D=24 and by more than 0.033 for 25<=D<=99 (0.012977 at D=24, 0.033238 at D=25, 0.051006 at D=26, 0.258 at D=62, 0.301 at D=99). Integers only; nothing is claimed for other D, for another m_0 or for D<=23. The margin at D=24 is small: with the order bound 60 in place of 200 the last condition fails there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Parts T2, T6 and T8 of the checker, in exact rational arithmetic. T2 finds the polynomials tr W_m^k for 24<=D<=99 and k<=16 by interpolation at 16<=m<=17+k, with the traces from the series of det(1-sW_m), and checks them at every other order m<=60, at m=200, 201, 1000 and for the exact division by m+1 (1216 polynomials). T8 forms upper bounds for the eight sums for each D by itself, the terms with k>=17 summed in closed form, and checks the conditions; T6 checks e^(14/93)<50/43 and rho-(1+R)/201>=rho_*>=1/2. The written part: for k<=16 the bounds are those of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRACES-OF-MATRIX-POWERS-POLYNOMIAL-IN-THE-ORDER and for k>=17 those of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TRIDIAGONAL-MATRIX-OF-AN-ORDER-SIZE-AND-TRACES, with eps<=a; upper bounds for the sums suffice because each condition is harder with larger sums. The proposal of another agent, passed on by the repository owner, gave eight sums for D=24 and eight for the group 25<=D<=99, with the tail constants 1.168, 0.492 and 8.82, and margins above 0.012 and 0.016; T5 reproduces the sixteen sums to all six decimals, T7 shows that the tail constants follow from the lemmas for 24<=D<=99, and T6 gives the margins 0.012333 and 0.016679 with the numbers of the proposal. A scratch run had given these numbers before the script was written; the certificate with each D by itself was written after that. T10 rejects four negative controls. The internal second reading reproduced the certificate for each D in exact rational arithmetic with its own code (margins 0.0129776 at D=24, 0.0332388 at D=25, 0.3017078 at D=99, increasing in D), with a second implementation at five values of D, and the sixteen sums and the two margins of the proposal. It did not read the script, so it does not confirm that T1 to T10 do what the note says, only that the numbers agree. This is not an independent review. Its exact recomputation in PARI/GP and its Python implementation at five values of D are retained as second implementations, with their outputs; run again in the repository they give the margins 0.0129776 at D=24, 0.0332389 at D=25 and 0.3017078 at D=99, and the first also reproduces the sixteen sums of the proposal and compares the 1216 trace polynomials with the closed-walk formula of the proof in symbolic form. They were written by an agent of this project without reading the script, and they are not independent replays. The argument and its sixteen sums were proposed by another agent, whose code was not seen, and passed on by the repository owner on 25 December 2026; the derivation here and the PARI/GP implementation are one each. The agreement with the numbers of the proposal is an agreement of two computations inside the project, not an independent replay. No independent review; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE
+
+[No two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2) at any order for every integer 24<=D<=99; no common root of consecutive moment polynomials at the orders m>=200](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, D an integer with 24<=D<=99. (1) P_m and P_(m+1) have no common complex root for every order m>=200. (2) K a field of characteristic zero: for every order m>=1 and every c in K the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) are not both zero. Not claimed: real D that are not integers; more than two variables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction: (1) is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CRITERION-FOR-TWO-CONSECUTIVE-ORDERS with the certificate FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-CHORD-CERTIFICATE-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE; for m>=200 the lemma of the earlier note on the moment polynomials turns (1) into (2), and the orders up to 200 are FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-ORDERS-UP-TO-TWO-HUNDRED-EVERY-INTEGER-TOP-DEGREE. So the statement rests on the exact computations T2, T6 and T8 for the orders from 200 on and on the primes of P4 for the orders up to 200. For 63<=D<=99 the orders from 200 on are also covered by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREE-AT-LEAST-SIXTY-THREE, by another computation. The internal second reading checked the deduction and the ranges of the statements it uses; it did not read the computation P4. This is not an independent review. The argument and its sixteen sums were proposed by another agent, whose code was not seen, and passed on by the repository owner on 25 December 2026; the derivation here and the PARI/GP implementation are one each. The agreement with the numbers of the proposal is an agreement of two computations inside the project, not an independent replay. No independent review; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-EVERY-INTEGER-TOP-DEGREE-IN-TWO-VARIABLES
+
+[Two variables: no two consecutive zero factorial moments of (x+y)^D+c x (x+y)^(D-2), for every integer D>=2, every order and every c](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
+
+**Exact scope:** n=2, K a field of characteristic zero. For every integer D>=2, every order m>=1 and every c in K the moments Lambda_2(f^m) and Lambda_2(f^(m+1)) of f=(x+y)^D+c x (x+y)^(D-2) are not both zero. The proof is assembled from five corollaries, for 2<=D<=10, D=11,12, 13<=D<=23, 24<=D<=99 and D>=100, and rests on finite computations in each. Not claimed: more than two variables; real D that are not integers; other perturbation terms. Internal result: not reviewed outside the project, and no computation was replayed independently.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from five results: 2<=D<=10 is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREE-AT-MOST-TEN, D=11, 12 is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-ELEVEN-AND-TWELVE, 13<=D<=23 is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-TOP-DEGREES-THIRTEEN-TO-TWENTY-THREE, 24<=D<=99 is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREES-TWENTY-FOUR-TO-NINETY-NINE, and D>=100 is part (2) of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-TOP-DEGREE-AT-LEAST-SIXTY-THREE. The computations behind them: B2, D1, E1, F1, G1 for D<=10; L3, L4 for D=11, 12; M2, N2 for 13<=D<=23; P4 for the orders up to 200 when D>=24; T2, T6, T8 for 24<=D<=99 at the orders from 200 on; S4 at the pair (63,200) for D>=100 at the orders from 200 on. For 63<=D<=99 at the orders from 200 on two proofs apply. All parts ran in one script, with one recorded output, on 25 December 2026. The internal second reading checked that the five ranges cover every integer D>=2 and that each corollary used is stated for every order m>=1; it did not check the proofs and computations behind those corollaries. This is not an independent review. The parts of the proof have one derivation and one PARI/GP implementation each; no independent review or replay; no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-COMPLETED-POLYNOMIAL-MATRIX-AND-TRACE-POLYNOMIALS
+
+[n variables: the completed Laguerre polynomial of the moment polynomial P_m of S^D+c x_1 S^(D-2), its tridiagonal matrix, the norm of the matrix and the traces of its powers as polynomials in the order](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2 and m>=1 integers, D>=2 real, N_m=m+n-1, q_m=(D-1)m+n, sigma_m=Dm+2n-1. (1) H_m=c^(n-1)P_m+T_m with H_m(c)=sum_k binom(N_m,k)(q_m)_k c^(N_m-k) and T_m of degree n-2; H_m=det(c-J_m) for the complex symmetric tridiagonal matrix J_m with diagonal 2j+1-sigma_m and products -j(sigma_m-j) of neighbouring entries; with A_m=1+J_m/(mD) and z=1+c/(mD): a number c!=0 is a root of P_m if and only if det(z-A_m)=tau_m(c)det(1-A_m), tau_m=T_m/T_m(0). (2) For m>=n and D>=16: ||A_m||<=4/sqrt(D). (3) tr (mD A_m)^k=N_m pi_k(m) with a polynomial pi_k of degree at most k, for every m>=1; so tr A_m^k/N_m is a polynomial of degree at most k in 1/m. Not claimed: the polynomials pi_k themselves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: the recurrence of the polynomials sum_j binom(k,j)(sigma-k)_j c^(k-j) by comparison of coefficients; the norm from the entries; the traces by closed walks, as in the two-variable note, where the edge above the matrix has the weight -N_m q_m. The script tests (1) exactly at 140 triples and (3) exactly at 336 values. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NORMALIZED-TRACES-AT-CONSECUTIVE-ORDERS
+
+[The normalized traces tr A_m^k/N_m change by a term of the order k^4/m^2 times (4/sqrt D)^k from one order to the next: an inequality of Markov type with the constant 8, and a polynomial bounded at the reciprocals 1/m](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** (1) For a complex polynomial Q of degree at most k>=1: max|Q'|<=8k^2 max|Q| on [-1,1]. (2) Call C>=1 a Markov constant if max|Q'|<=(2Ck^2/L) max|Q| for every real polynomial of degree at most k>=1 on every interval of length L; by (1), C=8 is one. For an integer Markov constant C: if M>=4Ck^2 and |Q(1/m)|<=mu for every integer m>=M, then |Q|<=(4/3)mu and |Q'|<=(8/3)Ck^2 M mu on [0,1/M], and |Q(1/(m+1))-Q(1/m)|<=8Ck^2 M mu/(3m(m+1)) for m>=M. (3) For D>=16, k>=1 and m>=max(4Ck^2,n): |alpha_k(m+1)-alpha_k(m)|<=8Ck^2 max(4Ck^2,n)(4/sqrt D)^k/(3m(m+1)) with alpha_k(m)=tr A_m^k/N_m. All of this is proved for C=8. That C=1 is a Markov constant is the inequality of A. A. Markov, which is not proved here and was not read in a source.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs: (1) by the maximum principle for Q((w+1/w)/2)/w^k outside the unit disc and Cauchy's estimate on a disc inside an ellipse with the foci -1 and 1; (2) by the nearest point of the set of 0 and the reciprocals 1/m to a point where |Q| is largest; (3) from (2), the polynomial of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-COMPLETED-POLYNOMIAL-MATRIX-AND-TRACE-POLYNOMIALS and its norm bound at every order from n on. The use of an inequality of Markov for the trace polynomials at the points 1/m was proposed by the repository owner. The script tests (3) in double precision at four triples for k<=10, where the differences are at most 0.0012 of the bound with C=1. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-OUTSIDE-A-DISC
+
+[n variables, escaping roots: P_m and P_(m+1) have no common root with \|c\|>=max(40n^2,600)D for every real D>=max(6400,2n) and every order m>=100n^2](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2 an integer, D>=max(6400,2n) a real number, m>=100n^2 an integer. (1) The moment polynomials P_m and P_(m+1) of S^D+c x_1 S^(D-2) in n variables have no common complex root c with |c|>=max(40n^2,600)D. (2) If the inequality of A. A. Markov max|Q'|<=k^2 max|Q| on [-1,1] holds for real polynomials of degree at most k, then they have no common complex root with |c|>=40n^2 D; this differs from (1) only for n=2,3. Supporting statements: for n>=3, D>=2n, m>=2n^2 and |c|>=6(n-2)D the tail satisfies (3/5)|h|^(n-2)/(n-2)!<=|tau_m(c)|<=(14/5)|h|^(n-2)/(n-2)! and |log|tau_(m+1)(c)|-log|tau_m(c)||<=7n^2/(3m^2), h=c/D; and a root of P_m with |c|>=6(n-2)D has 9/10<=|1+c/(mD)|<=3/2. The constants are not optimized. Not claimed: roots with smaller |c|; smaller D; smaller orders. Part (2) is a conditional statement: the inequality of Markov was not read in a source.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. With z=1+c/(mD), the equation det(z-A_m)=tau_m(c)det(1-A_m) at the orders m and m+1 gives two equations for the logarithms of the determinants. In their difference, taken without dividing by the sizes of the matrices, the logarithm of the tail cancels up to 7n^2/(3m^2) and the terms linear in 1-1/z cancel, which leaves |1-1/z|^2/2 equal to a sum of eight terms. Each is bounded by a multiple of |1-1/z|^2; the sum of the multiples is at most 0.3175 in (1) and 0.1048 in (2), below 1/2. The term with the differences of the normalized traces uses FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NORMALIZED-TRACES-AT-CONSECUTIVE-ORDERS for k up to the largest K with 4CK^2<=m and the bound 2(4/sqrt D)^k above it, with C=8 in (1) and C=1 in (2). The script evaluates the constants in double precision (sums 0.309 and 0.097) and tests the identity at 15 points. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-A-BOUNDED-DISC
+
+[n variables, a bounded disc for every top degree: P_m and P_(m+1) have no common root with \|c\|<=RD for every real D>=2 and every order m>=48(n-2)!C(n,R), an explicit order that grows exponentially in R](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2 and R>0. (1) With h=c/D the polynomial P_m(Dh) is a nonzero multiple of M_m(h)=sum_k u_k(m) h^k/(k+n-1)!, and |M_m(h)-I(h)-A_D(h)/m-B_D(h)/m^2|<=C/m^3 for every real D>=2, m>=1 and |h|<=R, with I(h)=sum_k h^k/(k+n-1)!, A_D=-(1-1/D)h^2 I''/2-((n-1)/D)h I' and C=C(n,R)=384 sum_k (n+k)^10 R^k/(k+n-1)!. (2) For every real D>=2 and every integer m>=m_1(n,R)=48(n-2)!C(n,R) the polynomials P_m and P_(m+1) have no common complex root with |c|<=RD. The order m_1 is explicit and very large: it has 288 digits for n=3 and R=600. Not claimed: an order of polynomial size for D<6400; for D>=max(6400,2n) that is FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-THE-DISC-AT-ORDERS-OF-POLYNOMIAL-SIZE.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. (1) by the Taylor expansion of log u_k(m) with explicit remainders, term by term. (2): a common root gives |A_D(h)|<=6C/m and |I(h)|<=8C/m^2. The equations h I'=(h-n+1)I+1/(n-2)! and h^2 I''=hI+(h-n)hI' give A_D=a_0+a_1 I with a_0 linear in h, Im a_0=-(1-1/D)Im h/(2(n-2)!), and |a_1|<=(R+2n)^2. For |Im h|<=1 the integral for I gives Re I(h)>=2/(5(n-2)!(R+2n)), against |I(h)|<=8C/m^2; for |Im h|>1 one has |a_0|>1/(4(n-2)!), against |a_0|<=6C/m+(R+2n)^2 8C/m^2. The reduction and the value of A_D at a zero of I were proposed by the repository owner. The script tests the first correction, the identity A_D=a_0+a_1 I and the bounds of the two cases in double precision. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-EVERY-ROOT-AT-LEAST-N-D
+
+[Every complex root of the moment polynomial P_m of S^D+c x_1 S^(D-2) in n variables satisfies \|c\|>=nD, for every order and every real D>=1](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2 and m>=1 integers, D>=1 real, P_m(c)=sum_k binom(m+n-1,k)((D-1)m+n)_k c^(m-k). The coefficients b_i of c^i satisfy b_i/b_(i+1)=(n+i)(Dm+n-1-i)/(m-i)>=nD, and every complex root c of P_m satisfies |c|>=nD. Not claimed: an upper bound, or that the bound is attained.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the quotient of two consecutive coefficients, and then the argument of the theorem of Enestrom and Kakeya applied to (nD-c)P_m(c), written out in the note. The script tests the quotients exactly at 272 places and finds the least |c|/(nD) over the roots at six triples to be 1.95, in double precision. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-LOGARITHM-OF-THE-DETERMINANT-TO-THE-SECOND-ORDER
+
+[n variables: the logarithm of det(z-A_m)/det(1-A_m) at two consecutive orders differs by X_D(h)/(m(m+1)) up to B_2(n,\|h\|)/(m^2(m+1)), with three sum rules for the trace polynomials](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2, D>=max(6400,2n) real, eps=4/sqrt D, alpha_k(m)=tr A_m^k/N_m=Q_k(1/m), h=c/D, z=1+h/m, l_m(h)=N_m Log z+sum_k (tr A_m^k/k)(1-z^(-k)), so exp(l_m(h))=det(z-A_m)/det(1-A_m). (1) Sum rules: sum_(k>=1) Q_k(0)=0, sum_(k>=1) k Q_k(0)=-1/D, sum_(k>=1) Q_k'(0)=-2(n-1)/D, with the closed forms sum_k alpha_k(m)=-2(n-1)/(Dm+2n-2) and sum_k k alpha_k(m)=(mD)^2(q_m-1)/((sigma_m-1)^2(sigma_m-2))-mD/(sigma_m-1) at every order m>=n. (2) For every integer m>=10^6 with m>=1000n and every complex h with t=|h|<=m/100: |l_m(h)-h|<=B_1(n,t)/m and |m(m+1)(l_(m+1)(h)-l_m(h))-X_D(h)|<=B_2(n,t)/m, where X_D(h)=(1-1/D)h^2/2-(n-1)(1-2/D)h, B_1=0.6t^2+(72+2.5n)t and B_2=t^3+(200+5n)t^2+(8*10^5+8000n+40n^2)t. The constants are not optimized: at 84 test points the second quantity is at most 0.0013 B_2/m. Not claimed: smaller D; orders below 10^6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proofs. (1): sum_k tr A_m^k and sum_k k tr A_m^k are traces of rational functions of A_m, hence given by the sums of 1/lambda and 1/lambda^2 over the roots of H_m, which are read from its three lowest coefficients; the limits pass to the trace polynomials by dominated convergence with the bounds of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NORMALIZED-TRACES-AT-CONSECUTIVE-ORDERS and the second derivative bound |Q_k''|<=(1024/3)k^4 M_k^2 eps^k on [0,1/M_k], M_k=max(32k^2,n). (2): l_m(h)=sum_k Q_k(1/m)F_k(1/m) with F_k(x)=(1+(n-1)x) h int_0^1 (1+hxs)^(-k-1) ds; Taylor's formula to the second order in x=1/m for each product with k up to the largest K with 32K^2<=m, the crude bound eps^k above it, and the sum rules for the terms of order zero and one. The script tests the two sums of 1/lambda exactly in 54 cases, the three sum rules from the exact trace polynomials for k<=9, the constants coefficient by coefficient in double precision, and both bounds at 84 points with m>=10^6 in rational arithmetic. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-THE-DISC-AT-ORDERS-OF-POLYNOMIAL-SIZE
+
+[n variables, the disc at orders of polynomial size: P_m and P_(m+1) have no common root with \|c\|<=max(40n^2,600)D for every real D>=max(6400,2n) and every order m>=2*10^6 n+100 n^4](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2 an integer, D>=max(6400,2n) a real number, m>=m_0(n)=2*10^6 n+100 n^4 an integer. The moment polynomials P_m and P_(m+1) of S^D+c x_1 S^(D-2) in n variables have no common complex root c with |c|<=max(40n^2,600)D. The order m_0(n) is not optimized; tests suggest that the argument works from a much smaller order. Not claimed: orders below m_0(n); D below max(6400,2n).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. At a common root, with h=c/D and t=|h|>=n by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-EVERY-ROOT-AT-LEAST-N-D: the equation det(z-A_m)=tau_m(c)det(1-A_m) at the orders m and m+1 and FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-LOGARITHM-OF-THE-DETERMINANT-TO-THE-SECOND-ORDER give sum_(i<=n-2) Theta_i(m)(Y+psi_i)h^i/i!=0 with Y=X_D(h)+O(B_2/m) and psi_i=eta_i+O(n^3/m). The polynomial identity sum_(i<=n-2)(X_D(h)+eta_i)h^i/i!=(D-1)h^(n-1)(h-h_D)/(2D(n-2)!), h_D=(n(D-3)+2)/(D-1)<n, then bounds t^2/(n+1) by a multiple of n(n^4+B_2)/m when |h-h_D|>=t/(n+1), which fails for m>=m_0(n). In the remaining case, t<n+1, |Im h|<1 and Re h>0, one has |det(z-A_m)/det(1-A_m)|>=exp(t-0.27-B_1/m), above the bound exp(n^2/m)e^t/2 for |tau_m(c)|. The script tests the identity exactly in 63 cases, the inequalities for 2<=n<=20000 in double precision, and the size of P_(m+1) at eight roots of P_m with m=3000. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-LARGE-TOP-DEGREE
+
+[n variables: no two consecutive zero factorial moments of S^D+c x_1 S^(D-2) for every integer D>=max(6400,2n) at every order m>=2*10^6 n+100 n^4](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** n>=2, m_0(n)=2*10^6 n+100 n^4. (1) For every real D>=max(6400,2n) and every integer m>=m_0(n) the polynomials P_m and P_(m+1) have no common complex root. (2) For every integer D>=max(6400,2n), every m>=m_0(n), every field K of characteristic zero and every c in K, the moments Lambda_n(f^m) and Lambda_n(f^(m+1)) of f=S^D+c x_1 S^(D-2) are not both zero. Not claimed: any order below m_0(n); any D below max(6400,2n). For a given n the orders below m_0(n) are a bounded range for infinitely many D, so they are not a finite computation; for n>=3 no top degree is settled at every order by this result.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from part (1) of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-OUTSIDE-A-DISC for |c|>=max(40n^2,600)D and from FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-THE-DISC-AT-ORDERS-OF-POLYNOMIAL-SIZE for the disc, and from the lemma on the moment polynomials of the earlier note for (2). It does not use the inequality of Markov with its sharp constant, and it does not use FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-NO-COMMON-ROOT-IN-A-BOUNDED-DISC. The reduction in a bounded disc and the outline for the escaping roots were proposed by the repository owner on 25 December 2026; the proofs, the constants and the treatment of the disc through the determinants were written by one agent. A second agent of the same project read the note without the script, in two passes that covered the parts on the escaping roots and on a bounded disc: it redid the identities, the inequalities and the constants by hand and with its own scripts, found no error, and listed unstated steps, which were then written out. The section on the disc through the determinants, with the bound for the roots, the sum rules, the lemma to the second order and the theorem at orders of polynomial size, was not read by a second agent: a reading was started and not finished. This is an internal second reading and not an independent review. No independent replay, no reading outside the project, and no novelty is claimed.
+
+### FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-N-VARIABLES-LARGE-ORDERS-CHECKS
+
+[Checks for the note on large orders of S^D+c x_1 S^(D-2) in n variables: identities exactly, constants and bounds in double precision and in rational arithmetic, four coprime pairs modulo a prime](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_LARGE_ORDERS.md)
+
+**Exact scope:** Python 3.12 with numpy 1.26. A, exact: det(c-J_m)=H_m(c) for 2<=n<=5, D=2, 3, 7, 7/2, 50 and m<=7 (140 cases). B, exact: tr W_m^k/N_m agrees with the polynomial of degree at most k through its values at m=1,...,k+1, for k<=7, n=2, 3, 5, D=7, 1600 (336 values). C, double precision: the identity behind the comparison of two orders at 15 points z, largest defect 7e-15. D, double precision: the bound for the norm, |alpha_k|<=eps^k and the bound for alpha_k(m+1)-alpha_k(m) with C=1 for k<=10 at (n,D,m)=(2,6400,400), (3,6400,900), (5,6400,2500), (3,10^6,900). E, double precision: the constants of the eight terms for both parts of the theorem, with the sums 0.309 and 0.097, the bound for lambda_m/N for 3<=n<=10^5 and the inequality of the lemma on the annulus for 2<=n<=10^5. F, exact: gcd(P_m,P_(m+1)) modulo 2^61-1 has degree 0 at (n,D,m)=(3,6400,900), (3,6401,901), (4,6400,1600), (5,7000,2500). G, double precision: m(M_m(h)-I(h)) against A_D(h) at m=20000 and A_D at a zero of I, at four pairs (n,D). H, double precision: A_D=a_0+a_1 I and the bounds of the two cases of the proposition at 2400 points for six triples (n,D,R); exactly, the number of digits of m_1(n,R) at five pairs. I, exact: the identity for the main term in the disc in 63 cases, 272 quotients of coefficients of P_m against nD, and the traces of the inverse of J_m and of its square against their closed forms in 54 cases; the three sum rules from the exact trace polynomials for k<=9 at three pairs (n,D), with partial sums within 4e-17 of 0, -1/D and -2(n-1)/D; double precision: the two sums of the normalized traces at three triples and the least |c|/(nD) over the roots at six triples, 1.95. J, double precision: the sums and constants behind B_1 and B_2 and the inequalities of the theorem in the disc for 2<=n<=20000, where the bound for m is at most 0.65 m_0(n); exact: psi_i, eta_i, Theta_i at the order m_0(n) in 42 cases. K, rational arithmetic with series truncated and rounded at 90 digits: both bounds of the lemma to the second order at 84 points with n=2,3,5, D=6400,10^6, m=10^6 and m_0(n), |h|<=40; the second quantity is at most 0.0013 of its bound. L, double precision: at eight roots of P_m with m=3000 the value of the order m+1 is within one percent of the main term. Nothing is claimed outside these cases, and the parts in double precision are tests, not certificates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Run on 25 December 2026 under nice in about seven seconds; no failure. The script was written after scratch versions of the same checks had run; no prediction was written before it. No proof of the note uses it. One implementation; no independent replay.
+
 ### FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-DEGREE-FINITENESS
 
 [A computable finite box of possible order and dimension pairs at each fixed flat-top degree](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md)
@@ -63449,6 +64364,7 @@ Tracked obligations from the catalogue:
 - **GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST** (mathematical; open): Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture.
 - **GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER** (mathematical; open): In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)).
 - **GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY** (mathematical; proved / discharged): Exclude simultaneous vanishing of the ordinary factorial moments of S^D+c x_1 S^(D-2) at m and m+1 for all integer D>=6, n>=3 and m>=1 in characteristic zero.
+- **GAP-FACTORIAL-FLAT-TOP-RELATED-EXTENSIONS** (mathematical; open): For nonintegral real D>=2, do the flat-top moment polynomials remain coprime at every order? What analogues hold for other lower terms or for irreducibility? (2) For f=S^D+c x S^(D-2) in two variables: settled for every integer D>=2 at every order, by FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-TWO-WINDOW-EVERY-ORDER-EVERY-INTEGER-TOP-DEGREE-IN-TWO-VARIABLES, an internal result that was not reviewed outside the project; what is open in two variables is stated at the end of this item. The partial results that preceded it: proved at every order for 2<=D<=23. For every D>=3: a common factor has degree at most D-2 at every order with a window prime, and coprimality holds on a set of orders of lower density at least ln 2. For every D>=13 coprimality holds at every order with (D-1)m+D>=e^D where the explicit polynomials b and gamma~ are coprime. Where b and gamma~ share a root, v_p(Dm+3+i)<=t_p(i) at every prime for i=0 and every D/2<i<=D-1, i!=D-3; then the product of these integers divides an explicit integer and one of them divides a much smaller one. The list of such orders was computed for D<=23 and contains no common root. For every real D>=2 coprimality holds at the orders m<=30, by an exact computation of the resultant as a polynomial in D for each order; for every integer D>=2 at the orders m<=200, by one prime for each order, and at the orders m<=p_D-3 with p_D the largest prime factor of D, because a common root at a nonzero integer D forces D to divide an explicit integer whose prime factors are at most m+2. For every D>=24 coprimality holds at every order m>=16D where b and gamma~ are coprime, by the product of all window primes, and for 24<=D<=100 also at every order m<16D, by modular certificates. For every real D>=128(m+1) the two polynomials have no common root, because their roots divided by D lie near the circles |u+m|=m and |u+m+1|=m+1, which meet only at 0; so for every D the orders m<=D/128-1 are settled. Every root of P_m lies in the disc |c|<=2Dm+4; with this and with every prime above m+D-1 dividing (q_m)_(m+1), coprimality holds for every D>=24 at every order m>=6D where b and gamma~ are coprime, and for D>=100 at every such order m>=4D. For every real D>=63 at the orders m>=200, and for every real D>=105 at the orders m>=4, the two polynomials have no common root: the radial errors of the root circles of the orders m and m+1 are compared through the traces of a tridiagonal matrix, and an explicit number X(D,m) is below 1, by an exact evaluation. For every integer 24<=D<=99 at the orders m>=200 they have no common root: the traces of the powers of the matrix mD A_m are polynomials in m, computed exactly for k<=16, and the logarithm of |det(zeta-A_(m+1))/det(1-A_(m+1))| grows along the chord from z' to z by more than its value at z allows, by an exact certificate for each D with least margin 0.0129 at D=24. With the orders up to 200 this settles every integer D>=2. Open in two variables: a proof for all D at once, without the ranges of D and their finite computations; real D<63 that are not integers at the orders above 30, and real 63<=D<65 at the orders 30<m<200. (4) The families S^D+c x^(D-1) and S^D+c x of the earlier experiment, and several perturbation terms: nothing proved. (5) Irreducibility of the moment polynomials: proved only at the orders of FACTORIAL-FLAT-TOP-LINEAR-ANGULAR-IRREDUCIBLE-ORDERS; no longer needed for (2) when D<=23. No failure of coprimality or irreducibility in the ranges of the three computation records.
 - **GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW** (mathematical; open): For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights?
 
 Tracked obligations from the catalogue:
@@ -63502,6 +64418,7 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT — mathematical; open.** [Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?](factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md)
 - **GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION — mathematical; open.** [In the same disjoint allocation at every sufficiently large actual boundary, obtain coarse coverage modulo 41^(D+r-h) or its good-class variant, and cover the high group of order 41^h, h=ceil(log_41(16W)). Supply compatible covers at smaller depths.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
 - **GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS — mathematical; open.** [At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
+- **GAP-FACTORIAL-FLAT-TOP-RELATED-EXTENSIONS — mathematical; open.** [For nonintegral real D>=2, do the flat-top moment polynomials remain coprime at every order? What analogues hold for other lower terms or for irreducibility?](factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md)
 - **GAP-FACTORIAL-FLAT-TOP-GROUP-WINDOW — mathematical; open.** [For S^D+S^(D-2) sum a_i x_i with r independently weighted disjoint nonempty coordinate groups and remaining coefficients zero, are r+1 consecutive positive factorial zeros impossible for all integer n>=r, D>=2 and all complex weights?](factorial/image-rigidity/FLAT_TOP_LINEAR_FORMS.md)
 
 ## Dixmier and Weyl algebras
@@ -69092,13 +70009,13 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For a product Kummer surface with geometrically nonisogenous elliptic factors over a number field, Q_n on geometric Brauer 2-power torsion is minus the Weil determinant. Value one on invariants detects optimal genus-two gluing. The 431 and 228442499 pair is direct at four. Its sign character detects an optimal (4,4)-splitting after twisting one factor by −431, with an explicit sextic and both maps over Q.
 
+**Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+
 **Authored scope assessment:** By discriminant, both Greenberg conjectures at two hold in lower density at least 3/4 for totally real cubics, and generalized Greenberg in lower density at least 1/2 for complex cubics, in each dyadic type. Only the completely split totally real classical conclusion uses the recent Leopoldt theorem. The other types already give 19/28 of all totally real cubics. For the complex subfamily complete splitting gives class-module μ=0 and λ=1.
 
 **Authored scope assessment:** Generalized Greenberg at two for a complex cubic propagates to all finite layers in its maximal multiple Z₂-extension for either real-place convention. There are 2^(n+1)−1 nonisomorphic fields per base in degree 3·2^n. The separate rank-two decomposition argument uses 2-adic four exponentials only at degree-one places.
 
-**Authored scope assessment:** Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.
-
-**Authored scope assessment:** A bound for the regular discriminant of ground-field endomorphism rings of abelian surfaces gives a degree-only Frey–Mazur cutoff at all moduli, hence a uniform two-primary transcendental Brauer exponent for product Kummer surfaces with geometrically nonisogenous factors. With full residual S3 the Selmer height is uniform. Whether height five suffices over Q is equivalent to excluding order 32 on these surfaces.
+**Authored scope assessment:** Using the logarithm specialization of OpenAI Corollary 2.3, the full multiple Zp-tower satisfies (Dec) exactly when r₂>0. GGC at the base passes to every finite layer for all primes, including two. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis. A prescribed quotient can lose rank. Under GGC with r₂>0, one rank-two tower through the cyclotomic direction works after every finite base change inside the full tower. The delay bounds are for each fixed tower. Finite shifts outside it use a stronger residual hypothesis.
 
 **Authored scope assessment:** The integral multiquadratic tower prescribes all finite elementary divisors with extra ramification data. With one nonempty split block, every infinite intermediate extension has finite odd point group and countably many Prüfer summands in two-primary Sha. Doubling signed invariants recovers every finite image. The action and simultaneous maps use finite arithmetic of the chosen tower. The binary graph and marked characters give restrictions through degree four. Four faces in degree eight distinguish actions even with that graph and every finite abelian group fixed. Ordinary restrictions through degree sixteen also distinguish a continuum subfamily.
 
@@ -69168,6 +70085,10 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The universal Selmer bound uses the same transitive inputs. With rational two-torsion the proposed proof gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.
 
+**Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
+
+**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
+
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
 **Authored scope assessment:** For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
@@ -69175,10 +70096,6 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For arbitrary elliptic curves over a number field, near-companionship at 2^h and one bounded logarithmic Selmer size difference on all common quadratic twists both detect Galois isomorphism at 2^(h+1). For [K:Q]≤d and h≥floor(log_4((ad)^a)), a=ack(6,11), both detect odd-degree K-isogeny. The written proofs await independent review.
 
 **Authored scope assessment:** At three over Q, a split residual module gives full Selmer dimension twice the corresponding quadratic three-rank up to bounded error. For y²=x³+16 and its twist by two the Mazur–Rubin implication is equivalent to unbounded rank gaps at d and 2d, still open here. Pagano’s second moment gives a bounded mean full group size for each rational three-isogeny twist family, including nonsplit modules.
-
-**Authored scope assessment:** The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.
-
-**Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 
 **Authored scope assessment:** At t ≡ −3 modulo 65 both Zheng pencils have full primitive SO. For p > 5 in the classes ±2, ±5 modulo 13 this gives the joint groups of Theorem D(ii) without further exclusions. The compatible Chow sections use Zheng’s Chow results conditionally.
 
@@ -69200,11 +70117,11 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For y²=x³+16 the full three-Selmer mean is 58/9 over signed squarefree twists using Bhargava’s marked count. Negative squarefree t ≡ 5 mod 12 give means 6 and 22/3 at t and 2t. The reflected mixed mean 8/3 gives lower proportion at least 1/3 for dimensions (2,1), and for ranks (0,1) with Sha[3] dimensions (2,0) using Smith and the stated rank input. The square-root means of |Sha[3]| are 2 and 4/3 using the corank-one input on the double. All fixed two-Selmer moments under either three-Selmer weight are bounded. The full Sha[3] means remain open at fixed exceptional ranks.
 
+**Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
+
 **Authored scope assessment:** Under (M), a geometric mixed flag field excludes transcendental extended periods algebraic over it exactly when the Levi translates in MF2 span the abelianized radical. Non-CM normalized elliptic logarithms pass this test. Nonsplit full mixed Tate flags and non-torsion CM elliptic logarithms fail it.
 
 **Authored scope assessment:** With (M) and the inputs (S) of Long–Le Blanc Theorem 8.2, each distinct pole of an oriented period basis contributes one nome and one further independent coordinate per independent algebraic point on the fixed non-CM curve. On MF4 fields the rank of exp(2πi f) counts rational directions of algebraic functions modulo Q. Other mixed flags can contain additional normalized logarithms.
-
-**Authored scope assessment:** For complex hyperelliptic Jacobians the Mumford–Tate drop locus has uniformly bounded total degree for 1≤r<g−1 moving branches. Elliptic factors are analytically dense from r=g−1 on. The bound for a single moving branch still depends on genus.
 
 **Authored scope assessment:** For the Gu–Li twists the first curve has rank zero and Sha[3^∞]=C₃^16 ⊕ C₉² by descent. An isogeny comparison gives the nonzero next pairing. Rank one for the partner and finiteness of both full groups use the accepted all-prime converse.
 
@@ -69226,9 +70143,9 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 
-**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.
-
 **Authored scope assessment:** At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
+
+**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.
 
 **Authored scope assessment:** Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
 
@@ -113228,6 +114145,230 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice (28 minutes), modulo 2^120 with working precision 2^105 for the algebra; generation of T by the T_p with p<=1887 is the Sturm generation theorem of Agashe-Stein. The curves were taken from the LMFDB list for conductor 11321; their block membership, eigenvalues and modular degrees are recomputed by the script. The predictions e(A)=4, delta=2 at both curves, Phi=(Z/2)^4 at E_a and Phi/2Phi=(Z/2)^4 with lPhi=6 at E_c were fixed before the run, after the LMFDB modular degrees had been seen. No independent replay.
 
+### ARITH-HECKE-FIRST-PAIRING-DIFFERENCE
+
+[The difference of the first Cassels-Tate pairings of two 4-congruent curves on a common twist](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md)
+
+**Exact scope:** E, A over Q with S3 image on two-torsion and a Galois isomorphism E[4]=A[4]; Z=(rho_A rho_E^-1 - 1)/4 mod 2 in compatible bases of the eight-torsion. Z is a trace-zero cocycle; if E[8] and A[8] are not isomorphic it is a nonzero homomorphism on G_M, M=Q(E[2]), whose image contains an invertible matrix. For squarefree d prime to Sigma whose primes split completely in M or are three-cycles, and x,y in Sel_2(E^d) and Sel_2(A^d) vanishing at Sigma: b_E(x,y)+b_A(x,y) is the sum over split p | d of e(Z(Frob_p) n_{x,p}, n_{y,p}), n the inertia values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from Morgan-Smith Definition 3.2 with common global cochains, following the use of that definition in Section III.5 of the series; the definition itself was not re-read for this note; the local computation at a split twisting prime is new here. Tested only through its consequences P1 and P2 in ARITH-HECKE-EIGHT-TORSION-PAIR-431. No independent review.
+
+### ARITH-HECKE-FOUR-SELMER-DETECTS-EIGHT-TORSION
+
+[Four-Selmer groups of common quadratic twists detect eight-torsion over Q](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md)
+
+**Exact scope:** E, A elliptic curves over Q, Gal(Q(E[2])/Q)=S3, E[4]=A[4] and E[8] not isomorphic to A[8] as Galois modules. There is c=c(E,A) such that for every m>=1 infinitely many squarefree d have dim Sel_2(E^d), dim Sel_2(A^d) in [2m-c, 2m+c], Sel_4(E^d)=(Z/4)^(dim Sel_2(E^d)), and Sel_4(A^d) with at most c cyclic factors of order four; the same with E and A interchanged. Over Q only: the proof uses Theorem G of Volume IV.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: base twist from the construction of Theorem III.6.1 with the eight-division cocycle, the pairing difference of rank at least 2m-2c1, and Theorem G of Volume IV to cancel the pairing of E. One literature search (Mazur-Rubin, Yu, Kim, Abhishek-Jha-Shekhar) found no earlier result; this does not establish novelty. No independent review.
+
+### ARITH-HECKE-EIGHT-SELMER-NEAR-COMPANIONS
+
+[Four-Selmer near-companionship is eight-torsion isomorphism over Q, and Mazur-Rubin at n=8, for full S3 image](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md)
+
+**Exact scope:** E, A elliptic curves over Q, one with S3 image on two-torsion. (1) They are 4-Selmer near-companions over Q (Mazur-Rubin Definition 7.12) if and only if E[8]=A[8] as Galois modules; sufficiency is Mazur-Rubin Theorem 7.13. (2) If 8 | n and they are n-Selmer near-companions over Q then E[8]=A[8]; at n=8 this is Mazur-Rubin Conjecture 7.15 over Q under the image hypothesis. The separate two-power theorem gives the higher levels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from ARITH-HECKE-FOUR-SELMER-DETECTS-EIGHT-TORSION, Corollary III.6.2 and the count of cyclic factors of order at least four. No published proof at n=8 was found, which does not establish novelty. No independent review.
+
+### ARITH-HECKE-EIGHT-TORSION-PAIR-431
+
+[A 4-congruent, not 8-congruent pair at 431 with 4-Selmer groups (Z/4)^4 and (Z/2)^4 on one twist](arithmetic/HECKE_EIGHT_TORSION_FOUR_SELMER.md)
+
+**Exact scope:** E=[1,-1,1,-9,-8] and A=[1,1,1,-7139512,-280704426840] (conductor 61*431*8689), the member t=0 of Bruin-Fisher Lemma 6.1, so E[4]=A[4]; #E(F_7)=6 and #A(F_7)=10, so E[8] and A[8] differ. Traces agree modulo 4 at all 2258 good primes below 20000. P1: on 100 twists pq (10 split p, 10 three-cycle q each) agreement of the two pairing ranks depends only on p. P2: on 190 twists d0*q of four bases, all 5 with a zero pairing have the other of rank 4. At d=17921*114217: Sel_4(E^d)=(Z/4)^4, Sel_4(A^d)=(Z/2)^4. A finite computation; no unrestricted claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 (ellrank) under nice. P1 and P2 were fixed before the corresponding runs. The primes of the P2 bases were found in an exploratory scan of split primes below 120000; the filed script recomputes their rows. The computation does not evaluate the cocycle Z. No independent replay. Internal PARI/GP 2.15.4 replay matched the retained output byte for byte.
+
+### ARITH-HECKE-WATKINS-RAISES-DESCENT
+
+[2-Selmer bound s-1+t+2r from the cubic field at odd squarefree conductor](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Then E is ordinary at 2 with Frobenius at 2 of order at most two, disc K is the product of the primes of P up to sign, and sel2(E)<=s-1+t+2r: Sel_2(E) lies in the square-norm classes of K with even valuations away from Q and R, with the valuation at the degree-one prime above each q in Q even. No modularity is used. The Kummer conditions at Q and R are not used, so the bound need not be sharp.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written descent, extending ARITH-HECKE-WATKINS-SCALAR-DESCENT from prime conductor. Prediction P1 of ARITH-HECKE-WATKINS-RAISES-SURVEY holds in all 228 rows. Bounds of this kind by descent in the cubic field are classical in form; no novelty is claimed. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-DEGREE
+
+[The 2-adic valuation of the modular degree after transvection raises](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Assume (H-low): E[2] occurs in S_2(Gamma_0(N)) for N=N'/prod Q. Let T be the 2-adic Hecke block of level N' at E[2], PT its image on the forms new at every q in Q with U_q=a_q(E). Then v2(m_E)=sum over Q of (1+v2(n_q))+eps_E with eps_E=length Z2/lambda_E(Ann_PT ker lambda_E)>=0, and eps_E>=1 exactly when PT is not Z2, in particular when the special fibre of the base block has type at least two. Inputs: Theorem C and the signed exact pairs of Volume I (internal), Agashe-Ribet-Stein, Tate's uniformisation. (H-low) is proved in ARITH-HECKE-WATKINS-RAISES-EXPONENT-POSITIVE, by an argument that does not use this theorem; as stated here the theorem is conditional on it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: the congruence ideal moves by lambda(c) across an ideal I with (0:I)=cS, (0:c)=I, and lambda_E(b_q(U_q+sigma)) has valuation 1+v2(n_q). The formula is confirmed exactly at eight levels with t=1 and one with t=2 (ARITH-HECKE-WATKINS-RAISES-BLOCKS) and the inequality v2(m_E)>=sum in 228 rows (ARITH-HECKE-WATKINS-RAISES-SURVEY). One literature search found the odd-p analogue (Kim-Ota, Ribet-Takahashi) and no statement at 2; this does not establish novelty. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-SELMER-FORM
+
+[Selmer form of Watkins's conjecture after transvection raises](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Then v2(m_E)-sel2(E)>=sum over Q of v2(n_q)+eps_E-(s-1)-2r>=sum over Q of v2(n_q)+k-1-h2-2r. Hence 2^sel2(E) divides m_E, and Watkins's conjecture holds for E, when sum over Q of v2(n_q)+k>=1+h2+2r, in particular when t+k>=1+h2+2r. With r=0: v2(m_E)>=sel2(E)+omega(N')-1-h2, so Watkins's conjecture holds when omega(N')>=1+h2, and 2^(sel2(E)+omega(N')-1) divides m_E when the class number of K is odd. For r>0 this earlier comparison is superseded by ARITH-HECKE-WATKINS-SPLIT-DEGREE.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from ARITH-HECKE-WATKINS-RAISES-DEGREE, -DESCENT, -EXPONENT-POSITIVE and -BASE-PRIMES, using s-1=1+h2 for complex K and 2+h2 for real K. It inherits their internal inputs. Prediction P3 (sel2<=v2(m)) holds in all 228 rows of Parts 1 and 2 of the survey, and the hypothesis of the theorem holds in 201 of them; the other 27 have a prime of R. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-NEGATIVE-PRIME-FAMILY
+
+[2^(t+sel2) divides the modular degree over a split negative prime discriminant with t inert raising primes](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** N prime, K a cubic field of discriminant -N with odd class number in which 2 splits completely (for example N=431). For every E/Q of odd squarefree conductor N q_1...q_t, t>=0, with K inside Q(E[2]) and every q_i inert in Q(sqrt(-N)): v2(m_E)>=1+sum(1+v2(n_{q_i}))>=2t+1, sel2(E)<=t+1, and 2^(t+sel2(E)) divides m_E; in particular 2^(t+rank) divides m_E. Conductors with a prime split in Q(sqrt(-N)) are not covered.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction: (H-low) and type three of the base block are Theorem B.1 of Volume I (ARITH-HECKE-PRIME-NORMAL-FORM, internal), s=2. Prediction P4 holds on the 40 classes of the 431 family with r=0 in the survey, with v2(m_E)=sum+1 attained. No independent review; the theorems of Volume I that it rests on are internal and not independently reviewed. Since 24 December 2026 the statement also follows from ARITH-HECKE-WATKINS-RAISES-EXPONENT-POSITIVE and the corollary of ARITH-HECKE-WATKINS-RAISES-SELMER-FORM, which need neither a prime discriminant nor the splitting of 2; the proof recorded here is the independent one through Theorem B.1.
+
+### ARITH-HECKE-WATKINS-RAISES-ATKIN-LEHNER-CONDITIONAL
+
+[Atkin-Lehner bound eps_E>=k+r-1 on a Shimura curve, conditional on the Jacquet-Langlands compatibilities](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Assume (JL): the Hecke algebra of the Jacobian of the Shimura curve X_0^D(M), D the product of Q and of one prime of P if t is odd, M=N'/D, has the eigensystems new at D with multiplicity one, with w_p corresponding to +-U_p at p | D, and its Atkin-Lehner group has order 2^omega(N') over Q and commutes with the good Hecke operators. Then eps_E>=k+r-1. Conditional: (JL) was not checked against a primary source. This improves ARITH-HECKE-WATKINS-RAISES-BASE-PRIMES only when r>=2 for complex K and r>=3 for real K.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof given (JL): the degree of the optimal quotient of the Shimura Jacobian divides the congruence number of the order new at Q, and is divisible by the order of the Atkin-Lehner group acting trivially on E because E[2] is irreducible. The argument on X_0(N) is that of Dummigan and Krishnamoorthy as quoted by Bhakta-Krishnamoorthy-Pasupulati; their paper was not read. The bound eps_E>=k is now proved without (JL) in ARITH-HECKE-WATKINS-RAISES-BASE-PRIMES. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-SURVEY
+
+[No failure of the Selmer bound, the degree bounds or Watkins's inequality in 228 rows after raises, nor of the base-prime bound in 513 distinct classes](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** One curve from each isogeny class of three sets in the setting of ARITH-HECKE-WATKINS-RAISES-DESCENT. Part 1: 161 classes with t>=1 in the box a1,a3 in {0,1}, a2 in {-1,0,1}, |a4|<=40, |a6|<=60 (N<=60000 for t=1, N<=400000 for t>=2), 24 of them with real K. Part 2: 67 classes y^2=minpoly(b*w2+c*w3) over the cubic field of discriminant -431 with 0<=b<=40, |c|<=40, N<=1500000. Part 3: the 288 classes of the box with t=r=0 and N<=20000, 71 of them with real K; the two classes of conductor 431 are also in Part 2. In all 228 rows of Parts 1 and 2: sel2(E)<=s-1+t+2r (P1), v2(ellmoddegree)>=beta_E (P2), sel2(E)<=v2(ellmoddegree) (P3) and v2(ellmoddegree)-beta_E>=k (O5, an observation). In the 40 classes of the 431 family with r=0: v2(ellmoddegree)>=beta_E+1 and sel2<=t+1 (P4). In all 513 distinct classes: v2(ellmoddegree)-beta_E>=k for complex K and >=k+1 for real K (P6), with equality attained for each sign and each k that occurs (k<=3 in Part 1; k<=4 complex and k<=3 real in Part 3). The Selmer bound is attained in 22 rows; beta_E>=s-1+t+2r in 164 of the 228, and the hypothesis of ARITH-HECKE-WATKINS-RAISES-SELMER-FORM holds in 201. Nothing is claimed outside these classes. The class at 5603 occurs in both Parts 1 and 2. The 201 rows satisfying the old criterion represent 200 of 227 distinct classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice; the whole script was run again after P6, the sign of disc K and Part 3 were added. A first attempt at that rerun aborted in Part 1 on a wrong operator in the new code and its output was discarded. P1-P4 were fixed in the script header before its first run, after an exploratory test of P2 on 123 classes of a smaller box. O5 was observed in that exploratory test; it is an observation, not a prediction. P6 was written after the theorem on the base primes was derived and before the rerun. For complex K it repeats O5. For real K a scratch computation before the rerun had shown that the classes of Part 1 with v2-beta_E<=1 all have complex K, so P6 was known not to fail for real K with k=1 in Part 1; real classes with k>=2 and all of Part 3 had not been looked at. ellmoddegree returns m/c^2, so its valuation is a lower bound for v2(m_E): a failure could come from an even Manin constant, and the minima are minima of computed values. Rank bounds are those of ellrank. No independent replay.
+
+### ARITH-HECKE-WATKINS-RAISES-BLOCKS
+
+[The degree formula verified on integral Hecke blocks at nine levels, one with two transvection primes](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** For the curves [1,0,0,-1,4], [1,0,0,-4,-5], [1,1,1,5,-4], [1,0,0,-6,7], [1,-1,0,8,-1], [1,0,0,-10,-25], [1,0,0,10,-25], [1,1,1,-14,18] of conductors 649, 749, 849, 1477, 1819, 2505, 2815, 5603 (one transvection prime each) and [1,1,1,8,-28] of conductor 7923=3*19*139 (two): in the full 2-adic Hecke block T and its quotient PT on the forms new at Q with the signs of E, length Z2/lambda_E(Ann_T ker lambda_E) equals beta_E plus the same length in PT, and equals v2(ellmoddegree(E)); the values are 3=2+1, 5=2+3, 5=3+2, 3=2+1, 3=2+1, 4=2+2, 4=3+1, 4=2+2 and 7=4+3. The special fibres of T and PT have equal socle dimension (3 at 5603, 1 elsewhere). The block of E[2] at the base level N'/prod(Q) has positive rank 2, 2, 10, 4, 2, 4, 14, 4, 2, so (H-low) holds for these nine curves. Nothing is claimed for other curves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice. The prediction was fixed in the script header before the first run. The script was run several times while it was being changed (lattice basis, memory at the larger levels); every level reached gave the same values in every run. The level 7923 was added after the eight smaller levels had passed. The block and closure method is that of watkins_defect_4481.gp; the Hecke operators up to the Sturm bound generate the Hecke algebra (Agashe-Stein). Precision 2^140 with the script's internal checks. Only one curve has t=2. No independent replay. After the run the script gained a guard NOMAIN (the list of curves and the change of parisize are skipped when another script reads the file) and a global LAST with the data of the last curve, for watkins_raises_real_blocks.gp. The computation is unchanged and the nine-curve run was not repeated with the edited file.
+
+### ARITH-HECKE-WATKINS-RAISES-TWO-FORMS
+
+[Two weight-two forms modulo 2 of level \|disc K\| from the weight-one form of a cubic field](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** K a non-Galois cubic field of odd squarefree discriminant D in which 2 is not inert, M=|D|, rhobar the S3 representation on F_2^2. Let phi=sum c_n q^n in F_2[[q]] be multiplicative with c_{p^j}=1 for p | M, c_l=tr rhobar(Frob_l) and c_{l^(j+1)}=c_l c_{l^j}+c_{l^(j-1)} for l not dividing M; so c_2=0. Then phi(q) and phi(q^2) are the expansions of elements g1, g2 of S_2(Gamma_0(M);Z) tensor F_2, with T_l=c_l for odd l not dividing M, U_p=1 for p | M, and T_2 exchanging g1 and g2. For D<0: g1=theta_chi*Theta_0 and g2=theta_chi^2 modulo 2, with theta_chi the theta series of a cubic class character of Q(sqrt D) and Theta_0 the theta series of the principal form. For D>0: from Wiese's Katz eigenform of weight one and trivial character, the doubling map, and the descent from Gamma_1(M) to Gamma_0(M) by the splitting proposition of Volume I.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The case D<0 uses only the modularity of class theta series. The case D>0 uses Wiese (Theorems 1 and 9 of the dihedral paper, read on 24 December 2026; (2.3)-(2.4) and Proposition 2.2 of the weight-one paper, as already used in Volume I) and prop:split of Volume I, which is internal and not independently reviewed. The section of Volume I that carries out this descent assumes that 2 splits completely in K; the three steps used here (the auxiliary primes, prop:split, the norm) do not involve 2, and this reading has not been reviewed. Tested at 25 fields, 5 of them real, up to a truncation bound (ARITH-HECKE-WATKINS-RAISES-WEIGHT-ONE-TEST). At prime level two such forms are Proposition 14 of Kedlaya-Medvedovsky for imaginary quadratic fields and a theorem of Taylor in general, as quoted in HECKE_COTANGENT_DIRECTIONS.md; no novelty is claimed. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-EXPONENT-POSITIVE
+
+[The congruence exponent after transvection raises is positive, and E\[2\] occurs at the base level](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Then (H-low) holds: E[2] occurs in S_2(Gamma_0(N)) for the base level N=N'/prod Q. The quotient PT of the 2-adic Hecke block of level N' on the forms new at Q with U_q=a_q(E) has dim PT/2PT>=2. So PT is not Z2, eps_E>=1 and v2(m_E)>=1+sum over Q of (1+v2(n_q))>=2t+1. The two forms are h_i=prod over r in Q and R of (1+V_r) applied to the forms g_i of ARITH-HECKE-WATKINS-RAISES-TWO-FORMS; modulo 2 they are fixed by every U_r because c_r=0, T_2 exchanges them, and f_E=h_1+h_2. Rests on Theorem C and the signed exact pairs of Volume I (internal), and for real K on the real case of the two forms.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof: stabilisation of the two forms, the perfect coefficient pairing, and PT=T/(U_q-a_q(E)) from the corollary on signed pairs. (H-low) is proved from g_1 stabilised at R and does not use the degree theorem. Consistent with the nine computed blocks (rank PT = 4, 6, 2, 4, 2, 8, 4, 4, 2, with special fibre of dimension equal to the rank) and with P4, O5 and P6 of the survey. At t=0 and prime level the statement PT not Z2 is the theorem of Calegari and Emerton. No novelty is claimed. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-BASE-PRIMES
+
+[The base-prime bound: eps_E >= k for complex K and eps_E >= k+1 for real K](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** E/Q of odd squarefree conductor N', Gal(Q(E[2])/Q)=S3, cubic field K of odd discriminant; n_p=v_p(Delta_E); P, Q, R the bad primes with n_p odd, with transvection Frobenius on E[2], with trivial Frobenius; k, t, r their numbers; s=dim Sel_2(K3)=r1+r2+h2. Let P'=P if disc K>0, and P without one chosen prime if disc K<0. Then PT is free over Z2[C_2^{P'}] acting by the U_p, p in P'; its rank is divisible by 2^|P'| and at least 2^(|P'|+1). Hence eps_E>=k for complex K and eps_E>=k+1 for real K, so v2(m_E)>=beta_E+k, respectively beta_E+k+1; at t=r=0 this reads v2(m_E)>=omega(N') and omega(N')+1. The primes of R add nothing to this bound. For complex K it is attained (eps_E=k at five computed blocks), so the sign at the omitted prime cannot be added in general.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Step 1: the residual sign criterion of Volume I at each sublevel, with an auxiliary prime l=3 mod 4 at which Frobenius has order three and (d/l)=1 for all products d of primes of Q and P'; for disc K<0 such l has (p0/l)=-1 at the omitted prime, which is why one prime is omitted. Steps 2 and 3: the proof of the corollary on the added signs (ARITH-HECKE-ADDED-SIGN-LATTICE) with the group enlarged by the W_p, p in P'. That corollary states the enlarged version only for image A5 at prime base level. Its proof allows original involutions at primes forced new in the exact sequence (OP); the induction is repeated here with the larger group. This reading of an internal proof has not been reviewed. Then the congruence ideal moves by 2^|P'| across (U_p-a_p(E)) by the lemma on exact pairs, and the quotient is not Z2 by the two forms. Tests: prediction P6 of the survey fails in none of 513 distinct classes, 95 of them with real K, and both bounds are attained for every k that occurs; at six conductors with real K the rank of PT is divisible by 2^k and at least 2^(k+1) and its congruence length is at least k+1 (ARITH-HECKE-WATKINS-RAISES-REAL-BLOCKS). The bound omega(N)-1 of Dummigan and Krishnamoorthy, as quoted by Bhakta-Krishnamoorthy-Pasupulati, is weaker by one or two at t=r=0; their paper was not read, and no novelty is claimed. No independent review.
+
+### ARITH-HECKE-WATKINS-RAISES-WEIGHT-ONE-TEST
+
+[The two weight-one series lie in the weight-two cusp lattice modulo 2 at 25 cubic discriminants, to a truncation bound](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** For the 20 non-Galois cubic fields of odd squarefree discriminant -600<D<0 in which 2 is not inert, and the 5 such fields with 0<D<1300 (D=229, 469, 733, 1101, 1229): the first B=2*floor(psi(|D|)/6)+20 coefficients of phi(q) and of phi(q^2) agree with those of reductions modulo 2 of elements of S_2(Gamma_0(|D|);Z). The control phi(q^w), w the least odd prime not dividing D, does not, at any of the 25 fields. This is agreement to a truncation bound: it does not prove ARITH-HECKE-WATKINS-RAISES-TWO-FORMS for any field, and says nothing about other fields.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice in six seconds. The prediction and the control were written in the script header before the first run, and the first run is the one recorded. The lattice is the saturation (matrixqz) of the coefficient matrix of mfinit([|D|,2],1) beyond the Sturm bound. For D<0 the statement is proved by theta series and the test guards against an error; for D>0 it is the only numerical test of the derivation from Wiese's theorem and the internal descent. No independent replay.
+
+### ARITH-HECKE-WATKINS-RAISES-REAL-BLOCKS
+
+[Rank and congruence length of the sign-fixed new quotient at six conductors with a real cubic field](arithmetic/HECKE_WATKINS_TRANSVECTION_RAISES.md)
+
+**Exact scope:** For the curves [1,0,0,-2,-1], [1,-1,1,-12,18], [1,0,1,-7,-7], [1,1,1,-5,-6], [1,1,1,-12,0], [1,1,0,-7,4] of conductors 229, 469=7*67, 1101=3*367, 2089, 3687=3*1229 and 5685=3*5*379, whose cubic fields are real of discriminants 229, 469, 1101, 2089, 1229, 5685 (k=1, 2, 2, 1, 1, 3; one transvection prime at 3687, none elsewhere; no prime of R): the quotient PT has rank 4, 12, 8, 18, 4, 16, divisible by 2^k and at least 2^(k+1); its congruence length eps_E is 3, 5, 3, 2, 2, 4, at least k+1 with equality at 1101, 2089, 3687 and 5685; the block at the base level has rank 4, 12, 8, 18, 8, 16, divisible by 2^k and at least 2^(k+1); and the congruence length in the full block equals beta_E+eps_E (3, 5, 3, 2, 3+2, 4) and v2(ellmoddegree). Nothing is claimed for other curves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice in 18 minutes, with the functions of watkins_raises_blocks.gp. Predictions R1-R4 were written in the script header before the first run. A first attempt computed nothing, because the functions were not loaded (a change of parisize aborts a read); the recorded run is the first that computed a block. Known beforehand: v2(ellmoddegree) of the six curves from the survey, and four of them were chosen with v2-beta_E=k+1, so R1 was expected given R4 and an odd Manin constant. No rank of a block with real K had been computed; R2 and R3 are the new tests of freeness over the group ring of all k base signs. Six curves only, one of them with a transvection prime, none with a prime of R. No independent replay.
+
 ### ARITH-HECKE-RADO-SELMER
 
 [The Rado graph on every transposition prime at 431](arithmetic/HECKE_RADO_VALUES.md)
@@ -115354,6 +116495,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. No local replay of the imported Lean theorem or the example point counts. No independent or external review.
 
+### ARITH-LOMBARDO-VERZOBIO
+
+[The local–global conjecture of Lombardo and Verzobio for abelian surfaces](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For [K:Q]≤d and ℓ>B(d), a strong counterexample to the local–global principle for degree-ℓ isogenies of abelian surfaces is geometrically a CM elliptic square whenever at least one place of K above ℓ has odd absolute ramification index. Thus Conjecture 2.2 holds for each fixed K, without conditions on auxiliary fields. No claim for weak counterexamples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-NONCM-EIGENVALUE
+
+[A simultaneous nonsplit element over every bounded extension](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For an abelian surface without geometric CM factors over [K:Q]≤d, every subgroup of the residual image of index ≤m contains an element without an F_ℓ-eigenvalue at every prime ℓ>B(md), even at ramified primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-QUARTIC-CRITERION
+
+[An exact test for simple quartic CM counterexamples](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For geometrically simple abelian surfaces with quartic endomorphism field E over [K:Q]≤d and ℓ>B(d), strong failure is equivalent to E cyclic quartic, K∩E=Q, ℓ split completely in E, and either ℓ=1 mod 8 with √ℓ in K or ℓ=5 mod 8 with K(√ℓ)=KE⁺.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
+### ARITH-LV-EVEN-DEGREE-EXAMPLES
+
+[One simple Jacobian gives strong counterexamples in every even degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For every prime ℓ=1 mod 40 over Q(√ℓ) and every prime ℓ=21 mod 40 over Q(√(5ℓ)), Jac(y²=x⁵−1) is geometrically simple and gives a strong counterexample. The first family persists over fields of every prescribed even degree. No large-prime threshold is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof independent of the uniformity input. Direct finite field counts and polynomial identities in the text. No external review or formalization.
+
+### ARITH-LV-EXACT-DEGREE
+
+[Degree uniformity for strong local–global failures holds exactly in odd degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
+
+**Exact scope:** For abelian surfaces over all number fields of one exact degree d, a common cutoff after which strong counterexamples must be geometric CM elliptic squares exists if and only if d is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
+
 ### ARITH-K3-UNIFORM-IMAGE
 
 [Uniform residual and adelic images for rank-one K3 surfaces](arithmetic/K3_UNIFORM_IMAGE.md)
@@ -115697,76 +116908,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof using the project 01 endomorphism-ring input. No local replay of that input or independent review of the extension.
-
-### ARITH-LOMBARDO-VERZOBIO
-
-[The local–global conjecture of Lombardo and Verzobio for abelian surfaces](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
-
-**Exact scope:** For [K:Q]≤d and ℓ>B(d), a strong counterexample to the local–global principle for degree-ℓ isogenies of abelian surfaces is geometrically a CM elliptic square whenever at least one place of K above ℓ has odd absolute ramification index. Thus Conjecture 2.2 holds for each fixed K, without conditions on auxiliary fields. No claim for weak counterexamples.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
-
-### ARITH-LV-NONCM-EIGENVALUE
-
-[A simultaneous nonsplit element over every bounded extension](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
-
-**Exact scope:** For an abelian surface without geometric CM factors over [K:Q]≤d, every subgroup of the residual image of index ≤m contains an element without an F_ℓ-eigenvalue at every prime ℓ>B(md), even at ramified primes.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
-
-### ARITH-LV-QUARTIC-CRITERION
-
-[An exact test for simple quartic CM counterexamples](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
-
-**Exact scope:** For geometrically simple abelian surfaces with quartic endomorphism field E over [K:Q]≤d and ℓ>B(d), strong failure is equivalent to E cyclic quartic, K∩E=Q, ℓ split completely in E, and either ℓ=1 mod 8 with √ℓ in K or ℓ=5 mod 8 with K(√ℓ)=KE⁺.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
-
-### ARITH-LV-EVEN-DEGREE-EXAMPLES
-
-[One simple Jacobian gives strong counterexamples in every even degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
-
-**Exact scope:** For every prime ℓ=1 mod 40 over Q(√ℓ) and every prime ℓ=21 mod 40 over Q(√(5ℓ)), Jac(y²=x⁵−1) is geometrically simple and gives a strong counterexample. The first family persists over fields of every prescribed even degree. No large-prime threshold is needed.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof independent of the uniformity input. Direct finite field counts and polynomial identities in the text. No external review or formalization.
-
-### ARITH-LV-EXACT-DEGREE
-
-[Degree uniformity for strong local–global failures holds exactly in odd degree](arithmetic/ABELIAN_SURFACE_LOCAL_GLOBAL.md)
-
-**Exact scope:** For abelian surfaces over all number fields of one exact degree d, a common cutoff after which strong counterexamples must be geometric CM elliptic squares exists if and only if d is odd.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument. No local replay of the external uniform endomorphism theorem. No independent or external review.
 
 ### ARITH-HECKE-UNIFORM-SELMER-HEIGHT
 
@@ -116666,62 +117807,6 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deduction using the cited inputs. No independent review, formal verification or local replay of project 01.
 
-### ARITH-SERRE-TORIC-RANK
-
-[Exact toric exclusion at semistable places including those above p](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-
-**Exact scope:** For the large-prime threefold alternative over bounded-degree fields, toric rank minus geometric component p-rank must be zero or three in the tensor case. In ranks one and two only primes dividing the first Smith entry survive, including at the residual place.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
-
-### ARITH-SERRE-MODULAR-FACTOR
-
-[A weight-two modular form for the normalized tensor factor](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-
-**Exact scope:** Over Q in the large-prime tensor alternative the two-space has cyclotomic determinant and a weight-two lift of trivial character and level N(u)pᵇ dividing the conductor of A, b≤2. At semistable p, ranks zero and three give Serre weights 2 and p+1 respectively.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
-
-### ARITH-SERRE-TAME-DESCENT
-
-[The same orthogonal inertia orders at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-
-**Exact scope:** For the large-prime threefold tensor alternative with p>30d+1, the cyclic inertia image on W above p has order in {1,2,3,4,5,6,7,8,12} and the reduction-type tests use a two-dimensional auxiliary descent spectrum.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
-
-### ARITH-SERRE-ONE-SMALL-ADDITIVE
-
-[Uniform residual images with one additive prime below 127](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-
-**Exact scope:** For full Mumford–Tate abelian threefolds over Q semistable outside at most one prime q<127, the mod-p image is GSp₆(F_p) for p above an absolute existence bound. No restriction on semistable bad primes.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof. Internal CPython 3.12.3 cross-check of 34 order pairs, 29 spectra and boundary primes through 127. The checker does not verify the arithmetic geometry or give an effective uniform cutoff.
-
 ### ARITH-HECKE-WATKINS-ADDITIVE
 
 [Watkins for every quadratic twist of a semistable curve with the stated preprint inputs](arithmetic/HECKE_WATKINS_ADDITIVE.md)
@@ -116834,6 +117919,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Neither existence of the chart and comparison nor the numerical target is asserted in the remaining types.
 
+### ARITH-SERRE-TORIC-RANK
+
+[Exact toric exclusion at semistable places including those above p](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+
+**Exact scope:** For the large-prime threefold alternative over bounded-degree fields, toric rank minus geometric component p-rank must be zero or three in the tensor case. In ranks one and two only primes dividing the first Smith entry survive, including at the residual place.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
+
+### ARITH-SERRE-MODULAR-FACTOR
+
+[A weight-two modular form for the normalized tensor factor](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+
+**Exact scope:** Over Q in the large-prime tensor alternative the two-space has cyclotomic determinant and a weight-two lift of trivial character and level N(u)pᵇ dividing the conductor of A, b≤2. At semistable p, ranks zero and three give Serre weights 2 and p+1 respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
+
+### ARITH-SERRE-TAME-DESCENT
+
+[The same orthogonal inertia orders at the residual prime](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+
+**Exact scope:** For the large-prime threefold tensor alternative with p>30d+1, the cyclic inertia image on W above p has order in {1,2,3,4,5,6,7,8,12} and the reduction-type tests use a two-dimensional auxiliary descent spectrum.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using the threefold alternative and the cited inputs. No independent review.
+
+### ARITH-SERRE-ONE-SMALL-ADDITIVE
+
+[Uniform residual images with one additive prime below 127](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+
+**Exact scope:** For full Mumford–Tate abelian threefolds over Q semistable outside at most one prime q<127, the mod-p image is GSp₆(F_p) for p above an absolute existence bound. No restriction on semistable bad primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal CPython 3.12.3 cross-check of 34 order pairs, 29 spectra and boundary primes through 127. The checker does not verify the arithmetic geometry or give an effective uniform cutoff.
+
 ### ARITH-HECKE-KUMMER-431-ZERO-REGIONS
 
 [Full precision on unit and ramified regions of the zero Brauer diagonal](arithmetic/HECKE_KUMMER_ZERO.md)
@@ -116903,66 +118044,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal argument and Python 3.12.3 replay. Five finite cores, one-point intersections, orbit connections, direction derivatives, six seed reductions and boundary arithmetic. The checker does not verify the local-to-global argument.
-
-### ARITH-ZHENG-VOLUME-CRITERION
-
-[The exact odd-prime obstruction on every power of S(−3) and the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
-
-**Exact scope:** For rational square-cover fibres with full primitive SO, including m² ≡ 4 mod 35, at every odd ℓ the integral Tate cycle cokernels over any fixed number field on all powers have common annihilator equal to the attainable volume coefficient ideal on the 21st power. The same holds for Betti Hodge classes over Z[1/2]. Below 21 factors there is no obstruction. The residual finite-group invariants can be strictly larger.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written deduction from the group and lattice inputs. The existing ZQ1 checker was rerun internally on CPython 3.12.3. It tests the two Frobenius polynomials and separation, not the integral theorem. Independent review pending.
-
-### ARITH-ZHENG-INTEGRAL-POWERS
-
-[Uniform integral Hodge and Tate classes on all powers of the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
-
-**Exact scope:** Assuming algebraicity of the geometric generic volume (D), one M>0 kills all Hodge cycle cokernels over Z[1/2] and all odd-adic Tate cycle cokernels for every power of every rational square-cover fibre with full primitive SO. Cycles over Q suffice even over number fields. The prime support of 2M works for S(−3) and the entire certified square subfamily.
-
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** EXT-ZHENG-GENERIC-VOLUME (open).
-
-**Conditional assumptions:** EXT-ZHENG-GENERIC-VOLUME.
-
-**Verification limits:** Conditional only on (D) beyond the established inputs. Reviewed the relative statement and the reduction to the generic determinant. No numerical multiplier, independent review or validation of the Dwork comparison.
-
-### ARITH-ZHENG-UNIFORM-CORRESPONDENCES
-
-[A uniform cycle multiple for Hodge isometries between linked square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
-
-**Exact scope:** For linked rational square-cover fibres with full primitive SO, the primitive rational Hodge isometries exist. One positive integer B makes each Bf the primitive block of an integral correspondence over Q, uniformly over pairs.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written deduction using uniform image including the fixed-prime depths, the bounded Hodge locus and Buskin. No determinant cycle hypothesis. Independent review pending.
-
-### ARITH-ZHENG-INTEGRAL-PRODUCTS
-
-[One exceptional prime set for arbitrary mixed products of square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
-
-**Exact scope:** Under (D) all finite products of rational square-cover fibres with full primitive SO, including repetitions, have Hodge cycle surjectivity over Z[1/(2MB)] and integral Tate surjectivity at every ℓ not dividing 2MB, over every number field using cycles over Q. For unrelated distinct members the support of 2M suffices.
-
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** EXT-ZHENG-GENERIC-VOLUME (open).
-
-**Conditional assumptions:** EXT-ZHENG-GENERIC-VOLUME.
-
-**Verification limits:** Conditional on (D), with the internal uniform image input for linked pairs. No bound asserted on the exponent of the excluded mixed cokernels. Independent review pending.
 
 ### ARITH-SERRE-FROBENIUS-ORDERS
 
@@ -117420,6 +118501,66 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 replay of the finite inputs and written argument.
 
+### ARITH-ZHENG-VOLUME-CRITERION
+
+[The exact odd-prime obstruction on every power of S(−3) and the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** For rational square-cover fibres with full primitive SO, including m² ≡ 4 mod 35, at every odd ℓ the integral Tate cycle cokernels over any fixed number field on all powers have common annihilator equal to the attainable volume coefficient ideal on the 21st power. The same holds for Betti Hodge classes over Z[1/2]. Below 21 factors there is no obstruction. The residual finite-group invariants can be strictly larger.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the group and lattice inputs. The existing ZQ1 checker was rerun internally on CPython 3.12.3. It tests the two Frobenius polynomials and separation, not the integral theorem. Independent review pending.
+
+### ARITH-ZHENG-INTEGRAL-POWERS
+
+[Uniform integral Hodge and Tate classes on all powers of the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** Assuming algebraicity of the geometric generic volume (D), one M>0 kills all Hodge cycle cokernels over Z[1/2] and all odd-adic Tate cycle cokernels for every power of every rational square-cover fibre with full primitive SO. Cycles over Q suffice even over number fields. The prime support of 2M works for S(−3) and the entire certified square subfamily.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ZHENG-GENERIC-VOLUME (open).
+
+**Conditional assumptions:** EXT-ZHENG-GENERIC-VOLUME.
+
+**Verification limits:** Conditional only on (D) beyond the established inputs. Reviewed the relative statement and the reduction to the generic determinant. No numerical multiplier, independent review or validation of the Dwork comparison.
+
+### ARITH-ZHENG-UNIFORM-CORRESPONDENCES
+
+[A uniform cycle multiple for Hodge isometries between linked square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** For linked rational square-cover fibres with full primitive SO, the primitive rational Hodge isometries exist. One positive integer B makes each Bf the primitive block of an integral correspondence over Q, uniformly over pairs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using uniform image including the fixed-prime depths, the bounded Hodge locus and Buskin. No determinant cycle hypothesis. Independent review pending.
+
+### ARITH-ZHENG-INTEGRAL-PRODUCTS
+
+[One exceptional prime set for arbitrary mixed products of square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** Under (D) all finite products of rational square-cover fibres with full primitive SO, including repetitions, have Hodge cycle surjectivity over Z[1/(2MB)] and integral Tate surjectivity at every ℓ not dividing 2MB, over every number field using cycles over Q. For unrelated distinct members the support of 2M suffices.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-ZHENG-GENERIC-VOLUME (open).
+
+**Conditional assumptions:** EXT-ZHENG-GENERIC-VOLUME.
+
+**Verification limits:** Conditional on (D), with the internal uniform image input for linked pairs. No bound asserted on the exponent of the excluded mixed cokernels. Independent review pending.
+
 ### ARITH-ZHENG-MIXED-INDIVIDUAL
 
 [Full primitive Hodge groups in both Zheng pencils at t ≡ −3 mod 65](arithmetic/ZHENG_MIXED.md)
@@ -117637,48 +118778,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written deduction from the abelian-motive input, rational Clifford calculation and absolute Hodge comparison. No use of the orbit bound. Independent review pending.
-
-### ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT
-
-[A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
-
-**Exact scope:** For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
-
-### ARITH-LONG-FOUR-CHARACTER-CEILING
-
-[A rank-five ceiling and rigidity for Long’s four characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
-
-**Exact scope:** For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
-
-### ARITH-LONG-OCTIC-RIGIDITY
-
-[Uniqueness of the hyperelliptic cube and a genus-one base change obstruction](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
-
-**Exact scope:** For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
 
 ### ARITH-HECKE-WATKINS-DYADIC-TRIPLES
 
@@ -118582,6 +119681,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Combines the rational two-torsion proof with the conditional transitive estimate. No new BSD assumption. No independent review, formal verification or independent replay.
 
+### ARITH-LONG-SMALL-ELLIPTIC-QUOTIENT
+
+[A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For a smooth projective geometrically connected curve of genus g=2 or 3 over Q with Jacobian Q-isogenous to E^g, E:y²=x(x−120)(x+8), a Q-involution has genus-one quotient. The quotient need not have a specified rational point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
+### ARITH-LONG-FOUR-CHARACTER-CEILING
+
+[A rank-five ceiling and rigidity for Long’s four characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For E:y²=x(x−120)(x+8) and a biquadratic cover of the rational line over Q defined by disjoint branch pairs, assume the four twist characters are geometrically nonconstant of genera at most two. The generic Q-rank is at most five. In genera 2,1,2,1 equality forces Long’s family and sign −1. With four sextics and two full contributions a rational parameter requires rank at most four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
+### ARITH-LONG-OCTIC-RIGIDITY
+
+[Uniqueness of the hyperelliptic cube and a genus-one base change obstruction](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For the same E:y²=x(x−120)(x+8), a genus-three hyperelliptic curve over Q with Jacobian Q-isogenous to E³ is Q-isomorphic to Long’s octic C_D. For every four-point quadratic cover C_G of its line meeting the branch set in two points, E^(D) has generic rank at most five over Q(C_G). Equality forces Long’s family and sign if C_DG has a rational elliptic involution.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and local exact SageMath 10.9 replay. Standard polarization, curve and reduction facts are not individually expanded in the graph. Independent mathematical review remains pending.
+
 ### ARITH-HECKE-KUMMER-431-SHARED-PARTS
 
 [Full Kummer factors with a positive density of next primes after each fixed admissible list](arithmetic/HECKE_KUMMER_ESCAPE.md)
@@ -118651,6 +119792,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument. The GP 2.15.4 replay checks only graph identities and discriminants. The underlying uniform templates were replayed. Independent verification remains open.
+
+### ARITH-HECKE-UNIFORM-MARKED-LIFT
+
+[Uniform loss for a prescribed torsion map of elliptic curves](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For [K:Q]≤d and any equivariant f:E[n]→A[n], let t be its order modulo actual K-homomorphisms. Then t²≤(ad)^a, a=ack(6,11), even with common simple factors. At a divisor m of n the restriction lifts exactly when m divides n/t.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Pineda Montoya v1 §4 and the imported ground-field surface theorem. The change-of-basis ratios for the two trace conventions agree. No local Lean replay.
+
+### ARITH-HECKE-UNIFORM-ODD-ISOGENY
+
+[Uniform detection of odd-degree isogeny by Selmer near-companionship](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For elliptic curves over [K:Q]≤d and h≥b=floor(log_4((ad)^a)), a=ack(6,11), 2^h-Selmer near-companionship is equivalent to an odd-degree K-isogeny. Every Galois marking at 2^(h+1) lifts on 2^(h+1−b) by such an isogeny. No image restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof independent of the one-size argument. Uses the unrestricted near-companion criterion and uniform loss of level. No optimality claim.
+
+### ARITH-HECKE-LAST-PAIRING-VARIATION
+
+[Last pairing variation after fixing the earlier Selmer layers](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** In the simultaneous split-prime construction for two elliptic curves over a number field, fix j<h. If at step j one inertia model contains arbitrarily many vectors with all their coordinate columns independent and the other takes values on one line, the absolute 2^h-Selmer log-size difference is unbounded on the common twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The internal CPython 3.12.3 check covers 4096 pairs of alternating blocks with two fixed independent pairs and q=1. The repeated choices and number-field argument require review.
+
+### ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES
+
+[One two-power Selmer size detects the next division level without image restrictions](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+
+**Exact scope:** For elliptic curves over any number field and any fixed h≥1, bounded absolute differences of log₂ orders of the 2^h-Selmer groups over all common quadratic twists, near-companionship at 2^h and Galois isomorphism at 2^(h+1) are equivalent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal CPython 3.12.3 controls on 46 pair algebras with matching invertibility and on the last rank change supplement the argument. Independent review of the simultaneous constructions, the two radicals and scalar continuation is open.
 
 ### ARITH-HECKE-KUMMER-431-POSITIVE-DENSITY
 
@@ -118763,62 +119960,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument using inertia at 61, two maps of degree O(ℓ) after choosing small coefficients, and the product formula. The finite template checks do not verify the collision argument. Independent review remains open.
-
-### ARITH-HECKE-UNIFORM-MARKED-LIFT
-
-[Uniform loss for a prescribed torsion map of elliptic curves](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
-
-**Exact scope:** For [K:Q]≤d and any equivariant f:E[n]→A[n], let t be its order modulo actual K-homomorphisms. Then t²≤(ad)^a, a=ack(6,11), even with common simple factors. At a divisor m of n the restriction lifts exactly when m divides n/t.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof using Pineda Montoya v1 §4 and the imported ground-field surface theorem. The change-of-basis ratios for the two trace conventions agree. No local Lean replay.
-
-### ARITH-HECKE-UNIFORM-ODD-ISOGENY
-
-[Uniform detection of odd-degree isogeny by Selmer near-companionship](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
-
-**Exact scope:** For elliptic curves over [K:Q]≤d and h≥b=floor(log_4((ad)^a)), a=ack(6,11), 2^h-Selmer near-companionship is equivalent to an odd-degree K-isogeny. Every Galois marking at 2^(h+1) lifts on 2^(h+1−b) by such an isogeny. No image restriction.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof independent of the one-size argument. Uses the unrestricted near-companion criterion and uniform loss of level. No optimality claim.
-
-### ARITH-HECKE-LAST-PAIRING-VARIATION
-
-[Last pairing variation after fixing the earlier Selmer layers](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
-
-**Exact scope:** In the simultaneous split-prime construction for two elliptic curves over a number field, fix j<h. If at step j one inertia model contains arbitrarily many vectors with all their coordinate columns independent and the other takes values on one line, the absolute 2^h-Selmer log-size difference is unbounded on the common twists.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof. The internal CPython 3.12.3 check covers 4096 pairs of alternating blocks with two fixed independent pairs and q=1. The repeated choices and number-field argument require review.
-
-### ARITH-HECKE-ALL-SINGLE-HEIGHT-SELMER-SIZES
-
-[One two-power Selmer size detects the next division level without image restrictions](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
-
-**Exact scope:** For elliptic curves over any number field and any fixed h≥1, bounded absolute differences of log₂ orders of the 2^h-Selmer groups over all common quadratic twists, near-companionship at 2^h and Galois isomorphism at 2^(h+1) are equivalent.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof. Internal CPython 3.12.3 controls on 46 pair algebras with matching invertibility and on the last rank change supplement the argument. Independent review of the simultaneous constructions, the two radicals and scalar continuation is open.
 
 ### ARITH-LONG-DISJOINT-EVEN-QUARTICS
 
@@ -119022,34 +120163,6 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written conditional extension of the distinct pole argument. Includes repeated poles, changes of lift and torsion. Independent review is pending.
 
-### ARITH-LONG-CUBIC-INCIDENCE
-
-[Cubic elliptic maps on the octic with four extra branches](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
-
-**Exact scope:** For Long’s octic and the eight j-invariants of the rational isogeny class, exactly 30 disjoint geometric four-sets give a cubic map from the genus-five double cover, each with a unique pencil. No such four-set is Galois stable over Q.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
-
-### ARITH-LONG-SEXTIC-NEIGHBOURS
-
-[All-degree classification of the sextic neighbours of Long’s full characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
-
-**Exact scope:** Over Q, replacing one rational branch of a full genus-two character and allowing any multiplier gives an E factor only in the three LT6 rows up to coordinates and reflection. Optimal degrees are 2, 2, 3. The four-sextic pattern 2,1,1,1 is impossible. With a rational parameter the four-sextic generic rank is at most four, so rank five in LT1 forces Long’s family and sign −1.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
-
 ### ARITH-HECKE-THREE-SELMER-UNIT-FORMULA
 
 [Exact full three-Selmer dimensions for twists by three-adic units](arithmetic/HECKE_THREE_SELMER_DOUBLING.md)
@@ -119175,6 +120288,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal GCC 13.3.0 integer replay. Finite population only.
+
+### ARITH-LONG-CUBIC-INCIDENCE
+
+[Cubic elliptic maps on the octic with four extra branches](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** For Long’s octic and the eight j-invariants of the rational isogeny class, exactly 30 disjoint geometric four-sets give a cubic map from the genus-five double cover, each with a unique pencil. No such four-set is Galois stable over Q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
+
+### ARITH-LONG-SEXTIC-NEIGHBOURS
+
+[All-degree classification of the sextic neighbours of Long’s full characters](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
+
+**Exact scope:** Over Q, replacing one rational branch of a full genus-two character and allowing any multiplier gives an E factor only in the three LT6 rows up to coordinates and reflection. Optimal degrees are 2, 2, 3. The four-sextic pattern 2,1,1,1 is impossible. With a rational parameter the four-sextic generic rank is at most four, so rank five in LT1 forces Long’s family and sign −1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath 10.9 replay. Standard facts on curves and Jacobians are partially expanded. No independent replay, formal verification or external review.
 
 ### ARITH-LEAST-ELLIPTIC-DEGREE
 
@@ -121312,6 +122453,7 @@ Tracked obligations from the catalogue:
 | EXT-RIEMANN-EXISTENCE-NUMBER-FIELD | claim | proved / partial | Bilu--Strambi arXiv0809.0345v4 Theorems1.1 and1.2(a): a finite oriented sphere cover unramified outside a finite algebraic set is realized over C and by the same topological cover over a number field. Applied to the connected product-one tuple cover. | [arithmetic/sources/bilu-strambi-0809.0345v4.pdf](arithmetic/sources/bilu-strambi-0809.0345v4.pdf): Theorems 1.1, 1.2(a), printed pp2-3; [arithmetic/alternating_hurwitz_source_ledger.json](arithmetic/alternating_hurwitz_source_ledger.json): bilu-strambi-ret: exact imported statements and application |
 | EXT-ROSSER-SCHOENFELD-MERTENS-PRODUCT | claim | proved / partial | Theorems 7–8 bound the product of (1-1/q) over primes q<=x by its Mertens main term with relative error O(1/log x), yielding the same factor error in ratios at endpoints. | [arithmetic/sources/rosser_schoenfeld_1962.pdf](arithmetic/sources/rosser_schoenfeld_1962.pdf): Theorems 7–8, PDF p. 7 |
 | EXT-ROSSER-SCHOENFELD-THETA-1962 | claim | proved / partial | With theta(x)=sum_{p<=x}log p, theta(x)<1.01624 x for every x>0, theta(x)>0.980 x for x>=7481, and theta(x)>0.960 x for x>=1481. | [arithmetic/sources/rosser_schoenfeld_1962.pdf](arithmetic/sources/rosser_schoenfeld_1962.pdf): Theorem 9 (3.32) and the (0.980,7481) and (0.960,1481) rows of Theorem 10, printed page 71/PDF page 8 |
+| EXT-ROSSER-SCHOENFELD-THETA-THEOREM-4-1962 | claim | proved / partial | With theta(x)=sum_{p<=x} log p: x(1-1/(2 log x)) < theta(x) for x>=563, and theta(x) < x(1+1/(2 log x)) for x>1. Only these two inequalities are imported. | [arithmetic/sources/rosser_schoenfeld_1962.pdf](arithmetic/sources/rosser_schoenfeld_1962.pdf): Theorem 4, formulas (3.14) and (3.15), printed page 70/PDF page 7 |
 | EXT-ROUCHE-ROOT-COUNT | claim | proved / partial | A strict holomorphic boundary comparison with a reference function preserves the number of enclosed zeros counted with multiplicity. Applied to the actual irrational-coefficient polynomial via rational uniform coefficient-error bounds on each closed parameter segment. NIST DLMF 1.10(iv), theorem after equation1.10.10 and argument principle1.10.9. | [arithmetic/sources/dlmf-1.10-rouche.html](arithmetic/sources/dlmf-1.10-rouche.html): Section 1.10(iv), Rouche's Theorem immediately after equation 1.10.10; argument principle equation 1.10.9; [arithmetic/degree_eight_braid_word_source_ledger.json](arithmetic/degree_eight_braid_word_source_ledger.json): Exact imported theorem and application boundary |
 | EXT-ROUSE-QUATERNARY-UNIFORM-CUSP | claim | proved / partial | For primitive integral positive-definite quaternary T of Gram determinant D and level L, theta_T has genus part E and cusp coefficient bounded by O_epsilon(max(L^(5/4+epsilon) D^(1/8+epsilon),L^(3/2+epsilon)) tau(n) sqrt(n)) for every positive n, without a coprimality restriction. Also import the genus product of local densities; the real factor is derived independently in our Gram convention. | [arithmetic/sources/rouse-1802.03437v1.pdf](arithmetic/sources/rouse-1802.03437v1.pdf): Equation1 PDFp5; Theorem3 PDFp10; Section5 PDFpp15-17, general all-n bound; [arithmetic/sources/schulze-pillot-yenirce-1602.01803v6.pdf](arithmetic/sources/schulze-pillot-yenirce-1602.01803v6.pdf): Theorem12,PDFp12: all-index coefficient bound for arbitrary character and oldforms; normalized Petersson convention converted by the fixed factor stated in the canonical proof. |
 | EXT-RSTATION-DETERMINANT-RATIO-LEMMA | claim | open / partial | rStation Paper 125/v1, Lemma 2 bounds one fixed determinant, divisor and ratio-residue cell by 2(D+8A²)/d under its half-open primitive row strip. | [arithmetic/DETERMINANT_RATIO_AND_STOPPED_BOUNDARY_TESTS.md](arithmetic/DETERMINANT_RATIO_AND_STOPPED_BOUNDARY_TESTS.md): Exact transfer scope and limitations |
@@ -124081,6 +125223,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR** (mathematical; proved / discharged): For some q in Q with d_+=d_−=3 and some odd fundamental d divisible by q and prime to 431, establish (H1)–(H4) for E=[1,−1,1,−9,−8] and both raised signs. Every class of Sha(E^(d))[4] is then visible at the primitive level. The s=2 case of the opposite-sign theorem gives the stronger full two-primary group (Z/4)^2 and visibility in the Jacobian itself.
 - **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO** (mathematical; proved / discharged): (D): for an elliptic curve E of odd prime conductor N with E2 (source reference: `Q`)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. At every such point the defect equals two. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.
 - **GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS** (mathematical; open): Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].
+- **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
 - **GAP-ARITH-HECKE-RADO-PAIR-VALUATION** (mathematical; proved / discharged): For every distinct pair of odd transposition primes at 431, v2(R(D_pq)/R(D0))=2 if and only if A_pq=1, without assuming the general leading-term formula.
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS** (mathematical; open): Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?
 - **GAP-ARITH-HECKE-RADO-TWO-NONEDGES** (mathematical; conditional): Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?
@@ -124103,14 +125246,14 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-INERTIA-ANNIHILATOR** (mathematical; proved / discharged): E/Q of odd squarefree conductor N', residual image S3 and cubic two-division field K of odd discriminant D. Write n_p for the minimal discriminant valuation. At bad primes count odd n_p by k and even n_p by t or r according as residual Frobenius is a transvection (Q) or the identity (R). Put d=1 for D>0 and 0 otherwise, h2=dim Cl(K)[2], and let b count nonsplit multiplicative primes with 4 dividing n_p. For a completely split added prime p, after any subset of the other new cuts, the annihilator of the inertia ideal equals (U_p^2−1) modulo every positive power of two. This follows by supplying the minimal parameter presentation. For D<0 split at 2 the general argument uses the October 2026 Fontaine–Mazur preprint, or one can use an independent marked minimal comparison where available.
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH** (verification; open): Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.
 - **VERIFY-ARITH-HECKE-KUMMER-GLUING** (verification; open): Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.
-- **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.
-- **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION** (verification; open): Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.
-- **VERIFY-ARITH-GREENBERG-DECOMPOSITION** (verification; open): Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32** (mathematical; open): Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT** (verification; open): Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER** (verification; open): Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.
 - **VERIFY-ARITH-K3-BRAUER-GROWTH** (verification; open): Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.
 - **VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER** (verification; open): Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.
+- **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY** (verification; open): Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.
+- **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION** (verification; open): Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.
+- **VERIFY-ARITH-GREENBERG-DECOMPOSITION** (verification; open): Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.
 - **GAP-ARITH-HECKE-SHA-HIGHER-RESTRICTIONS** (mathematical; falsified): The ground-field binary graph, local labels and marked character groups alone determine all simultaneous restrictions in dimensions at least three for the integral tower.
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY** (mathematical; open): For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Both complete diagonals, infinity and one fixed set of full local factors of natural prime density one are covered. Can the omitted places also be included?
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL** (verification; open): Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.
@@ -124132,7 +125275,6 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-PERIOD-DEPENDENCE** (verification; open): Independently check the determinant sign, the unitary centre and two rulings, simultaneous determinant rank, finite torus search and valuation-one quartic obstruction.
 - **VERIFY-ARITH-K3-PERIOD-EXPONENTIALS** (verification; open): Independently review the two comparison routes and exponential input, rational constant correction, trace restriction to the distinguished block, common divisor condition and marked examples.
 - **VERIFY-ARITH-K3-MUMFORD-TATE-INDEX** (verification; open): Independently audit the order projections, labelled Breuil–Kisin specialization, Casimir tests, fixed-prime deformation argument, triality and simultaneous reciprocity for K3 surfaces of every Picard rank.
-- **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY** (mathematical; open): For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.
 - **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Review the two-isogeny Selmer descent, the ordinary and Igusa charts, the exceptional prime and parity over Q(i). Independently audit the odd sign and doubling inputs, the FM special-fibre application and the even-conductor proof.
@@ -124148,22 +125290,22 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY** (mathematical; open): Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.
 - **VERIFY-ARITH-ZHENG-QUARTIC** (verification; open): Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
-- **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
-- **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3. Review the replacement cycle proof and exponent-eight divisibilities independently.
 - **VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER** (verification; open): Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.
+- **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
+- **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
-- **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
 - **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.
+- **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX** (mathematical; open): Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE** (verification; open): Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.
+- **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER** (verification; open): Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.
 - **GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY** (mathematical; proved / discharged): Without Dedekind ERH, both 431 templates retain their full positive natural prime densities on fixed subsets supporting simultaneous full local factors with the same old regions, the real place and infinitely many common positive-rank twists. The proof uses the narrower zero-free strip and the summed rectangle estimate.
 - **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY** (verification; open): Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, two-input nonvanishing, the summed rectangle moment and simultaneous lifting from the enlarged direction orbit.
-- **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER** (verification; open): Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS** (verification; open): Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS** (verification; open): Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.
 - **VERIFY-ARITH-FLAG-EXPONENTIALS** (verification; open): Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.
@@ -124199,10 +125341,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS** (mathematical; open): Recover Watkins divisibility for split real quadratic newform quotients with coincident absolutely irreducible residual systems at even squarefree level. Formula (3) leaves an internal loss h+g before the Lie correction.
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES** (verification; open): Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY** (verification; open): Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.
-- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.
-- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.
 - **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL** (mathematical; open): At even squarefree level with 2 inert in the real quadratic coefficient field, address dyadic eigenvalue orders Z₂+2^a W(F₄), a>0, with absolutely irreducible residual representation.
 - **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS** (verification; open): Independently verify the lifting, both restricted tangent counts, the integral comparison over an unramified DVR and the applications of FM and Allen.
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL** (mathematical; open): Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR** (mathematical; open): Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO** (verification; open): Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.
@@ -124391,14 +125533,14 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT — mathematical; open.** [Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n?](arithmetic/HECKE_RADO_FAMILY.md)
 - **VERIFY-ARITH-HECKE-KUMMER-BRAUER-DEPTH — verification; open.** [Independently review the residue formula for arbitrary even n, the absence of algebraic corrections on the open, and the full local evaluation at two, 431, 61 and 8689 for the unmarked Kummer pair. Check the dual pullback, the divided pairing, the Selmer level shift and the rank-one example.](arithmetic/HECKE_KUMMER_BRAUER_DEPTH.md)
 - **VERIFY-ARITH-HECKE-KUMMER-GLUING — verification; open.** [Independently review the cup and Weil orientations, descent at even level, the two characters and the proof of optimality. Replay both sextics, the trace reconstruction and both degree-four maps with the twist sign.](arithmetic/HECKE_KUMMER_GLUING.md)
-- **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../unpublished/greenberg-complex-cubics/README.md)
-- **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION — verification; open.** [Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.](arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
-- **VERIFY-ARITH-GREENBERG-DECOMPOSITION — verification; open.** [Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.](arithmetic/GREENBERG_DECOMPOSITION.md)
 - **GAP-ARITH-HECKE-KUMMER-ORDER-32 — mathematical; open.** [Can the Kummer surface of two geometrically nonisogenous rational elliptic curves with one full residual S3 have a class of order 32 in Br/Br₁?](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT — verification; open.** [Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations.](arithmetic/HECKE_UNIFORM_KUMMER_EXPONENT.md)
 - **VERIFY-ARITH-K3-UNIFORM-BRAUER — verification; open.** [Independently audit the full lattice spin level, the two integral Siegel realizations, mixed trace projection, graph estimate and passage from quotient orders to adelic tests.](arithmetic/UNIFORM_K3_BRAUER.md)
 - **VERIFY-ARITH-K3-BRAUER-GROWTH — verification; open.** [Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.](arithmetic/K3_BRAUER_GROWTH.md)
 - **VERIFY-ARITH-K3-SIMULTANEOUS-BRAUER — verification; open.** [Independently review the K3 joint image, limiting spin intertwiners, maximal Shimura lift, classification of all minimizing subspaces, finite component counts and sharp degree budgets.](arithmetic/K3_SIMULTANEOUS_BRAUER_GROWTH.md)
+- **VERIFY-ARITH-GREENBERG-CUBIC-DENSITY — verification; open.** [Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean.](../unpublished/greenberg-complex-cubics/README.md)
+- **VERIFY-ARITH-GREENBERG-CUBIC-PROPAGATION — verification; open.** [Independently check the unit character spans, the commutator kernel, the uniform finite-layer rank bound and its specialization, the distinctness argument and the separate four exponentials application.](arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
+- **VERIFY-ARITH-GREENBERG-DECOMPOSITION — verification; open.** [Independently audit the logarithmic rank proof, simultaneous line choice, uniform torsion transfer, commutators and inertia at two, exact image and offset, both height-one cases and the residual codimension argument.](arithmetic/GREENBERG_DECOMPOSITION.md)
 - **GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY — mathematical; open.** [For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Both complete diagonals, infinity and one fixed set of full local factors of natural prime density one are covered. Can the omitted places also be included?](arithmetic/HECKE_KUMMER_DENSITY.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DIAGONAL — verification; open.** [Independently review the rescaled cubic, the translation by matched roots, formal lifts and residue orbits, the real sign change and the genus-seven argument. Replay the six twists and both witnesses.](arithmetic/HECKE_KUMMER_DIAGONAL.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-19 — verification; open.** [Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19.](arithmetic/HECKE_KUMMER_19.md)
@@ -124434,21 +125576,21 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY — mathematical; open.** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 - **VERIFY-ARITH-ZHENG-QUARTIC — verification; open.** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md)
 - **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
-- **GAP-ARITH-SERRE-ONE-ADDITIVE — mathematical; open.** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-- **VERIFY-ARITH-SERRE-TENSOR-TESTS — verification; open.** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the conditional Watkins proof, including the preprint inputs, both split comparisons, quadratic completions, divided traces, the variable principal series cusp and Hecke action on differential lattices. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER — verification; open.** [Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md)
+- **GAP-ARITH-SERRE-ONE-ADDITIVE — mathematical; open.** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
+- **VERIFY-ARITH-SERRE-TENSOR-TESTS — verification; open.** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
-- **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.](arithmetic/ABELIAN_TORSION_GROWTH.md)
 - **VERIFY-ARITH-SERRE-FROBENIUS — verification; open.** [Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.](arithmetic/ABELIAN_THREEFOLD_FROBENIUS_WEIGHTS.md)
+- **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ZHENG-MIXED — verification; open.** [Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.](arithmetic/ZHENG_MIXED.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM — verification; open.** [Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.](arithmetic/HECKE_KUMMER_UNIFORM.md)
 - **VERIFY-ARITH-ZHENG-PERIODS — verification; open.** [Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.](arithmetic/ZHENG_PERIODS.md)
 - **GOAL-ARITH-LONG-INFINITE-RANK-SIX — mathematical; open.** [Construct infinitely many distinct squareclasses d over Q with rank E^(d)(Q) at least six for E:y²=x(x−120)(x+8), or prove finiteness. The generic ceilings leave specialization jumps open.](arithmetic/LONG_TWIST_OBSTRUCTIONS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-ESCAPE — verification; open.** [Independently audit the degree-17 translation and inertia argument, the weighted prime count, both applications of Bourgain, the two stages of preimages, simultaneous returns and the boundary depth schedule. Replay the graph check.](arithmetic/HECKE_KUMMER_ESCAPE.md)
-- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY — verification; open.** [Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, two-input nonvanishing, the summed rectangle moment and simultaneous lifting from the enlarged direction orbit.](arithmetic/HECKE_KUMMER_BOUNDARY.md)
 - **VERIFY-ARITH-HECKE-ODD-ISOGENY-SELMER — verification; open.** [Independently audit the regular-trace ratio, simultaneous translation lemma, unequal residual fields, last rank variation, both kernels of the square array and lifting of the graph after the scalar step.](arithmetic/HECKE_ODD_ISOGENY_SELMER.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY — verification; open.** [Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, two-input nonvanishing, the summed rectangle moment and simultaneous lifting from the enlarged direction orbit.](arithmetic/HECKE_KUMMER_BOUNDARY.md)
 - **VERIFY-ARITH-PROJECTIVE-PERIOD-RATIOS — verification; open.** [Independently audit the simultaneous relative presentations, geometric generic fibres and descent of poles, the omitted Zheng coordinates and the group projections for the alternative Mumford–Tate input.](arithmetic/PROJECTIVE_PERIOD_RATIOS.md)
 - **VERIFY-ARITH-MIXED-HODGE-FLAGS — verification; open.** [Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags.](arithmetic/MIXED_HODGE_FLAGS.md)
 - **VERIFY-ARITH-FLAG-EXPONENTIALS — verification; open.** [Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles.](arithmetic/FLAG_EXPONENTIALS.md)
@@ -124482,10 +125624,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS — mathematical; open.** [Coincident residual systems for split quadratic coefficients.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES — verification; open.** [Review the split modular Watkins argument.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY — verification; open.** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](arithmetic/HECKE_KUMMER_DENSITY.md)
-- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
-- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL — mathematical; open.** [Watkins divisibility at a nonmaximal inert quadratic order.](arithmetic/HECKE_WATKINS_INERT.md)
 - **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS — verification; open.** [Review the inert Watkins argument and the two modularity routes.](arithmetic/HECKE_WATKINS_INERT.md)
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL — mathematical; open.** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR — mathematical; open.** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO — verification; open.** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](arithmetic/HECKE_KUMMER_TWISTS.md)

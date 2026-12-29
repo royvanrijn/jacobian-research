@@ -1,0 +1,117 @@
+\section{The computations}\label{sec:computations}
+
+The proofs use exact computations at the places named in the text. All of
+them were run with PARI/GP, version 2.15.4, in integer, rational or modular
+arithmetic. No theorem, proposition, lemma or corollary of this paper rests
+on floating-point arithmetic. The floating-point numbers and the
+proportions that are quoted, in Table \ref{tab:X}, in the remarks after
+Propositions \ref{prop:certificate} and \ref{prop:X} and at the end of
+Section \ref{sec:orders}, are illustrations and are not used in a proof. The
+program and its output form the electronic supplement. The output labels
+each check, and the labels are given in brackets below.
+
+\paragraph{The certificate of Proposition \ref{prop:certificate}
+\textup{[T2, T6, T8]}.}
+For each integer $24\le D\le99$ and each $k\le16$ the program computes the
+integer $\tr W_m^k$ at the $k+2$ orders $16\le m\le17+k$ and interpolates
+the polynomial of degree at most $k+1$ through these values. By Lemma
+\ref{lem:traces} this polynomial is $(m+1)\,\pi_k(m)$. As a control the
+program tests that it is divisible by $m+1$ and that it gives the trace at
+every other order $m\le60$ and at $m=200,201,1000$. These are $1216$
+polynomials. The numbers $\ell_{k,j}$, $\mu_k$ and $\eta_k$ for $k\le16$ are
+then rational numbers. The square roots enter only through the rational
+bounds $\bar a$, $\bar e_1$, $\bar\eps$. The tails over $k\ge17$ are
+rational functions of $\bar a$, $R$ and $\rhos$. So the upper bounds for
+the eight sums, and the numbers $\sigma$, $\kappa$, $v_1$, $v_2$, $v_3$
+formed from them, are rational, and the program tests
+$\bar a/\rhos<1$, the conditions \eqref{eq:cond},
+$\frac{1-\kappa}2>\frac1{201}$ and \eqref{eq:margin} for each $D$ by
+itself. The margin is $0.0129776$ at $D=24$ and $0.0332389$ at $D=25$, up
+to rounding in the last digit, and it increases with $D$ up to $D=99$. The
+inequality $e^{14/93}<50/43$ and the value of
+$\varrho-(1+R)/201$ are tested with rational numbers as well.
+
+\paragraph{The number $X$ of Proposition \ref{prop:X} \textup{[S4]}.}
+The chain of constants of Section \ref{sec:circles} is evaluated at the
+pairs $(105,4)$, $(65,30)$ and $(63,200)$ in rational arithmetic, as
+described in the proof of the proposition: with rational upper bounds for
+$a$, $e_1$ and $\eps$, with the bound for the exponential function stated
+there, and with every intermediate result rounded up to $30$ decimals. The
+five conditions \eqref{eq:Xcond} are tested on the upper bounds.
+
+\paragraph{One prime for each order, Corollary \ref{cor:orders}
+\textup{[P4]}.}
+For each $2\le m\le200$ the program holds a prime $p>m+2$. For every
+residue $D_0=1,\dots,p-1$ it forms the coefficients
+$\binom{m+1}k(q_m)_k$ and $\binom{m+2}k(q_{m+1})_k$ modulo $p$ and tests
+that the two polynomials are coprime in $\FF_p[c]$. The largest of these
+primes is $3121$. At $m=1$ it tests the seven residues modulo $7$. As a
+control it also finds the greatest common divisor $c^2$ at $D_0=0$ for
+$m\ge2$, in agreement with Theorem \ref{thm:lowest}.
+
+\paragraph{Top degrees up to ten, Corollaries \ref{cor:D23} and
+\ref{cor:D10} \textup{[B2, D1, E1, F1, G1]}.}
+For $D=2,3$ and every $m\le300$ the program finds a prime in the interval
+\eqref{eq:window}, or a prime $l$ modulo which $P_m$ and $P_{m+1}$ are
+coprime; the orders without a prime in the interval are all at most $6$.
+For $4\le D\le10$ it forms $\bb$ and $\tg$ with $m$ as an indeterminate. It
+tests their degrees and leading coefficients, computes their resultant in
+$c$, a polynomial in $m$ of degree $7$, $14$, $23$, $34$, $47$, $62$, $79$
+for $D=4,\dots,10$, and tests that after the substitution $m\to m+1$ all
+coefficients of the resultant have the same sign. It tests the inequality
+$\bigl((D-1)m+D+1\bigr)^{3D-4}>\hat\bb(m)\,B^{D-2}$ for all $m\ge1$ in the
+same way, through the signs of the coefficients of the difference of the
+two sides after the substitution $m\to m+1$. It counts the primes in the
+interval
+\eqref{eq:window} for every $m<25000$; the count is below $3D-4$ only at
+orders $m\le223$. And for $2\le D\le10$ and every $m\le250$ it tests that
+$P_m$ and $P_{m+1}$ are coprime modulo the prime $1000003$.
+
+\paragraph{The coprimality of $\bb$ and $\tg$, Corollary \ref{cor:coprime}
+\textup{[M2]}.}
+For each $4\le D\le23$ the program computes the exponents $t_p(i)$ for all
+primes $p<D^2$ and $i\in J_D$ from the definitions \eqref{eq:T0} and
+\eqref{eq:Ti}. It chooses a set $\mathcal H$ of $|J_D|-1$ primes by a
+local search; any such set is admissible in Corollary \ref{cor:freeshift}.
+It lists all divisors of the integers $Q^{\mathcal H}_a$, between $13856$
+divisors for $D=13$ and $14434816$ for $D=23$, discards those above the
+bound of Proposition \ref{prop:product}, which has between $32$ and $98$
+digits for $13\le D\le23$, and tests \eqref{eq:divcond} at every shift for
+the orders that remain. At the nine pairs $(D,m)$ that pass it computes
+the greatest common divisor of $\bb$ and $\tg$ in $\QQ[c]$.
+
+\paragraph{Counts of primes, Corollaries \ref{cor:D1112} and
+\ref{cor:D1323} \textup{[L4, N2]}.}
+For $D=11,12$ the program counts the primes in the interval
+\eqref{eq:window} at every order $m<25000$. The count is below $4D-6$ only
+at orders up to $320$ and $386$. For every $m\le400$ it tests that $P_m$
+and $P_{m+1}$ are coprime modulo the prime $1000003$. For $13\le D\le23$ it
+computes $M_0$, which is $36868$ for $D=13$ and $442945612$ for $D=23$,
+covers the orders from $20000$ to $M_0$ by between $17$ and $466$ blocks as
+described in the proof of Corollary \ref{cor:D1323}, counts the primes at
+every order $m<20000$, and tests the coprimality modulo $1000003$ at every
+order $m\le m_s(D)$.
+
+\paragraph{Controls and second implementations.}
+The program also tests, in finite ranges, identities that are proved in the
+text: the contiguous relations, Lemma \ref{lem:shift}, the identity
+\eqref{eq:identity}, Lemma \ref{lem:casoratian}, Lemma
+\ref{lem:closedform}, Theorem \ref{thm:lowest} for $m\le30$ and the
+determinant formula of Lemma \ref{lem:tridiagonal}. It contains negative
+controls, among them the failure of \eqref{eq:margin} at $D=24$ with
+$m_0=60$ and an upper bound for $X(62,200)$ that is not below $1$. No proof
+uses these parts. The whole program runs in about a quarter of an hour on a
+laptop.
+
+The certificate of Proposition \ref{prop:certificate} and the bounds for
+$X$ were programmed a second time, without sight of the first program: the
+certificate in PARI/GP, with the traces from products of the tridiagonal
+matrix with unit vectors, with interpolation at other orders, and with a
+comparison against the closed-walk formula of the proof of Lemma
+\ref{lem:traces} evaluated with $j$, $m$ and $D$ as indeterminates; the
+certificate at five top degrees and the bounds for $X$ in Python with exact
+fractions. The second programs reproduce the margins and the three bounds
+for $X$ to the digits given. They were written within the same project and
+are part of the supplement. They are not an independent replay. There is no
+second implementation of the computations for the orders up to $200$ or
+for the top degrees up to $23$.

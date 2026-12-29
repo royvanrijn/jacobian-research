@@ -1,0 +1,301 @@
+Part A.  Contiguity relations for G(N,y)
+A1 derivative, parameter step and differential equation, N = 1..12: 12 cases, 0 failures
+A2 c^(k-1) G^(k) = A_k G + B_k G', k = 1..10, N = 2..12: 110 cases, 0 failures
+A3 c^r N(N-1)..(N-r+1) G(N-r,y-1) = alpha_r G + beta_r G', r = 1..9, N = r..r+6: 63 cases, 0 failures
+A4 beta_1 = -(y+N-1); beta_r has degree r-1, leading coefficient 1-y, beta_r(0) = -prod(y+N-i), r = 2..9: 9 cases, 0 failures
+Part B.  Reduction at a window prime (Theorem 4)
+B1 reductions, simple roots, unit gcd divides b mod p, n = 2..5, D = 2..10, m = 1..60: 22685 cases, 0 failures
+   degree of the unit gcd over these prime cases: 0 in 22460, 1 in 225, 2 or more in 0
+   D=2 n=2: orders m <= 300 without a prime in [q+D-1, q+m]: [1]
+   D=2 n=3: orders m <= 300 without a prime in [q+D-1, q+m]: []
+   D=2 n=4: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 3]
+   D=2 n=5: orders m <= 300 without a prime in [q+D-1, q+m]: [2]
+   D=2 n=6: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=2 n=7: orders m <= 300 without a prime in [q+D-1, q+m]: [1]
+   D=2 n=8: orders m <= 300 without a prime in [q+D-1, q+m]: [1]
+   D=2 n=9: orders m <= 300 without a prime in [q+D-1, q+m]: []
+   D=2 n=10: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 3]
+   D=2 n=11: orders m <= 300 without a prime in [q+D-1, q+m]: [2]
+   D=2 n=12: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=3 n=2: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=3 n=3: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=3 n=4: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2, 4]
+   D=3 n=5: orders m <= 300 without a prime in [q+D-1, q+m]: [1]
+   D=3 n=6: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2, 3]
+   D=3 n=7: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 3]
+   D=3 n=8: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=3 n=9: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2]
+   D=3 n=10: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2, 4, 6]
+   D=3 n=11: orders m <= 300 without a prime in [q+D-1, q+m]: [1]
+   D=3 n=12: orders m <= 300 without a prime in [q+D-1, q+m]: [1, 2, 3, 5]
+B2 a prime in [q+D-1, q+m] or a modular certificate, D = 2, 3, n = 2..12, m = 1..300: 6600 cases, 0 failures
+   largest number of trial primes used for these certificates: 1
+B3 a window prime at which the unit gcd has degree 2: n = 8, D = 5, m = 17, p = 29: 1 cases, 0 failures
+Part C.  Exact identities
+C1 (-1)^r (q)_r G(M+1,q+r) = (c a - sigma b) G(M,q) + c b G'(M,q), r = 1..8, M = 1..7, q = 1..9: 504 cases, 0 failures
+C2 (-1)^r (q)_r P_(m+1) = (c a + (1-sigma) b) P_m + c b P_m' - K_m gamma~, n = 2, D = 2..10, m = 1..12: 108 cases, 0 failures
+Part D.  The polynomials b and gamma~ are coprime at every order (two variables)
+   D=2: b = (2*m + 4),  gamma~ = (m + 2)
+   D=3: b = (m + 2)*c + (-9*m^2 - 27*m - 20),  gamma~ = (-3*m^2 - 7*m - 4)
+   D=4: b = (m + 2)*c^2 + (-8*m^2 - 26*m - 20)*c + (64*m^3 + 240*m^2 + 296*m + 120)
+        gamma~ = (m^2 + 3*m + 2)*c + (16*m^3 + 36*m^2 + 20*m)
+   D=3: Res_c(b, gamma~) has degree 2 in m; rational roots [-4/3, -1]; degrees of its irreducible factors [1, 1]
+   D=4: Res_c(b, gamma~) has degree 7 in m; rational roots [-2, -5/4, -1]; degrees of its irreducible factors [1, 1, 1, 3]
+   D=5: Res_c(b, gamma~) has degree 14 in m; rational roots [-2, -6/5, -1, -4/5]; degrees of its irreducible factors [1, 1, 1, 1, 7]
+   D=6: Res_c(b, gamma~) has degree 23 in m; rational roots [-2, -7/6, -1, -5/6, -2/3]; degrees of its irreducible factors [1, 1, 1, 1, 1, 12]
+   D=7: Res_c(b, gamma~) has degree 34 in m; rational roots [-2, -8/7, -1, -6/7, -5/7, -4/7]; degrees of its irreducible factors [1, 1, 1, 1, 1, 1, 18]
+   D=8: Res_c(b, gamma~) has degree 47 in m; rational roots [-2, -9/8, -1, -7/8, -3/4, -5/8, -1/2]; degrees of its irreducible factors [1, 1, 1, 1, 1, 1, 1, 26]
+   D=9: Res_c(b, gamma~) has degree 62 in m; rational roots [-2, -10/9, -1, -8/9, -7/9, -2/3, -5/9, -4/9]; degrees of its irreducible factors [1, 1, 1, 1, 1, 1, 1, 1, 35]
+   D=10: Res_c(b, gamma~) has degree 79 in m; rational roots [-2, -11/10, -1, -9/10, -4/5, -7/10, -3/5, -1/2, -2/5]; degrees of its irreducible factors [1, 1, 1, 1, 1, 1, 1, 1, 1, 46]
+D1 Res_c(b, gamma~) is not zero and has no real root m >= 1; degrees and leading coefficients of b and gamma~; D = 3..10: 8 cases, 0 failures
+Part E.  The size inequality (two variables)
+E1 ((D-1)m+D+1)^(3D-4) > bhat(m) ((m+1) q_m)^(D-2) for all m >= 1; bhat(m) >= |b|_1 for m = 1..40; D = 4..10: 7 cases, 0 failures
+E2 the coefficient ratios a_(k+1)/a_k decrease and a_1 = M q, n = 2..4, D = 2..10, m = 2..40: 1053 cases, 0 failures
+Part F.  Number of primes in [q+D-1, q+m] (two variables, m < 25000)
+   D=4: orders m < 25000 with fewer than 8 primes: 41, the largest is 41; least count for 20000 <= m < 25000: 1776
+   D=5: orders m < 25000 with fewer than 11 primes: 68, the largest is 72; least count for 20000 <= m < 25000: 1755
+   D=6: orders m < 25000 with fewer than 14 primes: 93, the largest is 99; least count for 20000 <= m < 25000: 1708
+   D=7: orders m < 25000 with fewer than 17 primes: 119, the largest is 122; least count for 20000 <= m < 25000: 1704
+   D=8: orders m < 25000 with fewer than 20 primes: 144, the largest is 160; least count for 20000 <= m < 25000: 1674
+   D=9: orders m < 25000 with fewer than 23 primes: 168, the largest is 171; least count for 20000 <= m < 25000: 1651
+   D=10: orders m < 25000 with fewer than 26 primes: 205, the largest is 223; least count for 20000 <= m < 25000: 1640
+F1 every order 250 < m < 25000 has at least 3D-4 primes in the window, D = 4..10: 7 cases, 0 failures
+   numeric margins for the tail: exp(11) = 59874.14171519781846 < 75000;  (3*25000-188)/(22 log(250002)) = 273.5927360146551402
+Part G.  Modular certificates of coprimality (two variables)
+G0 the modular builder agrees with the exact polynomial, D = 2..6, m = 1..12: 60 cases, 0 failures
+G1 a prime l with gcd(P_m, P_(m+1)) = 1 modulo l, D = 2..10, every m <= 250: 2250 cases, 0 failures
+   largest number of trial primes used: 1
+Part H.  The example at the prime two (D = 3, m = 23)
+H1 2-adic root valuations 15/16, 11/6, 2 of P_23 and 7/8, 1, 16/15 of P_24, none shared: 1 cases, 0 failures
+Part I.  Numerical experiment on root locations (two variables; floating point; used in no proof)
+   D=2: roots of P_m with real part >= 0 over m <= 60: 0
+   D=3: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 0
+   D=4: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 0
+   D=5: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 0
+   D=6: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 60
+   D=7: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 60
+   D=8: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 60
+   D=9: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 60
+   D=10: roots of P_m with real part >= 0 over m <= 60: 0; orders m <= 60 at which b has a root with real part <= 0: 60
+   n=3, D=3: orders m <= 50 at which P_m has a root with real part >= 0: 42
+   n=4, D=3: orders m <= 50 at which P_m has a root with real part >= 0: 44
+Part J.  The recurrence in the shift r, the Casoratian and the prime-power criterion for gcd(b, gamma~) = 1
+J1 recurrence in r for a_r and b_r against the definition, the Casoratian, constant and leading terms, gamma~ a polynomial; q, M symbols; r = 1..9: 9 cases, 0 failures
+   gamma~_2 = [qq - MM, 1; qq + (MM + 1), 1]   (it vanishes at q = M)
+J2 integers |q|, |M| <= 40 and r = 2..6: wherever b_r and gamma~_r have a common root, the inequality (*) fails at every prime dividing q+M: 29325 cases, 0 failures
+   parameter triples with a common root: 80
+   D=4: Q_D has 4 digits and 36 divisors; largest prime factor 5; orders m <= 3000 with Dm+3 dividing Q_D: 5
+   D=5: Q_D has 9 digits and 280 divisors; largest prime factor 7; orders m <= 3000 with Dm+3 dividing Q_D: 34
+   D=6: Q_D has 16 digits and 1404 divisors; largest prime factor 5; orders m <= 3000 with Dm+3 dividing Q_D: 27
+   D=7: Q_D has 25 digits and 29484 divisors; largest prime factor 17; orders m <= 3000 with Dm+3 dividing Q_D: 82
+   D=8: Q_D has 36 digits and 856800 divisors; largest prime factor 19; orders m <= 3000 with Dm+3 dividing Q_D: 78
+   D=9: Q_D has 49 digits and 484416 divisors; largest prime factor 13; orders m <= 3000 with Dm+3 dividing Q_D: 78
+   D=10: Q_D has 65 digits and 60131808 divisors; largest prime factor 53; orders m <= 3000 with Dm+3 dividing Q_D: 77
+   D=11: Q_D has 84 digits and 66675840 divisors; largest prime factor 47; orders m <= 3000 with Dm+3 dividing Q_D: 135
+   D=12: Q_D has 105 digits and 270978048 divisors; largest prime factor 29; orders m <= 3000 with Dm+3 dividing Q_D: 156
+J3 if Dm+3 does not divide Q_D then (*) holds at a prime (m <= 3000); gcd(b, gamma~) = 1 and the bound for the norm of b (m <= 300); D = 4..12: 29700 cases, 0 failures
+Part K.  The coefficients of b_r in closed form and the large primes of the upper shifted factors
+K1 the coefficient of c^k in b_r is (-1)^(r-k+1) (M+1) V(r,k); q, M symbols; r = 2..12, k = 1..r-1: 66 cases, 0 failures
+K2 on sigma = -i with (r+1)/2 < i <= r and mu = r-i+1: V(r,k) = 0 for k < mu, V(r,mu) = (-1)^i (i-1)!/mu! (q+i)_(mu-1), and the same for r-1 and mu-1; r = 2..14: 49 cases, 0 failures
+K3 integers |q|, |M| <= 30 and r = 2..7: no common root of b_r and gamma~_r where a prime p > r divides q+M+i for some (r+1)/2 < i <= r and does not divide (q)_r: 20063 cases, 0 failures
+   triples with a common root: 60; triples where the hypothesis holds: 11299
+   D=4: orders m <= 200000 with Dm+3 dividing Q_D: 5; of these not excluded by an upper shifted factor: 2 [3, 6]
+   D=5: orders m <= 200000 with Dm+3 dividing Q_D: 58; of these not excluded by an upper shifted factor: 0 []
+   D=6: orders m <= 200000 with Dm+3 dividing Q_D: 50; of these not excluded by an upper shifted factor: 0 []
+   D=7: orders m <= 200000 with Dm+3 dividing Q_D: 284; of these not excluded by an upper shifted factor: 0 []
+   D=8: orders m <= 200000 with Dm+3 dividing Q_D: 272; of these not excluded by an upper shifted factor: 0 []
+   D=9: orders m <= 200000 with Dm+3 dividing Q_D: 220; of these not excluded by an upper shifted factor: 0 []
+   D=10: orders m <= 200000 with Dm+3 dividing Q_D: 268; of these not excluded by an upper shifted factor: 1 [1]
+   D=11: orders m <= 200000 with Dm+3 dividing Q_D: 625; of these not excluded by an upper shifted factor: 0 []
+   D=12: orders m <= 200000 with Dm+3 dividing Q_D: 641; of these not excluded by an upper shifted factor: 1 [1]
+K4 the integers D(j-i-1)+i+3 are nonzero and below D^2 in absolute value (D = 4..60); a prime >= D^2 dividing Dm+3+i, i in I_D, does not divide (q)_r (D = 4..12, m <= 200000): 1832898 cases, 0 failures
+Part L.  Exponent bounds at the upper shifted factors, the divisor bounds Q_(D,i), and top degrees 11 and 12
+L1 integers |q|, |M| <= 30 and r = 2..7: no common root of b_r and gamma~_r where the hypothesis of the theorem on exponents holds at some upper shift and prime: 18582 cases, 0 failures
+   triples with a common root: 59; triples where the hypothesis holds: 12524
+L2 two variables, D = 4..12, m <= 20000: where v_p(Dm+3+i) > T_p(D,i) the hypothesis of the theorem on exponents holds; T_p = 0 for primes above D^2: 457180 cases, 0 failures
+   D=4: shifts [3], digits of Q_(D,i) [2], divisors [8]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 2; of these with Dm+3 dividing Q_D: [6]; of these with a common root of b and gamma~: 0
+   D=5: shifts [3, 4], digits of Q_(D,i) [5, 6], divisors [54, 84]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 0; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+   D=6: shifts [4, 5], digits of Q_(D,i) [6, 8], divisors [24, 144]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 1; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+   D=7: shifts [5, 6], digits of Q_(D,i) [14, 18], divisors [1848, 9408]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 5; of these with Dm+3 dividing Q_D: [1]; of these with a common root of b and gamma~: 0
+   D=8: shifts [6, 7], digits of Q_(D,i) [16, 18], divisors [3072, 4608]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 5; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+   D=9: shifts [5, 7, 8], digits of Q_(D,i) [32, 25, 31], divisors [38880, 22464, 59840]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 0; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+   D=10: shifts [6, 8, 9], digits of Q_(D,i) [30, 28, 42], divisors [19200, 16192, 401280]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 1; of these with Dm+3 dividing Q_D: [1]; of these with a common root of b and gamma~: 0
+   D=11: shifts [6, 7, 9, 10], digits of Q_(D,i) [66, 61, 57, 66], divisors [16099776, 7155456, 4461600, 6969600]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 0; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+   D=12: shifts [7, 8, 10, 11], digits of Q_(D,i) [53, 58, 34, 39], divisors [998400, 2725632, 119808, 294912]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 1; of these with Dm+3 dividing Q_D: [1]; of these with a common root of b and gamma~: 0
+   D=14: shifts [8, 9, 10, 12, 13], digits of Q_(D,i) [105, 92, 78, 76, 115], divisors [736646400, 21196800, 9216000, 17149440, 460465152]
+      orders with Dm+3+i dividing Q_(D,i) for every i: 0; of these with Dm+3 dividing Q_D: []; of these with a common root of b and gamma~: 0
+L3 complete enumeration: no order m >= 1 meets all divisor conditions and has a common root of b and gamma~; D = 4..12 and 14: 10 cases, 0 failures
+   D=11: orders m < 25000 with fewer than 38 primes: 317, the largest is 320; least count for 20000 <= m < 25000: 1628
+   D=12: orders m < 25000 with fewer than 42 primes: 360, the largest is 386; least count for 20000 <= m < 25000: 1601
+L4 D = 11, 12: every order 400 < m < 25000 has at least 4D-6 primes in the window, and a prime l with gcd(P_m, P_(m+1)) = 1 modulo l for every m <= 400: 802 cases, 0 failures
+   largest number of trial primes used: 1;  numeric margins for the tail: 2 log(250011) = 24.858520391752823758;  (0.074*25000-11)/log(300002) = 145.81877831254270592
+Part M.  The product bound, a shift free of the dominant primes, and the exceptional orders for D <= 23
+M1 the product bound and the free shift for 2000 random orders, with the exact valuations as bounds, D = 13..16: 2000 cases, 0 failures
+   D=4: shifts [0, 3]; H = [5]; product bound from the shifts [3]: Dm+3 has at most 2 digits; divisors listed 8, within the bound 8; orders meeting every condition [6]; of these with a common root 0
+   D=5: shifts [0, 3, 4]; H = [2, 3]; product bound from the shifts [3, 4]: Dm+3 has at most 4 digits; divisors listed 34, within the bound 34; orders meeting every condition []; of these with a common root 0
+   D=6: shifts [0, 4, 5]; H = [2, 3]; product bound from the shifts [4]: Dm+3 has at most 6 digits; divisors listed 38, within the bound 38; orders meeting every condition []; of these with a common root 0
+   D=7: shifts [0, 5, 6]; H = [2, 3]; product bound from the shifts [0, 5, 6]: Dm+3 has at most 10 digits; divisors listed 600, within the bound 578; orders meeting every condition [1]; of these with a common root 0
+   D=8: shifts [0, 6, 7]; H = [3, 5]; product bound from the shifts [0, 6, 7]: Dm+3 has at most 12 digits; divisors listed 576, within the bound 520; orders meeting every condition []; of these with a common root 0
+   D=9: shifts [0, 5, 7, 8]; H = [2, 5, 7]; product bound from the shifts [0, 5, 7, 8]: Dm+3 has at most 16 digits; divisors listed 544, within the bound 543; orders meeting every condition []; of these with a common root 0
+   D=10: shifts [0, 6, 8, 9]; H = [2, 3, 7]; product bound from the shifts [0, 6, 8, 9]: Dm+3 has at most 22 digits; divisors listed 1984, within the bound 1984; orders meeting every condition [1]; of these with a common root 0
+   D=11: shifts [0, 6, 7, 9, 10]; H = [2, 3, 5, 7]; product bound from the shifts [0, 6, 7, 9, 10]: Dm+3 has at most 23 digits; divisors listed 3920, within the bound 3920; orders meeting every condition []; of these with a common root 0
+   D=12: shifts [0, 7, 8, 10, 11]; H = [5, 7, 11, 17]; product bound from the shifts [10, 11]: Dm+3 has at most 24 digits; divisors listed 3584, within the bound 2911; orders meeting every condition [1]; of these with a common root 0
+   D=13: shifts [0, 7, 8, 9, 11, 12]; H = [2, 3, 5, 7, 11]; product bound from the shifts [0, 7, 8, 9, 11, 12]: Dm+3 has at most 32 digits; divisors listed 13856, within the bound 13856; orders meeting every condition [1]; of these with a common root 0
+   D=14: shifts [0, 8, 9, 10, 12, 13]; H = [2, 3, 5, 11, 13]; product bound from the shifts [0, 8, 9, 10, 12, 13]: Dm+3 has at most 34 digits; divisors listed 11592, within the bound 11585; orders meeting every condition []; of these with a common root 0
+   D=15: shifts [0, 8, 9, 10, 11, 13, 14]; H = [2, 7, 11, 13, 17, 41]; product bound from the shifts [0, 9, 10, 11, 13, 14]: Dm+3 has at most 45 digits; divisors listed 47844, within the bound 43215; orders meeting every condition []; of these with a common root 0
+   D=16: shifts [0, 9, 10, 11, 12, 14, 15]; H = [3, 5, 7, 11, 13, 29]; product bound from the shifts [0, 9, 10, 11, 12, 14, 15]: Dm+3 has at most 43 digits; divisors listed 35968, within the bound 35968; orders meeting every condition [1]; of these with a common root 0
+   D=17: shifts [0, 9, 10, 11, 12, 13, 15, 16]; H = [2, 3, 5, 7, 11, 13, 23]; product bound from the shifts [0, 10, 11, 12, 13, 15, 16]: Dm+3 has at most 51 digits; divisors listed 332480, within the bound 314991; orders meeting every condition [1]; of these with a common root 0
+   D=18: shifts [0, 10, 11, 12, 13, 14, 16, 17]; H = [2, 5, 7, 13, 17, 31, 67]; product bound from the shifts [0, 11, 12, 13, 14, 16, 17]: Dm+3 has at most 48 digits; divisors listed 598016, within the bound 581611; orders meeting every condition []; of these with a common root 0
+   D=19: shifts [0, 10, 11, 12, 13, 14, 15, 17, 18]; H = [2, 3, 5, 7, 11, 13, 17, 89]; product bound from the shifts [0, 12, 13, 14, 15, 17, 18]: Dm+3 has at most 71 digits; divisors listed 529408, within the bound 519929; orders meeting every condition [1]; of these with a common root 0
+   D=20: shifts [0, 11, 12, 13, 14, 15, 16, 18, 19]; H = [3, 7, 11, 13, 17, 19, 37, 47]; product bound from the shifts [0, 14, 15, 16, 18, 19]: Dm+3 has at most 62 digits; divisors listed 423872, within the bound 418251; orders meeting every condition []; of these with a common root 0
+   D=21: shifts [0, 11, 12, 13, 14, 15, 16, 17, 19, 20]; H = [2, 5, 11, 13, 17, 19, 29, 43, 59]; product bound from the shifts [0, 11, 12, 15, 16, 17, 19, 20]: Dm+3 has at most 81 digits; divisors listed 1615328, within the bound 1485147; orders meeting every condition []; of these with a common root 0
+   D=22: shifts [0, 12, 13, 14, 15, 16, 17, 18, 20, 21]; H = [2, 3, 5, 7, 13, 17, 19, 37, 61]; product bound from the shifts [0, 13, 15, 16, 17, 18, 20, 21]: Dm+3 has at most 82 digits; divisors listed 7056640, within the bound 6837303; orders meeting every condition [1]; of these with a common root 0
+   D=23: shifts [0, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22]; H = [2, 3, 5, 7, 11, 13, 17, 19, 31, 43]; product bound from the shifts [0, 13, 14, 15, 16, 17, 18, 19, 21, 22]: Dm+3 has at most 98 digits; divisors listed 14434816, within the bound 13118285; orders meeting every condition []; of these with a common root 0
+M2 no order m >= 1 meets every divisor condition and has a common root of b and gamma~, D = 4..23; for D = 4..12 and 14 the list agrees with L3: 20 cases, 0 failures
+   D=13: exponents of 2, 3, 5, 7, 11 at the shift 0: [122, 62, 25, 12, 12]; digits of the six integers prod p^(t_p(i)): [128, 114, 104, 93, 93, 105]
+M3 small orders, D = 7..120, m <= 2D: m = 1 meets every divisor condition exactly when 2D+1 is composite, and exactly then no large prime applies at m = 1 at a shift of I_D; for prime D the prime D does not divide (q)_r exactly at the orders m = 1 mod D; m = 2 only if 3D-1, 3D+1, 3D+2 are D-smooth; no order m >= D/2; agreement with M2 for D <= 23: 114 cases, 0 failures
+   m = 1 meets every condition at 67 of these 114 degrees; the pairs [D, m] with 2 <= m <= 2D meeting every condition: [[47, 3], [51, 2], [61, 2], [61, 3], [62, 2], [72, 3], [81, 2], [82, 2], [94, 3], [95, 2], [95, 4], [96, 2], [99, 4], [101, 3], [106, 4], [107, 2], [107, 3], [109, 3], [113, 2], [114, 2]]
+   an exponent above one at a prime above D: T_17(9,5) = 8
+   D=13: shifts [7, 8, 9, 11, 12], digits of Q_(D,i) [114, 104, 93, 93, 105], divisors [703080000, 2025485280, 69312000, 229472256, 1630067712]
+   D=14: shifts [8, 9, 10, 12, 13], digits of Q_(D,i) [105, 92, 78, 76, 115], divisors [736646400, 21196800, 9216000, 17149440, 460465152]
+   D=15: shifts [8, 9, 10, 11, 13, 14], digits of Q_(D,i) [154, 114, 123, 102, 90, 105], divisors [21575761920, 93312000, 801792000, 93312000, 74680320, 530841600]
+   D=16: shifts [9, 10, 11, 12, 14, 15], digits of Q_(D,i) [121, 162, 130, 138, 124, 132], divisors [917471232, 92143816704, 532021248, 12973768704, 11265900544, 39527120896]
+M4 two variables, D = 13..23, m <= 3000: where Dm+3 does not divide Q_D the inequality (*) holds at a prime, and where v_p(Dm+3+i) > T_p(D,i) the hypothesis of the theorem on exponents holds; T_p = 0 for primes above D^2; the two computations of Q_D agree for D = 4..23: 253837 cases, 0 failures
+Part N.  Top degrees 13 to 23: primes in the window and modular certificates
+N1 the inequalities exp(D) >= 8 D^4 >= D + 2D(D-1)(4D^2-D-6) and 2 exp(D) + 2 < exp(D+1), D = 13..400: 388 cases, 0 failures
+   D=13: M0 = 36868, lower bound of the lemma at M0 at least 107; orders m < 20000 with fewer than 46 primes: 409, the largest is 421; blocks from 20000 to M0: 17
+   D=14: M0 = 92509, lower bound of the lemma at M0 at least 233; orders m < 20000 with fewer than 50 primes: 442, the largest is 453; blocks from 20000 to M0: 44
+   D=15: M0 = 233502, lower bound of the lemma at M0 at least 515; orders m < 20000 with fewer than 54 primes: 495, the largest is 505; blocks from 20000 to M0: 75
+   D=16: M0 = 592408, lower bound of the lemma at M0 at least 1151; orders m < 20000 with fewer than 58 primes: 538, the largest is 542; blocks from 20000 to M0: 111
+   D=17: M0 = 1509685, lower bound of the lemma at M0 at least 2601; orders m < 20000 with fewer than 62 primes: 565, the largest is 596; blocks from 20000 to M0: 150
+   D=18: M0 = 3862352, lower bound of the lemma at M0 at least 5940; orders m < 20000 with fewer than 66 primes: 660, the largest is 663; blocks from 20000 to M0: 193
+   D=19: M0 = 9915684, lower bound of the lemma at M0 at least 13693; orders m < 20000 with fewer than 70 primes: 653, the largest is 657; blocks from 20000 to M0: 239
+   D=20: M0 = 25535011, lower bound of the lemma at M0 at least 31836; orders m < 20000 with fewer than 74 primes: 738, the largest is 738; blocks from 20000 to M0: 290
+   D=21: M0 = 65940787, lower bound of the lemma at M0 at least 74588; orders m < 20000 with fewer than 78 primes: 768, the largest is 923; blocks from 20000 to M0: 345
+   D=22: M0 = 170710136, lower bound of the lemma at M0 at least 175980; orders m < 20000 with fewer than 82 primes: 835, the largest is 885; blocks from 20000 to M0: 403
+   D=23: M0 = 442945612, lower bound of the lemma at M0 at least 417854; orders m < 20000 with fewer than 86 primes: 863, the largest is 867; blocks from 20000 to M0: 466
+N2 D = 13..23: the lemma applies from M0 = floor(exp(D)/(D-1)) + 1; every block of orders between 20000 and M0 has 4D-6 primes common to its windows; below 20000 the count is below 4D-6 only up to the order shown; a prime l with gcd(P_m, P_(m+1)) = 1 modulo l for every order up to that one: 9594 cases, 0 failures
+   largest number of trial primes used: 1
+Part O.  Fixed orders: the resultant of P_m and P_(m+1) as a polynomial in the top degree
+O1 the resultant from its values at D-2 = 0..m(m+1) equals the symbolic resultant (n = 2, m <= 7; n symbolic, m <= 3) and its values elsewhere (n = 2, m = 8..12; n and D both free, m = 4): 49 cases, 0 failures
+   orders with a nonpositive coefficient in D-1: [8, 11, 13, 14, 17, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30]
+   order 25: negative coefficients at (D-2)^24, ^25, ^26; a root at D = 2.061143741170229137 + 0.011960321269692308241 i
+O2 two variables, m = 1..30: degree m(m+1); gcd(R, R') is 1 for m = 1 and D for m >= 2; all coefficients in D-2 positive except three at m = 25; none nonpositive in D-2.1 and D-3 at m = 25; no real root with D >= 1 - 2/(m+1); the resultant at m = 25 again modulo two primes: 34 cases, 0 failures
+O3 n variables, m = 1..10: as a polynomial in D-2 and n-2 the resultant has no negative coefficient; the coefficient of (D-2)^i (n-2)^j is positive for i + j <= 2m(m+1) and zero otherwise; at n = 2 it is the polynomial of O2: 10 cases, 0 failures
+O4 two variables, m = 1..5, parameters q = m+2+u and q' = q+1+w: no negative coefficient in u and w; on u = m(D-2), w = D-2 it is the polynomial of O2: 5 cases, 0 failures
+Part P.  Integer top degrees, and all window primes: the lowest term of the resultant at D = 0, one prime for an order and all integer D, the product of all window primes
+P1 the recurrence of the monic Laguerre polynomials (parameter symbolic, N <= 40), the resultant of two consecutive ones (parameters 3, 5, 7, N <= 20), and the lemma on the lowest term on random examples (n = 1..4): 127 cases, 0 failures
+   E for n = 2, m = 2, 3, 4: 144, 25600, 576000000
+P2 the resultant is (-1)^(nN+N(N+1)/2) E D^n modulo D^(n+1), N = m-n, with every prime factor of E at most m+n (n = 2, m = 2..30; n = 3, 4, m = n..7); at m = n-1 its value at D = 0 is (binomial(2n-2,n-1)(n-1)!)^n (n = 2..7): 44 cases, 0 failures
+P3 two variables, m = 2..30: the resultant divided by D^2 and by its content is irreducible over Q: 29 cases, 0 failures
+   the primes for m = 1..20: [7, 11, 23, 11, 19, 41, 59, 43, 47, 53, 109, 89, 67, 103, 107, 163, 173, 167, 157, 103]; largest for m <= 200: 3121 at m = 173; largest p/m for 20 <= m <= 200: 19.098; sum of the 200 primes: 179620
+   of the first 20 primes above m^2+1 for m = 5..40, 291 of 720 qualify
+P4 two variables: for each order m = 2..200 a prime p > m+2 with gcd(P_m, P_(m+1)) = 1 modulo p at every D = 1..p-1 and gcd = c^2 at D = 0 (m = 1: p = 7, every D); these are the least such primes for m <= 40 and the owner's list for m <= 15; no prime up to 2m qualifies (m <= 60); the count of qualifying primes above m^2+1: 300 cases, 0 failures
+   PSI(D, 16D) for D = 24..29: 42.87, 50.39, 58.17, 66.20, 74.47, 82.97
+   24 <= D <= 100: the last order with W < p0^(4D-6) lies between 9.900 D (at D = 30) and 10.209 D (at D = 43)
+   D = 40, m = 1760: 151 primes in the interval, 766 window primes; W has 3140 digits, p0^154 has 745
+   largest number of trial primes used: 1
+P5 all window primes: the description by divisibility; the lower bound for ln W; PSI(D, 16D) > 0 for 24 <= D <= 3000, and PSI increasing in the order; W >= p0^(4D-6) at every order from 16D to 16D+40 for 24 <= D <= 100; the order 1760 at D = 40; a prime l with gcd(P_m, P_(m+1)) = 1 modulo l at every order m < 16D for 24 <= D <= 100: 82754 cases, 0 failures
+   D = 40: 154 primes inside the interval are needed by the count; 1766 orders up to 20000 have fewer, the largest is 1781
+   0.09 x^0.525/ln x primes in (x, x + x^0.525] give 4D-6 primes in the interval for m >= 4 D^(21/19) only from D = exp(82) on; 4 D^(21/19) >= 16 D from D = 2^19 on
+P6 D = 40: the orders up to 20000 with fewer than 154 primes inside the interval; the arithmetic of the comparison with a theorem on primes in short intervals, in floating point: 2 cases, 0 failures
+P7 negative controls rejected: 4 of 4
+Part Q.  Roots near a circle at large top degrees; every prime above m+D-1 dividing K_m
+   over 32 pairs with D >= 128 m: K(4) <= 12.235 m/D; sum |E H^k| 4^k/k! <= 12.839 m/D; ||M-1|| <= 8.063 m/D; ||log M|| <= 8.192 m/D; |t| D/(1-cos) <= 1.055; |S| D/|u|^2 <= 1.055
+   at (D, m) = (64,16), (40,20), (20,20), (10,30), (5,40), (3,40), outside the hypothesis: |S| D/|u|^2 <= 1.212 and |t| D/(1-cos) <= 1.285
+Q1 the circle: the elementary inequalities; the chain of bounds and the conclusions at 32 pairs with D >= 128 m, in floating point; the resultant at D = 128(m+1), m = 1..12; six pairs outside the hypothesis: 252 cases, 0 failures
+   primes above m+D-1 dividing q+j with j <= D-2, for D = 4..14, m = 1..40: 1539
+   D = 24: last order up to 12D with W < p0^(4D-6): 239; with W+ < p0^(4D-6): 219; with W < ||b|| rho^(D-2): 160; with W+ < ||b|| rho^(D-2): 132
+   D = 40: last order up to 12D with W < p0^(4D-6): 405; with W+ < p0^(4D-6): 362; with W < ||b|| rho^(D-2): 272; with W+ < ||b|| rho^(D-2): 225
+   D = 60: last order up to 12D with W < p0^(4D-6): 603; with W+ < p0^(4D-6): 540; with W < ||b|| rho^(D-2): 403; with W+ < ||b|| rho^(D-2): 342
+   D = 100: last order up to 12D with W < p0^(4D-6): 1004; with W+ < p0^(4D-6): 902; with W < ||b|| rho^(D-2): 668; with W+ < ||b|| rho^(D-2): 565
+Q2 below the window: beta_r at N = j is G(j,y) times a polynomial (r = 2..9, j < r); modulo every prime above m+D-1 dividing q+j with j <= D-2, G(j,-M) and the unit gcd of P_m, P_(m+1) divide b (D = 4..14, m = 1..40); the last orders below the bounds with W and with W+ for D = 24, 40, 60, 100: 1596 cases, 0 failures
+   D = 3, m = 1..30: the largest |H_(m+1)|/K_(m+1) at a root of P_m is 0.986430
+   D = 4, m = 1..30: the largest |H_(m+1)|/K_(m+1) at a root of P_m is 0.984752
+   D = 10, m = 1..30: the largest |H_(m+1)|/K_(m+1) at a root of P_m is 0.981737
+   D = 100, m = 1..30: the largest |H_(m+1)|/K_(m+1) at a root of P_m is 0.979944
+   D = 4, m = 200: the largest value is 0.999634
+   D = 2, m = 1..30: the largest value is 6.2896, so the inequality fails for D = 2
+   D = 3, m = 400: the largest value is 1.4317, so the inequality fails for D = 3
+   heuristic rate g: g(2) = 0.3069, g(3) = 0.0452, g(4) = -0.1247, g(24) = -1.0785; measured 0.0479 at D = 3, m = 400 and -0.1193 at D = 4, m = 200
+Q3 observation in floating point: at every root of P_m the polynomial H_(m+1) = c P_(m+1) + K_(m+1) is smaller in absolute value than K_(m+1), for D = 3, 4, 10, 100 and m = 1..30 and for D = 4, m = 200; it fails for D = 2 and for D = 3 at m = 400: 124 cases, 0 failures
+Q4 negative controls rejected: 4 of 4
+Part R.  A disc for the roots; the primes above m+D-1 dividing K_m from 6D on
+   at 42 pairs (D, m): the largest |zero of H_m|/Q is 1.000; the largest |root of P_m|/(2Q) is 0.991; the largest |root of P_m|/q is 2.231
+R1 the disc: a three-term identity for G (k = 1..30); the recurrence of the tridiagonal matrix gives H_m (D = 2..12 and three rational D, m = 1..30); the zeros of H_m and the roots of P_m at 42 pairs, in floating point: 492 cases, 0 failures
+R2 the polynomial b on the disc: its majorant at the radius 2 sigma against (3.6 (sigma + r))^r (r = 1..9, q = 1..30, M = 0..30); alternating signs of its coefficients (D = 3..40, four orders each): 8522 cases, 0 failures
+   PHIR(24, 144) = 59.8; PHIR(100, 400) = 52.4; PHIR(24, 96) = -53.4; PHIR(81, 324) = 9.3; PHIR(82, 328) = 11.4
+   D = 24: PHIR <= 0 last at the order 119 = 4.958 D
+   D = 100: PHIR <= 0 last at the order 385 = 3.850 D
+   D = 1000: PHIR <= 0 last at the order 3148 = 3.148 D
+   D = 3000: PHIR <= 0 last at the order 8904 = 2.968 D
+   D = 10000: PHIR <= 0 last at the order 28249 = 2.825 D
+   for D = 24..100 the last order up to 6D+40 with W+ <= (3.6 (Dm+D+2))^(D-1) lies between 2.333 D (at D = 72) and 2.643 D (at D = 28)
+   D = 24: last order up to 8D with W <= max |b| on the disc: 79; with W+ <= max |b|: 53; with W <= (3.6 (Dm+D+2))^(D-1): 82; with W+ <= the same: 61; last order with (m+1)(1 + ln D) <= (D-1) ln(Dm): 36
+   D = 40: last order up to 8D with W <= max |b| on the disc: 129; with W+ <= max |b|: 89; with W <= (3.6 (Dm+D+2))^(D-1): 138; with W+ <= the same: 95; last order with (m+1)(1 + ln D) <= (D-1) ln(Dm): 64
+   D = 60: last order up to 8D with W <= max |b| on the disc: 198; with W+ <= max |b|: 134; with W <= (3.6 (Dm+D+2))^(D-1): 202; with W+ <= the same: 142; last order with (m+1)(1 + ln D) <= (D-1) ln(Dm): 99
+   D = 100: last order up to 8D with W <= max |b| on the disc: 324; with W+ <= max |b|: 224; with W <= (3.6 (Dm+D+2))^(D-1): 339; with W+ <= the same: 235; last order with (m+1)(1 + ln D) <= (D-1) ln(Dm): 171
+R3 the product W+ of the primes above m+D-1 dividing K_m: the lower bound of the lemma and PHIR (D = 3..60); PHIR increasing from 2D on, positive at 6D for D = 24..5000 and at 4D for D = 100..5000; exactly, W+ above the bound from the last order found up to 6D+40 for D = 24..100; the last orders below the bounds for D = 24, 40, 60, 100: 10391 cases, 0 failures
+R4 negative controls rejected: 4 of 4
+Part S.  The matrix A_n and its traces; the root circles of two consecutive orders; real top degrees from 63 on
+S1 the matrix A_n, exactly: its characteristic polynomial against H_n, the coefficients l_1 and l_2 and their differences, the sum of the squares of its entries and its bound from n = 4 on, the diagonal of A_(n+1) - A_n (eight values of D, n = 1..14): 112 cases, 0 failures
+   at 25 pairs (D, n), the largest ratios to the bounds: norm of A_n 0.908; trace norm of the difference 0.833; spectral radius 0.936; |l_k| 0.492; |l_k(n+1) - l_k(n)| 0.007
+S2 the size of A_n in floating point: norm, trace norm of A_(n+1) - A_n, spectral radius, and the bounds for l_k and its difference for 3 <= k <= 24 (D = 24, 64, 110, 1000, 129/4 and n = 4, 5, 12, 30, 60): 25 cases, 0 failures
+   at 20 pairs (D, n) with D >= 64, the largest ratios of the values at the roots to the constants: r-1 0.774; beta 0.823; gamma 0.819; omega 1.000; chi 0.286; the bound for |V| 0.407; the largest |V|/|2 Re u| is 0.078
+   D = 24, n = 4: largest |t| D/|z-1|^2 = 0.395; largest |t*-t| D n/|z-1|^2 = 0.225; largest |V| n D/|u|^2 = 1.853; least |2 Re u| n/|u|^2 = 0.966; largest |V|/|2 Re u| = 0.080
+   D = 24, n = 60: largest |t| D/|z-1|^2 = 0.538; largest |t*-t| D n/|z-1|^2 = 1.108; largest |V| n D/|u|^2 = 3.935; least |2 Re u| n/|u|^2 = 0.957; largest |V|/|2 Re u| = 0.158
+   D = 24, n = 120: largest |t| D/|z-1|^2 = 0.550; largest |t*-t| D n/|z-1|^2 = 1.103; largest |V| n D/|u|^2 = 3.921; least |2 Re u| n/|u|^2 = 0.958; largest |V|/|2 Re u| = 0.157
+   D = 10, n = 60: largest |t| D/|z-1|^2 = 0.631; largest |t*-t| D n/|z-1|^2 = 1.270; largest |V| n D/|u|^2 = 3.804; least |2 Re u| n/|u|^2 = 0.898; largest |V|/|2 Re u| = 0.345
+   D = 4, n = 60: largest |t| D/|z-1|^2 = 0.991; largest |t*-t| D n/|z-1|^2 = 2.029; largest |V| n D/|u|^2 = 4.590; least |2 Re u| n/|u|^2 = 0.745; largest |V|/|2 Re u| = 1.297
+   D = 3, n = 60: largest |t| D/|z-1|^2 = 1.324; largest |t*-t| D n/|z-1|^2 = 2.896; largest |V| n D/|u|^2 = 7.136; least |2 Re u| n/|u|^2 = 0.662; largest |V|/|2 Re u| = 3.121
+S3 the constants of the theorem against the values at the roots of P_n in floating point (D = 64, 110, 1000, 257/4 and n = 4, 5, 12, 30, 60); the values at the roots at six pairs with D <= 24: 26 cases, 0 failures
+   D = 105, n = 4: X <= 994520/10^6, in exact rational arithmetic with every step rounded up
+   D = 65, n = 30: X <= 979960/10^6, in exact rational arithmetic with every step rounded up
+   D = 63, n = 200: X <= 988800/10^6, in exact rational arithmetic with every step rounded up
+   D = 512, n = 4: X <= 80702/10^6, in exact rational arithmetic with every step rounded up
+   D = 105, n = 4: a = 0.215, e_1 = 0.303, epsilon = 0.196, f = 0.252, r = 1.047, beta D = 1.254, gamma D = 2.748, omega = 0.513, chi D n = 27.893, rho = 1.832, X = 0.995
+   D = 65, n = 30: a = 0.279, e_1 = 0.395, epsilon = 0.249, f = 0.253, r = 1.075, beta D = 1.254, gamma D = 2.896, omega = 0.521, chi D n = 22.273, rho = 1.158, X = 0.980
+   D = 63, n = 200: a = 0.284, e_1 = 0.402, epsilon = 0.253, f = 0.253, r = 1.076, beta D = 1.241, gamma D = 2.872, omega = 0.522, chi D n = 22.947, rho = 1.089, X = 0.989
+   D = 512, n = 4: X = 0.081
+   the least integer D with X < 1 for n = 4, 5, 8, 30, 200 and for n = 16 D: [105, 89, 74, 65, 63, 63]
+S4 the number X of the theorem: exact upper bounds below 1 at D = 105, n = 4, at D = 65, n = 30, at D = 63, n = 200 and at D = 512, n = 4, and the same in floating point; in floating point, not increasing with n (D = 64, 110, 1000, n = 8..600) or with D (n = 4, 30, 200, D = 110..3000); the least integer D with X < 1 at six orders: 20 cases, 0 failures
+S5 negative controls rejected: 5 of 5
+Part T.  Exact trace polynomials and the chord between two consecutive orders; top degrees 24 to 99 from the order 200 on
+T1 det(c + nD - W_n) = H_n(c), and the traces from the series are those of the matrix powers: 5 cases, 0 failures
+   values that differ from the interpolating polynomial: 0 at n < 16, 0 at 18+k <= n <= 60, 0 at n = 200, 201, 1000; degree above k+1 or division by n+1 not exact: 0
+T2 the 1216 polynomials tr(W_n^k) for 24 <= D <= 99, k <= 16: interpolation at k+2 orders, the values at the other orders n <= 60 and at n = 200, 201, 1000, the exact division by n+1: 1216 cases, 0 failures
+T3 l_1 and l_2 from the trace polynomials are those of the note: 76 cases, 0 failures
+T4 the closed forms of the three tails: 17 cases, 0 failures
+   the sums rounded up to six decimals, D = 24:     ["1.542155", "1.917472", "3.714850", "2.839654", "2.907834", "4.189292", "0.153969", "0.134039"]
+   the sums rounded up to six decimals, D = 25..99: ["1.570501", "1.954851", "3.804622", "2.907069", "2.976590", "4.293753", "0.153493", "0.133796"]
+T5 the eight sums with the tail constants of the proposal, rounded up to six decimals, are the sixteen numbers of the proposal: 16 cases, 0 failures
+   D = 24: kappa <= 0.239323, v_1 = 0.24398275939129206637, v_2 = 0.22726489611533713335, v_3 = 0.004301345036308238877, left side minus right side of (14) = 0.012333344790512589996
+   D = 25: kappa <= 0.235243, v_1 = 0.24589362784248489915, v_2 = 0.22500227489825191214, v_3 = 0.004107897629502404704, left side minus right side of (14) = 0.016679518235406040099
+T6 exp(14/93) < 1/0.86, the chord condition, and the inequality (14) with the numbers of the proposal: above 0.012 for D = 24, above 0.016 for D = 25, not smaller for 26 <= D <= 99: 79 cases, 0 failures
+   at D = 24: a <= 0.491582, epsilon <= 0.408780, D f epsilon^2 <= 1.031251, D e_1 a + D f epsilon^2/17 <= 8.302585
+T7 for 24 <= D <= 99: epsilon <= a <= 0.492, D f epsilon^2 <= 1.168 and D e_1 a + D f epsilon^2/17 <= 8.82: 76 cases, 0 failures
+   D = 24: sigma <= 0.175551, kappa <= 0.238711, left side minus right side of (14) = 0.012977627860528353800
+   D = 25: sigma <= 0.166233, kappa <= 0.226042, left side minus right side of (14) = 0.03323888766899323492
+   D = 26: sigma <= 0.157845, kappa <= 0.214635, left side minus right side of (14) = 0.05100653833409697216
+   D = 62: sigma <= 0.055223, kappa <= 0.075091, left side minus right side of (14) = 0.2581267023977159626
+   D = 63: sigma <= 0.054235, kappa <= 0.073747, left side minus right side of (14) = 0.2600759191127759986
+   D = 99: sigma <= 0.032950, kappa <= 0.044804, left side minus right side of (14) = 0.3017078322372644813
+   the least value of the left side minus the right side of (14) is 0.012977627860528353800 at D = 24; for D >= 25 it is at least 0.03323888766899323492
+T8 the conditions (13) and (14) for each D = 24..99 by itself, in exact rational arithmetic: 76 cases, 0 failures
+   D = 24, n = 200: 200 roots; largest |t|/(sigma (1 - cos)) = 0.242, largest ||z|^2 - 1|/(kappa |z-1|^2) = 0.178, largest |G(z)| n/(v_3 |z-1|^2) = 0.058; least dG/ds / |z-1|^2 = 0.474 against v_1 - v_2 = 0.017; least -(n+1) G(z')/|z-1|^2 = 0.476
+   D = 99, n = 200: 200 roots; largest |t|/(sigma (1 - cos)) = 0.310, largest ||z|^2 - 1|/(kappa |z-1|^2) = 0.228, largest |G(z)| n/(v_3 |z-1|^2) = 0.717; least dG/ds / |z-1|^2 = 0.490 against v_1 - v_2 = 0.303; least -(n+1) G(z')/|z-1|^2 = 0.492
+T9 at every root of P_n: the annulus, the bounds with sigma and kappa, the bound for G(z), the derivative along the chord at three points, and G(z') < 0 (floating point): 2 cases, 0 failures
+T10 negative controls rejected: 4 of 4
+Part Z.  Negative controls (each must be rejected)
+   Z2 example outside the window: [D, m, p] = [6, 8, 13]
+Z1 negative controls rejected: 6 of 6
+total failures: 0

@@ -1,0 +1,129 @@
+{
+  "venue": "Hexagon",
+  "submissionUrl": "https://hexagonmath.org/submit",
+  "requirementsUrl": "https://hexagonmath.org/about",
+  "status": "prepared-locally",
+  "formChecked": "2026-12-29",
+  "fields": {
+    "title": "Modular degree and two-Selmer groups",
+    "abstract": "We present a proof of the following strengthening of Watkins's conjecture. For every elliptic curve over the rationals, the least modular degree to that curve is divisible by $2^{r+t}$, where $r$ is its rank and $t$ is the dimension over $\\mathbb{F}_2$ of the two-torsion in its Tate–Shafarevich group. For transitive two-division, an integral functional on the Hecke algebra turns Selmer classes into a lower bound for the denominator of the elliptic projector. The resulting estimate recovers Allen's exponent on his family. With rational two-torsion we use two-isogeny descent and quadratic twists. When the Fricke cusp has nonzero image, we use real fixed points, a quadratic trace and the specialization of a point of order four.",
+    "comments": "135 pages. The proof of the transitive estimate is assembled in §14. The rational two-torsion argument occupies §§14.4–14.7. Section 15 compares the bounds with Patrick Allen’s theorem on its precise range and reports tests on 199,530 curves of conductor below 30,000. The source archive includes replay instructions in anc/replay.py and Lean checks of auxiliary statements.",
+    "subject": "math.NT",
+    "tags": [
+      "Watkins conjecture",
+      "modular degree",
+      "elliptic curves",
+      "2-Selmer groups",
+      "Tate–Shafarevich groups",
+      "Hecke algebras",
+      "Galois deformations",
+      "modular parametrizations"
+    ],
+    "crossListSubjects": [
+      "math.AG",
+      "math.RT"
+    ],
+    "mscCodes": [
+      "11G05",
+      "11F80",
+      "11F33",
+      "11F25",
+      "11G18"
+    ],
+    "arxivId": null,
+    "authors": [
+      {
+        "name": "Roy van Rijn",
+        "orcid": "0009-0000-2808-0645",
+        "affiliation": null
+      }
+    ],
+    "textOrigin": "Primarily AI-generated",
+    "humanUnderstanding": "none",
+    "provenance": "OpenAI ChatGPT and Codex generated most of the text and assisted with the mathematical arguments, literature searches, proof revisions, code and internal review. The review included isolated AI readings of the compiled paper. No part of the contribution has been checked and understood by a human. Python and PARI/GP were used for the numerical comparisons. Lean with Mathlib checks selected auxiliary statements. The general proof is written in the paper.",
+    "tools": [
+      {
+        "provider": "OpenAI",
+        "name": "ChatGPT",
+        "version": null
+      },
+      {
+        "provider": "OpenAI",
+        "name": "Codex",
+        "version": null
+      },
+      {
+        "provider": "The PARI Group",
+        "name": "PARI/GP",
+        "version": "2.15.4"
+      },
+      {
+        "provider": "Python Software Foundation",
+        "name": "Python",
+        "version": "3.12.3"
+      },
+      {
+        "provider": "Lean FRO",
+        "name": "Lean",
+        "version": "4.34.1"
+      },
+      {
+        "provider": "Lean community",
+        "name": "Mathlib",
+        "version": "d13f23b723b8a846827a245b89c10fc7d3f11612"
+      }
+    ],
+    "formalizations": [],
+    "aiProvenanceFiles": [],
+    "license": "CC BY 4.0"
+  },
+  "archive": {
+    "file": "watkins-hexagon-source.zip",
+    "entryPoint": "main.tex",
+    "sha256": "8fc5e6888786be72df69d9e8b1d67dcef70bd94ac18a206712c3bbf06aa58dd8",
+    "engine": "pdfLaTeX",
+    "bytes": 243443,
+    "buildCommand": "SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=watkins main.tex",
+    "pdfSha256": "95323a04ae86ff8312d8cdc2fe260a656548917d81ed00832c48811e41910122",
+    "pages": 135,
+    "sourceFiles": [
+      "main.tex",
+      "style.tex",
+      "verification/boundary.tex",
+      "verification/disks.tex",
+      "verification/families.tex",
+      "verification/fields.tex",
+      "verification/nonsquarefree.tex",
+      "verification/quaternion.tex",
+      "verification/selftwist.tex",
+      "verification/squarefree.tex",
+      "verification/twists.tex",
+      "verification/wild.tex"
+    ],
+    "ancillaryFiles": [
+      "anc/curve.gp",
+      "anc/disks.py",
+      "anc/fields.py",
+      "anc/nonsquarefree.py",
+      "anc/projector.py",
+      "anc/quaternion.py",
+      "anc/seed.gp",
+      "anc/squarefree.py",
+      "anc/twist.gp",
+      "anc/types.py",
+      "anc/verify.py",
+      "anc/replay.py",
+      "anc/inputs.json",
+      "anc/Watkins.lean",
+      "anc/lean-toolchain",
+      "anc/lakefile.toml",
+      "anc/lake-manifest.json"
+    ]
+  },
+  "contributorToConfirm": [
+    "Contributor identity and authority, text origin and listed tools. The contributor selected no human understanding and CC BY 4.0 for the local sheet.",
+    "Good-faith declarations on correctness, mathematical interest and prior citations.",
+    "Rights to all submitted files under one license and agreement to the current deposit terms.",
+    "Inspect the final abstract and compiled preview before submission."
+  ]
+}

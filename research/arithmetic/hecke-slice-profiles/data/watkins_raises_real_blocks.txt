@@ -1,0 +1,50 @@
+[2, 15, 4]
+curve [1, 0, 0, -2, -1]: conductor 229 = [229], cubic field discriminant 229, [p, n_p, a_p, type] = [[229, 1, -1, "ram"]], a_2 = -1
+  sel2 = 1, rank bounds [1, 1], v2(ellmoddegree) = 3, sum over Q of 1 + v2(n_q) = 0
+  modular symbols of dimension 37, star = +1 lattice of rank 19, lattice of the signs of rank 19, Sturm bound 38, 13 primes, precision 2^140  (0 s)
+  full block T:  rank 4, Hilbert function [1, 1, 1, 1], socle dimension 1, Phi = [8], lPhi = 3, lPsi = 3  (0 s)
+  quotient PT:   rank 4, Hilbert function [1, 1, 1, 1], socle dimension 1, Phi = [8], lPhi = 3, lPsi = 3  (0 s)
+  block of E[2] at the base level 229: rank 4  (0 s)
+  formula lPsi_T = sum + lPsi_PT: 3 = 0 + 3: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 1: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 4 = 2^k * 2: 1;  R3 base rank = 4 = 2^k * 2: 1;  R4: 1
+curve [1, -1, 1, -12, 18]: conductor 469 = [7, 67], cubic field discriminant 469, [p, n_p, a_p, type] = [[7, 1, -1, "ram"], [67, 1, -1, "ram"]], a_2 = -1
+  sel2 = 1, rank bounds [1, 1], v2(ellmoddegree) = 5, sum over Q of 1 + v2(n_q) = 0
+  modular symbols of dimension 89, star = +1 lattice of rank 46, lattice of the signs of rank 46, Sturm bound 90, 24 primes, precision 2^140  (0 s)
+  full block T:  rank 12, Hilbert function [1, 2, 2, 2, 2, 2, 1], socle dimension 1, Phi = [16, 2], lPhi = 5, lPsi = 5  (0 s)
+  quotient PT:   rank 12, Hilbert function [1, 2, 2, 2, 2, 2, 1], socle dimension 1, Phi = [16, 2], lPhi = 5, lPsi = 5  (0 s)
+  block of E[2] at the base level 469: rank 12  (0 s)
+  formula lPsi_T = sum + lPsi_PT: 5 = 0 + 5: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 2: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 12 = 2^k * 3: 1;  R3 base rank = 12 = 2^k * 3: 1;  R4: 1
+curve [1, 0, 1, -7, -7]: conductor 1101 = [3, 367], cubic field discriminant 1101, [p, n_p, a_p, type] = [[3, 1, 1, "ram"], [367, 1, -1, "ram"]], a_2 = 1
+  sel2 = 0, rank bounds [0, 0], v2(ellmoddegree) = 3, sum over Q of 1 + v2(n_q) = 0
+  modular symbols of dimension 245, star = +1 lattice of rank 124, lattice of the signs of rank 124, Sturm bound 245, 54 primes, precision 2^140  (0 s)
+  full block T:  rank 8, Hilbert function [1, 2, 2, 2, 1], socle dimension 1, Phi = [4, 2], lPhi = 3, lPsi = 3  (3 s)
+  quotient PT:   rank 8, Hilbert function [1, 2, 2, 2, 1], socle dimension 1, Phi = [4, 2], lPhi = 3, lPsi = 3  (3 s)
+  block of E[2] at the base level 1101: rank 8  (4 s)
+  formula lPsi_T = sum + lPsi_PT: 3 = 0 + 3: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 2: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 8 = 2^k * 2: 1;  R3 base rank = 8 = 2^k * 2: 1;  R4: 1
+curve [1, 1, 1, -5, -6]: conductor 2089 = [2089], cubic field discriminant 2089, [p, n_p, a_p, type] = [[2089, 1, -1, "ram"]], a_2 = -1
+  sel2 = 1, rank bounds [1, 1], v2(ellmoddegree) = 2, sum over Q of 1 + v2(n_q) = 0
+  modular symbols of dimension 347, star = +1 lattice of rank 174, lattice of the signs of rank 174, Sturm bound 348, 70 primes, precision 2^140  (5 s)
+  full block T:  rank 18, Hilbert function [1, 4, 3, 2, 2, 2, 2, 2], socle dimension 3, Phi = [2, 2, 2, 2], lPhi = 4, lPsi = 2  (13 s)
+  quotient PT:   rank 18, Hilbert function [1, 4, 3, 2, 2, 2, 2, 2], socle dimension 3, Phi = [2, 2, 2, 2], lPhi = 4, lPsi = 2  (15 s)
+  block of E[2] at the base level 2089: rank 18  (21 s)
+  formula lPsi_T = sum + lPsi_PT: 2 = 0 + 2: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 1: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 18 = 2^k * 9: 1;  R3 base rank = 18 = 2^k * 9: 1;  R4: 1
+curve [1, 1, 1, -12, 0]: conductor 3687 = [3, 1229], cubic field discriminant 1229, [p, n_p, a_p, type] = [[3, 4, -1, "Q"], [1229, 1, 1, "ram"]], a_2 = -1
+  sel2 = 2, rank bounds [2, 2], v2(ellmoddegree) = 5, sum over Q of 1 + v2(n_q) = 3
+  modular symbols of dimension 821, star = +1 lattice of rank 412, lattice of the signs of rank 103, Sturm bound 820, 142 primes, precision 2^140  (24 s)
+  full block T:  rank 24, Hilbert function [1, 2, 3, 4, 4, 4, 3, 2, 1], socle dimension 1, Phi = [8, 4], lPhi = 5, lPsi = 5  (96 s)
+  quotient PT:   rank 4, Hilbert function [1, 1, 1, 1], socle dimension 1, Phi = [4], lPhi = 2, lPsi = 2  (96 s)
+  block of E[2] at the base level 1229: rank 8;  rank T - 2*(base rank) - rank PT = 4 (forms new at q with the other sign)  (107 s)
+  formula lPsi_T = sum + lPsi_PT: 5 = 3 + 2: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 1: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 4 = 2^k * 2: 1;  R3 base rank = 8 = 2^k * 4: 1;  R4: 1
+curve [1, 1, 0, -7, 4]: conductor 5685 = [3, 5, 379], cubic field discriminant 5685, [p, n_p, a_p, type] = [[3, 1, -1, "ram"], [5, 1, 1, "ram"], [379, 1, 1, "ram"]], a_2 = 1
+  sel2 = 1, rank bounds [1, 1], v2(ellmoddegree) = 4, sum over Q of 1 + v2(n_q) = 0
+  modular symbols of dimension 1521, star = +1 lattice of rank 764, lattice of the signs of rank 764, Sturm bound 1520, 240 primes, precision 2^140  (118 s)
+  full block T:  rank 16, Hilbert function [1, 3, 4, 4, 3, 1], socle dimension 1, Phi = [4, 2, 2], lPhi = 4, lPsi = 4  (633 s)
+  quotient PT:   rank 16, Hilbert function [1, 3, 4, 4, 3, 1], socle dimension 1, Phi = [4, 2, 2], lPhi = 4, lPsi = 4  (634 s)
+  block of E[2] at the base level 5685: rank 16  (1097 s)
+  formula lPsi_T = sum + lPsi_PT: 4 = 0 + 4: 1;  lPsi_T = v2(ellmoddegree): 1;  socle dimensions agree: 1
+  real field, k = 3: R1 lPsi_PT >= k+1: 1;  R2 rank PT = 16 = 2^k * 2: 1;  R3 base rank = 16 = 2^k * 2: 1;  R4: 1
+real-field curves: 6 of 6; R1 holds at 6; R2 at 6; R3 at 6; R4 at 6

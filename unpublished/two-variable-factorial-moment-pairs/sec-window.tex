@@ -1,0 +1,407 @@
+\section{The top degrees up to 23: primes in a window}\label{sec:window}
+
+The comparison of Sections \ref{sec:chord} and \ref{sec:circles} was
+carried out for $D\ge24$, where the matrix $A_m$ is small. For $D\le23$ the
+proof is arithmetic. In this section and the next, $D\ge2$ is an integer. The idea
+is to look at $P_m$ and $P_{m+1}$ modulo a prime $p$ that divides one of
+the integers $q_m+j$ with $D-1\le j\le m$. Modulo such a prime both
+polynomials lose their low coefficients, and what remains are two
+polynomials of one hypergeometric family whose parameters differ by one. A
+contiguous relation confines their common roots to the zeros of an explicit
+polynomial $\bb$ of degree $D-2$. In characteristic zero the same relation
+becomes an exact identity with a second explicit polynomial $\tg$. If
+$\bb$ and $\tg$ are coprime, the resultant of a common factor with $\bb$
+is a nonzero integer that is divisible by every such prime and is small.
+This is impossible once there are enough primes.
+
+\subsection{Two general facts}
+
+\begin{lemma}[Even degree]\label{lem:even}
+For even $m$ the polynomial $P_m$ has no real zero. Consequently, for every
+$m\ge1$ a common divisor of $P_m$ and $P_{m+1}$ in $\QQ[c]$ has even
+degree.
+\end{lemma}
+
+\begin{proof}
+Since $\int_0^\infty x^ie^{-x}\,dx=i!$, one has
+$\Lam(G)=\int_{[0,\infty)^2}G\,e^{-x-y}\,dx\,dy$ for a real polynomial $G$.
+For real $c$ the polynomial $F$ is real and not zero, so for even $m$ the
+power $F^m$ is nonnegative and positive on a dense open set. Hence
+$\Lam(F^m)>0$, and $P_m(c)\ne0$ by Lemma \ref{lem:moments}. A real
+polynomial without real zeros has even degree, and a common divisor of
+$P_m$ and $P_{m+1}$ divides the one with even index.
+\end{proof}
+
+Let $p$ be a prime and $v$ the $p$-adic valuation, extended to an algebraic
+closure of $\QQ_p$. By the theorem on Newton polygons, the valuations of
+the roots of a polynomial $\sum_ka_kX^k$ with $a_0\ne0$ are read off the
+lower convex hull of the points $(k,v(a_k))$: a side of slope $s$ and
+horizontal length $l$ gives exactly $l$ roots of valuation $-s$.
+
+\begin{lemma}[Root valuations at a prime above the order]\label{lem:valuations}
+Let $m\ge1$ and let $p>m+\max(2,D-1)$ be a prime. Let $j\ge0$ be least with
+$p\mid q_m+j$, and $e=v(q_m+j)$. If $D-1\le j\le m$, then $P_m$ has $j$
+roots that are $p$-adic units, and its other $m-j$ roots, if any, have
+valuation $e/(m-j)$. And $P_{m+1}$ has $j-D+1$ unit roots and $m+D-j$ roots
+of valuation $e/(m+D-j)$.
+\end{lemma}
+
+\begin{proof}
+Apply the theorem on Newton polygons to the reversed polynomial
+$X^mP_m(1/X)=\sum_k\binom{m+1}k(q_m)_kX^k$, whose roots are the inverses of
+the roots of $P_m$. The binomial coefficients $\binom{m+1}k$ and
+$\binom{m+2}k$ are units, because $p>m+2$. Since $p\ge m+D$, the $m+D$
+consecutive integers $q_m,\dots,q_m+m+D-1$ contain at most one multiple of
+$p$, namely $q_m+j$. The coefficient of $X^k$ contains the factors
+$q_m,\dots,q_m+k-1$. Its valuation is $0$ for $k\le j$ and $e$ for
+$j<k\le m$. So the polygon is horizontal up to $k=j$, and for $j<m$ it has
+one more side, from $(j,0)$ to $(m,e)$. For $P_{m+1}$ the coefficient of
+$X^k$ contains the factors $q_m+D-1,\dots,q_m+D-2+k$ with $k\le m+1$, among
+them $q_m+j$ exactly when $j\le D-2+k$. So its valuation is $0$ for
+$k\le j-D+1$ and $e$ beyond.
+\end{proof}
+
+A \emph{window prime} of $(D,m)$ is a prime $p>m+\max(2,D-1)$ for which the
+least $j\ge0$ with $p\mid q_m+j$ satisfies $D-1\le j\le m$. The number $j$
+is its \emph{index}. Every prime in the interval
+\begin{equation}\label{eq:window}
+ [\,q_m+D-1,\;q_m+m\,]=[\,(D-1)m+D+1,\;Dm+2\,]
+\end{equation}
+is a window prime, because $q_m+D-1>m+\max(2,D-1)$ and $m<p$.
+
+\subsection{Contiguous relations}
+
+For a polynomial $G$ in $c$ we write $G'$ and $G''$ for its derivatives
+with respect to $c$.
+
+\begin{lemma}\label{lem:Gcontiguous}
+For $N\ge1$ and $G=G(N,u)$:
+\begin{enumerate}
+\item $G'=N\,G(N-1,u)$;
+\item $G(N,u)-G(N,u-1)=N\,G(N-1,u)$;
+\item $c\,G''-(c+u+N-1)\,G'+N\,G=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $g_k=\binom Nk(u)_k$ be the coefficient of $c^{N-k}$. Then 1 is
+$(N-k)\binom Nk=N\binom{N-1}k$. For 2 use $(u)_k-(u-1)_k=k\,(u)_{k-1}$ and
+$k\binom Nk=N\binom{N-1}{k-1}$. For 3 the coefficient of $c^{N}$ is
+$-Ng_0+Ng_0=0$, and the coefficient of $c^{N-k-1}$ is
+\begin{multline*}
+ (N-k)(N-k-1)g_k-(u+N-1)(N-k)g_k-(N-k-1)g_{k+1}+Ng_{k+1}\\
+ =-(N-k)(u+k)\,g_k+(k+1)\,g_{k+1},
+\end{multline*}
+which is zero because $g_{k+1}=g_k\,(N-k)(u+k)/(k+1)$.
+\end{proof}
+
+Let $N$ and $u$ be indeterminates and define
+$\mathfrak A_k,\mathfrak B_k\in\ZZ[N,u][c]$ by
+\begin{gather*}
+ (\mathfrak A_1,\mathfrak B_1)=(0,1),\qquad(\mathfrak A_2,\mathfrak B_2)=(-N,\;c+u+N-1),\\
+ (\mathfrak A_{k+2},\mathfrak B_{k+2})=(c+u+N-1-k)\,(\mathfrak A_{k+1},\mathfrak B_{k+1})-(N-k)\,c\,(\mathfrak A_k,\mathfrak B_k)
+ \quad(k\ge1),
+\end{gather*}
+and for $r\ge1$ put
+\[
+ \mathfrak a_r=c\,\mathfrak A_r-\mathfrak A_{r+1},\qquad\mathfrak b_r=c\,\mathfrak B_r-\mathfrak B_{r+1}.
+\]
+
+\begin{lemma}[The shift by $r$ in the degree and by one in the parameter]\label{lem:shift}
+Let $r\ge1$. For every integer $N\ge r$, with $G=G(N,u)$,
+\[
+ c^{\,r}\,N(N-1)\cdots(N-r+1)\;G(N-r,\,u-1)=\mathfrak a_r\,G+\mathfrak b_r\,G' .
+\]
+Moreover $\mathfrak b_1=-(u+N-1)$. For $r\ge2$ the polynomial
+$\mathfrak b_r$ has degree $r-1$ in $c$ with leading coefficient $1-u$. For
+all $r$, $\mathfrak b_r(0)=-\prod_{i=1}^{r}(u+N-i)$.
+\end{lemma}
+
+\begin{proof}
+Differentiating relation 3 of Lemma \ref{lem:Gcontiguous} $k$ times gives
+$c\,G^{(k+2)}=(c+u+N-1-k)\,G^{(k+1)}-(N-k)\,G^{(k)}$. By induction on $k$
+this yields $c^{\,k-1}G^{(k)}=\mathfrak A_kG+\mathfrak B_kG'$ for $k\ge1$:
+the cases $k=1,2$ are trivial and relation 3, and the step is the recursion
+defining $\mathfrak A_k$ and $\mathfrak B_k$. By relations 2 and 1,
+$G(N,u-1)=G-G'$, and by relation 1 applied $r$ times
+$N(N-1)\cdots(N-r+1)\,G(N-r,u-1)=G^{(r)}-G^{(r+1)}$. Multiply by $c^r$.
+
+By induction $\mathfrak B_k$ is monic of degree $k-1$ in $c$. For $r\ge2$
+the recursion gives
+$\mathfrak b_r=-(u+N-r)\mathfrak B_r+(N-r+1)\,c\,\mathfrak B_{r-1}$, whose
+coefficient of $c^{r-1}$ is $-(u+N-r)+(N-r+1)=1-u$. Also
+$\mathfrak B_{k+2}(0)=(u+N-1-k)\mathfrak B_{k+1}(0)$, so
+$\mathfrak B_{r+1}(0)=\prod_{i=1}^{r}(u+N-i)$ and
+$\mathfrak b_r(0)=-\mathfrak B_{r+1}(0)$.
+\end{proof}
+
+\begin{lemma}[Simple roots modulo a prime]\label{lem:simple}
+Let $p$ be a prime, $u$ an integer and $0\le N<p$. Then the reduction of
+$G(N,u)$ modulo $p$ has no repeated root other than possibly zero.
+\end{lemma}
+
+\begin{proof}
+Let $\xi\ne0$ in an algebraic closure of $\FF_p$ be a root of $G$ and of
+$G'$. The differentiated relation above, read modulo $p$, gives
+$G^{(k)}(\xi)=0$ for all $k$ by induction. But $G^{(N)}=N!$ is not zero
+modulo $p$.
+\end{proof}
+
+\subsection{The common factor at a window prime}
+
+For given $D$ and $m$ let
+\begin{equation}\label{eq:b}
+ \bb(c)=\mathfrak b_{D-1}\big|_{N=-q_m,\;u=-(m+1)}\in\ZZ[c].
+\end{equation}
+By Lemma \ref{lem:shift}: for $D=2$, $\bb=2(m+2)$. For $D\ge3$, $\bb$ has
+degree $D-2$ and leading coefficient $m+2$. For example
+\begin{align*}
+ D=3:&\quad\bb=(m+2)\,c-(3m+4)(3m+5),\\
+ D=4:&\quad\bb=(m+2)\,c^2-2(m+2)(4m+5)\,c+(4m+4)(4m+5)(4m+6).
+\end{align*}
+
+\begin{theorem}[A common factor at a window prime]\label{thm:degree}
+Let $D\ge2$, $m\ge1$, and let $p$ be a window prime of $(D,m)$ with index
+$j$. Let $g\in\ZZ[c]$ be a monic common divisor of $P_m$ and $P_{m+1}$.
+\begin{enumerate}
+\item Modulo $p$, $P_m\equiv c^{\,m-j}\,G(j,-m-1)$ and
+$P_{m+1}\equiv c^{\,m+D-j}\,G(j-D+1,-m-2)$. Both polynomials $G$ have a
+constant term prime to $p$ and no repeated root modulo $p$.
+\item All roots of $g$ are $p$-adic units. The reduction of $g$ modulo $p$
+has no repeated root and divides the reduction of $\bb$.
+\item If $D=2$, then $g=1$. If $D\ge3$, then $\deg g\le D-2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+1. Let $k\le m$. Then $k<p$, and $\binom{m+1}k=(-1)^k(-m-1)_k/k!$. Modulo
+$p$ one has $q_m\equiv-j$, so $(q_m)_k\equiv(-j)_k$, which is
+$(-1)^kj!/(j-k)!$ for $k\le j$ and $0$ for $k>j$. Hence
+$\binom{m+1}k(q_m)_k\equiv\binom jk(-m-1)_k$ for $k\le j$, and $\equiv0$
+for $j<k\le m$. This is the first congruence. For $m+1$ replace $m+1$ by
+$m+2$ and $q_m$ by $q_m+D-1\equiv-(j-D+1)$. The constant terms are
+$(-m-1)_j$ and $(-m-2)_{j-D+1}$. Up to sign they are products of integers
+between $1$ and $m+2<p$, because $j\le m$. The roots are simple by Lemma
+\ref{lem:simple}, since $j<p$.
+
+2. A root of $g$ is a root of $P_m$ and of $P_{m+1}$. If it were not a
+unit, its valuation would be $e/(m-j)$ and also $e/(m+D-j)$, by Lemma
+\ref{lem:valuations}. So all roots of $g$ are units, and $g(0)$ is a unit.
+Write $\bar g$ for the reduction. Then $\bar g$ divides
+$c^{\,m-j}\,\overline{G(j,-m-1)}$ and is prime to $c$, so it divides
+$\overline{G(j,-m-1)}$, and likewise $\overline{G(j-D+1,-m-2)}$. In
+particular $\bar g$ has no repeated root. Apply Lemma \ref{lem:shift} with
+$r=D-1$, $N=j\ge r$ and $u=-m-1$. It is an identity in $\ZZ[c]$. At a root
+$\xi$ of $\bar g$ the left side and $G(j,-m-1)$ vanish, so
+$\mathfrak b_r(\xi)\,G(j,-m-1)'(\xi)=0$, and the second factor is not zero
+because $\xi$ is a simple root. Here $\mathfrak b_r$ is taken at $N=j$,
+$u=-m-1$. It is a polynomial in $N$ with integer coefficients and
+$j\equiv-q_m$ modulo $p$, so its reduction is that of $\bb$. Hence every
+root of $\bar g$ is a root of $\bar\bb$.
+
+3. For $D=2$, $\bb=2(m+2)$ is prime to $p$, because $p>m+2$ and $p$ is odd.
+So $\bar g$ has no root, and $\deg g=\deg\bar g=0$. For $D\ge3$ the leading
+coefficient $m+2$ of $\bb$ is prime to $p$, so $\bar\bb$ has degree $D-2$,
+and $\bar g$ divides it because $\bar g$ has no repeated root.
+\end{proof}
+
+The two reductions do share roots at some window primes, so a single prime
+does not suffice. A common factor over $\QQ$ would have to reduce into the
+zeros of $\bb$ at every window prime at once.
+
+\subsection{Top degrees two and three}
+
+Let $\vartheta(t)$ be the sum of $\ln p$ over the primes $p\le t$. By
+Rosser and Schoenfeld \cite[Theorem~4]{RS},
+\begin{equation}\label{eq:RS}
+ \vartheta(t)>t\Bigl(1-\frac1{2\ln t}\Bigr)\ \ (t\ge563),\qquad
+ \vartheta(t)<t\Bigl(1+\frac1{2\ln t}\Bigr)\ \ (t>1).
+\end{equation}
+
+\begin{lemma}[Primes in the windows]\label{lem:primes}
+\begin{enumerate}
+\item For $m\ge281$ there is a prime in $(m+2,\;2m+2]$.
+\item For $m\ge187$ there is a prime in $[2m+4,\;3m+2]$.
+\item For $4\le D\le10$ and $m\ge25000$ there are at least $270$ primes in
+the interval \eqref{eq:window}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. Here $2m+2\ge564$ and $\ln(m+2)\ge\ln283>5.6$. So by \eqref{eq:RS}
+$\vartheta(2m+2)-\vartheta(m+2)>m-\dfrac{3m+4}{2\ln(m+2)}>m-\dfrac{3m+4}{11.2}>0$.
+
+2. Here $3m+2\ge563$ and $\ln(2m+3)\ge\ln377>5.9$. So
+$\vartheta(3m+2)-\vartheta(2m+3)>(m-1)-\dfrac{5m+5}{2\ln(2m+3)}>(m-1)-\dfrac{5m+5}{11.8}>0$.
+
+3. Put $U=Dm+2$ and $V=(D-1)m+D$. Then $V\ge3m\ge75000>e^{11}$, so both
+logarithms exceed $11$ and
+\[
+ \vartheta(U)-\vartheta(V)>(U-V)-\frac{U+V}{22}
+ =(m-D+2)-\frac{(2D-1)m+D+2}{22}\ge\frac{3m-188}{22}.
+\]
+Each prime in $(V,U]$ contributes at most $\ln(10m+2)$. So their number is
+at least $(3m-188)/(22\ln(10m+2))$. This function increases for
+$m\ge25000$, and at $m=25000$ it exceeds $273$.
+\end{proof}
+
+\begin{corollary}[Top degrees two and three]\label{cor:D23}
+Let $D=2$ or $D=3$. For every order $m\ge1$ the polynomials $P_m$ and
+$P_{m+1}$ are coprime.
+\end{corollary}
+
+\begin{proof}
+Let $D=2$. Then $q_m=m+2$, and a prime $p$ with $m+2<p\le2m+2$ lies in
+\eqref{eq:window}, so it is a window prime, and Theorem \ref{thm:degree}
+gives $\gcd(P_m,P_{m+1})=1$. For $m\ge281$ such a prime exists by Lemma
+\ref{lem:primes}. Let $D=3$. By Theorem \ref{thm:degree} a common divisor
+has degree at most one at an order with a window prime, and by Lemma
+\ref{lem:even} its degree is even. For $m\ge187$ Lemma \ref{lem:primes}
+gives a prime in \eqref{eq:window}. For the remaining orders, $m\le280$
+for $D=2$ and $m\le186$ for $D=3$, a computation (Section
+\ref{sec:computations}) finds a prime in the interval, or a prime $l$
+modulo which $P_m$ and $P_{m+1}$ are coprime. Monic integer polynomials
+that are coprime modulo $l$ are coprime over $\QQ$, because a monic common
+divisor has integer coefficients and keeps its degree modulo $l$.
+\end{proof}
+
+\subsection{An exact identity and a criterion}
+
+Put $r=D-1$, $q=q_m$ and $\hQ=Q+1=Dm+3$. Let $\ab(c)$ and $\bb(c)$ be
+$\mathfrak a_r$ and $\mathfrak b_r$ at $N=-q$, $u=-(m+1)$, and
+\begin{equation}\label{eq:gamma}
+ \gb(c)=(-1)^r(\hQ)_{r+1}-c\,\ab(c)+\hQ\,\bb(c).
+\end{equation}
+
+\begin{theorem}[An exact contiguity identity]\label{thm:identity}
+Let $D\ge2$ and $m\ge1$. Then $\gb(0)=0$, and with $\tg=\gb/c\in\ZZ[c]$,
+\begin{equation}\label{eq:identity}
+ (-1)^r(q)_r\,P_{m+1}=\bigl(c\,\ab+(1-\hQ)\,\bb\bigr)P_m+c\,\bb\,P_m'-K_m\,\tg .
+\end{equation}
+In particular $\xi\,\bb(\xi)\,P_m'(\xi)=K_m\,\tg(\xi)$ at every common
+zero $\xi$ of $P_m$ and $P_{m+1}$.
+\end{theorem}
+
+\begin{proof}
+Let $\mathcal F(w,u;Z)=\sum_{k\ge0}(w)_k(u)_kZ^k/k!$, a power series in $Z$
+whose coefficients are polynomials in $w$ and $u$. It is symmetric in $w$
+and $u$, and $G(N,u)(c)=c^N\mathcal F(-N,u;Z)$ with $Z=-1/c$, for every
+integer $N\ge0$. Since $dZ/dc=Z^2$,
+$G(N,u)'=c^N\bigl(Nc^{-1}\mathcal F+Z^2\mathcal F_Z\bigr)$, where
+$\mathcal F_Z$ is the derivative in $Z$. Divide the identity of Lemma
+\ref{lem:shift} by $c^N$:
+\begin{multline*}
+ N(N-1)\cdots(N-r+1)\,\mathcal F(-N+r,u-1;Z)\\
+ =\mathfrak a_r\,\mathcal F(-N,u;Z)+\mathfrak b_r\bigl(Nc^{-1}\mathcal F(-N,u;Z)+Z^2\mathcal F_Z(-N,u;Z)\bigr).
+\end{multline*}
+Here $u$ is an indeterminate, and $\mathfrak a_r$, $\mathfrak b_r$ are
+polynomials in $c=-1/Z$ of degree less than $r$ with coefficients in
+$\ZZ[N,u]$. So both sides are Laurent series in $Z$ with finitely many
+negative powers, and each coefficient is a polynomial in $N$ and $u$. The
+two sides agree for all integers $N\ge r$. A polynomial in $N$ that
+vanishes at infinitely many integers is zero, so they agree identically in
+$N$. Put $N=-q$ and $u=-(m+1)$. The left factor becomes $(-1)^r(q)_r$. By
+symmetry $\mathcal F(q,-m-1;Z)=c^{-m-1}H_m$, by \eqref{eq:H}, and
+$\mathcal F(q+r,-m-2;Z)=c^{-m-2}G(m+2,q+r)=c^{-m-2}H_{m+1}$. Also
+$Z^2\mathcal F_Z(q,-m-1;Z)=(c^{-m-1}H_m)'=c^{-m-1}H_m'-(m+1)c^{-m-2}H_m$,
+and the term $Nc^{-1}\mathcal F$ becomes $-q\,c^{-m-2}H_m$. Since
+$q+m+1=\hQ$, multiplying by $c^{m+2}$ gives
+\[
+ (-1)^r(q)_r\,H_{m+1}=(c\,\ab-\hQ\,\bb)\,H_m+c\,\bb\,H_m'.
+\]
+Now $H_m=c\,P_m+K_m$ and $H_{m+1}=c\,P_{m+1}+K_{m+1}$ with
+$K_{m+1}=(q+r)_{m+2}$. Since $(q)_rK_{m+1}=(q)_{m+r+2}=K_m\,(\hQ)_{r+1}$,
+substitution gives
+\[
+ (-1)^r(q)_r\,c\,P_{m+1}=c\bigl(c\,\ab+(1-\hQ)\bb\bigr)P_m+c^2\,\bb\,P_m'-K_m\,\gb .
+\]
+At $c=0$ this shows $\gb(0)=0$. Divide by $c$.
+\end{proof}
+
+For $D=3$, $\tg=-(m+1)(3m+4)$. For $D=4$,
+$\tg=(m+1)\bigl((m+2)\,c+4m(4m+5)\bigr)$.
+
+\begin{lemma}[A bound for the roots]\label{lem:rootbound}
+Every complex root $\xi$ of $P_m$ satisfies $|\xi|\le(m+1)\,q_m$.
+\end{lemma}
+
+\begin{proof}
+Let $u_k=\binom{m+1}k(q_m)_k$ for $0\le k\le m$ be the coefficients of
+$P_m$, and $B=u_1=(m+1)q_m$. The ratio $u_{k+1}/u_k=(m+1-k)(q_m+k)/(k+1)$
+decreases with $k$: the numerator changes by $m-q_m-2k<0$. So
+$s_k=B u_k-u_{k+1}\ge0$ for $0\le k\le m-1$. Put $s_m=B u_m>0$. Then
+$(c-B)P_m=c^{m+1}-\sum_{k=0}^{m}s_kc^{m-k}$. For $|c|=\rho>B$ the sum has
+absolute value at most
+$\sum_ks_k\rho^{m-k}=\rho^{m+1}-(\rho-B)P_m(\rho)<\rho^{m+1}$. So
+$P_m(c)\ne0$.
+\end{proof}
+
+Lemma \ref{lem:tridiagonal} gives the better bound $|\xi|\le2Dm+4$: if
+$|c|>2Q$, then $|c-\lambda|>Q\ge|\lambda|$ for every zero $\lambda$ of
+$H_m$, so $|H_m(c)|>|H_m(0)|$ and $c$ is not a root of $P_m$. The bound
+$(m+1)q_m$ is kept here because the computations below use it.
+
+\begin{theorem}[A criterion]\label{thm:criterion}
+Let $D\ge3$ and $m\ge1$. Let $\mathcal W$ be the product of the window
+primes of $(D,m)$, let $\|\bb\|_1$ be the sum of the absolute values of the
+coefficients of $\bb$, and $B=(m+1)q_m$. If $\bb$ and $\tg$ are coprime in
+$\QQ[c]$ and
+\begin{equation}\label{eq:criterion}
+ \mathcal W>\|\bb\|_1\,B^{\,D-2},
+\end{equation}
+then $\gcd(P_m,P_{m+1})=1$.
+\end{theorem}
+
+\begin{proof}
+Suppose not. Let $g\in\ZZ[c]$ be a monic irreducible common divisor, of
+degree $d\ge1$, with roots $\xi_1,\dots,\xi_d$.
+
+If $\bb(\xi_1)=0$, then $g$ divides $\bb$, so $\bb(\xi_i)=0$ for all $i$.
+By Theorem \ref{thm:identity}, $K_m\tg(\xi_i)=0$, so $g$ divides $\tg$ as
+well, against the hypothesis. Hence the integer
+$\mathcal R=\prod_i\bb(\xi_i)$, the resultant of $g$ and $\bb$, is not
+zero.
+
+Let $p$ be a window prime. By Theorem \ref{thm:degree} the reduction of $g$
+divides the reduction of $\bb$. Divide $\bb$ by the monic polynomial $g$ in
+$\ZZ[c]$: $\bb=g\,h+s$ with $\deg s<d$. Modulo $p$ the remainder is zero, so
+$s=p\,w$ with $w\in\ZZ[c]$. Then
+$\mathcal R=\prod_is(\xi_i)=p^d\prod_iw(\xi_i)$, and the last product is
+the resultant of $g$ and $w$, an integer. So $p^d$ divides $\mathcal R$ for
+every window prime, and $\mathcal W^d\le|\mathcal R|$.
+
+By Lemma \ref{lem:rootbound}, $|\bb(\xi_i)|\le\|\bb\|_1B^{D-2}$, since
+$\bb$ has degree $D-2$ and $B\ge1$. So
+$\mathcal W^d\le(\|\bb\|_1B^{D-2})^d$, against the hypothesis.
+\end{proof}
+
+\begin{corollary}[Top degrees up to ten]\label{cor:D10}
+Let $2\le D\le10$. For every order $m\ge1$ the polynomials $P_m$ and
+$P_{m+1}$ are coprime.
+\end{corollary}
+
+\begin{proof}
+For $D=2,3$ this is Corollary \ref{cor:D23}. Let $4\le D\le10$. The
+following four statements rest on exact computations described in Section
+\ref{sec:computations}.
+\begin{itemize}
+\item As polynomials in $c$ with coefficients in $\ZZ[m]$, $\bb$ has degree
+$D-2$ with leading coefficient $m+2$, and $\tg$ has degree $D-3$ with
+leading coefficient $(m+1)(m+2)$. Neither vanishes at an order $m\ge1$, so
+the resultant in $c$ of $\bb$ and $\tg$, a polynomial in $m$, specializes
+to the resultant of the specialized polynomials. It is not zero, and after
+the substitution $m\to m+1$ all its coefficients have the same sign. So it
+has no real root $m\ge1$, and $\bb$ and $\tg$ are coprime at every order.
+\item Let $\hat\bb(m)$ be the sum over the coefficients of $\bb$, which are
+polynomials in $m$, of the polynomials with the absolute values of their
+coefficients. Then $\|\bb\|_1\le\hat\bb(m)$ for $m\ge0$, and
+$\bigl((D-1)m+D+1\bigr)^{3D-4}>\hat\bb(m)\,B^{D-2}$ for all $m\ge1$. So
+Theorem \ref{thm:criterion} applies at every order with at least $3D-4$
+primes in the interval \eqref{eq:window}.
+\item For $m\ge25000$ there are at least $270$ such primes by Lemma
+\ref{lem:primes}, and $3D-4\le26$. For $250<m<25000$ there are at least
+$3D-4$, by a count.
+\item For each $m\le250$ there is a prime modulo which $P_m$ and $P_{m+1}$
+are coprime.
+\end{itemize}
+\end{proof}

@@ -1,0 +1,34 @@
+{
+  "title": "Consecutive factorial moments of the polynomials \\((x+y)^D+c\\,x(x+y)^{D-2}\\)",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Proves that no two consecutive positive factorial moments of (x+y)^D + c x (x+y)^(D-2) vanish, for every integer D at least 2, every order and every c in a field of characteristic zero. The roots of the moment polynomials are a level set of the characteristic polynomial of a complex symmetric tridiagonal matrix, and a common root of two consecutive orders is excluded by the derivative of the logarithm of the determinant along a chord. This gives the integers D from 24 to 99 at orders from 200 on, with exact traces of sixteen matrix powers and one rational certificate for each D, and real D from 63 on by general bounds. The orders up to 200 are settled for all these D by one prime for each order, and the top degrees up to 23 by an arithmetic argument with primes in a window. The proof relies on exact computations kept with the research note.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-25",
+  "abstract": "Let \\(\\Lambda\\) be the linear functional on polynomials in two variables with \\(\\Lambda(x^iy^j)=i!\\,j!\\). For an integer \\(D\\ge2\\) and an element \\(c\\) of a field of characteristic zero put \\(F=(x+y)^D+c\\,x(x+y)^{D-2}\\). We prove that \\(\\Lambda(F^m)\\) and \\(\\Lambda(F^{m+1})\\) are not both zero, for every such \\(D\\), every \\(c\\) and every \\(m\\ge1\\). The moment of order \\(m\\) is a constant times a polynomial \\(P_m(c)\\), and \\(c\\,P_m(c)\\) plus a constant is a Laguerre polynomial with a large negative parameter, hence the characteristic polynomial of a complex symmetric tridiagonal matrix. After scaling, the roots of \\(P_m\\) are the solutions \\(z\\ne1\\) of \\(\\det(z-A_m)=\\det(1-A_m)\\) for a matrix \\(A_m\\) of small norm. A common root of \\(P_m\\) and \\(P_{m+1}\\) gives two such points, for two consecutive orders, on one chord through the point \\(1\\), and the derivative of the logarithm of the determinant along the chord excludes this. For the integers \\(24\\le D\\le99\\) and the orders \\(m\\ge200\\) this is made exact through the traces of the first sixteen powers of the matrix, which are polynomials in the order, with one certificate in rational arithmetic for each \\(D\\). For real \\(D\\ge63\\) and \\(m\\ge200\\) a cruder comparison with general bounds suffices. The orders \\(m\\le200\\) are settled for all these \\(D\\) at once by one prime for each order, and the top degrees \\(D\\le23\\) by an arithmetic argument with primes that divide one of the integers \\((D-1)m+2+j\\). The proof relies on exact computations, which are described.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "source": "main.tex",
+  "pdf": "two-variable-factorial-moment-pairs.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798156800 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=two-variable-factorial-moment-pairs main.tex",
+  "verification_record": "verification.json",
+  "checksums": "SHA256SUMS.txt",
+  "research_note": "../../research/factorial/image-rigidity/FLAT_TOP_LINEAR_ANGULAR_TERM_TWO_WINDOW.md",
+  "verification": {
+    "scope": "Internal proof reading of every section against the research note, the exact computations of the PARI/GP program kept with the research note, second implementations inside the project of the two analytic certificates, PDF build and visual inspection, and one PDF-only read of the first edition by a fresh AI agent, recorded as internal review, with the revision that followed it.",
+    "limits": "No external review, no independent replay and no formal verification. The second implementations are not independent replays, and there is none for the orders up to 200 or for the top degrees up to 23. The literature on zeros of Laguerre polynomials with negative parameters was consulted through titles and abstracts only. The arithmetic sections 7 and 8 were transcribed from the research note and have had one reading in this form. The revised edition was not read again by a PDF-only reader, and the certificate data are in the supplement, not in the PDF.",
+    "blind_reader": "Performed on the first edition by an internal AI agent with the PDF only, isolated by instruction; it found no error in a proof and eight errors in remarks, which were corrected. Not an external or human review. See verification.json.",
+    "external_review": false,
+    "formal_verification": false
+  },
+  "next_steps": [
+    "Have the chord criterion of Section 4 and the certificate for the top degrees 24 to 99 read by a specialist, including the Rouche annulus, the radial bound and the derivative along the chord.",
+    "Replay the computations of Section 9 independently, above all the one prime for each order up to 200 and the lists of orders for the top degrees up to 23, which have no second implementation.",
+    "Check the lowest coefficient of the resultant in Section 6 and the exponent bounds of Section 8 line by line.",
+    "Read the primary literature on zeros of Laguerre polynomials with negative parameters and on common zeros of Laguerre polynomials before any claim of novelty.",
+    "Run a PDF-only read of the revised edition by a human reader, with the supplement at hand for the certificate data."
+  ]
+}

@@ -17,6 +17,7 @@ Drafts and standalone notes with their current review status.
 | [Primitive sums of powerful integers and the \(abc\) endpoint](powerful-number-representations/) | draft |
 | [Asymptotic counts for powerful triples with arbitrary common divisor](powerful-triple-asymptotics/) | draft |
 | [Counting Arithmetic Progressions of Powerful Numbers](powerful-progressions/) | draft |
+| [Consecutive factorial moments of the polynomials \((x+y)^D+c\,x(x+y)^{D-2}\)](two-variable-factorial-moment-pairs/) | draft |
 
 ## Parked
 

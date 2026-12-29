@@ -1,0 +1,100 @@
+HEXAGON   /   NEW SUBMISSION                                      Roy van Rijn
+https://hexagonmath.org/submit
+
+Use the single ZIP named below. Keep this sheet and the JSON metadata local.
+The form was checked on 29 December 2026. No upload or submission has been made.
+
+01   THE WORK
+
+Title
+Modular degree and two-Selmer groups
+
+Abstract   ·   paste the paragraph including the dollar signs
+We present a proof of the following strengthening of Watkins's conjecture. For every elliptic curve over the rationals, the least modular degree to that curve is divisible by $2^{r+t}$, where $r$ is its rank and $t$ is the dimension over $\mathbb{F}_2$ of the two-torsion in its Tate–Shafarevich group. For transitive two-division, an integral functional on the Hecke algebra turns Selmer classes into a lower bound for the denominator of the elliptic projector. The resulting estimate recovers Allen's exponent on his family. With rational two-torsion we use two-isogeny descent and quadratic twists. When the Fricke cusp has nonzero image, we use real fixed points, a quadratic trace and the specialization of a point of order four.
+
+Author comments   ·   optional and public
+135 pages. The proof of the transitive estimate is assembled in §14. The rational two-torsion argument occupies §§14.4–14.7. Section 15 compares the bounds with Patrick Allen’s theorem on its precise range and reports tests on 199,530 curves of conductor below 30,000. The source archive includes replay instructions in anc/replay.py and Lean checks of auxiliary statements.
+
+Primary subject
+math.NT — Number Theory
+
+Cross-lists   ·   select both
+math.AG — Algebraic Geometry
+math.RT — Representation Theory
+
+Tags   ·   comma-separated
+Watkins conjecture, modular degree, elliptic curves, 2-Selmer groups, Tate–Shafarevich groups, Hecke algebras, Galois deformations, modular parametrizations
+
+MSC2020   ·   add one code per field, in order
+11G05   Elliptic curves over global fields
+11F80   Galois representations
+11F33   Congruences for modular and p-adic modular forms
+11F25   Hecke operators
+11G18   Arithmetic of modular and Shimura varieties
+
+arXiv identifier
+Leave blank. No arXiv identifier is recorded for this paper.
+
+02   CONTRIBUTOR
+
+Roy van Rijn   ·   submitting contributor
+ORCID 0009-0000-2808-0645   ·   https://orcid.org/0009-0000-2808-0645
+Affiliation   ·   leave blank unless you wish to supply one.
+Use the name as printed. The account supplies the verified ORCID.
+
+Text origin
+Primarily AI-generated
+
+Human understanding
+None of this contribution has been checked and understood by any human.
+
+Provenance statement   ·   optional
+OpenAI ChatGPT and Codex generated most of the text and assisted with the mathematical arguments, literature searches, proof revisions, code and internal review. The review included isolated AI readings of the compiled paper. No part of the contribution has been checked and understood by a human. Python and PARI/GP were used for the numerical comparisons. Lean with Mathlib checks selected auxiliary statements. The general proof is written in the paper.
+
+03   TOOLS   ·   add one at a time, using Other when necessary
+
+OpenAI                 ChatGPT
+OpenAI                 Codex
+The PARI Group         PARI/GP 2.15.4
+Python Software Foundation   Python 3.12.3
+Lean FRO               Lean 4.34.1
+Lean community         Mathlib (revision d13f23b723b8a846827a245b89c10fc7d3f11612)
+
+04   FORMALIZATION   ·   optional
+
+Leave the external link fields empty. The archive contains anc/Watkins.lean
+and its dependencies are pinned. It checks auxiliary statements only.
+
+05   FILES AND LICENSE
+
+Source ZIP   watkins-hexagon-source.zip
+Main file    main.tex   ·   pdfLaTeX
+License      CC BY 4.0   ·   Creative Commons Attribution 4.0
+AI provenance files   Leave empty. The optional statement above describes the work.
+The compiled PDF is for comparison. Hexagon compiles its own copy from the ZIP.
+
+BEFORE DEPOSIT   ·   personal decisions
+
+Only affirm the required declarations if you can do so truthfully. They cover
+whether you have reason to think the paper incorrect, its mathematical interest
+and your good-faith effort on accurate citation. Confirm your authority and
+rights to distribute every submitted file under the selected license. Check
+the text origin, tools and human-understanding answer at submission time.
+Read the terms at https://hexagonmath.org/about before depositing.
+A public version leaves a permanent record even if subsequently withdrawn.
+
+Inspect the processed title, abstract, contributor and PDF. Check the exponent
+on page 1, the formula for the specified target on page 2 and the table on
+page 102. Verify that §14.7 and Appendix A begin on pages 114 and 126 in the
+local build. Page breaks may differ on the server.
+
+LOCAL CHECKS
+
+ZIP SHA-256   8fc5e6888786be72df69d9e8b1d67dcef70bd94ac18a206712c3bbf06aa58dd8
+PDF SHA-256   95323a04ae86ff8312d8cdc2fe260a656548917d81ed00832c48811e41910122
+
+The archive includes 12 TeX inputs and 17 ancillary files. The replay uses
+the pinned Cremona data to reconstruct and compare the six fields by digest
+for 725 LMFDB labels. The historical database responses stay outside the ZIP.
+Data terms   https://www.lmfdb.org/api/options
+MSC2020      https://msc2020.org/

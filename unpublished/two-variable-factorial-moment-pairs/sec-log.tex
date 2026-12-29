@@ -1,0 +1,265 @@
+\section{The scaled matrix and the logarithm of its determinant}\label{sec:log}
+
+In this section and the next two, $D\ge24$ is a real number. The matrix
+$T_m$ has entries of the size $Dm$. Its eigenvalues turn out to lie within
+about $2m\sqrt D$ of the point $-Dm$, and the roots of $P_m$ near the
+circle of radius $Dm$ about that point. We move the point to the origin
+and the circle to the unit circle. Put
+\begin{equation}\label{eq:A}
+ A_m=1+\frac{T_m}{mD},\qquad z=1+\frac{c}{mD}.
+\end{equation}
+The matrix $A_m$ is complex symmetric and tridiagonal, with the diagonal
+entries $d_k=(2k-2)/(mD)$ for $0\le k\le m$ and the entries $i\,b_k$ next to
+the diagonal, where
+\[
+ b_k=\frac{\sqrt{k\,(Dm+3-k)}}{mD}\qquad(1\le k\le m).
+\]
+By Lemma \ref{lem:tridiagonal} and \eqref{eq:H},
+\begin{equation}\label{eq:det}
+ H_m(c)=(mD)^{m+1}\det(z-A_m),\qquad K_m=(mD)^{m+1}\det(1-A_m)>0 .
+\end{equation}
+So $c$ is a root of $P_m$ exactly when
+\begin{equation}\label{eq:level}
+ z\ne1\qquad\text{and}\qquad\det(z-A_m)=\det(1-A_m).
+\end{equation}
+The entries of $A_m$ are small: the diagonal is of the size $1/D$ and the
+entries next to it are of the size $1/\sqrt D$. So $\det(z-A_m)$ is close to
+$z^{m+1}$ and $\det(1-A_m)$ is close to $1$ in the logarithmic scale that
+matters, and the solutions $z$ of \eqref{eq:level} lie near the unit
+circle. The lemmas of this section make this quantitative.
+
+For a complex square matrix $Y$ let $\|Y\|$ be its largest singular value,
+$\|Y\|_1$ the sum of its singular values, and $\|Y\|_2^2$ the sum of the
+squares of the absolute values of its entries. Three classical facts are
+used. First, $|\tr(YZ)|\le\|Y\|_1\,\|Z\|$: write
+$Y=\sum_j\sigma_j\,x_jy_j^{*}$ with the singular values $\sigma_j$ and unit
+vectors $x_j$, $y_j$; then $\tr(YZ)=\sum_j\sigma_j\,y_j^{*}Zx_j$. Second,
+$\|Y+Z\|_1\le\|Y\|_1+\|Z\|_1$: there is a matrix $V$ with $\|V\|\le1$ and
+$\tr((Y+Z)V)=\|Y+Z\|_1$, and the first fact applies to $\tr(YV)$ and
+$\tr(ZV)$. Third, the inequality of Schur: the sum of $|\alpha|^2$ over the
+eigenvalues $\alpha$ of $Y$, with multiplicity, is at most $\|Y\|_2^2$,
+because $Y$ is unitarily similar to a triangular matrix with the
+eigenvalues on its diagonal.
+
+\begin{lemma}[The size of $A_m$]\label{lem:size}
+Let $m\ge4$ be an integer and $D\ge24$ a real number. Put
+\begin{equation}\label{eq:constants}
+ a=\frac2D+\frac2{\sqrt D},\qquad e_1=\frac3D+\frac{2.81}{\sqrt D},\qquad
+ \eps=\frac{2\sqrt{D+\frac1{16}}}D,\qquad f=\frac{4D+3}{16D+1}.
+\end{equation}
+\begin{enumerate}
+\item $\|A_m\|\le a$.
+\item Every eigenvalue $\alpha$ of $A_m$ satisfies $|\alpha|\le\eps$, and
+$\eps<\frac12$.
+\item $\|A_m\|_2^2\le(m+1)\bigl(\frac1D+\frac3{4D^2}\bigr)=(m+1)\,f\,\eps^2$.
+\item Let $A_m\oplus0$ be the matrix $A_m$ with a zero row and a zero
+column added at the index $m+1$. Then $\|A_{m+1}-(A_m\oplus0)\|_1\le e_1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. Write $A_m=A'+iB$, where $A'$ is diagonal and $B$ is real symmetric with
+zero diagonal and the entries $b_k$ next to it. Then $|d_k|\le2/D$, so
+$\|A'\|\le2/D$. The norm of a real symmetric matrix is at most its largest
+row sum of absolute values, so $\|B\|\le2\max_kb_k$. The product
+$k(Dm+3-k)$ increases with $k$ for $k\le m$. So the largest entry is
+$b_m=\sqrt{D-1+3/m}\,/D\le1/\sqrt D$.
+
+2. Let $v$ be an eigenvector for $\alpha$ with $\sum_k|v_k|^2=1$ and
+$\mu=\sum_kk\,|v_k|^2\le m$. Then $\alpha=1+\lambda/(mD)$ with the
+eigenvalue $\lambda$ of $T_m$ for $v$. By Lemma \ref{lem:tridiagonal},
+$\Re\alpha=(2\mu-2)/(mD)$, and
+\[
+ |\alpha|^2\le\frac{(2\mu-2)^2+4\mu\,(Dm+2-\mu)}{(mD)^2}=\frac{4+4\mu\,mD}{(mD)^2}
+ \le\frac4D+\frac4{m^2D^2}\le\eps^2 .
+\]
+And $\eps^2=(4D+\frac14)/D^2<\frac14$ for $D\ge24$.
+
+3. One has $\|A_m\|_2^2=\sum_{k=0}^{m}d_k^2+2\sum_{k=1}^{m}b_k^2$. Here
+$\sum_k(2k-2)^2=4+\frac23(m-1)m(2m-1)$ and
+$2\sum_kk\,(Dm+3-k)=(Dm+3)\,m(m+1)-\frac13m(m+1)(2m+1)$. The sum of the two
+is $Dm^2(m+1)+\frac23(m+1)(m^2-m+6)$. So
+\[
+ \|A_m\|_2^2=(m+1)\Bigl(\frac1D+\frac2{3D^2}\Bigl(1-\frac1m+\frac6{m^2}\Bigr)\Bigr).
+\]
+The inner bracket is at most $\frac98$, because $m^2+8m-48=(m+12)(m-4)\ge0$.
+And $f\,\eps^2=(4D+3)/(4D^2)$.
+
+4. Put $E=A_{m+1}-(A_m\oplus0)=E'+iE''$ with $E'$ diagonal and $E''$ real
+symmetric with zero diagonal. The diagonal entries of $E'$ are
+$-(2k-2)/(m(m+1)D)$ for $0\le k\le m$ and $2m/((m+1)D)$ at $k=m+1$. So
+\[
+ \|E'\|_1=\frac{2+m(m-1)+2m^2}{m(m+1)D}=\frac{3m^2-m+2}{m(m+1)D}\le\frac3D .
+\]
+Write $b_k^{(m)}$ for the number $b_k$ of the order $m$. The entries of
+$E''$ next to the diagonal are $y_k=b_k^{(m+1)}-b_k^{(m)}$ for
+$1\le k\le m$ and
+$y_{m+1}=b_{m+1}^{(m+1)}=\sqrt{D-1+3/(m+1)}\,/D\le1/\sqrt D$. The matrix
+$E''$ is the sum over $k$ of the matrices with the two entries $y_k$ and
+zeros elsewhere, and such a matrix has the nonzero singular values $|y_k|$,
+$|y_k|$. So $\|E''\|_1\le2\sum_k|y_k|$. For $1\le k\le m$ and real $x$ in
+$[m,m+1]$ put $g_k(x)=\sqrt{k(Dx+3-k)}/(xD)$ and $X=Dx$. Then
+\[
+ -g_k'(x)=\frac{\sqrt k\,(X/2+3-k)}{x^2D\sqrt{X+3-k}}
+ =\frac{\sqrt k}{2x^{3/2}\sqrt D}\cdot\frac{X+6-2k}{\sqrt X\,\sqrt{X+3-k}} .
+\]
+The last fraction is positive. For $k\ge3$ it is at most $1$, because then
+$X+6-2k\le X+3-k\le X$. For $k=1$ it is $(X+4)/\sqrt{X(X+2)}\le1+4/X$, and
+for $k=2$ it is $(X+2)/\sqrt{X(X+1)}\le1+2/X$. Since $x\ge m$ and
+$X\ge Dm$,
+\[
+ \sum_{k=1}^{m}|y_k|\le\frac1{2m^{3/2}\sqrt D}\Bigl(\sum_{k=1}^{m}\sqrt k+\frac{4+2\sqrt2}{Dm}\Bigr)
+ \le\frac1{\sqrt D}\Bigl(\frac13+\frac1{4m}+\frac{3.42}{Dm^{5/2}}\Bigr)\le\frac{0.4003}{\sqrt D}.
+\]
+Here $\sum_{k=1}^{m}\sqrt k\le\frac23m^{3/2}+\frac12\sqrt m$: the square
+root is concave, so its integral over $[k-1,k]$ is at least
+$\frac12(\sqrt{k-1}+\sqrt k)$. The last step uses $m\ge4$ and $D\ge24$.
+Hence $\|E\|_1\le3/D+2\,(0.4003+1)/\sqrt D\le e_1$.
+\end{proof}
+
+Let $m\ge4$, and let $\alpha_0,\dots,\alpha_m$ be the eigenvalues of $A_m$
+with multiplicity. For $|s|\,\eps<1$ put
+\begin{equation}\label{eq:L}
+ L_m(s)=\frac1{m+1}\sum_j\log(1-s\,\alpha_j)=\sum_{k\ge1}\ell_k(m)\,s^k,\qquad
+ \ell_k(m)=-\frac{\tr(A_m^k)}{k\,(m+1)},
+\end{equation}
+with the principal logarithm. Conjugation by the diagonal matrix with the
+entries $i^k$ turns $A_m$ into a real matrix. So the traces, and the
+numbers $\ell_k(m)$, are real. By \eqref{eq:det}, for every complex
+$\zeta$ with $|\zeta|>\eps$, and in particular for $|\zeta|\ge\frac12$,
+\begin{equation}\label{eq:logdet}
+ \frac1{m+1}\log\frac{|\det(\zeta-A_m)|}{\det(1-A_m)}
+ =\log|\zeta|-\Re\bigl(L_m(1)-L_m(1/\zeta)\bigr).
+\end{equation}
+In particular, if $c$ is a root of $P_m$ and $|z|>\eps$, then by
+\eqref{eq:level}
+\begin{equation}\label{eq:t}
+ \log|z|=\Re\bigl(L_m(1)-L_m(1/z)\bigr).
+\end{equation}
+This is the equation of the curve on which the roots lie. Its right side is
+small because the coefficients $\ell_k$ are small.
+
+\begin{lemma}[The coefficients of $L_m$]\label{lem:coeff}
+Let $m\ge4$ be an integer and $D\ge24$ a real number.
+\begin{enumerate}
+\item $\ell_1(m)=-\dfrac1D+\dfrac2{mD}$ and
+$\ell_2(m)=\dfrac1{2D}-\dfrac{(m-1)(m-2)}{m^2D^2}$.
+\item $|\ell_k(m)|\le f\,\eps^k/k$ for $k\ge2$.
+\item $\ell_1(m+1)-\ell_1(m)=-\dfrac2{m(m+1)D}$,
+$|\ell_2(m+1)-\ell_2(m)|\le\dfrac3{m^2D^2}$, and for $k\ge3$
+\[
+ |\ell_k(m+1)-\ell_k(m)|\le\frac1{m+2}\Bigl(e_1a^{k-1}+\frac{f\,\eps^k}k\Bigr).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. $\tr A_m=\sum_kd_k=(m+1)(m-2)/(mD)$. The diagonal entries of $A_m^2$ are
+$d_k^2-b_k^2-b_{k+1}^2$, with $b_0=b_{m+1}=0$. With the two sums of the
+last proof,
+\begin{align*}
+ (mD)^2\tr A_m^2&=4+\tfrac23(m-1)m(2m-1)-(Dm+3)\,m(m+1)+\tfrac13m(m+1)(2m+1)\\
+ &=(m+1)\bigl(2(m-1)(m-2)-Dm^2\bigr).
+\end{align*}
+
+2. By the inequality of Schur and parts 2 and 3 of Lemma \ref{lem:size},
+$|\tr A_m^k|\le\sum_j|\alpha_j|^k\le\eps^{k-2}\,\|A_m\|_2^2\le(m+1)\,f\,\eps^k$.
+
+3. The first formula follows from part 1. Also by part 1,
+$\ell_2(m+1)-\ell_2(m)=-(m-1)(3m+2)/(m^2(m+1)^2D^2)$, and
+$(m-1)(3m+2)\le3(m+1)^2$. For $k\ge3$ put $Y=A_{m+1}$ and $Z=A_m\oplus0$.
+Then $\tr Z^k=\tr A_m^k$, and $\|Y\|\le a$, $\|Z\|\le a$ by Lemma
+\ref{lem:size} at the orders $m+1$ and $m$. Now
+\[
+ \tr Y^k-\tr Z^k=\sum_{j=0}^{k-1}\tr\bigl(Y^j\,(Y-Z)\,Z^{k-1-j}\bigr),
+\]
+and each term is at most $\|Y-Z\|_1\,a^{k-1}\le e_1a^{k-1}$ in absolute
+value. Finally
+\[
+ \ell_k(m+1)-\ell_k(m)=-\frac{\tr Y^k-\tr Z^k}{k\,(m+2)}-\frac{\ell_k(m)}{m+2},
+\]
+and part 2 bounds the last term.
+\end{proof}
+
+Part 3 is what makes a comparison of two consecutive orders possible at
+every order: the coefficients of $L_{m+1}-L_m$ are of the size $1/m$
+whatever the ratio $m/D$ is. The bound loses much, because the new row of
+$A_{m+1}$ and the rescaling of the old entries are counted separately,
+while in $\tr A^k/(m+1)$ they nearly cancel. The next lemma shows that
+the coefficients can be computed exactly.
+
+\subsection{The traces are polynomials in the order}
+
+Let $W_m=mD\,A_m=T_m+mD$. It is tridiagonal with rows and columns
+$0,\dots,m$. Its diagonal entries are $2j-2$, and the product of its two
+entries between the indices $j-1$ and $j$ is $-j\,(Dm+3-j)$. By
+\eqref{eq:L},
+\begin{equation}\label{eq:ellW}
+ \ell_k(m)=-\frac{\tr W_m^k}{k\,(m+1)\,(mD)^k}.
+\end{equation}
+
+\begin{lemma}[The traces are polynomials in the order]\label{lem:traces}
+Let $D\ge24$ be a real number and $k\ge1$ an integer.
+\begin{enumerate}
+\item There is a polynomial $\pi_k$ of degree at most $k$ with
+$\tr W_m^k=(m+1)\,\pi_k(m)$ for every integer $m\ge1$. So
+$\ell_k(m)=\sum_{j=0}^{k}\ell_{k,j}\,m^{-j}$ for every integer $m\ge1$,
+where $-k\,D^k\,\ell_{k,j}$ is the coefficient of $m^{k-j}$ in $\pi_k$.
+\item For integers $m\ge m_0\ge1$,
+\[
+ |\ell_k(m)|\le\sum_{j=0}^{k}\frac{|\ell_{k,j}|}{m_0^{\,j}},\qquad
+ m\,|\ell_k(m+1)-\ell_k(m)|\le\sum_{j=1}^{k}\frac{j\,|\ell_{k,j}|}{m_0^{\,j}} .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+1. Put $h_j=2j-2$ and $w_j=-j\,(Dm+3-j)$ for every integer $j$. A walk of
+length $k$ on the integers makes $k$ steps, each by $-1$, $0$ or $1$. Give a
+step by $0$ at $j$ the weight $h_j$, a step from $j-1$ to $j$ the weight
+$w_j$ and a step from $j$ to $j-1$ the weight $1$, and give a walk the
+product of the weights of its steps. A closed walk makes as many steps from
+$j-1$ to $j$ as from $j$ to $j-1$. So the product of the entries of $W_m$
+along a closed walk in $\{0,\dots,m\}$ is the weight of the walk, and the
+entry of $W_m^k$ at $(j,j)$ is the sum of the weights of the closed walks
+of length $k$ from $j$ that stay in $\{0,\dots,m\}$.
+
+Let $p_k(j,m)$ be the sum of the weights of all closed walks of length $k$
+from $j$ on the integers. A walk is given by $j$ and by its sequence of
+steps. Its weight is a polynomial in $j$ and $m$ of total degree at most
+$k$: a step by $0$ gives a factor of degree $1$, and a step upward gives a
+factor of degree $2$, while there is a step downward for each step upward.
+So $p_k$ is a polynomial of total degree at most $k$. For $0\le i<k/2$ let
+$g_{k,i}(m)$ be the sum of the weights of the closed walks of length $k$
+from $m-i$ that pass the edge $\{m,m+1\}$. It is a polynomial in $m$ of
+degree at most $k$, and each of its terms has the factor
+$w_{m+1}=-(m+1)\,((D-1)m+2)$. A closed walk of length $k$ from $m-i$ with
+$i\ge k/2$ does not reach $m+1$.
+
+Now let $m\ge0$ be an integer; the argument also covers $m=0$. Since
+$w_0=0$, a closed walk that passes the
+edge $\{-1,0\}$ has weight $0$. A closed walk from $j$ with $0\le j\le m$
+that leaves $\{0,\dots,m\}$ passes $\{-1,0\}$ or $\{m,m+1\}$. And if
+$0\le m<i$, a walk from $m-i<0$ that passes $\{m,m+1\}$ also passes
+$\{-1,0\}$, so $g_{k,i}(m)=0$. Hence
+\[
+ \tr W_m^k=\sum_{j=0}^{m}p_k(j,m)-\sum_{0\le i<k/2}g_{k,i}(m).
+\]
+For an integer $\nu\ge0$ the sum $\sum_{j=0}^{m}j^\nu$ is a polynomial in
+$m$ of degree $\nu+1$ that vanishes at $m=-1$. So the first sum is a
+polynomial in $m$ of degree at most $k+1$ that vanishes at $m=-1$, and the
+second sum is a polynomial of degree at most $k$ that is divisible by
+$m+1$. This gives $\pi_k$, and \eqref{eq:ellW} gives the formula for
+$\ell_k(m)$.
+
+2. For $m\ge m_0$ one has $m^{-j}\le m_0^{-j}$ and
+$0\le m^{-j}-(m+1)^{-j}\le j\,m^{-j-1}$, because $(1+1/m)^{-j}\ge1-j/m$.
+\end{proof}
+
+For example $\pi_1=m-2$ and $\pi_2=2(m-1)(m-2)-Dm^2$, in agreement with part 1
+of Lemma \ref{lem:coeff}. A polynomial of degree at most $k+1$ is
+determined by its values at $k+2$ points, so $\pi_k$ can be found for a given
+$D$ by computing $\tr W_m^k$ at $k+2$ orders. Part 2 then bounds
+$\ell_k(m)$ and its change from one order to the next for all orders
+$m\ge m_0$ at once, and the change is of the size $1/m^2$ times the
+coefficients.
