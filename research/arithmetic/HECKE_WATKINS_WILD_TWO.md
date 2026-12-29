@@ -2056,14 +2056,14 @@ dyadic cost. \(\square\)
 
 **Corollary (Watkins at split two with defect 24).**
 
-With the stated inputs and [Tang v1 Theorem 1.1](HECKE_WATKINS_ADDITIVE.md)
+With the stated inputs and [the two-isogeny argument](HECKE_WATKINS_ADDITIVE.md#rational-two-torsion-at-arbitrary-level)
 for rational two-torsion, every \(E/\mathbf Q\) with \(G_2=1\)
 and \(e=24\) satisfies \(2^{\operatorname{rank} E(\mathbf Q)}\mid m_E\).
 
 Indeed if \(E(\mathbf Q)[2]=0\), the action on the three nonzero
 points is transitive. The split bounds for \(S_3\) and \(C_3\)
 then apply and \(s\) bounds the rank by Kummer theory. Otherwise
-use Tang's rank statement. \(\square\)
+use Theorem 14.3, which adapts Tang's method. \(\square\)
 
 ### Two curves at the smallest odd budget
 

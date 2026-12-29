@@ -37,10 +37,11 @@ dimension of the two-Selmer group. The argument uses a canonical
 differential on a local deformation space to construct an integral
 functional on the full Hecke algebra. It includes cyclic cubic
 two-division and wild reduction at two. We specify the modularity,
-support and local compatibility inputs. At squarefree conductor
-with rational two-torsion we prove the bound for the
-two-Selmer dimension less the rational two-torsion dimension. With Tang's theorem at the remaining
-levels this gives Watkins's divisibility under the stated inputs.
+support and local compatibility inputs. For rational two-torsion we adapt Tang's
+argument to prove rank divisibility and obtain the Selmer
+bound after subtracting the rational two-torsion dimension
+at squarefree conductor or when the central value vanishes.
+Together these give Watkins's divisibility under the stated inputs.
 Tables below conductor thirty thousand compare with Allen's theorem.
 \end{abstract}
 \tableofcontents
@@ -83,20 +84,20 @@ cubic image \(b=u+\sum_{p\in R}(a(p)-1)\), where \(u\) counts
 the odd additive primes and \(R\) the odd multiplicative primes.
 \end{theorem}
 \begin{corollary}\label{rank}
-Under these hypotheses, at squarefree conductor
+Under these hypotheses, if \(N\) is squarefree,
+\(L(E,1)=0\), or at least two odd primes are additive, then
 \[
            v(m_E)\ge s(E)-\dim_{\F_2}E(\Q)[2].
 \]
-Assume also Tang's Theorem 1.1 \cite{r2852} for nonsquarefree
-conductor with rational two-torsion. Then
-\(2^{\operatorname{rank}E(\Q)}\mid m_E\) for every \(E/\Q\).
+For every \(E/\Q\) we have
+\(2^{\operatorname{rank}E(\Q)}\mid m_E\).
 \end{corollary}
 \begin{proof}
 Without a rational point of order two the three nonzero points
 form a transitive set, giving the two groups of Theorem~\ref{main}.
-With such a point at squarefree conductor Theorem~\ref{squarefree}
-gives the estimate by a separate argument, even in rank zero.
-Kummer theory gives the rank inequality. Tang covers the remaining case.
+Kummer theory gives the rank inequality. With a rational point
+of order two use Theorems~\ref{squarefree} and~\ref{torsionall},
+adapting Tang \cite{r2852}.
 \end{proof}
 
 When a twist at two changes additive reduction to semistable
@@ -105,8 +106,8 @@ least one further factor of two. Its proof keeps track of which
 local Selmer coordinates we really need to kill.
 
 \paragraph{Inputs and scope.}
-The transitive case uses neither Tang's rank theorem nor Allen's
-complete intersection theorem. For local calculations at two we
+We do not assume Tang's rank theorem or Allen's complete
+intersection theorem. For local calculations at two we
 use the ordinary charts of Khare--Wintenberger, Kisin's rings,
 the block and compatibility results of Pašk\=unas--Tung and
 Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
@@ -7155,20 +7156,24 @@ At a prime \(p\mid N\),
                                                                \tag{Cpt}
 \]
 Here \(w_d\) is the Atkin--Lehner involution. We give the
-argument to specify the integral input.
+argument to specify the integral input. The first assertion
+holds for any exact \(d\) at arbitrary level, for any map
+normalized at infinity over a finite extension of \(\Q_p\).
+The same generality applies to the diamond translations below.
 
-Use auxiliary full level \(a\ge3\) divisible by \(N/p\) and
+Write \(N=p^r M\) with \(p\nmid M\). Use auxiliary full
+level \(a\ge3\) divisible by \(M\) and
 prime to \(p\), fixing the Weil pairing over an unramified
 extension. On the smooth ordinary component take the connected
-order-\(p\) subgroup. This component contains the Tate cusps
+order-\(p^r\) subgroup. This component contains the Tate cusps
 over \(\infty\) and \(w_d\infty\) with that subgroup. Indeed
-the latter cusp has denominator \(N/d\) divisible by \(p\).
+the latter cusp has denominator \(N/d\) divisible by \(p^r\).
 On \(\operatorname{Tate}(z^a)\) the two bases
 \((\zeta_a,z)\) and \((\zeta_a z^{N/d},z)\) give the two
-cusps on retaining \(\mu_p\) and the \(N/p\) part of the
+cusps on retaining \(\mu_{p^r}\) and the \(M\) part of the
 first vector. These charts are smooth with parameter \(z\), and the component is
-geometrically connected since the subgroup is the Frobenius
-kernel on the ordinary fibre \cite[\S8.11, Corollary 10.13.12,
+geometrically connected since the subgroup is the kernel of
+the \(r\)-fold Frobenius on the ordinary fibre \cite[\S8.11, Corollary 10.13.12,
 Proposition 13.4.4 and Theorem 13.4.7]{KM}.
 The Néron mapping property gives the first assertion.
 
@@ -7187,11 +7192,12 @@ through a nontrivial isogeny.
 
 These translations lie in \(E'^0(\Q_p)\). Over the fine
 auxiliary curve away from the supersingular points and cusps
-specify \(\mu_p\hookrightarrow E_{\rm univ}[p]\). This
+specify \(\mu_{p^r}\hookrightarrow E_{\rm univ}[p^r]\). This
 moduli problem is étale over the auxiliary curve. On the
-ordinary special fibre the embedding identifies \(\mu_p\)
-with the Frobenius kernel. By Cartier duality this specifies
-a generator of the Verschiebung kernel. Thus the geometric
+ordinary special fibre the embedding identifies \(\mu_{p^r}\)
+with the kernel of the \(r\)-fold Frobenius, since the quotient
+is étale. By Cartier duality this specifies a generator of
+the kernel of the \(r\)-fold Verschiebung. Thus the geometric
 special fibre is the ordinary open of the connected smooth
 Igusa curve \cite[\S4.9 and Corollary 12.6.2]{KM}.
 Each diamond lifts by rescaling the embedding and multiplying
@@ -7308,6 +7314,388 @@ two-torsion. Odd degree preserves \(u\) by the isomorphism
 on two-torsion and local Kummer conditions. Even degree adds
 at least one to \(n-2\), enough by descent on the target.
 \end{proof}
+
+\subsection{The primes that contribute twice}\label{torsiontwists}
+
+At a prime of additive reduction the two isogeny descents can
+both acquire a variable. How can one involution pay for two
+variables? Following Tang \cite[\S\S3,5--8]{r2852}, we use
+quadratic twists. We count only \emph{positive} discriminants.
+The real place then does two jobs. It supplies one row of the
+descent calculation and separates the original form from every
+other form in the sum.
+
+\begin{theorem}\label{torsionall}
+Suppose \(E(\Q)[2]\ne0\). Then \(v(m_E)\ge\operatorname{rank}E(\Q)\).
+In fact \(v(m_E)\ge u(E)\) if \(L(E,1)=0\) or if at least
+two odd primes are additive.
+\end{theorem}
+
+We give the argument, including the integral steps, so the use
+of Tang's method does not require his theorem as an input.
+It remains to treat nonsquarefree level. We may suppose
+\[
+             \phi(0)=0\qquad\text{or}\qquad a\ge2,                 \tag{AtZero}
+\]
+where \(\phi\) is a least-degree map normalized at infinity
+and \(a\) counts odd additive primes. Indeed positive rank implies
+\(L(E,1)=0\) by Kato \cite[Corollary 14.3(2)]{r2468}, with the
+trivial character and the quotient of \(J_1(N)\) through \(J_0(N)\).
+Integration down the imaginary axis gives the first equality
+when the central value vanishes. We prove the assertion for \(u\)
+under (AtZero), directly on the given target.
+
+\paragraph{Counting twice.}
+Write \(m\) for the number of odd multiplicative primes and
+\(f=v(N)\). For \(f=0,1,2,\ge3\) respectively put
+\(j=0,1,0,2\). Fix the two descents of Section~\ref{torsion}.
+At an odd additive prime the two local image dimensions sum to
+two, by the same kernel sequence on local points. Indeed the
+dimension modulo doubling equals the two-torsion dimension
+by passage to a finite quotient by an open pro-\(p\) subgroup.
+Let \(R\) consist of those odd additive primes at which both
+images are lines containing a class of odd valuation. At every
+other odd additive prime at least one valuation vanishes.
+
+In \(\F_2^R\) take the subspace \(U\) of vectors \(x\) for which
+\[
+ D_x=\prod_{p\in R}(p^*)^{x_p}>0,\quad
+ p^*=(-1)^{(p-1)/2}p,\quad
+ \chi_x(q)=1\quad(q\in S),
+\]
+where \(\chi_x\) is the character of \(D_x\) and \(S\) consists
+of the odd multiplicative primes together with two if \(j>0\).
+Put \(h=\dim U\).
+We claim
+\[
+                       u(E)\le a+m+j-1+h.                         \tag{Des}
+\]
+
+First check why \(j=0\) for \(f=2\). Additive reduction
+with Swan conductor zero at two is potentially good, since a
+ramified quadratic character there is wild. Tame inertia has
+order three by the automorphism group of the good special fibre.
+Over a strict unramified base the component group is therefore
+killed by three. Indeed restrict to the totally ramified cubic
+of good reduction and take the norm. Weil restriction of the
+good model is smooth with connected special fibre, an elliptic
+curve extended by two successive additive groups from the two
+nilpotent layers. Thus the norm lands in the identity component.
+This applies to both isogenous curves. Their distinguished points
+of order two are nonsingular and cannot be formal by the integral
+logarithm of Section~\ref{liftmap}. Complete the square integrally
+(\(a_1,a_3\) are even) and move the point to zero. In
+\(y^2=x(x^2+Ax+B)\) the linear coefficient \(B\) is a unit.
+The Kummer value is \(x\) modulo squares by its divisor, with
+value \(B\) at the point and \(1\) at infinity. Its valuation
+is even by the equation, on either curve.
+
+Now count both global square classes together. There are at most
+\(2a+m+j+1\) coordinates by Section~\ref{torsion}, allowing
+both valuations at two for \(f\ge3\) and just one free real
+sign. Discard \(a-|R|\) coordinates as above. At \(p\in R\)
+each line prescribes the quadratic residue symbol of the unit
+part as a function of the valuation parity. Add the two linear
+equations and restrict their sum to the free sign and the \(m\)
+multiplicative coordinates, including also one available
+coordinate at two if \(j>0\). The coefficients are the symbols
+\((-1/p),(q/p)\) in additive notation, whichever side has the
+coordinate. By reciprocity a combination of these rows vanishes
+on the selected columns exactly when its vector belongs to \(U\).
+Thus there are at least \(|R|-h\) more independent equations.
+Subtracting two for the kernel sequence gives (Des).
+
+\paragraph{The sign quotient.}
+Use the full Atkin--Lehner group, adjoining \(s:z\mapsto z+1/2\)
+if \(f\ge3\). Then \(s\) fixes infinity and acts by \(-1\)
+on the form since all even coefficients vanish. It is rational
+by the expansion at infinity. It normalizes \(\Gamma_0(N)\)
+and commutes with the odd involutions, since conjugating
+\(\left(\begin{smallmatrix}dA&B\\NC&dD\end{smallmatrix}\right)\)
+of determinant \(d\) for odd exact \(d\) preserves this shape
+(\(A,D\) are odd). For \(w=w_{2^f}\), the square of \(sw\)
+equals that of \(sw_N\), represented by
+\(\left(\begin{smallmatrix}N/4-1&-1/2\\N/2&-1\end{smallmatrix}\right)\).
+Only its square belongs to \(\Gamma_0(N)\). Thus \(s,w\)
+generate a dihedral group of order eight. Both preserve the
+odd cusp types, so intersection with the odd group is trivial.
+
+Let \(H\) be the kernel of the sign on the differential and
+\(Y=X_0(N)/H\). Thus
+\[
+ \log_2|H|\ \ge\ a+m+j-1+\mathbf1_{f\ge2},                       \tag{H}
+\]
+with equality for \(f\ge3\). As before write \(t(g)=\phi(g\infty)\).
+The Atkin--Lehner values are torsion since a good \(T_l\)
+takes each exact-divisor cusp to \(l+1\) copies of itself,
+and \(l+1-a_l\ne0\). At an odd additive \(p\), the identity
+component has no two-primary torsion by reduction to the additive
+group. Thus \(t(w_d)\) has odd order if \(p\nmid d\) by (Cpt).
+For \(a>0\) this covers every prime-power generator except possibly
+one when \(a=1\). Then \(t(w_N)=0\) by (AtZero), so the remaining
+translation also has odd order by the signed composition law.
+As \(t(s)=0\), the homomorphism on the two-group \(H\) is zero.
+Write \(\phi=\psi\pi\) for the resulting factorization through \(Y\).
+
+For \(a=0\) we must have \(f\ge2\). If \(f=2\) all rational
+two-torsion lies in \(E^0(\Q_2)\). For any additive reduction at
+two this group has at most two points of two-power order by the
+formal logarithm and reduction to \(\F_2^+\). If \(f\ge3\),
+commutation with \(s\) kills twice each odd translation, and
+(Cpt) puts them in this same group. The relation \(t(w_N)=0\)
+recovers \(t(w)\) from them. In either case \(\phi\) factors
+through a subgroup of index at most two in \(H\), enough by
+(Des) and (H) since \(h=0\).
+
+\paragraph{A sum with a prescribed denominator.}
+Assume \(a>0\). At odd primes wild inertia acts trivially on
+\(T_2 E\), since the mod-two stabilizer of a nonzero vector
+and the kernel of reduction are pro-two. Odd additive primes
+therefore have exponent two. Potentially multiplicative ones
+become multiplicative under ramified quadratic twist. In the
+potentially good case tame inertia has order two or four
+(a cyclic two-group in \(\mathrm{SL}_2(\Q_2)\), where an
+element of order eight would have trace \(\pm\sqrt2\)).
+Order two becomes good. Order four stays additive even after
+base extension of ramification index two.
+
+Let \(g_x\) be the normalized form of the twist by \(D_x\).
+It has the original signs at primes where the conductor exponent
+stays positive and unchanged. Indeed an unramified quadratic
+twist multiplies the local root number by
+\(\chi_x(q)^{v_q(N)}\) \cite[Proposition 8(ii)]{Rohr}, trivial
+here. At ramified order four the twist interchanges the two
+inertia characters. For \(p\equiv-1\bmod4\) Frobenius exchanges
+the lines and its square is unchanged, so the representation
+is isomorphic. For \(p\equiv1\bmod4\) the unitary characters
+are inverse and their root numbers multiply to the value of
+either at \(-1\) by local duality \cite[\S1]{Rohr}, unchanged
+by the twist. Here we use the weight-two identification of
+local Atkin--Lehner signs with local root numbers.
+
+For each drop from two to \(r=0,1\) replace the form \(g\) by
+\[
+                   g(z)+\epsilon_p\epsilon'_p p^{2-r}
+                                  g(p^{2-r}z).
+\]
+Here \(\epsilon_p\) is the desired sign and \(\epsilon'_p\)
+the sign before raising, \(1\) if \(r=0\). Indeed the Fricke
+involution exchanges the two degeneracy pullbacks up to the
+old Fricke sign by substitution, and the involutions away
+from \(p\) commute with both pullbacks. Denote the resulting
+form by \(F_x\). It has first coefficient one and all the
+desired signs, including that of \(s\) when present.
+
+At a raised prime every positive-power coefficient is even.
+For \(r=1\) the two terms are odd, and for \(r=0\) the good
+recurrence modulo two alternates \(1,0\) since rational
+two-torsion gives \(a_p\) even. An additional unramified
+quadratic twist multiplies the coefficient of \(p^i\) by
+\(\chi(p)^i\), since for \(r=1\) it also changes
+\(\epsilon'_p=-a_p\) by \(\chi(p)\).
+
+Consequently for any dyadic integers \(b_p\equiv1\bmod2\),
+even in an extension, we have coefficientwise
+\[
+           \sum_{x\in U}\Big(\prod b_p^{x_p}\Big) F_x
+                            \in 2^h\mathcal O[[q]].              \tag{S}
+\]
+Indeed \(b^e=(1+b)/2+(-1)^e(1-b)/2\) for \(e=0,1\), so
+it suffices to weight by characters. For a fixed index \(n\),
+every odd additive prime dividing \(n\) must have dropped in
+level or the coefficient vanishes. If there are \(k\) such
+primes, this imposes \(k\) conditions \(x_p=1\), possibly
+inconsistent. On the resulting affine space multiplicativity
+and the preceding twist rule give a constant divisible by
+\(2^k\) times a character, up to sign. Indeed the ratio of
+two twists there is unramified at every prime of \(n\).
+The character sum vanishes or contributes the size of that
+space, of dimension at least \(h-k\).
+
+Finally each \(F_x\) for \(x\ne0\) is orthogonal to \(F_0\).
+Otherwise self-adjoint Hecke operators away from \(N\) would
+give equal eigenvalues there, hence a rational isogeny to the
+twist by the isogeny theorem. Over the real quadratic field
+this gives a nonzero anti-invariant endomorphism. Every real
+endomorphism acts by a real scalar preserving a period lattice,
+hence by an integer, a contradiction.
+
+\subsection{Putting the sum on the quotient}\label{torsionintegral}
+
+We finish Theorem~\ref{torsionall}. For \(f\le1\) we need
+\(h\) more powers of two in \(\deg\psi\). For \(f\ge2\) we
+need only \(h-1\). This one unit of slack lets us divide a
+map first and descend it afterwards.
+
+\paragraph{Good or multiplicative at two.}
+For \(f\le1\) descend \(2^{-h}\sum F_x\,dq/q\) to \(Y\).
+We check that the resulting form belongs to the Néron cotangent
+lattice of \(J_Y\), including at wild fixed points. We give
+details following \cite[Lemma 6.2 and Proposition 6.3]{r2852}.
+
+Over the completed strict unramified base the modular model
+is smooth for \(f=0\). For \(f=1\) use the semistable model
+before resolving the nodes, with two components interchanged
+by \(w_2\), meeting at supersingular points
+\cite[\S5.2, proofs of Lemmas 5.19--20]{r1724}.
+The involutions extend by their moduli descriptions.
+In each case \(H\) acts freely at the special cusp at infinity
+and at its translates, since the odd involutions change the
+prime-to-two cusp type. At \(w_2\infty\) when present the
+same holds, and the same expansion works up to sign. Thus by
+(S) the descended differential is integral at a smooth point
+of every component of the quotient.
+
+Here is the local justification that this test suffices. Over
+the complete base \(B\) with uniformizer \(2\), take the
+effective stabilizer of order \(n\). At a smooth point the
+norm of a parameter has order \(n\) on the special fibre,
+so generates the invariant ring over \(B\) by Weierstrass
+preparation, the fixed-field degree and normality. At
+\(xy=2^e\) first take a stabilizer preserving branches, of
+order \(n\). The norms \(X,Y'\) equal \(x^n,y^n\) times
+units by their divisors. They give a finite map to
+\(XY'=2^{en}\), since the special closed fibre of the map
+is finite. The degree is \(n\), as seen at the generic point
+of one branch. There is one prime above it, uniformizer \(2\)
+on both sides and residue degree \(n\) by the order of the
+other parameter. Thus this normal ring is again the invariant
+ring. If an involution \(\tau\) still exchanges branches,
+\(X+\tau X\) has order one on each. It gives a finite free
+map to a smooth disk of degree two by colength two modulo
+\(2\) and Cohen--Macaulayness, hence gives the quotient.
+
+So the quotient is normal with invertible relative dualizing
+sheaf. The cusp tests exclude all vertical poles, and there
+are no horizontal poles in characteristic zero. Resolving
+thick nodes preserves dualizing sections, as \(dx/x=-dy/y\)
+pulls back to logarithmic generators on the chain
+(subdivide using \(x/2^i,2^{i+1}/x\)). On a regular
+semistable model relative duality now identifies these
+sections with the cotangent lattice, since the identity
+component of the Néron model is the relative connected Picard
+scheme by Raynaud.
+
+Pull back by the polarization dual \(\psi_*^\vee:E\to J_Y\).
+The result is
+\[
+                      \frac{\deg\psi}{2^h c_E}\,\omega_E .
+\]
+Indeed \(\psi_*\psi_*^\vee=[\deg\psi]\), and the other terms
+vanish by orthogonality, which is preserved on descent since
+pullback scales the pairing by \(|H|\). The dual extends to
+Néron models and \(c_E\) is integral at two by the smooth
+Tate chart. This proves \(v(\deg\psi)\ge h\).
+
+\paragraph{Additive at two.}
+Suppose \(f\ge2\). We may assume \(h\ge2\), hence \(a\ge2\).
+First note two consequences of the lifting argument of
+Section~\ref{liftmap}. For any elliptic curve \(A/\Q\) additive
+at two let \(c_A\) be its least-degree Manin constant,
+\(A_0\) its optimal curve and \(b=v(c_A)\). Then
+\[
+ b=0\quad\text{if \(A\) is optimal or has an odd additive prime},
+ \qquad v(m_A/c_A^2)\ge v(m_{A_0})-1.                            \tag{Man}
+\]
+Indeed lift through \([2^b]\) using the same logarithm.
+Diamond translations lie in the identity components at bad
+primes by Section~\ref{torsion}. Thus they vanish at an odd
+additive prime, and in any case have image of order at most
+two at two. Doubling the lift therefore descends, forcing
+\(b\le1\) by minimality. For an optimal curve and \(b>0\)
+monodromy would fill \(A[2^b]\) since the connected kernel
+gives surjectivity on integral homology, impossible. Finally
+\(b=1\) requires even isogeny degree from \(A_0\), since an
+odd isogeny has unit differential multiplier at two. This
+proves (Man).
+
+Suppose some odd additive prime has inertia of order four.
+Work over \(L=\Q(\sqrt{p^*}:p\in R)\), unramified at two.
+That prime stays additive over \(L\), since the odd-prime
+ramification indices divide two. Each \(F_x\) is realized by
+a map to \(E_L\) taking infinity to zero, with differential
+\[
+                d_x\sqrt{D_x}\,F_x\,dq/q,\qquad
+                   d_x\in\Q,\quad v(d_x)=0 .
+\]
+Indeed use the least map to the twist, the two degeneracy
+pullbacks with their signs at each lowered prime, and the
+twisting isomorphism. The factors \(p^{2-r}\) are already in
+the pullbacks. The Manin constants are odd by (Man), and the
+isomorphism contributes \(\sqrt{D_x}\) times a rational dyadic
+unit by Galois conjugation and minimality over the unramified
+dyadic base. Choose the roots multiplicatively and take \(\phi\)
+for \(x=0\).
+
+Weight the maps by integers \(n_x\) with \(n_0=1\) and
+\(n_xd_x\equiv c_E\bmod 2^h\). The sum \(P\) has differential
+divisible by \(2^h\) at infinity by (S), since
+\((1+\sqrt{p^*})/2\) is integral. Even coefficients vanish.
+Thus the logarithm lifts \(P\) through \([2^h]\) at all dyadic
+places. At odd places use formal inversion on local minimal
+models. For the unbounded denominators argument one can pass
+to the Hilbert class field as in \cite[Lemma 2.2]{r2852}.
+The ideal of minimal differentials becomes principal and
+minimality persists under unramified extension. Scaling to its
+generator and matching the remaining Weierstrass changes by
+the Chinese remainder theorem gives a global minimal equation.
+The lift on the curve with \(\mu_N\)-embedding is defined
+over \(L\) by uniqueness at infinity. Its diamond translations
+vanish at the surviving additive prime by the component argument.
+We have obtained \(Q:X_0(N)_L\to E_L\) with \([2^h]Q=P\).
+
+The differences under \(H\) are translations since all terms
+have the same signs. For \(f=2\) these translations are killed
+by two. For \(f\ge3\), \(Q s=-Q\), so twice each odd translation
+vanishes, and write \(Qw=\epsilon(w)Q+T\).
+For positive sign \(w^2=1\) gives \(2T=0\). For negative
+sign \(Qsw=Q-T\), so \((sw)^4=1\) gives \(4T=0\).
+Thus \(T\) has two-power order. It lies in the identity
+component at the surviving
+odd prime by (Cpt), hence is zero. Thus \([2]Q\) descends to
+a map \(B:Y_L\to E_L\). Composing on Jacobians gives
+\[
+             [2^{h-1}]B_*\psi_*^\vee=[\deg\psi]
+\]
+by orthogonality as before. Acting on integral homology shows
+\(2^{h-1}\mid\deg\psi\), as required.
+
+\paragraph{When every odd additive prime can be removed.}
+Twist by the product of \emph{all} their \(p^*\) to obtain
+\(A\), with \(g\) primes now good and \(t\) now multiplicative,
+\(g+t=a\ge2\). The norm calculation of Section~14.2 gives
+\[
+ v(m_E)\ \ge\ v(m_{A_0})-1+
+ \sum_{\rm mult}v(p^2-1)+
+ \sum_{\rm good}v\big((p-1)((p+1)^2-a_p^2)\big),                 \tag{N}
+\]
+summing only over the changed primes. Indeed substitute
+\(X=p^{-2}\) in the same recurrence with \(p\) in place of
+two and multiply by the index ratio \(p\) or \(p(p+1)\).
+This gives the displayed factors up to powers of \(p\).
+The period area ratio is a dyadic unit by unramified twisting
+at two. Now apply (Man). Each summand is at least three, since
+\(a_p\) is even in good reduction.
+
+For \(f=2\) the sign kernel on \(A_0\) loses at most one
+power to translations as above, giving \(v(m_{A_0})\ge m+t-1\).
+Thus (N) gives at least \(m+2a-1\), enough by (Des).
+For \(f\ge3\) write \(2^\ell\) for the size of its translation
+image on the sign kernel. Then
+\[
+ v(m_{A_0})\ge m+t+2-\ell,\qquad \ell\le3.
+\]
+Indeed the odd translations together have order at most two
+in the dyadic identity component, and the dyadic one has
+order dividing four. We do not assume (AtZero) for \(A_0\).
+If \(\ell\ge2\), four rational torsion points of two-power
+order specialize injectively at each good \(p\). Hence
+\(4\mid p+1-a_p\) and also \(4\mid p+1+a_p\). Each good
+summand is then at least five. Subtracting the upper bound
+\(m+2a+1\) in (Des) from (N) leaves at least \(g+2t-\ell\)
+if \(\ell\le1\), and \(3g+2t-\ell\) otherwise. Both are
+nonnegative since \(a\ge2\). This finishes the proof.
+\hfill\(\square\)
 
 \section{How far the estimates go}\label{data}
 The opening pair illustrates a real boundary. The first discriminant
@@ -7637,6 +8025,28 @@ if it reduces to the node. We also check the determinant sign
 on all 96 pairs of matrices modulo four with the first squaring
 to \(-I\) and the second invertible and anticommuting.
 
+\paragraph{The other 71,310 curves with rational two-torsion.}
+Here \(f=v(N)\) and \(a\) counts odd additive primes.
+For a check using only the conductor, enlarge \(R\) in (Des)
+to all odd additive primes. This can only increase \(h\).
+Write \(h^+\) and \(D^+\) for the resulting dimension and
+upper bound. All descents give \(u\le D^+\). The last two
+counts give equalities in this test and in \(u\le v(m_E)\).
+The example minimizes \(v(m_E)-u\) among curves with \(u>r\),
+breaking ties by conductor and label.
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ccrrrrrlrr}\toprule
+\(f\)&\(a\)&Total&\(u>r\)&\(h^+>0\)&\(u=D^+\)&\(u=v\)&Example&\(u\)&\(v\)\\\midrule
+\input verification/nonsquarefree.tex
+\bottomrule\end{tabular}
+\end{center}
+We find \(u\le v(m_E)\) throughout. This includes 30,288
+curves of rank zero with \(a<2\), for which these two data
+alone do not give the central vanishing or ramification
+hypothesis of Theorem~\ref{torsionall}. We have not tested
+central vanishing here.
+
+
 \paragraph{When both fixed lines matter.}
 Among the transitive curves, 2,815 have \(8\mid N\) with all
 odd prime divisors \(1\bmod4\), outside CNS Theorem 6.12(c).
@@ -7792,7 +8202,7 @@ ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
 \begin{thebibliography}{99}
-\small\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+\small\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
 \bibitem{Wat} M. Watkins, \emph{Computing the modular degree of an elliptic curve},
 Experiment. Math. 11 (2002), 487--502.
 \bibitem{CDT} F. Calegari, V. Dimitrov and Y. Tang,
@@ -7874,6 +8284,8 @@ J. Amer. Math. Soc. \textbf{21} (2008), 513--546.
 \href{https://webusers.imj-prg.fr/~pierre.colmez/kirilov.pdf}{\emph{Représentations de \(\mathrm{GL}_2(\Q_p)\) et (\(\varphi\), \(\Gamma\))-modules}}.
 \bibitem{r2851} Pierre Colmez, Gabriel Dospinescu and Vytautas Pašk\=unas, Cambridge J. Math. 2 (2014),
 \href{https://webusers.imj-prg.fr/~pierre.colmez/PCD.pdf}{\emph{The p-adic local Langlands correspondence for \(\mathrm{GL}_2(\Q_p)\)}}.
+\bibitem{Rohr} D. Rohrlich, Compositio Math. 100 (1996), 311--349,
+\href{https://www.numdam.org/item/CM_1996__100_3_311_0/}{\emph{Galois theory, elliptic curves, and root numbers}}.
 \bibitem{r2852} Qiyue Tang, preprint 2611.00285v1,
 \href{https://hexagonmath.org/pdf/2611.00285v1}{\emph{Watkins's conjecture for elliptic curves with rational two-torsion}}.
 \bibitem{r2853} Olivier Brinon and Brian Conrad,

@@ -826,7 +826,7 @@ Thus the degree exponent at \(F\) is at least
 \]
 The odd twist factors are those of (4), while the dyadic factor
 is nonnegative by the [order-six transfer](HECKE_WATKINS_TAME_TWO.md#global-comparison-and-twisting)
-using Tang v1 Proposition 2.6. For clarity, if the twist at 2
+using [the integral lift of §14.1](../../unpublished/watkins/main.tex). For clarity, if the twist at 2
 is unramified the factor is zero, and otherwise both squared
 coefficient series there are 1. The odd isogeny argument at the
 base uses only transitivity. Combining with the real test proves

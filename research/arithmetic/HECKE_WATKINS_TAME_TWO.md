@@ -5,7 +5,7 @@
 Let \(E/\mathbf Q\) have global image \(S_3\) on \(V=E[2]\), and
 potentially good reduction of semistability defect 3 or 6 at 2.
 With the inputs of the [additive argument](HECKE_WATKINS_ADDITIVE.md),
-including FM, and for the twist step Tang v1 Proposition 2.6, one has
+including FM, and the integral lift in [§14.1](../../unpublished/watkins/main.tex), one has
 \[
                     v_2(m_E)\ge s(E)+\beta-1 .
 \]
@@ -1245,9 +1245,9 @@ uses the toric pairing on the target and therefore costs at most
 the target \(j\). The toric line is unchanged and the base chart
 allows the sign variation. Either real localization is allowed. The
 new dyadic test costs at most the table value on the retained
-subspace. By [Tang v1, Proposition 2.6](https://hexagonmath.org/pdf/2611.00285v1#page=10)
-the optimal base Manin constant is odd, hence so is the base
-constant by the odd isogeny argument of (4). Both dyadic local
+subspace. The [integral lift](../../unpublished/watkins/main.tex)
+gives oddness of the base constant directly in this transitive case
+(compare [Tang v1, Proposition 2.6](https://hexagonmath.org/pdf/2611.00285v1#page=10)). Both dyadic local
 squared-coefficient series are 1. Thus the same unfolding gives
 \[
  v_2(m_E)-v_2(m_F)\ge n_E-2+

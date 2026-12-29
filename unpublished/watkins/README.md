@@ -2,7 +2,7 @@
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Review record](metadata.json) · [Table generator](verification/verify.py) · [Lean](lean/Watkins.lean)
 
-This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. Its rank corollary also uses [Tang, Theorem 1.1, v1](https://hexagonmath.org/pdf/2611.00285v1#page=1) for rational two-torsion at nonsquarefree conductor. The mathematical review is incomplete. No external review or independent replay has been recorded.
+This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. For rational two-torsion [Theorems 14.2 and 14.3](watkins.pdf#page=94) adapt [Tang's method](https://hexagonmath.org/pdf/2611.00285v1) at all conductors. The rank corollary no longer assumes Tang's rank theorem. The mathematical review is incomplete. No external review or independent replay has been recorded.
 
 ## Comparison with Patrick Allen
 
@@ -152,6 +152,20 @@ Both modes repeat the descents. The full command also checks the selection, full
 
 Among 29,338 curves, 2,014 have \(u\) above rank. The 484 with \(u=n-1\) above rank consist of 415 in rank zero and 69 of positive rank. All 29,338 pass both inequalities, with 91 equalities in the degree bound. Every rational point of order two is tested for (Sq) when \(u=n-1\), giving 1,602 tests. For (Sq) the side unramified at two is the original curve's side precisely for a formal kernel. A bad odd prime is allowed on the original curve's side precisely when the chosen point reduces to the node. The four-torsion check exhausts the 96 invertible anticommuting pairs with first square \(-I\) modulo four.
 
+## Rational two-torsion at nonsquarefree level
+
+[Theorem 14.3](watkins.pdf#page=97) gives rank divisibility for all targets with rational two-torsion and \(u\le v_2(m_E)\) when \(L(E,1)=0\) or at least two odd primes are additive. The real sign in the two descents restricts the twists to positive discriminants. A real self-twist would give a nonzero anti-invariant real endomorphism. The sum of the forms gains one factor of two per dimension of the twist space.
+
+[Section 14.6](watkins.pdf#page=99) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
+
+~~~sh
+python3 -B verification/nonsquarefree.py CACHE --jobs 4
+~~~
+
+The [generator](verification/nonsquarefree.py) repeats the PARI descents from the same nine pinned ecdata files and compares the [eight rows](verification/nonsquarefree.tex) byte for byte. It enlarges the prime set in (Des) to all odd additive primes and checks both bounds on the rank. It also checks the nonsingularity of the rational two-torsion at \(v_2(N)=2\). The example in each row minimizes \(v_2(m_E)-u\) among cases with \(u\) above rank, then orders by conductor and LMFDB label.
+
+All 71,310 pass the stronger inequality in this sample. Of these, 30,288 have rank zero and fewer than two odd additive primes. We did not test central vanishing. Together with the squarefree table this covers 100,648 models. The labels come from the pinned files. The 717 direct API checks below are a separate comparison.
+
 ## The six elliptic starting points
 
 The [Section 6 table](verification/disks.tex) gives a curve and its twist by 5 in each block. It includes 92.a1 from the opening pair. The [checker](verification/disks.py) uses the [twelve direct LMFDB records](verification/disks.json), tests the cubic by reduction or its Newton polygon and discriminant, and runs PARI/GP on both curves. Local root numbers change sign in the three exponent-three pairs and agree in the three exponent-two pairs. They provide a numerical check on the convention. The proof uses the unramified twist and the classification in Section 5.
@@ -288,7 +302,7 @@ The first six fields are label, conductor, minimal Weierstrass coefficients, ran
 | `n` | Conductor exponent at two |
 | `g` | For transitive image and additive two, 1 split, 2 unramified quadratic, 4 ramified quadratic, 3 cyclic cubic, 6 symmetric. Zero elsewhere |
 | `e` | Defect for potentially good rows, with 2 also used for a twist to multiplicative reduction. Zero outside the local classification |
-| `s` | Binary Selmer dimension, or −1 when rational two-torsion is present in this main file. The squarefree test computes the separate column \(u\) |
+| `s` | Binary Selmer dimension, or −1 when rational two-torsion is present in this main file. The rational two-torsion tests compute the separate column \(u\) |
 | `w`, `v` | Number of prime divisors of the conductor and valuation of the modular degree at two |
 | `b`, `extra_two` | Odd contribution and \(\delta_2\), set to zero for the rank-only row |
 | `bound` | Refined lower bound for transitive image, rank otherwise |
@@ -343,6 +357,6 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially the finite inputs and uniform length estimates in Lemma 11.4, the dependencies of Theorem 1.1 in Section 12 and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
-3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review (Cpt) and the exceptional prime in Theorem 14.2, check Tang's nonsquarefree input separately and arrange an independent replay of the finite comparison.
+3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review (Cpt) and the exceptional prime in Theorem 14.2, check (Des), the two descent arguments and (Man) in Theorem 14.3 and arrange an independent replay of the finite comparison.
 
 The [strict deformation argument](../../research/arithmetic/HECKE_WATKINS_STRICT.md) and [cyclic calculation](../../research/arithmetic/HECKE_WATKINS_QUATERNIONIC.md) give the research context. The standalone article develops the common argument and retains the scalar depths in both counts. The [metadata](metadata.json) records the PDF-only reading and the limits of verification.

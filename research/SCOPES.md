@@ -69164,7 +69164,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using Tang v1 for rational two-torsion at nonsquarefree conductor. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
+**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using two-isogeny descent and positive quadratic twists for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -116704,7 +116704,7 @@ Tracked obligations from the catalogue:
 
 [Watkins for every quadratic twist of a semistable curve with the stated preprint inputs](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** For S3 two-division image and reduction at 2 semistable up to quadratic twist, v2(m_E)≥dim Sel_2(E)+ω(N_E)−1−ν, with ν=1 only at nonsplit multiplicative two of even discriminant valuation and zero otherwise. No odd restrictions. Includes all twists of semistable curves without rational two-torsion. Tang v1 gives rank divisibility in the rational two-torsion branch.
+**Exact scope:** For S3 two-division image and reduction at 2 semistable up to quadratic twist, v2(m_E)≥dim Sel_2(E)+ω(N_E)−1−ν, with ν=1 only at nonsplit multiplicative two of even discriminant valuation and zero otherwise. No odd restrictions. Includes all twists of semistable curves without rational two-torsion. Theorem 14.3 gives rank divisibility in the rational two-torsion branch.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -116712,7 +116712,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal argument using the October 2026 FM preprint and Tang v1 as specified. Neither unrestricted cyclic image nor the general additive case at two follows.
+**Verification limits:** Internal argument using the October 2026 FM preprint and the two-isogeny proof in §14. Neither unrestricted cyclic image nor the general additive case at two follows.
 
 ### ARITH-HECKE-WATKINS-ODD-ADDITIVE-COMPARISON
 
@@ -117478,7 +117478,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses Tang v1 Proposition 2.6. Needs review of the sign module, integral variation of lattices and tangent tests.
+**Verification limits:** Internal written proof with FM, PT, KW, Kisin, Colmez–Dospinescu–Paškūnas and the comparison of (9). Order six also uses the integral lift in §14.1. Needs review of the sign module, integral variation of lattices and tangent tests.
 
 ### ARITH-HECKE-WATKINS-CUBIC-FIELDS
 
@@ -118114,7 +118114,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The two transitive images have Selmer bounds using FM. The rational two-torsion branch uses Tang v1 Theorem 1.1 only for rank. Independent review remains open.
+**Verification limits:** The two transitive images have Selmer bounds using FM. The rational two-torsion branch uses Theorem 14.3. Independent review remains open.
 
 ### ARITH-HECKE-WATKINS-WILD-LENGTHS
 
@@ -118256,11 +118256,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Proposed internal proof using a strict slice and an integral canonical class without a dyadic depth or top Tor condition. The odd gain omits Σ_{Q∪R}m_p. Independent review remains open.
 
-### ARITH-HECKE-WATKINS-RANK
+### ARITH-HECKE-WATKINS-TORSION-TWISTS
 
-[Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
+[Two-isogeny descent and positive quadratic twists](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, numerical Breuil–Mézard, Kato and Tang v1 for nonsquarefree conductor with rational two-torsion, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** For E/Q with E(Q)[2] nonzero, v₂(m_E)≥rank E(Q). The bound is at least dim Sel₂(E)−dim E(Q)[2] for squarefree level, central vanishing or at least two odd additive primes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118268,7 +118268,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases, Theorem 14.2 and Tang Theorem 1.1 at nonsquarefree conductor. Neither the preprint imports nor the repository proof have received independent verification here.
+**Verification limits:** Internal argument adapting Tang §§2–8. The positive twist space excludes self-twists. Review the quotient at two, the diamond translations after base change and the use of (Man) in (N). The rank-zero extension beyond the stated cases is only a finite observation.
+
+### ARITH-HECKE-WATKINS-RANK
+
+[Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
+
+**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases and Theorems 14.2–14.3. Neither the preprint imports nor the repository proofs have been independently verified.
 
 ### ARITH-HECKE-KUMMER-431-SHARED-PARTS
 
@@ -123663,7 +123677,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 - **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary.
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
@@ -123943,7 +123957,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
 - **GAP-ARITH-SERRE-ONE-ADDITIVE — mathematical; open.** [Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS — verification; open.** [Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.](arithmetic/ABELIAN_THREEFOLD_TENSOR_TESTS.md)
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the conditional Watkins proof, including the preprint inputs, both split comparisons, quadratic completions, divided traces, the variable principal series cusp and Hecke action on differential lattices.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the conditional Watkins proof, including the preprint inputs, both split comparisons, quadratic completions, divided traces, the variable principal series cusp and Hecke action on differential lattices. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED — verification; open.** [Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.](arithmetic/HECKE_KUMMER_ZERO.md)
 - **VERIFY-ARITH-ZHENG-INTEGRAL — verification; open.** [Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.](arithmetic/ZHENG_INTEGRAL_POWERS.md)
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH — verification; open.** [Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.](arithmetic/ABELIAN_TORSION_GROWTH.md)

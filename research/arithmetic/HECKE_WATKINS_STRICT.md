@@ -33,7 +33,7 @@ For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 This is a proposed internal proof. It depends on the earlier proofs,
 the October 2026 Fontaine–Mazur preprint (FM), the stated local and
 global compatibility, deformation and duality inputs, numerical
-Breuil–Mézard at two, Kato's CM case and Tang v1. The conclusion
+Breuil–Mézard at two, Kato's CM case and the two-isogeny argument. The conclusion
 is conditional on these inputs and the validity of the arguments
 here and in the linked notes. There has been no independent review.
 [Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf#page=2)
@@ -1350,8 +1350,10 @@ one ramified prime. Kummer theory gives the rank inequality.
 For rational two-torsion the [squarefree two-isogeny
 bound](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion) gives
 the Selmer dimension less the rational two-torsion dimension
-at squarefree conductor. At nonsquarefree conductor use Tang v1
-Theorem 1.1 as stated above.
+at squarefree conductor. At nonsquarefree conductor the
+[separate descent and twist calculation](HECKE_WATKINS_ADDITIVE.md#rational-two-torsion-at-arbitrary-level)
+gives the rank bound and the same Selmer bound when \(L(E,1)=0\)
+or there are at least two odd additive primes.
 \(\square\)
 
 Independent verification should test the trace normalization

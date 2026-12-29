@@ -17,7 +17,7 @@ semistable up to quadratic twist at 2, then
 \]
 There are no restrictions at odd primes. In particular every quadratic
 twist of every semistable elliptic curve over \(\mathbf Q\) satisfies
-Watkins's rank divisibility, using Tang in the rational two-torsion case.
+Watkins's rank divisibility, using the [two-isogeny argument](#rational-two-torsion-at-arbitrary-level) for rational two-torsion.
 For a curve with just one additive prime \(p\ge5\), (1) covers the entire
 absolutely irreducible case. The [cyclic invariant calculation](HECKE_WATKINS_CYCLIC.md)
 gives \(v_2(m_E)\ge s(E)+\ell-1\) for cyclic cubic image with
@@ -41,11 +41,12 @@ This is an internal argument. It uses the preprint
 (FM) and the [semistable proof](HECKE_WATKINS_SEMISTABLE.md) with its
 [good-reduction](HECKE_WATKINS_RAMIFIED_TWO.md) and
 [ordinary](HECKE_WATKINS_LOCAL_DEFECT.md) inputs. For nonzero rational
-two-torsion we take [Tang, v1, Theorem 1.1](https://hexagonmath.org/pdf/2611.00285v1#page=1)
-as a preprint input for rank at **all** conductors. This uses more than
-Proposition 4.6. Tang's last proof invokes Lemma 1.2 and Propositions
-6.4, 7.6 and 8.2. Neither preprint proof has been independently verified
-here. The [strict canonical comparison](HECKE_WATKINS_STRICT.md)
+two-torsion see [the separate proof below](#rational-two-torsion-at-arbitrary-level),
+adapting [Tang, v1, Theorem 1.1](https://hexagonmath.org/pdf/2611.00285v1#page=1).
+The manuscript proves the rank assertion using that method without
+assuming the theorem. The remaining preprint inputs and both
+internal arguments need independent review.
+The [strict canonical comparison](HECKE_WATKINS_STRICT.md)
 gives a proposed conditional proof for the other wild types
 and assembles the rank statement for all curves.
 
@@ -1704,9 +1705,10 @@ also explain the use of (2) for the lattice of \(F\).
 [Esparza-Lozano–Pasten, Lemmas 2.1–3 and (2.4)](https://arxiv.org/pdf/2102.04185#page=2)
 give the degree in terms of the squared Petersson norm, differential
 and Manin constant. Lemma 2.2 alone gives an inequality with a
-possible loss of one. Use the actual unfolding in
+possible loss of one. Use the direct unfolding in
+[§14.2](../../unpublished/watkins/main.tex), comparing
 [Tang, Proposition 5.4, (5.7)–(5.8)](https://hexagonmath.org/pdf/2611.00285v1#page=25).
-Its torsion hypothesis enters only the subsequent estimates on \(a_p\). The area contribution to the ratio of
+The area contribution to the ratio of
 \(m/c^2\) is \(|\Delta_E/\Delta_F|^{1/6}\), by the weights of
 a minimal differential and discriminant. Unramified local twists
 preserve conductor, squared coefficients and minimal discriminant
@@ -1764,7 +1766,7 @@ gives \(s(E)\ge\operatorname{rank} E(\mathbf Q)\), so (1) implies
 the rank assertion.
 For every twist of a semistable curve with trivial rational two-torsion
 the same image lemma gives \(S_3\), unchanged by twisting. The other
-branch follows from Tang's Theorem 1.1. This proves the theorem.
+branch follows from the [two-isogeny argument](#rational-two-torsion-at-arbitrary-level). This proves the theorem.
 
 ## Cyclic cubic image
 
@@ -2173,3 +2175,43 @@ are obtained.
   cyclic comparison check the sign mark, the weight-zero top
   form and the orbit correction in (L2).
   No formal verification or independent replay is claimed.
+
+## Rational two-torsion at arbitrary level
+
+**Theorem (Rank and the two-isogeny descent).**
+
+Suppose \(E/\mathbb Q\) has nonzero rational two-torsion. Then
+\(v_2(m_E)\ge\operatorname{rank}E(\mathbb Q)\). If \(N\) is
+squarefree, \(L(E,1)=0\), or at least two odd primes are additive, then
+\[
+ v_2(m_E)\ge \dim\operatorname{Sel}_2(E) - \dim E(\mathbb Q)[2].
+\]
+
+The [proof in §§14.4–14.6](../../unpublished/watkins/main.tex)
+adapts [Tang §§2–8](https://hexagonmath.org/pdf/2611.00285v1).
+For [squarefree level](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion)
+use four-torsion for the last parity test. Otherwise the real sign
+in the two descents restricts the discriminants to be positive.
+This excludes self-twists. For each Fourier coefficient the level
+drops cut out an affine space. Each equation costs at most one
+power of two in the character sum and supplies one in the coefficient.
+
+For the integral step distinguish the Néron lattice of the quotient
+from the invariant lattice upstairs. When \(4\nmid N\) use cusp
+tests on the nodal quotient and relative duality. At additive two
+first lift the sum of maps using §14.1. The lifted map can require
+doubling before descent. The extra power in (H) pays for it.
+If twisting can remove every odd additive prime, use (N) instead
+with the least-degree Manin constants compared in (Man). The proof
+uses Kato Corollary 14.3(2) for central vanishing in positive
+rank. The sign calculation uses Rohrlich §1 and Proposition 8(ii).
+The model comparison uses Agashe–Ribet–Stein §5.2 and Raynaud’s
+identification of the connected Picard scheme. Neither transitive-image
+argument enters the proof.
+
+The [nonsquarefree test](../../unpublished/watkins/verification/nonsquarefree.py)
+checks a relaxation of (Des) on 71,310 pinned models, taking all
+odd additive primes in the twist space. It finds no violation of
+the stronger inequality, including in the rank-zero cases outside
+the sufficient conductor conditions. The finite check neither
+tests central vanishing nor supplies the missing general implication.
