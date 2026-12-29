@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23993 claim/source nodes, 19004 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 957; proved: 22720.
+The graph contains 24001 claim/source nodes, 19008 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 958; proved: 22727.
 
-The complete endpoint inventory contains 1161 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1162 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 634 | 151 | 2 | 481 | 67 | 295 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 635 | 151 | 2 | 482 | 67 | 296 |
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1161 | 313 | 29 | 819 | 154 | 465 |
+| **Distinct endpoints** | 1162 | 313 | 29 | 820 | 154 | 466 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9012,7 +9012,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 412 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 413 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9649,6 +9649,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.
 
 **Authored scope assessment:** S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.
+
+**Authored scope assessment:** EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.
 
 **Authored scope assessment:** BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.
 
@@ -13406,6 +13408,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-GHOST-TWO](arithmetic/GHOST_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-SPECTRAL-TWO](arithmetic/SPECTRAL_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-EIGENCURVE-TWO](arithmetic/SPECTRAL_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-EIGENCURVE-LOOPS](arithmetic/EIGENCURVE_LOOPS.md) | proved | partial | none in declared routes |
 | [ARITH-BERGDALL-POLLACK-TWO](arithmetic/L_INVARIANTS_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-BERGDALL-POLLACK-AN-SIGNS](arithmetic/L_INVARIANTS_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-BUZZARD-QUARTIC](arithmetic/BUZZARD_FIELDS.md) | proved | partial | none in declared routes |
@@ -13683,6 +13686,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-COMPACT-DELTA | verification | open | partial | Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals. | VERIFY-ARITH-COMPACT-DELTA (open) |
 | VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN | verification | open | partial | Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately. | VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN (open) |
 | VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER | verification | open | partial | Independently audit the transfer of the OpenAI §8 proof, the effective level and extension data, and the common-section argument for B1. | VERIFY-ARITH-COMPLEX-BRANCH-PERIOD-TRANSFER (open) |
+| VERIFY-ARITH-EIGENCURVE-LOOPS | verification | open | partial | Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields. | VERIFY-ARITH-EIGENCURVE-LOOPS (open) |
 | VERIFY-ARITH-ERDOS365-SUBQUARTER-PROOF | verification | open | partial | Independently verify the trace-to-cubic fixed fiber in both signs, its class-group average, and the use of Plymesser's original-width determinant window at shift one in the bound with exponent 12127/49920. | VERIFY-ARITH-ERDOS365-SUBQUARTER-PROOF (open) |
 | VERIFY-ARITH-EVEN-NL-PERIOD | verification | open | partial | Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2. | VERIFY-ARITH-EVEN-NL-PERIOD (open) |
 | VERIFY-ARITH-FLAG-EXPONENTIALS | verification | open | partial | Independently audit the external hypotheses of Long–Le Blanc Theorem 8.2 together with (M), the Kummer enlargement for algebraic functions of flags and the marked point calculation for repeated poles. | VERIFY-ARITH-FLAG-EXPONENTIALS (open) |
@@ -14544,7 +14548,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8988 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8996 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

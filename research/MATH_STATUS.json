@@ -184986,7 +184986,7 @@
           "scope": "S2. For p=2 and tame level one the whole cuspidal U₂ spectral curve on the even weight disc is positive-slope, reduced and geometrically irreducible. Over C₂ the restriction to any closed disc of rational depth in weight space containing v₂(w−w₆)≥5 is already reduced and irreducible.",
           "canonical_source": "arithmetic/SPECTRAL_TWO.md",
           "checker": "arithmetic/check_spectral_two.py",
-          "artifact_hash": "sha256:412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+          "artifact_hash": "sha256:32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
           "evidence": [
             "arithmetic/check_spectral_two.py"
           ],
@@ -185003,7 +185003,7 @@
               "locator": "S2, the analytic family, (1)–(6), Proof of S2 and descent"
             }
           ],
-          "verification_note": "Written proof from G2 and adjacent collisions. S2.3 supplies a second obstruction from the matrix. Internal exact checks cover five discs per pair through n=64 and the symbolic face up to spectral scaling through n=8. No independent review."
+          "verification_note": "Written proof from G2 and adjacent collisions. S2.3 supplies a second obstruction from the matrix. Internal exact checks cover nine discs per pair in chart one through n=64 and the symbolic face up to spectral scaling through n=8. No independent review."
         },
         {
           "id": "ARITH-EIGENCURVE-TWO",
@@ -185028,6 +185028,32 @@
             }
           ],
           "verification_note": "Separate internal proof using the reduced spectral pieces and the Hecke algebra inside the endomorphisms of a projective module. No identification at singularities or assertion for other primes or levels."
+        },
+        {
+          "id": "ARITH-EIGENCURVE-LOOPS",
+          "title": "Independent circles on the normalized cuspidal eigencurve at two",
+          "state": "proved",
+          "scope": "EL2. At p=2 and tame level one, over C₂ and over Q₂, the normalization of the finite-slope cuspidal eigencurve on even weights has free abelian singular H₁ of countably infinite rank in the Berkovich topology. The circles for all adjacent ranks n,n+1 with n≥2 above v₂(w)≥3 freely generate a direct summand. Disjoint pairs give disjoint circles.",
+          "canonical_source": "arithmetic/EIGENCURVE_LOOPS.md",
+          "checker": "arithmetic/check_spectral_two.py",
+          "artifact_hash": "sha256:32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
+          "evidence": [
+            "arithmetic/check_spectral_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+              "locator": "EL2, EL2.1–EL2.3 and Winding numbers for all adjacent pairs, (8)–(10) and the graph bound"
+            }
+          ],
+          "verification_note": "Internal written proof using G2 and S2. Exact controls in both charts test ghost cuts through n=64 and Fredholm faces through n=8. They do not verify normalization or singular homology. Separate review remains open."
         },
         {
           "id": "ARITH-BERGDALL-POLLACK-TWO",
@@ -188908,6 +188934,12 @@
           "source": "arithmetic/SPECTRAL_TWO.md"
         },
         {
+          "node": "VERIFY-ARITH-EIGENCURVE-LOOPS",
+          "kind": "verification",
+          "question": "Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields.",
+          "source": "arithmetic/EIGENCURVE_LOOPS.md"
+        },
+        {
           "node": "VERIFY-ARITH-L-INVARIANTS-SIGNS",
           "kind": "verification",
           "question": "Review BP2 and BPp, especially persistence of Gauss cuts, division at the two congruent signs, the extra index in (8) and the precise multiplicities of An’s local families. Replay the five signed calculations with the omission and precision bounds.",
@@ -189437,6 +189469,7 @@
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
         "S2 uses the common simple Gauss polygon and an isolated merger of every adjacent pair to prove geometric irreducibility of the positive-slope cuspidal spectral curve at two, tame level one. S2.3 computes an irreducible quadratic over the residue function field. S2.4 transfers the result separately to the cuspidal eigencurve. The full eigencurve also has the Eisenstein section. These are internal proofs dependent on the dyadic slope work.",
+        "EL2 joins the same ranks on two weight paths. Over both C₂ and Q₂ the normalized tame-level-one cuspidal eigencurve at two has countably infinite first Berkovich Betti number. Winding numbers distinguish every adjacent pair starting at n≥2, including overlapping pairs. This internal proof uses G2 and S2.",
         "BP2 gives the Bergdall–Pollack distribution separately for each sign at p=2, N=1 with logarithmic error in counts at each weight. The proof divides out both sign factors before reduction. BPp applies this argument with An’s very generic hypotheses and family multiplicities at p≥11. The unrestricted conjecture and individual nonvanishing are outside these results.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long."
@@ -189938,6 +189971,7 @@
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
+        "VERIFY-ARITH-EIGENCURVE-LOOPS",
         "VERIFY-ARITH-L-INVARIANTS-SIGNS",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
@@ -556116,13 +556150,146 @@
           },
           {
             "path": "arithmetic/check_spectral_two.py",
-            "sha256": "412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+            "sha256": "32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
             "locator": "adjacent, determinant, face and the fixed input ranges"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Review the dyadic adjacent-pair proof, factor rigidity and Hecke transfer separately. Check the distant cuts in (4)–(5), harmonicity over C₂, reduction of (7) with the Fredholm tail and base change on Riesz pieces."
+      },
+      {
+        "id": "EXT-ARITH-EIGENCURVE-LOOPS-NORMALIZATION",
+        "title": "Normalization on rigid affinoid pieces",
+        "scope": "Conrad, Corollary 1.2.3 and §2.1. Rigid normalization is finite, given by integral closure of the reduced algebra on affinoids and compatible with restriction to affinoid opens.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2.3, Hecke algebra and normalization"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
+        "title": "Berkovich spectra, fibres and finite maps",
+        "scope": "Temkin, arXiv:1010.2235v2, §§2.2.2, 3.1.2, 4.1.7, 4.2.2 and 5.4. Compact affinoid spectra, nonempty spectrum of a nonzero Banach algebra, strict affinoid Nullstellensatz, completed residue field fibres and affinoid preimages under finite maps over the complete fields used in EL2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2.3, analytic conventions, Spectral fibres and Continuity, and density for (8)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-EIGENCURVE-LOOPS-GRAPH",
+        "title": "Locally finite graph retracts of analytic curves",
+        "scope": "Ducros, La structure des courbes analytiques (February 2014), 3.3.1, 3.5.1, Proposition 1.5.13 and Theorem 4.5.10. A separated pure one-dimensional k-analytic space has a locally finite admissible subgraph onto which it deformation retracts.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2, upper bound following (10), separated analytic curves over Q₂ and C₂"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+        "title": "The two isolated adjacent collisions from a common Gauss weight",
+        "scope": "EL2.1. At tame level one and p=2 the two ranks n,n+1 for n≥2 are singletons from the unit Y-disc up to chart depths Eₑ=1+v₂((n−1+e)(n+e)(n+1+e)), e=0,1. They then merge in isolation, persisting along every inward Gauss path for less than one further depth unit. Also for n=1 in chart one.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2.1, (1)–(5) and the exterior supporting lines"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+        "title": "Irreducibility of the quadratic from directional slope data",
+        "scope": "EL2.2. For every normalized entire family on v₂(w)≥3 over C₂ with the same pointwise dyadic ghost polygons the reduced quadratic on each EL2.1 face is irreducible over the rational residue function field.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2.2, (6)–(7) and the two distinct values of a rational function"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-EIGENCURVE-LOOPS-LIFTS",
+        "title": "Two arcs with a single normalized point for each end slope",
+        "scope": "EL2.3. On the weight interval between the two EL2.1 collisions for n≥2, each selected rank lifts homeomorphically to an arc in the normalization over Q₂ or C₂. Each interior slope gives a point of completed residue degree one and each common end slope a single point of degree two.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2.3, Spectral fibres, Hecke algebra and normalization, and Continuity"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-EIGENCURVE-LOOPS",
+        "title": "Review the two collisions and Berkovich homology",
+        "scope": "Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EIGENCURVE_LOOPS.md",
+            "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+            "locator": "EL2 and Exact checks and review scope"
+          },
+          {
+            "path": "arithmetic/check_spectral_two.py",
+            "sha256": "32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
+            "locator": "adjacent, determinant, face, both charts and the omitted-minor bounds"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Review EL2, especially the exterior cuts on both arms, the inward orders in (7), the single normalized point over each endpoint, continuity and finite support of (9)–(10), and the application of Ducros over both fields."
       },
       {
         "id": "EXT-ARITH-L-INVARIANTS-LOCAL-FACTORS",
@@ -860393,6 +860560,74 @@
         }
       },
       {
+        "id": "RULE-ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+        "premises": [
+          "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+          "ARITH-GHOST-TWO",
+          "EXT-ARITH-SPECTRAL-TWO-RATIOS"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_LOOPS.md",
+          "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+          "locator": "EL2.1, (1)–(5) and the exterior supporting lines"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+        "premises": [
+          "ARITH-EIGENCURVE-LOOPS-COLLISIONS"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_LOOPS.md",
+          "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+          "locator": "EL2.2, (6)–(7) and the two distinct values of a rational function"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-LOOPS-LIFTS",
+        "premises": [
+          "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+          "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+          "ARITH-SPECTRAL-TWO",
+          "ARITH-EIGENCURVE-TWO",
+          "EXT-ARITH-SPECTRAL-TWO-HECKE",
+          "EXT-ARITH-EIGENCURVE-LOOPS-NORMALIZATION",
+          "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-LOOPS-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_LOOPS.md",
+          "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+          "locator": "EL2.3, Spectral fibres, Hecke algebra and normalization, and Continuity"
+        }
+      },
+      {
+        "id": "RULE-ARITH-EIGENCURVE-LOOPS",
+        "premises": [
+          "ARITH-EIGENCURVE-LOOPS-LIFTS",
+          "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+          "ARITH-GHOST-TWO",
+          "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
+          "EXT-ARITH-EIGENCURVE-LOOPS-GRAPH"
+        ],
+        "conclusion": "ARITH-EIGENCURVE-LOOPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENCURVE_LOOPS.md",
+          "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+          "locator": "EL2, EL2.1–EL2.3 and Winding numbers for all adjacent pairs, (8)–(10) and the graph bound"
+        }
+      },
+      {
         "id": "RULE-ARITH-L-INVARIANTS-TWO-DEPTHS",
         "premises": [
           "ARITH-GHOST-TWO",
@@ -1009730,6 +1009965,15 @@
                 "ARITH-SPECTRAL-TWO",
                 "ARITH-EIGENCURVE-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "locator": "EL2.3, Corollary 1.2.3 and §2.1, affinoid normalization and gluing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EIGENCURVE-LOOPS-NORMALIZATION",
+                "ARITH-EIGENCURVE-LOOPS-LIFTS"
+              ]
             }
           ]
         },
@@ -1009775,6 +1010019,83 @@
               "role": "context",
               "nodes": [
                 "ARITH-EIGENCURVE-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "locator": "Introduction to EL2, comparison with the strict transform over special points",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-EIGENCURVE-LOOPS-BPR",
+          "title": "On the structure of nonarchimedean analytic curves",
+          "citation": "Matthew Baker, Sam Payne and Joseph Rabinoff, arXiv:1404.0279, §§1–3, especially (2.3.1).",
+          "urls": [
+            "https://arxiv.org/pdf/1404.0279"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Inspected the Gauss section and the algebraic curve setting of the semistable vertex set construction.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "locator": "Introduction to EL2, annular paths and scope of global semistable models",
+              "role": "context",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-EIGENCURVE-LOOPS-TEMKIN",
+          "title": "Introduction to Berkovich analytic spaces",
+          "citation": "Michael Temkin, arXiv:1010.2235v2, Facts 2.2.2.3 and 3.1.2.3, §§4.1.7, 4.2.2 and 5.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1010.2235"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the spectrum and strict affinoid facts, the completed fibre construction and finite maps, including the exercises on their interpretation. EL2.3 gives the point and density arguments.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "locator": "EL2.3, affinoid spectra, completed residue fields and finite preimages, and (8) on the full annulus",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
+                "ARITH-EIGENCURVE-LOOPS-LIFTS",
+                "ARITH-EIGENCURVE-LOOPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-EIGENCURVE-LOOPS-DUCROS",
+          "title": "La structure des courbes analytiques",
+          "citation": "Antoine Ducros, preliminary book text of 12 February 2014, 1.3.2.1, Proposition 1.5.13, 3.3.1, Theorems 3.5.1 and 4.5.10.",
+          "urls": [
+            "https://webusers.imj-prg.fr/~antoine.ducros/trirss.pdf"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the analytic curve and locally finite graph definitions, existence of an admissible subgraph and the deformation retraction proof via Theorem 1.6.13. EL2 supplies the countable exhaustion.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENCURVE_LOOPS.md",
+              "locator": "EL2 after (10), locally finite graph for a separated pure analytic curve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EIGENCURVE-LOOPS-GRAPH",
+                "ARITH-EIGENCURVE-LOOPS"
               ]
             }
           ]
@@ -1385351,20 +1385672,92 @@
           "explanation": "Direct ghost estimates for the adjacent cuts, harmonicity of a quotient, the generic quadratic from BC1 and a separate proof for the finite Hecke map."
         },
         {
+          "path": "arithmetic/EIGENCURVE_LOOPS.md",
+          "sha256": "5ea04adc0c8c2f0e1dc63dd39ffe5d918800e34c9cf2af35e342a3e6466a7d48",
+          "role": "proof",
+          "claims": [
+            "ARITH-EIGENCURVE-LOOPS",
+            "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+            "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+            "ARITH-EIGENCURVE-LOOPS-LIFTS"
+          ],
+          "dependencies": [
+            "ARITH-GHOST-TWO",
+            "EXT-ARITH-SPECTRAL-TWO-RATIOS",
+            "EXT-ARITH-SPECTRAL-TWO-FAMILY",
+            "ARITH-SPECTRAL-TWO",
+            "ARITH-EIGENCURVE-TWO",
+            "EXT-ARITH-SPECTRAL-TWO-HECKE",
+            "EXT-ARITH-EIGENCURVE-LOOPS-NORMALIZATION",
+            "EXT-ARITH-EIGENCURVE-LOOPS-FIBRES",
+            "EXT-ARITH-EIGENCURVE-LOOPS-GRAPH"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-EIGENCURVE-LOOPS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem EL2 (Berkovich homology).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem EL2 (Berkovich homology).",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EL2.1 (Two isolated collisions).",
+              "kind": "lemma",
+              "line": 59,
+              "title": "Lemma EL2.1 (Two isolated collisions).",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EL2.2 (The quadratic from the polygons).",
+              "kind": "lemma",
+              "line": 160,
+              "title": "Lemma EL2.2 (The quadratic from the polygons).",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS-QUADRATIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma EL2.3 (Lifting the interval).",
+              "kind": "lemma",
+              "line": 217,
+              "title": "Lemma EL2.3 (Lifting the interval).",
+              "nodes": [
+                "ARITH-EIGENCURVE-LOOPS-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two isolated collisions, a directional proof of quadratic irreducibility, normalized lifts and circle-valued maps splitting off the independent classes. Ducros gives the graph upper bound."
+        },
+        {
           "path": "arithmetic/check_spectral_two.py",
-          "sha256": "412ac42f6012959b6783379750b77303b8bd1e62e55f3693e757ada969c9e81b",
+          "sha256": "32e6d498dbda53ac06043ce3379fd0fecbfefd6e4c62358464dbb5a828999b94",
           "role": "evidence",
           "claims": [
             "ARITH-SPECTRAL-TWO-ADJACENT",
             "ARITH-SPECTRAL-TWO-RESIDUE",
-            "ARITH-SPECTRAL-TWO"
+            "ARITH-SPECTRAL-TWO",
+            "ARITH-EIGENCURVE-LOOPS-COLLISIONS",
+            "ARITH-EIGENCURVE-LOOPS-QUADRATIC",
+            "ARITH-EIGENCURVE-LOOPS"
           ],
           "dependencies": [],
           "gaps": [
-            "VERIFY-ARITH-SPECTRAL-TWO"
+            "VERIFY-ARITH-SPECTRAL-TWO",
+            "VERIFY-ARITH-EIGENCURVE-LOOPS"
           ],
           "statements": [],
-          "explanation": "Exact ghost supporting lines through n=64 and full polynomial interpolation of the order-24 Fredholm truncation through the first eight adjacent faces with tail bounds."
+          "explanation": "Both charts at nine discs per pair through n=64 and polynomial interpolation of the order-24 Fredholm truncation through n=8 with omitted-minor bounds."
         },
         {
           "path": "arithmetic/L_INVARIANTS_TWO.md",
