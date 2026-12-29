@@ -3704,8 +3704,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Propagation of compact-type product differences by forgetting one mark | Internal result | proved | [Source](COMPACT_TYPE_DELTA.md) |
 | Compact tests realizing the Hecke translates of the central period | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
 | Elliptic Noether–Lefschetz dimension in every even genus | Internal result | proved | [Source](EVEN_GENUS_ELLIPTIC_PERIODS.md) |
+| Speculation 53 P2 in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_GORENSTEIN_KERNEL.md) |
 
-**Computed obligations:** 368 unresolved; 106 resolved within their exact scope.
+**Computed obligations:** 369 unresolved; 106 resolved within their exact scope.
 
 
 Scope limits:
@@ -4004,6 +4005,7 @@ Scope limits:
 - On A₆ the projected genus-three quotient series has a rank decomposition in all degrees. Its weight-36 candidate agrees through q⁵, including two tests beyond interpolation. The trace identity for d≥6 remains open.
 - The three-pair class detects a fixed line in a five-dimensional matching span. The full invariant kernel rank remains separate. Forgetting one mark propagates nonvanishing at fixed genus and gives the exact threshold g+s≥6 for 2≤g≤6.
 - Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
+- In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 
 Tracked obligations (computed states):
 
@@ -4298,5 +4300,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is the entire S₂³-invariant cohomological Gorenstein kernel in codimension five on Mct(3,6) the line of Δ(3,3)?](COMPACT_TYPE_DELTA.md) — GAP-ARITH-COMPACT-DELTA-INVARIANTS
 - **verification / open:** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](COMPACT_TYPE_DELTA.md) — VERIFY-ARITH-COMPACT-DELTA
 - **verification / open:** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](EVEN_GENUS_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-EVEN-NL-PERIOD
+- **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
