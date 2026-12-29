@@ -3785,6 +3785,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An absolutely irreducible limit over the completed unramified tower | Internal result | proved | [Source](EIGENFORM_LIMIT.md) |
 | Almost every individual Frobenius trace generates the completed tower | Internal result | proved | [Source](EIGENFORM_LIMIT.md) |
 | Algebraic or density-one transcendental Frobenius traces | Internal result | proved | [Source](EIGENFORM_LIMIT.md) |
+| The sharp density bound for transcendental Frobenius traces | Internal result | proved | [Source](FROBENIUS_TRACE_DENSITY.md) |
+| Sharp examples in every dimension over every number field | Internal result | proved | [Source](FROBENIUS_TRACE_DENSITY.md) |
+| Transcendental traces for semisimple representations | Internal result | proved | [Source](FROBENIUS_TRACE_DENSITY.md) |
 | A common transcendental limit from level one and both level-two signs | Internal result | proved | [Source](THREE_FAMILY_LIMIT.md) |
 | A common Galois limit with absolutely irreducible inertia at two | Internal result | proved | [Source](THREE_FAMILY_LIMIT.md) |
 | Exact Gouvêa–Mazur stability threshold at two | Internal result | proved | [Source](GOUVEA_MAZUR.md) |
@@ -3838,7 +3841,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Full rational Prym two-torsion and split Klein four covers are excluded in genus seven | Internal result | proved | [Source](SIX_PRYM.md) |
 | Six elliptic quotients of a split genus-nine cover give at most five copies in the whole Prym | Internal result | proved | [Source](SIX_PRYM.md) |
 
-**Computed obligations:** 427 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 428 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4160,6 +4163,7 @@ Scope limits:
 - HI1 gives a lower bound of order d^(3/2) for the p-adic normalization index valuation of the full new Hecke order as its new dimension d grows at fixed N and p. The integral lifts include every Tₛ. HI5 shows sharpness only for the ambient matrix span. Independent review remains open.
 - KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 - KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
+- For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.
 - CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.
 - GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.
 - BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.
@@ -4481,6 +4485,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.](HECKE_NORMALIZATION_INDEX.md) — VERIFY-ARITH-HECKE-NORMALIZATION-INDEX
 - **verification / open:** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](KRW_TWO.md) — VERIFY-ARITH-KRW-TWO
 - **verification / open:** [Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.](EIGENFORM_LIMIT.md) — VERIFY-ARITH-KRW-TWO-LIMIT
+- **verification / open:** [Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.](FROBENIUS_TRACE_DENSITY.md) — VERIFY-ARITH-FROBENIUS-TRACE-DENSITY
 - **verification / open:** [Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.](THREE_FAMILY_LIMIT.md) — VERIFY-ARITH-THREE-FAMILY-LIMIT
 - **verification / open:** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](GOUVEA_MAZUR.md) — VERIFY-ARITH-GOUVEA-MAZUR-TWO
 - **verification / open:** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](GHOST_TWO.md) — VERIFY-ARITH-GHOST-TWO

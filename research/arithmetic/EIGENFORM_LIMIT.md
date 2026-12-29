@@ -431,6 +431,11 @@ every open subgroup is irreducible. Exactly one of the following holds.
 In particular a single transcendental trace, even at a group element
 not specified by a prime, forces the second case.
 
+For ordinary irreducibility, [the general density theorem](FROBENIUS_TRACE_DENSITY.md)
+shows that in the absence of descent, nonzero algebraic traces have
+density zero. The transcendental density is then the proportion of
+components supporting the trace, with sharp lower bound \(1/d^2\).
+
 Write KLR for [Khare–Larsen–Ramakrishna, arXiv:math/0404254v1](https://arxiv.org/pdf/math/0404254).
 Their Corollary 4.4 gives descent assuming algebraic traces on a
 density-one set. Here positive upper natural density of algebraic

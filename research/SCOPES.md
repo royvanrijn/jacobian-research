@@ -70485,7 +70485,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 425 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 426 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -71120,6 +71120,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
 **Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
+
+**Authored scope assessment:** For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.
 
 **Authored scope assessment:** CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.
 
@@ -124183,6 +124185,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument combining KLR, the fixed-field theorem of Ax and finite Chebotarev. No connectedness, purity or residual irreducibility hypothesis.
 
+### ARITH-FROBENIUS-TRACE-DENSITY
+
+[The sharp density bound for transcendental Frobenius traces](arithmetic/FROBENIUS_TRACE_DENSITY.md)
+
+**Exact scope:** For every continuous finitely ramified irreducible G_F representation over C_p of dimension d≥1 without a model over any finite extension of Q_p, F a number field, nonzero algebraic traces have density zero. The transcendental density equals the nonzero density and the fraction of components supporting the trace. It is at least 1/(r e²) ≥ 1/d² for r distinct constituents with multiplicity e on the preimage of the identity component. Equality at 1/d² holds exactly for finite projective image of order d². Both natural and Dirichlet densities are meant.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using FT3 and averaging on one multiplicity space. Serre already gives the zero-trace bound and projective equality criterion. No effective estimate.
+
+### ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS
+
+[Sharp examples in every dimension over every number field](arithmetic/FROBENIUS_TRACE_DENSITY.md)
+
+**Exact scope:** For every number field F, prime p and d≥1 there exists a continuous finitely ramified irreducible representation of G_F over C_p without descent to a finite extension of Q_p. Outside finitely many places its Frobenius traces are transcendental exactly at places splitting completely in a (Z/d)²-extension, and zero elsewhere.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Existence via solvable Galois realization and an explicit scalar character, including p=2 and p dividing d. No prescribed ramification set.
+
+### ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE
+
+[Transcendental traces for semisimple representations](arithmetic/FROBENIUS_TRACE_DENSITY.md)
+
+**Exact scope:** For continuous finitely ramified semisimple G_F representations over C_p, F a number field, remove all summands that descend to finite extensions of Q_p. If none remain the representation descends. Otherwise the remaining sum has nonzero algebraic traces at density zero. Its nonzero trace density and proportion of components supporting trace equal the original transcendental density, both naturally and in the Dirichlet sense.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** One coefficient conjugate separates every pair of restricted types across the two representations. Multiplicity is retained in the trace and omitted in the dimension of the matrix span.
+
 ### ARITH-THREE-FAMILY-LIMIT
 
 [A common transcendental limit from level one and both level-two signs](arithmetic/THREE_FAMILY_LIMIT.md)
@@ -128597,6 +128641,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-NORMALIZATION-INDEX** (verification; open): Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.
 - **VERIFY-ARITH-KRW-TWO** (verification; open): Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.
 - **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.
+- **VERIFY-ARITH-FROBENIUS-TRACE-DENSITY** (verification; open): Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.
 - **VERIFY-ARITH-THREE-FAMILY-LIMIT** (verification; open): Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO** (verification; open): Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.
 - **VERIFY-ARITH-GHOST-TWO** (verification; open): Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.
@@ -128942,6 +128987,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-NORMALIZATION-INDEX — verification; open.** [Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.](arithmetic/HECKE_NORMALIZATION_INDEX.md)
 - **VERIFY-ARITH-KRW-TWO — verification; open.** [Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.](arithmetic/KRW_TWO.md)
 - **VERIFY-ARITH-KRW-TWO-LIMIT — verification; open.** [Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.](arithmetic/EIGENFORM_LIMIT.md)
+- **VERIFY-ARITH-FROBENIUS-TRACE-DENSITY — verification; open.** [Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.](arithmetic/FROBENIUS_TRACE_DENSITY.md)
 - **VERIFY-ARITH-THREE-FAMILY-LIMIT — verification; open.** [Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.](arithmetic/THREE_FAMILY_LIMIT.md)
 - **VERIFY-ARITH-GOUVEA-MAZUR-TWO — verification; open.** [Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.](arithmetic/GOUVEA_MAZUR.md)
 - **VERIFY-ARITH-GHOST-TWO — verification; open.** [Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks.](arithmetic/GHOST_TWO.md)

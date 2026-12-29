@@ -186080,7 +186080,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "KR4, (1)–(5) and The limit and its field"
             }
           ],
@@ -186118,7 +186118,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
             }
           ],
@@ -186142,7 +186142,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "KR6, A representation over the completed tower, including the use of (6)"
             }
           ],
@@ -186166,7 +186166,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
             }
           ],
@@ -186190,11 +186190,119 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
             }
           ],
           "verification_note": "Internal argument combining KLR, the fixed-field theorem of Ax and finite Chebotarev. No connectedness, purity or residual irreducibility hypothesis."
+        },
+        {
+          "id": "ARITH-FROBENIUS-TRACE-DENSITY",
+          "title": "The sharp density bound for transcendental Frobenius traces",
+          "state": "proved",
+          "scope": "For every continuous finitely ramified irreducible G_F representation over C_p of dimension d≥1 without a model over any finite extension of Q_p, F a number field, nonzero algebraic traces have density zero. The transcendental density equals the nonzero density and the fraction of components supporting the trace. It is at least 1/(r e²) ≥ 1/d² for r distinct constituents with multiplicity e on the preimage of the identity component. Equality at 1/d² holds exactly for finite projective image of order d². Both natural and Dirichlet densities are meant.",
+          "canonical_source": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+              "locator": "FT1, (1)–(2) and A bound from one isotypic subspace through (6) and the equality criterion"
+            }
+          ],
+          "verification_note": "Written proof using FT3 and averaging on one multiplicity space. Serre already gives the zero-trace bound and projective equality criterion. No effective estimate.",
+          "bounds": [
+            {
+              "quantity": "natural and Dirichlet density of transcendental Frobenius traces over Q_p",
+              "domain": "continuous finitely ramified irreducible G_F representation over C_p of dimension d≥1 without a model over any finite extension of Q_p, F a number field",
+              "sense": "lower",
+              "expression": "1/d²"
+            },
+            {
+              "quantity": "natural and Dirichlet density of transcendental Frobenius traces over Q_p",
+              "domain": "continuous finitely ramified irreducible G_F representation over C_p of dimension d≥1 without a model over any finite extension of Q_p, F a number field, r isotypic subspaces of multiplicity e on the preimage of the identity component",
+              "sense": "lower",
+              "expression": "1/(r e²)"
+            },
+            {
+              "quantity": "natural and Dirichlet density of transcendental Frobenius traces over Q_p",
+              "domain": "continuous finitely ramified irreducible G_F representation over C_p of dimension d≥1 without a model over any finite extension of Q_p, F a number field, d>1 and all determinant values algebraic over Q_p",
+              "sense": "lower",
+              "expression": "2/d²"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+          "title": "Sharp examples in every dimension over every number field",
+          "state": "proved",
+          "scope": "For every number field F, prime p and d≥1 there exists a continuous finitely ramified irreducible representation of G_F over C_p without descent to a finite extension of Q_p. Outside finitely many places its Frobenius traces are transcendental exactly at places splitting completely in a (Z/d)²-extension, and zero elsewhere.",
+          "canonical_source": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+              "locator": "FT2, Sharp examples over any number field, from X and Y to splitting in K/F"
+            }
+          ],
+          "verification_note": "Existence via solvable Galois realization and an explicit scalar character, including p=2 and p dividing d. No prescribed ramification set.",
+          "bounds": [
+            {
+              "quantity": "natural and Dirichlet density of transcendental Frobenius traces over Q_p",
+              "domain": "FT2 scalar twists of the order-d³ matrix group over any number field F, d≥1 and any p",
+              "sense": "exact",
+              "expression": "1/d²"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+          "title": "Transcendental traces for semisimple representations",
+          "state": "proved",
+          "scope": "For continuous finitely ramified semisimple G_F representations over C_p, F a number field, remove all summands that descend to finite extensions of Q_p. If none remain the representation descends. Otherwise the remaining sum has nonzero algebraic traces at density zero. Its nonzero trace density and proportion of components supporting trace equal the original transcendental density, both naturally and in the Dirichlet sense.",
+          "canonical_source": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+              "locator": "FT3, Separating the restrictions (3)–(4) and Components and density (5) through the translate cover"
+            }
+          ],
+          "verification_note": "One coefficient conjugate separates every pair of restricted types across the two representations. Multiplicity is retained in the trace and omitted in the dimension of the matrix span.",
+          "bounds": [
+            {
+              "quantity": "natural and Dirichlet density of transcendental Frobenius traces over Q_p",
+              "domain": "FT3, nonempty remaining sum with distinct irreducible types of dimensions d_i, counted once each",
+              "sense": "lower",
+              "expression": "1/(Σ_i d_i²)"
+            }
+          ]
         },
         {
           "id": "ARITH-THREE-FAMILY-LIMIT",
@@ -189835,6 +189943,12 @@
           "source": "arithmetic/EIGENFORM_LIMIT.md"
         },
         {
+          "node": "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY",
+          "kind": "verification",
+          "question": "Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.",
+          "source": "arithmetic/FROBENIUS_TRACE_DENSITY.md"
+        },
+        {
           "node": "VERIFY-ARITH-THREE-FAMILY-LIMIT",
           "kind": "verification",
           "question": "Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.",
@@ -190429,6 +190543,7 @@
         "HI1 gives a lower bound of order d^(3/2) for the p-adic normalization index valuation of the full new Hecke order as its new dimension d grows at fixed N and p. The integral lifts include every Tₛ. HI5 shows sharpness only for the ambient matrix span. Independent review remains open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
+        "For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.",
         "CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
@@ -190942,6 +191057,7 @@
         "VERIFY-ARITH-HECKE-NORMALIZATION-INDEX",
         "VERIFY-ARITH-KRW-TWO",
         "VERIFY-ARITH-KRW-TWO-LIMIT",
+        "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY",
         "VERIFY-ARITH-THREE-FAMILY-LIMIT",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
@@ -557642,7 +557758,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
           }
         ],
@@ -557660,7 +557776,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "KR5, Galois input with conventions, dimensions of the invariant and crystalline period spaces"
           }
         ],
@@ -557678,7 +557794,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "KR6, Chebotarev and uniform convergence of traces"
           }
         ],
@@ -557696,7 +557812,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "One field for algebraic traces and Choosing a conjugate, including the module-finite power series argument"
           }
         ],
@@ -557714,7 +557830,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "No component of trace equality and Density, block trace difference and finite congruence neighborhoods"
           }
         ],
@@ -557732,7 +557848,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "Choosing a conjugate, M=L(z) with z algebraic and v_p(t−z)>v_p(t)+1"
           }
         ],
@@ -557750,11 +557866,49 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "No component of trace equality, (8) and Density"
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION",
+        "title": "Solvable Galois realization over number fields",
+        "scope": "For any number field F and finite solvable group D there exists a finite Galois extension of F with group D. Shafarevich’s theorem in Fehm–Legrand, arXiv:2011.07536v3, Theorem 1.1 with empty prescribed set.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+            "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+            "locator": "Sharp examples over any number field, application to the group with central commutators"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY",
+        "title": "Review the density theorem and its sharpness",
+        "scope": "Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+            "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+            "locator": "Review scope"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (3)–(5) before counting trace components, then check (6) and the finite realization and logarithm independently."
       },
       {
         "id": "ARITH-THREE-FAMILY-LIMIT-BRANCH",
@@ -557880,7 +558034,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
             "locator": "Checks and review scope"
           },
           {
@@ -864539,7 +864693,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
         }
       },
@@ -864557,7 +864711,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "KR4, (1)–(5) and The limit and its field"
         }
       },
@@ -864572,7 +864726,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
         }
       },
@@ -864588,7 +864742,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "KR6, A representation over the completed tower, including the use of (6)"
         }
       },
@@ -864603,7 +864757,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "No component of trace equality, (8) and Density"
         }
       },
@@ -864619,8 +864773,68 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+        "premises": [
+          "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+          "EXT-ARITH-AX-FIXED-FIELD",
+          "EXT-ARITH-KLR-CHEBOTAREV",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+          "locator": "FT3, Separating the restrictions (3)–(4) and Components and density (5) through the translate cover"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DENSITY",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+          "locator": "FT1, (1)–(2) and A bound from one isotypic subspace through (6) and the equality criterion"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+        "premises": [
+          "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+          "locator": "FT2, Sharp examples over any number field, from X and Y to splitting in K/F"
+        }
+      },
+      {
+        "id": "RULE-ARITH-FROBENIUS-TRACE-DICHOTOMY-FROM-DENSITY",
+        "premises": [
+          "ARITH-FROBENIUS-TRACE-DENSITY"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TRACE-DICHOTOMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+          "locator": "FT1 after (2), restriction to U irreducible gives r=e=1, and descent gives algebraic traces"
         }
       },
       {
@@ -864635,7 +864849,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
         }
       },
@@ -864652,7 +864866,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "locator": "KR7, strong irreducibility, (9), explicit residue Frobenius power fixing the common field and simultaneous choices"
         }
       },
@@ -905066,6 +905280,14 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "Components and density and FT2, Theorem 3.1 for clopen invariant sets and the projective quotient.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -940993,7 +941215,8 @@
           "title": "Quelques applications du théorème de densité de Chebotarev",
           "citation": "J.-P. Serre, Publ. Math. IHÉS 54 (1981), 123–201.",
           "urls": [
-            "https://www.numdam.org/item/PMIHES_1981__54__123_0.pdf"
+            "https://www.numdam.org/item/PMIHES_1981__54__123_0.pdf",
+            "https://www.numdam.org/item/10.1007/BF02698692.pdf#page=50"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -941025,6 +941248,14 @@
               "nodes": [
                 "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV",
                 "CM-SS-RATIONAL-DEGREE-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "§6.5, Propositions 15–16, Lemma 8 and the remark on pp. 171–172. Compare (1) and (6).",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY"
               ]
             }
           ]
@@ -1014771,7 +1015002,9 @@
           "title": "Transcendental ℓ-adic Galois representations",
           "citation": "Chandrashekhar Khare, Michael Larsen and Ravi Ramakrishna, arXiv:math/0404254v1, Lemma 2.2, Proposition 2.3, Theorems 2.4 and 3.10, Lemma 4.3 and Corollary 4.4. Math. Res. Lett. 12 (2005), 685–700, especially pp. 689 and 694.",
           "urls": [
-            "https://arxiv.org/pdf/math/0404254"
+            "https://arxiv.org/pdf/math/0404254",
+            "https://arxiv.org/pdf/math/0404254#page=20",
+            "https://arxiv.org/pdf/math/0404254#page=4"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1014800,6 +1015033,22 @@
               "nodes": [
                 "EXT-ARITH-KLR-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "Separating the restrictions, Lemmas 2.2 and 4.3 and Corollary 4.4 for each irreducible summand. Theorem 3.10 explains the finite ramification restriction.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-ALGEBRAIC-TRACES"
+              ]
+            },
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "Components and density, Proposition 2.3 applied after replacing the function by one on identically zero components.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KLR-CHEBOTAREV"
+              ]
             }
           ],
           "verification_basis": "Read arXiv v1 §§2.1 and 4 and checked the corresponding published statements and proofs. The p≥5 assumption of the example is unnecessary for the field and density inputs."
@@ -1014822,9 +1015071,62 @@
               "nodes": [
                 "EXT-ARITH-AX-FIXED-FIELD"
               ]
+            },
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "One conjugate (3), theorem on p. 417 and §3 for every finite extension of L.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-AX-FIXED-FIELD"
+              ]
             }
           ],
           "verification_basis": "Checked the fixed-field statement and its proof by approximation in characteristic zero. The base here is complete and perfect."
+        },
+        {
+          "id": "REF-ARITH-WALJI-MATCHING-DENSITIES",
+          "title": "Matching densities for Galois representations",
+          "citation": "Nahid Walji, arXiv:1501.07343v1, p. 2 preceding Theorem 1.3.",
+          "urls": [
+            "https://arxiv.org/pdf/1501.07343#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "Where the density comes from, Serre’s examples for vanishing traces.",
+              "role": "context",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY",
+                "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS"
+              ]
+            }
+          ],
+          "verification_basis": "Checked the distinction between vanishing and matching densities on p. 2."
+        },
+        {
+          "id": "REF-ARITH-FEHM-LEGRAND-NILPOTENT-KERNEL",
+          "title": "A note on finite embedding problems with nilpotent kernel",
+          "citation": "Arno Fehm and François Legrand, arXiv:2011.07536v3, Theorem 1.1, §3.1 and §4.",
+          "urls": [
+            "https://arxiv.org/pdf/2011.07536"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "locator": "Sharp examples over any number field, Theorem 1.1 with empty set of local conditions.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION"
+              ]
+            }
+          ],
+          "verification_basis": "Checked the global field and solvability hypotheses, the reduction in §3.1 to Theorem 1.2 and the nilpotent kernel case in §4."
         },
         {
           "id": "REF-ARITH-BC-BERGDALL-POLLACK-II",
@@ -1029538,7 +1029840,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
               "locator": "Trace dichotomy through (9), including the explicit alternative at two"
             }
           ],
@@ -1029558,6 +1029860,39 @@
           "inspection_scope": "Checked KLR’s common-field proof, the density conventions and the hypotheses of the comparison. Checked the normal subgroup argument and the cofinal digit degrees in KR7.",
           "novelty_limit": "These are applications of known methods. No priority claim for the dichotomy or the example.",
           "remaining_obligation": "Independent review of the combination and of the KR4–KR6 inputs."
+        },
+        {
+          "id": "ANTECEDENT-ARITH-TRACE-DENSITY",
+          "title": "Serre’s vanishing bound and algebraicity of nonzero traces",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE"
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+              "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+              "locator": "FT1–FT3, especially (3)–(6) and Sharp examples over any number field"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-ARITH-KR6-KHARE-LARSEN-RAMAKRISHNA",
+              "locator": "arXiv v1, Proposition 2.3, Lemma 4.3 and Corollary 4.4",
+              "statement": "Uniformity of algebraic constants, small Haar neighborhoods of componentwise proper loci and descent when the traces are algebraic at density one."
+            },
+            {
+              "paper_id": "EXT-CM-NEWTON-SERRE-CHEBOTAREV-1981",
+              "locator": "§6.5, Propositions 15–16, Lemma 8, (166)–(169) and following remark",
+              "statement": "The fraction of zero components is at most 1−1/d², with equality for absolutely irreducible groups exactly when their projective image has order d²."
+            }
+          ],
+          "application": "After removing the descending summands, disjoint restrictions under a single coefficient conjugation put every nonzero algebraic trace in a proper locus on the supporting components. The projective averaging argument refines the resulting bound.",
+          "inspection_scope": "Checked the common-field and compact-image arguments of KLR and Serre’s component and compact character calculations. Compared the hypotheses with (3)–(6).",
+          "novelty_limit": "The zero-trace bound and projective criterion are classical. No priority claim for the passage to transcendental traces or the examples.",
+          "remaining_obligation": "Independent review of the simultaneous separation, density transfer and examples."
         },
         {
           "id": "ANT-ARITH-HECKE-NORMALIZATION-INDEX",
@@ -1392667,7 +1393002,7 @@
         },
         {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "cef64520bff261b5f31dac353f7a7b25aec2e4877f517897f8c57144cf73b05d",
+          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
           "role": "proof",
           "claims": [
             "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
@@ -1392747,6 +1393082,60 @@
             }
           ],
           "explanation": "Shifted eigenvector comparison, persistence, crystalline traces, the limit after diagonal conjugation, the trace dichotomy and density-one generation."
+        },
+        {
+          "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",
+          "sha256": "a5b1d3060ee664f011382cd92843793651c4a6e559f7135d86119b12f1f09f4d",
+          "role": "proof",
+          "claims": [
+            "ARITH-FROBENIUS-TRACE-DENSITY",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS",
+            "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE",
+            "ARITH-FROBENIUS-TRACE-DICHOTOMY"
+          ],
+          "dependencies": [
+            "EXT-ARITH-KLR-ALGEBRAIC-TRACES",
+            "EXT-ARITH-AX-FIXED-FIELD",
+            "EXT-ARITH-KLR-CHEBOTAREV",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-SOLVABLE-GALOIS-REALIZATION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-FROBENIUS-TRACE-DENSITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem FT1 (Nonzero algebraic traces).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem FT1 (Nonzero algebraic traces).",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem FT2 (Sharpness).",
+              "kind": "theorem",
+              "line": 37,
+              "title": "Theorem FT2 (Sharpness).",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY-SHARPNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem FT3 (Several constituents).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem FT3 (Several constituents).",
+              "nodes": [
+                "ARITH-FROBENIUS-TRACE-DENSITY-SEMISIMPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Coefficient conjugation and Clifford theory on each component, a projective averaging bound, the semisimple extension and sharp scalar twists."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
