@@ -1000,9 +1000,8 @@ the special fibre containing it is potentially pro-modular.
 
 *Proof.* This concerns the direct support step. We derive
 the characteristic-two case of FM Theorem 5.1 using the preceding
-lemmas. The appeal to FM Theorem 1.1 at
-characteristic-zero points still carries that theorem's
-proof dependencies.
+lemmas. For the further step to characteristic zero see
+[the coefficient points](#modularity-at-the-coefficient-points).
 
 **The old quotient.**
 First pass to a solvable field supporting the curve.
@@ -1107,12 +1106,43 @@ since a domain injects into its localization. \(\square\)
 
 ### From the special fibre to mixed characteristic
 
-The article stops at the preceding proposition because its crossings
-all take place in the special fibre. There is a second use of
-propagation inside the cited modularity theorem. Here is a finite
-level argument for that stronger support statement too. It uses
-both tame models and the actual sign intertwiners. Throughout,
-\(i\) denotes a fourth root of unity with \(i^2=-1\).
+The crossings above lie in the special fibre. The coefficient
+points require one more step. Write \(i^2=-1\).
+
+**Lemma (Propagation at trivial centre).**
+Under the hypotheses of the special-fibre proposition, the same
+conclusion holds for every irreducible closed locus containing
+the curve, including one meeting characteristic zero.
+
+*Proof.* The complete argument is in
+[Lemma 11.4, pp. 77–87](../../unpublished/watkins/watkins.pdf#page=77).
+Here are the changes relative to the general proposition below.
+Use [transfer at the curve](#transfer-at-a-supported-curve)
+and (G) over the graph. The estimate (Len) detects any sequence
+whose action tends to zero, uniformly in the level. Change the
+tame eigenvalues from \(i,-i\) to \(1,1\) modulo the common
+uniformizer, lifting the relative generators from the same
+reduction. Multiplication by a fixed power of the uniformizer
+shifts the polynomial layers. The cokernel in the shifted
+truncation has a filtration by fixed sums of the old module,
+giving uniform division by Artin–Rees.
+
+For the trivial tame character take the two incidence charts
+of the paper, either trivial inertia or a marked image line
+with the two Frobenius diagonals in ratio \(q\). In the latter
+case the line is recovered on the nonzero inertia locus.
+For the former the unconstrained Frobenius trace is nonzero
+at the special generic point. Thus each reduced component
+has a special prime belonging to no other, generated locally
+by the uniformizer. After clearing denominators and killing
+the other components, iterate division at this prime as on
+p. 87. Multiplication by the quadratic character of reduced
+norm intertwines the trace actions before taking the old
+quotient. The sign ideals then give full support by the
+product argument below. \(\square\)
+
+For comparison the following more general formulation retains
+the indicated finite-level hypotheses.
 
 **Proposition (Propagation on the full germ).**
 Under the hypotheses of [FM Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=32),
@@ -1348,6 +1378,52 @@ It supplies a replacement for the support argument of FM
 §§5.3–5.4, without verifying the other ingredients of that
 preprint or its separate classicality argument.
 
+### Modularity at the coefficient points
+
+**Lemma (Modularity at the coefficient points).**
+Take an absolutely irreducible coefficient point of the transitive
+problems in the paper. Its odd finitely ramified representation
+\(V\), of cyclotomic determinant and weights \(0,1\) in the Tate
+convention, comes from a weight-two newform of trivial character,
+conditional on the stated inputs.
+
+*Proof.* See [§12.2](../../unpublished/watkins/watkins.pdf#page=88)
+for the argument adapting FM §§7–8. Here are the three cases.
+
+- If two lines are permuted, use the ideal character of the inducing
+  line. [Conrad, Appendix B](https://math.stanford.edu/~conrad/papers/locchar.pdf)
+  gives its powers on small units. At arithmetic Frobenius the
+  principal ray condition therefore has exponent one on one
+  embedding and zero on the other. The unit test forces imaginary
+  quadratic induction. [Hecke–Shimura, in Schütt, Theorem 1.4](https://arxiv.org/pdf/math/0511228v5#page=3)
+  gives both this form and the weight-three form from the square.
+- Otherwise restrictions stay absolutely irreducible. For irreducible
+  restriction at two take the unrestricted framed component over
+  the first field of §11.1. Forgetting the basis costs at most
+  three dimensions on the finite type matrix scheme. There is
+  enough room for the four trace tests. Join the resulting
+  characteristic-two curve to the seed, then use
+  [propagation at trivial centre](#from-the-special-fibre-to-mixed-characteristic)
+  on the component through the original point. In (Prod) take a
+  **quotient** on compact modules and pair with smooth vectors
+  using PT Proposition 6.11 and Colmez Theorem 0.20. Apply solvable
+  descent as in §11.1.
+- For reducible restriction at two write \(r=V^\vee\) with
+  subcharacter \(\lambda\) finite on inertia and quotient
+  \(\varepsilon^{-1}\lambda^{-1}\). At potentially crystalline
+  points use [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3)
+  on \(r\). For multiplicative points record the line and vary
+  \(\lambda(5)\) using geometric reciprocity. Finiteness over
+  weight space follows from the unramified-pair case of §11.
+  Move to dense finite characters with ramified square, where
+  the local extensions become crystalline over a finite extension.
+  Apply the same theorem there. In the induction of
+  \((\lambda^{-1},\lambda)\) the lower disk has unit eigenvalue
+  \(\lambda(2)\). The periodic dual is finite over the diagonal
+  group algebra, so the trace and character specialize together
+  at the original point. Upper invariance on a common open subgroup
+  gives a smooth vector, then descent gives modularity. \(\square\)
+
 ### Finiteness and generic comparison
 
 For clarity about the FM input, assume a positive-dimensional special
@@ -1480,8 +1556,8 @@ Replacing a full marked factor by its new quotient preserves its
 dimension and Cohen–Macaulay property and only takes a quotient of
 the finite special fibre. The same equations therefore work.
 
-At every characteristic-zero point FM Theorem 1.1 gives a weight-two
-newform with trivial character by the determinant and dyadic weights.
+At an absolutely irreducible characteristic-zero point use
+[modularity at the coefficient points](#modularity-at-the-coefficient-points).
 Use [Saito, Luminy Theorem 1, pp. 1–2](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf) at
 all finite places. It includes weight two over the rationals,
 since the additional discrete series hypothesis applies only in

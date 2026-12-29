@@ -66,10 +66,10 @@ prime has odd minimal discriminant valuation. Here \(\omega\) counts
 distinct prime divisors. Additive reduction away from two is allowed.
 
 \begin{theorem}\label{main}
-Assume the modularity and propagation inputs of
+Assume the support and base change inputs of
 Section~\ref{finite}, the local correspondence and deformation results
-specified in Sections~\ref{good}--\ref{quat}, and the adjoint
-vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
+specified in Sections~\ref{good}--\ref{quat}, and the ordinary
+modularity and adjoint vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
 \[
                          v(m_E)\ \ge\ s(E).
 \]
@@ -114,14 +114,14 @@ Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
 as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
 recovers the required lengths or parity from these numbers.
 For passage to modular forms we use
-Fontaine--Mazur modularity, Saito's local compatibility and
+Thorne's ordinary theorem, Saito's local compatibility and
 adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
 \v Cesnavičius--Neururer--Saha. We give the precise versions
 at their points of use.
 
-One use of the Fontaine--Mazur preprint at 2
-\cite{r2846} (FM) needs care. Its Theorem 7.1 on families
+The Fontaine--Mazur argument at 2 of
+\cite{r2846} (FM) guides two steps. Its Theorem 7.1 on families
 requires a characteristic-zero point. For our characteristic-two
 curve we derive the support statement in Lemma~\ref{vertical}
 from the finite levels of FM. Identity (Act) compares the two
@@ -132,6 +132,9 @@ the conjugacy of the two character ratios. To cross between
 components we count lengths at auxiliary level. A missing
 component would lower the growth exponent by one. This proves
 the case of FM Theorem 5.1 we need in Lemma~\ref{levelsupport}.
+Section~\ref{weighttwo} proves modularity at the weight-two
+points. We apply \cite[Theorem D]{ThrOrd} only at ordinary
+potentially crystalline points and specialize at multiplicative reduction.
 
 \subsection{The argument in one calculation}
 Let \(f_E\) be the normalized newform and \(e_E\) its projector.
@@ -5794,25 +5797,26 @@ polynomial in the trace. This contradiction proves finiteness
 of \(A_0\) by complete Nakayama.
 
 \subsection{Propagation at finite level}
-At a crossing we need only the characteristic-two case of
-FM Theorem 5.1. This lets us count lengths in one irreducible
-space, using tame eigenvalues \(i,-i\). The auxiliary operators
-that increase the length have nilpotent differences from the
-identity on returning to the old special fibre.
+At a crossing we start in characteristic two. For modularity
+in Section~\ref{generic} we will also have to leave that fibre.
+We first count lengths on a single component by choosing tame
+eigenvalues \(i,-i\). Then we change those eigenvalues to
+\(1,1\) and recover all components by division at their
+generic points modulo the uniformizer.
 
-\begin{lemma}[Vertical propagation]\label{levelsupport}
+\begin{lemma}[Propagation at a curve]\label{levelsupport}
 Over a totally real solvable field of even degree split
 completely at two, use the global pseudo-ring with our residue,
 inverse cyclotomic determinant and fixed allowed set.
 Let a potentially pro-modular characteristic-two curve have
 non-virtually-solvable generic image and finite images at
-the allowed odd places. Every irreducible closed locus in
-the special fibre containing it is potentially pro-modular.
+the allowed odd places. Every irreducible closed locus
+containing it is potentially pro-modular, including loci
+meeting characteristic zero.
 \end{lemma}
 \begin{proof}
 We construct the auxiliary levels and use lengths in place
 of patching in FM \S\S5.3--4.
-Section~\ref{generic} still uses FM Theorem 1.1.
 
 \paragraph{One field for the whole locus.}
 Here is the part of FM Lemma 3.9 we use. At each allowed
@@ -6437,20 +6441,19 @@ Thus for \(j\le q/(2c)\) each copy contributes at least
 \(\ell_H(C/\mathfrak m^{\lfloor q/2\rfloor} C)\gg q^p\)
 by Hilbert--Samuel. There are \(\gg q^r\) copies, proving (Len).
 
-\paragraph{A missing component would cost one power.}
-Suppose \(x\in H\) kills \(C\) but is not nilpotent modulo \(I\).
-Then \(xM_n\subset JM_n\), so \(x^rM_n\subset IM_n\).
-On \(w\) generators express this action by a matrix with
-entries in \(I\). Subtracting it from \(x^r\) times the
-identity and taking the determinant gives
+\paragraph{What can be almost zero?}
+Here is how to use the extra power in (Len). Write \(H_i=H\)
+and \(M_{i,n}=M_n\). For these rings and modules we claim
 \[
-     f_n M_n=0,\qquad f_n\equiv x^{rw}\pmod I .
+  f_nM_n\subset\mathfrak m^{k_n}M_n,\quad k_n\to\infty
+      \quad\Longrightarrow\quad f_n\to0\ \text{in }H_{\rm red}.
+                                                               \tag{A}
 \]
-The \(f_n\) stay
-outside one fixed power of \(\mathfrak m\) by Krull intersection
-in \((H/I)_{\rm red}\). We show uniformly that
+All limits use maximal ideal powers. The implication also
+holds on subsequences. Otherwise the \(f_n\) stay outside one
+fixed power along a subsequence. Uniformly on it,
 \[
-                  \ell_H(H/(f_n,\mathfrak m^q))=O(q^{e-1}).
+                 \ell_H(H/(f_n,\mathfrak m^q))=O(q^{e-1}).
 \]
 By completeness, parameters modulo \(\pi\)
 make \(H\) finite over \(P=\mathcal L[[y_1,\ldots,y_{e-1}]]\).
@@ -6473,17 +6476,177 @@ and normality of \(P\). In the polynomial graded ring one
 nonzero initial form of bounded degree leaves only \(O(q^{e-1})\)
 monomials through degree \(q\), by division by its leading
 monomial. A fixed generating set of \(H\) over \(P\) gives
-the bound since \(\mathfrak m_P^qH\subset\mathfrak m^qH\). Applied to
-\(w\) generators it contradicts (Len).
+the bound since \(\mathfrak m_P^qH\subset\mathfrak m^qH\).
+Applied to \(w\) generators with \(k_n\ge q\), this
+contradicts (Len) for large \(q\), proving (A).
 
-So \(C\) has full support over \(R_0\). The restricted locus
-in characteristic two satisfies the old conditions. At its
-absolutely irreducible curve the frames are smooth and the
-enhanced completed localization is faithfully flat over the
-localization by (G). Thus every equation of Hecke
-support is nilpotent on the completed source germ. It vanishes
-in the localization of the reduced locus, hence everywhere
-since a domain injects into its localization.
+Two observations let us change the ring. First, if fixed
+positive powers tend to zero in a reduced quotient, so do their
+bases. Indeed on a positive-dimensional component take a
+discrete valuation centred at its maximal ideal, as above,
+normalizing over the residue field for a vertical component.
+Use the descending-ideal argument, then Artin--Rees for the
+embedding in the product of the component rings. Second, (A)
+passes to any fixed quotient \(H/L\) acting on \(M_n/LM_n\).
+On \(w\) generators express the lifted action by entries in
+\(L+\mathfrak m^{k_n}\). Its characteristic polynomial
+evaluated at \(f_n\) annihilates \(M_n\) and agrees with
+\(f_n^w\) modulo that ideal. Apply (A) upstairs and the first
+observation downstairs.
+
+Already for \(L=I\) this gives full support over \(R_0\).
+Indeed an annihilator of \(C\) sends \(M_n\) into \(JM_n\),
+so its \(r\)-th power kills the quotient. To reach the
+characteristic-zero points we must retain \(\pi\).
+
+\paragraph{Changing the tame character.}
+Repeat the construction with trivial character in place
+of order four at the bad odd places. Use subscript \(1\)
+instead of \(i\). Take the raw inertia equations
+\(\det\tau=1,\ \operatorname{tr}\tau=2\), so
+\((\tau-1)^2=0\). Denote the fixed-determinant old quotient
+in mixed characteristic by \(R_1^f\).
+The presentation, the modules and their actions agree
+modulo \(\pi\) in the two constructions. Indeed the tame
+traces agree there. For (Gen) lift a fixed relative basis
+for \(R_1^f\), extending by elements of the kernel as before.
+Choose these lifts first modulo \(\pi\) in the common
+auxiliary ring, then lift them also in the \(i\)-model.
+This fixes \(H_1\to R_1^f\) independently of \(n\).
+The function lattices have identical reductions with Hecke
+and diamond actions. Interpolation gives the same traces,
+hence the same matrices in the basis used at (G), and
+framing and twisting commute with reduction.
+
+The proof of (Aux) applies to type \(1\) too, with bad trace
+two including on special factors. Before reduction, setting
+all \(V_j=0\) on the untwisted module gives \(2^h\) copies
+of the old type \(1\) module by (Edge). Flatness and the
+polynomial layers are unchanged. By the quotient observation
+for \(L=(\pi)\) we have (A) modulo \(\pi\) on this model.
+
+\paragraph{Uniform division.}
+Write \(H=H_1,\ M_n=M_{1,n}\) for the rest of the proof.
+If \(\pi^t f_n\) satisfies the left side of (A) for fixed
+\(t\), so does \(f_n\). Indeed for every fixed \(s'>0\)
+and all large \(n\), multiplication by \(\pi^t\) embeds
+\[
+       M_n/J^{s'}M_n\ \longrightarrow\ M_n/J^{s'+t}M_n .
+\]
+On the polynomial layers it multiplies by a monomial.
+The first nonzero homogeneous term proves injectivity and
+strictness with the indicated shift. The cokernel is filtered
+by fixed sums of \(C\) indexed by the remaining monomials.
+Thus the uniform Artin--Rees argument of (Len) applied
+through this filtration gives
+\[
+  f_n M_n\subset J^{s'}M_n+\mathfrak m^{k_n-c_{s',t}}M_n
+\]
+for a constant independent of \(n\). Since \(J^rM_n\subset
+\mathfrak m M_n\), first taking \(s'\) and then \(n\)
+large proves division.
+
+\paragraph{A place to divide on each component.}
+For each component domain \(D\) of \(H\) there is a prime
+\(\mathfrak q\) above \(\pi\) on no other component, with
+\(\mathfrak qD_{\mathfrak q}=\pi D_{\mathfrak q}\ne0\).
+Here is a direct check for the raw equations.
+
+At each bad place write \(N=\tau-1\). Then \(N^2=0\) and
+\(\phi N=qN\phi\). Either set \(N=0\) with \(\phi\) free,
+or mark a line and require in an adapted basis
+\[
+ N=\begin{pmatrix}0&u\\0&0\end{pmatrix},\qquad
+ \phi=\begin{pmatrix}q(1+a)&b\\0&1+a\end{pmatrix}.
+\]
+These closed incidences are proper over the base and their
+images cover it, since for \(N\ne0\) we can take its image.
+For each pattern the incidence and its special fibre are
+integral. Indeed on a product of slope charts complete along
+the inverse image of the closed point. Over \(A_{\rm rd}\)
+with the \(2h+1\) variables the remaining entries are free,
+four per unmarked and three per marked place. The slopes
+are polynomial variables at every finite depth. These
+completions embed in full power series rings, also modulo
+\(\pi\), by the calculation of \(A_{\rm rd}\). Hence the
+local rings along the closed fibre are domains by flatness
+of completion and lying over there. Every component and
+any nonempty nilpotent support meet that fibre by properness.
+The fibre is a connected product of projective lines, so
+there is just one component in each assertion.
+
+At the generic point modulo \(\pi\) all marked \(N\)'s
+are nonzero and the unmarked Frobenius traces are nonzero,
+by the free entries. This excludes every other pattern
+since a marked trace is zero modulo \(\pi\).
+On this open the projection is an isomorphism onto the
+reduced image, recovering each line from a column.
+This proves the claim and also excludes vertical components.
+
+\paragraph{Recovering (A).}
+Call a sequence negligible if some fixed positive power
+satisfies the left side of (A). Such sequences form an ideal
+by the binomial theorem. They include sequences tending
+to zero and all sequences of nilpotents, and we may divide
+out fixed powers of \(\pi\) by uniform division.
+Modulo \(\mathfrak q\) a negligible sequence tends to zero
+by (A) modulo \(\pi\).
+
+Choose \(c,z\) outside \(\mathfrak q\) with
+\(c\mathfrak qD\subset\pi D\) and \(z\) vanishing on
+all other components. Given a negligible \(f_n\), subtract
+a sequence tending to zero to put it in \(\mathfrak q\).
+Then \(cf_n=\pi g_n+o(1)\) in \(D\), with arbitrary lifts
+of \(g_n\) to \(H\). Multiplying by \(z\) gives the equality
+upstairs up to nilpotents and \(o(1)\). Thus \(zg_n\) is
+negligible. Iterating gives for each fixed \(j\)
+\[
+                 (cz)^j f_n\in\pi^jD+o(1).
+\]
+Artin--Rees for multiplication by \((cz)^j\) into
+\(D/\pi^jD\), after dividing out its kernel, gives convergence
+to zero modulo that kernel, hence modulo
+\(D\cap\pi^jD_{\mathfrak q}\). These last ideals decrease
+to zero, so the descending-ideal argument gives convergence
+in \(D\). Combining components proves (A).
+
+\paragraph{Removing the signs.}
+Apply the quotient observation to \(H\to R_1^f\), now
+writing \(I\) for its kernel. On \(M_n/IM_n\) we again have
+\((1+X_j)^2=1\). Fixing the \(b\) signs gives \(N_{1,n}\)
+with a quadratic twist, then quotient by \(I\).
+
+Untwist \emph{before} this quotient. Indeed the quadratic
+character of \(A_n\), viewed by reciprocity as a character
+of ideles, acts on definite functions by multiplication
+after reduced norm. It is trivial on the centre by squaring,
+trivial at two and at infinity, and unramified away from the
+auxiliary set. There it factors on Iwahori through the
+diagonal ratio since product and ratio differ by a square
+on residue units. Hence the map preserves the level and
+intertwines every good trace with its twist. It commutes
+with the dyadic block functor. By interpolation and (G)
+this intertwines the full actions after twisting the
+matrices and leaving the frames fixed. The sign reduces
+to one, so the curve is unchanged. No invariance of \(I\)
+under twisting is required.
+
+In the untwisted quotient \(V_j^2=0\) by (Aux), since
+auxiliary inertia has trace two. Modulo all \(V_j\) we
+have old copies by (Edge). If \(x\in R_1^f\) kills the old
+module, \(x^{h+1}\) thus kills each sign specialization.
+The product of the \(2^b\) sign ideals acts by zero. Indeed
+for each first sign the product over the remaining signs
+lies in the first sign equation by induction, and the two
+first equations multiply to zero. Apply (A) to the constant
+sequence \(x^{(h+1)2^b}\). This proves full support.
+
+The restricted reduced locus satisfies the old conditions
+by construction. At its absolutely irreducible curve the
+frames are smooth and the enhanced completed localization
+is faithfully flat over the localization by (G). Thus every
+Hecke support equation vanishes on the reduced germ, hence
+on the entire locus since a domain injects into its localization.
 \end{proof}
 
 \section{From rigid points to Hecke operators}\label{generic}
@@ -6497,8 +6660,304 @@ is the unit Kummer line \cite[Lemma 8.3.9 and Examples 9.2.8--9]{r2853}.
 Every other chart is potentially crystalline. Thus the representation
 is odd, finitely ramified, de Rham of weights \(0,1\).
 
-At every irreducible characteristic-zero point FM Theorem 1.1 gives a weight-two
-newform with trivial character by the determinant and dyadic weights.
+\subsection{Modularity in weight two}\label{weighttwo}
+We give the weight-two argument, adapting FM \S\S7--8
+\cite{r2846}. There are two different ways to obtain a
+smooth vector. At an irreducible local point the block forces
+one. At a reducible local point we use the ordinary theorem
+of Thorne \cite[Theorem D]{ThrOrd}. The latter requires
+potential crystallinity, so at multiplicative reduction we
+first move the character on the line.
+
+Write \(V\) for the absolutely irreducible global representation
+in our Tate convention. For definite forms use
+\[
+           r=V^\vee,\qquad \det r=\varepsilon^{-1},
+           \qquad r\otimes\varepsilon\simeq V .
+\]
+Thus the global parameter is \(r\) and the one in (Act)
+is \(V\).
+
+\paragraph{The two-line case.}
+If the connected algebraic monodromy is solvable it preserves
+a line by Lie--Kolchin. It cannot act by scalars since the
+weights remain distinct over finite extensions. A unique
+line would be globally invariant. Thus two lines are exchanged
+and \(V=\operatorname{Ind}_K^{\Q}\psi\) for a quadratic
+field \(K\). In all other cases restriction to every finite
+extension is absolutely irreducible, since a line stabilizer
+is solvable.
+
+Here is the classical form in the induced case, including
+the square needed below. On sufficiently small dyadic units
+\(x\), arithmetic reciprocity followed by \(\psi\) is
+\(\prod_\tau\tau(x)^{-n_\tau}\) with cyclotomic exponents
+\(0,1\) across the two embeddings. This is the character
+criterion of Tate \cite[Appendix B, (B.1) and Proposition B.3]{ConChar}.
+Odd inertia has finite image by local reciprocity. Hence
+the ideal character sending good primes to arithmetic
+Frobenius values sends \((x)\) to the chosen embedding of
+\(x\) on a sufficiently small narrow ray subgroup, by
+global reciprocity. Real quadratic \(K\) is impossible by
+the infinite units in that subgroup. The values lie in one
+number field by taking powers of finitely many ray class
+representatives. Choose the complex embedding accordingly.
+The primitive characters inducing this character and its
+square give newforms of weights two and three by
+Hecke--Shimura \cite[Theorem 1.4]{SchCM}. At split primes
+the two Euler roots are the two ideal values. At inert primes
+the factor is \(1-\psi(\operatorname{Frob}_{\mathfrak p})X^2\)
+for the unique prime upstairs, and likewise for the square.
+These are exactly the induction polynomials. Chebotarev gives
+the desired representations in the arithmetic convention.
+
+\paragraph{One descent test.}
+Henceforth restriction stays absolutely irreducible. It
+suffices to find a nonzero smooth vector in definite forms
+over one totally real solvable Galois extension split at two,
+of even degree, with the good Hecke traces of \(r\).
+Indeed smooth vectors occur at finite level. As in
+Section~\ref{finite}, the norm characters would give reducible
+traces, so transfer \cite[Theorem 18.1(a)]{BR} gives parallel
+weight two and the associated representation is the restriction
+of \(r\) by \cite[Theorem 2.1.1]{BLGGT} and Chebotarev.
+Apply solvable descent \cite[Lemma 2.2.2]{BLGGT} with the
+alternating pairing of multiplier \(\varepsilon^{-1}\).
+The weights and determinant give weight two and trivial
+character over \(\Q\).
+
+\paragraph{Counting traces in mixed characteristic.}
+In the next two counts take an integral basis at our point.
+Use the framed matrix scheme over the fixed determinant
+pseudo-ring of Section~\ref{finite}, now over \(O\), with
+an invariant dyadic line only in the second count. Impose
+trace zero at infinity. Work on a component of the completed
+residual chart through the coefficient point. Its closed
+trace image has dimension at least that of the component
+minus three.
+
+Indeed contract the component prime to the finite type
+scheme. The generic representation there is absolutely
+irreducible by (Gram) at our point, and in the line case
+some dyadic element has distinct eigenvalues there. Thus
+the generic fibre over its trace image has dimension at
+most three by conjugacy and the finite choice of lines.
+Explicitly over the trace image domain \(D\) a presentation
+in \(a\) affine coordinates has prime of height at least
+\(a-3\) after passing to \(\operatorname{Frac}D\), hence
+already before that passage. The residual local dimension
+is at most \(\dim D+3\), unchanged by completion, which
+still surjects onto our component.
+
+\paragraph{Irreducible at two.}
+Use \(A,B\) of Section~\ref{finite} and count over \(A\)
+without local restrictions at finite places. The calculation
+(C) with just the real places in \(T\) gives dimension
+at least \(1+2d_A+3\) including the coefficient DVR.
+Indeed the real equations still contribute two variables
+net and 11 still supplies the omitted place. The trace
+image therefore has dimension at least \(1+2d_A\).
+
+Cut by \(\pi\), the \(u_A\) odd traces and, if marked, the
+four traces at \(v_0\) used for the seed. The dimension left
+is greater than \(d_A\). We get another curve with finite
+odd images and non-virtually-solvable generic image, with
+an invariant line if marked. The orbit lattice and joining
+argument of Section~\ref{finite} applies verbatim over \(B\).
+Thus the curve over \(A\) is potentially pro-modular. Now
+apply Lemma~\ref{levelsupport} over \(A\) to the original
+trace image. This time the locus through the curve contains
+our characteristic-zero point.
+
+At that point (Prod) gives a nonzero fibre of \(L\) by
+faithfulness and finiteness. Take a simple quotient after
+finite scalar extension. It is a tensor of simple right
+modules for the local finite-dimensional algebra fibres
+by splitting their semisimple quotients. By (Act), PT (20)
+and Proposition 6.11 \cite{r2847}, the factors are
+\[
+  \operatorname{Hom}(P_v,\Theta_v^d)[1/2],
+\]
+where \(\Theta_v\) is an invariant unit ball in the
+nonordinary Banach representation of \(V_v\), as in
+Section~\ref{compact}. The superscript denotes compact dual.
+By \cite[Theorem 0.20]{r2850} and the same CDP normalization
+the locally algebraic vectors are nonzero and smooth,
+since the jumps are \(-1,0\).
+
+Here the lattice direction matters. Scale the quotient map
+from the scalar extension of \(L\) into the tensor of the
+displayed Hom lattices. Its image contains a fixed uniformizer
+power times that tensor since the lattices are finite free
+over the coefficient DVR. Indeed each is compact and
+torsion-free of finite rank, so evaluation on finitely many
+vectors embeds it in a finite free module. The exact inverse equivalence
+in (Prod) gives a map from \(M\) into
+\(\widehat\bigotimes_v\Theta_v^d\) with the same containment
+and scalar Hecke action on the image. Pair with a pure tensor
+of nonzero smooth vectors. This gives a nonzero smooth
+eigenfunction in \(W[1/2]\) by compact duality, as required.
+
+\paragraph{Reducible at two.}
+We may write
+\[
+       r_2=\begin{pmatrix}\lambda&*\\0&\mu\end{pmatrix},
+       \quad \mu=\varepsilon^{-1}\lambda^{-1},
+       \qquad \lambda\ \text{finite on inertia}.
+\]
+From here on evaluate local characters on \(\Q_2^\times\)
+by geometric reciprocity as in (Order), including at \(2\)
+and \(5\). The filtration is immediate on the multiplicative chart.
+In the potentially crystalline case the two characters
+have cyclotomic exponents \(0,-1\). If the subcharacter has
+exponent \(-1\), pass to a finite Galois field of crystallinity.
+The slope-one line is the filtration step of index one by
+strictness. The complementary slope-zero part then splits
+the filtered module, compatibly with descent, so the extension
+splits. Thus when potentially crystalline we have precisely
+the ordinary filtration of \cite[\S1.1]{ThrOrd}, with
+\(\operatorname{HT}(\varepsilon)=-1\). The representation
+\(r\) is odd, irreducible and finitely ramified. Thorne's
+Theorem D gives modularity.
+
+\paragraph{Moving off the multiplicative point.}
+For the remaining case use the second count over \(\Q\),
+allowing 11, with the line of \(\lambda\) recorded and
+no restrictions at odd places. The component has dimension
+at least
+\[
+                1+2+5-3=5 .
+\]
+Indeed take \(T=\{\infty,2\}\) in (C). The relative surplus
+is \(-3\). For the upper triangular trace-zero Lie algebra
+of dimension two the local cocycle space has dimension
+\(4+h^2\) by Euler characteristic. There are at most
+\(h^2\) obstructions by the same upper triangular lifting
+test and one slope variable. This includes nonsplit residue.
+
+Adjoin the values of the marked character to the trace
+image. They are integral by Cayley--Hamilton and three
+values suffice, on \(2,-1,5\) by reciprocity, since the
+residual characters are trivial. Thus the resulting complete
+domain \(D\) has dimension at least two. The line survives
+at absolutely irreducible global points. Indeed for dyadic
+\(g,h\) one has
+\[
+          (r(g)-\lambda(g))(r(h)-\mu(h))=0 .
+\]
+Take traces against arbitrary group matrices to descend
+this identity to those points by the perfect pairing.
+For distinct characters the image of a nonzero second
+factor supplies the desired line.
+
+In fact \(D\) is finite over
+\(\Lambda=O[[\lambda(5)-1]]\). Otherwise modulo \(\pi\)
+and \(\lambda(5)-1\) there is a curve with varying trace,
+by finiteness of the marks. At two both characters are
+unramified there since \(-1\) has order two. This is
+exactly the unramified disk case of Lemma~\ref{vertical}
+and Lemma~\ref{independent}. Their proofs use only the
+residual trace, the allowed places and this pair. In
+particular reducibility would force constant trace by
+Kronecker--Weber, and the compact-open test after restriction
+again contradicts variation. Complete Nakayama gives
+finiteness, and dimension forces injectivity.
+
+Choose one totally real solvable Galois field as in
+Lemma~\ref{levelsupport}, of even degree split at two,
+making the odd inertias unipotent throughout this family.
+Restriction stays irreducible off a proper closed subset
+by (Gram) at our point. In this open there is a dense set
+of coefficient points with \(\lambda(5)\) of two-power
+order greater than two. Indeed Weierstrass preparation
+gives density downstairs, and a nonzero ideal of \(D\)
+meets \(\Lambda\) nontrivially by integrality.
+
+At these points \(\lambda^2\) is finite and nontrivial
+on inertia. Over a finite Galois extension \(K\) killing this
+inertia put \(\nu=\lambda^2|_{G_K}\). For nontrivial
+unramified \(\nu\), all extensions of \(1\) by
+\(\varepsilon\nu\) are crystalline. Indeed local duality
+and Euler characteristic give dimension \([K:\Q_2]\).
+The split isocrystal already gives that many independent
+extensions by varying the filtration lift of the quotient
+line, one parameter per embedding. The filtered extensions
+are weakly admissible by extension closure, distinct since
+the slopes differ, and add by adding the lifts relative
+to the split one. Use the crystalline equivalence
+\cite[Theorem 9.3.4]{r2853}. If \(\nu=1\), the quotient of Kummer
+classes by units is the valuation line, on which the
+twisted inertia acts nontrivially. A restricted class
+has zero image there. Thus the points are potentially
+crystalline and Thorne's theorem applies.
+
+\paragraph{Returning with the correct character.}
+Transfer to the chosen field as in Section~\ref{finite}.
+One Iwahori level at the allowed odd places suffices by
+unipotent inertia. At each dyadic place the characters for
+\(r\varepsilon\) are \(\lambda\varepsilon,\lambda^{-1}\).
+Their inertia characters in the Weil parameter are distinct.
+By (Order) with \(j=0\) the smooth upper unnormalised
+induction has characters
+\[
+                         (\lambda^{-1},\lambda).
+\]
+Here (Order) uses \(\alpha=\lambda^{-1}\),
+\(\beta=\lambda|\cdot|\). This order makes both characters
+unitary. We follow FM \S8.2 for the integral return.
+
+Write \(l,n\) for lower and upper unipotents and \(T_0\)
+for the product of the diagonal unit groups. In \(W[1/2]/W\)
+take the vectors fixed by \(l(\Z_2)\) everywhere above two
+and periodic under the product \(U\) of
+\[
+               \sum_{a=0,1}l(a)\operatorname{diag}(1,2).
+\]
+The sums depend only on representatives modulo two,
+preserve lower invariance and commute there with diagonal
+units by conjugation. In each smooth induction the function
+supported on \(B l(\Z_2)\), equal to one on the lower disk,
+has the indicated torus character and eigenvalue
+\(\lambda(2)\) by subdivision. Here \(B\) denotes the
+upper Borel. Scale the product vector into the function
+lattice. Its eigenvalue is a unit, so every reduction is
+periodic.
+
+If a periodic vector is fixed by the diagonal subgroup
+congruent to one modulo \(2^c\), \(c\ge2\), it is fixed by
+\(n(2^c\Z_2)\) everywhere. Indeed with \(d=\operatorname{diag}(1,2)\)
+and \(y=1+xa\),
+\[
+ n(x)l(a)d=l(a/y)d\operatorname{diag}(y,y^{-1})n(2x/y).
+\]
+For \(x\in2^j\Z_2,\ j\ge c\), this improves upper invariance
+from \(j+1\) to \(j\) under \(U\). Iterate through a multiple
+of the period, starting at any common level of smoothness.
+
+Consequently the compact dual of the periodic space is
+finite over \(O[[T_0]]\), with actions by precomposition.
+Indeed the \(\pi\)-torsion fixed by \(T_0\) is finite by
+the common open subgroup just found and finite double
+cosets. Apply compact Nakayama. The global pseudo-ring
+of the chosen field acts by the interpolated Hecke
+operators, commuting with \(T_0\). Consider its completed
+tensor product with \(O[[T_0]]\). Every element killing
+the dual vanishes in \(D\) under restriction of traces
+and the displayed assignment of diagonal characters.
+Indeed it vanishes on the dense set by the reductions
+of the product vector at every depth, allowing finite
+scalar extensions. Hence it vanishes also at our original
+point, where the diagonal units act through a finite character.
+
+By finiteness the fibre there is nonzero. After imposing
+this diagonal character the dual is finite over \(O\),
+and is a quotient of the dual at a single open level by
+the same invariance calculation. Taking the coefficient
+eigenquotient after inverting two therefore gives a smooth
+eigenvector on functions. The descent test finishes the
+proof of modularity.
+
+\subsection{Recovering the level}
 Use local compatibility over \(\Q\) at every finite place,
 including 2, in Saito, Theorem 1~\cite{r2420}. The extra
 discrete series hypothesis applies only in even degree.
@@ -6607,17 +7066,14 @@ the diagonal and off-diagonal matrices. The first summand has
 zero finite Selmer group over the coefficient field by restriction
 to \(K\) and class field theory (the finite condition on a trivial
 character is unramified). Since \(\psi\psi^c=\chi_{\rm cyc}|_K\),
-the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The latter induction
-before dualizing is odd (complex conjugation interchanges the lines),
-finitely ramified and de Rham, as seen inside the tensor square.
-Its characters on \(G_K\) have distinct weights 0 and 2 at a
-fixed embedding, giving irreducibility. Apply
-FM, Theorem 1.1 and Lemma 2.2~\cite{r2846}
-to obtain a weight-three CM newform with no Tate shift in the
-arithmetic convention. Thus the adjoint summand is
-\(V_\lambda(f)(1)\) in the cohomological convention, choosing
-the corresponding conjugate form if necessary (compare FM \S2.1
-and Kato (13.13.1) at good primes).
+the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The square character in the two-line
+argument above gives \(\operatorname{Ind}\psi^2\) in the
+arithmetic convention. Its weights on the two lines are
+0 and 2, so the induction is irreducible. Kato's (13.13.1)
+at geometric Frobenius has the polynomial just computed at
+arithmetic Frobenius. Thus for that weight-three newform
+\(f\) the adjoint summand is \(V_\lambda(f)(1)\) in Kato's
+cohomological convention.
 Use Kato, \S\S14.1, 15.10--15.11 and Theorem 14.2(1)~\cite{r2468}
 over \(\mathbf Q\), \(k=3,r=1\), at a place above 2. The theorem
 asserts finiteness for any finite place at this noncentral twist,
@@ -8537,6 +8993,15 @@ Proposition 0.9.
 \bibitem{Hen} Guy Henniart,
 \href{https://www.imo.universite-paris-saclay.fr/~christophe.breuil/PUBLICATIONS/multiplicite.pdf\#page=74}{\emph{Sur l'unicité des types pour \(\mathrm{GL}_2\)}},
 Appendix A to Breuil--Mézard, Duke Math. J. 115 (2002).
+\bibitem{ConChar} Brian Conrad,
+\href{https://math.stanford.edu/~conrad/papers/locchar.pdf}{\emph{Lifting global representations with local properties}},
+Appendix B.
+\bibitem{SchCM} Matthias Sch\"utt,
+\href{https://arxiv.org/abs/math/0511228v5}{\emph{CM newforms with rational coefficients}},
+Theorem 1.4.
+\bibitem{ThrOrd} Jack A. Thorne,
+\href{https://arxiv.org/abs/2608.07186v1}{\emph{Towards the Fontaine--Mazur conjecture for \(\mathrm{GL}_2\)}},
+Theorem D.
 \bibitem{r2846} OpenAI, preprint of 6 October 2026, revision 4eaee875,
 \href{https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf}{\emph{Fontaine--Mazur modularity at the prime 2}}.
 \bibitem{PM} OpenAI, preprint of 6 October 2026, revision 4eaee875,

@@ -31,7 +31,7 @@ For every elliptic curve over \(\mathbf Q\),
 For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 
 This is a proposed internal proof. It depends on the earlier proofs,
-the October 2026 Fontaine–Mazur preprint (FM), the stated local and
+Thorne’s ordinary modularity theorem, the stated local and
 global compatibility, deformation and duality inputs, numerical
 Breuil–Mézard at two, Kato's CM case and the two-isogeny argument. The conclusion
 is conditional on these inputs and the validity of the arguments
@@ -158,16 +158,15 @@ Denote the quotient by \(A\). All reduced dyadic special points
 below have an unramified semisimple pair specializing to \(1,1\),
 or in the local \(S_3\) case have the supersingular crystalline
 support of the [exceptional chart](HECKE_WATKINS_WILD_TWO.md#the-two-blocks-with-a-three-cycle).
-Thus the [unmarked FM propagation](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+Thus the [unmarked propagation argument](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
 with the modular seed of \(E\) proves finiteness over \(O\).
-For FM Theorem 5.1 the dual Tate module of \(11.\mathrm a3\) supplies
-the determinant, with 11 allowed for propagation before choosing
-the fields. The original seed supplies the residue. On a nonconstant vertical
+Allow 11 before choosing the fields. On a nonconstant vertical
 curve the monic signs alone cannot vary, so traces vary by the
-matrix basis argument. The unmarked intersection count and FM
-Theorem 5.1 give support on completed forms after solvable totally real
-base change split at 2. Use FM Proposition 4.2 for constant dyadic
-pseudo and the [single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
+matrix basis argument. The unmarked intersection count and
+[Lemma 11.4](../../unpublished/watkins/watkins.pdf#page=77)
+give support after solvable totally real base change split at 2.
+Use (Prod) for constant dyadic pseudo and the
+[single compact-open test](HECKE_WATKINS_TAME_TWO.md#a-single-compact-open-test)
 for a varying unramified pair or supersingular disk. The
 auxiliary inverse cyclotomic determinant puts all the tests in
 the same integral block. Nilpotents and changes of lattice do
@@ -175,7 +174,7 @@ not enter the local trace on the curve.
 
 Generic global representations are absolutely irreducible by
 residual absolute irreducibility, including for principal series.
-Use [FM Theorem 1.1 and the generic comparison](HECKE_WATKINS_ADDITIVE.md#finiteness-and-generic-comparison)
+Use [modularity at the coefficient points](HECKE_WATKINS_ADDITIVE.md#modularity-at-the-coefficient-points)
 with [Saito, Luminy Theorem 1](https://www.ms.u-tokyo.ac.jp/~t-saito/talk/luminy.pdf). The dyadic conductor
 is exactly \(n\), \(U_2=0\), and each odd new condition forces
 nonzero monodromy by the excluded pair test in that comparison. At \(U\) the Swan bound gives level
@@ -195,17 +194,13 @@ the diagonal and off-diagonal matrices. The first summand has
 zero finite Selmer group over the coefficient field by restriction
 to \(K\) and class field theory (the finite condition on a trivial
 character is unramified). Since \(\psi\psi^c=\chi_{\rm cyc}|_K\),
-the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The latter induction
-before dualizing is odd (complex conjugation interchanges the lines),
-finitely ramified and de Rham, as seen inside the tensor square.
-Its characters on \(G_K\) have distinct weights 0 and 2 at a
-fixed embedding, giving irreducibility. Apply
-[FM, Theorem 1.1 and Lemma 2.2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=8)
-to obtain a weight-three CM newform with no Tate shift in the
-arithmetic convention. Thus the adjoint summand is
-\(V_\lambda(f)(1)\) in the cohomological convention, choosing
-the corresponding conjugate form if necessary (compare FM §2.1
-and Kato (13.13.1) at good primes).
+the second is \((\operatorname{Ind}\psi^2)^\vee(1)\). The square of the ideal
+character in [§12.2](../../unpublished/watkins/watkins.pdf#page=88)
+gives the weight-three CM form by Hecke–Shimura. Its polynomial
+at good primes is that of \(\operatorname{Ind}\psi^2\) at arithmetic
+Frobenius, and its two lines have distinct weights zero and two.
+Kato (13.13.1) uses this polynomial at geometric Frobenius.
+Thus the adjoint summand is \(V_\lambda(f)(1)\) in his convention.
 Use [Kato, §§14.1, 15.10–15.11 and Theorem 14.2(1)](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=120)
 over \(\mathbf Q\), \(k=3,r=1\), at a place above 2. The theorem
 asserts finiteness for any finite place at this noncentral twist,

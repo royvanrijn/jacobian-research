@@ -3473,6 +3473,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integrality of the raw type-i tame ring | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Exact auxiliary count by trace evaluation | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Propagation in the special fibre from finite auxiliary levels | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Propagation to mixed characteristic at trivial centre | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
+| Modularity at the transitive coefficient points | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Full support on the mixed-characteristic germ at finite level | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Integral trace identities before choosing a basis | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | One extension for the allowed odd places | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |

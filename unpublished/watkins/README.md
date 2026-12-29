@@ -2,7 +2,7 @@
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Review record](metadata.json) · [Table generator](verification/verify.py) · [Lean](lean/Watkins.lean)
 
-This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. For rational two-torsion [Theorems 14.2 and 14.3](watkins.pdf#page=97) adapt [Tang's method](https://hexagonmath.org/pdf/2611.00285v1) at all conductors. The rank corollary no longer assumes Tang's rank theorem. The mathematical review is incomplete. No external review or independent replay has been recorded.
+This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. For rational two-torsion [Theorems 14.2 and 14.3](watkins.pdf#page=103) adapt [Tang's method](https://hexagonmath.org/pdf/2611.00285v1) at all conductors. The rank corollary no longer assumes Tang's rank theorem. The mathematical review is incomplete. No external review or independent replay has been recorded.
 
 ## Comparison with Patrick Allen
 
@@ -68,7 +68,7 @@ The converse in the signed disk calculation now follows from density. Use a sing
 
 In (Q7) the trace of \(BC\) detects every nonzero scalar reduction. At the cone, scaling the amplitudes and specializing a monic equation at the origin force the half-trace residue to lie in \(k\). The argument requires no comparison with its value at the elliptic point. At distinct roots the conjugation moves normalized Frobenius whenever \(\bar B\ne I\). Otherwise the \(B_{12}/x\) row already vanishes. Section 6 supplies the exponent-three calculation and Lemma 9.1 supplies the cycle comparison.
 
-Lemma 11.1 uses [Lemma 11.4](watkins.pdf#page=77), the special-fibre case of [FM Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=32) at each crossing. The family theorem 7.1 requires a characteristic-zero point. The [weight-two seed](watkins.pdf#page=66) uses the dual Tate module of the curve itself. Over every totally real field its endomorphisms are integral scalars, even for CM. [Faltings, Sätze 3–4](https://doi.org/10.1007/BF01388432) give absolute irreducibility there. The direct proof needs no separate characteristic-zero target. We keep 11 in the allowed set to have an odd Frobenius available.
+Lemma 11.1 uses [Lemma 11.4](watkins.pdf#page=77), which includes the special-fibre case of [FM Theorem 5.1](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf#page=32) at each crossing. The family theorem 7.1 requires a characteristic-zero point. The [weight-two seed](watkins.pdf#page=66) uses the dual Tate module of the curve itself. Over every totally real field its endomorphisms are integral scalars, even for CM. [Faltings, Sätze 3–4](https://doi.org/10.1007/BF01388432) give absolute irreducibility there. The direct proof needs no separate characteristic-zero target. We keep 11 in the allowed set to have an odd Frobenius available.
 
 The [integral trace calculation](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#integral-trace-identities) on [pp. 62–63](watkins.pdf#page=62) starts with the cross coefficient of a quadratic determinant. It applies even when restriction makes the closed residual representation scalar. Compare [Chenevier, Lemma 1.9](https://arxiv.org/pdf/0809.0415v2#page=11) and [Theorem 2.22(i)](https://arxiv.org/pdf/0809.0415v2#page=34). Use the trace to split scalars only once a unit trace is available.
 
@@ -84,9 +84,9 @@ The [tree argument](../../research/arithmetic/HECKE_WATKINS_TAME_TWO.md#the-size
 
 Section 11 derives the component argument directly. Write \(d\) for the field degree, \(m\) for the number of auxiliary dyadic lines and \(u\) for the number of allowed odd places. The local upper triangular deformation problem has six tangent coordinates, at most two obstruction equations and one moving line. This gives five per mark, including the unreduced diagonal equations. A place over 11 outside the local conditions makes the restriction on \(H^2\) surjective by Poitou–Tate. Reusing the global count from Section 2 gives at least \(2d-m+3\) more variables than equations. [Connectedness](https://stacks.math.columbia.edu/tag/0ECR) gives successive intersections of dimension at least \(2d-m+2\). Forgetting the frame, forgetting the lines and cutting the odd traces leave dimension at least \(2d-2m-1-u>d\). This is where the proof finds the next supported curve. At distinct residual characters, scaling an extension cocycle and varying the complementary lines joins both orientations through one split point. The proof uses the strategy of FM §7 and avoids invoking its Lemmas 7.3–7.5.
 
-### Why the special fibre suffices at a crossing
+### How support crosses components
 
-[Lemma 11.4](watkins.pdf#page=77) proves the propagation rule used on p. 71. It constructs the auxiliary primes, derives the integral operator assertions at trivial centre and counts lengths directly. All trace loci to which we apply the rule lie in characteristic two. Section 12 still uses FM Theorem 1.1, including its own reliance on propagation. This leaves an external input at characteristic-zero points.
+[Lemma 11.4](watkins.pdf#page=77) proves the propagation rule used on p. 71. It constructs the auxiliary primes, derives the integral operator assertions at trivial centre and counts lengths directly. At the crossings the loci lie in characteristic two. For irreducible restriction at two [Section 12.2](watkins.pdf#page=88) applies the same lemma to the trace image of a mixed-characteristic component.
 
 | Input | Where the proof needs it |
 |---|---|
@@ -119,11 +119,21 @@ For flatness on [pp. 83–84](watkins.pdf#page=83), enlarge \(O\) to contain \(i
 
 The [length lemma](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#propagation-at-finite-level) makes the quantifiers explicit. For each desired depth \(q\), choose the auxiliary level large enough that the first \(q\) layers are polynomial. The old module has dimension at least \(2d+4s-1\), where \(s=2d+u\). Counting the layers adds \(1+h+b\), giving the ambient exponent \(e=8d+4u+2h+2\). Missing support on the old quotient would give an upper bound of order \(q^{e-1}\), uniform even as the annihilator changes with the level.
 
-### The stronger propagation statement
+### Why support reaches characteristic zero
 
-The [mixed-characteristic argument](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#from-the-special-fibre-to-mixed-characteristic) treats horizontal loci too. It is separate from the proof of Lemma 11.4. It still assumes FM Lemma 4.6 for level transfer and uses both tame models and FM Lemma 4.5(3). The main extra check is uniform division by \(\pi^t\) for fixed \(t\). On polynomial layers multiplication shifts the degree by \(t\). The truncated cokernel has a fixed filtration by sums of the old module, so one can recover any chosen depth after division.
+The [mixed-characteristic argument](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#from-the-special-fibre-to-mixed-characteristic) treats horizontal loci too. For the trivial centre used here, [pp. 85–87](watkins.pdf#page=85) prove this within Lemma 11.4. The linked general proposition keeps additional hypotheses on level transfer, tame models and sign intertwiners. The main extra check is uniform division by \(\pi^t\) for fixed \(t\). On polynomial layers multiplication shifts the degree by \(t\). The truncated cokernel has a fixed filtration by sums of the old module, so one can recover any chosen depth after division.
 
-Three details matter for review. In the type-one model the uniformizer generates the maximal ideal at the special generic point **on each reduced horizontal component**. This follows on the incidence where the ramified image lines are unique. The raw special fibre can have nilpotents. At the old level the sign intertwiners are applied before quotienting by the old ideal. Finally the product of the sign ideals kills the module even when the signs coincide modulo two. This gives another derivation of the support statement in FM Theorem 5.1 from the specified finite-level inputs. It leaves the other steps in the proof of FM Theorem 1.1 to be checked.
+Three details matter for review. In the type-one model the uniformizer generates the maximal ideal at the special generic point **on each reduced horizontal component**. This follows on the incidence where the ramified image lines are unique. The raw special fibre can have nilpotents. At the old level the sign intertwiners are applied before quotienting by the old ideal. Finally the product of the sign ideals kills the module even when the signs coincide modulo two.
+
+### Where each classical form comes from
+
+[Section 12.2](watkins.pdf#page=88) adapts FM §§7–8. The argument no longer invokes its Theorem 1.1. The proof uses the following three routes, recorded in [the coefficient-point lemma](../../research/arithmetic/HECKE_WATKINS_ADDITIVE.md#modularity-at-the-coefficient-points).
+
+| Point | What to check |
+| --- | --- |
+| Induced from a quadratic field | Use arithmetic Frobenius and the principal ray relation. [Hecke–Shimura](https://arxiv.org/pdf/math/0511228v5#page=3) gives the weight-two form and the weight-three form from the square of the same ideal character. Compare Kato (13.13.1) at geometric Frobenius before taking the dual in the adjoint. |
+| Absolutely irreducible at two, outside the induced case | Apply Lemma 11.4 to the component through the point. In (Prod) take a simple **quotient** on compact modules. A lattice map containing a fixed multiple of its target lets a nonzero tensor of smooth vectors give a nonzero eigenfunction. |
+| Reducible at two, outside the induced case | [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3) apply to the dual with finitely ramified subcharacter only at potentially crystalline points. At multiplicative reduction move the subcharacter to finite weights with ramified square and specialize the trace and torus action together. For geometric reciprocity (Order) gives \((\lambda^{-1},\lambda)\) and the eigenvalue on the lower disk is the unit \(\lambda(2)\). |
 
 For principal series the formula \(\max(0,j+1-c(\alpha)-c(\beta))\) in Section 9 gives both Hom counts. Run the finite check with
 
@@ -158,9 +168,9 @@ Among 29,338 curves, 2,014 have \(u\) above rank. The 484 with \(u=n-1\) above r
 
 ## Rational two-torsion at nonsquarefree level
 
-[Theorem 14.3](watkins.pdf#page=100) gives rank divisibility for all targets with rational two-torsion and \(u\le v_2(m_E)\) when \(L(E,1)=0\) or at least two odd primes are additive. The real sign in the two descents restricts the twists to positive discriminants. A real self-twist would give a nonzero anti-invariant real endomorphism. The sum of the forms gains one factor of two per dimension of the twist space.
+[Theorem 14.3](watkins.pdf#page=106) gives rank divisibility for all targets with rational two-torsion and \(u\le v_2(m_E)\) when \(L(E,1)=0\) or at least two odd primes are additive. The real sign in the two descents restricts the twists to positive discriminants. A real self-twist would give a nonzero anti-invariant real endomorphism. The sum of the forms gains one factor of two per dimension of the twist space.
 
-[Section 14.6](watkins.pdf#page=102) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
+[Section 14.6](watkins.pdf#page=108) checks the Néron lattice on the quotient for good or multiplicative reduction at two. At additive two it divides a sum of maps before descent when an odd additive prime survives base change. Doubling accounts for the translation. If all odd additive primes can be removed, (Man) and (N) compare the actual degrees and differential multipliers.
 
 ~~~sh
 python3 -B verification/nonsquarefree.py
@@ -363,7 +373,7 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 ## Review priorities
 
-1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially the finite inputs and uniform length estimates in Lemma 11.4, the dependencies of Theorem 1.1 in Section 12 and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
+1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially the finite inputs and uniform length estimates in Lemma 11.4, the uniform division, the three modularity arguments in Section 12.2 including specialization from Thorne’s ordinary points and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
 3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review (Cpt) and the exceptional prime in Theorem 14.2, check (Des), the two descent arguments and (Man) in Theorem 14.3 and arrange an independent replay of the finite comparison.
 

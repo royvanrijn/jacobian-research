@@ -116346,7 +116346,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the variable-sign obstruction count and FM special-fibre propagation with constant dyadic trace. Generic adjoint vanishing is used before imposing the old quadratic roots. No saturation at an even lower level or reverse map is assumed.
+**Verification limits:** Uses the variable-sign obstruction count and Lemma 11.4 with constant dyadic trace. Generic adjoint vanishing is used before imposing the old quadratic roots. No saturation at an even lower level or reverse map is assumed.
 
 ### ARITH-K3-NOETHER-LEFSCHETZ-LIST
 
@@ -116712,13 +116712,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal argument using the October 2026 FM preprint and the two-isogeny proof in §14. Neither unrestricted cyclic image nor the general additive case at two follows.
+**Verification limits:** Internal argument using the direct argument of §§11–12 and the two-isogeny proof in §14. Neither unrestricted cyclic image nor the general additive case at two follows.
 
 ### ARITH-HECKE-WATKINS-ODD-ADDITIVE-COMPARISON
 
 [Full Hecke quotient with unrestricted odd additive places](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 
-**Exact scope:** For S3 image, 4∤N and at least one odd additive prime, the full marked parameter cut is finite flat with FM and receives the full local Hecke order. Replacing the odd unramified multiplicative factors by their new quotients costs exactly Σ v2(n_p) in the congruence exponent.
+**Exact scope:** For S3 image, 4∤N and at least one odd additive prime, the full marked parameter cut is finite flat with the stated inputs and receives the full local Hecke order. Replacing the odd unramified multiplicative factors by their new quotients costs exactly Σ v2(n_p) in the congruence exponent.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -116726,7 +116726,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses surjectivity of restriction on H² to the constrained places, FM propagation, purity and Newton–Thorne including applicable CM points. The Hecke map is in one direction.
+**Verification limits:** Uses surjectivity of restriction on H² to the constrained places, propagation in §11, purity and Newton–Thorne including applicable CM points. The Hecke map is in one direction.
 
 ### ARITH-HECKE-WATKINS-TWIST-TANGENT
 
@@ -117506,7 +117506,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked FM propagation at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.
+**Verification limits:** Internal written proof using a weight-zero complex and evaluation at the elliptic projector. The argument uses marked propagation in §11 at distinct residual characters and strict negative-twist vanishing. Uses chart (T) at inert 2 with order-three inertia.
 
 ### ARITH-ZHENG-PERIOD-FIELDS
 
@@ -117848,7 +117848,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Twist on the horizontal i-model at each finite level before counting. On returning to the old special fibre both sets of operator differences square to zero. This argument proves the needed case of FM Theorem 5.1. It does not replace FM Theorem 1.1 at characteristic-zero points or verify that theorem’s own dependencies.
+**Verification limits:** The counting argument of Lemma 11.4 first works on the horizontal i-model. On returning to the old special fibre both sets of operator differences square to zero. The mixed-characteristic continuation has a separate node.
+
+### ARITH-HECKE-WATKINS-MIXED-PROPAGATION
+
+[Propagation to mixed characteristic at trivial centre](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** With inverse cyclotomic determinant and the curve and field hypotheses of the special-fibre proposition, every irreducible closed locus containing the curve is potentially pro-modular, including a locus meeting characteristic zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Lemma 11.4 proves uniform division on truncated layers, works at a separate special prime on each reduced component and constructs the sign intertwiners before imposing old level. The more general full-germ proposition has separate hypotheses.
+
+### ARITH-HECKE-WATKINS-WEIGHT-TWO
+
+[Modularity at the transitive coefficient points](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** Under the specified inputs the absolutely irreducible coefficient points of the transitive Watkins problems with cyclotomic determinant, odd, finitely ramified and de Rham of weights 0 and 1 in the Tate convention arise from weight-two newforms of trivial character.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Section 12.2 adapts FM §§7–8. Induced points use theta series, locally irreducible points use the compact quotient and solvable descent. In the ordinary case apply Thorne only at potentially crystalline points. At multiplicative reduction specialize both trace and torus character from weights with ramified square.
 
 ### ARITH-HECKE-WATKINS-FULL-GERM
 
@@ -118114,7 +118142,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The full S3 quotients match in characteristic two. The half-difference gains one power after the fixed-sign determinant bound. The cyclic argument still uses one sign and its invariant functional. FM and generic comparison inputs retain their previous scope.
+**Verification limits:** The full S3 quotients match in characteristic two. The half-difference gains one power after the fixed-sign determinant bound. The cyclic argument still uses one sign and its invariant functional. For the coefficient points use the proof in §12.2.
 
 ### ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL-S3
 
@@ -118156,7 +118184,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Use marked FM propagation and the weighted complex with a²=1. The weight-zero form (Z₁₁/4)ω₀ retains both powers at both distances. The sign row contributes one and the orbit costs one in (L2). The example at 64·31² has u=1.
+**Verification limits:** Use marked propagation in §11 and the weighted complex with a²=1. The weight-zero form (Z₁₁/4)ω₀ retains both powers at both distances. The sign row contributes one and the orbit costs one in (L2). The example at 64·31² has u=1.
 
 ### ARITH-HECKE-WATKINS-SPLIT-EXCEPTIONAL
 
@@ -118226,7 +118254,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof using the stated FM preprint, numerical Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
+**Verification limits:** Internal proof using the weight-two comparison of §12, numerical Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
 
 ### ARITH-HECKE-WATKINS-COMPACT-TREE
 
@@ -118330,7 +118358,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including Thorne’s ordinary modularity theorem, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118338,7 +118366,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases and Theorems 14.2–14.3. Neither the preprint imports nor the repository proofs have been independently verified.
+**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases and Theorems 14.2–14.3. The weight-two modularity assertion is derived in §12.2. The imported results and internal proofs still require independent review.
 
 ### ARITH-HECKE-KUMMER-431-SHARED-PARTS
 
