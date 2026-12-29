@@ -483,6 +483,8 @@ then performs the local calculations. As negative controls, adding
 one to the first numerator of either norm pair or of \(B\), or
 changing the \(t\) coefficient by four at 11 or \(157_{140}\),
 fails the respective test. The signed addition law, comparison of
-frames and local interpretation are written arguments. The next
-smallest test is \(A_{1,4}\) of length nine. The higher integral
-layers and the derived action remain open.
+frames and local interpretation are written arguments. The
+[length-nine calculation](HECKE_BIANCHI_ORDERED.md) verifies
+both sets of dyadic minors and reduces the integral comparison
+to three trace tests. The absolute defects, higher precisions
+and derived action remain open.

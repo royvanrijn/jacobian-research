@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3073 cited resources; 1174 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3074 cited resources; 1174 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-322 scoped comparisons name 876 DAG nodes, including 387 of 8478 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+322 scoped comparisons name 876 DAG nodes, including 387 of 8479 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2379,6 +2379,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Park City lectures on elliptic curves over function fields](https://arxiv.org/abs/1101.1939) | paper | source_read | [arithmetic/sources/ulmer-function-field-l-polynomial-rank-excerpt.pdf](arithmetic/sources/ulmer-function-field-l-polynomial-rank-excerpt.pdf) :: Definitions 1.1.4 and Theorems 9.3 and 12.1 | 1 uses; ARITH-PELL-PRIME-PATH-MORDELL-GENERIC-RANK-TWO, ARITH-QUARTIC-PELL-MORDELL-EXACT-GENERIC-RANK-THREE, EXT-ARITH-ULMER-FUNCTION-FIELD-L-POLYNOMIAL-AND-RANK |
 | [Partial Hasse invariants for genus zero curves in Hilbert modular varieties](https://arxiv.org/html/2601.16929v1) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; CM-RM-DICKSON-FIRST-BLOCK-TERMINATION, CM-RM-HECKE-BOUNDED-DEGREE-OBSTRUCTION |
 | [Partial-Population Inference](https://github.com/long-mathematics/partial-population-inference/tree/519ff7d8ae83ac2455d736fa7348afdfcddcdf69) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-RANDOM-PRIME-CRITICAL-EMPIRICAL-INTENSITY |
+| [Partially completed cohomology and local-global compatibility over CM fields](https://arxiv.org/abs/2612.01671) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-ORDERED |
 | [Partitions of mass-distributions and of convex bodies by hyperplanes](https://msp.org/pjm/1960/10-4/pjm-v10-n4-p18-s.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BROAD-EXACT-ERROR-COLUMN-MEAN-LARGE-SUPPORT-BARRIER, ARITH-ABC-ONE-SIDED-CENTROID-MIXED-AREA-BOUND |
 | [Pasten’s arithmetic derivatives and the decomposition into gains](https://arxiv.org/html/2610.26490v1#S4) | paper | source_read | [arithmetic/sources/abc-laniewski-muller-2610.26490v1.pdf](arithmetic/sources/abc-laniewski-muller-2610.26490v1.pdf) :: Section 4 | 1 uses; ARITH-ABC-ARITHMETIC-DERIVATIVE-SIMULTANEOUS-FAMILY-LATTICE, EXT-ABC-LANIEWSKI-MULLER-EXACT-WRONSKIAN-IMAGE |
 | [Pasten’s arithmetic derivatives and the decomposition into gains](https://arxiv.org/html/2610.26490v1#S4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-ACTUAL-SHARED-DERIVATIVE-SMITH-RESTRICTION-ON-FEATURES, ARITH-ABC-SHARED-DERIVATIVE-ONE-DIGIT-COMPARISON-AT-JOINT-VALUATION-DEPTHS |
@@ -3024,7 +3025,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The Fast Gauss Transform](https://doi.org/10.1137/0912004) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-RAY-TENSOR-KERNEL-COMPRESSION |
 | [The first level of Zₚ-extensions and compatibility of heuristics](https://arxiv.org/pdf/2410.06193) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-THREE-PRIMARY-IWASAWA, GAP-ARITH-HECKE-THREE-PRIMARY-COEFFICIENT |
 | [The first meeting with a smaller Collatz orbit](https://rstation.ai/problems/collatz/papers/178) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ESCAPE-FIBER, ARITH-COLLATZ-LINEAR-DEADLINE, ARITH-COLLATZ-LINEAR-DELAY-WINDOW, ARITH-COLLATZ-MEETING-FLOOR, ARITH-COLLATZ-MERGER-DIMENSION, EXT-ARITH-COLLATZ-WINNING-GAIN |
-| [The Fontaine–Mazur conjecture in the residually reducible case](https://arxiv.org/abs/1901.07166v2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-WATKINS-ORDINARY-SUBLINE |
+| [The Fontaine–Mazur conjecture in the residually reducible case](https://arxiv.org/abs/1901.07166v2) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-BIANCHI-ORDERED, ARITH-HECKE-WATKINS-ORDINARY-SUBLINE |
 | [The Four Color Theorem with Linearly Many Reducible Configurations and Near-Linear Time Coloring](https://arxiv.org/pdf/2603.24880v4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-KEMPE-RINGS |
 | [The four operations on perverse motives](https://doi.org/10.4171/JEMS/1402) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [The Four-Colour Theorem](https://thomas.math.gatech.edu/PAP/fc.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-CUTS-FOUR-COLOUR |

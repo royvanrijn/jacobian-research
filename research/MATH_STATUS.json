@@ -163279,7 +163279,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_SIX.md",
-              "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+              "sha256": "08137c57de7c6e87a337149ad4eee7af128dc5c329ea21548cffac1b3aa2bea5",
               "locator": "Theorem (The length-six comparison)."
             },
             {
@@ -163298,6 +163298,60 @@
               "quantity": "Length of the ideal obstructing marked Bianchi compatibility",
               "sense": "upper",
               "value": 8,
+              "units": "Z₂-length",
+              "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_ordered.py",
+          "artifact_hash": "sha256:f0c2a27a33edc00c54827460f260de7d7cdd10285bae25bb2446fa10456c78ee",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_ordered.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-ORDERED",
+          "title": "Ordered traces and the three integral Bianchi tests at discriminant −31",
+          "scope": "At level 431 the marked comparison at −31 is equivalent to finite trace tests on three pairing quotients of lengths 23, 30 and 16. On J₂/J₃ the lengths are 9, 18 and 16 by conjugation. All ordered dyadic products and ordinary traces hold on A₁,₄. None of the four layer quotients admits an invariant dyadic summand of rank one. On A₁,₄ exactly two of 128 relaxed lifts with the prescribed exceptional readings at 31 and 431 pass the third-generator tests. The good traces still need to select a solution.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and Sage 10.9 with PARI/GP 2.15.4. Rebuilds the Hecke symbol projections, checks the length-nine coefficients, conjugation on the 256 elements of J₂, four tangent maps, finite Kummer bounds, correction ranks, the orientation square and dyadic minors. The trace criterion, Kummer argument, sign transport, arithmetic interpretation and lift count are written arguments. No independent replay, formal verification or external review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+              "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+              "locator": "Theorem (Ordered traces and the three integral tests)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_ordered.py",
+              "sha256": "f0c2a27a33edc00c54827460f260de7d7cdd10285bae25bb2446fa10456c78ee",
+              "locator": "symbols, coefficients, conjugation, tangent, calibrations, projective, orientation and dy"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Length of the ideal of dyadic ordinary traces and ordered products alone",
+              "sense": "upper",
+              "value": 7,
               "units": "Z₂-length",
               "domain": "Full effective image at 431 over the imaginary quadratic field of discriminant −31"
             }
@@ -180095,8 +180149,8 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "At level 431 and discriminant −31, does the marked comparison lift from T/J₂ through the four separating tests of lengths 9, 18, 16, 18 and then integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
-          "source": "arithmetic/HECKE_BIANCHI_SIX.md"
+          "question": "At level 431 and discriminant −31, do the absolute readings for the good traces pass on A₁,₄, A₂,₃ and A₃,₄ and then at full precision on A₁,₆ and A₂,₅? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+          "source": "arithmetic/HECKE_BIANCHI_ORDERED.md"
         },
         {
           "node": "GAP-ARITH-HECKE-MANIN-EIGHT",
@@ -504887,7 +504941,7 @@
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "title": "A marked quotient after the Bianchi obstruction",
-        "scope": "At level 431 and discriminant −31, does the marked comparison lift from T/J₂ through the four separating tests of lengths 9, 18, 16, 18 and then integrally? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+        "scope": "At level 431 and discriminant −31, do the absolute readings for the good traces pass on A₁,₄, A₂,₃ and A₃,₄ and then at full precision on A₁,₆ and A₂,₅? At −7 can one go beyond the dimension-24 binary quotient? The obstruction lengths are at most 8 and 34 respectively. Integral equality fails at both levels. Is there a compatible nonfree derived action?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -504958,11 +505012,16 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_SIX.md",
-            "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+            "sha256": "08137c57de7c6e87a337149ad4eee7af128dc5c329ea21548cffac1b3aa2bea5",
             "locator": "Theorem (The length-six comparison)."
+          },
+          {
+            "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+            "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+            "locator": "Theorem (Ordered traces and the three integral tests)."
           }
         ],
-        "next_action": "Test A₁,₄ of length nine first, then A₂,₃, A₃,₄ and A₄,₃ to separate J₂/J₃. The −7 comparison and the derived action remain separate."
+        "next_action": "Determine the eight readings in (6) on A₁,₄. Test A₂,₃ and A₃,₄ for the rest of J₂/J₃. Conjugation supplies A₄,₃. Only columns one and two require higher precision. The −7 comparison and the derived action remain separate."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -509915,6 +509974,94 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
+            "sha256": "b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
+            "locator": "symbols, certificates, adjoint, rotations, dy and level"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/six.json",
+            "sha256": "97583ea237e8e67330c37f26f82b4723f9ea64920f55062b588718121453296e",
+            "locator": "Two norm pairs, thirteen octic units and four coefficients of the phase"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_eight.py",
+            "sha256": "920cbc86d9c399bcd96665bec6a69220fefa8ecbe648a8881741e63fac9ac661",
+            "locator": "symbols, compare, norms, finite, level, dyadic_radicals and swap8"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/eight.json",
+            "sha256": "1214b8685b564e82fd627c73f8082d0f13547013653e95e8d7754c0ef6ed893c",
+            "locator": "Three norm pairs and the two sextic radicands"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_reciprocity.py",
+            "sha256": "7bd7efa8ab4fd3a6bd85566009ab4cddc73351abbb127880cc780c8d123ff1b7",
+            "locator": "symbols, certificates, projective, scalar, level and dy"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/reciprocity.json",
+            "sha256": "06a7cf4d3e52bb79b0279d6bd849dc2b54cbb03fb13f57e19c38781a6c415570",
+            "locator": "Norm factors and fifteen octic S-units"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_layers.py",
+            "sha256": "d1d32a58ad294140ba25beffa0941455c0292ee5691f32d810a4327668007565",
+            "locator": "corrections, pairings and short_quotients"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_cubic.py",
+            "sha256": "a3b6b07f59483433f8a13ccdfd85a18e6e10f9f96b7cdb6f06b94c07034e7d84",
+            "locator": "isometry, tr, dyadic_radicals, field and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_four.py",
+            "sha256": "63a38d6bfc3ea9afd9693d6d091e6788bc1a87b5832f8cfae3b10a035e3d93a1",
+            "locator": "field, derivative, symbols, layers, mixed_field, mixed and compare"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "sha256": "59cd7c3444b78f66cfc4e3e0bfa6ecceab00e9855811647df4fc866c3016d16e",
+            "locator": "Entire Sage and GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
+            "locator": "Projected symbol columns and edge action"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Integral projected operator algorithm"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "sha256": "29ec9efb99fc66075509cd7e7f7df0fa35528fd87cad99906e15c52d719ced4a",
+            "locator": "Smith multiplication closure and original binary local tests"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json",
+            "sha256": "9b4b1c68fde5341db41df7b5c7b206329b5a22368afc9ac694f6e5a08b23af4c",
+            "locator": "Finite presentation and ideal coordinates"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-ORDERED",
+        "title": "Dyadic orientation and conjugation checks for Bianchi level 431",
+        "scope": "Rebuilds the Hecke symbol projections, checks the length-nine coefficients, conjugation on the 256 elements of J₂, four tangent maps, finite Kummer bounds, correction ranks, the orientation square and dyadic minors. The trace criterion, Kummer argument, sign transport, arithmetic interpretation and lift count are written arguments.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_ordered.py",
+            "sha256": "f0c2a27a33edc00c54827460f260de7d7cdd10285bae25bb2446fa10456c78ee",
+            "locator": "symbols, coefficients, conjugation, tangent, calibrations, projective, orientation and dy"
+          },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_six.py",
             "sha256": "b1323447ca361eb0b8e270d7ce45814f2a1c3fd2bb5ce67b1eb4304d9dbdeb7b",
@@ -813425,8 +813572,34 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_SIX.md",
-          "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+          "sha256": "08137c57de7c6e87a337149ad4eee7af128dc5c329ea21548cffac1b3aa2bea5",
           "locator": "Theorem (The length-six comparison)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-ORDERED",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-SIX",
+          "ARITH-HECKE-BIANCHI-PAIRINGS",
+          "ARITH-HECKE-BIANCHI-CORRECTIONS",
+          "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+          "ARITH-HECKE-BIANCHI-LAYERS",
+          "ARITH-HECKE-BIANCHI-KERNEL-31",
+          "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+          "ARITH-HECKE-BIANCHI-FIBRE-31",
+          "ARITH-HECKE-BIANCHI-CUBIC",
+          "ARITH-HECKE-BIANCHI-EIGHT",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "SRC-HECKE-BIANCHI-SIX",
+          "SRC-HECKE-BIANCHI-ORDERED"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-ORDERED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+          "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+          "locator": "Theorem (Ordered traces and the three integral tests)."
         }
       },
       {
@@ -978128,6 +978301,41 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WATKINS-ORDINARY-SUBLINE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+              "locator": "Which ordinary argument transfers, Definition 5.3.2 and Lemma 5.3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-ORDERED"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-HEVESI-MCDONALD-CM",
+          "title": "Partially completed cohomology and local-global compatibility over CM fields",
+          "citation": "Bence Hevesi and Vaughan McDonald, arXiv:2612.01671v1, Theorem 3.6 and Remark 1.2.",
+          "resource_type": "paper",
+          "identifiers": {
+            "arxiv": "2612.01671v1"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2612.01671",
+            "https://arxiv.org/pdf/2612.01671#page=26",
+            "https://arxiv.org/pdf/2612.01671#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the hypotheses and torsion semistable conclusion of Theorem 3.6 and the degree restriction in Remark 1.2. The real subfield is Q here, so the strict local degree inequality fails. Context only.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+              "locator": "Which ordinary argument transfers, Theorem 3.6 and Remark 1.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-ORDERED"
               ]
             }
           ]
@@ -1315968,7 +1316176,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_SIX.md",
-          "sha256": "ce5372310110a6dc0b63ad4e2ec55cc18a93c647de63c68438f92ad8a6b8536c",
+          "sha256": "08137c57de7c6e87a337149ad4eee7af128dc5c329ea21548cffac1b3aa2bea5",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-SIX"
@@ -1315996,6 +1316204,45 @@
               "title": "Theorem (The length-six comparison).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_ORDERED.md",
+          "sha256": "e40b1746e21ce81bba563fe39e435a49dbc0cfacaa9397221e996b69f5052877",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-ORDERED"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-SIX",
+            "ARITH-HECKE-BIANCHI-PAIRINGS",
+            "ARITH-HECKE-BIANCHI-CORRECTIONS",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+            "ARITH-HECKE-BIANCHI-LAYERS",
+            "ARITH-HECKE-BIANCHI-KERNEL-31",
+            "ARITH-HECKE-BIANCHI-BINARY-COMPARISON",
+            "ARITH-HECKE-BIANCHI-FIBRE-31",
+            "ARITH-HECKE-BIANCHI-CUBIC",
+            "ARITH-HECKE-BIANCHI-EIGHT",
+            "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+            "SRC-HECKE-BIANCHI-SIX",
+            "SRC-HECKE-BIANCHI-ORDERED"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
+          ],
+          "explanation": "At level 431 the marked comparison at −31 is equivalent to finite trace tests on three pairing quotients of lengths 23, 30 and 16. On J₂/J₃ the lengths are 9, 18 and 16 by conjugation. All ordered dyadic products and ordinary traces hold on A₁,₄. None of the four layer quotients admits an invariant dyadic summand of rank one. On A₁,₄ exactly two of 128 relaxed lifts with the prescribed exceptional readings at 31 and 431 pass the third-generator tests. The good traces still need to select a solution.",
+          "statements": [
+            {
+              "locator": "Theorem (Ordered traces and the three integral tests).",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (Ordered traces and the three integral tests).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-ORDERED"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1329892,6 +1330139,18 @@
           ],
           "gaps": [],
           "explanation": "Rebuilds twelve Hecke traces from symbols. Checks the two norms, phase identity, support and octic class group, adjoint identity, quadratic character readings, local signs at 31 and 431 and dyadic scalar tests. The signed cocycles, transition between the two transpositions and local interpretation are written arguments.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_ordered.py",
+          "sha256": "f0c2a27a33edc00c54827460f260de7d7cdd10285bae25bb2446fa10456c78ee",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-ORDERED"
+          ],
+          "gaps": [],
+          "explanation": "Rebuilds the Hecke symbol projections, checks the length-nine coefficients, conjugation on the 256 elements of J₂, four tangent maps, finite Kummer bounds, correction ranks, the orientation square and dyadic minors. The trace criterion, Kummer argument, sign transport, arithmetic interpretation and lift count are written arguments.",
           "statements": []
         },
         {
