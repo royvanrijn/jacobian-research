@@ -11,8 +11,9 @@ The lower Newton polygon of \(\det(1-XT_2)\) on this space equals that of
 \]
 This is an internal proof of
 [Buzzard–Calegari, Conjecture 1, p. 2](https://arxiv.org/pdf/math/0311364).
-It awaits independent review. There is no assertion of simplicity, splitting
-or rational irreducibility in general.
+A separate internal review led to the correction in (14a)–(14b).
+There is no assertion of simplicity, splitting or rational irreducibility
+in general.
 
 ## Idea and comparison
 
@@ -185,6 +186,9 @@ multiplier \(3h-Z\) when \(e=1\). Both multipliers at row \(j\), when
 used, are nonzero for a nonzero residue. Past \(j\) the recurrence
 denominators \((h-i)(h+i-t)\) do not vanish. The recurrence for the
 stripped upper factor continues with zeros past row \(2i\) by (28).
+In the exceptional case \(r=i,e=0\) the restored multiplier kills
+the residue at \(j=2i\), and every later upper entry already vanishes
+by support.
 
 ## What survives at a pole
 
@@ -344,51 +348,97 @@ modulo \(2^{p_0+1}\) and their difference is bounded by the old span.
 The block then lies in the current interval by nesting of the
 divisibility conditions.
 
-Inside an interval the initial grouping is symmetric by (14) and
-uniqueness of the hull. Relative to \(M_t\) all left blocks move up
-at speed one, all right blocks down at speed one, and any central
-block stays centered. Whenever the next reflected blocks reach the
-middle mean, merge them with the central block if present. The
-initial-sum inequalities persist since within a centered block each
-proper initial sum relative to its mean increases as \(s\) increases.
-The outermost left mean can only increase relative to the midpoint
-until absorbed, and the outermost right mean can only decrease.
+Inside an interval the grouping at depth \(p\) is symmetric. Indeed the
+boundary cuts are present, and reversing the sequence and subtracting
+each term from \(2M_t\) preserves the two hull conditions. For the
+initial-part condition use that a final part has mean at most the
+whole mean. Equation (14) and uniqueness now give the symmetry.
 
-For clarity, outside these intervals the only possible decreasing
-gaps in (13) would be central gaps of a close \(t\) with no interval.
-For odd \(t\) the innermost three-term range then has a multiple of
-\(m\). The two positive lists contribute at least \(s+p\), against
-\(2s\) in the negative list. For even \(t\ge4\) the innermost
+First construct a proposed partition at each depth of this step,
+allowing mergers only inside the indicated intervals. Relative to
+\(M_t\), all left blocks move up at speed one and all right blocks
+down at speed one. When the innermost reflected pair reaches the
+middle mean, merge the pair with the central block if present.
+The initial-sum inequalities hold at a merger by concatenation.
+Subsequently each proper initial sum in the centered block, measured
+relative to its mean, increases since it contains more left than
+right indices. The other blocks in the interval translate rigidly.
+So do the old blocks outside all intervals. In fact no positive term
+of an old internal gap varies, and a varying negative term would
+force the old center to be close by the span argument above. Thus
+the proposed blocks satisfy the initial-sum inequalities, and their
+means are strictly ordered within each interval.
+
+**Exterior gaps.** It remains to compare means across the cuts outside
+the interiors of these intervals. A positive gap between endpoint
+pivots alone is insufficient. In weight 148 the block with pivots
+\(12,6\) has mean 9, above its last pivot and below its first.
+
+For a proposed block \(I=[a,b]\) put \(r=b-a\) and \(t_0=a+b\).
+Its two endpoint differences are equal. Write
+\[
+  \eta_I=\lambda_a-\mu_I=\mu_I-\lambda_b
+  =v_s(K-t_0)-E_a(t_0)\quad (r>0),\qquad \eta_{\{a\}}=0.       \tag{14a}
+\]
+Indeed (14) gives this at formation and as long as \(t_0\) stays
+close. In any later step in which \(t_0\) is no longer close,
+\(v_s(K-t_0)\) is constant and the block translates rigidly until
+absorbed. This proves (14a) inductively without assuming order across
+the cuts. In particular \(\eta_I\ge0\) by the initial-sum condition.
+For \(r>0\), (7) and divisibility of a consecutive product give
+\[
+ E_a(t_0)\ge r+v((3r)!)-v(r!)-v((r-1)!)\ge 2r+v(r).
+\]
+Here \((3r)!\) is divisible by \((2r)!\,r!\).
+At a cut \(h\) between proposed blocks \(I,J\) in this order we need
+\[
+ \mu_J-\mu_I=\lambda_{h+1}-\lambda_h-\eta_I-\eta_J>0.          \tag{14b}
+\]
+
+First suppose \(t\in[2h,2h+2]\) is close and has no interval.
+An old block cannot contain the cut by the old center argument.
+A new block containing it would have a close center within its span
+of \(t\), hence center \(t\) itself, also impossible.
+Neither endpoint can belong to a proposed nonsingleton of span \(R\)
+with parameter \(t_0\). Otherwise \(0<|t-t_0|\le R+2\), and
+\[
+ v_s(K-t_0)\le v(t-t_0)\le (R+2)/2<2R,
+\]
+contradicting (14a). The first inequality uses \(v(K-t)\ge p+1\ge s\),
+and \(v(n)\le |n|/2\) for nonzero integers. Thus both differences
+are zero. For odd \(t\) the innermost three-term range has a multiple
+of \(m\). The two positive lists of (13) contribute at least \(s+p\)
+against \(2s\) in the negative list. For even \(t\ge4\) the innermost
 six-term range has such a multiple, so both central gaps have a
-positive contribution at least \(p\), against \(s+1\). The constants
-are at least three, so these gaps stay strictly positive. For
-\(t=2\) only the gap at \(h=1\) occurs. Its negative contribution is
-\(s+1\) and its second positive list includes \(u=2\), contributing
-\(s\). They are
-between blocks, by the observation about old centers. All other
-exterior gaps are nondecreasing. Away from the moving centers old
-blocks translate rigidly since no internal positive term changes.
-At a boundary next to a moving interval the first block mean
-has constant difference from the first pivot, and likewise at the
-last pivot, until the whole interval has merged. Thus a nondecreasing
-exterior gap preserves the strict order of the adjacent means up to
-that point.
+positive contribution at least \(p\) against \(s+1\). For \(t=2\)
+only \(h=1\) occurs, and the second positive list includes \(u=2\).
+The constants are at least three, proving (14b).
 
-If the entire interval of span \(r\) has merged, its left half
-(excluding a possible middle index) has mean at least \(M_t\).
-By (14), \(s\) is then at least the average of \(E_i(t)\) on that
-half. For \(u=t-2i\), (7) gives \(E_i(t)\ge 2u+v(u)\), using
-\(v((3u)!)\ge v((2u)!)+v(u!)\). Averaging \(2u\) over
-\(u=r,r-2,\ldots>0\) gives at least \(r+1\), so \(p\ge r\).
-At either exterior boundary the negative contribution in (13) is
-at most \(v(r)+2v(r+1)+v(r+2)\le r+1\), since \(v(n)\le n/2\)
-for even \(n\), and \(r+2<m\). The boundary multiple argument
-gives a positive term at least \(p\), so the gap is strictly positive.
-At any strictly positive gap between blocks, the left mean is at
-most the last pivot on the left and the right mean at least the
-first on the right, by their initial-sum inequalities. Thus no
-exterior merger is needed. This proves the claimed grouping and the retained information
-for the next step.
+Next consider a boundary of an interval at \(t\) which has merged
+in its entirety, with span \(r\). Its difference is at most
+\(p+1-2r\) by (14a). At either boundary the negative contribution
+in (13) has magnitude
+\[
+ v(r)+2v(r+1)+v(r+2)\le r+1
+\]
+since \(r+2<m\) and only the even arguments contribute. The boundary
+multiple gives a positive term at least \(p\). Hence the pivot gap
+is at least \(p+2-r\). A nonsingleton neighbor of span \(R\) has
+parameter \(t_0\) with \(|t-t_0|=r+2+R\), so its difference is at most
+\[
+ v(t-t_0)-2R\le (r+2+R)/2-2R\le r .
+\]
+This bound also holds for a singleton. The difference of means is
+therefore at least \((p+2-r)-(p+1-2r)-r=1\), even if both neighbors
+have undergone mergers.
+
+At all other exterior cuts the pivot gap is nondecreasing by (13).
+Both endpoint differences remain constant from the start of the step
+until an adjacent interval has merged in its entirety. Indeed an
+outermost block of an interval is absorbed only at its last merger.
+So strict order at depth \(p\) persists until the preceding bound
+applies. This proves (14b) in every case. The proposed partition is
+the hull partition and has the retained information for the next step.
 
 ### Continuing the diagonal blocks
 
@@ -630,12 +680,32 @@ of size ten and slope 57. Controlling the two residues separately
 would require the smaller threshold 18. The inverse of the two by
 two block in (17) gives the needed threshold 19.
 
-## Replay and limits
+## Review, replay and limits
 
-Run from the repository root with CPython 3.12.3 and python-flint 0.9.0.
+On 2026-12-29 a separate internal AI reviewer reconstructed BC1 from
+commit `d36158da29e8dd94855acda30a8c3d2adc1f04e6`, the repository and
+the cited sources, without the author's conversation. The review
+covered the level-two identities of M3, the factorization in M16,
+the primary references above, (8) at the support boundary, (9),
+the block induction, the strict estimates after (17) and the
+specialization through column \(2d\).
+
+The reviewer identified a reversed inequality in the exterior cuts
+argument. The first pivot of a block is at least its mean and the
+last is at most its mean. Thus a positive gap from the last pivot
+to the next first pivot need not give ordered means. The correction
+(14a)–(14b) subtracts **both** endpoint differences. The reviewer
+rechecked the corrected argument, including the case of simultaneous
+mergers. This repairs the induction for (12) without changing the
+theorem statement.
+
+Run from the repository root with CPython 3.12.3, python-flint 0.9.0
+and PARI/GP 2.15.4.
 
 ~~~sh
-.venv/bin/python research/arithmetic/check_buzzard_calegari.py
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python research/arithmetic/check_buzzard_calegari.py
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python research/arithmetic/audit_buzzard_calegari.py
+gp -q -f -s 512M < research/arithmetic/audit_buzzard_calegari.gp
 ~~~
 
 The [checker](check_buzzard_calegari.py) uses the [Fourier series
@@ -655,8 +725,42 @@ divisor sum for \(E_6\). The internal run passed the following tests.
   and strictness on the remaining rows of both triangular factors.
   They concern the specified prefix only.
 
-The finite checks do not prove the induction. Independent review should
-focus on (8) at the upper support boundary, the exterior gaps in (13),
-the propagation of strictness past a reflected block in (17), and
-specialization through column \(2d\). There has been no independent
-replay, formal verification or external review recorded here.
+The [polynomial check](audit_buzzard_calegari.py) starts at (2) over
+\(\mathbb Q[x]\) with \(Z=t+x\). It uses fraction-free elimination
+on the matrix and its transpose, without (4) or (5). Write
+\(\Delta_b\) for the leading determinant of order \(b\).
+For \(I=[a,b]\), bordering the leading square of size \(a-1\) and
+dividing by \(\Delta_{a-1}\) gives the entries of \(B_I\).
+Replacing a column in the leading square of size \(b\) by the
+restriction of column \(h>b\), then dividing by \(\Delta_b\),
+gives an entry of the Cramer solution. Its last \(|I|\) coordinates
+are \(R_{II}^{-1}R_{I,h}\) by upper triangularity, hence the transpose
+of \(P^{R^{\mathsf T}}_{h,I}\). On the transposed input they give
+\(P^L_{h,I}\) in the same way.
+
+The check uses both orientations for \((t,e)=(3,1),(5,0),(6,0),
+(6,1),(17,0),(29,0),(29,1)\), with the exact rectangles and depths
+listed in the script. It tests (8), (9), (12) and the endpoint
+identities and bounds for the indicated finite prefixes. At \(t=29\),
+\(e=0\), it finds the three blocks above at depths \(18,37/2\)
+and their union at depths \(19,20\). The Gauss discs centered at
+\(29\) and \(2^{19}+29\) agree through depth 19. Depth 20 here uses
+center 29 only. For \(I=[10,11]\), \(I'=[18,19]\) it checks the
+matrix identity in (17), detects an omitted transpose and finds
+minimum residue valuation 19 on \(I'\), compared with 18 for the
+individual entry at \((19,10)\). The residues on rows 20 through 42
+have valuation strictly greater than 19.
+
+The [PARI check](audit_buzzard_calegari.gp) compares the characteristic
+polynomial of PARI's Hecke matrix with the reciprocal of (1) via
+\(\texttt{newtonpoly}\) for the same 131 weights. In each positive
+dimension it expands PARI's cusp basis in the \(B^K A^e G^j\)
+coordinates by solving a series system, and checks both the rectangle
+(2) and the Hecke correction. Replacing \(2^{k-1}\) by \(2^{k-2}\)
+in the correction makes the check fail at weight 24.
+
+The author and the separate AI reviewer each ran all three checks
+in the same WSL environment. All returned exit status zero. The
+catalogue pins the current proof and scripts. These are finite
+controls. The unrestricted statement depends on the written induction.
+No external human review or formal verification has been recorded.

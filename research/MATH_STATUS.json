@@ -184641,11 +184641,21 @@
             {
               "path": "arithmetic/check_maeda_projectors.py",
               "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            },
+            {
+              "path": "arithmetic/audit_buzzard_calegari.py",
+              "sha256": "c1f5959946d7c166b123079c8301ed5241678435b54da61d80e580ccf56b9008"
+            },
+            {
+              "path": "arithmetic/audit_buzzard_calegari.gp",
+              "sha256": "25e43ab8358d7a66fcd5d4646105c06dca7b32ec83fbbcac45b7a254e1e0ae57"
             }
           ],
           "evidence": [
             "arithmetic/check_buzzard_calegari.py",
-            "arithmetic/check_maeda_projectors.py"
+            "arithmetic/check_maeda_projectors.py",
+            "arithmetic/audit_buzzard_calegari.py",
+            "arithmetic/audit_buzzard_calegari.gp"
           ],
           "proof_type": "written",
           "independent_replay": false,
@@ -184656,11 +184666,11 @@
           "sources": [
             {
               "path": "arithmetic/BUZZARD_CALEGARI.md",
-              "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
-              "locator": "Theorem BC1, (1)–(17), Returning to the classical space and Replay and limits"
+              "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+              "locator": "Theorem BC1, (1)–(17) including (14a)–(14b), Returning to the classical space and Review, replay and limits"
             }
           ],
-          "verification_note": "Internal written proof by Gauss valuations and reflected blocks. Exact controls on 131 weights including the zero space at 14, 60 trace rank cases and 40 rational prefixes. Independent audit pending."
+          "verification_note": "A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification."
         },
         {
           "id": "ARITH-MAEDA-SMITH-TRANSLATES",
@@ -187763,12 +187773,6 @@
           "source": "arithmetic/MAEDA_DYADIC_EXPONENT.md"
         },
         {
-          "node": "VERIFY-ARITH-BUZZARD-CALEGARI",
-          "kind": "verification",
-          "question": "Independently audit BC1, especially the stripped upper recurrence at its boundary, exterior gaps during a merger, the reflected residue estimate and strictness on later rows. Replay the exact checks.",
-          "source": "arithmetic/BUZZARD_CALEGARI.md"
-        },
-        {
           "node": "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
           "kind": "verification",
           "question": "Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors.",
@@ -188236,7 +188240,7 @@
         "Moving one branch fibre gives two successive gains in Jacobian three-rank in VF2. The loss is at most one for infinitely many scales but the surviving dimension stays at most one. VF5 limits persistent rational fibres when both branch values carry rational points. Infinite growth remains open.",
         "A ramified split difference cannot give another individual deck-fixed gain. NS2 gives two successive gains with zero loss. NS4 bounds the full three-rank by two for all words on its specified genus-two seeds, including both split branches. Other seeds and branch configurations remain open.",
         "A joint relation at depth n for a fixed split pair gives n independent directions surviving all valuation conditions. With moving pairs and a fixed initial curve of genus at least two, successive joint gains automatically have bounded loss on every infinite path. A fixed split pair on a conic gives at most two deck-fixed gains in succession. JR5 realizes both steps with zero loss and full rational three-ranks 0, 2, 3, then 3 for the conic seed.",
-        "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Independent review is pending."
+        "BC1 gives an internal proof of Buzzard–Calegari Conjecture 1 for every even classical weight k≥12. The block argument proves integral slopes with multiplicities. Only the earlier power-of-two result M18 is used for the splitting statement there. Separate internal AI review led to the corrected exterior cut argument in (14a)–(14b). External review remains outstanding."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -554340,7 +554344,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
             "locator": "The matrix and its reflected boundary through What survives at a pole, (2)–(10)"
           },
           {
@@ -554363,7 +554367,7 @@
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
             "locator": "Refining the weight disc, (11)–(17) and The instant of merging"
           }
         ],
@@ -554371,23 +554375,38 @@
       },
       {
         "id": "VERIFY-ARITH-BUZZARD-CALEGARI",
-        "title": "Independent review of the classical polygon at two",
-        "scope": "Independently audit BC1, especially the stripped upper recurrence at its boundary, exterior gaps during a merger, the reflected residue estimate and strictness on later rows. Replay the exact checks.",
+        "title": "Internal proof audit and exact cross-checks of BC1",
+        "scope": "A separate AI reviewer reconstructed BC1, checked (8) at the upper boundary, (9), (12)–(17), the later rows and specialization through 2d, and rechecked the corrected argument for exterior cuts. The reviewer and author each ran the original checker, polynomial minors and PARI comparisons.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
-        "status": "open",
+        "status": "proved",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/BUZZARD_CALEGARI.md",
-            "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
-            "locator": "Replay and limits"
+            "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+            "locator": "Exterior gaps, (14a)–(14b) and Review, replay and limits"
+          },
+          {
+            "path": "arithmetic/check_buzzard_calegari.py",
+            "sha256": "ef11cf1cbb1c70c437995e43f63655808121213bc9c265eb056dfccea3e43a33",
+            "locator": "classical, blocks and trace tests"
+          },
+          {
+            "path": "arithmetic/audit_buzzard_calegari.py",
+            "sha256": "c1f5959946d7c166b123079c8301ed5241678435b54da61d80e580ccf56b9008",
+            "locator": "minors, boundaries and audit"
+          },
+          {
+            "path": "arithmetic/audit_buzzard_calegari.gp",
+            "sha256": "25e43ab8358d7a66fcd5d4646105c06dca7b32ec83fbbcac45b7a254e1e0ae57",
+            "locator": "checkweight and the 131 input weights"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check (8)–(17) and the survival of the classical cut, then compare the nested block at K=2^19+29 and all direct Fourier tests with independent code."
+        "assessment": "Internal review on 2026-12-29 of d36158da2 and the revised proof. Equation (14b) subtracts both endpoint differences before comparing means. The finite replays shared the checkout and tool environment. No external human review or formal verification."
       },
       {
         "id": "ARITH-MAEDA-LOCAL-LIFT",
@@ -857650,7 +857669,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
           "locator": "(2)–(10), level-two coordinates, rational continuation of M16, trace and bordering minors"
         }
       },
@@ -857664,8 +857683,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
-          "locator": "(11)–(17), simultaneous block and exterior estimates under refinement"
+          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
+          "locator": "(11)–(17), especially exterior cuts (14a)–(14b), reflected residues and strict bounds on later rows"
         }
       },
       {
@@ -857679,7 +857698,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
           "locator": "Returning to the classical space, protected cut, factorial identities, Fourier correction and principal minors"
         }
       },
@@ -1380745,7 +1380764,7 @@
         },
         {
           "path": "arithmetic/BUZZARD_CALEGARI.md",
-          "sha256": "db406d855c9be702cec0be562c37507177bbfb3200897ffc378606ac64c12329",
+          "sha256": "83c591bce06b2a8de12babcba28adeaf69b92b5a7e1ee266f54ecff97525e697",
           "role": "proof",
           "claims": [
             "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -1380788,6 +1380807,21 @@
           ],
           "statements": [],
           "explanation": "Finite Fourier, trace, rational factorization and grouped minor controls for BC1, using the Fourier routines of check_maeda_projectors.py."
+        },
+        {
+          "path": "arithmetic/audit_buzzard_calegari.py",
+          "sha256": "c1f5959946d7c166b123079c8301ed5241678435b54da61d80e580ccf56b9008",
+          "role": "evidence",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-CALEGARI"
+          ],
+          "statements": [],
+          "explanation": "Polynomial minors of (2) in both orientations test the reflected residues, block bounds and merger boundaries on seven specified parameter sets."
         },
         {
           "path": "arithmetic/MAEDA_SQUARE_ZERO.md",

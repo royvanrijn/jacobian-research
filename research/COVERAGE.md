@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11361/11361 documents; 12751 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11362/11362 documents; 12751 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -1897,6 +1897,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/alternating_weighted_cover_priority_verification.json](arithmetic/alternating_weighted_cover_priority_verification.json) | evidence | 0 | SRC-WEIGHTED-COVER-PRIORITY-AND-EQUALITY | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/arala_laurent_keller_source_ledger.json](arithmetic/arala_laurent_keller_source_ledger.json) | evidence | 0 | SRC-ARALA-LAURENT-TRANSFERS | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/arala_laurent_keller_verification.json](arithmetic/arala_laurent_keller_verification.json) | evidence | 0 | SRC-ARALA-LAURENT-TRANSFERS | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
+| [arithmetic/audit_buzzard_calegari.py](arithmetic/audit_buzzard_calegari.py) | evidence | 0 | ARITH-BUZZARD-CALEGARI-REFLECTION, ARITH-BUZZARD-CALEGARI-BLOCKS, VERIFY-ARITH-BUZZARD-CALEGARI | Polynomial minors of (2) in both orientations test the reflected residues, block bounds and merger boundaries on seven specified parameter sets. |
 | [arithmetic/balanced_reciprocal_rational_quotient_source_ledger.json](arithmetic/balanced_reciprocal_rational_quotient_source_ledger.json) | evidence | 0 | SRC-BALANCED-RECIPROCAL-RATIONAL-QUOTIENT | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/balanced_reciprocal_rational_quotient_verification.json](arithmetic/balanced_reciprocal_rational_quotient_verification.json) | evidence | 0 | SRC-BALANCED-RECIPROCAL-RATIONAL-QUOTIENT | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/census_coherent_norm_rank_one.cpp](arithmetic/census_coherent_norm_rank_one.cpp) | evidence | 0 | ARITH-ABC-COHERENT-NORM-RANK-ONE-CENSUS | Deterministic census of positive odd normalized records in the fixed crossover boxes. Records the largest lift and exact count above the V^(3/4) cutoff. Also records the close Heron term test at relative cutoff 1/Z. |
