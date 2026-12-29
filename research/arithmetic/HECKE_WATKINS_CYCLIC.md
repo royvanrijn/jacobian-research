@@ -420,8 +420,9 @@ coboundary, the character dimension at most one by the same
 unit argument and \(1+m\) line parameters give at most
 \(2d-2m+u+3<2d-m+2\). Without marks use \(d+u+3<2d+2\).
 Thus the generic point of each chosen intersection is
-absolutely irreducible. Forgetting the frame, the lines
-and then imposing the \(u\) odd traces leaves dimension at
+absolutely irreducible. The [trace chart lemma](HECKE_WATKINS_ADDITIVE.md#trace-charts-in-characteristic-two)
+applies directly in the completion. Forgetting the frame
+and lines costs at most \(3+m\) dimensions. Imposing the \(u\) odd traces leaves dimension at
 least \(2d-2m-1-u>d\) on the closed trace image. This gives
 the curves required to iterate FM Theorem 5.1. The two
 orientations of a residual extension meet at the split point

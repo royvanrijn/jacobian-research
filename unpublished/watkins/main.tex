@@ -124,8 +124,8 @@ One use of the Fontaine--Mazur preprint at 2
 requires a characteristic-zero point. For our characteristic-two
 curve we derive the support statement in Lemma~\ref{vertical}
 from FM Theorem 5.1. Identity (Act) compares the two
-trace actions at every integral depth. The tree of Section~\ref{compact}
-will give us a large enough Hecke component to start.
+trace actions at every integral depth. The tree in
+Section~\ref{compact} gives a large enough Hecke component to start.
 The count of Section~\ref{global} then lets us cross from
 one component to the next. For cyclic cubic image one must also
 bound the reducible locus. Lemma~\ref{fields} proves the
@@ -4420,52 +4420,40 @@ a fixed tame level.
 \end{lemma}
 \begin{proof}
 Normalize a one-dimensional domain quotient of \(A_0/2\).
-For \(S_3\) traces recover the multiplication table and all
-matrices in a residual matrix basis by the invertible trace
-pairing. Lifting matrix units gives strict conjugacy. In the
-cyclic case traces and marks generate the invariant ring by
-Section~\ref{global}. In both cases the marks are monic over
-the traces, including by the Frobenius equation at ordinary
-two. Thus the trace varies.
+Traces and marks generate by the matrix basis argument for
+\(S_3\) and Section~\ref{global} for cyclic image. The marks
+are monic over traces, including by the Frobenius equation at
+ordinary two. Thus the trace varies.
 
-Consider the cyclic curve. It lifts after ramification to a matrix curve. Indeed factor a
-nonzero rank-one matrix \(u\) over the DVR using an entry of least
-valuation, and after ramification distribute that valuation so
-both vectors vanish residually. If \(u=0\) use zero vectors. All
-homogeneous relations hold, since one can multiply a relation
-by opposite monomials to reach weight zero, or set both vectors
-zero when \(u=0\). The same argument applies to coefficient points.
-The varying cyclic trace must be absolutely irreducible generically.
-Otherwise both characters have trivial inertia at 2 by the local
-charts, and bounded inertia at the finitely many odd primes by
-local class field theory (the wild parts have odd order and the
-tame abelian inertia quotient is finite). By Kronecker--Weber
-they would be constant.
+For cyclic image lift to matrices. Factor the rank-one matrix
+\(u\) over the DVR using an entry of least valuation. After
+ramification distribute this valuation so both vectors vanish
+residually. Every homogeneous relation holds since multiplying
+by opposite monomials brings it to weight zero. For \(u=0\)
+use two zero vectors. This also works for coefficient points.
 
-The local alternatives at two are now explicit. For
-semistable two the reduced representation is ordinary with
-unramified semisimplification or in the supersingular crystalline
-disk. For cubic inertia use the trace disk of
-Section~\ref{compact}, and for exponent three the same conclusion
-follows from (E). For the other wild types the compact
-calculation in Section~\ref{cycles} gives the same trace supports. In particular at a quadratic
-residue the nilpotent locus has constant pseudo. At a cubic
-residue the unramified roots are distinct already on reduction.
-Quadratic twists do not change these assertions.
+At two our trace lies on an unramified or supersingular
+disk. This follows from Section~\ref{good} for semistable reduction,
+Section~\ref{compact} for cubic inertia, (E) at exponent three
+and Section~\ref{cycles} for the other wild types. Quadratic
+twists disappear. In particular cyclic global image gives an
+unramified local pair, possibly coincident. The varying trace
+is then generically absolutely irreducible. Otherwise both
+characters have trivial inertia at two and bounded odd inertia
+by local class field theory, hence are constant by Kronecker--Weber.
 
 \paragraph{One integral normalization.}
 Write \(\varepsilon\) for the cyclotomic character as in FM.
 Its Table~1 assigns to global determinant \(\chi_{\rm FM}\)
 the central character \(\chi_{\rm FM}\varepsilon\) on completed
 forms and local block determinant \(\chi_{\rm FM}\varepsilon^2\).
-We want the block of Section~\ref{compact}, so choose
+For the block of Section~\ref{compact} take
 \[
   \chi_{\rm FM}=\varepsilon^{-1},\qquad
   \psi=1,\qquad \det_{\rm block}=\varepsilon .
 \]
-This choice is free here. Our curve is in characteristic two,
-where both \(\varepsilon\) and its inverse are trivial. We keep
-the original cyclotomic determinant in the deformation problem.
+Our deformation determinant stays cyclotomic. Both choices
+are trivial in characteristic two.
 
 FM Theorem 5.1 (p.~32) requires the determinant of a target
 as in FM \S2 and, separately, a semisimple residue with the
@@ -4476,22 +4464,17 @@ take \(r=V_2(J_0)^\vee\) with \(J_0=11.\mathrm a3\) \cite{data},
 \[
              J_0:\quad y^2+y=x^3-x^2 .
 \]
-The dual has determinant \(\varepsilon^{-1}\), is odd and has
-distinct de Rham exponents \(0,-1\).
-The discriminant is \(-11\) and \(c_4=16\).
-The two-division cubic \(4x^3-4x^2+1\) has no root modulo three, so a
-rational invariant line is impossible by reduction of its
-saturated lattice. Tate uniformization at 11 gives an infinite
-unipotent inertia subgroup with unique fixed line defined over
-\(\Q_2\). Its Zariski closure is connected. If the identity
-component of monodromy were solvable, triangularization would
-make it preserve this line, and normality would make the line
-globally invariant. This verifies the condition after FM
-Lemma 2.2, including absolute irreducibility.
-Allow 11 as well as the original bad and auxiliary primes
-before choosing fields. This enlarges only the Galois group
-used for support. The deformation conditions and the level
-measuring \(m_E\) stay unchanged.
+The dual is odd of determinant \(\varepsilon^{-1}\) and
+de Rham exponents \(0,-1\). The cubic \(4x^3-4x^2+1\)
+has no root modulo three, excluding a rational invariant line
+by reduction. At 11 we have \(\Delta=-11,c_4=16\).
+Tate uniformization gives an infinite unipotent inertia
+subgroup with connected Zariski closure and unique fixed line
+over \(\Q_2\). A solvable identity component of monodromy would
+preserve this line by triangularization, making it globally
+invariant by normality. This verifies the condition after FM
+Lemma 2.2, including absolute irreducibility. Allow 11 alongside
+the bad and auxiliary primes for support only.
 
 \paragraph{The fields and the charts.}
 Let \(\Sigma\) be the resulting set of odd primes. We use
@@ -4526,36 +4509,84 @@ In all other cases, including \(S_3\), take \(m=0\). Choose
 \]
 This is possible since \(m/d=1/d_A\) when marked.
 
-Use the finite-type scheme \(Y\) of framed representations
-over the characteristic-two global pseudo-ring of \(B\)
-with this residual semisimplification and determinant one,
-adjoining a local invariant line at each mark (FM Proposition
-3.1). We forget the original local conditions. A point above
-the closed pseudo is transverse if no marked line is globally
-invariant, even over an algebraic closure. At such a point the
-residual matrices at a mark are the identity. Indeed a global
-invariant line and the marked line are distinct, and the two
-local characters are trivial.
+\paragraph{Trace charts in characteristic two.}
+For \(G=G_{L,S_L}\), \(L=A,B\), we prove what we need
+from FM Proposition 3.1 here and Lemma 3.2 at the crossing.
+Work in characteristic
+two with determinant one over a finite field \(k\) containing
+\(\F_4\). A lift \(z\) of a three-cycle has unit trace. For
+a continuous trace \(T\) over a finite local \(k\)-algebra
+\(D\) with our residue put
+\[
+           E=D[[G]]/(g+g^{-1}-T(g):g\in G)
+\]
+with closed ideal. By the determinant identities \(T\) is
+cyclic, \(T(1)=0\) and \(T(g)T(h)=T(gh)+T(gh^{-1})\).
+Conversely these conditions suffice. They make the linear trace
+descend to \(E\), where \(a\mapsto T(za)/T(z)\) splits scalars.
+Inversion induces an anti-involution with \(a+a^*=T(a)\).
+The quadratic law
+\[
+    \det\Big(\sum t_i g_i\Big)=\sum t_i^2+
+                        \sum_{i<j}t_it_jT(g_i g_j^{-1})
+\]
+is forced by factoring out \(g_j\) on each pair. It is multiplicative since
+it equals \(aa^*\) for \(a=\sum t_i g_i\), even in variables.
 
-We will pass from a single supported curve to our curve in
-\(Y\). The propagation input is FM Theorem 5.1. In our setting
-it says that an irreducible closed trace locus over \(B\)
-is potentially pro-modular if it contains a potentially
-pro-modular curve with non-virtually-solvable generic image
-and finite images at the allowed odd places. Here
-\emph{potentially} permits further solvable totally real base
-change split at two. A curve in the
-trace image of an intersection will let us apply the theorem
-to the next component.
+Start with \(U_0=\ker\bar\rho\) and let \(U_{i+1}\) be the
+closed subgroup generated by squares in \(U_i\). Each quotient
+\(U_i/U_{i+1}\) is elementary abelian and finite by Kummer
+theory (finite class group and finitely generated \(S\)-units
+in the field of \(U_i\)). For \(g\in U_0\) the trace reduces
+to zero, so \(g^2=1\) modulo \(\mathfrak m_D E\).
+Representatives of \(G/U_1\) span \(E\) modulo \(\mathfrak m_D\)
+by density, hence over \(D\) by nilpotence.
+
+Form the characteristic-two pseudo-ring \(R\) by imposing
+the trace identities on finite quotients of \(G\) and taking
+the inverse limit over these and all maximal ideal truncations,
+with surjective transitions. Over dual numbers \(U_1\) maps
+into \(1+\mathfrak m_D E\), of exponent at most two. Thus
+all tangent traces factor through \(G/U_2\). Finitely many
+trace differences therefore span the cotangent space of every
+truncation. They generate by Nakayama, hence topologically
+generate \(R\) by compactness. Thus \(R\) is Noetherian and
+the same representatives span \(E\) over \(R\) by passage to
+the limit.
+
+Split \(z\) by Hensel using its distinct residual roots. Its
+idempotents \(p,q\) are exchanged by \(*\), so \(b+b^*=T(b)\)
+gives \(b=T(b)p\) on \(pEp\), and similarly on \(qEq\).
+Over the fraction field of any trace curve the opposite
+corners either pair to zero, giving two diagonal characters,
+or furnish matrix units by rescaling one pair and using
+cyclicity. These span since the diagonal corners are lines.
+This realizes the trace continuously and compactness gives
+a stable lattice.
+
+Over \(B\) take the scheme \(Y\) of framed representations of
+this algebra with the prescribed trace and determinant and
+one invariant line per mark. It has finite type over \(R\)
+by imposing the algebra and line equations on finitely many
+matrices and lines. Completion at a residual point recovers
+the continuous problem by finiteness and Cayley--Hamilton.
+Call the point transverse if no marked line is globally invariant
+over the algebraic closure. At each mark the residual action is
+then trivial since a global line and the local line split it.
+
+By FM Theorem 5.1 an irreducible closed trace locus over \(B\)
+is potentially pro-modular if it contains a potentially pro-modular
+curve with non-virtually-solvable generic image and finite images
+at the allowed odd places. Here \emph{potentially} permits further
+solvable totally real base change split at two.
 
 \paragraph{Finding the curves for propagation.}
-The same test works over \(L=A,B\). After fixing a Frobenius
-trace to its residual value at every allowed odd place, any
-closed characteristic-two trace locus of dimension \(>d_L\)
-contains a curve with the two required image properties.
-We prove this version of FM Lemmas 3.8--9 directly.
+For \(L=A,B\) fix the residual Frobenius trace at each allowed
+odd place. Any closed trace locus left in characteristic two
+of dimension \(>d_L\) contains a curve with the two required
+image properties. Here is a direct proof in our cases.
 
-Let \(G=G_{L,S_L}\) for the allowed set, and \(H\) the inverse
+Let \(H\subset G\) be the inverse
 image of the cyclic subgroup of order three in the residue.
 Thus \(e=[G:H]\) is one or two. The free pro-two abelian rank
 of \(H\) is at most
@@ -4578,20 +4609,6 @@ therefore contain a rational constituent, hence a nontorsion
 unit. This is impossible even at a single embedding. This
 also proves the rank bound one for \(G\) itself.
 
-To read a curve as a representation, split a lift \(z\)
-of a three-cycle by Hensel after finite residue extension.
-In the generic Cayley--Hamilton algebra \(E\) of FM Proposition 3.1
-its idempotents \(p,q\) have trace one. For \(b\in pEp\),
-polarizing Cayley--Hamilton with \(q\) makes
-\(b+T(b)q\) scalar, so \(b=T(b)p\). Likewise for \(q\).
-If the opposite corners pair nontrivially, rescale one pair
-to get matrix units by cyclicity of trace. They span since
-both diagonal corners have dimension one. Otherwise the two
-diagonal projections are characters. This realizes the trace
-and determinant in either case. Continuity follows from the
-finite algebra over the curve ring, hence a stable lattice
-exists by compactness.
-
 A varying curve with virtually solvable image has trace on
 \(H\) of the form \(a+a^{-1}\) for a character \(a\), and
 trace zero off \(H\). Indeed the identity component fixes
@@ -4604,28 +4621,22 @@ a three-cycle preserves both. These lifts generate \(H\)
 since their quotients include the residual kernel. In the
 \(S_3\) case global irreducibility forces the other coset to swap.
 
-To make this a closed test, lift the distinct roots at \(z\)
-on the entire trace locus. For either ordering
-\(\lambda,\lambda^{-1}\) put
+To make this test closed, order the roots of \(z\) as
+\(\lambda,\lambda^{-1}\) and set
 \[
- a(g)=\frac{T(zg)-\lambda^{-1}T(g)}{\lambda-\lambda^{-1}}\qquad(g\in H).
+ a(g)=\frac{T(zg)-\lambda^{-1}T(g)}{\lambda-\lambda^{-1}}
+                   \qquad(g\in H).
 \]
-On a sum of characters this selects the one with value
+On a character sum this selects the character with value
 \(\lambda\) at \(z\). Impose multiplicativity, the trace sum
-and vanishing off \(H\). The formula gives continuity and
-the values generate the quotient topologically, since with
-determinant fixed traces do so by FM p.~11. After dividing by the
-constant lift of its reduction, \(a\) takes values in principal units. On the
-reduced quotient the torsion in the abelian pro-two group
-therefore contributes nothing. One more parameter disappears.
-For a Frobenius \(f\) at a place over 11, \(a(f^e)\) is
-constant by the imposed trace and determinant. Yet \(f^e\)
-has infinite image in the cyclotomic pro-two quotient, since
-it acts by a positive power of 11. Thus \(a\) after removing its
-residue factors through the quotient by the closed subgroup
-generated by \(f^e\). Its free rank bounds the dimension
-since one value per free generator suffices. The tests
-leave dimension at most \((e-1)d_L\), at most \(d_L\).
+and vanishing off \(H\). The values of \(a\) are continuous
+and generate the quotient since traces do. Dividing by the
+constant residue character gives a principal-unit character,
+so on the reduced quotient it factors through the free
+pro-two abelian part. One rank disappears. For Frobenius \(f\)
+over 11 the value at \(f^e\) is constant by the prescribed
+trace, yet \(f^e\) has infinite cyclotomic image. Thus at
+most \((e-1)d_L\) parameters suffice.
 
 Take a component of dimension \(>d_L\) and a finite Noether
 normalization over a power series ring. The bad closed set
@@ -4635,31 +4646,24 @@ part of a nonzero equation of the image. Lift the generic
 point by lying over and normalize its closure. The resulting
 curve has varying trace and non-virtually-solvable image.
 
-At an allowed odd place pass to a finite local extension
-trivializing the reduction of a stable lattice on the curve.
-The image there is pro-two, so inertia is procyclic and
-tame. For residue size \(q\), Frobenius conjugates a generator
-to its \(q\)-th power. Thus its eigenvalues
-are roots of unity and its unipotent part squares to one.
-Inertia was therefore finite already downstairs. The
-original Frobenius has finite order by its prescribed trace
-and determinant, so the entire local image is finite.
+At an allowed odd place kill the residual lattice action by
+finite extension. The image becomes pro-two, so inertia is
+procyclic and tame. Frobenius conjugates a generator to its
+\(q\)-th power for residue size \(q\). Its eigenvalues are
+therefore roots of unity and its unipotent part squares to
+one. Thus inertia was finite downstairs. So is the original
+Frobenius by the prescribed trace and determinant.
 
 \paragraph{Producing one curve in the support.}
 Base change the weight-two form of \(F\) to \(A\) and transfer
-to the quaternion algebra ramified just at infinity, as in FM
-Lemma 4.6. The degree is even and regularity preserves cuspidality.
-The definite form has trivial central character, exactly \(\psi\).
-At a good place of norm \(Q\), arithmetic Frobenius on the Tate
-module and geometric Frobenius on its dual both have polynomial
-\(X^2-a_vX+Q\). Thus the dual gives the FM normalization.
-The Weil pairing identifies
-\[
-       T_2(F)^\vee\otimes\mathbf Z_2(1)\simeq T_2(F)
-\]
-integrally. In particular reduction gives the prescribed residual
-system. Scale the form to have a unit value. It selects a nonzero
-residual Hecke summand.
+to the quaternion algebra ramified just at infinity as in FM
+Lemma 4.6. Even degree and regularity give a definite cuspidal
+form with trivial central character. Arithmetic Frobenius on
+the Tate module and geometric Frobenius on its dual both
+have polynomial \(X^2-a_vX+Q\) at a good place of norm \(Q\).
+Thus the dual gives the FM normalization and the Weil pairing
+identifies \(T_2(F)^\vee(1)\simeq T_2(F)\) integrally.
+Scaling to a unit value selects a nonzero residual Hecke summand.
 
 \paragraph{From classical vectors to the integral action.}
 We need two consequences of FM Proposition 4.2, here and
@@ -4841,10 +4845,11 @@ finite-dimensional by (Prod).
 Choose a Hecke element vanishing on all other components
 and nonzero on ours by reducedness and prime avoidance. Its action is
 nonzero by faithfulness. If the operator is \(\Theta\), choose
-\(j\) maximal with \(\Theta M\subset\pi^jM\). The image \(N\) of
-\(\pi^{-j}\Theta\) modulo \(\pi\) is then a nonzero submodule of \(M/\pi\) acted on by
-\(D/\pi\), since the component prime killed the operator
-already before division.
+\(j\) maximal with \(\Theta M\subset\pi^jM\). Division gives
+a Hecke- and group-equivariant map
+\(M\twoheadrightarrow N\subset M/\pi M\) by reducing
+\(\pi^{-j}\Theta\). Its image is nonzero and the action factors
+through \(D/\pi\) since the component prime kills \(\Theta\).
 
 Let \(I\) be the augmentation ideal of
 \(k[[H_c^{d_A}]]\), with \(k=O/\pi\). Its graded ring is
@@ -4868,8 +4873,9 @@ Their initial forms are independent since the polynomial
 ring is a domain. In the other direction
 let \(J\) be generated by \(r=\dim D/\pi\) parameters.
 The quotient \(N/JN\) has finite length in the block since
-its maximal-ideal layers are quotients of sums of the
-residual quotient of \(M\). Each Hecke layer
+each maximal-ideal layer is a quotient of finitely many
+copies of \(M/\mathfrak m_{\mathbb T}M\) by the surjection above.
+Each Hecke layer
 \(J^iN/J^{i+1}N\) is a quotient of one copy per monomial
 of degree \(i\) of this module. Modulo \(I^b\) each copy
 has dimension \(O(b^{d_A})\) by the invariant bound, since
@@ -4917,17 +4923,14 @@ is nontrivial its unique line works for all three. Otherwise
 use the common line of \(y,z\).
 
 \paragraph{Putting both curves in charts.}
-We show that the seed and our curve both pass through transverse
-points of \(Y\) after restriction to \(B\). Without marks take
-a stable lattice. Suppose there are marks. The seed is
-absolutely irreducible over \(A\) by construction.
-Our original generic representation stays absolutely irreducible
-over \(A\) too. Otherwise the invariant lines are permuted
-by normality. One line would descend, and three would give
-scalar restriction despite the distinct cubic characters.
-Two lines permuted transitively would give trace zero on
-a quadratic coset, impossible as the lifts of three-cycles
-generate the group in the cyclic case.
+Without marks use any stable lattice. With marks both curves
+are absolutely irreducible over \(A\). This holds for the seed
+by construction. For our curve the invariant lines after
+restriction would be permuted by normality. One line would
+descend and three would give scalar restriction despite the
+distinct cubic characters. A pair swapped transitively is
+impossible since lifts of three-cycles have nonzero trace
+and generate the group in the cyclic case.
 
 Both curves have an invariant line at \(v_0\) after finite
 coefficient extension. For ours this follows from the
@@ -5026,40 +5029,46 @@ of the character base enters.
 \paragraph{Crossing an intersection.}
 Take an irreducible piece of dimension at least \(h\) of
 a successive intersection. It is generically absolutely
-irreducible. Its closed trace image has dimension at least
-\(h-3-m\). To see this, contract its formal prime to the
-finite-type local chart before computing dimensions, as in
-FM Lemma 3.2. Completion preserves the dimension of this
-contracted quotient and surjects onto the formal piece.
-Over the fraction field of the trace image the geometric
-fibre has dimension at most \(3+m\). The representation is
-unique up to a three-dimensional orbit by the matrix-basis
-argument, and each line costs at most one. The dimension
-inequality for a finite-type algebra gives the claim.
+irreducible. Count directly in the completed chart. Let \(C\)
+be the quotient by this prime, \(L'\) its fraction field and
+\(K'\) the fraction field of the trace image \(R'\subset C\).
+We claim
+\[
+                   [L':(L')^2]\le 2^{3+m}[K':(K')^2].
+\]
+The group matrices and marked slopes generate \(C\)
+topologically over its finite residue field, since they give
+the traces too.
+A finite subset suffices by Nakayama. Grouping power series
+over squares, these elements generate \(L'\) over \((L')^2\).
+Two slopes specify the eigenlines of our three-cycle lift \(z\). Normalize a vector
+on each by a unit coordinate. In this basis write the entries
+as \(a_g,b_g,c_g,d_g\) in row order. The traces of \(g,zg\)
+give both diagonal entries in \(K'\). Now
+\(b_g c_j=a_{gj}-a_g a_j\in K'\), and neither list vanishes
+by irreducibility. Fix \(b_i c_j\ne0\). One entry \(b_i\) gives each
+\(c_h=(b_i c_h)/b_i\), then each \(b_g=(b_g c_j)/c_j\). Together with the slopes this gives at most \(3+m\)
+generators over \((L')^2 K'\), proving the claim.
+Finite power series normalization gives degrees
+\(2^{\dim C}\) and \(2^{\dim R'}\) over squares. The finite
+degree cancels by the tower law.
 
-Prescribe the residual Frobenius traces at the \(u\) allowed
-odd places in this closed trace image. We still have dimension
-at least
+Thus prescribing the \(u\) residual Frobenius traces in the
+closed trace image leaves dimension at least
 \[
                        h-3-m-u=2d-2m-1-u>d.
 \]
-The same test as for the seed now gives a curve with the
-two required image properties. If the preceding
-component has potentially pro-modular trace image, this curve
-is potentially pro-modular, since its trace lies in both
-closed images. Apply FM Theorem 5.1 to the next closed
-irreducible trace image. This step takes place in the
-unrestricted pseudo-ring, so no lift of the new curve with
-prescribed marked lines is needed.
+We obtain a curve with the two image properties in both
+closed trace images. Potential pro-modularity passes to it
+from the first component and to the second by FM Theorem 5.1.
+This takes place in the unrestricted pseudo-ring. No lift
+of this curve with prescribed lines is required.
 
-This proves propagation among components through any one
-transverse point of \(Y\). Indeed completion is faithfully
-flat, so every minimal prime of the local ring is covered
-by a minimal prime of its completion. By going down, minimal
-primes also contract to minimal primes. Contraction to the
-pseudo-ring is unchanged. Thus the
-closed trace images in this argument are exactly those of
-the corresponding components of \(Y\).
+Thus we can cross between any components of \(Y\) through
+one transverse point. Indeed faithful flatness and going
+down identify the minimal primes of the local ring with the
+set of contractions of minimal primes of its completion.
+Contraction to the trace ring is unchanged.
 
 \paragraph{Joining the two points.}
 The seed stays a curve on restriction to \(B\), by the monic

@@ -117710,6 +117710,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The dense classical comparison is tested at depth n+r for a denominator 2^r. PT Proposition 6.9 keeps the original block centre on coefficient extensions. The compact equivalence before Corollary 6.7 is used on torsion objects. Lean checks denominator cancellation given the approximation and equality on a test submodule. The classical input and localized propagation remain external.
 
+### ARITH-HECKE-WATKINS-TRACE-CHARTS
+
+[Trace charts and the loss of dimension at a crossing](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** In characteristic two with determinant one and semisimple residual image C₃ or S₃ on the binary plane, the framed representation scheme with m invariant lines is of finite type over the complete global trace ring. On a domain quotient of its completion at a residual point with absolutely irreducible generic representation, passage to the closed trace image loses at most 3+m dimensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct argument for the cases of FM Proposition 3.1 and Lemma 3.2 used here. Kummer theory bounds the finite algebra. The eigenlines of a three-cycle lift and one off-diagonal entry give the frame count by degrees over squares. This does not establish localized propagation.
+
 ### ARITH-HECKE-WATKINS-HECKE-GROWTH
 
 [Tree growth and the dimension of a Hecke component](arithmetic/HECKE_WATKINS_TAME_TWO.md)

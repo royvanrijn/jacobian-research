@@ -3463,6 +3463,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simple modules on the dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Spherical coinvariants over the full characteristic-two trace disk | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Integral comparison of local traces with completed Hecke operators | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
+| Trace charts and the loss of dimension at a crossing | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | Tree growth and the dimension of a Hecke component | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Finite Hecke support on a product of dyadic trace disks | Internal result | proved | [Source](HECKE_WATKINS_TAME_TWO.md) |
 | Trace disks for both Weil extensions of the exceptional type | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
