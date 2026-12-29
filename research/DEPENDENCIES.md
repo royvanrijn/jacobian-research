@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24150 claim/source nodes, 19088 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 976; proved: 22857.
+The graph contains 24157 claim/source nodes, 19093 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 976; proved: 22864.
 
 The complete endpoint inventory contains 1181 records. Curated topic obligation lists omit 156 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8553,6 +8553,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | [JONES-WATSON-CANCELLATION-BOUNDS](jones-unknot/ZERO_WATSON_EULER.md) | proved | partial | none in declared routes |
 | [JONES-FORMAL-WATSON-CANCELLATION](jones-unknot/ZERO_WATSON_EULER.md) | proved | partial | none in declared routes |
 | [JONES-WATSON-CONCATENATION](jones-unknot/ZERO_WATSON_EULER.md) | proved | partial | none in declared routes |
+| [JONES-GEOMETRIC-WATSON-SPAN](jones-unknot/GEOMETRIC_SPLITTING.md) | proved | partial | none in declared routes |
+| [JONES-SPLIT-COMPONENT-RANKS](jones-unknot/GEOMETRIC_SPLITTING.md) | proved | partial | none in declared routes |
+| [JONES-WATSON-MODEL-COMPONENTS](jones-unknot/GEOMETRIC_SPLITTING.md) | proved | partial | none in declared routes |
+| [JONES-FORMAL-SPLITTING-LIMIT](jones-unknot/GEOMETRIC_SPLITTING.md) | proved | partial | none in declared routes |
 | [JONES-EKT-BAND-EXCLUSION](jones-unknot/EKT_BAND_HOMOLOGY.md) | proved | partial | none in declared routes |
 | [MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | partial | none in declared routes |
 | [JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION](jones-unknot/EKT_BAND_HOMOLOGY.md) | proved | partial | none in declared routes |
@@ -8593,10 +8597,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 ```mermaid
 flowchart LR
   subgraph e39["EQUIV-MRC-EXACT-STABILIZER-<br/>DECOMPOSITION<br/>independent grounding required"]
-  n16["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
-  class n16 proved
-  n17["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
-  class n17 proved
+  n20["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
+  class n20 proved
+  n21["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
+  class n21 proved
   r0{"AND<br/>MRC-DECOMPOSITION-TO-EXACT-<br/>STABILIZER<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r0 proved
   r1{"AND<br/>MRC-EXACT-STABILIZER-TO-<br/>DECOMPOSITION<br/>+1 pinned source<br/>proved"}
@@ -8632,125 +8636,125 @@ flowchart LR
   class n13 proved
   n14["JONES-REFLECTION-ZERO-EULER<br/>proved"]
   class n14 proved
-  n15["JONES-WATSON-CONCATENATION<br/>proved"]
+  n15["JONES-FORMAL-SPLITTING-LIMIT<br/>proved"]
   class n15 proved
-  n18["MRC-GENERAL-COVER-BOUNDS<br/>proved"]
+  n16["JONES-WATSON-MODEL-COMPONENTS<br/>proved"]
+  class n16 proved
+  n17["JONES-GEOMETRIC-WATSON-SPAN<br/>proved"]
+  class n17 proved
+  n18["JONES-SPLIT-COMPONENT-RANKS<br/>proved"]
   class n18 proved
-  n19["MRC-INTERLEAVED-PLAT-PERIODIC-<br/>VARIANTS<br/>proved"]
+  n19["JONES-WATSON-CONCATENATION<br/>proved"]
   class n19 proved
-  n20["MRC-SEED-COVER-TOPOLOGY<br/>proved"]
-  class n20 proved
-  n21["MRC-PERIODIC-FAMILIES<br/>proved"]
-  class n21 proved
-  n22["MRC-NAMED-EXAMPLES<br/>proved"]
+  n22["MRC-GENERAL-COVER-BOUNDS<br/>proved"]
   class n22 proved
-  n23["MRC-HERMITIAN-REFLECTION-<br/>OBSTRUCTION<br/>proved"]
+  n23["MRC-INTERLEAVED-PLAT-PERIODIC-<br/>VARIANTS<br/>proved"]
   class n23 proved
-  n24["MRC-RESTRICTED-QUOTIENT-<br/>CAPACITY<br/>proved"]
+  n24["MRC-SEED-COVER-TOPOLOGY<br/>proved"]
   class n24 proved
-  n25["MRC-SL3-PROJECTIVE-KNOWN-<br/>FAMILY<br/>proved"]
+  n25["MRC-PERIODIC-FAMILIES<br/>proved"]
   class n25 proved
-  n26["MRC-FINITE-AFFINE-COVER-<br/>REALIZATION<br/>proved"]
+  n26["MRC-NAMED-EXAMPLES<br/>proved"]
   class n26 proved
-  n27["MRC-COVER-BOUNDS<br/>proved"]
+  n27["MRC-HERMITIAN-REFLECTION-<br/>OBSTRUCTION<br/>proved"]
   class n27 proved
-  n28["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
+  n28["MRC-RESTRICTED-QUOTIENT-<br/>CAPACITY<br/>proved"]
   class n28 proved
-  n29["MRC-A7-BINARY-EXAMPLES<br/>proved"]
+  n29["MRC-SL3-PROJECTIVE-KNOWN-<br/>FAMILY<br/>proved"]
   class n29 proved
-  n30["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
+  n30["MRC-FINITE-AFFINE-COVER-<br/>REALIZATION<br/>proved"]
   class n30 proved
-  n31["MRC-UNIFORM-FOX-IDEAL-MODEL-<br/>BARRIERS<br/>proved"]
+  n31["MRC-COVER-BOUNDS<br/>proved"]
   class n31 proved
-  n32["MRC-TWIST-METABELIAN-TWO-<br/>GENERATOR-QUOTIENTS<br/>proved"]
+  n32["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
   class n32 proved
-  n33["MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>proved"]
+  n33["MRC-A7-BINARY-EXAMPLES<br/>proved"]
   class n33 proved
-  n34["MRC-A6-COVER-TOPOLOGY<br/>proved"]
+  n34["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
   class n34 proved
-  n35["MRC-RATIONAL-REPLACEMENT-<br/>TOPOLOGY<br/>proved"]
+  n35["MRC-TWIST-METABELIAN-TWO-<br/>GENERATOR-QUOTIENTS<br/>proved"]
   class n35 proved
-  n36["MRC-TERNARY-AFFINE-QUOTIENTS<br/>proved"]
+  n36["MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>proved"]
   class n36 proved
-  n37["MRC-COHOMOLOGY-IRREDUCIBLE-<br/>FACTOR-REDUCTION<br/>proved"]
+  n37["MRC-A6-COVER-TOPOLOGY<br/>proved"]
   class n37 proved
-  n38["MRC-NEW17-UNIVERSAL-REFLECTION<br/>proved"]
+  n38["MRC-RATIONAL-REPLACEMENT-<br/>TOPOLOGY<br/>proved"]
   class n38 proved
-  n39["MRC-PROTECTED-ALTERNATING-<br/>SPHERE-COVER<br/>proved"]
+  n39["MRC-TERNARY-AFFINE-QUOTIENTS<br/>proved"]
   class n39 proved
-  n40["MRC-PROTECTED-GENUS-AND-<br/>CONCORDANCE<br/>proved"]
+  n40["MRC-COHOMOLOGY-IRREDUCIBLE-<br/>FACTOR-REDUCTION<br/>proved"]
   class n40 proved
-  n41["MRC-PROTECTED-MIXED-GENERATION<br/>proved"]
+  n41["MRC-NEW17-UNIVERSAL-REFLECTION<br/>proved"]
   class n41 proved
-  n42["MRC-PROTECTED-PAIRWISE-<br/>DISTINCTNESS<br/>proved"]
+  n42["MRC-PROTECTED-ALTERNATING-<br/>SPHERE-COVER<br/>proved"]
   class n42 proved
-  n43["MRC-COMPLETE-PROTECTED-DT-<br/>COLORING-BARRIER<br/>proved"]
+  n43["MRC-PROTECTED-GENUS-AND-<br/>CONCORDANCE<br/>proved"]
   class n43 proved
-  n44["MRC-RANKONE-BINARY-BOUNDARY<br/>proved"]
+  n44["MRC-PROTECTED-MIXED-GENERATION<br/>proved"]
   class n44 proved
-  n45["MRC-INVOLUTORY-KCH-OBSTRUCTION<br/>proved"]
+  n45["MRC-PROTECTED-PAIRWISE-<br/>DISTINCTNESS<br/>proved"]
   class n45 proved
-  n46["MRC-SEVEN-SHEET-EXAMPLES<br/>proved"]
+  n46["MRC-COMPLETE-PROTECTED-DT-<br/>COLORING-BARRIER<br/>proved"]
   class n46 proved
-  n47["MRC-HIGHER-FACE-RATIONAL-<br/>ORIGINS<br/>proved"]
+  n47["MRC-RANKONE-BINARY-BOUNDARY<br/>proved"]
   class n47 proved
-  n48["MRC-MULTIPLE-PROTECTED-KNOTS<br/>proved"]
+  n48["MRC-INVOLUTORY-KCH-OBSTRUCTION<br/>proved"]
   class n48 proved
-  n49["MRC-INTEGRAL-A8-FOX-IDEAL<br/>proved"]
+  n49["MRC-SEVEN-SHEET-EXAMPLES<br/>proved"]
   class n49 proved
-  n50["MRC-PROTECTED-CYCLIC-COVER-<br/>UPPER<br/>proved"]
+  n50["MRC-HIGHER-FACE-RATIONAL-<br/>ORIGINS<br/>proved"]
   class n50 proved
-  n51["MRC-TWO-SIDED-PROTECTED-<br/>DEFECTS<br/>proved"]
+  n51["MRC-MULTIPLE-PROTECTED-KNOTS<br/>proved"]
   class n51 proved
-  n52["MRC-UNBOUNDED-PRIME-<br/>AUGMENTATION-GAP-FAMILIES<br/>proved"]
+  n52["MRC-INTEGRAL-A8-FOX-IDEAL<br/>proved"]
   class n52 proved
-  n53["MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME<br/>proved"]
+  n53["MRC-PROTECTED-CYCLIC-COVER-<br/>UPPER<br/>proved"]
   class n53 proved
-  n54["MRC-ALT-PRIME-FAMILIES<br/>proved"]
+  n54["MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME<br/>proved"]
   class n54 proved
-  n55["MRC-PRIME-GAP-FAMILY<br/>proved"]
+  n55["MRC-ALT-PRIME-FAMILIES<br/>proved"]
   class n55 proved
-  n56["MRC-A6-RANK-THREE-<br/>AUGMENTATIONS<br/>proved"]
+  n56["MRC-PRIME-GAP-FAMILY<br/>proved"]
   class n56 proved
-  n57["MRC-FINITE-THREE-DIMENSIONAL-<br/>LIFTS<br/>proved"]
+  n57["MRC-A6-RANK-THREE-<br/>AUGMENTATIONS<br/>proved"]
   class n57 proved
-  n58["MRC-FINITE-COMPLEX-REFLECTION-<br/>BOUNDARY<br/>proved"]
+  n58["MRC-FINITE-THREE-DIMENSIONAL-<br/>LIFTS<br/>proved"]
   class n58 proved
-  n59["MRC-NO-SHARP-FINITE-COXETER<br/>proved"]
+  n59["MRC-FINITE-COMPLEX-REFLECTION-<br/>BOUNDARY<br/>proved"]
   class n59 proved
-  n60["MRC-NORMALIZED-COVER-<br/>ADDITIVITY<br/>proved"]
+  n60["MRC-NO-SHARP-FINITE-COXETER<br/>proved"]
   class n60 proved
-  n61["MRC-ORDINARY-RANK-THREE-UPPERS<br/>proved"]
+  n61["MRC-NORMALIZED-COVER-<br/>ADDITIVITY<br/>proved"]
   class n61 proved
-  n62["MRC-FISHNET-AND-PLAT-SCOPE<br/>proved"]
+  n62["MRC-ORDINARY-RANK-THREE-UPPERS<br/>proved"]
   class n62 proved
-  n63["MRC-TWISTED-FAMILY-SCOPE<br/>proved"]
+  n63["MRC-FISHNET-AND-PLAT-SCOPE<br/>proved"]
   class n63 proved
-  n64["MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>proved"]
+  n64["MRC-TWISTED-FAMILY-SCOPE<br/>proved"]
   class n64 proved
-  n65["MRC-PROTECTED-ALEXANDER-<br/>CEILING<br/>proved"]
+  n65["MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>proved"]
   class n65 proved
-  n66["MRC-SYMMETRIC-AUGMENTATION-<br/>SCOPE<br/>proved"]
+  n66["MRC-PROTECTED-ALEXANDER-<br/>CEILING<br/>proved"]
   class n66 proved
-  n67["MRC-NO-SHARP-COXETER<br/>proved"]
+  n67["MRC-SYMMETRIC-AUGMENTATION-<br/>SCOPE<br/>proved"]
   class n67 proved
-  n68["MRC-PROTECTED-ORDINARY-RANK<br/>proved"]
+  n68["MRC-NO-SHARP-COXETER<br/>proved"]
   class n68 proved
-  n69["MRC-NEW17-SHARP-FOUR<br/>proved"]
+  n69["MRC-PROTECTED-ORDINARY-RANK<br/>proved"]
   class n69 proved
-  n70["MRC-ALL-PARAMETER-HYPERBOLIC-<br/>DOUBLE-COVERS<br/>proved"]
+  n70["MRC-NEW17-SHARP-FOUR<br/>proved"]
   class n70 proved
-  n71["MRC-REFLECTIVE-AUGMENTATION-<br/>GAP<br/>proved"]
+  n71["MRC-ALL-PARAMETER-HYPERBOLIC-<br/>DOUBLE-COVERS<br/>proved"]
   class n71 proved
-  n72["MRC-NEW17-FAMILY-COMPARISON<br/>proved"]
+  n72["MRC-REFLECTIVE-AUGMENTATION-<br/>GAP<br/>proved"]
   class n72 proved
-  n73["MRC-ORDINARY-RANK-FROM-<br/>HYPERBOLIC-SYMMETRY<br/>proved"]
+  n73["MRC-NEW17-FAMILY-COMPARISON<br/>proved"]
   class n73 proved
-  n74["MRC-COFINITE-PRIME-FAMILY-<br/>NONGRAPH<br/>proved<br/>OR routes"]
+  n74["MRC-ORDINARY-RANK-FROM-<br/>HYPERBOLIC-SYMMETRY<br/>proved"]
   class n74 proved
-  n75["MRC-PRIME-FAMILY-GEOMETRY-<br/>SCOPE<br/>proved"]
+  n75["MRC-COFINITE-PRIME-FAMILY-<br/>NONGRAPH<br/>proved<br/>OR routes"]
   class n75 proved
-  n76["MRC-TWO-CABLE-ACTUAL-GAP-AT-<br/>MOST-ONE<br/>proved"]
+  n76["MRC-PRIME-FAMILY-GEOMETRY-<br/>SCOPE<br/>proved"]
   class n76 proved
   n77["MRC-NEW17-GENERIC-KCH<br/>proved"]
   class n77 proved
@@ -8760,10 +8764,10 @@ flowchart LR
   class n79 proved
   n80["MRC-FINITE-COMPLEX-<br/>AUGMENTATION-DOMINATION<br/>proved"]
   class n80 proved
-  n17 --> r0
-  r0 --> n16
-  n16 --> r1
-  r1 --> n17
+  n21 --> r0
+  r0 --> n20
+  n20 --> r1
+  r1 --> n21
   r2{"AND<br/>DERIVE-JONES-BIGELOW-<br/>SPECIALIZED-WITNESS-POWERS<br/>+1 pinned source<br/>proved"}
   class r2 proved
   r2 --> n1
@@ -8774,253 +8778,253 @@ flowchart LR
   r4{"AND<br/>DERIVE-JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>+2 pinned sources<br/>proved"}
   class r4 proved
   r4 --> n4
-  r5{"AND<br/>DERIVE-JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>+1 pinned source<br/>proved"}
+  r5{"AND<br/>DERIVE-JONES-FORMAL-SPLITTING-<br/>LIMIT<br/>+1 pinned source<br/>proved"}
   class r5 proved
-  r5 --> n6
-  r6{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n6 --> r5
+  r5 --> n15
+  r6{"AND<br/>DERIVE-JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>+1 pinned source<br/>proved"}
   class r6 proved
-  r6 --> n3
-  r7{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
+  r6 --> n6
+  r7{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r7 proved
-  r7 --> n0
-  r8{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
+  r7 --> n3
+  r8{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
   class r8 proved
-  n2 --> r8
-  r8 --> n12
-  r9{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
+  r8 --> n0
+  r9{"AND<br/>DERIVE-JONES-GEOMETRIC-WATSON-<br/>SPAN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r9 proved
-  n2 --> r9
-  n5 --> r9
-  r9 --> n14
-  r10{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
+  r9 --> n17
+  r10{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
   class r10 proved
-  r10 --> n2
-  r11{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
+  n2 --> r10
+  r10 --> n12
+  r11{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
   class r11 proved
-  r11 --> n5
-  r12{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
+  n2 --> r11
+  n5 --> r11
+  r11 --> n14
+  r12{"AND<br/>DERIVE-JONES-SPLIT-COMPONENT-<br/>RANKS<br/>+1 omitted proof premise<br/>proved"}
   class r12 proved
-  r12 --> n7
-  r13{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
+  r12 --> n18
+  r13{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
   class r13 proved
-  n6 --> r13
-  n7 --> r13
-  r13 --> n15
-  r14{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  r13 --> n2
+  r14{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
   class r14 proved
-  r14 --> n28
-  r15{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
+  r14 --> n5
+  r15{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
   class r15 proved
-  r15 --> n34
-  r16{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
+  r15 --> n7
+  r16{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
   class r16 proved
-  r16 --> n56
-  r17{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  n6 --> r16
+  n7 --> r16
+  r16 --> n19
+  r17{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>COMPONENTS<br/>+1 pinned source<br/>proved"}
   class r17 proved
-  r17 --> n29
-  r18{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  n6 --> r17
+  r17 --> n16
+  r18{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r18 proved
-  r18 --> n30
-  r19{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
+  r18 --> n32
+  r19{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n70
-  r20{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
+  r19 --> n37
+  r20{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
   class r20 proved
-  r20 --> n54
-  r21{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r20 --> n57
+  r21{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r21 proved
-  r21 --> n74
-  r22{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
+  r21 --> n33
+  r22{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r22 proved
-  r22 --> n74
-  r23{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r22 --> n34
+  r23{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
   class r23 proved
-  r23 --> n37
-  r24{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r23 --> n71
+  r24{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
   class r24 proved
-  n16 --> r24
-  r24 --> n43
-  r25{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
+  r24 --> n55
+  r25{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r25 proved
-  r25 --> n27
-  r26{"AND<br/>MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  r25 --> n75
+  r26{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
   class r26 proved
-  r26 --> n53
-  r27{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>AFFINE-COVER-REALIZATION<br/>+1 omitted proof premise<br/>proved"}
+  r26 --> n75
+  r27{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r27 proved
-  r27 --> n26
-  r28{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-AUGMENTATION-<br/>DOMINATION<br/>+8 omitted proof premises<br/>proved"}
+  r27 --> n40
+  r28{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r28 proved
-  r28 --> n80
-  r29{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-REFLECTION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
+  n20 --> r28
+  r28 --> n46
+  r29{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
   class r29 proved
-  r29 --> n58
-  r30{"AND<br/>SOURCE-ROUTE-MRC-FINITE-THREE-<br/>DIMENSIONAL-LIFTS<br/>+5 omitted proof premises<br/>proved"}
+  r29 --> n31
+  r30{"AND<br/>MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r30 proved
-  r30 --> n57
-  r31{"AND<br/>SOURCE-ROUTE-MRC-FISHNET-AND-<br/>PLAT-SCOPE<br/>+3 omitted proof premises<br/>proved"}
+  r30 --> n54
+  r31{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>AFFINE-COVER-REALIZATION<br/>+1 omitted proof premise<br/>proved"}
   class r31 proved
-  r31 --> n62
-  r32{"AND<br/>SOURCE-ROUTE-MRC-GENERAL-<br/>COVER-BOUNDS<br/>+1 omitted proof premise<br/>proved"}
+  r31 --> n30
+  r32{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-AUGMENTATION-<br/>DOMINATION<br/>+8 omitted proof premises<br/>proved"}
   class r32 proved
-  r32 --> n18
-  r33{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
+  r32 --> n80
+  r33{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-REFLECTION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
   class r33 proved
-  r33 --> n78
-  r34{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>SIXTEEN<br/>+8 omitted proof premises<br/>proved"}
+  r33 --> n59
+  r34{"AND<br/>SOURCE-ROUTE-MRC-FINITE-THREE-<br/>DIMENSIONAL-LIFTS<br/>+5 omitted proof premises<br/>proved"}
   class r34 proved
-  r34 --> n79
-  r35{"AND<br/>SOURCE-ROUTE-MRC-HERMITIAN-<br/>REFLECTION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
+  r34 --> n58
+  r35{"AND<br/>SOURCE-ROUTE-MRC-FISHNET-AND-<br/>PLAT-SCOPE<br/>+3 omitted proof premises<br/>proved"}
   class r35 proved
-  r35 --> n23
-  r36{"AND<br/>SOURCE-ROUTE-MRC-HIGHER-FACE-<br/>RATIONAL-ORIGINS<br/>+2 omitted proof premises<br/>proved"}
+  r35 --> n63
+  r36{"AND<br/>SOURCE-ROUTE-MRC-GENERAL-<br/>COVER-BOUNDS<br/>+1 omitted proof premise<br/>proved"}
   class r36 proved
-  r36 --> n47
-  r37{"AND<br/>SOURCE-ROUTE-MRC-<br/>INTEGRAL-A8-FOX-IDEAL<br/>+4 omitted proof premises<br/>proved"}
+  r36 --> n22
+  r37{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
   class r37 proved
-  r37 --> n49
-  r38{"AND<br/>DERIVE-MRC-INTERLEAVED-PLAT-<br/>BRIDGE-BENCHMARK<br/>+2 pinned sources<br/>proved"}
+  r37 --> n78
+  r38{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>SIXTEEN<br/>+8 omitted proof premises<br/>proved"}
   class r38 proved
-  r38 --> n8
-  r39{"AND<br/>MRC-INTERLEAVED-PLAT-PERIODIC-<br/>VARIANTS-PROOF<br/>+2 pinned sources<br/>proved"}
+  r38 --> n79
+  r39{"AND<br/>SOURCE-ROUTE-MRC-HERMITIAN-<br/>REFLECTION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
   class r39 proved
-  n10 --> r39
-  r39 --> n19
-  r40{"AND<br/>MRC-INTERLEAVED-PLAT-SHARP-<br/>FOUR-PROOF<br/>+1 pinned source<br/>proved"}
+  r39 --> n27
+  r40{"AND<br/>SOURCE-ROUTE-MRC-HIGHER-FACE-<br/>RATIONAL-ORIGINS<br/>+2 omitted proof premises<br/>proved"}
   class r40 proved
-  r40 --> n10
-  r41{"AND<br/>SOURCE-ROUTE-MRC-INVOLUTORY-<br/>KCH-OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
+  r40 --> n50
+  r41{"AND<br/>SOURCE-ROUTE-MRC-<br/>INTEGRAL-A8-FOX-IDEAL<br/>+4 omitted proof premises<br/>proved"}
   class r41 proved
-  r41 --> n45
-  r42{"AND<br/>DERIVE-MRC-LINK-PARTIAL-<br/>BRANCH-COVER-BOUNDS<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r41 --> n52
+  r42{"AND<br/>DERIVE-MRC-INTERLEAVED-PLAT-<br/>BRIDGE-BENCHMARK<br/>+2 pinned sources<br/>proved"}
   class r42 proved
-  r42 --> n9
-  r43{"AND<br/>DERIVE-MRC-MULTIPLE-PROTECTED-<br/>KNOTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r42 --> n8
+  r43{"AND<br/>MRC-INTERLEAVED-PLAT-PERIODIC-<br/>VARIANTS-PROOF<br/>+2 pinned sources<br/>proved"}
   class r43 proved
-  r43 --> n48
-  r44{"AND<br/>SOURCE-ROUTE-MRC-NAMED-<br/>EXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
+  n10 --> r43
+  r43 --> n23
+  r44{"AND<br/>MRC-INTERLEAVED-PLAT-SHARP-<br/>FOUR-PROOF<br/>+1 pinned source<br/>proved"}
   class r44 proved
-  r44 --> n22
-  r45{"AND<br/>SOURCE-ROUTE-MRC-NEW17-FAMILY-<br/>COMPARISON<br/>+8 omitted proof premises<br/>proved"}
+  r44 --> n10
+  r45{"AND<br/>SOURCE-ROUTE-MRC-INVOLUTORY-<br/>KCH-OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
   class r45 proved
-  r45 --> n72
-  r46{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-GENERIC-KCH<br/>+12 omitted proof premises<br/>proved"}
+  r45 --> n48
+  r46{"AND<br/>DERIVE-MRC-LINK-PARTIAL-<br/>BRANCH-COVER-BOUNDS<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r46 proved
-  r46 --> n77
-  r47{"AND<br/>SOURCE-ROUTE-MRC-NEW17-SHARP-<br/>FOUR<br/>+6 omitted proof premises<br/>proved"}
+  r46 --> n9
+  r47{"AND<br/>DERIVE-MRC-MULTIPLE-PROTECTED-<br/>KNOTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r47 proved
-  r47 --> n69
-  r48{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-UNIVERSAL-REFLECTION<br/>+5 omitted proof premises<br/>proved"}
+  r47 --> n51
+  r48{"AND<br/>SOURCE-ROUTE-MRC-NAMED-<br/>EXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r48 proved
-  r48 --> n38
-  r49{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>COXETER<br/>+2 omitted proof premises<br/>proved"}
+  r48 --> n26
+  r49{"AND<br/>SOURCE-ROUTE-MRC-NEW17-FAMILY-<br/>COMPARISON<br/>+8 omitted proof premises<br/>proved"}
   class r49 proved
-  r49 --> n67
-  r50{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>FINITE-COXETER<br/>+2 omitted proof premises<br/>proved"}
+  r49 --> n73
+  r50{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-GENERIC-KCH<br/>+12 omitted proof premises<br/>proved"}
   class r50 proved
-  r50 --> n59
-  r51{"AND<br/>SOURCE-ROUTE-MRC-NORMALIZED-<br/>COVER-ADDITIVITY<br/>+2 omitted proof premises<br/>proved"}
+  r50 --> n77
+  r51{"AND<br/>SOURCE-ROUTE-MRC-NEW17-SHARP-<br/>FOUR<br/>+6 omitted proof premises<br/>proved"}
   class r51 proved
-  r51 --> n60
-  r52{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-FROM-HYPERBOLIC-SYMMETRY<br/>+9 omitted proof premises<br/>proved"}
+  r51 --> n70
+  r52{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-UNIVERSAL-REFLECTION<br/>+5 omitted proof premises<br/>proved"}
   class r52 proved
-  r52 --> n73
-  r53{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-THREE-UPPERS<br/>+2 omitted proof premises<br/>proved"}
+  r52 --> n41
+  r53{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>COXETER<br/>+2 omitted proof premises<br/>proved"}
   class r53 proved
-  r53 --> n61
-  r54{"AND<br/>SOURCE-ROUTE-MRC-PERIODIC-<br/>FAMILIES<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r53 --> n68
+  r54{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>FINITE-COXETER<br/>+2 omitted proof premises<br/>proved"}
   class r54 proved
-  r54 --> n21
-  r55{"AND<br/>SOURCE-ROUTE-MRC-PRIME-FAMILY-<br/>GEOMETRY-SCOPE<br/>+16 omitted proof premises<br/>proved"}
+  r54 --> n60
+  r55{"AND<br/>SOURCE-ROUTE-MRC-NORMALIZED-<br/>COVER-ADDITIVITY<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
-  r55 --> n75
-  r56{"AND<br/>DERIVE-MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
+  r55 --> n61
+  r56{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-FROM-HYPERBOLIC-SYMMETRY<br/>+9 omitted proof premises<br/>proved"}
   class r56 proved
-  r56 --> n33
-  r57{"AND<br/>SOURCE-ROUTE-MRC-PRIME-GAP-<br/>FAMILY<br/>+11 omitted proof premises<br/>proved"}
+  r56 --> n74
+  r57{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-THREE-UPPERS<br/>+2 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n55
-  r58{"AND<br/>DERIVE-MRC-PROTECTED-<br/>ALEXANDER-CEILING<br/>+2 omitted proof premises<br/>proved"}
+  r57 --> n62
+  r58{"AND<br/>SOURCE-ROUTE-MRC-PERIODIC-<br/>FAMILIES<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r58 proved
-  n48 --> r58
-  n51 --> r58
-  r58 --> n65
-  r59{"AND<br/>MRC-PROTECTED-ALTERNATING-<br/>SPHERE-COVER-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r58 --> n25
+  r59{"AND<br/>SOURCE-ROUTE-MRC-PRIME-FAMILY-<br/>GEOMETRY-SCOPE<br/>+16 omitted proof premises<br/>proved"}
   class r59 proved
-  r59 --> n39
-  r60{"AND<br/>MRC-PROTECTED-CYCLIC-COVER-<br/>UPPER-PROOF<br/>+1 omitted proof premise<br/>proved"}
+  r59 --> n76
+  r60{"AND<br/>DERIVE-MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
   class r60 proved
-  n41 --> r60
-  r60 --> n50
-  r61{"AND<br/>MRC-PROTECTED-GENUS-AND-<br/>CONCORDANCE-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r60 --> n36
+  r61{"AND<br/>SOURCE-ROUTE-MRC-PRIME-GAP-<br/>FAMILY<br/>+11 omitted proof premises<br/>proved"}
   class r61 proved
-  r61 --> n40
-  r62{"AND<br/>MRC-PROTECTED-MIXED-<br/>GENERATION-PROOF<br/>+2 omitted proof premises<br/>proved"}
+  r61 --> n56
+  r62{"AND<br/>DERIVE-MRC-PROTECTED-<br/>ALEXANDER-CEILING<br/>+3 omitted proof premises<br/>proved"}
   class r62 proved
-  r62 --> n41
-  r63{"AND<br/>MRC-PROTECTED-ORDINARY-RANK-<br/>PROOF<br/>+4 omitted proof premises<br/>proved"}
+  n51 --> r62
+  r62 --> n66
+  r63{"AND<br/>MRC-PROTECTED-ALTERNATING-<br/>SPHERE-COVER-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r63 proved
-  n41 --> r63
-  n53 --> r63
-  r63 --> n68
-  r64{"AND<br/>MRC-PROTECTED-PAIRWISE-<br/>DISTINCTNESS-PROOF<br/>+2 omitted proof premises<br/>proved"}
+  r63 --> n42
+  r64{"AND<br/>MRC-PROTECTED-CYCLIC-COVER-<br/>UPPER-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r64 proved
-  r64 --> n42
-  r65{"AND<br/>SOURCE-ROUTE-MRC-RANKONE-<br/>BINARY-BOUNDARY<br/>+2 omitted proof premises<br/>proved"}
+  n44 --> r64
+  r64 --> n53
+  r65{"AND<br/>MRC-PROTECTED-GENUS-AND-<br/>CONCORDANCE-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r65 proved
-  r65 --> n44
-  r66{"AND<br/>DERIVE-MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r65 --> n43
+  r66{"AND<br/>MRC-PROTECTED-MIXED-<br/>GENERATION-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r66 proved
-  r66 --> n64
-  r67{"AND<br/>SOURCE-ROUTE-MRC-RATIONAL-<br/>REPLACEMENT-TOPOLOGY<br/>+2 omitted proof premises<br/>proved"}
+  r66 --> n44
+  r67{"AND<br/>MRC-PROTECTED-ORDINARY-RANK-<br/>PROOF<br/>+4 omitted proof premises<br/>proved"}
   class r67 proved
-  r67 --> n35
-  r68{"AND<br/>SOURCE-ROUTE-MRC-REFLECTIVE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
+  n44 --> r67
+  n54 --> r67
+  r67 --> n69
+  r68{"AND<br/>MRC-PROTECTED-PAIRWISE-<br/>DISTINCTNESS-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r68 proved
-  r68 --> n71
-  r69{"AND<br/>SOURCE-ROUTE-MRC-RESTRICTED-<br/>QUOTIENT-CAPACITY<br/>+1 omitted proof premise<br/>proved"}
+  r68 --> n45
+  r69{"AND<br/>SOURCE-ROUTE-MRC-RANKONE-<br/>BINARY-BOUNDARY<br/>+2 omitted proof premises<br/>proved"}
   class r69 proved
-  r69 --> n24
-  r70{"AND<br/>SOURCE-ROUTE-MRC-SEED-COVER-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
+  r69 --> n47
+  r70{"AND<br/>DERIVE-MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r70 proved
-  r70 --> n20
-  r71{"AND<br/>SOURCE-ROUTE-MRC-SEVEN-SHEET-<br/>EXAMPLES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r70 --> n65
+  r71{"AND<br/>SOURCE-ROUTE-MRC-RATIONAL-<br/>REPLACEMENT-TOPOLOGY<br/>+2 omitted proof premises<br/>proved"}
   class r71 proved
-  r71 --> n46
-  r72{"AND<br/>SOURCE-ROUTE-MRC-<br/>SL3-PROJECTIVE-KNOWN-FAMILY<br/>+2 omitted proof premises<br/>proved"}
+  r71 --> n38
+  r72{"AND<br/>SOURCE-ROUTE-MRC-REFLECTIVE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n25
-  r73{"AND<br/>SOURCE-ROUTE-MRC-SYMMETRIC-<br/>AUGMENTATION-SCOPE<br/>+2 omitted proof premises<br/>proved"}
+  r72 --> n72
+  r73{"AND<br/>SOURCE-ROUTE-MRC-RESTRICTED-<br/>QUOTIENT-CAPACITY<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  r73 --> n66
-  r74{"AND<br/>DERIVE-MRC-T51921-EXACT-FIVE-<br/>FROM-FIXED-SPACE<br/>+1 pinned source<br/>proved"}
+  r73 --> n28
+  r74{"AND<br/>SOURCE-ROUTE-MRC-SEED-COVER-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
   class r74 proved
-  r74 --> n11
-  r75{"AND<br/>SOURCE-ROUTE-MRC-TERNARY-<br/>AFFINE-QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r74 --> n24
+  r75{"AND<br/>SOURCE-ROUTE-MRC-SEVEN-SHEET-<br/>EXAMPLES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r75 proved
-  r75 --> n36
-  r76{"AND<br/>SOURCE-ROUTE-MRC-TWIST-<br/>METABELIAN-TWO-GENERATOR-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r75 --> n49
+  r76{"AND<br/>SOURCE-ROUTE-MRC-<br/>SL3-PROJECTIVE-KNOWN-FAMILY<br/>+2 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n32
-  r77{"AND<br/>SOURCE-ROUTE-MRC-TWISTED-<br/>FAMILY-SCOPE<br/>+1 omitted proof premise<br/>proved"}
+  r76 --> n29
+  r77{"AND<br/>SOURCE-ROUTE-MRC-SYMMETRIC-<br/>AUGMENTATION-SCOPE<br/>+2 omitted proof premises<br/>proved"}
   class r77 proved
-  r77 --> n63
-  r78{"AND<br/>DERIVE-MRC-TWO-CABLE-ACTUAL-<br/>GAP-AT-MOST-ONE<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r77 --> n67
+  r78{"AND<br/>DERIVE-MRC-T51921-EXACT-FIVE-<br/>FROM-FIXED-SPACE<br/>+1 pinned source<br/>proved"}
   class r78 proved
-  r78 --> n76
-  r79{"AND<br/>DERIVE-MRC-TWO-SIDED-<br/>PROTECTED-DEFECTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r78 --> n11
+  r79{"AND<br/>SOURCE-ROUTE-MRC-TERNARY-<br/>AFFINE-QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r79 proved
-  n48 --> r79
-  r79 --> n51
-  r80{"AND<br/>DERIVE-MRC-UNBOUNDED-PRIME-<br/>AUGMENTATION-GAP-FAMILIES<br/>+4 omitted proof premises<br/>proved"}
+  r79 --> n39
+  r80{"AND<br/>SOURCE-ROUTE-MRC-TWIST-<br/>METABELIAN-TWO-GENERATOR-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n52
-  r81{"AND<br/>SOURCE-ROUTE-MRC-UNIFORM-FOX-<br/>IDEAL-MODEL-BARRIERS<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r80 --> n35
+  r81{"AND<br/>SOURCE-ROUTE-MRC-TWISTED-<br/>FAMILY-SCOPE<br/>+1 omitted proof premise<br/>proved"}
   class r81 proved
-  r81 --> n31
+  r81 --> n64
   r82{"AND<br/>DERIVE-MRC-EXACT-STABILIZER-<br/>MOBILE-DECOMPOSITION<br/>+1 pinned source<br/>proved"}
   class r82 proved
-  r82 --> n17
+  r82 --> n21
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -9029,7 +9033,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 81 statements and 83 routes (775 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 81 statements and 83 routes (782 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

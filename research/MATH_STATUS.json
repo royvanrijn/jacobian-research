@@ -98520,6 +98520,78 @@
           "graph_scope_note": "For preferred T,U over F₂ the signed slopes add and the Watson ranks add with correction four times the sum over special pairs of the smaller half-length. Reflection doubling gives rank at least 4R, and at least 6R+8 when R>0 and S=0."
         },
         {
+          "id": "JONES-GEOMETRIC-WATSON-SPAN",
+          "title": "Geometric lower bound on the support of zero Watson Euler polynomial",
+          "state": "proved",
+          "scope": "For a preferred strong inversion quotient with nonzero Watson invariant over F₂ and identically zero integer graded Euler polynomial, the span of occupied Jones degrees q/2 before cancellation is at least five. This excludes the formal rank-eight Y₁ support in all relative shifts.",
+          "canonical_source": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal splitting and idempotent argument with arbitrary special lengths and grading shifts. Realization at larger span remains open.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a preferred strong inversion quotient with nonzero Watson invariant over F₂ and identically zero integer graded Euler polynomial, the span of occupied Jones degrees q/2 before cancellation is at least five. This excludes the formal rank-eight Y₁ support in all relative shifts."
+        },
+        {
+          "id": "JONES-SPLIT-COMPONENT-RANKS",
+          "title": "Component ranks of the zero-surgery link in the zero Euler case",
+          "state": "proved",
+          "scope": "For a preferred quotient with S=0, the product of the mod-two reduced Khovanov ranks of the two zero-surgery branch components is at most 1+2N−m, with N the number of reduced specials and m the number of length two.",
+          "canonical_source": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal calculation using the two straight endpoint projections and the leading term of the split cycle obstruction.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a preferred quotient with S=0, the product of the mod-two reduced Khovanov ranks of the two zero-surgery branch components is at most 1+2N−m, with N the number of reduced specials and m the number of length two."
+        },
+        {
+          "id": "JONES-WATSON-MODEL-COMPONENTS",
+          "title": "Necessary component knots for the longer Watson cancellation models",
+          "state": "proved",
+          "scope": "If the preferred quotient has the full Bar–Natan complex Yₙ up to overall shift, n≥2, exactly one zero-surgery branch component is unknotted. The other has reduced mod-two rank seven or nine for n=2,3 and nine for n≥4.",
+          "canonical_source": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Applies to the specified complexes, not to all spaces with the same stable polynomial. No realization is claimed.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "If the preferred quotient has the full Bar–Natan complex Yₙ up to overall shift, n≥2, exactly one zero-surgery branch component is unknotted. The other has reduced mod-two rank seven or nine for n=2,3 and nine for n≥4."
+        },
+        {
+          "id": "JONES-FORMAL-SPLITTING-LIMIT",
+          "title": "A formal splitting deformation for every longer model",
+          "state": "proved",
+          "scope": "For every n≥2 the formal Bar–Natan complex Yₙ admits a reverse-degree deformation with the required curvature and a formal split limit of nine straight vertices after setting G=0.",
+          "canonical_source": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal path calculation. This does not realize the split grading distribution by knots or give a tangle diagram.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every n≥2 the formal Bar–Natan complex Yₙ admits a reverse-degree deformation with the required curvature and a formal split limit of nine straight vertices after setting G=0."
+        },
+        {
           "id": "JONES-EKT-BAND-EXCLUSION",
           "title": "Homology obstruction to unknot bands in the EKT families",
           "state": "proved",
@@ -390462,6 +390534,57 @@
         ]
       },
       {
+        "id": "JONES-CURVED-SPLITTING",
+        "kind": "source",
+        "title": "Curved reverse-saddle deformation on a minimal tangle complex",
+        "scope": "A preferred quotient diagram induces a deformation of its minimal Bar–Natan model with square D at the cap vertex. At G=0 the split limit has zero differential on straight vertices with multiplicities from the two component knots.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+            "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+            "locator": "From an actual diagram to a curved differential and The split limit and a second-order obstruction"
+          }
+        ]
+      },
+      {
+        "id": "JONES-SPLIT-CYCLE-OBSTRUCTION",
+        "kind": "source",
+        "title": "Lifting scalar cycles after splitting",
+        "scope": "The straight scalar differential C satisfies Q(ker C) contained in im C, where Q=V+W+bHa includes the two-step correction through the cap vertex. Its term of greatest possible homological increase counts the length-two specials.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+            "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+            "locator": "The split limit and a second-order obstruction and Reading the obstruction from reduced curves"
+          }
+        ]
+      },
+      {
+        "id": "JONES-STRAIGHT-IDEMPOTENT-RANK",
+        "kind": "source",
+        "title": "Straight idempotent at G=1",
+        "scope": "The ordinary differential specialized to s=0 and D at the straight vertex equal to one has one-dimensional homology for a two-strand preferred quotient.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+            "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+            "locator": "The ordinary differential forces incompatible degrees, idempotent colourings"
+          }
+        ]
+      },
+      {
         "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
         "kind": "claim",
         "title": "Counterexample to exceptional clasp collapse",
@@ -495497,6 +495620,11 @@
             "path": "jones-unknot/ZERO_WATSON_EULER.md",
             "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
             "locator": "What remains open"
+          },
+          {
+            "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+            "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+            "locator": "Remaining geometric question"
           }
         ],
         "gap_kind": "mathematical",
@@ -714261,6 +714389,82 @@
           "path": "jones-unknot/ZERO_WATSON_EULER.md",
           "sha256": "7e909abafc6a8f8b24102621be04523fcd38bd1caf3eb7ee53d04cc923a599a6",
           "locator": "Exact growth under concatenation, equations (5) and (6), using the end-column homotopy from Formal cancellation before geometric realization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-SPLIT-CYCLE-OBSTRUCTION",
+        "premises": [
+          "JONES-CURVED-SPLITTING",
+          "JONES-VERTICAL-SPECIAL-PAIRING",
+          "JONES-STABLE-EULER-FORMULA"
+        ],
+        "conclusion": "JONES-SPLIT-CYCLE-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "locator": "The split limit and a second-order obstruction, equations (2) to (4) and Reading the obstruction from reduced curves"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-GEOMETRIC-WATSON-SPAN",
+        "premises": [
+          "JONES-SPLIT-CYCLE-OBSTRUCTION",
+          "JONES-STRAIGHT-IDEMPOTENT-RANK",
+          "JONES-VERTICAL-SPECIAL-PAIRING"
+        ],
+        "conclusion": "JONES-GEOMETRIC-WATSON-SPAN",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "locator": "Excluding all stable spans at most four, equation (5) and the two parity progressions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-SPLIT-COMPONENT-RANKS",
+        "premises": [
+          "JONES-SPLIT-CYCLE-OBSTRUCTION"
+        ],
+        "conclusion": "JONES-SPLIT-COMPONENT-RANKS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "locator": "Reading the obstruction from reduced curves, straight vertex count and leading rank"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-WATSON-MODEL-COMPONENTS",
+        "premises": [
+          "JONES-CURVED-SPLITTING",
+          "JONES-FORMAL-WATSON-CANCELLATION"
+        ],
+        "conclusion": "JONES-WATSON-MODEL-COMPONENTS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "locator": "Testing the longer formal models, scalar degrees and factorization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FORMAL-SPLITTING-LIMIT",
+        "premises": [
+          "JONES-FORMAL-WATSON-CANCELLATION",
+          "JONES-CURVED-SPLITTING"
+        ],
+        "conclusion": "JONES-FORMAL-SPLITTING-LIMIT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "locator": "Why the deformation by itself does not finish the problem, explicit maps and contraction"
         },
         "dependency_coverage": "partial"
       },
@@ -939644,6 +939848,15 @@
                 "JONES-WATSON-CANCELLATION-BOUNDS",
                 "JONES-WATSON-CONCATENATION"
               ]
+            },
+            {
+              "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+              "locator": "Geometric restrictions, reduced rational and vertical special components",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-GEOMETRIC-WATSON-SPAN",
+                "JONES-SPLIT-COMPONENT-RANKS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -939782,7 +939995,7 @@
           "id": "REF-JONES-KWZ-MUTATION",
           "title": "On mutation invariance in Khovanov homology",
           "title_status": "source_title",
-          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:2602.23442v1, §§2.1–2.3 and 2.7–2.8, Corollary 3.7, Lemma 3.9, Proposition 3.10, Definitions 3.12 and 3.14, Remark 3.13, Corollary 3.16, Theorems 3.17 and 4.2.",
+          "citation": "Artem Kotelskiy, Liam Watson and Claudius Zibrowius, arXiv:2602.23442v1, §§2.1–2.3 and 2.7–2.8, Corollary 3.7, Lemma 3.9, Proposition 3.10, Definitions 3.12 and 3.14, Remark 3.13, Corollary 3.16, Theorems 3.17 and 4.2 and §6, Lemma 6.2 and proof of Proposition 3.24.",
           "urls": [
             "https://arxiv.org/pdf/2602.23442",
             "https://arxiv.org/pdf/2602.23442#page=7",
@@ -939806,10 +940019,93 @@
                 "JONES-WATSON-CONCATENATION",
                 "JONES-WATSON-MATRIX-CHECKS"
               ]
+            },
+            {
+              "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+              "locator": "From an actual diagram to a curved differential, the path algebra and the two-vertex cone. Reading the obstruction from reduced curves and The ordinary differential forces incompatible degrees",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-CURVED-SPLITTING",
+                "JONES-STRAIGHT-IDEMPOTENT-RANK",
+                "JONES-SPLIT-CYCLE-OBSTRUCTION",
+                "JONES-FORMAL-SPLITTING-LIMIT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the algebra, graded cone convention and special row diagram, the two-complex pairing including its rank factor, mirror and twist actions, rational components and the half-turn signs in characteristic two."
+          "verification_basis": "Read the algebra, graded cone convention and special row diagram, the two-complex pairing including its rank factor, mirror and twist actions, rational components and the half-turn signs in characteristic two. Checked the marked endpoint dot and neck cutting with the parameter G still present."
+        },
+        {
+          "id": "REF-JONES-BATSON-SEED",
+          "title": "A link splitting spectral sequence in Khovanov homology",
+          "title_status": "source_title",
+          "citation": "Joshua Batson and Cotton Seed, arXiv:1303.6240v1, §2.",
+          "urls": [
+            "https://arxiv.org/pdf/1303.6240"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+              "locator": "From an actual diagram to a curved differential, mixed crossings",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-CURVED-SPLITTING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the reverse-saddle differential and grading shifts. The extension to the marked tangle with G retained is derived directly."
+        },
+        {
+          "id": "REF-JONES-GUJRAL-LEVINE",
+          "title": "Khovanov homology and cobordisms between split links",
+          "title_status": "source_title",
+          "citation": "Onkar Singh Gujral and Adam Simon Levine, arXiv:2009.03406v2, §§3.1–3.4, Theorem 4.1, Lemma 6.2 and Remark 6.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2009.03406"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+              "locator": "From an actual diagram to a curved differential and The split limit and a second-order obstruction",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-CURVED-SPLITTING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the local tangle construction, curvature, Reidemeister homotopies and invertible-weight crossing changes. The split equivalence is used at G=0."
+        },
+        {
+          "id": "REF-JONES-KRONHEIMER-MROWKA",
+          "title": "Khovanov homology is an unknot-detector",
+          "title_status": "source_title",
+          "citation": "Peter B. Kronheimer and Tomasz S. Mrowka, arXiv:1005.4346, Corollary 1.3, Proposition 1.4 and intervening argument.",
+          "urls": [
+            "https://arxiv.org/pdf/1005.4346"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+              "locator": "Testing the longer formal models, rank-one component",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-WATSON-MODEL-COMPONENTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the rational rank implication for nontrivial knots and applied the universal coefficient inequality."
         },
         {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
@@ -1212698,6 +1212994,25 @@
             "JONES-KNOT-FILLING-MATCHING",
             "JONES-DOUBLE-RANK-IDENTITY",
             "JONES-WATSON-MATRIX-CHECKS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/GEOMETRIC_SPLITTING.md",
+          "sha256": "140197c44f45a83e2fe1eddfb2a40d7c93b9634a948c6f97e98d03b5d30ec24c",
+          "role": "proof",
+          "explanation": "Splitting deformation, support and component restrictions for zero Watson Euler polynomial, and formal examples satisfying the deformation test.",
+          "claims": [
+            "JONES-GEOMETRIC-WATSON-SPAN",
+            "JONES-SPLIT-COMPONENT-RANKS",
+            "JONES-WATSON-MODEL-COMPONENTS",
+            "JONES-FORMAL-SPLITTING-LIMIT",
+            "JONES-CURVED-SPLITTING",
+            "JONES-SPLIT-CYCLE-OBSTRUCTION",
+            "JONES-STRAIGHT-IDEMPOTENT-RANK"
           ],
           "dependencies": [],
           "gaps": [

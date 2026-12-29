@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11432/11432 documents; 12887 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11433/11433 documents; 12887 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -8201,6 +8201,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md) | proof | 0 | JONES-UNKNOT-BAND-SKEIN-TRANSFER, JONES-EKT-HOPF-CLASP-HOMOLOGY, JONES-EKT-BAND-EXCLUSION, JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, GAP-JONES-NONSPLIT-UNKNOT-BAND, GAP-JONES-UNKNOTTING-NUMBER-ONE | Band-to-skein reduction, homology formulas, and exact family exclusion. |
 | [jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) | proof | 0 | JONES-FOUR-BRAID-TWIST-EXCLUSION, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS, JONES-EVEN-TWIST-TRACE-QUADRATIC, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace reduction, exact family coverage and the specialized witness exclusion. |
 | [jones-unknot/FOUR_BRAID_WRITHE_FIVE.md](jones-unknot/FOUR_BRAID_WRITHE_FIVE.md) | proof | 0 | JONES-FOUR-BRAID-WRITHE-FIVE, JONES-FIFTH-HEIGHT-REDUCTION, JONES-FIFTH-ORBIT-SEARCH, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace target, finite stabilizer, displacement bound and coverage of the writhe congruence class. |
+| [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md) | proof | 0 | JONES-GEOMETRIC-WATSON-SPAN, JONES-SPLIT-COMPONENT-RANKS, JONES-WATSON-MODEL-COMPONENTS, JONES-FORMAL-SPLITTING-LIMIT, JONES-CURVED-SPLITTING, JONES-SPLIT-CYCLE-OBSTRUCTION, JONES-STRAIGHT-IDEMPOTENT-RANK, GAP-JONES-ZERO-WATSON-EULER | Splitting deformation, support and component restrictions for zero Watson Euler polynomial, and formal examples satisfying the deformation test. |
 | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md) | proof | 0 | JONES-STRONG-INVERSION-CRITERION, JONES-NEIGHBOR-CASSON-JET, JONES-STABLE-EULER-FORMULA, JONES-STABLE-RANK-OBSTRUCTION, JONES-PRIME-LIFTS-THROUGH-NINE, JONES-PRIME-LIFT-GRIDS, GAP-JONES-STRONG-INVERSION-REALIZATION | Surgery and stable Euler criterion, rank and product obstructions and a search of prime lifts through nine crossings. |
 | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md) | proof | 0 | JONES-REFLECTION-ZERO-EULER, JONES-WATSON-CANCELLATION-BOUNDS, JONES-FORMAL-WATSON-CANCELLATION, JONES-WATSON-CONCATENATION, JONES-VERTICAL-SPECIAL-PAIRING, JONES-KNOT-FILLING-MATCHING, JONES-DOUBLE-RANK-IDENTITY, JONES-WATSON-MATRIX-CHECKS, GAP-JONES-ZERO-WATSON-EULER | Reflection equivalence, matching bounds, formal complexes and a rank formula for horizontal concatenation. |
 | [jones-unknot/jones_fifth_orbits.cpp](jones-unknot/jones_fifth_orbits.cpp) | evidence | 0 | JONES-FIFTH-ORBIT-SEARCH | Exact orbit traversal, folded reductions and determinant-one trace tests in both directions. |
