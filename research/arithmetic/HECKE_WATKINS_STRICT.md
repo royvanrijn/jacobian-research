@@ -1139,7 +1139,11 @@ nonsplit multiplicative reduction at two with even depth
 requires an odd bad prime. For cyclic cubic use the
 [cyclic theorem](HECKE_WATKINS_QUATERNIONIC.md), with at least
 one ramified prime. Kummer theory gives the rank inequality.
-In the intransitive case use Tang v1 Theorem 1.1 as stated above.
+For rational two-torsion the [squarefree two-isogeny
+bound](HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion) gives
+the Selmer dimension less the rational two-torsion dimension
+at squarefree conductor. At nonsquarefree conductor use Tang v1
+Theorem 1.1 as stated above.
 \(\square\)
 
 Independent verification should test the trace normalization

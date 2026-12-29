@@ -15,17 +15,15 @@ parametrisation from \(X_0(N)\). For \(E(\mathbb Q)[2]=0\) we obtain
 \]
 where \(\nu=1\) if reduction at 2 is nonsplit multiplicative **and**
 \(v_2(\Delta_{\min})\) is even, and \(\nu=0\) otherwise. In the exceptional
-case there is at least one odd bad prime. We make no Selmer assertion
-in the rational two-torsion branch.
+case there is at least one odd bad prime. With rational two-torsion we obtain the Selmer bound after
+subtracting the dimension of that torsion, by the separate
+[argument below](#rational-two-torsion).
 
-This is an internal proof. For rational two-torsion we use precisely
-[Qiyue Tang, v1, Proposition 4.6](https://hexagonmath.org/pdf/2611.00285v1#page=20),
-including its optimal-quotient reduction in Lemma 1.2. For the irreducible
-branch we use the results of
+This is an internal proof. For the irreducible branch we use the results of
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)
 (FM) specified here and in the
 [odd-conductor theorem](HECKE_WATKINS_RAMIFIED_TWO.md#statement).
-These preprint results are inputs. There is no independent verification
+These FM results are inputs. There is no independent verification
 of this argument or of the imported proofs here.
 
 [Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf)
@@ -69,11 +67,11 @@ by odd degree. Each quadratic field has class number one by Minkowski
 (the ideal class bound is less than two). Class field theory excludes
 this extension. \(\square\)
 
-For nonzero rational two-torsion Tang's squarefree proposition gives
-the stated rank divisibility for every map. In particular his proof
-uses the rank bound of Lemma 3.4, the vanishing in (3.8) for an optimal
-target when \(2\parallel N\), and Lemmas 4.2–5 for the odd equality
-case. None of the additive cases of that preprint is needed.
+For nonzero rational two-torsion use the [squarefree Selmer
+bound](#rational-two-torsion) and Kummer theory. Compare
+[Tang v1, Lemma 1.2 and Proposition 4.6](https://hexagonmath.org/pdf/2611.00285v1#page=20),
+which give the rank statement for every parametrization. The
+argument here also treats the last Selmer dimension in rank zero.
 
 Otherwise the lemma applies. For odd \(N\) apply the odd-conductor
 theorem. In all cases a map to \(E\), after translation, factors
@@ -630,6 +628,64 @@ Thus the rank divisibility uses only the surjection onto \(B\),
 even without (4). Adding the odd factors in (5) gives
 (2), since \(2+3(a-1)-2a+m=m+a-1\). This proves both the
 even-conductor theorem and semistable divisibility. \(\square\)
+
+## Rational two-torsion
+
+**Theorem (Squarefree two-isogeny bound).**
+
+Let \(E/\mathbb Q\) have squarefree conductor \(N\) and a rational
+point of order two. Write \(n=\omega(N)\) and
+\(u=\dim_{\mathbb F_2}\operatorname{Sel}_2(E)-\dim_{\mathbb F_2}E(\mathbb Q)[2]\).
+Then
+\[
+ u\le n-1,\qquad v_2(m_E)\ge\max(n-2,u).
+\]
+
+The full proof is [Theorem 14.2 in the paper](../../unpublished/watkins/main.tex).
+It adapts the isogeny descent and common translation kernel in
+[Tang §§2–4](https://hexagonmath.org/pdf/2611.00285v1).
+The squarefree rank result there uses positive rank to kill the
+Fricke translation. Here it can be nonzero. We use only the
+following implication. When the sign of the Fricke involution is
+positive, integration on its reversed path kills its translation.
+
+* At equality in descent every permissible prime generator on the
+  side unramified at two must be \(1\bmod4\). This holds for every
+  choice of rational kernel.
+* On an optimal target, the component calculation (Cpt) forces a
+  point reducing to the origin at two to be outside every bad identity
+  component. The lift through the dual isogeny uses the integral
+  parameter at the Tate cusp and the argument of §14.1 from
+  [Calegari–Dimitrov–Tang, Theorem 1.0.1](https://arxiv.org/abs/2109.09040v4).
+  The component inputs are [Katz–Mazur, §4.9, §8.11, Corollaries
+  10.13.12 and 12.6.2, Proposition 13.4.4 and Theorem 13.4.7](https://math.bu.edu/people/jsweinst/AWS/Files/KatzMazurArithmeticModuli.pdf).
+  Use full auxiliary level prime to the residue characteristic,
+  fixing the Weil pairing. Cartier duality identifies the
+  connected-subgroup generator on the ordinary fibre with the
+  Igusa generator. See also [Chi–Liu–Nie, §§4–5](https://arxiv.org/abs/2610.25672v1).
+* The restrictions of the prime coordinates to the positive
+  Atkin–Lehner subgroup distinguish the bad component maps when the
+  Fricke sign is negative. At most one bad prime can detect the
+  surviving translation. If that prime is two or \(3\bmod4\), omit
+  it from the quotient and the negative involution. The remaining
+  torsion translation has odd order.
+* On a quotient using primes \(1\bmod4\), a lift of a fixed point gives
+  an endomorphism squaring to \(-d\). Over \(\mathbb Q(i)\), the Weil
+  pairing gives determinant one on four-torsion after transport by
+  the level isogeny. Anticommuting with the endomorphism would give
+  determinant minus one. The residue field therefore contains
+  \(\sqrt{-d}\), so all fixed orbits are even. This gives the last
+  factor of two without a CM reciprocity computation.
+* An odd isogeny identifies two-Selmer groups. An even isogeny from
+  the optimal target pays for the step from \(n-2\) to \(n-1\).
+  The descent upper bound applies directly to the new target.
+
+The [finite checks](../../unpublished/watkins/verification/squarefree.py)
+compare 29,338 curves below conductor 30,000 with the proposed bound.
+The [484 records](../../unpublished/watkins/verification/squarefree.csv)
+have \(u=n-1\) strictly above rank. The [replay instructions](../../unpublished/watkins/README.md#squarefree-conductor-with-rational-two-torsion)
+distinguish the full data from this selection. The checks supply
+no premise of the theorem.
 
 ## Scope and remaining questions
 

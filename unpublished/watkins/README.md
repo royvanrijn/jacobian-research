@@ -2,7 +2,7 @@
 
 [Paper](watkins.pdf) · [LaTeX](main.tex) · [Review record](metadata.json) · [Table generator](verification/verify.py) · [Lean](lean/Watkins.lean)
 
-This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. Its rank corollary also uses [Tang, Theorem 1.1, v1](https://hexagonmath.org/pdf/2611.00285v1#page=1) for rational two-torsion. The mathematical review is incomplete. No external review or independent replay has been recorded.
+This is a draft with a proposed **conditional** proof of Watkins's divisibility for all elliptic curves over the rationals. The manuscript includes the transitive two-division argument. Its rank corollary also uses [Tang, Theorem 1.1, v1](https://hexagonmath.org/pdf/2611.00285v1#page=1) for rational two-torsion at nonsquarefree conductor. The mathematical review is incomplete. No external review or independent replay has been recorded.
 
 ## Comparison with Patrick Allen
 
@@ -68,6 +68,25 @@ python3 verification/types.py
 ~~~
 
 It computes signs on projective lines by the generator action, for both primitive quadratic characters modulo 8 and \(3\le j\le12\). The two counts are \(j-2\) and \(\max(0,j-4)\). This tests the diagonal convention at finite levels. The proof for all levels is the double-coset argument in the article.
+
+## Squarefree conductor with rational two-torsion
+
+Theorem 14.2 uses a different argument from the transitive case. Let \(u\) be the dimension of the two-Selmer group less the dimension of the rational two-torsion, and let \(n=\omega(N)\). Then
+\[
+  u\le n-1,\qquad v_2(m_E)\ge\max\{n-2,u\}.
+\]
+This adapts [Tang §§2–4](https://hexagonmath.org/pdf/2611.00285v1) to include the case \(u>0\) in rank zero. Compare [the component and fixed point arguments](../../research/arithmetic/HECKE_WATKINS_SEMISTABLE.md#rational-two-torsion). The proof uses the integral lifting argument in §14.1 and the ordinary and Igusa charts of Katz–Mazur. It does not invoke Tang's squarefree rank theorem.
+
+The [checker](verification/squarefree.py) takes minimal models from [484 selected records](verification/squarefree.csv) for the short offline replay. To regenerate the [full table](verification/squarefree.tex) use the same nine pinned Cremona files as in the main population test.
+
+~~~sh
+python3 -B verification/squarefree.py
+python3 -B verification/squarefree.py --ecdata CACHE --jobs 4
+~~~
+
+Both modes repeat the descents. The full command also checks the selection, full table and all input fields of the 484 records. The CSV gives LMFDB labels from the pinned data, coefficients, torsion order, rank and degree followed by the rational two-torsion dimension, \(u,n,v_2(m_E)\). These rows are separate from the direct API sample.
+
+Among 29,338 curves, 2,014 have \(u\) above rank. The 484 with \(u=n-1\) above rank consist of 415 in rank zero and 69 of positive rank. All 29,338 pass both inequalities, with 91 equalities in the degree bound. Every rational point of order two is tested for (Sq) when \(u=n-1\), giving 1,602 tests. For (Sq) the side unramified at two is the original curve's side precisely for a formal kernel. A bad odd prime is allowed on the original curve's side precisely when the chosen point reduces to the node. The four-torsion check exhausts the 96 invertible anticommuting pairs with first square \(-I\) modulo four.
 
 ## The six elliptic starting points
 
@@ -189,7 +208,7 @@ The first six fields are label, conductor, minimal Weierstrass coefficients, ran
 | `n` | Conductor exponent at two |
 | `g` | For transitive image and additive two, 1 split, 2 unramified quadratic, 4 ramified quadratic, 3 cyclic cubic, 6 symmetric. Zero elsewhere |
 | `e` | Defect for potentially good rows, with 2 also used for a twist to multiplicative reduction. Zero outside the local classification |
-| `s` | Binary Selmer dimension, or −1 when rational two-torsion is present and the descent is skipped |
+| `s` | Binary Selmer dimension, or −1 when rational two-torsion is present in this main file. The squarefree test computes the separate column \(u\) |
 | `w`, `v` | Number of prime divisors of the conductor and valuation of the modular degree at two |
 | `b`, `extra_two` | Odd contribution and \(\delta_2\), set to zero for the rank-only row |
 | `bound` | Refined lower bound for transitive image, rank otherwise |
@@ -203,7 +222,7 @@ SOURCE_DATE_EPOCH=1798416000 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonst
 sha256sum -c SHA256SUMS.txt
 ```
 
-The [thirty-three Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), five for (K), the inertia decomposition in Section 8, the determinant parity in Section 9, eight calculations in Section 10, eight in Section 11, two projector identities and the two final counts given their numerical premises.
+The [thirty-four Lean lemmas](lean/Watkins.lean) cover the square and rectangular determinant bounds, fixed-scheme restriction and the sum of two branches, the cone exponent, one step for (P), five for (K), the inertia decomposition in Section 8, the determinant parity in Section 9, eight calculations in Section 10, eight in Section 11, the four-torsion sign in Section 14, two projector identities and the two final counts given their numerical premises.
 
 For (P) Lean proves the kernel vanishes given the adjugate relations and the norm of the commutator. For (K) it checks the inertia identities and the vanishing of every triple product in the two-sided ideal given the generator and commutation hypotheses. The representation theory, identification of the spherical module and sharpness argument are outside those proofs.
 
@@ -217,6 +236,8 @@ For Section 11 Lean checks \(G^tJG=(\det G)J\) and \((\det G)H^tJ=JG\) for the s
 
 For Section 13 the two differences of parameters are assumed to form a regular sequence. Lean proves every anti-invariant vanishing on their common zero scheme is a difference. It then proves that two anti-invariants agreeing there add to a difference. The construction of the cover and the duality argument remain outside Lean.
 
+For Section 14 Lean rules out determinant one for an operator anticommuting with the companion matrix of \(X^2+1\) modulo four. The existence of the basis and the geometric Galois action are inputs.
+
 The proofs use Lean 4.34.1 and [mathlib revision d13f23b7](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612). From a built checkout of that mathlib revision run `lake env lean /absolute/path/to/Watkins.lean`. With this repository's prebuilt arithmetic dependencies, the tested command from the paper directory is
 
 ```sh
@@ -228,6 +249,6 @@ LEAN_PATH=$(printf '%s:' "$pkgs"/*/.lake/build/lib/lean) lean +leanprover/lean4:
 
 1. Check the use of [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf) in Section 11, especially Theorem 5.1 on closed trace images and the passage from (K) to the Iwahori coinvariants on the product of disks. Check descent at the changed primes and localization onto the dyadic marks in Lemma 11.2.
 2. Review the compact type and cycle arguments in Sections 6–10, the second integral division in Section 10, and the canonical class at the elliptic projector in Section 3.
-3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review Tang's input separately and arrange an independent replay of the finite comparison.
+3. Check adjoint vanishing at all modular points, the principal-series calculation, and the passage to the Néron lattice in Sections 12–13. Review (Cpt) and the exceptional prime in Theorem 14.2, check Tang's nonsquarefree input separately and arrange an independent replay of the finite comparison.
 
 The [strict deformation argument](../../research/arithmetic/HECKE_WATKINS_STRICT.md) and [cyclic calculation](../../research/arithmetic/HECKE_WATKINS_QUATERNIONIC.md) give the research context. The standalone article develops the common argument and retains the scalar depths in both counts. The [metadata](metadata.json) records the PDF-only reading and the limits of verification.

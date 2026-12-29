@@ -69142,7 +69142,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
-**Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
+**Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. The separate two-isogeny argument gives v₂(m_E)≥max(ω(N)−2,dim Sel₂(E)−dim E(Q)[2]) with rational two-torsion at squarefree conductor, including rank zero. These are internal deductions with preprint inputs.
 
 **Authored scope assessment:** At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 
@@ -69164,7 +69164,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using Tang v1 for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
+**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using Tang v1 for rational two-torsion at nonsquarefree conductor. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -116264,11 +116264,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the characteristic-two component argument of the October 2026 Fontaine–Mazur preprint and the completed forms support at one fixed tame level. The irreducible local calculation uses compact coinvariants. Internal proof only.
 
-### ARITH-HECKE-WATKINS-SEMISTABLE
+### ARITH-HECKE-WATKINS-SQUAREFREE-TORSION
 
-[Watkins’s rank divisibility for all semistable elliptic curves over Q with the stated preprint inputs](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+[A two-Selmer bound at squarefree conductor with rational two-torsion](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
 
-**Exact scope:** For every E/Q of squarefree conductor N, 2^rank E(Q) divides the modular degree. If E(Q)[2]=0 then v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν, with ν=1 only for nonsplit multiplicative reduction at 2 with even minimal discriminant valuation and zero otherwise. Uses the October 2026 Fontaine–Mazur preprint and Tang v1, Proposition 4.6, in their respective branches.
+**Exact scope:** For semistable E/Q with E(Q)[2] nonzero, write n=ω(N) and u=dim Sel₂(E)−dim E(Q)[2]. Then u≤n−1 and v₂(m_E)≥max(n−2,u), including rank zero and nonoptimal targets.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -116276,7 +116276,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal synthesis. Tang is used only for the squarefree rank assertion with rational two-torsion. The other branch depends on the specified FM component, finiteness and modularity results. No independent review of the new proof or the preprints is recorded.
+**Verification limits:** Internal written proof. Adapts Tang’s descent and fixed-point method, with a possible nonzero translation of the cusp at zero. Uses integral lifting, ordinary and Igusa charts and the Weil pairing on four-torsion. The arithmetic replay on 29338 curves and the Lean determinant identity are separate checks. Independent review outstanding.
+
+### ARITH-HECKE-WATKINS-SEMISTABLE
+
+[Two-Selmer rank divisibility at squarefree conductor with the stated inputs](arithmetic/HECKE_WATKINS_SEMISTABLE.md)
+
+**Exact scope:** For squarefree conductor N, v₂(m_E)≥dim Sel₂(E)−dim E(Q)[2]. If E(Q)[2]=0 then v₂(m_E)≥dim Sel₂(E)+ω(N)−1−ν, with ν=1 only for nonsplit multiplicative reduction at 2 with even minimal discriminant valuation and zero otherwise. The transitive branch uses the stated FM inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal synthesis with the two-isogeny bound in the rational two-torsion case. Tang Proposition 4.6 supplies a rank comparison only. Independent review is open.
 
 ### ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE
 
@@ -117994,7 +118008,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, geometric Breuil–Mézard, Kato and Tang v1, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including the October 2026 Fontaine–Mazur preprint, the local and global comparisons, geometric Breuil–Mézard, Kato and Tang v1 for nonsquarefree conductor with rational two-torsion, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118002,7 +118016,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases and Tang Theorem 1.1. Neither the preprint imports nor the repository proof have received independent verification here.
+**Verification limits:** Internal conditional deduction combining the wild S3 argument, the previous cases, Theorem 14.2 and Tang Theorem 1.1 at nonsquarefree conductor. Neither the preprint imports nor the repository proof have received independent verification here.
 
 ### ARITH-HECKE-KUMMER-431-SHARED-PARTS
 
@@ -123382,7 +123396,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-RAISES-BASE-AND-SCALAR-PRIMES** (mathematical; proved / discharged): For E/Q at odd squarefree conductor with S3 image, even when class rank exceeds the split-prime criterion, v2(m_E)≥dim Sel_2(E)+ω(N)−1 with the stated FM inputs. The remaining exact exponent and the Shimura-curve compatibility are separate questions.
 - **GAP-ARITH-HECKE-WATKINS-EXACT-EXPONENT** (mathematical; open): For odd squarefree N with S3 image and odd cubic discriminant, determine ε_E=v2(m_E)−Σ_Q(1+v2(n_q)), the remaining congruence exponent after fixing the new signs at transvection raises.
 - **GAP-ARITH-HECKE-WATKINS-SHIMURA-COMPATIBILITY** (mathematical; open): For the separate Shimura comparison at odd squarefree conductor with S3 image and odd cubic discriminant, verify Jacquet–Langlands for the marked order new at the discriminant, including the other old translates, local signs and the rational involution group.
-- **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently.
+- **VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE** (verification; open): Review the two-isogeny Selmer descent, the ordinary and Igusa charts, the exceptional prime and parity over Q(i). Independently audit the odd sign and doubling inputs, the FM special-fibre application and the even-conductor proof.
 - **VERIFY-ARITH-UNIFORM-NOETHER-LEFSCHETZ** (verification; open): Independently check the two coarse field bounds, dual primitivity, integral incidence comparison, modular normalization and branch multiplicities in the degree and curve estimates.
 - **VERIFY-ARITH-LOMBARDO-VERZOBIO** (verification; open): Independently audit the dimension-four regular discriminant application, the scalar extension of the square identities, the Hasse subgroup index, the CM tangent action and the Frobenius and ramification tests in both quadratic families.
 - **VERIFY-ARITH-CM-PERIOD-LIST** (verification; open): Independently audit the common geometric ring list, principal even trace form, CM projector denominator, order trace dual and enumeration of integral periods.

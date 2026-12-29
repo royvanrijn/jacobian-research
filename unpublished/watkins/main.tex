@@ -37,10 +37,11 @@ dimension of the two-Selmer group. The argument uses a canonical
 differential on a local deformation space to construct an integral
 functional on the full Hecke algebra. It includes cyclic cubic
 two-division and wild reduction at two. We specify the modularity,
-support and local compatibility inputs. Together with Tang's theorem
-for rational two-torsion the bound implies Watkins's rank divisibility
-under these inputs. Tables for conductors below thirty thousand compare
-the rank and Selmer bounds with Allen's theorem.
+support and local compatibility inputs. At squarefree conductor
+with rational two-torsion we prove the bound for the
+two-Selmer dimension less the rational two-torsion dimension. With Tang's theorem at the remaining
+levels this gives Watkins's divisibility under the stated inputs.
+Tables below conductor thirty thousand compare with Allen's theorem.
 \end{abstract}
 \tableofcontents
 \clearpage
@@ -82,14 +83,20 @@ cubic image \(b=u+\sum_{p\in R}(a(p)-1)\), where \(u\) counts
 the odd additive primes and \(R\) the odd multiplicative primes.
 \end{theorem}
 \begin{corollary}\label{rank}
-Under these hypotheses and Tang's Theorem 1.1 \cite{r2852},
+Under these hypotheses, at squarefree conductor
+\[
+           v(m_E)\ge s(E)-\dim_{\F_2}E(\Q)[2].
+\]
+Assume also Tang's Theorem 1.1 \cite{r2852} for nonsquarefree
+conductor with rational two-torsion. Then
 \(2^{\operatorname{rank}E(\Q)}\mid m_E\) for every \(E/\Q\).
 \end{corollary}
 \begin{proof}
-A rational point of order two puts the curve under Tang's theorem.
-Otherwise the three nonzero points form a transitive set, so that
-the two groups in the theorem exhaust the possibilities. The Kummer
-map embeds \(E(\Q)/2E(\Q)\) into the Selmer group.
+Without a rational point of order two the three nonzero points
+form a transitive set, giving the two groups of Theorem~\ref{main}.
+With such a point at squarefree conductor Theorem~\ref{squarefree}
+gives the estimate by a separate argument, even in rank zero.
+Kummer theory gives the rank inequality. Tang covers the remaining case.
 \end{proof}
 
 When a twist at two changes additive reduction to semistable
@@ -5656,7 +5663,7 @@ since at multiplicative reduction the strict change is at least
 \(v(m_F)\ge d+b-2\ge s(E)-\lambda+b-1\).
 It remains to pay \(\lambda\) when the base is different.
 
-\subsection{The two Manin constants}
+\subsection{The two Manin constants}\label{liftmap}
 In this subsection \(F\) may denote either the base or the
 target. We show that its least-degree Manin constant \(c_F\)
 is odd. In the semistable case the optimal Manin constant is odd by
@@ -5669,7 +5676,7 @@ then a unit by the dual isogeny.
 
 At additive reduction at two we give the transitive case
 of the lifting argument of Tang \cite[\S2]{r2852}, following
-Chi--Liu--Nie. If \(2\mid c_F\), lift the map analytically
+Chi--Liu--Nie \cite{CLN}. If \(2\mid c_F\), lift the map analytically
 through \([2]\) on the upper half plane, using the branch zero
 at infinity. Its minimal parameter has integral expansion at
 every odd place by formal inversion. At two the formal logarithm
@@ -5681,11 +5688,13 @@ formal logarithm gives the new coefficient times the unit
 of the lifted map is \((c_F/2)\sum a_n q^n/n\), integral since
 \(a_n=0\) for even \(n\).
 
+The rest of the lifting argument works through any isogeny
+when the lifted parameter at infinity is integral everywhere.
 On a global minimal model both \(t=-x/y\) and \(w=-1/y\)
 of the lift have integral series, by the Weierstrass equation
 solved successively for \(w\). The lift has finite monodromy
-by translations in \(F[2]\), so these functions are meromorphic
-on a finite cover, algebraic by pullback of \([2]\).
+by translations in the kernel, so these functions are meromorphic
+on a finite cover, algebraic by pullback of the isogeny.
 Multiply by a nonzero integral polynomial in the modular
 \(j\)-function to cancel all poles in the upper half plane
 (the pole images are algebraic), and by a sufficient power
@@ -5711,8 +5720,9 @@ The lift thus descends to the curve classifying embeddings of
 \(\mu_{N_F}\), whose Tate cusp and diamond operators are rational.
 It is rational over \(\Q\) by uniqueness at that cusp (equivalently
 take the component of the pullback cover through zero). Its
-diamond translates differ by rational points of order dividing
-two. These vanish, so the lift descends to \(X_0(N_F)\), contrary
+diamond translates differ by rational points in the kernel.
+Here this is \(F[2]\) with no rational nonzero point, so
+the lift descends to \(X_0(N_F)\), contrary
 to least degree.
 
 \subsection{The cost of twisting}
@@ -5913,6 +5923,245 @@ projected directions still pass the test.
 Finally \(G\ge3\) for the semistable bases and \(G\ge2\) for
 defect three by the preceding calculation. The table gives
 strict improvement in each case.
+\end{proof}
+
+\subsection{Rational two-torsion at squarefree level}\label{torsion}
+
+There is a second way to see the last factor of two. It works
+when the three nonzero points no longer form one orbit.
+Put
+\[
+  u(E)=s(E)-\dim_{\F_2}E(\Q)[2],\qquad n=\omega(N).
+\]
+Thus \(u(E)\) is the rank plus the dimension of the
+two-torsion in the Tate--Shafarevich group.
+
+\begin{theorem}\label{squarefree}
+If \(N\) is squarefree and \(E(\Q)[2]\ne0\), then
+\[
+                 u(E)\le n-1,\qquad
+                 v(m_E)\ge\max\{n-2,u(E)\}.
+\]
+\end{theorem}
+
+We adapt Tang's descent and fixed point argument
+\cite[\S\S2--4]{r2852}. The issue for Selmer groups is that the
+rank can be zero. The cusp \(0\) need no longer map to the origin.
+We will isolate one possible exceptional prime and detect parity
+using just four-torsion.
+
+\begin{proof}
+\emph{Descent.}
+For any nonzero rational point \(T\) of order two put
+\(\eta:E\to E'=E/\langle T\rangle\). Use the two isogeny Selmer
+groups in rational square classes. Call the group for
+\(\widehat\eta\) the \(E\) side and that for \(\eta\) the \(E'\)
+side, naming the targets. The sum of their dimensions is at least
+\(u(E)+2\). Indeed in
+\[
+ 0\longrightarrow E'(\Q)[\widehat\eta]/\eta E(\Q)[2]
+ \longrightarrow \Sel_\eta(E)
+ \longrightarrow \Sel_2(E)
+ \longrightarrow \Sel_{\widehat\eta}(E')
+\]
+the first dimension is \(2-\dim E(\Q)[2]\). Exactness follows
+from the kernel sequence and the local Kummer maps.
+
+Each good prime contributes no valuation coordinate. At odd
+good primes the kernels extend étale. At good two the closures
+are Cartier dual of order two, one constant and one \(\mu_2\).
+Indeed the point either specializes nontrivially or generates
+the connected kernel of ordinary reduction. Supersingular
+reduction has no rational point of order two, by the height-two
+formal group. Properness and the finite flat Kummer sequence
+give units on both sides, unramified classes on the side
+with constant kernel.
+
+At a multiplicative prime split the torus by an unramified
+extension. If \(T\) lies in the identity component, the Tate
+maps for \(\eta,\widehat\eta\) are squaring and the natural
+projection from period \(q^2\) to \(q\). Thus the \(E\) side
+is unramified. Otherwise the quotient adjoins a square root of
+the period to the lattice, and the \(E'\) side is unramified.
+This includes the prime two. At infinity exactly one side
+requires positive classes. Indeed the two local cokernel
+dimensions sum to one by the same kernel sequence for real
+points and \(E(\mathbf R)/2E(\mathbf R)\).
+
+This leaves one valuation per bad prime and one sign.
+Hence \(u(E)\le n-1\). In case of equality, for \emph{every}
+choice of \(T\), the two Selmer groups exhaust these spaces.
+In particular
+\[
+ \text{every odd prime allowed on the side unramified at two
+ is }1\bmod4.                                                     \tag{Sq}
+\]
+Indeed the positive prime itself is an allowed generator, and
+an odd unramified square class at two is \(1\bmod4\).
+
+\emph{Components.}
+First take \(E\) optimal and normalize the optimal map \(\phi\)
+at infinity. We use two facts about components, as in
+\cite[Lemmas 2.3--4 and Proposition 2.5]{r2852}.
+At a prime \(p\mid N\),
+\[
+ \phi(w_d\infty)\in E^0(\Q_p)\quad(p\nmid d),\qquad
+ T\notin E^0(\Q_p)\quad\text{if \(T\) specializes to \(O\) at two}.
+                                                               \tag{Cpt}
+\]
+Here \(w_d\) is the Atkin--Lehner involution. We give the
+argument to specify the integral input.
+
+Use auxiliary full level \(a\ge3\) divisible by \(N/p\) and
+prime to \(p\), fixing the Weil pairing over an unramified
+extension. On the smooth ordinary component take the connected
+order-\(p\) subgroup. This component contains the Tate cusps
+over \(\infty\) and \(w_d\infty\) with that subgroup. Indeed
+the latter cusp has denominator \(N/d\) divisible by \(p\).
+On \(\operatorname{Tate}(z^a)\) the two bases
+\((\zeta_a,z)\) and \((\zeta_a z^{N/d},z)\) give the two
+cusps on retaining \(\mu_p\) and the \(N/p\) part of the
+first vector. These charts are smooth with parameter \(z\), and the component is
+geometrically connected since the subgroup is the Frobenius
+kernel on the ordinary fibre \cite[\S8.11, Corollary 10.13.12,
+Proposition 13.4.4 and Theorem 13.4.7]{KM}.
+The Néron mapping property gives the first assertion.
+
+Suppose now that \(T\) specializes to \(O\) at two.
+The dual isogeny has unit differential
+multiplier everywhere. At two use the étale dual kernel in good
+reduction and the projection of Tate curves in multiplicative
+reduction. Thus the lift of \(\phi\) through \(\widehat\eta\)
+has integral parameter at infinity by formal inversion, since
+\(\phi\) extends to the Néron model on the smooth Tate chart.
+The lifting argument of Section~\ref{liftmap} gives a map
+from the curve with a specified embedding of \(\mu_N\).
+Its diamond translations fill the dual kernel, since otherwise
+the lift would descend and the optimal quotient would factor
+through a nontrivial isogeny.
+
+These translations lie in \(E'^0(\Q_p)\). Over the fine
+auxiliary curve away from the supersingular points and cusps
+specify \(\mu_p\hookrightarrow E_{\rm univ}[p]\). This
+moduli problem is étale over the auxiliary curve. On the
+ordinary special fibre the embedding identifies \(\mu_p\)
+with the Frobenius kernel. By Cartier duality this specifies
+a generator of the Verschiebung kernel. Thus the geometric
+special fibre is the ordinary open of the connected smooth
+Igusa curve \cite[\S4.9 and Corollary 12.6.2]{KM}.
+Each diamond lifts by rescaling the embedding and multiplying
+the auxiliary basis vectors by reciprocal units. Thus a point
+and its translate map into the same component by the Néron
+mapping property. If \(T\) were in \(E^0(\Q_p)\),
+the nonzero dual point would be \(q\) modulo \(q^{2\Z}\),
+outside \(E^{\prime 0}(\Q_p)\). This proves (Cpt).
+
+\emph{One possible exception.}
+Write \(W=\F_2^n\) for the Atkin--Lehner group, with
+coordinates \(e_p(w_d)=1_{p\mid d}\). Comparing differentials gives
+\[
+       \phi w=\epsilon(w)\phi+t(w),\qquad t(w)=\phi(w\infty).
+\]
+On \(H=\ker\epsilon\) the translations form a homomorphism
+into \(E(\Q)[2]\). If \(w_N\in H\), then \(t(w_N)=0\), since
+\(w_N\) reverses the path between the cusps on the imaginary
+axis and preserves the differential. Using complementary
+divisors in (Cpt), all translations on \(H\) then lie in
+every bad identity component. This bounds their dimension
+by one by Tate uniformization.
+
+Otherwise the restrictions \(e_p|_H\) are pairwise distinct.
+Indeed a coincidence would make the sign character the sum
+of two coordinates, trivial on \(w_N\). Reduction of \(t|_H\)
+in the component group at \(p\) is either zero or the functional
+\(e_p|_H\), by (Cpt) and cyclicity over the unramified splitting
+field. If the image of \(t|_H\) had dimension two, every
+such reduction would be nonzero. At multiplicative two, cyclicity of
+the component group would put a nonzero rational point of order
+two in the identity component. Its reduction there would be
+trivial since the torus has odd order over \(\F_2\), contradicting
+(Cpt). At good two there would also be a nonzero formal point,
+since an elliptic curve in characteristic two has at most two
+geometric points killed by two. This formal point lies outside
+every bad identity component by (Cpt).
+Only two linear forms on the image are nonzero on this point.
+Thus \(n\le2\), impossible since \(\dim H=n-1\ge2\).
+
+Factoring by the translation kernel gives \(v(m_E)\ge n-2\).
+We are done unless \(u(E)=n-1,\ \epsilon\ne1\) and the image
+on \(H\) is generated by one nonzero \(T\).
+Then \(n\ge2\). At most one bad prime can have \(T\)
+outside the identity component. Indeed each such prime must
+read the same nonzero functional on \(H\), namely \(t|_H\)
+in the basis \(T\). Thus (Cpt) excludes a formal \(T\) at two.
+If two is bad it must be the exception, since the special
+torus has odd order over \(\F_2\). All other bad primes are
+\(1\bmod4\) by (Sq) on the \(E'\) side. If there is
+an exception \(p\), the kernel on \(H\) is cut out by \(e_p=0\).
+Choose a negative \(w\) avoiding \(p\), possible since \(e_p|_H\)
+is nonzero. Without an exception choose any negative \(w\).
+Put \(P=t(w)\).
+
+\emph{The parity test.}
+Suppose \(J\subseteq H\) and all primes used by \(J\) and \(w\)
+are \(1\bmod4\). Every fixed point of \(w\) on \(X_0(N)/J\)
+has even degree over \(\Q(i)\). Indeed a lift is fixed by
+some \(w_d\in wJ\), with \(d>1\), hence \(d\ge5\).
+No cusp is fixed. The resulting endomorphism \(\alpha\) of
+the underlying elliptic curve has degree \(d\) and sends
+the \(d\)-torsion onto its own kernel, by the definition
+of \(w_d\). Cayley--Hamilton thus gives \(d\mid\tr\alpha\).
+Since \(2\sqrt d<d\), we have \(\alpha^2=-d\).
+
+Take a Galois element over \(\Q(i)\) fixing the quotient point.
+It carries the lift to its translate by some \(w_e\in J\).
+Identify the conjugate curve with the original on four-torsion
+by inverting the degree-\(e\) isogeny. The resulting operator
+has determinant one modulo four by the Weil pairing. It
+conjugates \(\alpha\) to \(\pm\alpha\), with sign the action
+on \(\sqrt{-d}\). Indeed transporting the conjugate endomorphism
+back by the isogeny preserves its differential, and in
+characteristic zero the differential is injective on the
+rational endomorphism algebra. But \(\alpha\) is nonscalar
+modulo two, since a matrix congruent to \(I\) squares to
+\(I\) modulo four. In a basis \(z,\alpha z\) of four-torsion
+an anticommuting operator has determinant
+\(-a^2-db^2\equiv-1\bmod4\) if invertible. Hence the stabilizer
+fixes \(\sqrt{-d}\), proving the claim.
+
+Thus an equivariant map from this quotient to an elliptic curve
+with a rational fixed point over \(\Q(i)\) has even degree.
+Pull back that point. Nonfixed geometric points come in pairs
+and the fixed ones have even Galois orbits, with equal multiplicities
+within each pair or orbit.
+
+If every bad prime is \(1\bmod4\), use \(J=H\) and descend
+\(\eta\phi\) to \(E'\) with involution \(R\mapsto\eta(P)-R\).
+The \(E\)-side class of \(P\) is \(\pm1\). Only the exceptional
+prime could occur, and there \(P\) lies in the identity component
+by (Cpt), so it lifts through the dual by taking a square root
+of a unit over an unramified extension. Thus
+\(\widehat\eta R=P\) over \(\Q(i)\), giving the fixed point.
+The degree \(2m_E/|H|\) is even.
+
+Otherwise the exceptional \(p\) exists and \(E(\Q)[2]\)
+is cyclic. Indeed full two-torsion would supply a formal point
+at two, excluded for even \(N\), and for odd \(N\) forcing
+all primes \(1\bmod4\) by (Cpt) and (Sq) on its \(E\) side.
+The cuspidal point \(P\) is torsion. Indeed for any good
+prime \(\ell\) the operator \(T_\ell\) acts by \(\ell+1\)
+on cusps, since a squarefree level has just one cusp of each
+denominator, and by \(a_\ell\ne\ell+1\) on the quotient.
+The order of \(P\) is odd since \(P\) lies in \(E^0(\Q_p)\) whereas \(T\) does not.
+Take \(J=\ker(t|_H)\) and descend \(\phi\) itself, with involution
+\(R\mapsto P-R\). Halve \(P\) in its cyclic group to obtain a fixed point. Thus \(m_E/|J|\)
+is even. Both cases give \(v(m_E)\ge n-1\).
+
+Finally the minimal map to any target factors through the
+optimal one by a cyclic isogeny. Its source still has rational
+two-torsion. Odd degree preserves \(u\) by the isomorphism
+on two-torsion and local Kummer conditions. Even degree adds
+at least one to \(n-2\), enough by descent on the target.
 \end{proof}
 
 \section{How far the estimates go}\label{data}
@@ -6208,6 +6457,28 @@ close classes gives exactly the candidates shown. The equations
 are binary linear, so extension to \(k\) preserves the dimension.
 The test gives no assertion that a candidate lifts.
 
+\paragraph{The squarefree case with rational two-torsion.}
+For all 29,338 curves in this case we also compute
+\(u=r_2+z\), subtracting the rational two-torsion dimension
+from \(s\). All satisfy Theorem~\ref{squarefree}. The columns
+count curves, those with \(u>r\), those with \(u>r\) and
+\(u=\omega(N)-1\), and equalities in the degree bound
+\(\max\{\omega(N)-2,u\}\). The example is the first curve
+in the third count, ordered by conductor and label.
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrlrr}\toprule
+\(N\)&\(r\)&Total&\(u>r\)&Extreme&Eq.&Example&\(u\)&\(v(m)\)\\\midrule
+\input verification/squarefree.tex
+\bottomrule\end{tabular}
+\end{center}
+For \(u=\omega(N)-1\) we check (Sq) on all 1,602 choices of
+a nonzero rational point of order two. On the minimal equation
+the point is formal at two if its abscissa has negative valuation.
+At an odd bad prime the point is outside the identity component
+if it reduces to the node. We also check the determinant sign
+on all 96 pairs of matrices modulo four with the first squaring
+to \(-I\) and the second invertible and anticommuting.
+
 \paragraph{When both fixed lines matter.}
 Among the transitive curves, 2,815 have \(8\mid N\) with all
 odd prime divisors \(1\bmod4\), outside CNS Theorem 6.12(c).
@@ -6389,6 +6660,12 @@ Experiment. Math. 11 (2002), 487--502.
 \bibitem{CDT} F. Calegari, V. Dimitrov and Y. Tang,
 \href{https://arxiv.org/abs/2109.09040v4}{\emph{The unbounded denominators conjecture}},
 Theorem 1.0.1.
+\bibitem{KM} N. Katz and B. Mazur,
+\emph{Arithmetic Moduli of Elliptic Curves},
+Annals of Mathematics Studies 108, Princeton, 1985.
+\bibitem{CLN} Z. Chi, S. Liu and P. Nie,
+\href{https://arxiv.org/abs/2610.25672v1}{\emph{On the Manin constant}},
+\S\S4--5.
 \bibitem{Liu5} T. Liu, \href{https://www.math.purdue.edu/~tongliu/pub/2BT.pdf}{\emph{The
 correspondence between Barsotti--Tate groups and Kisin modules when
 \(p=2\)}}, Theorem 2.2.1.

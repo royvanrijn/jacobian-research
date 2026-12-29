@@ -1,3 +1,4 @@
+import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.Ring.Subring.Basic
 import Mathlib.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.Algebra.Algebra.Basic
@@ -540,6 +541,23 @@ theorem crossingCount (d m u inv rel n h red tr : ℤ)
 end Support
 
 
+section Parity
+open Matrix
+
+/-- In a basis z, αz with α² = -1 on four-torsion, no anticommuting
+operator has determinant one. The basis and Galois action are inputs. -/
+theorem fourTorsionSign (B : Matrix (Fin 2) (Fin 2) (ZMod 4))
+    (h : B * !![0, -1; 1, 0] = -(!![0, -1; 1, 0] * B)) :
+    B.det ≠ 1 := by
+  have h₀ := congrArg (fun M => M 0 0) h
+  have h₁ := congrArg (fun M => M 1 0) h
+  simp [Matrix.mul_apply, Matrix.vecMul, dotProduct, Fin.sum_univ_two] at h₀ h₁
+  rw [Matrix.det_fin_two, h₀, h₁]
+  exact (show ∀ x y : ZMod 4, x * -x - y * y ≠ 1 from by decide) _ _
+
+end Parity
+
+
 section Homology
 
 variable {H V : Type*} [AddCommGroup H] [AddCommGroup V]
@@ -609,6 +627,7 @@ end Homology
 #print axioms jordanCut
 #print axioms diagonalCut
 #print axioms crossingCount
+#print axioms fourTorsionSign
 #print axioms projectorIdentity
 #print axioms projectorDenominator
 end Watkins

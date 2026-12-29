@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23300 claim/source nodes, 18580 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22097.
+The graph contains 23303 claim/source nodes, 18581 implication rules and 154 documented equivalence components. conditional: 271; falsified: 50; open: 882; proved: 22100.
 
 The complete endpoint inventory contains 1086 records. Curated topic obligation lists omit 152 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9372,7 +9372,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For odd squarefree conductor and S3 image the internal Watkins argument gives ω(N′)−1 additional factors of two beyond the Selmer dimension, without a cubic class restriction. Ramification at two and general split imaginary discriminant use the October 2026 Fontaine–Mazur preprint. The local class-direction test at odd cubic discriminant is independent of comparison.
 
-**Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. Together with the odd theorem and Tang v1, Proposition 4.6, for rational two-torsion this gives the rank divisibility at all squarefree conductors. These are internal deductions with preprint inputs.
+**Authored scope assessment:** At even squarefree conductor with S3 image the signed dyadic argument using FM gives v2(m_E)≥dim Sel_2(E)+ω(N)−1−ν. Only nonsplit multiplicative two with even n_2 incurs ν=1, and an odd bad prime always exists. Cyclic cubic image is impossible. The separate two-isogeny argument gives v₂(m_E)≥max(ω(N)−2,dim Sel₂(E)−dim E(Q)[2]) with rational two-torsion at squarefree conductor, including rank zero. These are internal deductions with preprint inputs.
 
 **Authored scope assessment:** At fixed primitive square the K3 discriminant bound gives a finite list of divisors covering every bounded-degree Picard jump. The K3^[2] bound gives a least Hassett discriminant for special cubic fourfolds. In both period spaces the arithmetic jump count is linear in curve degree and polynomial in point degree for curves of generic rank one.
 
@@ -9394,7 +9394,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
 
-**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using Tang v1 for rational two-torsion. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
+**Authored scope assessment:** The internal conditional Watkins argument gives v₂(m_E)≥rank E(Q) for every elliptic curve over Q, using Tang v1 for rational two-torsion at nonsquarefree conductor. Without rational two-torsion the bound is at least s(E). For cyclic cubic image it is s(E)+ℓ−1 with ℓ ramified primes. For global S3 the semistable case up to twist gives s(E)+ω(N_E)−1−ν, defects 3 and 6 give s(E)+β−1, and defects 4, 8 and 24 give at least s(E)+b−1 with b=β−Σ_{Q∪R}m_p≥1. The strict comparison uses canonical differentials and new conditions at every multiplicative prime. The preprint inputs and the internal proofs require independent review.
 
 **Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
 
@@ -12813,6 +12813,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-WATKINS-ODD-SQUAREFREE-S3](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SUPERSINGULAR-PLANE](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-RAMIFIED-COMPARISON](arithmetic/HECKE_WATKINS_RAMIFIED_TWO.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-WATKINS-SQUAREFREE-TORSION](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SEMISTABLE](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-SEMISTABLE-IMAGE](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-WATKINS-EVEN-SQUAREFREE-S3](arithmetic/HECKE_WATKINS_SEMISTABLE.md) | proved | partial | none in declared routes |
@@ -13309,7 +13310,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT | verification | open | partial | Independently audit the uniformEndRings specialization, graph intersection for singular maps, exact isogeny-class criterion, off-diagonal residue, trace densities and simultaneous local lifting equations. | VERIFY-ARITH-HECKE-UNIFORM-KUMMER-EXPONENT (open) |
 | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE | verification | open | partial | Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. | VERIFY-ARITH-HECKE-WATKINS-ADDITIVE (open) |
 | VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS | verification | open | partial | Independently verify the lifting, both restricted tangent counts, the integral comparison over an unramified DVR and the applications of FM and Allen. | VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS (open) |
-| VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE | verification | open | partial | Audit the sign and doubling inputs of the odd-level results, the FM special-fibre application, Tang’s squarefree input and the even-conductor proof independently. | VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE (open) |
+| VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE | verification | open | partial | Review the two-isogeny Selmer descent, the ordinary and Igusa charts, the exceptional prime and parity over Q(i). Independently audit the odd sign and doubling inputs, the FM special-fibre application and the even-conductor proof. | VERIFY-ARITH-HECKE-WATKINS-SEMISTABLE (open) |
 | VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES | verification | open | partial | Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen. | VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES (open) |
 | VERIFY-ARITH-HK-BRAUER | verification | open | partial | Independently review the ambient spin action and projection, the rank-two ray class argument at ramified primes, and the integral action for the cyclic six-isogeny fourfold. | VERIFY-ARITH-HK-BRAUER (open) |
 | VERIFY-ARITH-HK-SHAFAREVICH | verification | open | partial | Independently review the uniform period lift, regular trace and saturation, chamber estimate, Néron height comparison, interpolation and descent over K. | VERIFY-ARITH-HK-SHAFAREVICH (open) |
@@ -14080,7 +14081,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (8477 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (8480 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
