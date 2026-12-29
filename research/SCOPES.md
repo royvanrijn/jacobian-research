@@ -69680,7 +69680,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 383 open; 105 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 384 open; 105 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -70271,6 +70271,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Compact tests give the Hecke translates of the central period in all degrees. With Theorem 1 of Jin and cohomological modularity this proves dim NL_g = 1+floor(g/6) for every even g ≥ 2. The genus-14 determinant uses no central nonvanishing input.
 
 **Authored scope assessment:** In level one at weights divisible by four, signed roots of the two normalized twist ratios generate the odd Hecke order at two. The sharp index bound and trace test use the integral degree span in the rational Hodge quotient. The uniform one-orbit assertion remains open.
+
+**Authored scope assessment:** In those weights a single ratio generates a subfield of index O(√k) in each Hecke field. For k=2^a with 4≤a≤17, T₂ has one orbit and group S_d, and either ratio alone generates the full degree-d field. The global group calculation is finite.
 
 **Authored scope assessment:** For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Its compact-type Torelli restriction remains open.
 
@@ -122486,6 +122488,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal equivalence proof and weight-24 box check including a corrupted line, plus field and split degree controls. No uniform short-vector exclusion or symmetric-group conclusion.
 
+### ARITH-MAEDA-PERIOD-FIBRES
+
+[Fibre bounds and polynomial independence for quadratic twist periods](arithmetic/MAEDA_PERIOD_FIBRES.md)
+
+**Exact scope:** Level one, k divisible by four and at least 12. On the full set of normalized eigenforms, any nonzero degree-t polynomial in the signed pair or the ratio pair vanishes at most mN−m(m−1)/2 times, with N,r as in M7 and m=min(bt,N), b=1 or 2 respectively. Monomials through degree floor(r/b) are independent. Each nonzero rational linear combination of the ratios generates a subfield of index at most 2N−1 in any Hecke field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The checker evaluates the two binary thresholds for the 14 weights of M9. This index bound gives no absolute lower bound on the Hecke field degree.
+
+### ARITH-MAEDA-DYADIC-ORBITS
+
+[One orbit with symmetric group for 14 power-of-two weights](arithmetic/MAEDA_PERIOD_FIBRES.md)
+
+**Exact scope:** For level one k=2^a, 4≤a≤17, the T₂ characteristic polynomial is irreducible over Q with group S_d, d=floor(k/12). All normalized eigenforms at each such weight form one orbit, with Hecke field generated by a₂.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact calculation. All 32 squarefree factor patterns passed including Frobenius irreducibility checks. Fourier matrices agree through k=2048 on the same inputs. No inference to unbounded exponents.
+
+### ARITH-MAEDA-SINGLE-RATIO
+
+[Individual twist generators and interpolation in the dyadic family](arithmetic/MAEDA_PERIOD_FIBRES.md)
+
+**Exact scope:** At k=2^a with 4≤a≤17 each normalized ratio separately and each signed root separately generates the degree-d Hecke field. For a≥6 the same holds for any nonconstant rational-coefficient polynomial through the respective degrees of M10, with full symmetric normal closure. Any maximal set of rows for interpolation in these degrees is independent. At k=131072 the ratio degree cutoff is 63.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the finite group calculation, M7 and the exact Manin evaluations at k=32,64. No assertion for other weights.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -124783,6 +124827,7 @@ Tracked obligations from the catalogue:
 | SWKP-TRUNCATED-REDUCED-WITNESS-AND-PAIR-BOUND | claim | proved / partial | For fixed positive c,C,C0, N integer comparable to T5, T>=2 and 1<=H<=C0T², the exact Section1 reduced unit witness tuples R and distinct ordered kernel pairs K satisfy K<=R<<_epsilon T^epsilon*min(T²,H²/T^.5+H³/T²). Unit, squarefree, distinctness and reducedness hypotheses remain explicit. | [arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md](arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md): Theorem 1; Section 4, equations(4.1)-(4.3) |
 | VFE-FULL-SAVING-TO-HIGH-ORDER-PROPOSITION | claim | proved / partial | For each fixed0<eta<=1, IF K_full<=C_epsilon T^(2-eta+epsilon) uniformly, THEN the SAME one-sided upper bound holds for signed W_full. This is an implication theorem, not its predicate. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section7,Proposition3 forward |
 | VFE-HIGH-ORDER-TO-FULL-SAVING-PROPOSITION | claim | proved / partial | For each fixed0<eta<=1, IF signed W_full<=C_epsilon T^(2-eta+epsilon) uniformly, THEN the SAME bound holds for K_full via K<=R and R=W+O(T^(1+epsilon)). This direction needs no CRT multiplicity bound. | [arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md](arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md): Section7,Proposition3 reverse |
+| ARITH-MAEDA-HECKE-MOMENTS | claim | proved / partial | For k=4K ≥12 and p>k prime, (15) certifies the full T₂ polynomial modulo p from 2d central moments on the rational seed. A single convolution gives (14), with O(k² log k) field operations in the moment loop for k a power of two dividing p−1. No uniform assertion of cyclicity. | [arithmetic/MAEDA_PERIOD_FIBRES.md](arithmetic/MAEDA_PERIOD_FIBRES.md): M8, (14)–(15), triangular representatives and rational starting tensor |
 | ARITH-HEEGNER-COMPLETE-FINITE-REDUCTION | claim | proved / partial | The global C_D+C_D candidate classification is equivalent to covering every eligible even target through X_D=2^32,2^35,2^45 outside the exact E_D lists. If covered, P_D+P_D is all even nonmultiples ofD^2 outside R_D union D*E_D, where R_D is the small residual subset of E_D. This equivalence is proved, while this packet leaves the large finite coverage unperformed. | [arithmetic/PRIMITIVE_NORM_HEEGNER_REFINED_BOUNDS.md](arithmetic/PRIMITIVE_NORM_HEEGNER_REFINED_BOUNDS.md): HeegnerFiniteClassificationReduction; Section7 |
 | ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER | claim | proved / partial | For any fixed hyperbolic signature, primitive positive sums with off-S valuations divisible by the respective orders number O_(signature,epsilon)(S^epsilon) for prescribed squarefree S at all heights. | [arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md](arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md): A weighted number-field estimate for the rational points |
 | ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT | claim | proved / partial | For every orientation of (6,2,3^a) across a>=2 the JD3 defect cap S<=X^(FL) alone gives O(X^(FL)) distinct primitive triples, without an odd-degree window, numerical-height condition or cheap modulus. For F<1/3 this saves (1/3-F)L in the exponent. | [arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md](arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md): The count without either odd-kernel restriction |
@@ -126282,6 +126327,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
 - **GAP-ARITH-MAEDA-ONE-ORBIT** (mathematical; open): Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?
 - **VERIFY-ARITH-MAEDA-PERIOD-ORDERS** (verification; open): Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.
+- **VERIFY-ARITH-MAEDA-PERIOD-FIBRES** (verification; open): Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -126588,6 +126634,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
 - **GAP-ARITH-MAEDA-ONE-ORBIT — mathematical; open.** [Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?](arithmetic/MAEDA_PERIOD_ORDERS.md)
 - **VERIFY-ARITH-MAEDA-PERIOD-ORDERS — verification; open.** [Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.](arithmetic/MAEDA_PERIOD_ORDERS.md)
+- **VERIFY-ARITH-MAEDA-PERIOD-FIBRES — verification; open.** [Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.](arithmetic/MAEDA_PERIOD_FIBRES.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP4, including the Betti action, all elliptic branches and multiplicities, the weight tables and the auxiliary-mark left inverse.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)

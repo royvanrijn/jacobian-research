@@ -1525,6 +1525,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-OBERDIECK-FOURIER | proved | coefficient of q^4 in the projected genus-three quotient series | complex A₆, quotient (3.1) with degree zero, coefficient along λ₅λ₄λ₃ | exact: 27369023773/66336 |  |
 | ARITH-MAEDA-ODD-INDEX | proved | valuation-two-full-to-odd-Hecke-index | Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂. | lower: 2d(d−1) |  |
 | ARITH-MAEDA-ODD-INDEX | proved | valuation-two-full-to-ratio-index | Level one, k=4K ≥12, d=floor(K/3). Full order T, odd order H and normalized ratio order P over Z₂. | lower: 2d(d−1)+d−ceil(d/4) |  |
+| ARITH-MAEDA-PERIOD-FIBRES | proved | twist-projection-field-index | Level one k=4K ≥12. Any nonzero rational linear combination of R₁₃,R₂₉, with N determined by the binary height in M7. | upper: 2N−1 |  |
 | COMB-CODE-PAIRS | proved | Distinct primes in the union of pair twist supports | Labelled binary linear codes of length m ≥ 0 in the marked graph construction at 431 | upper: m+2 |  |
 | COMB-CODE-PAIRS-VALUES | proved | Worst-case adaptive readings at dimension b | Deterministic decoders of all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown b, 0 ≤ b ≤ m | exact: m+b(m−b) |  |
 | COMB-CODE-PAIRS-VALUES | proved | Nonadaptive readings required | Fixed lists decoding all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown dimension | exact: m(m+1)/2 |  |
