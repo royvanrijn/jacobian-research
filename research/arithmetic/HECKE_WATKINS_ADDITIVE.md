@@ -1380,6 +1380,66 @@ preprint or its separate classicality argument.
 
 ### Modularity at the coefficient points
 
+**Lemma (The subline from one inertia element).**
+Suppose the restriction of \(r=V^\vee\) to the totally real
+field of the descent test is absolutely irreducible, with
+its traces on the support of the definite forms of §11.
+At a place over two suppose \(r\) is a nonsplit extension
+with subcharacter \(\lambda\) finite on inertia and quotient
+\(\mu=\varepsilon^{-1}\lambda^{-1}\). In the simple Banach
+factors obtained from (Prod) at this point, the local order
+\((\lambda\varepsilon,\mu)\) is impossible.
+
+*Proof.* Use geometric reciprocity. The two orders in
+[Paškūnas–Tung, Corollary 6.10](https://arxiv.org/pdf/2104.08948v2#page=29)
+apply to \(r\varepsilon\), with the character and continuous
+Steinberg possibilities when \(\lambda^2=1\).
+See [§12.2, pp. 89–91](../../unpublished/watkins/watkins.pdf#page=89)
+for the lattice direction. The excluded order would give a
+nonzero eigenfunction \(f\) fixed by lower integral unipotents,
+with \(t=\operatorname{diag}(1,5)\) acting by \(\mu(5)\)
+and the lower operator \(U\) by the unit \(\mu(2)\).
+
+On the space of lower orbits \(t^2\) has no finite orbit by
+finiteness of projective stabilizers. The lengths in finite
+quotients are powers of two tending uniformly to infinity.
+For a function pulled back from a fixed depth, a sum over a
+finer orbit acquires the ratio of the two orbit lengths. Thus
+subtracting the finer sum at a single point kills the whole
+sum at arbitrarily small cost. This approximates \(f\) by
+smooth vectors with no \(t^2\)-invariant component.
+The integral contractions \(U^{m!}\) at each finite level
+then project to the unit part, preserving the approximation.
+Only this one place needs an ordinary projector.
+
+On a smooth packet of diagonal unit type
+\((\chi^{-1},\chi)\) in this approximation the lower
+Jacquet module gives second character \(\eta\) with
+\(\eta(2)=u/2\) for a unit \(U\)-eigenvalue \(u\). Its
+restriction to units is \(\chi\). In (Order) the character
+of slope \(-1\) is therefore \(\eta\). The weight-two
+comparison uses [BLGGT, Corollary 1.2](https://arxiv.org/pdf/1105.2242v1#page=6)
+with distinct inertial characters since \(\chi(5)^2\ne1\).
+After removing the block twist the subcharacter is
+\(\eta|\cdot|^{-1}\), equal to \(\chi\) on units.
+
+Choose inertia \(\tau\) over 5, any local conjugate \(h\)
+and any global \(g\) over the chosen field. The single operator
+\[
+  T(\tau hg)-5^{-1}t^{-1}T(\tau g)-tT(hg)+5^{-1}T(g)
+\]
+kills the smooth approximations by (Line) and is bounded on
+the integral lattice. Thus it kills \(f\). With
+\(a=\mu(5),\ b=5^{-1}a^{-1}=\lambda(5)\), this is the
+trace of \((r(\tau)-a)(r(h)-b)r(g)\) times \(f\).
+The global matrices span, so the first two factors multiply
+to zero. Every local conjugate of the \(a\)-eigenline is
+then that eigenline, since \(a\ne b\). This contradicts
+nonsplitting. The algebra of these last steps is checked
+by [lineTrace and inertiaEigenspace](../../unpublished/watkins/lean/Watkins.lean).
+The analytic approximation and local correspondence are
+written arguments. \(\square\)
+
 **Lemma (Modularity at the coefficient points).**
 Take an absolutely irreducible coefficient point of the transitive
 problems in the paper. Its odd finitely ramified representation
@@ -1397,32 +1457,23 @@ for the argument adapting FM §§7–8. Here are the three cases.
   embedding and zero on the other. The unit test forces imaginary
   quadratic induction. [Hecke–Shimura, in Schütt, Theorem 1.4](https://arxiv.org/pdf/math/0511228v5#page=3)
   gives both this form and the weight-three form from the square.
-- Otherwise restrictions stay absolutely irreducible. For irreducible
-  restriction at two take the unrestricted framed component over
+- Otherwise restrictions stay absolutely irreducible. If the
+  dyadic representation is a direct sum it is potentially
+  crystalline and the dual has the ordinary filtration required
+  by [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3).
+- In all other cases use an unrestricted framed component over
   the first field of §11.1. Forgetting the basis costs at most
   three dimensions on the finite type matrix scheme. There is
   enough room for the four trace tests. Join the resulting
   characteristic-two curve to the seed, then use
   [propagation at trivial centre](#from-the-special-fibre-to-mixed-characteristic)
   on the component through the original point. In (Prod) take a
-  **quotient** on compact modules and pair with smooth vectors
-  using PT Proposition 6.11 and Colmez Theorem 0.20. Apply solvable
-  descent as in §11.1.
-- For reducible restriction at two write \(r=V^\vee\) with
-  subcharacter \(\lambda\) finite on inertia and quotient
-  \(\varepsilon^{-1}\lambda^{-1}\). At potentially crystalline
-  points use [Thorne, Theorem D and §1.1](https://arxiv.org/pdf/2608.07186v1#page=3)
-  on \(r\). For multiplicative points record the line and vary
-  \(\lambda(5)\) using geometric reciprocity. Finiteness over
-  weight space follows from the unramified-pair case of §11.
-  Move to dense finite characters with ramified square, where
-  the local extensions become crystalline over a finite extension.
-  Apply the same theorem there. In the induction of
-  \((\lambda^{-1},\lambda)\) the lower disk has unit eigenvalue
-  \(\lambda(2)\). The periodic dual is finite over the diagonal
-  group algebra, so the trace and character specialize together
-  at the original point. Upper invariance on a common open subgroup
-  gives a smooth vector, then descent gives modularity. \(\square\)
+  **quotient** on compact modules and pair with smooth vectors.
+  If locally irreducible these exist by PT Proposition 6.11 and
+  Colmez Theorem 0.20. For a nonsplit extension the subline lemma
+  leaves only the smooth inducing order or its character and
+  Steinberg constituents. Apply solvable descent as in §11.1.
+  \(\square\)
 
 ### Finiteness and generic comparison
 

@@ -31,7 +31,8 @@ For every elliptic curve over \(\mathbf Q\),
 For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 
 This is a proposed internal proof. It depends on the earlier proofs,
-Thorne’s ordinary modularity theorem, the stated local and
+Thorne’s ordinary modularity theorem for direct sums at two,
+the stated local and
 global compatibility, deformation and duality inputs, numerical
 Breuil–Mézard at two, Kato's CM case and the two-isogeny argument. The conclusion
 is conditional on these inputs and the validity of the arguments

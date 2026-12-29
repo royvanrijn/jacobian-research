@@ -68,7 +68,7 @@ distinct prime divisors. Additive reduction away from two is allowed.
 \begin{theorem}\label{main}
 Assume the support and base change inputs of
 Section~\ref{finite}, the local correspondence and deformation results
-specified in Sections~\ref{good}--\ref{quat}, and the ordinary
+specified in Sections~\ref{good}--\ref{quat}, and the split ordinary
 modularity and adjoint vanishing inputs of Section~\ref{generic}. If \(E(\Q)[2]=0\), then
 \[
                          v(m_E)\ \ge\ s(E).
@@ -114,7 +114,7 @@ Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
 as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
 recovers the required lengths or parity from these numbers.
 For passage to modular forms we use
-Thorne's ordinary theorem, Saito's local compatibility and
+Thorne's theorem at split ordinary points, Saito's local compatibility and
 adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
 \v Cesnavičius--Neururer--Saha. We give the precise versions
@@ -133,8 +133,10 @@ components we count lengths at auxiliary level. A missing
 component would lower the growth exponent by one. This proves
 the case of FM Theorem 5.1 we need in Lemma~\ref{levelsupport}.
 Section~\ref{weighttwo} proves modularity at the weight-two
-points. We apply \cite[Theorem D]{ThrOrd} only at ordinary
-potentially crystalline points and specialize at multiplicative reduction.
+points. At two, a trace can forget which character is the
+subline. Identity (Line) recovers it from smooth vectors if
+the extension is nonsplit, even at multiplicative reduction.
+Only for direct sums do we use \cite[Theorem D]{ThrOrd}.
 
 \subsection{The argument in one calculation}
 Let \(f_E\) be the normalized newform and \(e_E\) its projector.
@@ -6661,13 +6663,12 @@ Every other chart is potentially crystalline. Thus the representation
 is odd, finitely ramified, de Rham of weights \(0,1\).
 
 \subsection{Modularity in weight two}\label{weighttwo}
-We give the weight-two argument, adapting FM \S\S7--8
-\cite{r2846}. There are two different ways to obtain a
-smooth vector. At an irreducible local point the block forces
-one. At a reducible local point we use the ordinary theorem
-of Thorne \cite[Theorem D]{ThrOrd}. The latter requires
-potential crystallinity, so at multiplicative reduction we
-first move the character on the line.
+We adapt FM \S\S7--8 \cite{r2846}. One unrestricted component
+will suffice both at irreducible local points and at nonsplit
+extensions. The key is to approximate one vector in the
+space of definite forms. The approximation can change its
+character on units while retaining an integral test for
+the subline.
 
 Write \(V\) for the absolutely irreducible global representation
 in our Tate convention. For definite forms use
@@ -6726,37 +6727,51 @@ alternating pairing of multiplier \(\varepsilon^{-1}\).
 The weights and determinant give weight two and trivial
 character over \(\Q\).
 
-\paragraph{Counting traces in mixed characteristic.}
-In the next two counts take an integral basis at our point.
-Use the framed matrix scheme over the fixed determinant
-pseudo-ring of Section~\ref{finite}, now over \(O\), with
-an invariant dyadic line only in the second count. Impose
-trace zero at infinity. Work on a component of the completed
-residual chart through the coefficient point. Its closed
-trace image has dimension at least that of the component
-minus three.
+\paragraph{When there is a choice of lines.}
+If \(r_2\) is reducible, write
+\[
+ r_2=\begin{pmatrix}\lambda&*\\0&\mu\end{pmatrix},
+ \qquad\mu=\varepsilon^{-1}\lambda^{-1},
+ \qquad\lambda\ \text{finite on inertia}.
+\]
+This is immediate on the multiplicative chart. In the
+potentially crystalline case the two characters have
+cyclotomic exponents \(0,-1\). If the subcharacter has
+exponent \(-1\), pass to a finite Galois field of crystallinity.
+The slope-one line is the filtration step of index one by
+strictness. The complementary slope-zero part then splits
+the filtered module, compatibly with descent.
 
-Indeed contract the component prime to the finite type
-scheme. The generic representation there is absolutely
-irreducible by (Gram) at our point, and in the line case
-some dyadic element has distinct eigenvalues there. Thus
-the generic fibre over its trace image has dimension at
-most three by conjugacy and the finite choice of lines.
-Explicitly over the trace image domain \(D\) a presentation
-in \(a\) affine coordinates has prime of height at least
-\(a-3\) after passing to \(\operatorname{Frac}D\), hence
-already before that passage. The residual local dimension
-is at most \(\dim D+3\), unchanged by completion, which
-still surjects onto our component.
+Only if \(r_2\) is a direct sum do we now use Thorne
+\cite[Theorem D and \S1.1]{ThrOrd}. Both characters are
+potentially crystalline. The displayed order gives his
+ordinary filtration with \(\operatorname{HT}(\varepsilon)=-1\),
+and \(r\) is irreducible, odd and finitely ramified.
+This proves modularity in the split case.
 
-\paragraph{Irreducible at two.}
-Use \(A,B\) of Section~\ref{finite} and count over \(A\)
-without local restrictions at finite places. The calculation
-(C) with just the real places in \(T\) gives dimension
-at least \(1+2d_A+3\) including the coefficient DVR.
-Indeed the real equations still contribute two variables
-net and 11 still supplies the omitted place. The trace
-image therefore has dimension at least \(1+2d_A\).
+\paragraph{One component for both remaining cases.}
+Use \(A,B\) of Section~\ref{finite}. Over \(A\) take the
+unrestricted framed chart in an integral basis at our point,
+fixing determinant and imposing trace zero at infinity.
+With just the real places in \(T\), calculation (C) gives
+dimension at least \(1+2d_A+3\) on every component through
+the point, including the coefficient DVR. Indeed the real
+equations still contribute two variables net and 11 still
+supplies the omitted place.
+
+Passing to the closed trace image costs at most three.
+Contract the component prime from the completed residual
+chart to the finite type matrix scheme of Section~\ref{finite}
+over the fixed determinant pseudo-ring, now over \(O\).
+The generic representation there is absolutely irreducible
+by (Gram) at our point. Its fibre over the generic trace
+has dimension at most three by conjugacy. Thus over the
+trace image domain \(D\) a presentation in \(a\) affine
+coordinates has prime of height at least \(a-3\) over
+\(\operatorname{Frac}D\), hence already before localization.
+The residual local dimension is at most \(\dim D+3\),
+unchanged by completion, which still surjects onto our
+component. So \(\dim D\ge1+2d_A\).
 
 Cut by \(\pi\), the \(u_A\) odd traces and, if marked, the
 four traces at \(v_0\) used for the seed. The dimension left
@@ -6769,21 +6784,20 @@ apply Lemma~\ref{levelsupport} over \(A\) to the original
 trace image. This time the locus through the curve contains
 our characteristic-zero point.
 
+\paragraph{From a quotient to a vector.}
 At that point (Prod) gives a nonzero fibre of \(L\) by
 faithfulness and finiteness. Take a simple quotient after
 finite scalar extension. It is a tensor of simple right
 modules for the local finite-dimensional algebra fibres
-by splitting their semisimple quotients. By (Act), PT (20)
-and Proposition 6.11 \cite{r2847}, the factors are
+by splitting their semisimple quotients. By (Act), PT (20),
+Corollary 6.10 and Proposition 6.11 \cite{r2847}, the factors
+are
 \[
-  \operatorname{Hom}(P_v,\Theta_v^d)[1/2],
+           \operatorname{Hom}(P_v,\Theta_v^d)[1/2],
 \]
-where \(\Theta_v\) is an invariant unit ball in the
-nonordinary Banach representation of \(V_v\), as in
-Section~\ref{compact}. The superscript denotes compact dual.
-By \cite[Theorem 0.20]{r2850} and the same CDP normalization
-the locally algebraic vectors are nonzero and smooth,
-since the jumps are \(-1,0\).
+where \(\Theta_v\) is an invariant unit ball in a simple
+Banach representation with central trace that of \(V_v\).
+The superscript denotes compact dual.
 
 Here the lattice direction matters. Scale the quotient map
 from the scalar extension of \(L\) into the tensor of the
@@ -6794,168 +6808,143 @@ torsion-free of finite rank, so evaluation on finitely many
 vectors embeds it in a finite free module. The exact inverse equivalence
 in (Prod) gives a map from \(M\) into
 \(\widehat\bigotimes_v\Theta_v^d\) with the same containment
-and scalar Hecke action on the image. Pair with a pure tensor
-of nonzero smooth vectors. This gives a nonzero smooth
-eigenfunction in \(W[1/2]\) by compact duality, as required.
+and scalar Hecke action on the image. Pair with any pure tensor
+of nonzero Banach vectors. This gives a nonzero eigenfunction
+in \(W[1/2]\) by compact duality, smooth if each vector is
+smooth.
 
-\paragraph{Reducible at two.}
-We may write
+If \(r_2\) is absolutely irreducible the factors are
+nonordinary as in Section~\ref{compact}.
+By \cite[Theorem 0.20]{r2850} and the same CDP normalization
+the locally algebraic vectors are nonzero and smooth,
+since the jumps are \(-1,0\). This settles that case.
+
+\paragraph{Which line occurs?}
+Suppose \(r_2\) is nonsplit reducible. At every dyadic place
+the two characters for \(V_v\) are
+\(\lambda\varepsilon,\lambda^{-1}\). Use geometric
+reciprocity as in (Order). PT Corollary 6.10 gives two
+possible orders in continuous upper unnormalised induction,
 \[
-       r_2=\begin{pmatrix}\lambda&*\\0&\mu\end{pmatrix},
-       \quad \mu=\varepsilon^{-1}\lambda^{-1},
-       \qquad \lambda\ \text{finite on inertia}.
+       (\lambda^{-1},\lambda)
+          \quad\text{or}\quad
+       (\lambda\varepsilon,\mu).
 \]
-From here on evaluate local characters on \(\Q_2^\times\)
-by geometric reciprocity as in (Order), including at \(2\)
-and \(5\). The filtration is immediate on the multiplicative chart.
-In the potentially crystalline case the two characters
-have cyclotomic exponents \(0,-1\). If the subcharacter has
-exponent \(-1\), pass to a finite Galois field of crystallinity.
-The slope-one line is the filtration step of index one by
-strictness. The complementary slope-zero part then splits
-the filtered module, compatibly with descent, so the extension
-splits. Thus when potentially crystalline we have precisely
-the ordinary filtration of \cite[\S1.1]{ThrOrd}, with
-\(\operatorname{HT}(\varepsilon)=-1\). The representation
-\(r\) is odd, irreducible and finitely ramified. Thorne's
-Theorem D gives modularity.
+When \(\lambda^2=1\) the first is replaced by its character
+and continuous Steinberg constituents, twisted by
+\(\lambda\circ\det\). These have smooth vectors, as does
+the first induction. The second order would put the quotient
+character on the subline. We prove this using just one
+inertia element and its conjugates.
 
-\paragraph{Moving off the multiplicative point.}
-For the remaining case use the second count over \(\Q\),
-allowing 11, with the line of \(\lambda\) recorded and
-no restrictions at odd places. The component has dimension
-at least
+At a place with the second order, take in that induction
+the function supported on \(B l(\Z_2)\) and equal to one
+on \(l(\Z_2)\), where \(B\) is the upper Borel and \(l,n\)
+denote lower and upper unipotents. Pair as above, choosing
+arbitrary nonzero vectors elsewhere. The resulting \(f\)
+is lower invariant, meaning fixed by \(l(\Z_2)\), and for
 \[
-                1+2+5-3=5 .
+ t=\operatorname{diag}(1,5),\qquad
+ d=\operatorname{diag}(1,2),\qquad U=\sum_{a=0,1}l(a)d
 \]
-Indeed take \(T=\{\infty,2\}\) in (C). The relative surplus
-is \(-3\). For the upper triangular trace-zero Lie algebra
-of dimension two the local cocycle space has dimension
-\(4+h^2\) by Euler characteristic. There are at most
-\(h^2\) obstructions by the same upper triangular lifting
-test and one slope variable. This includes nonsplit residue.
+we have \(tf=\mu(5)f\) and \(Uf=\mu(2)f\), the latter by
+subdivision as in FM \S8.2. Both eigenvalues are units.
 
-Adjoin the values of the marked character to the trace
-image. They are integral by Cayley--Hamilton and three
-values suffice, on \(2,-1,5\) by reciprocity, since the
-residual characters are trivial. Thus the resulting complete
-domain \(D\) has dimension at least two. The line survives
-at absolutely irreducible global points. Indeed for dyadic
-\(g,h\) one has
-\[
-          (r(g)-\lambda(g))(r(h)-\mu(h))=0 .
-\]
-Take traces against arbitrary group matrices to descend
-this identity to those points by the perfect pairing.
-For distinct characters the image of a nonzero second
-factor supplies the desired line.
+\paragraph{An integral approximation.}
+We claim that \(f\) is a uniform limit of smooth lower
+invariant vectors in the unit part of \(U\) with all
+\(t\)-characters of order greater than two.
 
-In fact \(D\) is finite over
-\(\Lambda=O[[\lambda(5)-1]]\). Otherwise modulo \(\pi\)
-and \(\lambda(5)-1\) there is a curve with varying trace,
-by finiteness of the marks. At two both characters are
-unramified there since \(-1\) has order two. This is
-exactly the unramified disk case of Lemma~\ref{vertical}
-and Lemma~\ref{independent}. Their proofs use only the
-residual trace, the allowed places and this pair. In
-particular reducibility would force constant trace by
-Kronecker--Weber, and the compact-open test after restriction
-again contradicts variation. Complete Nakayama gives
-finiteness, and dimension forces injectivity.
+First ignore \(U\). On the compact space of definite classes
+of Section~\ref{finite} modulo \(l(\Z_2)\), no positive
+power of \(t\) has a fixed point. Otherwise a projective
+stabilizer would contain a triangular element with eigenvalue
+ratio a nonzero power of 5, contradicting finiteness.
+Take finite quotients by shrinking principal levels at
+all dyadic places before taking lower orbits. The minimum
+\(t^2\)-orbit length tends to infinity by compactness, and
+all lengths are powers of two. Approximate \(f\) by a function
+at one finite level. At a much deeper level subtract on
+each \(t^2\)-orbit its sum at a single point. The correction
+is uniformly small since each sum is a coarser sum times
+the ratio of orbit lengths. The resulting function has no
+\(t^2\)-invariant component. Project back to our residual
+Hecke summand, which commutes with these actions.
 
-Choose one totally real solvable Galois field as in
-Lemma~\ref{levelsupport}, of even degree split at two,
-making the odd inertias unipotent throughout this family.
-Restriction stays irreducible off a proper closed subset
-by (Gram) at our point. In this open there is a dense set
-of coefficient points with \(\lambda(5)\) of two-power
-order greater than two. Indeed Weierstrass preparation
-gives density downstairs, and a nonzero ideal of \(D\)
-meets \(\Lambda\) nontrivially by integrality.
-
-At these points \(\lambda^2\) is finite and nontrivial
-on inertia. Over a finite Galois extension \(K\) killing this
-inertia put \(\nu=\lambda^2|_{G_K}\). For nontrivial
-unramified \(\nu\), all extensions of \(1\) by
-\(\varepsilon\nu\) are crystalline. Indeed local duality
-and Euler characteristic give dimension \([K:\Q_2]\).
-The split isocrystal already gives that many independent
-extensions by varying the filtration lift of the quotient
-line, one parameter per embedding. The filtered extensions
-are weakly admissible by extension closure, distinct since
-the slopes differ, and add by adding the lifts relative
-to the split one. Use the crystalline equivalence
-\cite[Theorem 9.3.4]{r2853}. If \(\nu=1\), the quotient of Kummer
-classes by units is the valuation line, on which the
-twisted inertia acts nontrivially. A restricted class
-has zero image there. Thus the points are potentially
-crystalline and Thorne's theorem applies.
-
-\paragraph{Returning with the correct character.}
-Transfer to the chosen field as in Section~\ref{finite}.
-One Iwahori level at the allowed odd places suffices by
-unipotent inertia. At each dyadic place the characters for
-\(r\varepsilon\) are \(\lambda\varepsilon,\lambda^{-1}\).
-Their inertia characters in the Weil parameter are distinct.
-By (Order) with \(j=0\) the smooth upper unnormalised
-induction has characters
-\[
-                         (\lambda^{-1},\lambda).
-\]
-Here (Order) uses \(\alpha=\lambda^{-1}\),
-\(\beta=\lambda|\cdot|\). This order makes both characters
-unitary. We follow FM \S8.2 for the integral return.
-
-Write \(l,n\) for lower and upper unipotents and \(T_0\)
-for the product of the diagonal unit groups. In \(W[1/2]/W\)
-take the vectors fixed by \(l(\Z_2)\) everywhere above two
-and periodic under the product \(U\) of
-\[
-               \sum_{a=0,1}l(a)\operatorname{diag}(1,2).
-\]
-The sums depend only on representatives modulo two,
-preserve lower invariance and commute there with diagonal
-units by conjugation. In each smooth induction the function
-supported on \(B l(\Z_2)\), equal to one on the lower disk,
-has the indicated torus character and eigenvalue
-\(\lambda(2)\) by subdivision. Here \(B\) denotes the
-upper Borel. Scale the product vector into the function
-lattice. Its eigenvalue is a unit, so every reduction is
-periodic.
-
-If a periodic vector is fixed by the diagonal subgroup
-congruent to one modulo \(2^c\), \(c\ge2\), it is fixed by
-\(n(2^c\Z_2)\) everywhere. Indeed with \(d=\operatorname{diag}(1,2)\)
-and \(y=1+xa\),
+On lower invariants \(U\) commutes with diagonal units,
+since \(l(a+2b)d=l(a)d l(b)\). It preserves every finite
+level given here by lower invariance, diagonal units
+congruent to one modulo \(2^j\) and \(n(2^j\Z_2)\),
+\(j\ge2\), with arbitrary fixed level elsewhere. Indeed
+for \(x\in2^j\Z_2,\ y=1+xa\),
 \[
  n(x)l(a)d=l(a/y)d\operatorname{diag}(y,y^{-1})n(2x/y).
 \]
-For \(x\in2^j\Z_2,\ j\ge c\), this improves upper invariance
-from \(j+1\) to \(j\) under \(U\). Iterate through a multiple
-of the period, starting at any common level of smoothness.
+The powers \(U^{m!}\) are contractions and converge at
+each finite level to the projection onto generalized unit
+eigenvalues, by Jordan form. They tend to the identity
+on \(f\). Applying the projections to our approximations
+proves the claim without any assertion about lifting a
+chosen torus character.
 
-Consequently the compact dual of the periodic space is
-finite over \(O[[T_0]]\), with actions by precomposition.
-Indeed the \(\pi\)-torsion fixed by \(T_0\) is finite by
-the common open subgroup just found and finite double
-cosets. Apply compact Nakayama. The global pseudo-ring
-of the chosen field acts by the interpolated Hecke
-operators, commuting with \(T_0\). Consider its completed
-tensor product with \(O[[T_0]]\). Every element killing
-the dual vanishes in \(D\) under restriction of traces
-and the displayed assignment of diagonal characters.
-Indeed it vanishes on the dense set by the reductions
-of the product vector at every depth, allowing finite
-scalar extensions. Hence it vanishes also at our original
-point, where the diagonal units act through a finite character.
+\paragraph{Reading the subline on smooth vectors.}
+Decompose a smooth approximation into classical packets
+and diagonal unit characters \((\chi^{-1},\chi)\), with
+\(\chi(5)^2\ne1\). This excludes norm characters. On the
+unit part passage to lower unipotent coinvariants is
+injective. Indeed \(U^m\) is \(2^m d^m\) times averaging
+over \(l(2^{-m}\Z_2)\), which eventually kills a finite
+sum of lower differences. On coinvariants \(U\) acts by
+\(2d\). As after (Eight), take a character quotient of the
+Jacquet module for this unit type and a unit eigenvalue \(u\)
+of \(U\) occurring there. Indeed the eigenvector survives
+localization at its torus character, and the Jacquet module
+is finitely generated over the torus. Frobenius reciprocity and swapping
+the two axes give upper unnormalised induction of
+\((\eta,\gamma)\), where
+\[
+           \eta|_{\Z_2^\times}=\chi,\qquad \eta(2)=u/2 .
+\]
+Indeed \(\eta\) is the \emph{second} diagonal character for
+the lower Borel. Distinct inertia makes the induction
+irreducible.
 
-By finiteness the fibre there is nonzero. After imposing
-this diagonal character the dual is finite over \(O\),
-and is a quotient of the dual at a single open level by
-the same invariance calculation. Taking the coefficient
-eigenquotient after inverting two therefore gives a smooth
-eigenvector on functions. The descent test finishes the
-proof of modularity.
+By the weight-two comparison of Section~\ref{finite} this
+is the endpoint in (Order), with \(\beta=\eta\) of slope
+\(-1\) and \(\alpha=\gamma|\cdot|\) of slope zero, exchanging
+the two inducing characters in normalized induction.
+The slope \(-1\) line is admissible and gives the
+subcharacter \(\eta x\) for the packet parameter twisted
+by \(\varepsilon\), with \(x\) the identity character.
+Thus for the global parameter \(\rho\) itself the subcharacter
+is \(\eta|\cdot|^{-1}\), equal to \(\chi\) on units.
+
+Choose \(\tau\) in inertia over 5, so
+\(\varepsilon(\tau)=5\), and let \(h\) range over its
+local conjugates. For every global \(g\) we obtain
+\[
+  \operatorname{tr}\big((\rho(\tau)-\chi(5))
+       (\rho(h)-5^{-1}\chi(5)^{-1})\rho(g)\big)=0 .          \tag{Line}
+\]
+Indeed the second factor maps into the line killed by the
+first. On the full space the single operator
+\[
+  T(\tau hg)-5^{-1}t^{-1}T(\tau g)-tT(hg)+5^{-1}T(g)
+\]
+therefore kills every approximation, by expanding (Line).
+The traces commute with \(t\) and all four terms preserve
+the lattice. No bound on projections to individual unit
+characters is needed. The operator kills \(f\), so (Line)
+holds for \(r\) with \(\mu(5)\) in place of \(\chi(5)\).
+
+By absolute irreducibility over the chosen field and
+the perfect matrix pairing the product of the first two
+factors vanishes. The roots \(\lambda(5),\mu(5)\) are
+distinct since only the former has finite order. Thus
+the \(\mu(5)\)-eigenline of every \(r(h)\) is that of
+\(r(\tau)\). This line is locally invariant, splitting
+the extension, a contradiction. All factors therefore
+have smooth vectors and the descent test applies.
 
 \subsection{Recovering the level}
 Use local compatibility over \(\Q\) at every finite place,

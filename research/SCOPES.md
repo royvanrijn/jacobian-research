@@ -117864,6 +117864,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Lemma 11.4 proves uniform division on truncated layers, works at a separate special prime on each reduced component and constructs the sign intertwiners before imposing old level. The more general full-germ proposition has separate hypotheses.
 
+### ARITH-HECKE-WATKINS-ORDINARY-SUBLINE
+
+[The ordinary subline from one inertia element](arithmetic/HECKE_WATKINS_ADDITIVE.md)
+
+**Exact scope:** In the trace support of trivial-centre definite forms, for an absolutely irreducible global parameter with inverse cyclotomic determinant and a nonsplit dyadic extension with finitely ramified subcharacter λ and quotient μ, the continuous induction of (λε,μ) cannot occur among the simple Banach factors of (Prod) at that place.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Under the indicated inputs, correct finite orbit sums and project to the unit part at one place. A single integral four-term trace operator detects the subline. Lean covers trace expansion and eigenspace invariance under the stated spanning and conjugacy hypotheses. This does not distinguish the two lines of a local direct sum.
+
 ### ARITH-HECKE-WATKINS-WEIGHT-TWO
 
 [Modularity at the transitive coefficient points](arithmetic/HECKE_WATKINS_ADDITIVE.md)
@@ -117876,7 +117890,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Section 12.2 adapts FM §§7–8. Induced points use theta series, locally irreducible points use the compact quotient and solvable descent. In the ordinary case apply Thorne only at potentially crystalline points. At multiplicative reduction specialize both trace and torus character from weights with ramified square.
+**Verification limits:** Section 12.2 handles induced points by theta series. Outside those points only direct sums at two use Thorne. Local irreducibility and nonsplit reducibility share the unrestricted component, the simple compact quotient and solvable descent. In the latter case use (Line) to force smooth vectors, including at multiplicative reduction.
 
 ### ARITH-HECKE-WATKINS-FULL-GERM
 
@@ -118358,7 +118372,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including Thorne’s ordinary modularity theorem, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including Thorne’s ordinary modularity theorem for direct sums at two, the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

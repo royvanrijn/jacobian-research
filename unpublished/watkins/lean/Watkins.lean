@@ -991,6 +991,50 @@ theorem inertiaTraceIdeal (A : Matrix n n R) (B : ι → Matrix n n R)
 end TraceIdeal
 
 
+section OrdinaryLine
+open Matrix
+variable {R n ι σ : Type*} [CommRing R] [Fintype n] [DecidableEq n]
+
+/-- The integral operator in (Line) uses just four traces and two scalars. -/
+theorem lineTrace (A H B : Matrix n n R) (a b : R) :
+    (((A - a • 1) * (H - b • 1)) * B).trace =
+      ((A * H) * B).trace - b * (A * B).trace -
+        (a * (H * B).trace - (a * b) * B.trace) := by
+  simp only [Matrix.sub_mul, Matrix.mul_sub, Matrix.smul_mul, Matrix.mul_smul,
+    Matrix.one_mul, Matrix.mul_one, trace_sub, trace_smul, smul_eq_mul, mul_assoc]
+  ring
+
+/-- If all conjugates H s of inertia A satisfy the trace test against
+a spanning family B, the a-eigenspace is invariant under the local action P.
+The hypotheses include neither simultaneous triangularity nor a chosen basis. -/
+theorem inertiaEigenspace {k : Type*} [Field k]
+    (A : Matrix n n k) (B : ι → Matrix n n k) (H P : σ → Matrix n n k)
+    (a b : k) (sep : a ≠ b)
+    (conj : ∀ s, H s * P s = P s * A)
+    (full : ∀ X, X ∈ Submodule.span k (Set.range B))
+    (test : ∀ s j, ((A * H s) * B j).trace - b * (A * B j).trace -
+         (a * (H s * B j).trace - (a * b) * (B j).trace) = 0)
+    (s : σ) (v : n → k) (eig : A *ᵥ v = a • v) :
+    A *ᵥ (P s *ᵥ v) = a • (P s *ᵥ v) := by
+  let D := (A - a • 1) * (H s - b • 1)
+  have zero : D = 0 := by
+    have I : Ideal.span (Set.range fun j => (D * B j).trace) ≤ ⊥ := by
+      apply Ideal.span_le.mpr
+      rintro _ ⟨j, rfl⟩
+      exact Ideal.mem_bot.mpr ((lineTrace A (H s) (B j) a b).trans (test s j))
+    rw [inertiaTraceIdeal D B full] at I
+    ext i j
+    exact Ideal.mem_bot.mp (I (Ideal.subset_span ⟨(i, j), rfl⟩))
+  have ev : H s *ᵥ (P s *ᵥ v) = a • (P s *ᵥ v) := by
+    rw [mulVec_mulVec, conj, ← mulVec_mulVec, eig, mulVec_smul]
+  have z : D *ᵥ (P s *ᵥ v) = 0 := by rw [zero, zero_mulVec]
+  dsimp only [D] at z
+  rw [← mulVec_mulVec, sub_mulVec (H s), ev, smul_mulVec, one_mulVec,
+    ← sub_smul, mulVec_smul, sub_mulVec, smul_mulVec, one_mulVec] at z
+  exact sub_eq_zero.mp ((smul_eq_zero.mp z).resolve_left (sub_ne_zero.mpr sep))
+
+end OrdinaryLine
+
 section AuxiliaryLevel
 universe u
 variable {R : Type*} {X Y : Type u} [CommRing R] [AddCommGroup X] [Module R X]
@@ -1147,6 +1191,8 @@ end Homology
 #print axioms crossingCount
 #print axioms traceDetection
 #print axioms inertiaTraceIdeal
+#print axioms lineTrace
+#print axioms inertiaEigenspace
 #print axioms tameMinors
 #print axioms edgeIsomorphism
 #print axioms fourTorsionSign
