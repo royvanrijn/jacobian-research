@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3098 cited resources; 1189 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3099 cited resources; 1189 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-322 scoped comparisons name 876 DAG nodes, including 387 of 8579 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+322 scoped comparisons name 876 DAG nodes, including 387 of 8581 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2110,6 +2110,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On pseudo-null Iwasawa modules](https://www.numdam.org/item/JTNB_2022__34_2_583_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GREENBERG-ASCENT |
 | [On Pólya frequency functions. I. The totally positive functions and their Laplace transforms](https://link.springer.com/article/10.1007/BF02790092) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION, FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE, FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS |
 | [On Pólya frequency functions. II. Variation-diminishing integral operators of the convolution type](https://acta.bibl.u-szeged.hu/13626/1/math_012_pars_b_097-106.pdf) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; EXT-SFC-SCHOENBERG-POLYA-FREQUENCY-CHARACTERIZATION, FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE, FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS, PIS-THREE-CELL-RIGHT-CONTACT-SPECTATOR-SOURCE-DISORDER, PIS-THREE-CELL-SPECTATOR-SOURCE-MULTIPLICITY |
+| [On quadratic fields with large 3-rank](https://www.math.u-bordeaux.fr/~kbelabas/research/r3.pdf#page=13) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-THETA-HIGHER-PFAFFIAN-TESTS |
 | [On quadratic twists of elliptic curves and some applications of a refined version of Yu’s formula](https://arxiv.org/pdf/1003.4393#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-QUADRATIC-TEN-MODELS |
 | [On quantitative aspects of ideal membership certificate and GCD inequality for polynomials evaluated at almost units](https://arxiv.org/html/2611.11341v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-ALMOST-UNIT-MOVING-POLYNOMIAL-LOG-HEIGHT-CURVE-COVER-COUNTEREXAMPLES |
 | [On ranks of Jacobians of twists of hyperelliptic curves](https://arxiv.org/pdf/2612.01623) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KUMMER-431-QUADRATIC-EXCLUSION |

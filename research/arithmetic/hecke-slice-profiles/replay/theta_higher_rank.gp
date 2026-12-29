@@ -97,14 +97,46 @@ theta_value(n)={
   count/2
 };
 
-\\ The polynomial has integral coefficients after multiplying by 9.
+\\ The polynomial has 3-integral coefficients after multiplying by 9.
 cohen(n)={
   my(d=3*n,F=-9*d^13*subst(bernpol(14),x,x/d)/14);
-  require(denominator(F)==1,"Bernoulli denominator");
+  require(valuation(denominator(Vec(F)),3)==0,"Bernoulli denominator");
   my(t=vector(2187,i,lift(Mod(subst(F,x,i),2187))));
   my(z=sum(k=1,d,kronecker(d,k)*t[1+(k-1)%2187]));
   require(z%9==0,"special value integrality");
   (n^7*z/9)%243
+};
+
+\\ Evaluate by matchings, independently of the complementary minors.
+pfaff(B)={
+  my(m=matsize(B)[1]);
+  if(!m,return(1));
+  sum(j=2,m,my(I=select(k->k!=j,[2..m]));(-1)^j*B[1,j]*pfaff(vecextract(B,I,I)))
+};
+
+pf_test(n,M,H,N,u,t,S)={
+  my(r=matsize(M)[1],k=r-matrank(Mod(M,3)),P=lift(Mod((-1)^(r*(r-1)/2)*pfaff(matconcat([z*H,M;-M~,N])),3)));
+  my(L=polcoef(P,1),p=lift(Mod(L/u,3)),check=0);
+  for(i=1,r,for(j=i+1,r,
+    my(I=select(v->v!=i && v!=j,[1..r]));
+    for(a=1,r,for(b=a+1,r,
+      my(J=select(v->v!=a && v!=b,[1..r]));
+      check-=(-1)^(i+j+a+b)*H[i,j]*N[a,b]*matdet(vecextract(M,I,J))))));
+  require((L-check)%3==0 && (polcoef(P,0)-matdet(M))%3==0,"Pfaffian signs");
+  require(S%3^(r+min(k,2))==0 && (u*(S/3^r)-matdet(M))%3==0,"leading scalar");
+  require((t-S-3^(r+1)*p)%3^(r+2)==0,Str("Pfaffian conjecture at ",n));
+  if(!k,
+    my(V=Mod(M,3)^(-1),tr=lift(trace(V~*N*V*H)));
+    require(Mod(t/3^r,9)/Mod(S/3^r,9)==Mod(1+3*tr/2,9),"trace"));
+  if(k==1,
+    my(a=lift(matker(Mod(M~,3))[,1])~,c=lift(matker(Mod(M,3))[,1])~);
+    my(b=lift(matinverseimage(Mod(M~,3),-N~*c~))~,lam=0);
+    for(j=1,2,if((matadjoint(M)-j*c~*a)%3==0*M,lam=j));
+    require(lam && (b*M+c*N)%3==vector(r) && (lam*a*H*b~-L)%3==0,"signed radical entry"));
+  if(k==2,
+    my(A=matker(Mod(M~,3)),B=matker(Mod(M,3)));
+    require((L!=0)==(matrank(A~*H*A)==2 && matrank(B~*N*B)==2),"kernel restrictions"));
+  [k,p,P]
 };
 
 points(n,P,Q)={
@@ -136,6 +168,7 @@ example(n,cyc,X,Y,ny,hx,a,b,c,expected)={
   lam=0;for(i=1,2,if((matadjoint(M)-i*c~*a)%3==0*M,lam=i));
   require(lam && unit && a!=vector(r) && c!=vector(r),"adjugate");
   S=cohen(n);t=theta_value(n);R=(t-S)/27%3;
+  pf_test(n,M,H,N,unit,t,S);
   L=sum(i=1,n\3,(n-6*i)*kronecker(i,n));v=valuation(L,3);
   require(valuation(S,3)==r+1 && (S-n^7*(4*L-6*K.no))%27==0,"Tate values");
   scalar=lift(Mod(unit*S/3^(r+1)/lam,3));kappa=a*H*b~%3;q=(scalar+kappa)%3;
@@ -254,6 +287,7 @@ census()={
     indices=concat(indices,n);values=concat(values,rho);ranks=concat(ranks,m);
     tally[m+1,rho+1]++;
     my(c=theta_value(n),S=cohen(n));
+    require(pf_test(n,(C+D)%3,[0,-TX;TX,0],[0,-TY;TY,0],u,c,S)[2]==rho,"rank-two product");
     require((c-S)%27==0 && (c-S)/27%3==rho,Str("signed comparison at ",n));
     if(m==1 && c,
       nonzero++;require(valuation(c,3)==3,"off cancellation");
@@ -271,6 +305,106 @@ census()={
   require(vecextract(R,[1..#indices],"4..19")*P==Mod(values~,3),"signed census");
   print("anchor values ",v,"  determinant ",lift(matdet(W)));
   print("rank-two twists ",#indices,"  mixed rank by product ",tally,"  off cancellation ",nonzero)
+};
+
+\\ Optional higher-rank replay with the compiled integer counter.
+counts(args)={
+  my(v=externstr(Str(".scratch/theta_pfaffian ",args)));
+  require(#v>=2 && v[#v]=="done","incomplete integer count");
+  v[1..#v-1]
+};
+
+cohen_hist(n,H)={
+  my(d=3*n,F=-3*d^13*subst(bernpol(14),x,x/d)/14);
+  require(#H==2187 && vecsum(H)==0 && valuation(denominator(Vec(F)),3)==0,"Bernoulli input");
+  my(tab=vector(2187,i,kronecker(-3,i)*lift(Mod(subst(F,x,i),2187))));
+  my(r=sum(i=1,2187,H[i]*sum(j=0,2,tab[1+(i-2+n*j)%2187])));
+  require(r%3==0,"special value integrality");
+  n^7*r/3%729
+};
+
+\\ If three factors carry 3-parts then H/9 kills every ideal class.
+rank_three_indices()={
+  my(rows=counts(0),indices=List(),last=0,groups=0);
+  require(#rows==552447,"class-number sieve");
+  for(i=1,#rows,
+    my([n,h]=eval(rows[i]),skip=0);
+    require(last<n && n<=120000000 && n%12==7 && h>0 && h%27==0,"sieve domain");
+    last=n;
+    if(!issquarefree(n),next);
+    forprime(p=2,73,
+      if(kronecker(-n,p)==1 && Vec(qfbred(qfbprimeform(-n,p)^(h/9)))[1]!=1,skip=1;break));
+    if(skip,next);
+    my(K=bnfinit(x^2+n,1));
+    require(K.no==h && K.disc==-n && bnfcertify(K)==1,"class-number check");
+    groups++;
+    if(#select(v->v%3==0,K.cyc)==3,listput(indices,n)));
+  require(groups==1890 && #indices==247,"rank-three coverage");
+  Vec(indices)
+};
+
+higher_basis(n,r,side,rows)={
+  my(D=if(side==2,-n,3*n),d=if(side==2,3*n,-n),G=[],pr=[],Z=[],wild=0);
+  forprime(p=5,500,if(kronecker(d,p)==1,pr=concat(pr,p);if(#pr==10,break)));
+  for(i=1,#rows,
+    my([A,U,V]=rows[i],t=rows[i]);
+    if(!polisirreducible(x^3-3*A*x-U),next);
+    my(w=side==2 && !strict_test(n,t));
+    if(w && wild,next);
+    my(z=apply(p->symbol(p,sqrt(Mod(d,p)),t,side),pr)~);
+    if(matrank(Mod(Mat(concat(G,[z])),3))==#G,next);
+    virtual(t,D);G=concat(G,[z]);
+    if(w,wild=1;Z=concat([t],Z),Z=concat(Z,[t]));
+    if(#Z==r,return(Z)));
+  Z
+};
+
+higher_test(n,r)={
+  my(K=bnfinit(x^2+n,1),X,Y);
+  require(n%12==7 && issquarefree(n) && K.disc==-n && isfundamental(3*n),"progression");
+  require(bnfcertify(K)==1 && #select(v->v%3==0,K.cyc)==r,"three-rank");
+  my(bounds=if(r==4,["125000 1100"],if(n>120000000,["36000 630"],["14000 360","55000 1500"])));
+  for(i=1,#bounds,
+    my([XX,YY]=eval(counts(Str(n," ",bounds[i]))[1]));
+    X=higher_basis(n,r,1,XX);Y=higher_basis(n,r,2,YY);
+    if(#X==r && #Y==r,break));
+  require(#X==r && #Y==r,Str("no basis at ",n));
+  my(C=Mat(apply(t->ideal_values(n,t,X,1)~,Y)),D=Mat(apply(t->corrected(n,t,Y)~,X))~,M=(C+D)%3);
+  my(u=orientation(n,K,X,Y,C),H=(-symbols(n,X,1))%3,N=(-symbols(n,Y,2))%3);
+  my([t,hist]=eval(counts(n)[1]),S=cohen_hist(n,hist)%3^(r+2));
+  if(n==3321607 || n==3640387,
+    require(t==theta_value(n) && S==cohen(n),"direct theta and Bernoulli sums"));
+  my([k,p,P]=pf_test(n,M,H,N,u,t,S));
+  if(n==324916951,
+    require(M==[0,1,2;0,0,0;0,1,2] && [H[2,3],-H[1,3],H[1,2]]%3==[0,0,1]
+      && [N[2,3],-N[1,3],N[1,2]]%3==[2,1,2],"kernel example"));
+  if(n<=4897363 || n==45183043 || n==81592963 || n>120000000,
+    print(n," [nullity,u,P,c,S,digit] ",[k,u,P,t,S,p]));
+  [k,p,t,S,u,P]
+};
+
+higher_census()={
+  my(v=rank_three_indices(),tally=matrix(4,3),off=vector(3));
+  for(i=1,#v,
+    my([k,p,t,S,u,P]=higher_test(v[i],3));
+    tally[k+1,p+1]++;
+    if(k==1 && t%243,off[p+1]++));
+  require(tally==[43,37,30;43,39,45;10,0,0;0,0,0] && off==[8,2,9],"rank-three counts");
+  print("rank-three twists ",#v,"  nullity by digit ",tally,"  off cancellation at nullity one ",off);
+  my(extra=[324916951,375767083,395577283,412052659,601172287]);
+  for(i=1,#extra,
+    my([k,p,t,S,u,P]=higher_test(extra[i],3));
+    require(k==2 && p==[1,2,2,1,1][i],"nonzero kernel product"));
+  my(four=[1876623871,2676277123,4724490703,5252241199,6127792087,6903777631,7993105123,8417780779,9552870967,9906365947]);
+  my(quadratic=0);
+  for(i=1,#four,
+    my([k,p,t,S,u,P]=higher_test(four[i],4));
+    require(k==[0,0,1,0,0,1,0,0,0,1][i] && p==[1,2,0,2,1,1,0,2,2,2][i],"rank-four cases");
+    if(polcoef(P,2),
+      quadratic++;
+      require((t-S-243*lift(Mod((subst(P,z,1)-polcoef(P,0))/u,3)))%729!=0,"evaluation control")));
+  require(quadratic==6,"quadratic terms");
+  print("rank-four twists ",#four,"  nonzero quadratic coefficients ",quadratic)
 };
 
 run()={
@@ -295,6 +429,7 @@ run()={
     [[0,1,0;1,0,1;0,2,0],[2,0,1;1,0,2;1,0,2],[0,1,0;2,0,1;0,2,0],[0,0,2;0,0,0;1,0,0],-1324766340,0,162,0,1,1,2,1,0]);
   points(3321607,[1248924232/9,44132292249796/27],[1513299475589999277072217/65344882450855401,1817130612888743677276273280974055195/16703880391924348071811851]);
   census();
+  if(getenv("THETA_PFAFFIAN")=="1",higher_census());
   print("passed")
 };
 iferr(run(),err,print(err);quit(1));

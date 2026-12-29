@@ -1,4 +1,4 @@
-# The last mixed direction in the conductor-27 family
+# Signed corrections in the conductor-27 family
 
 Let \(n>0\) be squarefree, \(n\equiv7\bmod12\), \(t=-n\), and set
 \[
@@ -15,6 +15,14 @@ Use the [signed theta coefficient and Cohen series](HECKE_THETA_TATE.md)
  R_n=(\mathfrak c_n-S_n)/27\bmod3 .
 \]
 
+The [signed Pfaffian conjecture](#a-pfaffian-at-arbitrary-mixed-nullity)
+predicts the difference \(\mathfrak c_n-S_n\) modulo \(3^{r+2}\)
+for \(r\ge2\) from the two residual pairing matrices. The formula
+holds when the mixed nullity is at least three. At nullity two
+we determine exactly when its two sides vanish. The [finite tests](#testing-the-moving-digit)
+agree at 472 twists, including all rank-three indices through
+\(120000000\) and ten rank-four examples. The full sign remains open.
+
 The relevant rank is the **nullity of the mixed pairing**. If it is one,
 only a plane survives to nine, even when three-Selmer has dimension \(2r\).
 There are two ways to determine what happens to the plane.
@@ -26,7 +34,7 @@ There are two ways to determine what happens to the plane.
   The zero case uses the separately accepted corank-zero converse.
 
 The [two cubic characters](#two-cubic-characters-at-the-prime-three)
-give the signed arithmetic correction. At \(r=2\) it is a product
+give the arithmetic term in the conjecture. At \(r=2\) it is a product
 of their values at primes over three, divided by \(-u\).
 The [interpolation theorem](#recovering-the-modular-digit-from-sixteen-products)
 recovers the modular digit from sixteen fixed products and reduces
@@ -782,6 +790,145 @@ good-prime recurrences. Thus the remaining question is about relations
 **between** square classes. The rank-three example below concerns
 a different digit and is outside (16).
 
+## A Pfaffian at arbitrary mixed nullity
+
+Drop the nullity-one hypothesis. Write \(k=r-\operatorname{rank}M\),
+\(U=\{a:aM=0\}\), \(V=\{c:Mc^t=0\}\) and put
+\[
+ P(z)=(-1)^{r(r-1)/2}\operatorname{Pf}
+ \begin{pmatrix}zH'&M\\-M^t&N\end{pmatrix},\qquad
+ p_n=u^{-1}[z]P(z)\in\mathbf F_3 .
+\]
+This polynomial uses the two diagonal blocks in (1) on different curves.
+It is a device for combining their entries. We make no assumption
+that the polynomial matrix is itself a Cassels–Tate pairing.
+
+**Conjecture (Signed Pfaffian correction).**
+For every squarefree
+\(n>0\), \(n\equiv7\bmod12\), with \(r\ge2\),
+\[
+ \boxed{\mathfrak c_n-S_n\equiv3^{r+1}p_n\pmod{3^{r+2}}.}          \tag{18}
+\]
+The right side uses any integral representative of \(p_n\).
+In particular (18) asserts divisibility *before* division. This matters
+when \(M\) is invertible, since both terms on the left then have
+valuation \(r\).
+
+Here are the parts accessible by descent and orders. As in (9), the
+implication from Selmer corank zero to nonvanishing uses the accepted
+[corank-zero converse](#the-full-theta-test-and-the-limit-of-the-comparison).
+Use \(v_3(0)=\infty\).
+
+**Theorem (Pfaffian and the two kernels).**
+The polynomial \(P/u\)
+is basis independent and
+\[
+ P(0)=\det M\equiv u S_n/3^r\pmod3,\qquad
+ v_3(S_n)\ge r+k,\qquad
+ v_3(\mathfrak c_n)\ge r+\lceil k/2\rceil .                       \tag{19}
+\]
+For \(k=2m\), all coefficients of \(P\) below degree \(m\) vanish and
+\[
+ v_3(\mathfrak c_n)=r+m
+ \ \Longleftrightarrow\
+ H'|_U,\ N|_V\text{ are both nondegenerate}
+ \ \Longleftrightarrow\ [z^m]P(z)\ne0.                            \tag{20}
+\]
+In dimension zero the restrictions are nondegenerate by convention.
+The consequences for (18) are as follows.
+
+* At \(k=0\) the conjecture is equivalent to the unit congruence
+  \[
+    \mathfrak c_n/S_n\equiv
+      1+\tfrac32\operatorname{tr}(M^{-t}NM^{-1}H')\pmod9 .        \tag{21}
+  \]
+  The trace is taken modulo three. Even agreement of the leading
+  units modulo three needs justification beyond the order argument.
+  At \(r=2\) that first digit follows from the congruence modulo 27.
+* At \(k=1\), \(p_n=\rho_n\) by (15). Thus (18) holds on cancellation
+  by (10), leaving the signed comparison precisely when
+  \(v_3(\mathfrak c_n)=r+1\).
+* At \(k=2\), \(S_n\equiv0\bmod3^{r+2}\). The two sides of (18)
+  vanish together. In bases with \(M=\operatorname{diag}(I_{r-2},0_2)\),
+  \[
+      p_n=-H'_{r-1,r}N_{r-1,r}/u.
+  \]
+  Only the sign when both restrictions are nonzero remains open.
+* At \(k\ge3\), (18) holds with both sides zero.
+
+*Proof.* The congruence action of the two basis changes multiplies
+\(P\) by the product of their determinants, just as for \(u\) in (4).
+In a matching with \(j\) pairs in the first block there must be \(j\)
+in the second. Summing the cross matches gives complementary minors
+of size \(r-2j\), with constant term \(\det M\) and linear term (15)
+for every \(M\). Thus the coefficient vanishes for \(2j<k\).
+In bases reducing \(M\) to \(\operatorname{diag}(I_{r-k},0_k)\),
+at \(k=2m\) and \(j=m\) the cross pairs are forced. What remains is
+\[
+ [z^m]P=(-1)^m\operatorname{Pf}(H'|_U)\operatorname{Pf}(N|_V).
+\]
+Indeed moving the last \(k\) left indices past the first \(r-k\)
+right indices is even, and the two cross-block sign exponents
+\(\binom r2,\binom{r-k}2\) differ by \(m\bmod2\). This proves the
+second equivalence in (20) and includes (14) for \(r=k=2\).
+
+The right kernel \(3A_{14}[9]\) has dimension \(k\) by
+[scalar reduction](HECKE_TATE_FOURTEEN_TWISTS.md#scalar-characters-and-their-selmer-groups).
+Thus \(k\) of the \(r\) factors have order at least nine. This
+proves the bound on \(S_n\). The construction up to the **first**
+identity of (8) uses no kernel vector. Taking determinants in
+\(ZA(\tau)=VD(\tau)\) there (where \(V\) denotes the inertia matrix),
+dividing by \(3^r\) and using (5)–(7) gives
+\[
+ \det M\equiv \det P_{\rm cl}\,
+ \frac{L(-13,\chi_{3n})}{3^r}\,
+ \frac{3^h}{2H}\frac{\det B}{2^r}\equiv u\,S_n/3^r\pmod3 ,
+\]
+where \(P_{\rm cl}=(x_i(g_j))\) and \(n^7\equiv1\bmod3\).
+For \(k=0\) differentiate \(P(z)^2\) as a determinant at zero.
+The upper left block of the inverse at zero is \(M^{-t}NM^{-1}\).
+Hence \(2P'(0)/P(0)\) is the trace in (21). Division of (18) by
+\(S_n\), of valuation \(r\), gives (21) in both directions.
+
+For the other bound, project the radical of the first matrix in (1)
+to its second component. This gives
+\[
+ 0\longrightarrow U\longrightarrow D_9(A)
+   \longrightarrow\operatorname{rad}(N|_V)\longrightarrow0 .
+\]
+Indeed \(c\in V\) admits a solution of \(bM=-cN\) precisely when
+\(cN\) annihilates \(V\). In particular \(\dim D_9(A)\ge k\) and
+this dimension is even. When \(\mathfrak c_n\ne0\) the order argument
+in (9) through equality of the two primary orders works for every
+\(M\). There are \(2r\) factors on \(A\), of which exactly
+\(\dim D_9(A)\) have order at least nine. Consequently
+\[
+ 2v_3(\mathfrak c_n)\ \ge\ 2r+\dim D_9(A),
+\]
+with equality exactly when \(D_{27}(A)=0\). This proves (19),
+including the immediate bound for a zero coefficient.
+
+For \(k=2m\), equality at \(r+m\) therefore requires
+\(D_9(A)=U\), or equivalently that \(N|_V\) be nondegenerate.
+In that case the next pairing on \(U\) is exactly \(H'|_U\).
+Indeed every \(a\in U\) admits the strict nine-lift used in (2),
+since the scalar obstruction is \(aM\). Its image under \(\phi\)
+is \(a\) on the first residual line of \(A'\). For \(a'\in U\),
+the dual isogeny sends \((a',0)\) there to \((a',0)\) on \(A\).
+Adjointness gives \(q((a,0),(a',0))=aH'(a')^t\).
+As in (2), its radical is \(D_{27}(A)\). Thus equality forces
+nondegeneracy of both restrictions. Conversely, if both are
+nondegenerate then \(D_{27}(A)=0\), so there are no divisible
+directions. The converse gives \(\mathfrak c_n\ne0\), and the
+order calculation gives equality. This proves (20).
+
+Finally for \(k=2\) use \(m=1\) in (20), while for \(k\ge3\)
+the size \(r-2\) minors vanish and both valuation bounds are at
+least \(r+2\). Together with (10) this proves the listed cases.
+Neither the square in [Nekovář, Proposition 7.1](sources/nekovar-class-numbers-shimura.pdf#page=17)
+nor the resulting order formula distinguishes the two signs at
+a nonzero leading digit. \(\square\)
+
 ## Exact examples
 
 Use triples \([A_0,U,V]\) for \((U+V\sqrt D)/2\) of norm \(A_0^3\)
@@ -870,9 +1017,87 @@ the scalar gives no orientation has direct tests.
 | 309091 | −27 | 162 | 1 | 2 | 2 | 2 |
 | 310051 | 27 | 81 | 1 | 2 | 1 | 1 |
 
+### Testing the moving digit
+
+At three-rank three (18) holds for **all 247** squarefree
+\(0<n\le120000000\) with \(n\equiv7\bmod12\) of that rank. Here the
+columns count \(p_n\), and the row parameter is **nullity**.
+
+| \(k\) | 0 | 1 | 2 | total |
+|---:|---:|---:|---:|---:|
+| 0 | 43 | 37 | 30 | 110 |
+| 1 | 43 | 39 | 45 | 127 |
+| 2 | 10 | 0 | 0 | 10 |
+| 3 | 0 | 0 | 0 | 0 |
+
+Among the 127 with \(k=1\), exactly 19 have \(v_3(\mathfrak c_n)=4\),
+with digit counts \(8,2,9\) respectively. The ten with \(k=2\) test
+only vanishing. To test the sign we include five further **selected**
+three-rank-three indices where both kernel restrictions are nonzero.
+They are the last five rows below, outside the exhaustive range.
+All ten displayed rows satisfy
+\(\mathfrak c_n-S_n\equiv81p_n\bmod243\).
+
+| \(n\) | \(k\) | \(u\) | \(P(z)\bmod3\) | \(\mathfrak c_n\) | \(S_n\bmod243\) | \(p_n\) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 3321607 | 1 | 1 | \(z\) | 0 | 162 | 1 |
+| 3640387 | 0 | 1 | \(2+z\) | −27 | 135 | 1 |
+| 4897363 | 0 | 2 | \(1+z\) | −27 | 54 | 2 |
+| 45183043 | 1 | 2 | \(z\) | 162 | 0 | 2 |
+| 81592963 | 1 | 1 | \(z\) | 81 | 0 | 1 |
+| 324916951 | 2 | 1 | \(z\) | −162 | 0 | 1 |
+| 375767083 | 2 | 2 | \(z\) | −81 | 0 | 2 |
+| 395577283 | 2 | 2 | \(z\) | 162 | 0 | 2 |
+| 412052659 | 2 | 2 | \(2z\) | −162 | 0 | 1 |
+| 601172287 | 2 | 2 | \(2z\) | 81 | 0 | 1 |
+
+For instance write \(h(B)=(B_{23},-B_{13},B_{12})\) for an alternating
+three-by-three matrix. Then \([z]P=-h(H')M h(N)^t\).
+At \(324916951\) the triples in the checker's order are
+\[
+\begin{split}
+ X&=([-1223,38153,3],[2671,291539,3],[-131,280973,9]),\\
+ Y&=([6187,853044,26],[14663,3550928,2],[6235,148628,54]).
+\end{split}
+\]
+They give \(M=012/000/012\), \(h(H')=(0,0,1)\),
+\(h(N)=(2,1,2)\). The last row of \(M\) pairs to \(2\) with
+\(h(N)\), hence the signed digit is \(1\). Here \(\operatorname{adj}M=0\).
+At \(3321607\) the difference is \(-162\equiv81\bmod243\).
+The fixed \(R_n=0\) loses this digit. The two other \(k=1\)
+rows test both signs with \(S_n\equiv0\bmod243\).
+
+**Distinguishing the linear term.** Through rank three the polynomial
+is at most linear. For rank four take the ten entries in
+[Belabas, §5.1, p. 13](https://www.math.u-bordeaux.fr/~kbelabas/research/r3.pdf#page=13)
+on this progression. We use the list for inputs only and certify
+the groups again. All ten satisfy (18), now modulo \(729\).
+
+| \(n\) | \(k\) | \(u\) | \(P(z)\bmod3\) | \(\mathfrak c_n\) | \(S_n\bmod729\) | \(p_n\) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1876623871 | 0 | 2 | \(1+2z\) | −81 | 405 | 1 |
+| 2676277123 | 0 | 2 | \(2+z+2z^2\) | 324 | 567 | 2 |
+| 4724490703 | 1 | 1 | \(0\) | −243 | 486 | 0 |
+| 5252241199 | 0 | 2 | \(2+z+2z^2\) | −162 | 81 | 2 |
+| 6127792087 | 0 | 1 | \(2+z+z^2\) | −81 | 405 | 1 |
+| 6903777631 | 1 | 1 | \(z+z^2\) | 243 | 0 | 1 |
+| 7993105123 | 0 | 1 | \(1+2z^2\) | −162 | 567 | 0 |
+| 8417780779 | 0 | 1 | \(1+2z+z^2\) | 81 | 324 | 2 |
+| 9552870967 | 0 | 2 | \(2+z\) | 81 | 324 | 2 |
+| 9906365947 | 1 | 2 | \(z\) | 0 | 243 | 2 |
+
+Replacing \([z]P\) by \(P(1)-P(0)\) fails on all six rows with
+a quadratic term. In particular at \(2676277123\) the replacement
+gives zero, whereas \(324-567=-243\equiv2\cdot243\bmod729\).
+The \(6903777631\) row distinguishes them even at nullity one.
+The two censuses and the selected examples give
+\(210+247+5+10=472\) distinct tests. They do not prove (18).
+
 ## Replay and local checks
 
-From the repository root with PARI/GP 2.15.4 run
+For the original four examples, interpolation and rank-two census
+run from the repository root with PARI/GP 2.15.4. The [full replay](#rank-three-coverage-and-the-two-higher-digits)
+also includes these checks.
 
 ~~~sh
 gp -q -f -s 512M research/arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp </dev/null
@@ -914,8 +1139,10 @@ gp -q -f -s 512M research/arithmetic/hecke-slice-profiles/replay/theta_higher_ra
   The latter binary form inside parentheses is at least \(7y^2/8\)
   and at least \(7z^2/4\). Check both square roots with the required
   congruence and count zero once. For the Bernoulli sum with \(D=3n\)
-  the polynomial \(-9D^{13}B_{14}(x/D)/14\) is checked integral
-  on coefficients. Tabulate its residues modulo \(2187=9\cdot243\)
+  the polynomial \(-9D^{13}B_{14}(x/D)/14\) is checked
+  coefficient by coefficient for \(3\)-integrality, using the
+  denominator of the coefficient vector. For example its leading
+  coefficient is \(-3/(14n)\). Tabulate its residues modulo \(2187=9\cdot243\)
   before dividing the sum by nine. The short sum gives \(b_2\).
   The digit \(R_n\) uses the divided difference, with its modular
   interpretation supplied by the theta theorem.
@@ -951,10 +1178,78 @@ gp -q -f -s 512M research/arithmetic/hecke-slice-profiles/replay/theta_higher_ra
   use integer polynomial arithmetic and reduction modulo three.
   The Sturm prefixes for (17) use the same exact counts.
 
-
 Changing the first norm witness, a radical vector, a rational point or
 removing the local correction caused the corresponding check to fail.
 The extended checker also rejected reversing the split-prime difference,
 using the different instead of its inverse, and reversing the product sign.
-The examples are internal exact checks. They do not prove the open
-signed comparison. Independent replay and proof review are pending.
+
+### Rank-three coverage and the two higher digits
+
+For the full replay from the repository root use PARI/GP 2.15.4 and
+GCC 13.3.0 with the [integer counter](hecke-slice-profiles/replay/theta_pfaffian.cpp).
+
+~~~sh
+mkdir -p .scratch
+g++ -std=c++17 -O3 -Wall -Wextra research/arithmetic/hecke-slice-profiles/replay/theta_pfaffian.cpp -o .scratch/theta_pfaffian
+THETA_PFAFFIAN=1 gp -qf -s 512M research/arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp </dev/null
+~~~
+
+1. For \(n=12i+7\), \(0\le i<10^7\), sum the binary counts for
+   \(y^2+yz+z^2=3(i-j(j+1))+1\) divided by six, for \(j\ge0\)
+   with \(j(j+1)\le i\). This is \(\mathcal H_n\) by pairing the
+   two signs of \(x=2j+1\). Each binary variable has square at most
+   \(4(3\cdot10^7-1)/3\), giving the bound 6324. For fixed \(y\)
+   there are at most two \(z\), so even the sum of 3163 such
+   counts fits signed 32-bit arithmetic.
+2. There are 552447 indices with mass divisible by 27 before
+   squarefree filtering. For squarefree indices this mass is \(H\).
+   Three nontrivial three-primary factors imply that \(H/9\)
+   annihilates the class group. Test prime forms above split primes
+   through 73 to that power by composition and reduction. The
+   reduced leading coefficient must be one for a principal class. Its
+   norm form divided by ideal norm represents one, and
+   \(|b|\le a\le c\) gives minimum \(a\) by comparison with
+   \(a(x^2-|xy|+y^2)\). No generation assumption enters. On all
+   1890 survivors check the discriminant, order and certified group,
+   retaining exactly three invariant factors divisible by three.
+3. For each of the 247 indices, seek triples with
+   \((|A_0|,V)\le(14000,360)\), retrying with \((55000,1500)\).
+   Use \((36000,630)\) for the five additional inputs and
+   \((125000,1100)\) for rank four. Test odd \(A_0\), positive
+   for \(Y\), and \(V>0\), a multiple of three for \(X\).
+   Check squares by integer comparisons, including correction of
+   any initial square root estimate. The bounds give
+   \(|4A_0^3+DV^2|<8\cdot10^{16}\). GP checks the triples, bases,
+   localization, ideal coordinates and affine characters as above.
+   Any missing witness aborts. The extra inputs are literal lists
+   in `higher_census`.
+4. The faster theta count uses \(a=2x-z\) for \(Q_1\) and
+   \(a=7x+b,\ b=2y+z\) for \(Q_2\). Thus
+   \(7Q_2=a^2+27(b^2+7z^2)\), with \(b\equiv z\bmod2\),
+   \(a\equiv b\bmod7\). Count absolute values with each admissible
+   sign, counting zero once. For \(Q_2\) simultaneous negation of
+   \(a,b\) allows fixing \(a\ge0\) with multiplicity two if positive.
+5. For \(0\le i<n\), group \((i/n)\) by \(i\bmod2187\).
+   At a prime index, the squares of \(1,\ldots,(n-1)/2\)
+   exhaust the nonzero squares once, and their negatives are
+   the nonsquares. For composite indices multiply prime Legendre
+   tables and use \(((n-i)/n)=-(i/n)\). Since
+   \(\chi_{3n}(i+jn)=\chi_{-3}(i+jn)(i/n)\), sum over \(j=0,1,2\)
+   with \(-3D^{13}B_{14}(x/D)/14\), \(D=3n\). Its coefficient
+   denominators are prime to three, so the histogram suffices.
+   Divide by three to obtain the value modulo 729 and multiply
+   by \(n^7\). The counter uses signed 64-bit arithmetic for the
+   two sums and GP handles the polynomial exactly. Compare both
+   computations with direct counts and the longer Bernoulli sum
+   at \(3321607,3640387\).
+6. `pf_test` computes the polynomial by recursive matchings,
+   checks the constant and complementary-minor coefficients and
+   tests the undivided congruence. It also checks (21), solves the
+   two radical equations and compares with (4), or tests the two
+   kernel restrictions, according to nullity. Separate negative
+   controls reversing the upper block, omitting \(u^{-1}\), fixing
+   the scale at 27 and reversing the nullity-two sign failed at
+   \(3640387,4897363,3321607,324916951\), respectively.
+
+These are internal exact checks. Independent replay and proof review
+are pending.
