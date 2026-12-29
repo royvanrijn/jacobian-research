@@ -183441,6 +183441,42 @@
             }
           ],
           "verification_note": "Dominance and specialization from a dense open with representatives. No variational theorem from one CM fibre and no higher-dimensional dominance assertion."
+        },
+        {
+          "id": "ARITH-WEIL-EIGHT-TRANSFER",
+          "title": "Weil classes on the full eightfold domain away from 2, 3, 5 and 7",
+          "state": "proved",
+          "scope": "On every complex period of the WT5 lattice at n=4 the saturated polarization and Weil lattice in degree eight is algebraic over ℤ[1/210], with a uniform power of 210 clearing this lattice. Relative labelled theta coefficients span the localized plane over a finite étale cover of a dense open. On every finite power of a very general member all integral Hodge classes are algebraic over ℤ[1/210]. No assertion of integral surjectivity at the four excluded primes.",
+          "canonical_source": "arithmetic/WEIL_TRANSFER.md",
+          "checker": "arithmetic/check_weil_transfer.py",
+          "artifact_hash": "sha256:c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+          "evidence": [
+            "arithmetic/check_weil_transfer.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+              "locator": "W6, local hyperbolic markings, relative Hilbert schemes, labelled theta coefficients and integral tensor generation on powers"
+            },
+            {
+              "path": "arithmetic/check_weil_transfer.py",
+              "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+              "locator": "Normalized Gram matrix, independent loop word evaluation and rank reduction modulo (13, ω−3) for the stated tuple"
+            },
+            {
+              "path": "arithmetic/WEIL_PRYM_THETA.md",
+              "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
+              "locator": "WT2–WT5, lattice, unit cancellation, connected monodromy and fine moduli component"
+            }
+          ],
+          "verification_note": "Internal argument. The finite rank calculation tests W9 only. The cyclic pairing, contractions, specialized lattice and arbitrary powers need independent review."
         }
       ],
       "open_questions": [
@@ -185248,7 +185284,7 @@
           "node": "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
           "kind": "mathematical",
           "question": "For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?",
-          "source": "arithmetic/WEIL_PRYM_THETA.md"
+          "source": "arithmetic/WEIL_TRANSFER.md"
         },
         {
           "node": "VERIFY-ARITH-WEIL-PRYM",
@@ -185279,6 +185315,12 @@
           "kind": "verification",
           "question": "Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.",
           "source": "arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
+          "kind": "verification",
+          "question": "Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.",
+          "source": "arithmetic/WEIL_TRANSFER.md"
         }
       ],
       "scope_notes": [
@@ -185581,7 +185623,7 @@
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
         "An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.",
-        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.",
+        "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
         "QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open."
@@ -186075,7 +186117,8 @@
         "GOAL-ARITH-LEHMER-NONVANISHING",
         "VERIFY-ARITH-LEHMER-GEOMETRY",
         "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
-        "VERIFY-ARITH-WEIL-PRYM"
+        "VERIFY-ARITH-WEIL-PRYM",
+        "VERIFY-ARITH-WEIL-EIGHT-TRANSFER"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -551918,10 +551961,15 @@
             "path": "arithmetic/WEIL_PRYM_THETA.md",
             "sha256": "6983642d75d57332b41fcc42c0f54b48b5218b0b45e3131197a5bc6e6219e30f",
             "locator": "Scope of the variational question, sixteen directions"
+          },
+          {
+            "path": "arithmetic/WEIL_TRANSFER.md",
+            "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+            "locator": "Remaining integral question and replay, four primes"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Test a smooth relative cycle parameter space for representatives of all three classes in (1). The Prym family has dimension at most twelve, leaving at least four transverse directions."
+        "next_action": "W6 reduces the problem to 2, 3, 5 and 7. Start at 5 or 7 with the multiplicity lattice and track the index of the volume without dividing by the group order. At 3 include the joint saturation, and at 2 check the divided polarization class."
       },
       {
         "id": "VERIFY-ARITH-WEIL-PRYM",
@@ -552076,6 +552124,86 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "Compare the vanishing sequence of the two sections at a representative of each nonpolar puncture orbit with the logarithmic order of the time form. The cyclic punctured source passes the permutation tests but carries an invariant affine class."
+      },
+      {
+        "id": "ARITH-WEIL-CYCLIC-PERIOD",
+        "title": "A unit pairing for a lifted cyclic linear system",
+        "scope": "For a connected degree-m cyclic cover of smooth complex projective curves, m>2, unramified or with all nontrivial inertia of order two, a faithful character determinant in Jacobian cohomology has an algebraic generator over any finite DVR extension of ℤℓ containing its values, ℓ∤m. For positive rank h the two opposite volume evaluations of the Abel cycle have product ±m^(h−2).",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_TRANSFER.md",
+            "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+            "locator": "Integral correspondences and W7 through the unit product (8)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-DETERMINANT-TRANSFER",
+        "title": "Integral transfer to a single multiplicity determinant away from the group order",
+        "scope": "For a faithful finite G-action on a smooth connected projective complex curve with stabilizers of order one or two and ℓ∤|G|, over a splitting DVR as in W8 the volume in any primitive copy of the multiplicity module for a non-self-dual irreducible is algebraic on the Jacobian.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_TRANSFER.md",
+            "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+            "locator": "W8, matrix units, induction (9) and determinant contractions"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIL-REFLECTION-RANK",
+        "title": "Sixteen independent directions from doubled twists",
+        "scope": "For the doubled reflection tuple of Severn, Hexagon 2610.00387v2 Appendix A, the rational Hermitian multiplicity space is split of rank eight over ℚ(√−3), and its periods contain an analytic open of the full signature (4,4) domain. The finite computation certifies the Gram and twist ranks only.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_TRANSFER.md",
+            "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+            "locator": "W9, cocycles (10), doubled twists (11) and the top differential on the torus"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Normalized Gram matrix, independent loop word evaluation and rank reduction modulo (13, ω−3) for the stated tuple"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-WEIL-EIGHT-TRANSFER",
+        "title": "Independent review of the localized eightfold transfer",
+        "scope": "Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIL_TRANSFER.md",
+            "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+            "locator": "Remaining integral question and replay"
+          },
+          {
+            "path": "arithmetic/check_weil_transfer.py",
+            "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+            "locator": "Normalized Gram matrix, independent loop word evaluation and rank reduction modulo (13, ω−3) for the stated tuple"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Replay the two finite calculations for the twist maps and reconstruct (8) on the modified cyclic quotient. Audit specialization and all uses of exterior powers over a DVR."
       }
     ],
     "implications": [
@@ -852444,6 +852572,39 @@
           "locator": "Corollary PlaneAffineRamificationReduction."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "RULE-ARITH-WEIL-DETERMINANT-TRANSFER",
+        "premises": [
+          "ARITH-WEIL-CYCLIC-PERIOD"
+        ],
+        "conclusion": "ARITH-WEIL-DETERMINANT-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_TRANSFER.md",
+          "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+          "locator": "W8, matrix units, induction (9) and determinant contractions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-WEIL-EIGHT-TRANSFER",
+        "premises": [
+          "ARITH-WEIL-DETERMINANT-TRANSFER",
+          "ARITH-WEIL-REFLECTION-RANK",
+          "ARITH-WEIL-PRYM-LATTICE",
+          "ARITH-WEIL-PRYM-THETA",
+          "ARITH-WEIL-PRYM-INTEGRAL",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-WEIL-EIGHT-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/WEIL_TRANSFER.md",
+          "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+          "locator": "W6, local hyperbolic markings, relative Hilbert schemes, labelled theta coefficients and integral tensor generation on powers"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -993171,6 +993332,15 @@
                 "ARITH-WEIL-PRYM-INTEGRAL",
                 "ARITH-WEIL-PRYM-TRANSPORT"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "locator": "W6, powers, Theorem 1.1 for each even cohomology variation twisted to weight zero over the smooth level component",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-WEIL-EIGHT-TRANSFER"
+              ]
             }
           ]
         },
@@ -998393,6 +998563,14 @@
                 "ARITH-WEIL-PRYM-LATTICE",
                 "ARITH-WEIL-PRYM-INTEGRAL"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "locator": "W7, Theorem 2.0 and Lemmas 2.3–2.8 on the modified symmetric power. The pairing and character calculation are given here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-CYCLIC-PERIOD"
+              ]
             }
           ]
         },
@@ -998585,6 +998763,17 @@
               "nodes": [
                 "GAP-ARITH-WEIL-EIGHT-INTEGRAL"
               ]
+            },
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "locator": "W6–W9, rational Theorem A, Lemma 4.4, §§5 and 7–9, Appendix A pp. 27–28. Reuse the tuple and intervals, verify rank and prove dominance and transfer here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-EIGHT-TRANSFER",
+                "ARITH-WEIL-CYCLIC-PERIOD",
+                "ARITH-WEIL-DETERMINANT-TRANSFER",
+                "ARITH-WEIL-REFLECTION-RANK"
+              ]
             }
           ]
         },
@@ -998654,6 +998843,28 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Inspected Proposition 3.2 and the proof of Theorem 1.4 for the compositum hypothesis. The bidegree bound is proved directly here and the disk argument includes intermediate curves."
+        },
+        {
+          "id": "REF-ARITH-WEIL-FOURIER",
+          "title": "Integral Fourier transforms and the integral Hodge conjecture for one-cycles on abelian varieties",
+          "citation": "T. Beckmann and O. de Gaay Fortman, arXiv:2202.05230v2, Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2202.05230"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1 relates algebraicity of the Poincaré Chern character to that of the minimal class for a principally polarized complex abelian variety. Jacobian kernels are computed directly here. Inspected PDF SHA-256 ab63a64cc5be9444c4eb36609f4831e662e0f95b19e9be07d5ddb5d7d82f9fbc.",
+          "uses": [
+            {
+              "path": "arithmetic/WEIL_TRANSFER.md",
+              "locator": "Integral correspondences on Jacobians, Theorem 1.1 conditions 2 and 5",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIL-CYCLIC-PERIOD",
+                "ARITH-WEIL-DETERMINANT-TRANSFER"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1372324,6 +1372535,85 @@
             "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION"
           ],
           "explanation": "The logarithmic pole divisor bounds a primitive. Transitive disks constrain every intermediate cover. A shear gives a uniform reduction, with a plane family and a punctured source testing its scope."
+        },
+        {
+          "path": "arithmetic/WEIL_TRANSFER.md",
+          "sha256": "5cb2109eab73a800602bdbc88579d73b36c6fb11fe4cec9a9b1f064584513b6a",
+          "role": "proof",
+          "claims": [
+            "ARITH-WEIL-EIGHT-TRANSFER",
+            "ARITH-WEIL-CYCLIC-PERIOD",
+            "ARITH-WEIL-DETERMINANT-TRANSFER",
+            "ARITH-WEIL-REFLECTION-RANK"
+          ],
+          "dependencies": [
+            "ARITH-WEIL-PRYM-LATTICE",
+            "ARITH-WEIL-PRYM-THETA",
+            "ARITH-WEIL-PRYM-INTEGRAL",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-WEIL-EIGHT-INTEGRAL",
+            "VERIFY-ARITH-WEIL-EIGHT-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W6 (Eightfolds).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem W6 (Eightfolds).",
+              "nodes": [
+                "ARITH-WEIL-EIGHT-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma W7 (Cyclic source).",
+              "kind": "lemma",
+              "line": 95,
+              "title": "Lemma W7 (Cyclic source).",
+              "nodes": [
+                "ARITH-WEIL-CYCLIC-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W8 (Transfer).",
+              "kind": "proposition",
+              "line": 228,
+              "title": "Proposition W8 (Transfer).",
+              "nodes": [
+                "ARITH-WEIL-DETERMINANT-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W9 (Reflection family).",
+              "kind": "proposition",
+              "line": 334,
+              "title": "Proposition W9 (Reflection family).",
+              "nodes": [
+                "ARITH-WEIL-REFLECTION-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Cyclic unit pairing, transfer by induction and integral Jacobian correspondences, maximal period rank, localized lattice transport and powers."
+        },
+        {
+          "path": "arithmetic/check_weil_transfer.py",
+          "sha256": "c75e3ed56a2415fbc4aa01ab5916553784fd1b0926c16ffcbb249fc4d0fecac8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-WEIL-REFLECTION-RANK",
+            "ARITH-WEIL-EIGHT-TRANSFER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-WEIL-EIGHT-TRANSFER"
+          ],
+          "statements": [],
+          "explanation": "Finite Gram matrix and rank certificate for the doubled twists including a direct cocycle calculation. No geometric or cycle verification."
         }
       ]
     },

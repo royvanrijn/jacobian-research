@@ -4729,7 +4729,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 382 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 383 unresolved; 107 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8456,6 +8456,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Labelled homomorphism theta sums on triple-cover Pryms](arithmetic/WEIL_PRYM_THETA.md) | proved | proved | Over C for n≥2 the two differences of lifted canonical cycles in WT2 give a basis of the integral Weil plane in the norm-one coefficient for endomorphisms congruent to 1 modulo 3. Dropping labels kills the fibre series for 3∤n. The enlarged cohomological theta vector has weight 2n+1. |
 | [Integral Hodge classes on very general triple-cover Pryms](arithmetic/WEIL_PRYM_THETA.md) | proved | proved | In every codimension on the connected Prym of a very general connected étale cyclic triple cover of smooth complex curves of base genus n+1≥3 every integral Hodge class is algebraic. The indicated saturated lattices (1) and (6) are algebraic for every such cover. No classification at special points or assertion on powers. |
 | [Integral transport on the fourfold and sixfold Prym lattices](arithmetic/WEIL_PRYM_THETA.md) | proved | proved | For n=2,3 on the full connected Weil domain with integral module I⊗ℤ²ⁿ, I the triple-cover augmentation lattice, dot product times symplectic polarization and cyclic action, (1) and (6) are algebraic everywhere. The integral Hodge conjecture follows on a very general member. No integral transfer to a different lattice. |
+| [Weil classes on the full eightfold domain away from 2, 3, 5 and 7](arithmetic/WEIL_TRANSFER.md) | proved | proved | On every complex period of the WT5 lattice at n=4 the saturated polarization and Weil lattice in degree eight is algebraic over ℤ[1/210], with a uniform power of 210 clearing this lattice. Relative labelled theta coefficients span the localized plane over a finite étale cover of a dense open. On every finite power of a very general member all integral Hodge classes are algebraic over ℤ[1/210]. No assertion of integral surjectivity at the four excluded primes. |
 
 Tracked obligations (computed states):
 
@@ -8759,12 +8760,13 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md) — VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN
 - **mathematical / open:** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — GOAL-ARITH-LEHMER-NONVANISHING
 - **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
-- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_PRYM_THETA.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
+- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_TRANSFER.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
 - **verification / open:** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md) — VERIFY-ARITH-WEIL-PRYM
 - **mathematical / open:** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS
 - **mathematical / open:** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK
 - **mathematical / open:** [Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK
 - **verification / open:** [Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.](arithmetic/HYPERELLIPTIC_THREE_POWER_COVERS.md) — VERIFY-ARITH-THREE-RANK-GROWTH
+- **verification / open:** [Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.](arithmetic/WEIL_TRANSFER.md) — VERIFY-ARITH-WEIL-EIGHT-TRANSFER
 
 ## Combinatorics
 

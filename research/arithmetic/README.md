@@ -3731,8 +3731,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Labelled homomorphism theta sums on triple-cover Pryms | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 | Integral Hodge classes on very general triple-cover Pryms | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
 | Integral transport on the fourfold and sixfold Prym lattices | Internal result | proved | [Source](WEIL_PRYM_THETA.md) |
+| Weil classes on the full eightfold domain away from 2, 3, 5 and 7 | Internal result | proved | [Source](WEIL_TRANSFER.md) |
 
-**Computed obligations:** 382 unresolved; 107 resolved within their exact scope.
+**Computed obligations:** 383 unresolved; 107 resolved within their exact scope.
 
 
 Scope limits:
@@ -4036,7 +4037,7 @@ Scope limits:
 - In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.
 - For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 - An integral family in characteristic two detects the genus-six elliptic defect outside p ≡ −1 mod 691. The full separating boundary misses the defect. Fixed congruence tests have a simultaneous obstruction and Lehmer nonvanishing remains open.
-- On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six.
+- On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. The integral question remains at the four excluded primes.
 - R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.
 - T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.
 - QR1–QR5 bound one genus-zero quadratic step from the sextic and Long’s octic. The height-128 search allows all scalar twists. Only power substitutions on the sextic and even quadratic steps for Long have the stated unrestricted no-gain conclusions with rational parameters. Higher arbitrary steps and rank jumps remain open.
@@ -4343,11 +4344,12 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../../unpublished/compact-type-gorenstein/README.md) — VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN
 - **mathematical / open:** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](LEHMER_ELLIPTIC_CYCLES.md) — GOAL-ARITH-LEHMER-NONVANISHING
 - **verification / open:** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input.](LEHMER_ELLIPTIC_CYCLES.md) — VERIFY-ARITH-LEHMER-GEOMETRY
-- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](WEIL_PRYM_THETA.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
+- **mathematical / open:** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](WEIL_TRANSFER.md) — GAP-ARITH-WEIL-EIGHT-INTEGRAL
 - **verification / open:** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](WEIL_PRYM_THETA.md) — VERIFY-ARITH-WEIL-PRYM
 - **mathematical / open:** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS
 - **mathematical / open:** [Is there a single elliptic curve over Q admitting a rational three-isogeny whose quadratic twists have unbounded Mordell–Weil rank?](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-THREE-ISOGENY-UNBOUNDED-TWIST-RANK
 - **mathematical / open:** [Construct hyperelliptic double covers C of the rational line over Q for which the rational Jacobian three-rank minus the minimum rank of the local valuation rows is unbounded.](QUADRATIC_THREE_RANK_GROWTH.md) — GOAL-ARITH-HYPERELLIPTIC-UNBOUNDED-VIRTUAL-THREE-RANK
 - **verification / open:** [Review both isogeny cokernels and the dyadic loss, descent and optimality of the local valuation rows, the invariant boundary quotient, cyclotomic filtration and transport of the three reductions. Replay the torsion certificates independently.](HYPERELLIPTIC_THREE_POWER_COVERS.md) — VERIFY-ARITH-THREE-RANK-GROWTH
+- **verification / open:** [Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.](WEIL_TRANSFER.md) — VERIFY-ARITH-WEIL-EIGHT-TRANSFER
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
