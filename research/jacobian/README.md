@@ -635,8 +635,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Sheet degree is at least twice the larger reduced degree | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | Sheet degree strictly exceeds twice the larger reduced degree | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
 | Exclusion of six-sheet plane Keller maps by coupled slices | Internal result | proved | [Source](monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) |
+| Every polynomial double pencil forces a reducible Keller fibre | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| The vertical Jacobian factor for one extra simple pole | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| A component degree bound on the sheet count below three times the larger degree | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
+| Genus and discriminant restrictions at the first excess sheet | Internal result | proved | [Source](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) |
 
-**Computed obligations:** 34 unresolved; 19 resolved within their exact scope.
+**Computed obligations:** 35 unresolved; 19 resolved within their exact scope.
 
 
 Scope limits:
@@ -684,6 +688,7 @@ Scope limits:
 - Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.
 - Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 - In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
+- Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open.
 
 Tracked obligations (computed states):
 
@@ -707,5 +712,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) — GAP-JAC-PLANE-BOUNDARY-RAMIFICATION
 - **mathematical / open:** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) — GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT
 - **mathematical / open:** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) — GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION
+- **mathematical / open:** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) — GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

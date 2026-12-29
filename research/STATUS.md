@@ -2244,7 +2244,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 [Topic guide](jacobian/README.md)
 
-**Computed obligations:** 34 unresolved; 19 resolved within their exact scope.
+**Computed obligations:** 35 unresolved; 19 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -2875,6 +2875,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [Sheet degree is at least twice the larger reduced degree](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | proved | For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame where the coprime total degree ratio p/q has p,q≥2, N≥2 max(p,q). Such a frame exists. This excludes N=2 through 5 and ratio 3/8 at N=9. |
 | [Sheet degree strictly exceeds twice the larger reduced degree](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | proved | For every complex polynomial plane Keller map with N>1 sheets in every polynomial target frame with coprime total degree ratio p/q and p,q≥2, N≥2 max(p,q)+1. The double pencil excludes equality for two simple poles and for one double pole, including the latter case without assuming (9). |
 | [Exclusion of six-sheet plane Keller maps by coupled slices](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | proved | No complex polynomial plane Keller map has generic field degree six. This follows from the strict reduced ratio bound. A separate proof at ratio 3/2 uses odd genus for two groups and simultaneous leading-term cancellation for one group. |
+| [Every polynomial double pencil forces a reducible Keller fibre](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | proved | For complex plane polynomials A,B,H with nonzero constant J(A,B), N>1 and [ℂ(x,y):ℂ(B,H)]=2, (B,H) contracts an affine component of a finite B-level and some finite B-level is reducible. No integrality hypothesis on A. |
+| [The vertical Jacobian factor for one extra simple pole](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | proved | For a complex plane Keller pair with a polynomial H and the full pole and constant ratio hypotheses (19), translating H by a polynomial in B gives (20) with exact denominator h. The Jacobian multiplier U is polynomial, divides H and has the vertical factorization (21). W(b,0) is nonconstant and each of its roots requires a contracted component of A-degree one. In the ramified case U² divides H. |
+| [A component degree bound on the sheet count below three times the larger degree](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | proved | For complex plane Keller pairs with N>1 and coprime total degree ratio p/q, p>q≥2, N<3p forces the polynomial part of B^(1/q) to be a double pencil contracting a component of a finite B-level with A-degree ≤N−2p. Thus N≥2p+min(p,d*) for minimum such component degree d* over all finite levels. In particular N≥3p if d*≥p, including irreducible fibres. |
+| [Genus and discriminant restrictions at the first excess sheet](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | proved | At N=2p+1 for a complex plane Keller pair of coprime total degree ratio p/q, p>q≥2, the two lists in (26) exhaust the possibilities. Both require q deg W(b,0)=p−g_B>0. The single group has g_B=(q−1)/2 and the model (27) with (29) or (30). Two groups require q=2 and odd g_B≤p−2. Realization and unconditional exclusion remain open. |
 
 Tracked obligations (computed states):
 
@@ -2898,6 +2902,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For a complex polynomial submersion with every fibre irreducible, N≥2 double time poles with zero residues and no other poles on each finite level, and the pencil and puncture monodromy hypotheses of PlaneAffineRamification with L(N)=N, force one level and one nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_TIME_POLES_AND_GONALITY.md) — GAP-JAC-PLANE-BOUNDARY-RAMIFICATION
 - **mathematical / open:** [For a complex plane submersion as in PlaneAffineRamification with L(N)=N, additionally assume every nonzero rational degree-one cohomology class of the ordinary affine fibre has infinite monodromy orbit. Force a finite level and a nonpolar puncture v with a_v=1+ord_v ω≥2 and no nonzero section of D_t−a_v v.](jacobian/monodromy-theory/PLANE_FINITE_ORBIT_MONODROMY.md) — GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT
 - **mathematical / open:** [For complex plane Keller maps exclude selections of the rational curve families in PlaneRationalMemberSelection of degree at least two and order greater than one. It suffices to treat the birational polynomial images of source lines with positive genus in every target coordinate slice and the parameter splitting of (5).](jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md) — GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION
+- **mathematical / open:** [Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) — GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION
 
 ## Hessian and Schur reductions
 

@@ -898,12 +898,13 @@ them. The direct bound above keeps the given coordinate fixed.
 ### Limits
 
 The common correction counts topology inside the deleted disks.
-The cyclic data do not determine it. For larger lists the first
-uncontrolled cases of (9) include a close conjugate when
-\(\theta>1\), and a close distinct group when (10) permits one.
-If \(N>2p\), a double pencil can leave poles of \(A\) where
-\(H_B\) is finite. Then \(A\) cannot be integral over
-\(\mathbb C[B,H_B]\), and (14) need not have polynomial factors.
+The cyclic data do not determine it. For \(2p<N<3p\) the
+[exceptional double pencil calculation](PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md)
+bounds the cross contributions even when (9) is unavailable.
+The double pencil must contract a component of a finite \(B\)-level
+of \(A\)-degree at most \(N-2p\). At \(N=2p+1\) the extra simple
+pole leaves a linear denominator. Formula (21) there identifies the
+vertical factors in (14). Excluding them in general remains open.
 For composite \(m\) sharing a factor with \(N\), the tower test
 alone can leave a proper intermediate curve of positive genus.
 Plane inversion in general remains open.

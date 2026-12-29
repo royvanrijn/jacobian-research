@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 23984 claim/source nodes, 19000 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 956; proved: 22712.
+The graph contains 23993 claim/source nodes, 19004 implication rules and 154 documented equivalence components. conditional: 266; falsified: 50; open: 957; proved: 22720.
 
-The complete endpoint inventory contains 1160 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1161 records. Curated topic obligation lists omit 154 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,7 +32,7 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 147 | 40 | 20 | 87 | 22 | 72 |
-| Jacobian and Keller maps | 70 | 21 | 0 | 49 | 15 | 22 |
+| Jacobian and Keller maps | 71 | 21 | 0 | 50 | 15 | 23 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
@@ -41,7 +41,7 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Combinatorics | 6 | 0 | 0 | 6 | 2 | 3 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1160 | 313 | 29 | 818 | 154 | 464 |
+| **Distinct endpoints** | 1161 | 313 | 29 | 819 | 154 | 465 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -3243,7 +3243,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 34 open; 19 proved / discharged.
+**Computed obligation progress:** 35 open; 19 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -3330,6 +3330,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 **Authored scope assessment:** Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.
 
 **Authored scope assessment:** In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.
+
+**Authored scope assessment:** Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -3960,6 +3962,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-REDUCED-RATIO-SHEET-BOUND](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SIX-SHEET-EXCLUSION](jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DOUBLE-PENCIL-CONTRACTION](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
+| [JAC-PLANE-FIRST-EXCESS-PENCILS](jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -3968,6 +3974,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES | mathematical | open | partial | Decide existence of any determinant-one Witt lift at p=3, modulus 81 and maximum ordinary total degree at most 81, allowing every first correction. All Frobenius shifts of the radial first lift are excluded, with sharp scoped degree 109. The unrestricted degree lies in [81,109] and the all-branch kernel-to-cokernel test at cap 81 remains unresolved. | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES (open) |
 | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT | verification | open | partial | Check the Puiseux normalization, propagation of multiplicities, general-fiber root estimate, and the individual cases in Sections 8–10 of hexagon:2612.01596v1. No full proof replay is claimed. | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT (open) |
 | GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES | mathematical | open | partial | Exclude the two actual marked profiles at N=25 with n=3, m=1, dH=2, n1=n2=1, dR=5, k2=2 and (dD,d2,dQ)=(2,8,51) or (12,3,49). | GAP-JAC-OREVKOV-TWENTY-FIVE-PROFILES (open) |
+| GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION | mathematical | open | partial | Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2. | GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION (open) |
 | GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING | mathematical | open | partial | In the characteristic-zero cubic and quadratic chart (40)–(41), does an absolute d0 exist such that every polynomial solution of degrees 2d,d with b different from a has k=0 for d at least d0? The pair at d=3 has k=1152. The local Taylor conditions alone allow nonzero constants in arbitrarily high degrees. | GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING (open) |
 | GAP-JAC-PLANE-GGV-REMAINING-INDICES | mathematical | open | partial | Exclude polynomial solutions of (5) with nr nonzero and degrees 2d,d for d=j+1, j >= 8 not divisible by three. These are the remaining indices for the degree-gcd 16 normal form. | GAP-JAC-PLANE-GGV-REMAINING-INDICES (open) |
 | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION | mathematical | open | partial | Exclude actual complex polynomial plane Keller maps with primitive affine geometric monodromy of degree at least eight in the two M6 profiles satisfying M7. This would remove the affine alternative on the original sheets. | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION (open) |
@@ -4503,7 +4510,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1733 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1742 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

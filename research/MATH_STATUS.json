@@ -63661,6 +63661,82 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+          "title": "Every polynomial double pencil forces a reducible Keller fibre",
+          "scope": "For complex plane polynomials A,B,H with nonzero constant J(A,B), N>1 and [ℂ(x,y):ℂ(B,H)]=2, (B,H) contracts an affine component of a finite B-level and some finite B-level is reducible. No integrality hypothesis on A.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+          "title": "The vertical Jacobian factor for one extra simple pole",
+          "scope": "For a complex plane Keller pair with a polynomial H and the full pole and constant ratio hypotheses (19), translating H by a polynomial in B gives (20) with exact denominator h. The Jacobian multiplier U is polynomial, divides H and has the vertical factorization (21). W(b,0) is nonconstant and each of its roots requires a contracted component of A-degree one. In the ramified case U² divides H.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
+        },
+        {
+          "id": "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+          "title": "A component degree bound on the sheet count below three times the larger degree",
+          "scope": "For complex plane Keller pairs with N>1 and coprime total degree ratio p/q, p>q≥2, N<3p forces the polynomial part of B^(1/q) to be a double pencil contracting a component of a finite B-level with A-degree ≤N−2p. Thus N≥2p+min(p,d*) for minimum such component degree d* over all finite levels. In particular N≥3p if d*≥p, including irreducible fibres.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification.",
+          "bounds": [
+            {
+              "quantity": "generic field degree",
+              "domain": "Complex plane Keller pair with more than one sheet, reduced degree ratio p/q, p>q≥2 and minimum A-degree d* over all components of all finite B-levels",
+              "sense": "lower",
+              "expression": "2p + min(p,d*)"
+            }
+          ]
+        },
+        {
+          "id": "JAC-PLANE-FIRST-EXCESS-PENCILS",
+          "title": "Genus and discriminant restrictions at the first excess sheet",
+          "scope": "At N=2p+1 for a complex plane Keller pair of coprime total degree ratio p/q, p>q≥2, the two lists in (26) exhaust the possibilities. Both require q deg W(b,0)=p−g_B>0. The single group has g_B=(q−1)/2 and the model (27) with (29) or (30). Two groups require q=2 and odd g_B≤p−2. Realization and unconditional exclusion remain open.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. No external review or formal verification."
         }
       ],
       "open_questions": [
@@ -63783,6 +63859,12 @@
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/PLANE_RATIONAL_TARGET_CURVES.md",
           "node": "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
+        },
+        {
+          "question": "Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.",
+          "kind": "mathematical",
+          "source": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "node": "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
         }
       ],
       "scope_notes": [
@@ -63828,7 +63910,8 @@
         "On a smooth affine source the normalized pencil has a puncture relation exactly when the source has a nonconstant unit. Rational surfaces of every sheet degree at least three show global exactness can coexist with independent punctures. Polynomial curves on the source rule out a rational family of target lines for plane Keller maps. The unrestricted plane deficit remains open.",
         "Every nontrivial intermediate field of a plane Keller pair must have positive genus over each polynomial target coordinate. In particular a rational generic fibre of one component suffices for inversion under the internal proof. Rational target members alone leave an open case equivalent to JC2, even after the splitting test at infinity.",
         "Rotation at infinity bounds the reduced degree denominator q by 4g+2 on every nontrivial intermediate plane slice. A full genus-one slice requires q=2 or 3 and at least seven sheets. The rational member selection problem remains open in positive genus.",
-        "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional."
+        "In every target frame reduced on both sides, a complex plane Keller counterexample requires N≥2 max(p,q)+1 sheets and hence at least seven. A degree-two pencil over which the opposite coordinate is integral forces field degree one. The cyclic rotations act on the capped surfaces. The proposed exclusion through eight sheets remains conditional.",
+        "Below 3p in a reduced frame p>q≥2 the polynomial double pencil forces a contracted component of A-degree ≤N−2p. At N=2p+1 this degree is one, with the exact factorization (21) and genus restrictions (26). Excluding both remaining configurations is open."
       ],
       "gap_ids": [
         "GAP-JACOBIAN-1",
@@ -63883,7 +63966,8 @@
         "GAP-JAC-PLANE-GGV-FREE-BOUNDARY-EVENTUAL-VANISHING",
         "GAP-JAC-PLANE-BOUNDARY-RAMIFICATION",
         "GAP-JAC-PLANE-FINITE-ORBIT-DEFICIT",
-        "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION"
+        "GAP-JAC-PLANE-RATIONAL-MEMBER-SELECTION",
+        "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
       ]
     },
     {
@@ -401423,7 +401507,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "PlaneSixSheetExclusion, both paired lists"
           }
         ],
@@ -488132,7 +488216,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "PlaneReducedRatioSheetBound, 5<6"
           }
         ]
@@ -488202,7 +488286,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "PlaneReducedRatioSheetBound, 9<16"
           }
         ]
@@ -488224,7 +488308,7 @@
           },
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "PlanePoleSeparation, identical groups and the zero coefficient at the last split"
           }
         ],
@@ -558937,7 +559021,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Corollary SixSheetRotationCost."
           }
         ],
@@ -558956,7 +559040,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Lemma PlanePairedPoleGroups."
           }
         ],
@@ -558975,7 +559059,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Theorem PlaneCoupledSliceRotation."
           }
         ],
@@ -558994,7 +559078,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Lemma PlanePoleSeparation."
           }
         ],
@@ -559013,7 +559097,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Proposition PlaneSeparatedPencil."
           }
         ],
@@ -559032,7 +559116,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Corollary PlaneCoupledPencilGenus."
           }
         ],
@@ -559051,7 +559135,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Theorem PlaneIntegralDoublePencil."
           }
         ],
@@ -559070,7 +559154,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Lemma PlaneFullPencilIntegrality."
           }
         ],
@@ -559089,7 +559173,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Corollary PlaneOddTwoPoleExclusion."
           }
         ],
@@ -559108,7 +559192,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Theorem PlaneReducedRatioSheetBound."
           }
         ],
@@ -559127,7 +559211,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Theorem PlaneStrictReducedRatioSheetBound."
           }
         ],
@@ -559146,7 +559230,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-            "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+            "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
             "locator": "Theorem PlaneSixSheetExclusion."
           }
         ],
@@ -559528,6 +559612,103 @@
           }
         ],
         "gap_kind": "mathematical"
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+        "title": "Evidence for Every polynomial double pencil forces a reducible Keller fibre",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For complex plane polynomials A,B,H with nonzero constant J(A,B), N>1 and [ℂ(x,y):ℂ(B,H)]=2, (B,H) contracts an affine component of a finite B-level and some finite B-level is reducible. No integrality hypothesis on A.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "locator": "Lemma PlaneDoublePencilContraction."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+        "title": "Evidence for The vertical Jacobian factor for one extra simple pole",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a complex plane Keller pair with a polynomial H and the full pole and constant ratio hypotheses (19), translating H by a polynomial in B gives (20) with exact denominator h. The Jacobian multiplier U is polynomial, divides H and has the vertical factorization (21). W(b,0) is nonconstant and each of its roots requires a contracted component of A-degree one. In the ramified case U² divides H.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "locator": "Theorem PlaneExceptionalDoublePencil."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+        "title": "Evidence for A component degree bound on the sheet count below three times the larger degree",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For complex plane Keller pairs with N>1 and coprime total degree ratio p/q, p>q≥2, N<3p forces the polynomial part of B^(1/q) to be a double pencil contracting a component of a finite B-level with A-degree ≤N−2p. Thus N≥2p+min(p,d*) for minimum such component degree d* over all finite levels. In particular N≥3p if d*≥p, including irreducible fibres.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "locator": "Theorem PlaneDoublePencilBelowTripleBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-FIRST-EXCESS-PENCILS",
+        "title": "Evidence for Genus and discriminant restrictions at the first excess sheet",
+        "kind": "source",
+        "status": "proved",
+        "scope": "At N=2p+1 for a complex plane Keller pair of coprime total degree ratio p/q, p>q≥2, the two lists in (26) exhaust the possibilities. Both require q deg W(b,0)=p−g_B>0. The single group has g_B=(q−1)/2 and the model (27) with (29) or (30). Two groups require q=2 and odd g_B≤p−2. Realization and unconditional exclusion remain open.",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "locator": "Theorem PlaneFirstExcessPencils."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION",
+        "title": "Exclude the first excess sheet for a reduced plane Keller pair",
+        "scope": "Exclude N=2p+1 for complex plane Keller maps with coprime total degree ratio p/q and p>q≥2.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+            "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+            "locator": "Open question PlaneFirstExcessExclusion."
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Exclude the split and ramified plane forms (29) and (30) for the single group. For two groups rule out the vertical factors (21) with q=2 and deg W₀=k−c or force a larger lower bound for g_B."
       }
     ],
     "implications": [
@@ -862316,7 +862497,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Corollary SixSheetRotationCost."
         },
         "dependency_coverage": "complete"
@@ -862332,7 +862513,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Lemma PlanePairedPoleGroups."
         },
         "dependency_coverage": "complete"
@@ -862350,7 +862531,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Theorem PlaneCoupledSliceRotation."
         },
         "dependency_coverage": "complete"
@@ -862365,7 +862546,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Lemma PlanePoleSeparation."
         },
         "dependency_coverage": "complete"
@@ -862382,7 +862563,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Proposition PlaneSeparatedPencil."
         },
         "dependency_coverage": "complete"
@@ -862400,7 +862581,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Corollary PlaneCoupledPencilGenus."
         },
         "dependency_coverage": "complete"
@@ -862414,7 +862595,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Theorem PlaneIntegralDoublePencil."
         },
         "dependency_coverage": "complete"
@@ -862431,7 +862612,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Lemma PlaneFullPencilIntegrality."
         },
         "dependency_coverage": "complete"
@@ -862452,7 +862633,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Corollary PlaneOddTwoPoleExclusion."
         },
         "dependency_coverage": "complete"
@@ -862470,7 +862651,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Theorem PlaneReducedRatioSheetBound."
         },
         "dependency_coverage": "complete"
@@ -862489,7 +862670,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Theorem PlaneStrictReducedRatioSheetBound."
         },
         "dependency_coverage": "complete"
@@ -862511,7 +862692,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "Theorem PlaneSixSheetExclusion."
         },
         "dependency_coverage": "complete"
@@ -862525,7 +862706,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "PlaneSixSheetExclusion, direct consequence of (16) after reduction"
         },
         "dependency_coverage": "complete"
@@ -862539,7 +862720,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "PlaneSixSheetExclusion, unconditional exclusion for all boundary profiles"
         },
         "dependency_coverage": "complete"
@@ -862553,7 +862734,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "PlaneReducedRatioSheetBound, 5<6"
         },
         "dependency_coverage": "complete"
@@ -862567,7 +862748,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "PlaneReducedRatioSheetBound, 9<16"
         },
         "dependency_coverage": "complete"
@@ -862581,7 +862762,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "locator": "PlanePoleSeparation, last split through zero for identical groups"
         },
         "dependency_coverage": "complete"
@@ -862864,6 +863045,84 @@
           "sha256": "515dc40a09eec79b25ac86ce5bac8c61f2b85b065fbb32a42834b4d370551788",
           "locator": "SP4, A genus-nine construction through Replay, with the product argument of SP3 and the binary bound"
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS",
+          "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL"
+        ],
+        "conclusion": "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "locator": "Lemma PlaneDoublePencilContraction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+          "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-FULL-PENCIL-INTEGRALITY"
+        ],
+        "conclusion": "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "locator": "Theorem PlaneExceptionalDoublePencil."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+          "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+          "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-SLICE-POLES",
+          "JAC-PLANE-POSITIVE-SLICE-GENUS"
+        ],
+        "conclusion": "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "locator": "Theorem PlaneDoublePencilBelowTripleBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-FIRST-EXCESS-PENCILS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-FIRST-EXCESS-PENCILS",
+          "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+          "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+          "JAC-PLANE-COUPLED-SLICE-ROTATION",
+          "JAC-PLANE-PAIRED-POLE-GROUPS",
+          "JAC-PLANE-POLE-SEPARATION",
+          "JAC-PLANE-SEPARATED-PENCIL",
+          "JAC-PLANE-CRITICAL-SCALE",
+          "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL"
+        ],
+        "conclusion": "JAC-PLANE-FIRST-EXCESS-PENCILS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "locator": "Theorem PlaneFirstExcessPencils."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -974233,6 +974492,16 @@
                 "JAC-PLANE-SIX-SHEET-EXCLUSION",
                 "JAC-PLANE-ODD-TWO-POLE-EXCLUSION",
                 "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+              "locator": "Introduction and (24)–(26), comparison with Proposition 6.2 under (6.1), Lemma 6.5, Proposition 7.2 and §9 on seven sheets.",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+                "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+                "JAC-PLANE-FIRST-EXCESS-PENCILS"
               ]
             }
           ],
@@ -1387877,7 +1388146,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/PLANE_COUPLED_SLICE_ROTATION.md",
-          "sha256": "3dd958ad021f521ef480fe0d24187ae05ea417d07fb341143abb058308c779c6",
+          "sha256": "cb8f1bf03e917b93804819f1cde7e83b5cf532518e7b59e5569394d0bbd3bfa7",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIX-SHEET-ROTATION-COST",
@@ -1388283,6 +1388552,72 @@
           "gaps": [],
           "statements": [],
           "explanation": "Rational isogeny graphs with full rational elliptic two-torsion."
+        },
+        {
+          "path": "jacobian/monodromy-theory/PLANE_EXCEPTIONAL_DOUBLE_PENCILS.md",
+          "sha256": "227399fce10140b480a9b8cefb7a64884b9a3183ae47f7ac6e2906302a865634",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+            "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+            "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+            "JAC-PLANE-FIRST-EXCESS-PENCILS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+            "JAC-PLANE-POSITIVE-SLICE-GENUS",
+            "JAC-PLANE-INTEGRAL-DOUBLE-PENCIL",
+            "EVIDENCE-JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+            "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION",
+            "JAC-PLANE-CRITICAL-SCALE",
+            "JAC-PLANE-SLICE-POLES",
+            "JAC-PLANE-FULL-PENCIL-INTEGRALITY",
+            "EVIDENCE-JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+            "JAC-PLANE-STRICT-REDUCED-RATIO-SHEET-BOUND",
+            "JAC-PLANE-PAIRED-POLE-GROUPS",
+            "JAC-PLANE-POLE-SEPARATION",
+            "JAC-PLANE-SEPARATED-PENCIL",
+            "EVIDENCE-JAC-PLANE-FIRST-EXCESS-PENCILS",
+            "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL",
+            "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND",
+            "JAC-PLANE-COUPLED-SLICE-ROTATION"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma PlaneDoublePencilContraction.",
+              "nodes": [
+                "JAC-PLANE-DOUBLE-PENCIL-CONTRACTION"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneExceptionalDoublePencil.",
+              "nodes": [
+                "JAC-PLANE-EXCEPTIONAL-DOUBLE-PENCIL"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneDoublePencilBelowTripleBound.",
+              "nodes": [
+                "JAC-PLANE-DOUBLE-PENCIL-BELOW-TRIPLE-BOUND"
+              ]
+            },
+            {
+              "locator": "Theorem PlaneFirstExcessPencils.",
+              "nodes": [
+                "JAC-PLANE-FIRST-EXCESS-PENCILS"
+              ]
+            },
+            {
+              "locator": "Open question PlaneFirstExcessExclusion.",
+              "nodes": [
+                "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
+              ]
+            }
+          ],
+          "gaps": [
+            "GAP-JAC-PLANE-FIRST-EXCESS-EXCLUSION"
+          ],
+          "explanation": "The finite double cover detects contractions. At one extra simple pole a primitive quadratic identifies the lost factors. Contour cancellations give the pencil throughout the interval, and a higher polynomial part determines the single-group genus."
         }
       ]
     },
