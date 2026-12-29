@@ -118172,6 +118172,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using the stated FM preprint, numerical Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
 
+### ARITH-HECKE-WATKINS-COMPACT-TREE
+
+[Identifying the compact type on the tree](arithmetic/HECKE_WATKINS_STRICT.md)
+
+**Exact scope:** For a primitive supercuspidal representation of GL₂(Q₂) of conductor exponent 2m or 2m−1, any irreducible characteristic-zero compact type detecting its unramified twists with multiplicity one and no other irreducibles is the space of K(m)-invariants. At odd exponent it is induced from the Iwahori restriction of the edge representation. General supercuspidals follow by twisting.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The detecting property is a hypothesis, supplied by Emerton–Gee in the application. Compare compact inductions with fixed central character. Exchanging two vertices makes the traces of the inverse intertwiners count the two dimensions equally. Diagonal units then force the type to be supported at the base vertex or the incident edges. Paškūnas Theorem 1.3 supplies independent context.
+
 ### ARITH-HECKE-WATKINS-EVEN-PLANE
 
 [Even plane multiplicity from a quadratic determinant twist](arithmetic/HECKE_WATKINS_STRICT.md)

@@ -546,7 +546,7 @@ Together with \(h=1\) this suffices at the smooth point too.
 
 **Proposition (Numerical wild multiplicities).**
 
-Use the actual framed residual point and the compact types below.
+Use the actual framed residual point and [the compact types below](#the-compact-type-on-the-tree).
 Numerical Breuil–Mézard for varying determinant suffices for all
 of the following conclusions at fixed determinant.
 
@@ -734,30 +734,98 @@ commutes with the reduced flat closures by the same point
 criterion and characteristic-zero separability. Equality
 descends along the resulting separable residue extension.
 
-We now identify the compact types. Use \(K=\mathrm{GL}_2(\mathbf Z_2)\),
-\(I=K_0(2)\), \(Z\) the centre and \(H\) the edge normalizer.
-For a supercuspidal
-representation \(\pi\) here the inertia determines exactly
-one unramified twist class. For irreducible inertia use
-Schur's lemma. For two lines exchanged by Frobenius, match
-the Frobenius squares by an unramified twist and rescale
-one line. Thus the detecting \(K\)-type is unique by
-[Paškūnas, Theorem 1.3](https://arxiv.org/pdf/math/0306124v1#page=3), also at two.
+### The compact type on the tree
 
-In the notation of the [edge calculation](HECKE_WATKINS_WILD_TWO.md#a-signed-compact-calculation-at-conductor-eight) the type at odd
-exponent \(2m-1\) is
-\(\operatorname{Ind}_I^K(\lambda|_I)\).
-Indeed this maps nontrivially to \(\pi^{K(m)}\), where
-\(K(m)\) is the principal congruence subgroup, since
-\(K(m)\subset1+\mathfrak P^{2m-2}\).
-The target is irreducible of the same dimension
-\(3\cdot2^{m-2}\) by [Loeffler–Weinstein, Theorem 3.5](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=7).
-Any smooth irreducible representation containing this type has the same central
-character on units. Match it on the uniformizer too by an
-unramified twist. Inducing \(\lambda|_{ZI}\) back to \(H\)
-gives \(\lambda\) and its unramified quadratic twist.
-Compact induction in stages and reciprocity now give the
-assertion.
+**Lemma (The compact type on the tree).**
+For a primitive supercuspidal representation \(\pi\) of
+\(G=\mathrm{GL}_2(\mathbf Q_2)\) of conductor exponent
+\(2m\) or \(2m-1\), every irreducible smooth characteristic-zero type for
+\(K=\mathrm{GL}_2(\mathbf Z_2)\) detecting its unramified
+twists with multiplicity one and no other irreducibles equals \(\pi^{K(m)}\).
+At odd exponent this is induction from \(I=K_0(2)\)
+of the restriction of the edge representation. For an
+arbitrary supercuspidal, twist to a primitive one and
+then untwist the type.
+
+*Proof.* Write \(Z\) for the centre and \(H\) for the
+[edge stabilizer](HECKE_WATKINS_WILD_TWO.md#a-signed-compact-calculation-at-conductor-eight).
+For a supercuspidal representation \(\pi\) here the inertia
+determines one unramified twist class. For irreducible
+inertia use Schur's lemma. For two lines exchanged by
+Frobenius, match the Frobenius squares and rescale one
+line. Thus the crystalline type \(\sigma\) in
+[Emerton–Gee, Theorem 8.2.1](https://www.math.uchicago.edu/~emerton/pdffiles/moduli.pdf#page=214), occurs once in each member
+of this class and nowhere else.
+
+Here is a tree proof of the case of [Paškūnas, Theorem 1.3](https://arxiv.org/pdf/math/0306124v1#page=3) we need. Twist both \(\pi\)
+and \(\sigma\) to make \(\pi\) primitive. Let \(K(m)\)
+be the principal congruence subgroup of level \(2^m\).
+For conductor exponent \(2m\) or \(2m-1\) we claim
+\[
+                        \sigma=\pi^{K(m)}.                       \tag{KType}
+\]
+Work over algebraically closed coefficients of characteristic
+zero. By [Loeffler–Weinstein, Theorems 3.3, 3.5–6 and Proposition 3.4](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=6), \(\pi\) is compactly induced
+from \(\lambda\) on the vertex stabilizer \(ZK\) or the
+edge stabilizer \(H\), respectively. The right side \(V\)
+is irreducible. In the vertex case it is the fibre at
+the base vertex \(o\). In the edge case it is the sum of
+the three incident fibres, \(\operatorname{Ind}_I^K(\lambda|_I)\).
+Indeed these spaces are fixed by \(K(m)\) by the inducing
+level, and are \(K\)-stable.
+
+First compare dimensions. Extend both types to \(ZK\)
+by the central character of \(\pi\). Their compact inductions
+to \(G\) are isomorphic. For \(V\) the induction is \(\pi\)
+in the vertex case and the sum of \(\pi\) and its unramified
+quadratic twist in the edge case, by inducing from \(ZI\)
+back to \(H\). These exhaust the unramified twists with
+that centre since the quadratic twist is trivial on \(ZK\).
+The edge summands are distinct since reciprocity gives
+\(\dim\operatorname{Hom}_K(V,\pi)=1\) by irreducibility
+at level \(K(m)\). The induction of \(\sigma\) has exactly the same
+simple quotients with the same multiplicities. They are
+projective at fixed centre by compact induction and averaging
+modulo the centre. Split them off. Any nonzero remainder
+would have a simple quotient since it is a summand of a
+finitely generated module.
+
+Write inverse intertwiners \(A,B\) in vertex blocks, with
+\(A\) going from the induction of \(\sigma\) to that of
+\(V\). For each vertex \(y\),
+\[
+ \operatorname{tr}(B_{oy}A_{yo})
+     =\operatorname{tr}(A_{yo}B_{oy})
+     =\operatorname{tr}(A_{oy}B_{yo})
+\]
+by equivariance under an element of \(G\) exchanging
+\(o,y\) (swap the two axes and rescale in elementary
+divisor coordinates).
+Summing gives \(\dim\sigma=\dim V\), since a vertex fibre
+is finite dimensional and its image has finite support.
+
+This dimension is \(2^{m-1}\) or \(3\cdot2^{m-2}\),
+strictly less than \(2^m\). Thus the upper translations
+by \(2^m\mathbf Z_2\) act trivially on \(\sigma\). A character
+of higher conductor would have at least \(2^m\) conjugates
+under diagonal units. The same holds for all \(K\)-conjugates
+of this subgroup.
+
+In the vertex case a vertex at distance \(j>0\) lies
+in the \(K\)-orbit of \(\operatorname{diag}(2^j,1)o\).
+On its fibre the translations just tested include, in
+base coordinates, upper translations by \(2^{m-1}\mathbf Z_2\).
+They have no fixed vector since the upper characters of
+\(\lambda\) all have conductor \(2^m\). In the edge case
+move the base edge from \(o\) to \(\operatorname{diag}(1,2)o\)
+out by \(\operatorname{diag}(1,2^j)\), \(j>0\).
+These orbit descriptions follow by elementary divisors,
+using the farther endpoint for edges. Use lower translations
+instead. The lower translations by
+\(2^{m-1}\mathbf Z_2\) on the base fibre are exchanged by \(w\)
+with upper ones by \(2^{m-2}\mathbf Z_2\), again without invariants
+by [the calculation on p. 8](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8). Thus in either case the copy of
+\(\sigma\) in \(\pi\) is supported on \(V\), proving (KType). \(\square\)
 
 Let \(Z_0\) be the crystalline cycle with trivial inertia and
 \(D_3\) the one-sign exponent-three ring. Use [sign twisting](HECKE_WATKINS_QUATERNIONIC.md#cycle-comparison) to add the two equal cycles. The compact type

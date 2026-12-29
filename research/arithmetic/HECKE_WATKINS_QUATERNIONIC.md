@@ -179,8 +179,8 @@ upper break \(n/2-1\), since a character has integral break.
 With \(I=K_0(2),\ K=\mathrm{GL}_2(\mathbf Z_2)\) and \(H\) the
 edge normalizer including the centre, compactly induce from \(H\)
 and use the restriction of the inducing representation to \(I\)
-induced up to \(K\). See [Paškūnas, Theorem 1.3](https://arxiv.org/pdf/math/0306124v1#page=3)
-for uniqueness in a supercuspidal twist class and
+induced up to \(K\). Use [the vertex and edge argument](HECKE_WATKINS_STRICT.md#the-compact-type-on-the-tree)
+to identify the compact type and
 [Loeffler–Weinstein, Theorem 3.3, Proposition 3.4, Theorems 3.5–6 and proof on p. 8](https://math.stanford.edu/~conrad/JLseminar/refs/LW.pdf#page=8)
 for the inducing representation.
 
