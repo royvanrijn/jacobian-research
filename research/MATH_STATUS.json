@@ -178374,7 +178374,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
               "locator": "A plane inside a larger Selmer group, (1)–(3)"
             }
           ]
@@ -178398,7 +178398,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
               "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
             }
           ]
@@ -178422,7 +178422,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
               "locator": "The full theta test and the limit of the comparison, (9)"
             }
           ]
@@ -178446,7 +178446,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
               "locator": "The full theta test and the limit of the comparison, (10)"
             }
           ]
@@ -178458,7 +178458,7 @@
           "scope": "For n=4027,124231,124771,3321607 the next entries are 0,2,1,0 in the displayed bases, and the normalized corrections are 2,2,0,1. The ranks are 2,0,0,2 with three-primary Sha respectively C₃², C₃²⊕C₉², C₃²⊕C₉², C₃⁴. At 3321607 Rₙ=0 despite nonzero correction.",
           "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
           "checker": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
-          "artifact_hash": "sha256:68da7b009a78a386d64b0d7b7fd5663fe7d68e42b8f1eb9cdad0c2c9b82eaf00",
+          "artifact_hash": "sha256:4c9956f94a7c034af70e6b4832722c4a7c05dcd261b49d4fb21be22492ac2087",
           "evidence": [
             "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp"
           ],
@@ -178467,13 +178467,89 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Four negative controls rejected. The descent and point arguments do not require the CM rank-zero formula.",
+          "verification_note": "PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Replayed with the affine-character checks. The descent and point arguments do not require the CM rank-zero formula.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-              "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
               "locator": "Exact examples and Replay and local checks"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+          "title": "Two cubic reciprocity symbols for the isogeny correction",
+          "state": "proved",
+          "scope": "For n squarefree positive, n≡7 mod 12, the two unmixed blocks on ordered pairs with locally zero second argument at three are minus the normalized affine characters at degree-one primes over three. They come from the two length-two subquotients on the roots of x³−3. At mixed nullity one ρₙ is the complementary-minor sum (15), reducing at three-rank two to −T_I T_J/u.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The affine character is normalized by inertia. The first determinant slot is 3. No identification of the original codifferent weight with the pairing is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+              "locator": "Two cubic characters at the prime three, (11)–(15) and Which determinant character"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
+          "title": "Sixteen cancellation indices determine the modular digit",
+          "state": "proved",
+          "scope": "On the squarefree progression of three-rank two and mixed nullity one the restriction of the weight-one inverse space has dimension 16. The divided theta digit Rₙ equals WₙW⁻¹v with v the sixteen products in (16). The same-index formula is equivalent to membership of the arithmetic products in this restriction. The interpolation and dimension also hold on the larger set of three-rank at least two.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
+          "artifact_hash": "sha256:4c9956f94a7c034af70e6b4832722c4a7c05dcd261b49d4fb21be22492ac2087",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Sturm bound 2304 and a determinant-one minor from genus counts. The interpolation uses no BSD formula or converse. Membership of the arithmetic sequence remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+              "locator": "Recovering the modular digit from sixteen products, (16)–(17) and Replay and local checks"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-THETA-HIGHER-CENSUS",
+          "title": "Exact test of both signs through 310051",
+          "state": "proved",
+          "scope": "Among squarefree 0<n≤310051 with n≡7 mod 12 and imaginary three-rank two, all 210 products equal Rₙ. Mixed ranks 0,1,2 occur 4,107,99 times. Five of the 107 middle cases have v₃(c(−n))=3, including both signs with sₙ=0. On the original four twists the cubic evaluations recover both alternating blocks.",
+          "canonical_source": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
+          "artifact_hash": "sha256:4c9956f94a7c034af70e6b4832722c4a7c05dcd261b49d4fb21be22492ac2087",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp"
+          ],
+          "proof_type": "written and exact computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact PARI/GP 2.15.4 replay of both computations. Negative controls reversed the split differences, codifferent and product sign. The finite bound does not imply the unrestricted formula.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+              "locator": "Which determinant character, Exhaustive sign test through 310051 and Replay and local checks"
             }
           ]
         },
@@ -180677,13 +180753,13 @@
         {
           "node": "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
           "kind": "mathematical",
-          "question": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.",
+          "question": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.",
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
           "kind": "verification",
-          "question": "Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.",
+          "question": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.",
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         },
         {
@@ -181006,7 +181082,7 @@
         "In genus six one can also prescribe an open for the complement. The transverse map count has a local product law of order n^21. For simple A this counts distinct curves after division by the polarized automorphism order. Density-one independence of fixed Ceresa tuples uses (F).",
         "For optimal modular surfaces of even squarefree level with 2 split and distinct absolutely irreducible residual systems, the integral polarization length is the sum of the two full Hecke lengths. The proposed Selmer and rank bound uses FM, or Allen when both systems ramify at 2. The same proof works in any dimension with complete splitting and pairwise separation. Level 318 has full lengths 2 and 3. The separate internal elliptic audit covers the even squarefree S3 branch and records a local compatibility citation correction.",
         "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
-        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.",
+        "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.",
         "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.",
         "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
@@ -541622,7 +541698,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
             "locator": "The signed scalar by cyclotomic specialization, (5)–(6). Mazur–Wiles, Chapter 1 §2 Proposition 1, §§6,9, pp. 191–194, 205–207, 214. Göttingen scan SHA-256 4cb3aa5017548e342a221724c3c5d38c3f19721053ccbbdd8a20bb3e0ba463d9."
           }
         ]
@@ -541640,7 +541716,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+            "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
             "locator": "The full theta test, proof of (9). Burungale–Flach v3, Theorem 1.1 and Corollary 2 with proof and CM observation, pp. 2, 4–5. PDF SHA-256 99f26d0fceadc3f3cca1740adef3c0fa5d823b21ed49cb824295ac0542722f9a."
           }
         ]
@@ -541676,15 +541752,69 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
-            "sha256": "68da7b009a78a386d64b0d7b7fd5663fe7d68e42b8f1eb9cdad0c2c9b82eaf00",
+            "sha256": "4c9956f94a7c034af70e6b4832722c4a7c05dcd261b49d4fb21be22492ac2087",
             "locator": "virtual, corrected, orientation, norm_entry, diagonal, theta_value, cohen, points, example and literal inputs in run"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-HIGHER-BRAUER",
+        "title": "Brauer injectivity for the cubic cup product",
+        "scope": "A Brauer class over a number field vanishing in all completions vanishes globally. Restriction from Q to Q(ζ₃) has degree two, prime to the order of the obstruction.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "VII, Theorem 7.1, pp. 219–220, applied over Q(ζ₃) to the same-sign obstruction in (11)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HECKE-THETA-HIGHER-EMBEDDINGS",
+        "title": "Optimal embeddings in the definite quaternion algebra at three",
+        "scope": "In the algebra (−3,−1) the Eisenstein order with j²=−1 is maximal. An imaginary quadratic field inert at three embeds, and the sum over right ideal classes of the unit-orbit counts for its maximal order is twice its class number, by the local factors 2 at three and 1 elsewhere.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/voight-quaternion-algebras-author.pdf",
+            "sha256": "a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0",
+            "locator": "Proposition 14.6.7, Example 15.5.7, Theorem 30.4.7 and Proposition 30.5.3, printed pp. 224, 241, 536–538, 540–541. Maximal order at discriminant three and local counts in the proof of (16)."
+          }
+        ]
+      },
+      {
+        "id": "CERT-ARITH-HECKE-THETA-HIGHER-SYMBOLS",
+        "title": "Affine characters, modular prefixes and all rank-two indices through 310051",
+        "scope": "PARI/GP 2.15.4 checks the cubic class character and codifferent on four examples, the low-degree comparisons through 2304, sixteen products and determinant one, and arithmetic products and theta and Bernoulli digits for the 210 selected indices.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "evidence_type": "exact_computation",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp",
+            "sha256": "4c9956f94a7c034af70e6b4832722c4a7c05dcd261b49d4fb21be22492ac2087",
+            "locator": "affine, strict_test, symbols, basis_rows, genus, restriction, census, example and run with exact coefficient routines"
           }
         ]
       },
       {
         "id": "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
         "title": "Identify the signed digit at variable three-rank",
-        "scope": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.",
+        "scope": "For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -541693,8 +541823,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
-            "locator": "Open signed comparison after (10)"
+            "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+            "locator": "Open signed comparison after (10) and the restriction criterion (16)"
           }
         ],
         "gap_kind": "mathematical"
@@ -541702,7 +541832,7 @@
       {
         "id": "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS",
         "title": "Audit the higher-rank comparison",
-        "scope": "Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.",
+        "scope": "Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -541711,8 +541841,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-            "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
-            "locator": "(1)–(10), Exact examples and Replay and local checks"
+            "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+            "locator": "(1)–(17), Exact examples and Replay and local checks"
           }
         ],
         "gap_kind": "verification"
@@ -839294,7 +839424,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "locator": "A plane inside a larger Selmer group, (1)–(3)"
         }
       },
@@ -839312,7 +839442,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "locator": "The signed scalar by cyclotomic specialization, (4)–(8)"
         }
       },
@@ -839330,7 +839460,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "locator": "The full theta test and the limit of the comparison, (9)"
         }
       },
@@ -839346,7 +839476,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "locator": "The full theta test and the limit of the comparison, (10)"
         }
       },
@@ -839363,8 +839493,65 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "locator": "Exact examples and Replay and local checks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-DESCENT",
+          "ARITH-HECKE-THETA-HIGHER-SCALAR",
+          "EXT-ARITH-HECKE-THETA-HIGHER-BRAUER",
+          "ARITH-HECKE-THREE-PRIMARY-MIXED",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+          "locator": "Two cubic characters at the prime three, (11)–(15) and Which determinant character"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+          "EXT-ARITH-HECKE-THETA-HIGHER-EMBEDDINGS",
+          "CERT-ARITH-HECKE-THETA-HIGHER-SYMBOLS",
+          "ARITH-HECKE-THETA-TATE-27",
+          "ARITH-HECKE-THETA-ARTIN-LIFT",
+          "ARITH-HECKE-TATE-SCALAR-REDUCTION",
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+          "locator": "Recovering the modular digit from sixteen products, (16)–(17) and Replay and local checks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-THETA-HIGHER-CENSUS",
+        "premises": [
+          "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+          "ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
+          "ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+          "CERT-ARITH-HECKE-THETA-HIGHER-SYMBOLS",
+          "ARITH-HECKE-THETA-TATE-27"
+        ],
+        "conclusion": "ARITH-HECKE-THETA-HIGHER-CENSUS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
+          "locator": "Which determinant character, Exhaustive sign test through 310051 and Replay and local checks"
         }
       },
       {
@@ -874583,6 +874770,14 @@
                 "ARITH-HECKE-THREE-PRIMARY-PENCIL",
                 "ARITH-HECKE-THREE-PRIMARY-DETERMINANT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "VII, Theorem 7.1, pp. 219–220, applied over Q(ζ₃) to the same-sign obstruction in (11).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-HIGHER-BRAUER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -881422,6 +881617,14 @@
               "nodes": [
                 "EXT-HECKE-WATKINS-STRONG-APPROXIMATION",
                 "ARITH-HECKE-WATKINS-SPLIT-SUBLINE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "Proposition 14.6.7, Example 15.5.7, Theorem 30.4.7 and Proposition 30.5.3, printed pp. 224, 241, 536–538, 540–541. Maximal order at discriminant three and local counts in the proof of (16).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HECKE-THETA-HIGHER-EMBEDDINGS"
               ]
             }
           ],
@@ -935039,6 +935242,14 @@
                 "ARITH-MORDELL-PAIRING-THREE-CORRECTION-AND-WILD-FIVE-BLOCK"
               ],
               "sha256": "e2e892e80e39591f53dea4cc5bbc4b98a6524a035665c3ecd0740cf6e2a87868"
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "Definition 2.2, Lemma 2.3 and Example 2.8, pp. 7–12. Comparison of (13) with the generalized Rédei symbol.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-RECIPROCITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -981978,6 +982189,15 @@
               "nodes": [
                 "ARITH-HECKE-THREE-PRIMARY-PENCIL",
                 "ARITH-HECKE-THREE-PRIMARY-DETERMINANT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
+              "locator": "§§7.3–7.4 and 8.3–8.6, (22)–(23), (28)–(33). Affine cochain and relative determinant in (11)–(14), compared with the codifferent in (19). PDF SHA-256 9e605025776f962628b855ad2cd2fb93b377ae6c044458c9e9b3de732e05ab1e.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+                "ARITH-HECKE-THETA-HIGHER-CENSUS"
               ]
             }
           ]
@@ -1352205,14 +1352425,17 @@
         },
         {
           "path": "arithmetic/HECKE_THETA_HIGHER_RANK.md",
-          "sha256": "7e4cfe6b4fd8c179c47030941eba632256763a5ebdf3c20595c80ba359d82cb2",
+          "sha256": "3f35c4b1f53a3b5529adab828b16b1b187ffe2272a73467bfea7e866e97fa11f",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-THETA-HIGHER-DESCENT",
             "ARITH-HECKE-THETA-HIGHER-SCALAR",
             "ARITH-HECKE-THETA-HIGHER-DIVISORS",
             "ARITH-HECKE-THETA-HIGHER-CANCELLATION",
-            "ARITH-HECKE-THETA-HIGHER-EXAMPLES"
+            "ARITH-HECKE-THETA-HIGHER-EXAMPLES",
+            "ARITH-HECKE-THETA-HIGHER-RECIPROCITY",
+            "ARITH-HECKE-THETA-HIGHER-INTERPOLATION",
+            "ARITH-HECKE-THETA-HIGHER-CENSUS"
           ],
           "dependencies": [
             "ARITH-HECKE-THREE-PRIMARY-MIXED",
@@ -1352229,18 +1352452,24 @@
             "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
             "ARITH-HECKE-THETA-TATE-27",
             "CERT-ARITH-HECKE-THETA-HIGHER-EXAMPLES",
-            "ARITH-HECKE-THREE-PRIMARY-NONIC"
+            "ARITH-HECKE-THREE-PRIMARY-NONIC",
+            "EXT-ARITH-HECKE-THETA-HIGHER-BRAUER",
+            "EXT-ARITH-HECKE-THETA-ARTIN-TRANSFER",
+            "EXT-ARITH-HECKE-THETA-HIGHER-EMBEDDINGS",
+            "CERT-ARITH-HECKE-THETA-HIGHER-SYMBOLS",
+            "ARITH-HECKE-THETA-ARTIN-LIFT",
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-THETA-HIGHER-SIGNED",
             "VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS"
           ],
-          "explanation": "The mixed radical, signed specialization, theta elementary divisors and four exact certificates.",
+          "explanation": "Mixed radical, signed specialization, theta elementary divisors, cubic reciprocity, modular restriction criterion and finite tests.",
           "statements": [
             {
               "locator": "Theorem (Descent at mixed nullity one).",
               "kind": "theorem",
-              "line": 77,
+              "line": 81,
               "title": "Theorem (Descent at mixed nullity one).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-DESCENT"
@@ -1352250,7 +1352479,7 @@
             {
               "locator": "Theorem (Signed scalar).",
               "kind": "theorem",
-              "line": 169,
+              "line": 173,
               "title": "Theorem (Signed scalar).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-SCALAR"
@@ -1352260,10 +1352489,30 @@
             {
               "locator": "Theorem (Elementary divisors from the coefficient).",
               "kind": "theorem",
-              "line": 362,
+              "line": 366,
               "title": "Theorem (Elementary divisors from the coefficient).",
               "nodes": [
                 "ARITH-HECKE-THETA-HIGHER-DIVISORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Reciprocity and the two Artin subquotients).",
+              "kind": "theorem",
+              "line": 467,
+              "title": "Theorem (Reciprocity and the two Artin subquotients).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-RECIPROCITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Restriction to mixed nullity one).",
+              "kind": "theorem",
+              "line": 673,
+              "title": "Theorem (Restriction to mixed nullity one).",
+              "nodes": [
+                "ARITH-HECKE-THETA-HIGHER-INTERPOLATION"
               ],
               "mapping_kind": "exact-statement"
             }

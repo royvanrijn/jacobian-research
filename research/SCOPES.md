@@ -69224,7 +69224,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.
 
-**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. The signed isogeny correction matches the modular digit in three rank-two examples. At rank three the relevant digit moves from 27 to 81.
+**Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. The pointwise product agrees on all 210 rank-two indices through 310051 and remains open in general. At rank three the relevant digit moves from 27 to 81.
 
 **Authored scope assessment:** At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.
 
@@ -120182,7 +120182,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Four negative controls rejected. The descent and point arguments do not require the CM rank-zero formula.
+**Verification limits:** PARI/GP 2.15.4, four certified quadratic groups and ten signed norm identities. Replayed with the affine-character checks. The descent and point arguments do not require the CM rank-zero formula.
+
+### ARITH-HECKE-THETA-HIGHER-RECIPROCITY
+
+[Two cubic reciprocity symbols for the isogeny correction](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** For n squarefree positive, n≡7 mod 12, the two unmixed blocks on ordered pairs with locally zero second argument at three are minus the normalized affine characters at degree-one primes over three. They come from the two length-two subquotients on the roots of x³−3. At mixed nullity one ρₙ is the complementary-minor sum (15), reducing at three-rank two to −T_I T_J/u.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The affine character is normalized by inertia. The first determinant slot is 3. No identification of the original codifferent weight with the pairing is assumed.
+
+### ARITH-HECKE-THETA-HIGHER-INTERPOLATION
+
+[Sixteen cancellation indices determine the modular digit](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** On the squarefree progression of three-rank two and mixed nullity one the restriction of the weight-one inverse space has dimension 16. The divided theta digit Rₙ equals WₙW⁻¹v with v the sixteen products in (16). The same-index formula is equivalent to membership of the arithmetic products in this restriction. The interpolation and dimension also hold on the larger set of three-rank at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sturm bound 2304 and a determinant-one minor from genus counts. The interpolation uses no BSD formula or converse. Membership of the arithmetic sequence remains open.
+
+### ARITH-HECKE-THETA-HIGHER-CENSUS
+
+[Exact test of both signs through 310051](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+
+**Exact scope:** Among squarefree 0<n≤310051 with n≡7 mod 12 and imaginary three-rank two, all 210 products equal Rₙ. Mixed ranks 0,1,2 occur 4,107,99 times. Five of the 107 middle cases have v₃(c(−n))=3, including both signs with sₙ=0. On the original four twists the cubic evaluations recover both alternating blocks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact PARI/GP 2.15.4 replay of both computations. Negative controls reversed the split differences, codifferent and product sign. The finite bound does not imply the unrestricted formula.
 
 ### ARITH-HECKE-THETA-ARTIN-LIFT
 
@@ -124033,8 +124075,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS** (mathematical; open): Recover Watkins divisibility for split real quadratic newform quotients with coincident absolutely irreducible residual systems at even squarefree level. Formula (3) leaves an internal loss h+g before the Lie correction.
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES** (verification; open): Independently verify the local projected Kummer and monodromy argument, the strict parameter comparison at each embedding and the use of FM or Allen.
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY** (verification; open): Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.
-- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.
-- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED** (mathematical; open): For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.
 - **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL** (mathematical; open): At even squarefree level with 2 inert in the real quadratic coefficient field, address dyadic eigenvalue orders Z₂+2^a W(F₄), a>0, with absolutely irreducible residual representation.
 - **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS** (verification; open): Independently verify the lifting, both restricted tangent counts, the integral comparison over an unramified DVR and the applications of FM and Allen.
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL** (mathematical; open): Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?
@@ -124313,8 +124355,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-WATKINS-COINCIDENT-SYSTEMS — mathematical; open.** [Coincident residual systems for split quadratic coefficients.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-WATKINS-SPLIT-SURFACES — verification; open.** [Review the split modular Watkins argument.](arithmetic/HECKE_WATKINS_SPLIT_SURFACES.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-DENSITY — verification; open.** [Independently verify the all-prime deletions, including the use of Liu and Bhargava, signed orbits with even orders, torsion exclusions, branch characters, mixed sections, conic degeneration and simultaneous lifting. Replay the finite certificates.](arithmetic/HECKE_KUMMER_DENSITY.md)
-- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one, is (c(−n)−Sₙ)/3^(r+1)≡ρₙ modulo three also when v₃(c(−n))=r+1? At three-rank two this compares Rₙ directly with the normalized intermediate isogeny pairing.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
-- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, the cyclotomic variable, ray inertia signs and orientation of the determinant. Check the CM model and replay the four twists.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+- **GAP-ARITH-HECKE-THETA-HIGHER-SIGNED — mathematical; open.** [For squarefree n>0 congruent to 7 modulo 12 with mixed nullity one and v₃(c(−n))=r+1, does (c(−n)−Sₙ)/3^(r+1)≡ρₙ mod 3? At three-rank two this is equivalent to the products (14) respecting every linear relation among the genus rows Wₙ on that mixed-nullity domain.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
+- **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Replay the four examples and rank-two census.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **GAP-ARITH-HECKE-WATKINS-INERT-NONMAXIMAL — mathematical; open.** [Watkins divisibility at a nonmaximal inert quadratic order.](arithmetic/HECKE_WATKINS_INERT.md)
 - **VERIFY-ARITH-HECKE-WATKINS-ETALE-COEFFICIENTS — verification; open.** [Review the inert Watkins argument and the two modularity routes.](arithmetic/HECKE_WATKINS_INERT.md)
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL — mathematical; open.** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md)

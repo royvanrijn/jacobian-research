@@ -25,12 +25,16 @@ There are two ways to determine what happens to the plane.
 * The CM rank-zero theorem gives the entire group when \(\mathfrak c_n\ne0\).
   The zero case uses the separately accepted corank-zero converse.
 
-At \(r=2\) the modular digit \(R_n\) and a normalized isogeny contribution
-give the same **cancellation test**, and agree as signed elements in the
-three examples below. For \(r\ge3\) the fixed digit \(R_n\) always vanishes
-under the nullity hypothesis. The example \(3321607\) has nonzero
-isogeny contribution. The meaningful comparison moves to the digit
-at \(3^{r+1}\).
+The [two cubic characters](#two-cubic-characters-at-the-prime-three)
+give the signed arithmetic correction. At \(r=2\) it is a product
+of their values at primes over three, divided by \(-u\).
+The [interpolation theorem](#recovering-the-modular-digit-from-sixteen-products)
+recovers the modular digit from sixteen fixed products and reduces
+the same-index identity to membership in a specified modular space.
+The product agrees at every rank-two index through \(310051\).
+The general sign off cancellation remains open. At \(r\ge3\) the
+fixed digit \(R_n\) vanishes under mixed nullity one, even with a
+nonzero correction at the moving digit, as at \(3321607\).
 
 ## A plane inside a larger Selmer group
 
@@ -434,6 +438,350 @@ a proof of the signed identity for \(r=2\) would give a direct
 comparison without the CM BSD formula or the converse. This is a
 different question from the [next pairing at 81 on an initial plane](HECKE_THETA_TATE.md#the-trace-defect-at-81).
 
+## Two cubic characters at the prime three
+
+Here we compute **both** unmixed blocks by the same reciprocity law.
+The construction of the blocks does not require mixed nullity one.
+Use \(I,J\) as in (1), and write
+\(\ell=\partial(3)\in H^1(\mathbf Q,\mu_3)\), using \(\zeta\) for the
+exponent. For this section let \(b,a\) be independent classes in the
+**same** space \(X\) or \(Y\), in that order. Write \(D=I\) or \(J\)
+respectively, with sign \(\epsilon\). Require \(a_3=0\) in cohomology.
+For \(X\) this is automatic. For \(Y\) put a basis of the kernel of
+localization last, since \(H^1(\mathbf Q_3,J)\) has dimension one.
+
+Use the cubic field \(C_b\) of the affine action
+\(j\mapsto\epsilon_\sigma j+b_\sigma\) on \(\mathbf F_3\). Take
+representatives with \(a|_{G_3}=0\). There is a normalized cochain
+\[
+ dt=b\cup a,\qquad Z_\sigma(j)=t_\sigma+j a_\sigma .                 \tag{11}
+\]
+Here \(t\) has trivial coefficients. Require \(t\) unramified at
+three and away from \(3n\). At \(p\mid n\) write \(b=du_p\) locally
+and require \(t-u_p\cup a\) unramified. Define
+\[
+ T_D(b,a)=t_3(\mathrm{Fr}_3)=\psi_{b,a}(\mathfrak p_3),
+ \qquad f(\mathfrak p_3/3)=1,\quad \mathfrak p_3\subset C_b,          \tag{12}
+\]
+where \(\psi_{b,a}\) is the class character given by \(Z\).
+
+**Theorem (Reciprocity and the two Artin subquotients).**
+In the basis and units of (1),
+\[
+ H'(b,a)=-T_I(b,a),\qquad N(b,a)=-T_J(b,a).                         \tag{13}
+\]
+The two symbols extend by alternation and bilinearity. On the
+indicated pairs they are the exponents of the generalized Rédei
+symbols in the order
+\((\ell,b,a)\) with the two copies of \(D\) multiplied in the chosen
+basis. In particular at \(r=2\) define
+\[
+ \boxed{\displaystyle
+ \mathcal P_n=-\frac{T_I(x_1,x_2)T_J(y_1,y_2)}{u}.}                 \tag{14}
+\]
+This is independent of basis and equals \(\rho_n\) at mixed nullity
+one. The two factors come from the quotient and submodule of length
+two of the **same** twisted permutation module on the roots of
+\(x^3-3\).
+
+*Proof.* The affine construction is
+[Bhargava, §§7.3–7.4, (22)–(23) and §8.4, (29)](https://hexagonmath.org/pdf/2612.03646v1).
+We give the normalization, since (29) is over \(\mathbf Q(\zeta)\)
+and the choice of constant term matters. The class \(b\cup a\)
+vanishes locally everywhere. At three this follows from \(a_3=0\),
+at \(p\mid n\) from vanishing of the sign cohomology, elsewhere from
+unramifiedness or odd order at infinity. Restriction to
+\(\mathbf Q(\zeta)\) identifies the obstruction there with a Brauer
+class. [Brauer injectivity, Milne VII.7.1](sources/milne-cft403.pdf#page=219)
+and corestriction of degree two give a
+solution over \(\mathbf Q\). At each unramified prime off three a
+solution factoring through the residue Galois group exists by
+cohomological dimension one. At \(p\mid n\) one solution is
+\(u_p\cup a\), and at three one is zero. Differences from these local
+choices are scalar characters. Cancel their inertia restrictions,
+nonzero at only finitely many places, by rational Dirichlet characters
+of prime power conductor using local reciprocity on units. This fixes
+\(t\) uniquely for the chosen representatives, since \(\mathbf Q\)
+has no everywhere unramified cubic character.
+
+Substitution of \(\epsilon_\sigma(j-b_\sigma)\) for \(j\) in the
+permutation action proves that \(Z\) is a cocycle. Shapiro identifies
+it with a cubic character. At \(p\mid n\), relabel by \(j'=j+u_p\)
+to get constant term \(t-u_p\cup a\). The term \(j'a\) is a
+coboundary there since \(a\) is locally exact. Thus the character
+is unramified, also at three where all components are the same
+unramified character. The local sign at three is nontrivial on both
+sides. If \(b_3=0\) there is a fixed letter. Otherwise the local
+action is transitive with image \(S_3\), and the cubic field is
+totally ramified since its normal closure is nonabelian. This proves
+existence of a degree-one prime in (12), and restriction to its
+stabilizer proves the equality there, also for ramification index
+three.
+
+For the pairing, use the [CM sign computation](HECKE_GU_LI_TWISTS.md#the-stable-line-and-the-mixed-block)
+and [its isogenous version](HECKE_GU_LI_TWISTS.md#the-block-on-the-intermediate-curve).
+In the subquotient lifting \(J\) on \(A\), the extension cocycle
+into \(I\) is \(-\ell\). In the subquotient lifting \(I\) on \(A'\)
+it is \(+\ell\) into \(J\). The latter discrepancy pairs by
+\(e_3(Q',T')=\zeta^{-1}\), so after identifying the kernel with
+\(D^\vee\) by evaluation against the second argument, **both**
+extension cocycles are \(-\ell\). This uses the residual generators
+in (1). The cocycle can be taken exactly in this form by a change
+of section.
+
+Indeed in the [permutation coordinates (3)](HECKE_THETA_ARTIN.md#splitting-the-fourth-pairing)
+write the module as \(\mathcal N\). With the fixed choice of \(\zeta\),
+the CM matrix coefficient called \(\kappa\) there is \(-\ell\)
+by the Frobenius calculation at seven and vanishing on complex
+conjugation. Index the roots by \(\sqrt[3]3\,\zeta^{-i}\). Thus \(L=\ker(\mathcal N\to I)\) has
+upper entry \(-\ell\) from \(J\) to \(I_z\), and
+\(U=\mathcal N/I_z\) has lower entry \(+\ell\) from \(I\) to \(J\)
+(in each case the source character is factored out). These are the
+two subquotients. The conditions away from three are unramified.
+At three the line on \(L\) is exactly the projected nine-Kummer
+condition by its definition. On \(U\) the quotient is strict and
+the kernel full, giving the image of \(H^1(J)\) by the local
+calculation for \(A'\). Hence \(H'\) and \(N\) test lifting to
+\(U\) and \(L\), respectively. The [fourth pairing (4)](HECKE_THETA_ARTIN.md#splitting-the-fourth-pairing)
+uses a further lift from \(U\) through \(\mathcal N\) on its stated
+initial plane.
+
+Here is a direct check of the signed evaluation. Use the linear
+section \(s\) and the lift \(s(b)\) in
+[Morgan–Smith, Definition 3.2](sources/morgan-smith-cassels-tate-2103.08530v3.pdf#page=11).
+One may compute in the indicated subquotient because the discarded
+kernel line annihilates the test. The differential paired with \(a\)
+is \(-\ell\cup b\cup a\), with primitive \(\ell\cup t\).
+At good primes away from three use unramified local lifts. At
+\(p\mid n\) use \(d(s(u_p))\) as local lift. The discrepancy cups
+with \(a\) to give \(+\ell\cup u_p\cup a\), so after subtracting
+the primitive the local class is unramified. At three the test
+cocycle is zero. Only \(-\ell\cup t_3\) remains, of invariant
+\(T_D(b,a)/3\) by Kummer-first evaluation with arithmetic Frobenius.
+Reporting in units of \(-1/3\) proves (13), including independence
+from the chosen representatives. Equivalently in
+[Koymans–Smith, Definition 2.2 and Example 2.8](sources/koymans-smith-cubic-twist-pairing-2405.09311v1.pdf#page=7)
+use \(-\ell\cup t\) as primitive of the positive triple product.
+At every bad place at least one class is zero and all pairwise cups
+vanish by local duality (at three \(D\) has no invariants).
+The local corrections at \(p\mid n\) use \(u_p\) in the middle slot.
+The resulting complex phase is \(\exp(2\pi i T_D/3)\).
+Finally (4) and the transformation of \(u\) give (14). \(\square\)
+
+For larger \(r\) there is a cofactor version. Put \(T_X=-H'\),
+\(T_Y=-N\) as alternating matrices. At mixed nullity one,
+\[
+ u\rho_n=-\sum_{i<j,\ k<l}(-1)^{i+j+k+l}
+ (T_X)_{ij}(T_Y)_{kl}\det M_{\widehat{i,j},\widehat{k,l}} .       \tag{15}
+\]
+Delete the indicated rows and columns, with empty determinant one.
+The sum with its minus sign is the linear coefficient in \(z\) of
+\[
+ (-1)^{r(r-1)/2}\operatorname{Pf}
+ \begin{pmatrix} zH'&M\\-M^t&N\end{pmatrix},
+\]
+by expanding the unique pair in each diagonal block. Both this
+coefficient and \(u\rho_n\) transform by the product of the two
+basis determinants. Reduce \(M\) to \(\mathrm{diag}(1,\ldots,1,0)\).
+Then \(a=c=e_r,\ \lambda=1,\ b_i=N_{ir}\) for \(i<r\), and both
+expressions are \(-\sum_{i<r}H'_{ir}N_{ir}\).
+
+### Which determinant character
+
+The relevant local evaluation of
+[Bhargava, §8.6, (32)–(33)](https://hexagonmath.org/pdf/2612.03646v1)
+has first slot **3**. Over \(E=\mathbf Q_3(\zeta)\) take
+\([\delta]=t_3|_{G_E}\) in Kummer notation. It can be represented
+by a norm-one element. Indeed conjugation inverts the cube class,
+since \(t_3\) has trivial coefficients and conjugation inverts
+\(\zeta\). For any representative \(v\), \(\bar v/v\) has the same
+class. Then \(h=\mathrm{diag}(\delta,1,1)\) is unitary for
+\(\mathrm{diag}(1,1,-1)\). With the paper's notation for evaluating a
+Kummer character by reciprocity, in our arithmetic convention,
+\[
+ \tfrac12\langle w,\det h\rangle_E
+       =v_3(w) T_D(b,a)\quad(w\in\mathbf Q_3^\times).
+\]
+Indeed \(E/\mathbf Q_3\) is totally ramified quadratic and the
+character is unramified. Thus (13) is minus the determinant
+character at \(w=3\).
+
+More explicitly, one can take
+\(\delta=((1-3d)/(1+3d))^{T_D(b,a)}\), where \(d=\sqrt{-3}\).
+Writing a cube root of \(1+3d\) as \(1+d z\) gives
+\(z+d z^2-z^3=1\). Modulo \(d\) this is irreducible separable
+and arithmetic Frobenius takes \(z\) to \(z-1\). Its quotient on
+the cube root is \(1-d\equiv\zeta\bmod d^2\), distinguishing the
+three roots of unity.
+
+This is the relative determinant of two descent bases in the split
+matrix algebra over \(E\). In (28), \(Q_\sigma Q_\tau=
+\zeta^{(b\cup a)_{\sigma,\tau}}Q_{\sigma\tau}\), with
+\(\det Q_\sigma=\epsilon_\sigma\). Hence both
+\(\zeta^{-t_\sigma}Q_\sigma\) and \(Q_\sigma\) are matrix cocycles
+locally, since \(a|_{G_3}=0\). Write them as \(g^{-1}\sigma g\)
+and \(g_0^{-1}\sigma g_0\) with equal determinant normalizations.
+Indeed for a cocycle \(B_\sigma\) over a finite Galois extension
+the rows \(\sum_\sigma \sigma(v)B_\sigma^{-1}\) transform on the
+right by \(B_\tau\) under \(\tau\). They span by linear independence
+of the field automorphisms, and the ratio of the two determinants is
+fixed, so left multiplication over \(E\) adjusts it. Then
+\(\sqrt[3]\delta\,g g_0^{-1}\) is \(E\)-rational with determinant
+\(\delta\). Only this determinant class enters (32). The relative determinant
+is local. The original weight uses \(w=q^*/c\) and can differ.
+
+For example on the \(X\) side take the maximal cubic order and
+the first triple \([A_0,U,V]\) below. Its discriminant is \(-n\),
+so \(f=m=1\) in Bhargava's notation. In (25) his \(s\) is our
+\(s/4\) up to sign, \(c=\pm4V\) and \(q^*=3/16\). Hence the local
+multiplier is \(1-v_3(V)\), zero for all four first triples.
+There is also a global distinction. Evaluating \(\psi_{b,a}\) on
+the codifferent as in (19) gives zero for every displayed \(X\)
+pair, whereas (12) can be nonzero. The same holds for the displayed
+\(Y\) pairs except the pair of indices 2 and 3 at \(3321607\), where
+the codifferent gives 1 and (12) gives 2.
+
+| \(n\) | \(T_X\) | \(T_Y\) | \(\rho_n\) by (15) | \(\Delta_n\) | \(R_n\) |
+|---:|---:|---:|---:|---:|---:|
+| 4027 | 1 | 2 | 2 | 2 | 2 |
+| 124231 | 2 | 1 | 2 | 2 | 2 |
+| 124771 | 0 | 1 | 0 | 0 | 0 |
+| 3321607 | 010 | 202 | 1 | 1 | 0 |
+
+Triples of digits list \(12,13,23\). The last row uses the digit
+at 81. Its nonzero \(T_X\) selects the middle row of \(M\), so
+only \(T_{Y,23}\) and \(M_{21}=2\) contribute to (15).
+
+## Recovering the modular digit from sixteen products
+
+Write \(\mathcal D\) for the squarefree \(n>0\),
+\(n\equiv7\bmod12\), with \(r=2\) and mixed nullity one. Put
+\(Z=1-\theta(3z)^4\) and define
+\[
+ \mathcal H=\frac1{12}\sum_{\substack{x,y,z'\in\mathbf Z\\
+                    m=3x^2+4(y^2+yz'+z'^2)\equiv1\bmod3}}q^m,
+ \qquad W_n=\big(-[q^n]\mathcal H Z^j\big)_{3\le j\le18}\pmod3.
+\]
+Use the ordered indices
+\[
+ \begin{split}
+ \mathcal B=(&4027,6583,10015,12067,19651,23683,27355,27991,\\
+             &31999,34507,34867,41671,42859,53839,57079,60895).
+ \end{split}
+\]
+Let \(W\) stack their rows, and \(v\) stack their products (14).
+
+**Theorem (Restriction to mixed nullity one).**
+All sixteen indices lie in \(\mathcal D\) and have \(\mathfrak c_n=0\).
+On \(\mathcal D\) the restriction of the
+[weight-one inverse space](HECKE_THETA_ARTIN.md#the-lift-and-its-inverse)
+\(\mathcal V=\{(g f(Z))_o:\deg f\le18\}\) has dimension 16.
+The kernel is exactly the first three columns \(1,Z,Z^2\) times \(g\)
+with the \(3\bmod4\) projection. One has
+\[
+ \det W=1,\quad
+ v=(2,0,1,0,2,1,2,1,1,2,0,0,2,2,0,2)^t,\qquad
+ \boxed{R_n=W_nW^{-1}v\quad (n\in\mathcal D).}                   \tag{16}
+\]
+Consequently the same-index signed identity on \(\mathcal D\) is
+equivalent to **existence** of any element of \(\mathcal V\) with
+coefficients \(\mathcal P_n\) on \(\mathcal D\). No Hecke equations,
+choice of polynomial, or normalization away from \(\mathcal D\)
+need be imposed. Equivalently every finite relation
+\(\sum d_n W_n=0\) on this set must give \(\sum d_n\mathcal P_n=0\).
+Formula (16) gives the modular digit from a fixed set of arithmetic
+products. Replacing it by the single product at \(n\) remains open.
+
+*Proof.* First \(\mathcal H_n=H\) on the squarefree progression.
+In the definite quaternion algebra \((-3,-1)\) take
+\(\mathcal O=\mathbf Z[\zeta]+\mathbf Z[\zeta]j\), with \(j^2=-1\)
+and \(j\zeta=\bar\zeta j\). This is maximal of discriminant three
+by [Voight, Example 15.5.7](sources/voight-quaternion-algebras-author.pdf#page=261).
+It is norm Euclidean since each Eisenstein coordinate can be rounded
+with squared error at most \(1/3\), by the circumradius of a unit
+equilateral triangle. The sum is less than one, giving division
+on either side, hence one right ideal class. The units are the
+twelve norm-one vectors. The field \(K\) embeds since it is nonsplit
+at three and infinity by [Proposition 14.6.7](sources/voight-quaternion-algebras-author.pdf#page=244).
+The [trace formula, Theorem 30.4.7](sources/voight-quaternion-algebras-author.pdf#page=556)
+and [Proposition 30.5.3](sources/voight-quaternion-algebras-author.pdf#page=560)
+give \(2H\) unit orbits of optimal embeddings of \(\mathcal O_K\).
+Indeed the local count is two at the inert division prime and one
+at every split-algebra prime. Each stabilizer is
+\(\mathcal O_K^\times=\{\pm1\}\) by the quadratic centralizer.
+Sending \(\sqrt{-n}\) to \(x\sqrt{-3}+2(y-z'\zeta)j\) gives exactly
+the displayed vectors of norm \(n\). The factor two and odd \(x\)
+express integrality of \((1+\sqrt{-n})/2\), and oddness follows from
+the norm. This gives \(12H\) vectors.
+
+We use the following low-degree congruences, including imprimitive
+indices. Write \(F_j=gZ^j\). On indices \(m\equiv1\bmod3\),
+\(g_m\equiv-\mathcal H_m\bmod3\). On \(m\equiv7\bmod12\),
+\[
+ \begin{split}
+ 2\mathcal H_m-g_m&\equiv3(F_1+F_2)_m\pmod9,\\
+ (F_1)_m&\equiv0\pmod3\quad(m\equiv3\bmod8),\\
+ (F_2)_m&\equiv0\pmod3\quad(m\equiv7\bmod8).
+ \end{split}                                                     \tag{17}
+\]
+Here is the finite reduction for all four coefficient checks.
+Use the [even theta and Sturm inputs](HECKE_THETA_TATE.md#a-modular-comparison-at-level-324).
+The unprojected ternary theta times \(\theta\) has Gram matrix
+\(\mathrm{diag}(6,\left(\begin{smallmatrix}8&4\\4&8\end{smallmatrix}\right),2)\),
+level 12 and square determinant 576. First project the ternary
+series onto \(1\bmod3\) by translations by thirds, which preserve
+the theta factor at level 108 by the calculation below with 3 in
+place of 24. This must precede multiplication by a weight adjustment.
+On the retained indices the binary component is nonzero and has orbits of size six, so division
+by 12 leaves at most a factor two in the denominator. Set
+\(A=\sum q^{x^2+xy+y^2}\), \(Y=A^2-\theta(3z)^4\). Use \(A^6\)
+on \(\mathcal H\) and on \(g\), and \(gY^j A^{6-2j}\) for \(F_j\),
+\(j=1,2\). These have weight \(15/2\) and trivial theta character
+at level 108 before projection. Since \(A\equiv1\bmod3\),
+\(A^6\equiv1\bmod9\), exactly the precision needed.
+
+Project each comparison onto the relevant classes modulo 24.
+Translation by \(s/24\) preserves the factor on \(\Gamma_0(1728)\).
+Indeed conjugation changes the bottom row to \((c,d-cs/24)\)
+with integral matrix since \(24^2\mid c\) and \(a\equiv d\bmod24\).
+The symbol of numerator \(c>0\) is unchanged because \(c/24\)
+is divisible by eight and every odd prime dividing \(c\).
+The translation and negative cases follow as in the
+[normalization proof](HECKE_THETA_TATE.md#relation-to-the-classical-congruence).
+After projection multiply by \(\theta\) to reach weight eight,
+index 3456 and Sturm bound 2304. The checker verifies the comparisons
+through 2304 before multiplication. Clear the factor two, apply Sturm
+once or twice at three and cancel the unit \(\theta\). This proves (17).
+
+For all \(r\ge2\) we have \(9\mid H\) and \(9\mid\mathfrak c_n\)
+by (1) of the theta theorem and \(b_{14}\ge r\) from scalar reduction.
+Hence the first three columns vanish at all these indices by (17).
+All remaining
+columns are \(W_n\) since \(Z\) uses only multiples of three.
+The checker evaluates (14) on \(\mathcal B\) by cubic fields and
+computes the displayed \(v,\det W\). Solving **without** theta
+correction coefficients gives
+\[
+ W^{-1}v=(0,0,1,1,-1,1,0,-1,0,0,0,0,0,0,0,-1)^t.
+\]
+These are exactly degrees 3 through 18 of
+[the polynomial recovered from the weight-one defects](HECKE_THETA_ARTIN.md#the-lift-and-its-inverse).
+This proves (16). Any interpolating element has these same sixteen
+coordinates. Conversely \(R_o\) belongs to \(\mathcal V\). The
+relation criterion follows by expanding each \(W_n\) in the basis
+of rows of \(W\). This argument uses neither the order formula nor
+a Selmer converse. In fact (16) and the restriction rank hold on
+the larger domain \(r\ge2\), since the same columns vanish and the
+sixteen rows still occur. \(\square\)
+
+There is a limit to what the lift alone detects. On \(\mathcal D\)
+the divided Shimura formula reads \(\mathrm{Sh}_n R=R_n E^*\)
+because \(G_n=0\). The term \(G_nD^*\) drops out. Rescaling the
+coefficients in any one such square class preserves its homogeneous
+good-prime recurrences. Thus the remaining question is about relations
+**between** square classes. The rank-three example below concerns
+a different digit and is outside (16).
+
 ## Exact examples
 
 Use triples \([A_0,U,V]\) for \((U+V\sqrt D)/2\) of norm \(A_0^3\)
@@ -496,12 +844,38 @@ forces rank two in each case. The three-primary groups are \(C_3^2\)
 and \(C_3^4\), respectively. This also checks the two cancellations
 independently of (5) and the analytic route.
 
+### Exhaustive sign test through 310051
+
+For every squarefree \(0<n\le310051\), \(n\equiv7\bmod12\),
+of imaginary three-rank two, the product (14) equals \(R_n\).
+The columns 0, 1, 2 count indices by product. For the two
+outer rows (14) is a basis-independent expression even though (4)
+does not define \(\rho_n\) there.
+
+| \(\operatorname{rank} M\) | 0 | 1 | 2 | total |
+|---:|---:|---:|---:|---:|
+| 0 | 4 | 0 | 0 | 4 |
+| 1 | 41 | 30 | 36 | 107 |
+| 2 | 45 | 25 | 29 | 99 |
+
+Exactly five of the 107 middle-row twists are off cancellation.
+They include both signs with \(s_n=0\), so even the case where
+the scalar gives no orientation has direct tests.
+
+| \(n\) | \(\mathfrak c_n\) | \(S_n\bmod243\) | \(u\) | \(T_I\) | \(T_J\) | \(\mathcal P_n=R_n\) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 124231 | 27 | 135 | 2 | 2 | 1 | 2 |
+| 124771 | 27 | 189 | 2 | 0 | 1 | 0 |
+| 130783 | −27 | 135 | 2 | 0 | 0 | 0 |
+| 309091 | −27 | 162 | 1 | 2 | 2 | 2 |
+| 310051 | 27 | 81 | 1 | 2 | 1 | 1 |
+
 ## Replay and local checks
 
 From the repository root with PARI/GP 2.15.4 run
 
 ~~~sh
-gp -q -f -s 128M research/arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp </dev/null
+gp -q -f -s 512M research/arithmetic/hecke-slice-profiles/replay/theta_higher_rank.gp </dev/null
 ~~~
 
 * The norm, parity and coprimality tests give primitive ideal cubes
@@ -545,8 +919,42 @@ gp -q -f -s 128M research/arithmetic/hecke-slice-profiles/replay/theta_higher_ra
   before dividing the sum by nine. The short sum gives \(b_2\).
   The digit \(R_n\) uses the divided difference, with its modular
   interpretation supplied by the theta theorem.
+* For (12) the cubic field is generated by a root of
+  \(f(T)=T^3-3A_0T-U\). Indeed for a cube root \(r_0\) of the
+  radicand its roots \(\zeta^j r_0+\zeta^{-j}A_0/r_0\) have exactly
+  the affine action in (11), by conjugating the radicand to its
+  inverse times a cube. The checker uses certified cubic groups.
+  At a completely split prime order the roots as in the norm test
+  above. The difference of the character on primes 1 and 0 is
+  \(a(\mathrm{Fr}_p)\) by (11), with the corresponding quadratic
+  root \(h\) fixed by the ordered roots. Express the prime above
+  three and, for the four examples, the codifferent as combinations
+  of such differences modulo \(3\mathrm{Cl}(C_b)\). Each relation is
+  checked in cyclic coordinates. No generation assertion is needed.
+  For instance at \(4027\) the \(X\) difference at 17 suffices with
+  coefficient 1, and the \(Y\) difference at 23 with coefficient 2.
+  Both slope values are 1. Thus (14) gives \(-1\cdot2/2=2\).
+* For the census, enumerate the genus series by multiplying the
+  binary count by the unary series. Each binary variable has square
+  at most \(310051/3\) by completing the square. The embedding
+  count proves the sieve \(9\mid\mathcal H_n\) necessary, and
+  certified imaginary quadratic groups decide the exact three-rank
+  on every survivor. Only the first \(r\) cyclic coordinates carry
+  three-parts in PARI's decreasing invariant factors. The bounded
+  searches in `basis_rows` and `affine` need only give witnesses.
+  A missing basis, failed local condition or missing ideal relation
+  aborts the check. Independence is tested on split primes, the
+  second \(Y\) class is always locally zero at three, and `corrected`
+  checks the \(X\) slopes. For all 210 twists the checker compares
+  the product with the direct Bernoulli and ternary counts, then
+  separately with the interpolated genus series. All series products
+  use integer polynomial arithmetic and reduction modulo three.
+  The Sturm prefixes for (17) use the same exact counts.
+
 
 Changing the first norm witness, a radical vector, a rational point or
 removing the local correction caused the corresponding check to fail.
+The extended checker also rejected reversing the split-prime difference,
+using the different instead of its inverse, and reversing the product sign.
 The examples are internal exact checks. They do not prove the open
 signed comparison. Independent replay and proof review are pending.
