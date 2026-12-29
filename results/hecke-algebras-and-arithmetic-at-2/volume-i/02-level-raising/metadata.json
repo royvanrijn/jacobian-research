@@ -20,7 +20,7 @@
   "verification": {
     "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
-    "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
+    "internal_review": "Targeted proof and source checks recorded under Review in TECHNICAL.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
   "next_steps": [
     "Seek independent review of the mixed quotient argument, the four sextic characters and the image hypotheses in the descent tests.",

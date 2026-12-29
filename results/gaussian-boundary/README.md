@@ -1,22 +1,17 @@
 # The Dimension-Degree Boundary for Gaussian Moment Vanishing
 
-**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.00596v1) · 19 November 2026 · [Deposited files](published/)**
+[Paper](manuscript.pdf) · [LaTeX](manuscript.tex) · [Source archive](source.zip) · [Deposited edition](published/)
 
-Classifies pure complex ternary cubics and gives the sharp mixed-moment cutoff
-\(m>3\deg Q\). Together with Wilson's binary theorem, Liu's quadratic theorem
-and Long's two minimal counterexamples, this gives the exact universal
-purity-to-safety range for independent standard real Gaussian variables.
-The implication holds in at most two variables in every degree, in degree at
-most two in every dimension, and for ternary cubics.
+Suppose a complex polynomial $P$ in independent standard real Gaussian variables has $\mathbb E[P^m]=0$ for every positive integer $m$. For which dimensions and degrees must $\mathbb E[QP^m]$ eventually vanish for every fixed polynomial $Q$?
 
-[PDF](manuscript.pdf) · [LaTeX](manuscript.tex) · [Source archive](source.zip) ·
-[Metadata](metadata.json) · [Verification](verification.json) · [Build](BUILD.txt)
+The implication holds throughout exactly the following ranges.
 
-Sections 1–7 and 12 give the statements, counterexamples and boundary deduction.
-Sections 8–11 prove the ternary-cubic reductions. To replay the selected exact
-identities and compare the rebuilt PDF, run
-`../../.venv/bin/python verify.py --build` here.
+- At most two variables, with arbitrary degree.
+- Degree at most two, in arbitrary dimension.
+- Three variables and degree at most three.
 
-Related proofs cover the [two-variable theorem](../gaussian-moments-two-variables/),
-[constant-fibre marker reduction](../../unpublished/gaussian-constant-fibre-base-marker-certificates/)
-and [one-base Gaussian moment vanishing](../../unpublished/gaussian-quadratic-fibre-jordan-cancellation/).
+The new case is the ternary cubic. Up to complex orthogonal changes of coordinates and scaling, the nonzero solutions have one-sided circular support or belong to one exceptional orbit. The sharp uniform cutoff is $m>3\deg Q$.
+
+Wilson’s binary theorem, Liu’s quadratic theorem and Long’s counterexamples complete the boundary. The [sparse quartic result](../sparse-minimality-gaussian-moments-dimension-three/) describes how many terms are needed for a failure in three variables.
+
+[Two-variable proof](../gaussian-moments-two-variables/) · [Exact identities](verify.py) · [Build guide](BUILD.txt) · [Build and metadata](metadata.json) · [Supporting records](verification.json)

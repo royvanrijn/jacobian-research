@@ -4550,7 +4550,7 @@ and the following six elements.
 | 4481 | \(1+t\) | \(b\) | \(1+a\) | \(1+a\) | \(c\) | \(0\) |
 | 11321 | \(1+t\) | \(0\) | \(1+p\) | \(q\) | \(1+t^2\) | \(r\) |
 
-[Reproduction instructions](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/README.md#rebuilding-the-two-real-cubic-examples)
+[Reproduction instructions](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/TECHNICAL.md#rebuilding-the-two-real-cubic-examples)
 include regeneration from modular symbols. The two-line locus is at
 4481 and the one-line locus at 11321. This check uses the same PARI
 implementation as the stored data. None of the three results above

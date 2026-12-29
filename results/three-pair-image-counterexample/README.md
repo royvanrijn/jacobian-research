@@ -1,15 +1,22 @@
 # A Four-Term Counterexample to the Special Image Conjecture in Three Pairs
 
-[Current PDF](three-pair-image-counterexample.pdf) · [LaTeX](main.tex) · [Source bundle](source.zip) · [Verification](verification.json) · [Metadata](metadata.json)
+[Paper](three-pair-image-counterexample.pdf) · [LaTeX](main.tex) · [Source archive](source.zip) · [Deposited edition](published/)
 
-The current repository edition gives the four-term three-pair construction and includes a complete proof of the later bidegree-(4,4) two-pair example. The one-pair theorem then identifies two as the minimum failing pair dimension. The proof explains the factorial lift and the endpoint-zero cancellation before drawing the dimension conclusion.
+A four-term polynomial and a linear multiplier suffice to disprove the Special Image Conjecture in three contraction pairs. Take
 
-This is a local revision. The exact [published edition](published/) retains the deposited PDF, source, checker, submission metadata and [checksums](published/deposited-files.json) for [Zenodo 21634058](https://zenodo.org/records/21634058). Its statement that the failing dimension is two or three is historical.
+$$
+f=\tau(t-y)(wz+vt),\qquad g=y.
+$$
 
-Build from this directory with `latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=three-pair-image-counterexample main.tex`.
+For the standard contraction map $\mathcal E$ and every $m\ge1$,
 
-Run the dependency-free three-pair regression with `python3 verify_three_pair_image_mathieu_counterexample.py`. It writes the current local receipt and never touches the archived deposit. The two-pair checker and canonical proof remain in [research](../../research/foundations/extended-geometry/TWO_PAIR_IMAGE_MATHIEU_COUNTEREXAMPLE.md).
+$$
+\mathcal E(f^m)=0,\qquad
+[t]\mathcal E(gf^m)=(-1)^{m-1}(m+1)!\,m!.
+$$
 
-The manuscript proves both identities for every positive exponent. The finite checks only test recorded ranges. No new formalization or independent external review is claimed. Independent mathematical review of the revised article remains a next step.
+Every positive power lies in the image of the three operators $\partial_t-\tau$, $\partial_z-w$ and $\partial_y-v$. Multiplying by $g$ takes every one of those powers outside the image. Dehomogenizing one pair recovers Long’s counterexample for $SU(2)$.
 
-An isolated internal AI reader read the PDF and rechecked the clarified mixed-selection argument and final pagination. Its answers and limits are recorded in the verification record.
+The current revision also proves the [two-pair identity](../../research/foundations/extended-geometry/TWO_PAIR_IMAGE_MATHIEU_COUNTEREXAMPLE.md) of bidegree $(4,4)$. Together with the one-pair theorem, it identifies **two** as the first failing pair dimension. The earlier deposit left the choice between two and three open.
+
+[Three-pair calculation](verify_three_pair_image_mathieu_counterexample.py) · [Balanced degrees](../primitive-balanced-image-spectrum/) · [Build and metadata](metadata.json) · [Supporting records](verification.json)

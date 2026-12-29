@@ -1,24 +1,17 @@
 # Prime Knots with Augmentation-Rank Gaps at Unbounded Bridge Number
 
-**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.00595v1) · 19 November 2026 · [Deposited files](published/)**
+[Paper](prime_knot_augmentation_gaps.pdf) · [LaTeX](main.tex) · [Deposited edition](published/)
 
-Explicit braid families have complex augmentation rank at most \(b-1\) and
-meridional rank and bridge number equal to \(b\) for every \(b\ge5\).
-Each family contains infinitely many hyperbolic prime knot types for
-\(b=5,6\) and for every sufficiently large \(b\). The thresholds for
-hyperbolicity are existential.
+For each bridge number $b=5,6$ and for every sufficiently large $b$, the paper constructs infinitely many distinct hyperbolic prime knots $K$ satisfying
 
-[PDF](prime_knot_augmentation_gaps.pdf) · [LaTeX](main.tex) ·
-[Computational supplement](prime_knot_certificates.zip) ·
-[Metadata](metadata.json) · [Verification](verification.json)
+$$
+\operatorname{ar}_{\mathbb C}(K)\le b-1
+\quad\text{and}\quad
+\operatorname{mr}(K)=b(K)=b.
+$$
 
-Build with pdfTeX from TeX Live 2023 and latexmk:
+Thus complex augmentation rank can fall strictly below meridional rank at unbounded bridge number.
 
-~~~sh
-SOURCE_DATE_EPOCH=1794960000 latexmk -pdf -jobname=prime_knot_augmentation_gaps -interaction=nonstopmode -halt-on-error main.tex
-~~~
+Alternating-group colorings force $b$ meridional generators. Two fixed meridian words preserve a local obstruction to full augmentation rank as the braid grows. The geometric argument realizes the associated exteriors by fillings of a common three-cusped exterior. Rigorous interval certificates establish hyperbolicity of the starting exteriors. The eventual threshold for $b$ is existential.
 
-The [certificate replay guide](certificate-replay.md) describes the exact
-inputs and checks. Supporting notes give the
-[uniform algebra](../../research/meridional-rank/representations/UNIFORM_PROTECTED_AUGMENTATION_GAPS.md)
-and the [diagram transfer](../../research/meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md).
+[Braid construction](../../research/meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md) · [Interval certificates](prime_knot_certificates.zip) · [Certificate guide](certificate-replay.md) · [Build and metadata](metadata.json) · [Supporting records](verification.json)

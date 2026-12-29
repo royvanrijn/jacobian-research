@@ -287,7 +287,7 @@ under his cohomological hypothesis. The kernel statement is the
 one used in [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
 Here the exact primary group for \(d>0\) uses the subsequent
 conditional form in the draft's Theorem H. These deductions inherit
-the [review obligations of Volume IV](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md#review)
+the [review obligations of Volume IV](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/TECHNICAL.md#review)
 on the first pairing, higher comparison and fixed-count estimates.
 
 For an example choose the four **isolated** arithmetic vertices

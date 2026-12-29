@@ -1,26 +1,17 @@
 # Pointwise representation counts for Eisenstein restricted sums
 
-**Published preprint · [Hexagon v1](https://hexagonmath.org/2611.00593v1) · 19 November 2026 · [Deposited files](published/)**
+[Paper](paper.pdf) · [LaTeX](main.tex) · [Source archive](source.zip) · [Deposited edition](published/)
 
-For every sufficiently large admissible \(n\), the number of distinct ordered
-Eisenstein restricted-prime decompositions in a prescribed summand interval
-has order \(HJ(n)/\log n\) under the stated window condition. The bounds cover
-ordinary sums and both orientations of the mixed sum with one ramified factor
-of \(3\). They apply to central widths above the power \(2/3\) and prescribed
-small summands at scales above \(1/2\).
+Let $A$ consist of 1 and the positive integers whose prime factors are all congruent to 1 modulo 3. How often can an integer be split into two such numbers if one summand must lie in a prescribed interval?
 
-[PDF](paper.pdf) · [LaTeX](main.tex) · [Source archive](source.zip) ·
-[Metadata](metadata.json) · [Verification](verification.json)
+The paper counts distinct ordered representations $n=a+b$ for $n\equiv 2\pmod 6$ and $n=a+3b$ for $n\equiv 4\pmod 6$, with $a,b\in A$. Either actual summand can be restricted to the interval.
 
-Build here or in the extracted archive:
+For a window of length $H$ centered at $x$, put $M=\min(x,n-x)$. For fixed $0<\varepsilon<1$, if $H\le M$ and $H^3\ge n^{1+\varepsilon}M$, the count has order
 
-~~~sh
-SOURCE_DATE_EPOCH=1794960000 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
-~~~
+$$
+\frac{H}{\log n}\prod_{\substack{p\mid n,\ p>2\\p\equiv2\pmod 3}}\frac{p-1}{p-2}
+$$
 
-The proof combines [moving-window estimates](../../research/arithmetic/EISENSTEIN_MOVING_WINDOWS.md),
-local density recurrences and a cofactor sieve. The
-[exact companion](../eisenstein-restricted-prime-sums/) gives complete primitive
-norm sumsets at four discriminants. The [pointwise companion](../pointwise-binary-splitting-semigroups/)
-develops broader correlation asymptotics and common-field genus comparison.
-Both companions are published preprints on Hexagon; their [pointwise](../pointwise-binary-splitting-semigroups/published/) and [exact-sumset](../eisenstein-restricted-prime-sums/published/) deposited editions preserve the public files.
+for every sufficiently large admissible $n$. The bound covers central windows of width $n^\theta$ for $2/3<\theta<1$ and windows near a smaller summand of comparable size to the width for $1/2<\theta<1$.
+
+[Moving windows](../../research/arithmetic/EISENSTEIN_MOVING_WINDOWS.md) · [Exact sumsets](../eisenstein-restricted-prime-sums/) · [Correlations](../pointwise-binary-splitting-semigroups/) · [Build and metadata](metadata.json) · [Supporting records](verification.json)
