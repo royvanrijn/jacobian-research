@@ -118276,11 +118276,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The two transitive images have Selmer bounds using FM. The rational two-torsion branch uses Theorem 14.3. Independent review remains open.
 
-### ARITH-HECKE-WATKINS-WILD-LENGTHS
+### ARITH-HECKE-WATKINS-ODD-CYCLES
 
-[Component lengths and parity for wild types at two](arithmetic/HECKE_WATKINS_STRICT.md)
+[Fixed-determinant cycles at five and seven](../unpublished/watkins/main.tex)
 
-**Exact scope:** For the indicated dyadic triples, the one-sign lengths at exponent five are two on both split components and on the local S3 disk, and even at quadratic residue. Transport to six for defect eight. At seven the cone length is even and any other odd length can be handled by the tangent cost or inseparability. At eight the total length is twice the plane multiplicity.
+**Exact scope:** For the split, quadratic and tame S3 matrices and the odd types used in §9, the entire framed fixed-cyclotomic special-fibre cycle at n=5 or 7 is 2^((n−3)/2) times the one at three. Compare before selecting a sign.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -118288,7 +118288,35 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The paper uses only numerical Breuil–Mézard. Compact coinvariants give trace support, the inertia relation bounds the components, and a quadratic determinant cover gives their weights. The geometric comparison in the note also suffices. Lean checks the two implications over the natural numbers. The finite Hilbert functions test degrees zero through ten.
+**Verification limits:** Appendix A and B1–B6. The nine exact quintic tests give the prescribed local restrictions. With one unrestricted factor the one-tree estimate forces full support on that factor. Ordered inertia and norm twists identify all quadratic specializations and give equal generic ranks. Cancel the common factor on special-fibre cycles. No propagation at a curve or general multiplicity formula is used.
+
+### ARITH-HECKE-WATKINS-WILD-DIVISIBILITY
+
+[Wild component divisibilities for the integral functional](../unpublished/watkins/main.tex)
+
+**Exact scope:** At five the one-sign length is two on both split components and on the local S3 disk, and is even at quadratic residue. Transport by twisting to six at defect eight. At seven one-sign lengths on the components present at three are four. At eight the common cone length is divisible by two for defect eight and by four for defect four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cancel both signs in (Pair). In §9.3 normalize unit entries by one or two independent quadratic twists and recover the line from another generator. The residue degree is one, so the free rank divides the length. The exact length at eight belongs to the separate stronger claim.
+
+### ARITH-HECKE-WATKINS-WILD-LENGTHS
+
+[Component lengths and parity for wild types at two](arithmetic/HECKE_WATKINS_STRICT.md)
+
+**Exact scope:** For the indicated dyadic triples, the one-sign lengths at exponent five are two on both split components and on the local S3 disk, and even at quadratic residue. Transport to six for defect eight. At seven the cone length is even and any other odd length can be handled by the tangent cost or inseparability. At eight the total length is twice the plane multiplicity.
+
+**Authored state:** partial. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** EXT-HECKE-WATKINS-NUMERICAL-BM (open); EXT-HECKE-WATKINS-GEOMETRIC-BM (open).
+
+**Verification limits:** The stronger equality at eight in this statement remains conditional on the general multiplicity input in the two alternative derivations. See X1–X3. The rank argument uses only the separate wild divisibilities in §9. Lean and finite Hilbert functions do not establish the missing equality.
 
 ### ARITH-HECKE-WATKINS-CLASSICAL-MONODROMY
 
@@ -118330,7 +118358,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses numerical Breuil–Mézard and the ramified self-twist computed from the four lines in E[3]. The differential determinant is even over the base DVR at (2) and the self-twist doubles the trace. Intersecting with the dual on the smooth generic fibre gives the class over the original ring. No Cohen–Macaulayness or global membership of the normalized half-trace in the quotient ring is needed. The unmarked calculation (10) gives indices 16 and 64 in the product of elliptic image orders. Lean checks the determinant and block trace identity given reduction and the matrix action.
+**Verification limits:** Uses the fixed-determinant comparison in Appendix A and §9 and the ramified self-twist computed from the four lines in E[3]. The differential determinant is even over the base DVR at (2) and the self-twist doubles the trace. Intersecting with the dual on the smooth generic fibre gives the class over the original ring. No Cohen–Macaulayness or global membership of the normalized half-trace in the quotient ring is needed. The unmarked calculation (10) gives indices 16 and 64 in the product of elliptic image orders. Lean checks the determinant and block trace identity given reduction and the matrix action.
 
 ### ARITH-HECKE-WATKINS-CYCLIC-BOUND
 
@@ -118344,7 +118372,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof using the weight-two comparison of §12, numerical Breuil–Mézard, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
+**Verification limits:** Internal proof using the weight-two comparison of §12, the fixed-determinant comparison in Appendix A and §9, the two-sign cusp comparison and a degree-five canonical cocycle. Independent review remains open.
 
 ### ARITH-HECKE-WATKINS-COMPACT-TREE
 
@@ -118448,7 +118476,7 @@ Tracked obligations from the catalogue:
 
 [Conditional Watkins rank divisibility for all elliptic curves over Q](arithmetic/HECKE_WATKINS_STRICT.md)
 
-**Exact scope:** With the stated inputs, including the local and global comparisons, numerical Breuil–Mézard and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
+**Exact scope:** With the stated inputs, including the local and global comparisons, the fixed-determinant comparison in Appendix A and §9 and Kato, v₂(m_E)≥rank E(Q). For E(Q)[2]=0 the lower bound is the binary Selmer dimension.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -124054,7 +124082,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 - **GAP-ARITH-SERRE-ONE-ADDITIVE** (mathematical; open): Exclude the tensor alternative uniformly over Q for full Mumford–Tate threefolds with one unrestricted additive prime, possibly p.
 - **VERIFY-ARITH-SERRE-TENSOR-TESTS** (verification; open): Independently audit the unramified finite flat test, weight-two lift, tame descent multiplicities, fixed-support minimal Hecke algebra and Frobenius congruence.
-- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.
+- **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3. Review the replacement cycle proof and exponent-eight divisibilities independently.
 - **VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER** (verification; open): Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.

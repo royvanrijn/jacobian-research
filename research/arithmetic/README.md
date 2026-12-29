@@ -3503,7 +3503,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral cusp comparison with a sign variable | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Watkins bound for cyclic cubic image at split two with defect 24 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Watkins rank divisibility at split two with defect 24 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
-| Component lengths and parity for wild types at two | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
+| Fixed-determinant cycles at five and seven | Unpublished; independent review pending | proved | [Source](../../unpublished/watkins/README.md) |
+| Wild component divisibilities for the integral functional | Unpublished; independent review pending | proved | [Source](../../unpublished/watkins/README.md) |
+| Component lengths and parity for wild types at two | Partial result | open | [Source](HECKE_WATKINS_STRICT.md) |
 | Monodromy in the retained charts | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | The ramified quaternionic self-twist from three-division | Internal result | proved | [Source](HECKE_WATKINS_QUATERNIONIC.md) |
 | A weight-zero canonical form at split quaternionic two | Internal result | proved | [Source](HECKE_WATKINS_QUATERNIONIC.md) |

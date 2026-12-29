@@ -110,9 +110,11 @@ We do not assume Tang's rank theorem or Allen's complete
 intersection theorem. For local calculations at two we
 use the ordinary charts of Khare--Wintenberger, Kisin's rings,
 the block and compatibility results of Pašk\=unas--Tung and
-Colmez--Dospinescu--Pašk\=unas, and numerical Breuil--M\'ezard
-as stated by Emerton--Gee using Tung at 2. Section~\ref{cycles}
-recovers the required lengths or parity from these numbers.
+Colmez--Dospinescu--Pašk\=unas. Appendix~\ref{oddcycles}
+proves the multiplicity relation at five and seven by using
+Serre modularity and auxiliary primes of Khare--Wintenberger.
+At eight we use quadratic twists directly.
+
 For the modular comparison we use Barnet-Lamb, Gee, Geraghty and Taylor,
 then adjoint vanishing from Newton--Thorne and Kato. For the
 differential we use the cusp and model comparisons of
@@ -3749,18 +3751,11 @@ The only solution is \(r=s=2\). The coefficients are unequal
 because the determinant varies differently on the two components.
 
 Fix the actual binary matrices, including their extension class.
-Use Emerton--Gee~\cite{EG}, \S1.12, Theorem 8.2.1, (8.3.4)
-and \S8.5, with Tung~\cite{r2419} for the last numerical
-cases at two. In the convention of Emerton--Gee, \(\chi\)
-has weight \(-1\). Apply their formula to
-\(\rho\otimes\chi^{-1}\), of Hodge type \((1,0)\), so the algebraic
-highest weight is \((0,0)\). This crystalline twist preserves
-inertial type and induces the identity on the entire framed
-special fibre since \(\chi\bmod2=1\). We use only the numerical
-formula with unrestricted determinant. Thus any integral
-relation among the reductions of the compact types gives the
-same relation among the multiplicities of the five-dimensional
-framed special fibres.
+For the comparison at five and seven we use (Pair) of
+Appendix~\ref{oddcycles}. It compares cycles with determinant
+fixed. The next calculation shows why the same relation holds
+for multiplicities with determinant varying, without assuming
+that forgetting the determinant is smooth at two.
 
 \begin{lemma}\label{detcut}
 Let \(A_\tau\) be the framed ring with varying determinant
@@ -3900,14 +3895,16 @@ with upper ones by \(2^{m-2}\Z_2\), again without invariants
 by \cite[p.~8]{r3018}. Thus in either case the copy of
 \(\sigma\) in \(\pi\) is supported on \(V\), proving (KType).
 
-Write \(e_0\) for the varying-determinant multiplicity with
-trivial inertia and \(e_3\) for that at exponent three.
-The first compact type must occur in the trivial representation
-by Emerton--Gee, Theorem 8.2.1, so is trivial. The second
-has reduction \(\mathbf1+\mathrm{St}\) by (E). Thus for
-compact class \(a\mathbf1+b\mathrm{St}\) the numerical input is
+Write \(e_3\) for the varying-determinant multiplicity at
+exponent three. Its compact type has reduction
+\(\mathbf1+\mathrm{St}\) by (E). For the odd exponents
+\(n=5,7\) the compact class is \(b(\mathbf1+\mathrm{St})\)
+as computed below. Cancelling the common factor two for the signs in
+(Pair) gives the length comparison directly. We also
+record the numerical implication used below, which requires
+only the weighted sums. By (Pair) and (Det) we have
 \[
-           e(\overline A_\tau)=(a-b)e_0+b e_3 .                 \tag{BM}
+                  e(\overline A_\tau)=b e_3 .                    \tag{BM}
 \]
 The quadratic chart constructs the exponent-three ring even
 without an elliptic lift of exponent three.
@@ -4168,47 +4165,46 @@ Throughout the quadratic cases \(c\le4\) and \(h=1\).
 
 \subsection{The common cone at exponent eight}
 
-Here \(\xi(C)=1\) by odd discriminant valuation, so
-\(D_3/2=D_{\rm nil}\) locally. By (In) only that cone
-can occur at eight too. Moreover \(e_0=0\).
-Indeed the crystalline type would give a finite flat binary
-representation by Section~\ref{good}. After any coefficient
-extension take the binary copy in the reduction modulo the uniformizer by schematic
-closure. The finite flat test there makes the extension of
-the two trivial characters a unit Kummer class, contradicting
-the odd valuation. Thus the fixed crystalline ring is zero,
-and so is the varying one by the determinant cover.
+Here \(\xi(C)=1\) by odd discriminant valuation. By (In)
+only the common nilpotent cone occurs. We need divisibility
+of its length, which follows directly by twisting.
 
-\paragraph{A parity test for both supercuspidal cases.}
-Here \(w_{\rm nil}=e_3=1\). By (BM) and (Det) the cycle is
-\(2b[D_{\rm nil}]\) before sign selection. Here \(b>0\),
-since the elliptic point gives a nonempty flat closure.
-We need only that \(b\) is even.
+At defect eight use the ramified self-twist \(\eta\)
+of (Tw), preserving the chosen extension. At defect four
+use unramified parity \(\nu\) and a second twist \(\eta\).
+Indeed the inertia characters have order four and are inverse
+to one another, since the determinant on inertia is trivial
+and the only involution in \(\mathrm{SL}_2\) is \(-I\).
+Their common square is nontrivial and Frobenius invariant.
+Extend it quadratically by giving a Frobenius lift value one.
+Twisting interchanges the characters, preserving the whole
+inertial condition, both for supercuspidals and for principal
+series. Thus the group of twists used has order \(2^a\)
+with \(a=1,2\), respectively.
 
-For \(e=8\) use the ramified self-twist from (Tw).
-At \(e=4\) inertia is cyclic since its only involution is
-\(-I\). In the supercuspidal case Frobenius must exchange
-the two inverse characters of order four, by irreducibility.
-Their common square is nontrivial and Frobenius invariant,
-so extends to a quadratic character by giving a Frobenius lift
-value one. Twisting exchanges the two inertia characters.
-In either case the compact type is therefore fixed by a
-twist \(\eta\circ\det\) with \(\eta\) nontrivial quadratic
-on units, by uniqueness.
+For completeness take generators of the maximal pro-two
+group dual to these characters and complete to a basis
+modulo squares and commutators. This is just an invertible
+change of the three generators. Choose a diagonal unit entry
+\(x_i\) of each of the first \(a\) matrices in the residual
+triangular basis. As in (Q2), normalizing those matrices
+by their respective \(x_i\) makes them invariant, and the
+ring is free over its invariants on the square-free monomials
+in the \(x_i\). Generation follows by adjoining the units
+with their squares prescribed. Independence follows by
+character projection after inverting two and torsion freeness.
 
-Take \(w\) of order three acting by multiplication by a
-primitive cube root in the unramified quadratic ring.
-Its centralizer contains a unit \(t\) with
-\(\eta(\det t)=-1\), since the norm on units is onto.
-On the compact type the twist intertwiner commutes with \(w\)
-and conjugates the action of \(t\) to its negative.
-Each primitive \(w\)-eigenspace has dimension \(b\), since the
-cube roots stay distinct on reduction and only the plane weight
-contains them, once each. Taking determinants there gives
-\((-1)^b=1\). Thus the one-sign
-cycle for \(e=8\) is even, and the full cycle for \(e=4\)
-is divisible by four. At defect eight the trace lemma therefore gives
-\(g=1\), which suffices since \(c\le4\) and \(h=1\).
+At the generic point of the cone there is no residue-field
+extension. An unused generator has a nonzero amplitude,
+since the three amplitudes are independent and the change
+is invertible over \(\F_2\). Its matrix is invariant.
+Subtract the identity to recover the common line over the
+lower field. The normalized matrices act on that line by
+\(1/x_i\), recovering all the units. There is only one
+prime above the lower prime by pure inseparability.
+Hence the generic length is divisible by \(2^a\) by
+localizing the free extension. At defect eight the trace
+lemma gives \(g=1\), sufficient with \(c\le4\) and \(h=1\).
 
 \paragraph{The principal series.}
 For \(e=4\) the other possibility is the pair of unit
@@ -4248,7 +4244,7 @@ also for this different inertial pair. Only \(V_3\) and
 \(V_4/V_3\) remain. Both reduce to four copies of
 \(\mathbf1+\mathrm{St}\) in the Grothendieck group, by
 induction through \(I\) of index \(2^{j-1}\) over \(K_0(2^j)\).
-Thus the cycle is \(8[D_{\rm nil}]\).
+The length divisibility above works for either choice.
 
 There is a finite check of the two Hom counts. Use the
 \(3\cdot2^{j-1}\) lines over \(\mathbf Z/2^j\) as cosets.
@@ -9214,6 +9210,524 @@ including the vanishing of the lower entry in (Arrows).
 The geometry, modularity inputs and passage from deformation
 rings to modular degree remain written arguments.
 
+\appendix
+\section{The multiplicity comparison at five and seven}\label{oddcycles}
+
+We prove the part of Breuil--M\'ezard needed in Section~\ref{cycles}.
+Keep the actual framed residue at two, determinant \(\chi\)
+and weights \(0,1\). For the odd exponents \(n=5,7\) and the
+residues used there, let \(D(n)\) denote the whole inertial ring,
+including both signs. Then as cycles in the same framed space,
+\[
+                 Z(\overline{D(n)})=2^{(n-3)/2}Z(\overline{D(3)}).
+                                                               \tag{Pair}
+\]
+A bar denotes reduction by the coefficient uniformizer. We can
+enlarge coefficients as in Lemma~\ref{detcut}.
+
+Here is why only two types have to be compared. At one place
+leave the entire determinant-fixed lift unrestricted. Its framed
+ring is a domain. A growth estimate will force support there
+before any type is imposed. At both types every lift is
+absolutely irreducible, so a supported point gives the required
+smooth vectors. This avoids an ordinary lifting theorem.
+
+We use the definite forms, (Eight), (Act), (Prod), the tree
+estimate and the finite-level calculation through (Edge) of
+Section~\ref{finite}. These arguments use the blocks and the
+completion in Section~\ref{compact}, independently of (BM).
+We do not use finiteness of the global ring, propagation at a
+curve or the modularity assertion of Section~\ref{generic}.
+Compare the patching in \cite[\S3.3]{Pa16} and
+\cite[\S\S4--6]{r2419}. We give the support and specialization
+arguments since a determinant condition on a twisting character
+fixes its square and can leave several characters.
+
+\subsection{An auxiliary modular representation}
+
+We need a nonsolvable modular residue with the prescribed
+restriction, with no demand of good reduction at two.
+Here is a finite construction. For the split or quadratic
+residue of square class \(d\) take
+\[
+ P=X(X^2-d)(X^2-4d),\qquad Q=21025X^4-52925dX^2+21316d^2 .
+\]
+For \(S_3\) take instead
+\[
+ \begin{split}
+ P&=(X^3-2)(X^2+3),\\
+ Q&=6912X^4+20016X^3+67705X^2+93312X+111747.
+ \end{split}
+\]
+The following are integer tests for \(f=P+2^{16}Q\).
+In each column the discriminant is a nonzero square, and the
+two primes give square-free factor degrees as shown.
+\[
+\begin{array}{c|rrrrrrrrr}
+ d&1&-1&5&-5&2&-2&10&-10&S_3\\\hline
+ 5&5&5&19&19&31&11&19&11&5\\
+ 1,1,3&7&13&41&7&7&37&13&13&17
+\end{array}
+\]
+For reproduction, take the determinant of the Sylvester matrix
+of \(f,f'\) and square its integer square root. At prime \(p\)
+the degrees of \(\gcd(f,X^{p^j}-X)\) for \(j=1,2,3,5\) are
+respectively \((0,0,0,5)\) and \((2,2,5,2)\).
+Thus the group is \(A_5\), since a subgroup of order divisible
+by 15 cannot have order 15 or 30 there.
+
+At every root of \(P\) the derivative has valuation at most
+five. Hensel lifting gives an equivariant matching of the roots
+inside the local splitting field since each displacement has
+valuation at least eleven, larger than every pairwise distance
+valuation. In the last column the cubic gives the tame
+\(S_3\)-extension (units of \(\Q_2\) are cubes and the
+quadratic subfield is unramified). Under
+\(A_5=\mathrm{SL}_2(\F_4)\) every involution is a transvection
+and every \(S_3\) is conjugate to \(\mathrm{GL}_2(\F_2)\)
+by the normalizer of its three-cycle subgroup. Automorphisms
+of \(S_3\) are inner. Thus the restriction is the specified
+representation after choice of basis, including its extension
+class. The global representation is absolutely irreducible
+and odd in characteristic two.
+
+Apply Serre modularity \cite[Corollary 0.2]{KisBT},
+\cite[Theorem 9.1]{KWI}. Pass to a real quadratic field
+split at two. The image is unchanged by simplicity, so the
+cuspidal lift base changes by \cite[Lemma 2.2.2]{BLGGT}
+with the determinant pairing. By \cite[Lemma 3.29 and its
+proof]{Pa16} we may use parallel weight two, unramified
+principal series or unramified twist of Steinberg at both
+dyadic places, with trivial centre. Indeed the residual
+central character is trivial, so one takes the trivial lift
+in the proof of that lemma. Only its first assertion is used.
+
+Use the totally definite algebra split at every finite place.
+Keep an auxiliary odd place \(v_1\) of large residue characteristic
+with distinct residual Frobenius roots, outside the level,
+with level upper unipotent modulo \(v_1\). Chebotarev gives
+such places. This removes projective stabilizers, as in
+\cite[Lemma 3.2]{Pa16}. Elsewhere at odd places use
+\(K_0(\mathfrak n)\), possible by newvector theory with
+trivial centre. Among divisors of this odd level take one
+minimal for nonvanishing of the residual summand of completed
+forms with both dyadic groups unrestricted. Keep this level
+throughout. Retain all original primes in the allowed set.
+Every old classical packet in that summand has a single
+line at the chosen level away from \(v_1\) and two, since
+a lower conductor would give the same packet at a smaller
+level. At \(v_1\) the dimension is two. Indeed the Jacquet
+calculation before (Edge) gives a principal series, since a
+special pair would have equal residual Frobenius roots.
+The two Bruhat cells each contribute one line for the
+unipotent level.
+
+At the two places over two write \(p\) for the varying place
+and \(w\) for the other. Fix the detecting type of exponent
+three at \(w\). The module with this type and also exponent
+three at \(p\) is nonzero. The compact dual is projective
+over the product of the compact groups modulo centre by free
+orbits and projection to the residual summand. Hence taking
+type coinvariants is exact on finite coefficient modules
+and gives free coefficient lattices for free types. A nonzero
+residual smooth representation contains a simple compact
+subrepresentation. At each place the exponent-three type
+reduces to the sum in the Grothendieck group of both possible
+simples by (E). This proves nonvanishing. We use type lattices
+in the convention of \(C_\sigma\), dualizing the test if
+necessary. The types here are self-dual by trivial centre,
+multiplicity one and (KType).
+
+\subsection{The operators at auxiliary level}
+
+Let \(S\) consist of the real, dyadic and allowed odd places
+including \(v_1\), put \(s=|S|\) and take the auxiliary sets
+of Khare--Wintenberger \cite[Lemma 5.10]{r2418} at depth
+\(N+2\). Their hypotheses hold over this totally real field
+split at two, with nonsolvable image and \(S\) containing all
+ramification. Write
+\[
+ h=|Q_N|,\qquad j=4s-1,\qquad b=2-s+h .
+\]
+By part (a), \(h=\dim_k H^1(G_{F,S},\operatorname{ad}
+\bar\rho)-2\) is independent of \(N\), writing \(F\) for the
+real quadratic field. The primes have norms
+\(1\bmod 2^{N+2}\) and distinct residual Frobenius roots,
+all split by the same \(k\supset\F_{16}\) since the
+polynomials are over \(\F_4\). Parts (e)--(g) give
+two facts. With determinant fixed \emph{locally at \(S\)}
+the global \(S\)-framed deformation ring allowing ramification
+at \(S\cup Q_N\) is generated over the framed local product
+by \(2h+1\) elements. There is a character quotient
+\(A_N=(\Z/2^N)^b\) unramified outside \(Q_N\) and split at
+\(S\). We order the primes and choose bases and Frobenius
+roots, over an enlarged coefficient ring if necessary.
+
+Use the ratio levels of (Aux), with quotient
+\(\Delta_N=(\Z/2^N)^h\), retaining both refinements.
+Take the residual summand of the compact dual with the
+fixed type at \(w\). Use (Act) with the global representation
+twisted by \(\chi\), so its determinant is \(\chi\) and its
+local trace at \(p\) is the central trace. Matrices exist
+over the integral trace algebra by absolute irreducibility,
+as in (Gram), now with unit Gram determinant. Adjoin \(j\)
+frame variables. Choose the global basis by two distinct residual eigenlines
+lifted for a fixed element and by fixing the ratio of
+a unit off-diagonal entry to a unit diagonal entry of a
+second matrix. This is possible in \(\mathrm{SL}_2(\F_4)\)
+and the normalization is invariant under scalar twists.
+
+The \(s\) local changes of basis are then independent modulo
+a simultaneous scalar, removed by fixing one unit entry.
+
+For the local product use the following flat reduced factors.
+\begin{itemize}
+\item At \(p\) take the unrestricted framed ring \(U\) of
+determinant \(\chi\). It has relative dimension six and
+remains a domain under finite coefficient extension by
+\cite[Theorem 1.5]{BIP}. Indeed the special fibre is normal
+local and the ring is flat and separated.
+At \(w\) take the whole ring \(D(3)\) of relative dimension
+four. For the Hilbert packets with weight two at \(w\)
+and possibly higher even weight at \(p\), use
+\cite[Theorem 2.1.1(3)]{BLGGT} and
+\cite[Corollary 1.2]{LGC} as in (Act). They are regular
+algebraic, cuspidal and self-dual with trivial centre.
+Semisimplification suffices at \(w\) since the type detects
+irreducible inertia, forcing zero monodromy. The twist by
+\(\chi\) leaves inertia of the Weil parameter unchanged. At real places use the odd rings of relative
+dimension two \cite[Proposition 3.3]{r2418}.
+\item At each odd place of \(S\) take the reduced union of
+closures of the generic components of the fixed-determinant
+ring containing a smooth coefficient point of relative
+dimension three. This contains all classical points in use.
+Indeed the obstruction space there is dual to the trace-zero
+maps \(V\to V(1)\). Such a map vanishes by genericity if
+monodromy is zero, since two Weil characters in ratio
+cyclotomic would be a special pair. With nonzero monodromy
+a map must commute with it, and its nilpotent line transforms
+by cyclotomic whereas the map would require its inverse. Thus the obstruction vanishes
+and the framed dimension is three by local Euler characteristic.
+Here one can work directly with Artin lifts at the coefficient
+point. They are the completed local functor by taking a
+stable integral model: the nilpotent ideal has a lattice
+containing the bounded differences of matrices and closed
+under multiplication by adjoining the finitely many nonzero
+degrees of products. Use full odd-place compatibility as in
+Section~\ref{finite}.
+\end{itemize}
+These assertions on the compact module follow by density,
+applying the classical tests of (Eight) at \(p\) with the
+fixed smooth type at \(w\). Equivalently first take (Act)
+on both groups and then the \(w\)-coinvariants. None of the
+local conditions changes under a character split at \(S\).
+
+Let \(R\) be this completed local product with \(2h+1\)
+formal variables added. It maps onto the corresponding
+global quotient at each level, by (e). In particular
+\[
+ R=U\widehat\otimes_O H_0,\qquad
+ \dim R=1+3s+2+2h+1=1+j+h+b+2 .
+\]
+Here \(H_0\) collects all other factors and variables.
+For clarity, dimensions add over the DVR by finite parameter
+maps on the special fibres. Completed products preserve
+injections of finite modules over the factors when the
+other factor is flat over \(O\), by topological freeness
+over \(O\) and passage to products. The characteristic-zero
+completion at a pair of coefficient points is the product
+of their formal deformation problems over the coefficient
+field, by taking finite jets. Coefficient points detect
+reduced flat quotients by \cite[Proposition 2.2 and
+Corollary 2.3]{r2418}. Products of reduced flat rings here
+are reduced: finite grids of coefficient evaluations detect
+each factor to arbitrary maximal-ideal depth by completeness
+and descending ideals, using saturated kernels. The finite
+free images tensor injectively, hence the joint evaluations
+separate. In particular the components of \(R\) are the
+products of \(U\) with components of \(H_0\). To see the
+domain assertion for such a product, evaluate two putative
+zero divisors at coefficient points of the other component.
+Each evaluation kills one factor since \(U\) remains a
+domain. For either nonzero factor, vanishing on specialization
+is contained in a proper closed subset, by taking a nonzero
+coordinate in a topological \(O\)-basis of \(U\). Two such
+subsets cannot cover.
+
+\paragraph{The limit.}
+Write \(V_i\) for the diamond generators. Take a small uniform
+subgroup \(H\) of \(\mathrm{SL}_2(\Z_2)\) at \(p\) injecting
+with open image modulo centre. Before character extension
+the framed modules are finite free over
+\[
+            O[[\mathrm{frames}]][\Delta_N][[H]] .
+\]
+This follows from free orbits, projection to a summand over
+a local ring, and the argument of (Aux). The rank is fixed
+since augmentation gives \(2^h\) copies of the old module
+by (Edge), the auxiliary traces being units. For each of
+the two smooth types at \(p\) the same reasoning gives finite
+freeness without \(H\), with rank allowed to depend on type.
+
+Take compatible limits along a subsequence, obtaining \(M^0\)
+finite free over \(O[[\mathrm{frames}, V_i-1]][[H]]\).
+Here and below a limit means eventual constancy at every
+fixed depth, without requiring maps between levels. Explicitly
+choose bases and identify the augmented copies with the old
+ones by (Edge). Reduce by powers of the coefficient and
+variable ideal and by principal congruence coinvariants of
+\(H\). At each fixed pair of depths the free modules have
+the same finite model for large \(N\), by the binomial
+formula. At those depths the action of \(R\) factors
+uniformly through a fixed quotient by a maximal-ideal
+power. In fact each simple layer for this local ring has
+positive coefficient length, so the common coefficient
+length bounds the nilpotence index. This applies also
+after adjoining the character variables at fixed depth.
+Keep the matrices of the commuting ring generators and
+the group action. Compact group generators and
+\(\operatorname{diag}(2,1)\) with inverse suffice. Each
+fixed translate descends from a uniformly deeper congruence
+level by conjugation. Thus diagonal extraction preserves
+the group laws and continuity, since \(H\) already acts
+continuously. It preserves the augmentations and smooth
+type quotients: at finite coefficient depth these are
+coinvariants at a fixed open kernel followed by finitely
+many relations. Keep also the lifts to \(R\) of the operators
+used below, extracting in the compact ring \(R\).
+
+\paragraph{Which variables come from the ring?}
+At each auxiliary place choose a tame inertia generator
+corresponding to a diamond generator, up to inversion. It
+preserves the two ordered Frobenius lines. Indeed its
+residual matrix is trivial and the Frobenius relation,
+in an eigenbasis and modulo successive maximal-ideal powers,
+multiplies either off-diagonal entry by a residual root
+ratio different from the odd norm modulo two. Equivalently
+in \(A^q\) the off-diagonal entries of \(A\equiv I\) are
+multiplied by a scalar congruent to \(q\), by
+Cayley--Hamilton. Wild inertia is trivial here.
+
+Let \(D_i\) be its eigenvalue on the first line before
+twisting, an operator on \(M^0\). Then
+\[
+  D_i+D_i^{-1}=V_i+V_i^{-1},\qquad
+  (D_i-1)M^0\subset(V_i-1)M^0.
+\]
+The trace relation is (Aux). For the inclusion augment
+just this diamond. The two old copies are unramified by
+(Edge) with the other levels unchanged. For matrices this
+follows by pairing inertia differences against a lifted
+residual matrix basis as in (Aux). Both assertions
+pass through the finite quotients. Put \(X_i=D_i-1\).
+In fact the two images are \emph{equal}. We have
+\(X_i^2=D_iV_i^{-1}(V_i-1)^2\), and \(V_i-1\) is injective
+on the limit. Dividing \(X_i\) by \(V_i-1\) as an operator
+therefore gives an automorphism. This also works on the
+two type modules. Thus freeness persists with variables
+\(X_i\) in place of \(V_i-1\). Indeed the successive ideals
+on the module agree, the sequence is regular and the same
+basis lifts from the common quotient by successive expansion
+in its associated graded module.
+
+Extend at level \(N\) by \(O[A_N]\) and twist the global
+matrices by the tautological character \(\theta\), as after
+(Aux). This defines the action of \(R\) on the extended
+limit \(M=M^0[[T_1,\ldots,T_b]]\), with \(1+T_a\) the
+character variables. Extract the extended actions and the
+values on auxiliary generators in the same subsequence.
+Use the same global presentations at trivial twist and
+at variable twist. The image now contains the frame variables and
+\[
+           Y_i=\theta(\tau_i)D_i-1,\qquad
+           Z_a=(1+T_a)^2-1 .
+\]
+Indeed these lift from the ordered inertia values at \(\tau_i\)
+and determinant ratios on elements mapping to the chosen
+generators of \(A_N\). The frames are unchanged in the
+chosen normalization. Put \(B=O[[\mathrm{frames},Y_i,Z_a]]\),
+mapping to \(R\) by the chosen lifts. Changing \(X_i\) to
+\(Y_i\) over the \(T\)-disk is invertible. The map on the
+\(b\) remaining disks is finite free of degree \(2^b\) by
+the monic equations. Thus \(M\) is finite free over
+\(B[[H]]\), and the type modules \(M_\tau\) are finite free
+over \(B\).
+
+\paragraph{The old fibre.}
+Kill the variables of \(B\) and invert two. On either type
+module the result, as an \(R\)-module, consists of
+\(2^{h+b}\) identical copies of the old type space on the
+compact side. Indeed each \(1+T_a\) is now independently
+\(1\) or \(-1\). At the trivial choice use the equality of
+the two images above and (Edge). For any other choice
+\(\xi\), multiplication of forms by \(\xi\) of the reduced
+norm intertwines the twisted action with the untwisted one
+as in \cite[Proposition 7.6]{r2418}. This is valid before
+passing to the limit. The character is split at \(S\),
+and at an auxiliary prime the determinant and the diagonal
+ratio agree modulo squares. The residual summand is
+unchanged. The equality for all global traces follows from
+the good operators by Chebotarev, hence also for the framed
+actions by the normalized basis. Keep these finitely many
+intertwiners and their inverses in the extraction, specializing
+at \(T_a=0,-2\) by continuity. This proves the assertion
+without identifying the ideals for \(\theta=1\) and
+\(\theta^2=1\).
+
+The image on the old space separates its packets. For each
+fixed global group element its trace lifts to \(R\) at
+each level, so compactness gives a lift in the limit,
+by the old identification at trivial twist. The action
+there factors through the old trace algebra since this
+closed condition holds at every level with frames fixed.
+Thus over splitting coefficients the old fibre is semisimple
+and every nonzero eigenspace has dimension
+\[
+                         m=2^{1+h+b}.
+\]
+Indeed strong multiplicity one separates the packets,
+(KType) gives one line at each dyadic place and only
+\(v_1\) contributes two lines.
+
+\subsection{Support and rank}
+
+The patched module still satisfies (Act) at \(p\). To see
+this, reduce by powers of the uniformizer and the frame,
+diamond and character variables. We must pass naturality through
+the limit in the congruence level. Use here the original
+diamonds and \(T_a\), so the reductions are the finite-level
+quotients at each fixed congruence depth.
+
+Take the filtration by powers of the variable and coefficient
+ideal. Its layers are old copies by freeness and (Edge),
+including in the limit. The simples there have finite smooth
+presentations, meaning finitely many generators fixed by
+specified open compact subgroups and finitely many further
+relations. For the supersingular use the vertex presentation
+modulo \(T\) of Section~\ref{compact}. For Steinberg use
+indicators of directed edge shadows on the boundary modulo
+constants. Opposite edges sum to zero and the outgoing star
+sums to zero. Refining to a sphere gives exactly the locally
+constant functions modulo constants. These relations have
+finitely many orbits. For the trivial representation use
+compact generation. Work throughout modulo centre.
+
+Finite-length extensions preserve this property. Lift the
+quotient generators and shrink their stabilizers. Recovering
+the old stabilizers costs finitely many coset relations,
+whose errors, like the errors of the other relations, are
+expressions in submodule generators. This also proves local
+finiteness through each layer. A finite set maps into a
+finite-length subobject, and the finitely many errors lie
+in one finite-length subobject below. Thus every vector
+in the limit dual belongs to a finitely presented finite-length
+object in the block. The images of its generators in the
+finite models satisfy its relations for all large levels,
+since these use only finitely many translations and compact
+stabilizers at fixed depth. They give actual maps to the
+finite-level smooth duals. Naturality carries the central
+action along them. Comparing on the generators proves (Act)
+by eventual agreement, since the local trace is unchanged
+by \(\theta\).
+
+Let \(L\) be the one-place module of (Prod) at \(p\),
+with this \(R\)-action. It is finite over \(R\). Modulo
+the maximal ideal the compact object has admissible smooth
+dual by finiteness over \(B[[H]]\). Thus each simple occurs
+finitely in the smooth socle. The local centre acts via the
+residual pseudocharacter, so the endomorphism algebra acting
+on this fibre of \(L\) is finite-dimensional by PT
+Corollary 6.4. The socle bound and nilpotence of the radical
+give a finite-dimensional fibre. Apply compact Nakayama.
+Exactness applies to quotients by finitely many operators
+as in (Prod).
+
+Each component of \(\operatorname{Supp}_R L\) has dimension
+at least \(\dim B+2\). Indeed isolate a minimal prime by an
+element with that annihilator in the acting ring
+\(R/\operatorname{Ann}L\). Take its image on \(M\), dividing
+out the largest common uniformizer power before reducing.
+This gives a nonzero submodule of a free module over
+\((B/\pi)[[H]]\), killed by the prime. In the proof of
+the tree estimate in Section~\ref{finite} include the
+\(\dim B-1\) variables of \(B/\pi\) in the augmentation
+ideal. This adds that many polynomial generators to the
+lower bound. On a finite-length layer the upper bound
+remains \(O(a)\) at ideal depth \(a\), by ignoring those
+variables and using one tree. If the component modulo
+\(\pi\) has dimension \(r\), the same parameter filtration
+thus gives
+\[
+                        3+\dim B-1\le r+1.
+\]
+The prime does not contain \(\pi\) by freeness. This proves
+the claim. Consequently the support is exactly the product
+of \(U\) with some nonempty reduced union \(H_1\) of
+components of \(H_0\).
+
+For either type \(\tau\) the support of \(M_\tau\) in
+characteristic zero is exactly the product of \(D(\tau)\)
+with \(H_1\), writing \(D(\tau)\) for the corresponding
+framed type ring. Containment follows from the preceding
+support and classical type compatibility at finite level.
+An element annihilating \(L\) annihilates \(M\), and the
+fixed local type ideal annihilates the corresponding
+coinvariants throughout the construction. Conversely take
+any coefficient point of that product. A simple quotient
+of the nonzero fibre of \(L\) gives the simple Banach
+representation at its central trace as in the passage
+from a quotient to a vector in Section~\ref{generic}.
+Only the lattice argument there is needed. The scaled map
+to the compact dual contains a uniformizer power of that
+dual in its image. The parameter is absolutely irreducible
+since its Weil representation is irreducible. By the
+correspondence of Section~\ref{compact}, its weight-two
+smooth vectors contain the test type. Pairing gives a
+nonzero type functional at the point. Coefficient points
+are dense, proving equality.
+
+Every component in this product has generic rank \(m\) on
+the type module. Indeed \(M_\tau\) is finite free over \(B\),
+so its acting quotient is finite over \(B\) by the
+endomorphism embedding. Every minimal component dominates
+\(B\) by freeness. It therefore has a point above the old
+characteristic-zero fibre. The ambient product of local
+type rings and other factors there is regular. The odd-place
+argument above applies to the actual old packet and the
+dyadic rings are smooth by Section~\ref{weiltraces}.
+Thus there is only one component through this point.
+The localized module is maximal Cohen--Macaulay by the
+regular sequence of variables of \(B\), hence free there.
+Its rank is \(m\) by the old fibre calculation.
+
+Finally the cycle of \(M_\tau/\pi\) is \(m\) times the
+special-fibre cycle of this reduced product. Indeed the
+module is torsion-free over \(B\) and its acting quotient
+is generically reduced by regularity at the old points,
+hence reduced. Embed \(m\) copies of the product ring in
+the module by clearing a generic basis. In the
+smaller-dimensional cokernel the vertical factors cancel
+between kernel and cokernel of multiplication by \(\pi\),
+and horizontal factors give smaller dimension. Exactness
+on reduced types holds also in the limit. At finite levels
+it follows from compact projectivity, and the modules for
+each finite type are free over the frame and diamond
+variables with a fixed rank by (Edge). Thus one may first
+reduce at each fixed depth in these variables, where the
+sequences stay exact by freeness, and then pass to limits.
+Character extension preserves these sequences.
+
+The common factor \(\overline H_1\) cancels. Take prime
+filtrations in both special fibres and form their completed
+products, exact over the field. Only pairs of top primes
+contribute. Their product cycles are nonzero and supported
+over that pair, since the completed product of the domains
+is flat over each and dimensions add. Distinct pairs thus
+have disjoint sets of generic points. The weight multiplicities
+are \(1,1\) and \(2^{(n-3)/2},2^{(n-3)/2}\) by (KType)
+and induction through the pro-two Iwahori. Cancelling also
+\(m\) gives (Pair). \(\square\)
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -9255,6 +9769,12 @@ Lemma 52.14.1, Tag 0ECR.
 \href{https://arxiv.org/abs/1703.02951v3}{\emph{The Manin constant in the semistable case}}.
 \bibitem{r1757} K\k estutis \v Cesnavičius, Michael Neururer and Abhishek Saha,
 \href{https://ems.press/content/serial-article-files/42577}{\emph{The Manin constant and the modular degree}}.
+\bibitem{KWI} Chandrashekhar Khare and Jean-Pierre Wintenberger,
+\href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity conjecture (I)}}.
+\bibitem{KisBT} Mark Kisin, Invent. Math. 178 (2009), 587--634,
+\href{https://people.math.harvard.edu/~kisin/dvifiles/serre2.dvi}{\emph{Modularity of 2-adic Barsotti--Tate representations}}.
+\bibitem{Pa16} Vytautas Pašk\=unas, Algebra Number Theory 10 (2016), 1301--1358,
+\href{https://arxiv.org/abs/1509.00332}{\emph{On 2-dimensional 2-adic Galois representations of local and global fields}}.
 \bibitem{r2418} Chandrashekhar Khare and Jean-Pierre Wintenberger,
 \href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}}.
 \bibitem{EG} Matthew Emerton and Toby Gee,

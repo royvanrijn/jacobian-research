@@ -31,8 +31,9 @@ For every elliptic curve over \(\mathbf Q\),
 For \(E(\mathbf Q)[2]=0\) the bound holds with \(s\) in place of rank.
 
 This is a proposed internal proof. It depends on the earlier proofs,
-the stated local and global compatibility, deformation and duality inputs, numerical
-Breuil–Mézard at two, Kato's CM case and the two-isogeny argument. The conclusion
+the stated local and global compatibility, deformation and duality inputs,
+the [lengths needed for the rank bound](#lengths-needed-for-the-rank-bound),
+Kato's CM case and the two-isogeny argument. The conclusion
 is conditional on these inputs and the validity of the arguments
 here and in the linked notes. There has been no independent review.
 [Allen, Theorem 1.2](https://patrick-allen.github.io/research/watkins.pdf#page=2)
@@ -535,6 +536,22 @@ fixed-line image in dimension at least one, so (D) gives \(c\le3\).
 Together with \(h=1\) this suffices at the smooth point too.
 
 ## Multiplicities at five, seven and eight
+
+### Lengths needed for the rank bound
+
+For five and seven use (Pair) in [Appendix A](../../unpublished/watkins/watkins.pdf#page=122)
+at the actual framed point. The whole fixed-determinant cycles are
+twice and four times the exponent-three cycle respectively. The two
+signs have equal reductions at each exponent. Cancel two and transport
+to six by twisting in the quaternionic case. At eight the common cone
+has length divisible by two for defect eight and by four for defect
+four, by the normalized matrices of [§9.3](../../unpublished/watkins/watkins.pdf#page=57).
+These are all the length conclusions used by the paper.
+
+The numerical and geometric arguments below remain conditional on
+the [stronger inputs](../../unpublished/watkins/README.md#why-the-old-multiplicity-input-is-dispensable).
+In particular the exact total length at eight does not follow from the
+divisibility calculation.
 
 ### Numerical calculation
 

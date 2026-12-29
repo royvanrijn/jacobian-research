@@ -34,7 +34,8 @@ gives \(s(E)+u-1\) for cyclic cubic image, with \(u\) all odd
 additive primes. The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
 gives this last bound also at split defect eight. Together these
 results give \(s(E)+\ell-1\) for every cyclic cubic image with
-the stated inputs, including geometric Breuil–Mézard.
+the stated inputs, using the fixed-determinant comparison in
+[Appendix A](../../unpublished/watkins/watkins.pdf#page=122).
 
 This is an internal argument. It uses the preprint
 [OpenAI, *Fontaine–Mazur modularity at the prime 2*, October 2026](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf)

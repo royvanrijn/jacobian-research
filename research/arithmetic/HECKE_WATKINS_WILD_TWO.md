@@ -2100,7 +2100,9 @@ points have infinite order since rational torsion has odd order.
 
 The [quaternionic comparison](HECKE_WATKINS_QUATERNIONIC.md)
 gives the cyclic bound at split 2 with \(e=8,\ n=5,6\) using
-geometric Breuil–Mézard and the stated comparison inputs.
+the fixed-determinant calculation in
+[Appendix A](../../unpublished/watkins/watkins.pdf#page=122)
+and the stated comparison inputs.
 It uses both possible plane ranks of the fourth direction.
 The exact unmarked family order and projected Kummer cost at
 defect eight are separate local questions.
