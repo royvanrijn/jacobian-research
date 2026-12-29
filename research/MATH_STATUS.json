@@ -185796,6 +185796,88 @@
           "verification_note": "Internal argument combining KLR, the fixed-field theorem of Ax and finite Chebotarev. No connectedness, purity or residual irreducibility hypothesis."
         },
         {
+          "id": "ARITH-THREE-FAMILY-LIMIT",
+          "title": "A common transcendental limit from level one and both level-two signs",
+          "state": "proved",
+          "scope": "CL2. For e=0,1 and every KR4 chain xₙ, the level-one form labelled xₙ and both LF2 signs labelled by scaled invariant residue 1/xₙ at kₙ=12rₙ₊₁+8−6e converge uniformly in all coefficients to the same U₂-null system. Each of a₃ and a₅ generates Lₙ on all three forms and topologically generates E in the limit. The signed error has exact valuation 2rₙ₊₁+4 at both primes, also a lower bound on the entire selected unit circle.",
+          "canonical_source": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "checker": "arithmetic/check_three_family_limit.py",
+          "artifact_hash": "sha256:905c406a9b5f994842954807f0ca42065b4d6f50228f5d036d7d3a215d507a92",
+          "evidence": [
+            "arithmetic/check_three_family_limit.py",
+            "arithmetic/check_krw_two.py",
+            "arithmetic/check_ghost_two.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+              "locator": "CL2, (1)–(6), Uniform precision and the leading difference, including the weight correction"
+            }
+          ],
+          "verification_note": "Internal proof using KR4, LF2, CG2.1 and the KR2 normalized operators. The finite checker tests the matched, weight-corrected and swapped values in both signs at 62 and 68. It supplies no all-weight inference.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_krw_two.py",
+              "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427"
+            },
+            {
+              "path": "arithmetic/check_ghost_two.py",
+              "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "minimum valuation of all coefficient differences from the limit at stage n",
+              "domain": "CL2 crystalline form, KR4 inverse chain with u=3, either e, n≥1",
+              "sense": "lower",
+              "expression": "2rₙ+4"
+            },
+            {
+              "quantity": "minimum valuation of all coefficient differences from the limit at stage n",
+              "domain": "CL2 signed LF2 form with scaled invariant residue 1/xₙ, either sign and e, n≥1, attained separately at 3 and 5",
+              "sense": "exact",
+              "expression": "2rₙ₊₁+4"
+            },
+            {
+              "quantity": "valuation of the coefficient difference after subtracting the respective 1+ℓ^(k−1)",
+              "domain": "CL2 signed stage n against the limit, either sign and e, n≥1, ℓ=3,5 with b₃=7 and b₅=9",
+              "sense": "exact",
+              "expression": "2rₙ₊₁+bℓ"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-THREE-FAMILY-LIMIT-REPRESENTATION",
+          "title": "A common Galois limit with absolutely irreducible inertia at two",
+          "state": "proved",
+          "scope": "CL2.1. For the CL2 triples the crystalline and both semistable noncrystalline sequences converge after conjugation over Lₙ uniformly on G_Q to the KR6 representation over E. The same holds for the cyclotomic-determinant twists. Inertia at two has the full global image in both limits, so both restrictions are absolutely irreducible and admit no model over the algebraic closure of Q₂.",
+          "canonical_source": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+              "locator": "CL2.1, The common representation, including the simultaneous matrix normalization and compact inertia image"
+            }
+          ],
+          "verification_note": "Internal proof via Chenevier at the finite stages and uniform convergence. No semistability or crystallinity assertion for the limit."
+        },
+        {
           "id": "ARITH-GOUVEA-MAZUR-TWO",
           "title": "Exact Gouvêa–Mazur stability threshold at two",
           "state": "proved",
@@ -189334,6 +189416,12 @@
           "source": "arithmetic/EIGENFORM_LIMIT.md"
         },
         {
+          "node": "VERIFY-ARITH-THREE-FAMILY-LIMIT",
+          "kind": "verification",
+          "question": "Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.",
+          "source": "arithmetic/THREE_FAMILY_LIMIT.md"
+        },
+        {
           "node": "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
           "kind": "verification",
           "question": "Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers.",
@@ -189909,6 +189997,7 @@
         "KRG1 proves all-precision strong finiteness internally for p≥11 at fixed prime-to-p level under global absolute irreducibility and the very generic reducible local hypothesis (1). KRG2 bounds displaced blocks by 2Ms independently of slope. The unrestricted conjecture and independent review remain open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
         "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
+        "CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.",
         "GM1 gives the exact first possible classical slope discrepancy at tame level one and two-adic weight depth m. GM2 proves the sharp leading constant 3 and sharp limsup 3 for the logarithmic loss. GM3 also gives pairs from QF3. These internal proofs use BC1–BC4 and await external review.",
         "BC2–BC4 give the sharp last-slope bound in every even weight class modulo 12, optimal logarithmic order of the largest multiplicity and O(log k/k) discrepancy for level-one T₂ divided by k−1. At level two the old spectrum has two uniform components in the limit. The full cusp law has a further atom of mass 1/3 at 1/2, with a Wasserstein rate. These internal results depend on BC1.",
         "G2 gives an internal proof of Bergdall–Pollack Conjecture 2.5 at p=2, N=1 for all even weights. It evaluates BC1 at maximal approximation depth, treats the shallow charts separately and passes through vanishing ghost coefficients by continuity of supporting lines. Independent review remains open.",
@@ -190417,6 +190506,7 @@
         "VERIFY-ARITH-KRW-VERY-GENERIC",
         "VERIFY-ARITH-KRW-TWO",
         "VERIFY-ARITH-KRW-TWO-LIMIT",
+        "VERIFY-ARITH-THREE-FAMILY-LIMIT",
         "VERIFY-ARITH-GOUVEA-MAZUR-TWO",
         "VERIFY-ARITH-GHOST-TWO",
         "VERIFY-ARITH-SPECTRAL-TWO",
@@ -556714,6 +556804,118 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "ARITH-THREE-FAMILY-LIMIT-BRANCH",
+        "title": "One spectral branch through both signs and the next oldform",
+        "scope": "At each CL2 weight the simple CG2.1 branch with V reducing to xₙ contains the two LF2 signs with invariant residue 1/xₙ and the smaller-slope stabilization of the next KR4 form. Its odd Hecke scalars satisfy (5) and (6) in Laurent Gauss valuation.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+            "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+            "locator": "The crystalline specialization of the signed branch and the two projector comparisons (2)–(6)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-CHENEVIER-SPECIAL-REPRESENTATIONS",
+        "title": "Chenevier’s representations at dyadic special points",
+        "scope": "Chenevier 0708.2046v2, §5, Proposition 5.2(i), paragraph before Lemma 6.3 and Lemma 6.3. In tame level one at 2, trivial character and classical k>2 with 0<v₂(λ)<k−1 and λ²=2^(k−2), a special form has a semistable noncrystalline local representation. Its global representation over Q₂(λ,ℒ), unramified at odd primes, has geometric traces aℓ and determinant χ^(1−k).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+            "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+            "locator": "CL2.1, Galois conventions and special point hypotheses"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-CHENEVIER-INERTIA-TWO",
+        "title": "Full inertia image for finite dyadic coefficient fields",
+        "scope": "Chenevier 0708.2046v2, §1.1 and Proposition 1.8(ii). A continuous two-dimensional representation of G_Q unramified at every odd prime over a finite extension of Q₂ has the same image on inertia at two as on G_Q.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+            "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+            "locator": "CL2.1, last paragraph, application only over Lₙ"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-THREE-FAMILY-LIMIT",
+        "title": "Signed comparison at 62 and 68 with the next crystalline weights",
+        "scope": "For both signs at 62 and 68, modulo 2^20 the matched line has difference valuations 14,14 at T₃,T₅ against the next KR4 form. Weight correction gives 17,19. Swapping the two unit residues gives 9,11 without correction.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+            "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+            "locator": "Checking the first two centres, (7), the derivative tail and labelled projectors"
+          },
+          {
+            "path": "arithmetic/check_three_family_limit.py",
+            "sha256": "905c406a9b5f994842954807f0ca42065b4d6f50228f5d036d7d3a215d507a92",
+            "locator": "compare, signed derivative, Teichmüller projectors and both residue choices"
+          },
+          {
+            "path": "arithmetic/check_krw_two.py",
+            "sha256": "9b24f906c04f3b0a8661f767d9d8dbde51fb344aebf94650bdc0146e3bb3a427",
+            "locator": "classical and level_two"
+          },
+          {
+            "path": "arithmetic/check_ghost_two.py",
+            "sha256": "ca7bcaa7e77e5b7c47ddfd6f176cae25508c4ed99d0ea89e47bd2497e1992173",
+            "locator": "entry, order and v"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "VERIFY-ARITH-THREE-FAMILY-LIMIT",
+        "title": "Review the common limit and the two signed projections",
+        "scope": "Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+            "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+            "locator": "Checking the first two centres and final review paragraph"
+          },
+          {
+            "path": "arithmetic/check_three_family_limit.py",
+            "sha256": "905c406a9b5f994842954807f0ca42065b4d6f50228f5d036d7d3a215d507a92",
+            "locator": "compare and both input tuples"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail."
+      },
+      {
         "id": "VERIFY-ARITH-KRW-TWO-LIMIT",
         "title": "Review the eigenform limit, the trace dichotomy and the Galois applications",
         "scope": "Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
@@ -862849,6 +863051,62 @@
         }
       },
       {
+        "id": "RULE-ARITH-THREE-FAMILY-LIMIT-BRANCH",
+        "premises": [
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-L-INVARIANTS-TWO-FIELDS",
+          "ARITH-CONTI-GRAF-TWO-BRANCH",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES"
+        ],
+        "conclusion": "ARITH-THREE-FAMILY-LIMIT-BRANCH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+          "locator": "The crystalline specialization of the signed branch and the two projector comparisons (2)–(6)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-THREE-FAMILY-LIMIT",
+        "premises": [
+          "ARITH-THREE-FAMILY-LIMIT-BRANCH",
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-KRW-TWO-TRANSLATION",
+          "ARITH-KRW-TWO-QF3-DIGITS",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "ARITH-L-INVARIANTS-TWO-FIELDS"
+        ],
+        "conclusion": "ARITH-THREE-FAMILY-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+          "locator": "CL2, (1)–(6), Uniform precision and the leading difference, including the weight correction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-THREE-FAMILY-LIMIT-REPRESENTATION",
+        "premises": [
+          "ARITH-THREE-FAMILY-LIMIT",
+          "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+          "EXT-ARITH-KRW-TWO-FROBENIUS",
+          "ARITH-L-INVARIANTS-TWO-FIELDS",
+          "EXT-ARITH-CHENEVIER-SPECIAL-REPRESENTATIONS",
+          "EXT-ARITH-CHENEVIER-INERTIA-TWO"
+        ],
+        "conclusion": "ARITH-THREE-FAMILY-LIMIT-REPRESENTATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+          "locator": "CL2.1, The common representation, including the simultaneous matrix normalization and compact inertia image"
+        }
+      },
+      {
         "id": "RULE-ARITH-GOUVEA-MAZUR-TWO",
         "premises": [
           "ARITH-BUZZARD-CALEGARI-REFLECTION",
@@ -981062,6 +981320,14 @@
                 "ARITH-CONTI-GRAF-TWO-WEIGHTS",
                 "GAP-ARITH-CONTI-GRAF-TWO-REPEATED"
               ]
+            },
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "locator": "Comparison after CL2, Conjecture 1 at fixed weight under complete splitting",
+              "role": "context",
+              "nodes": [
+                "ARITH-THREE-FAMILY-LIMIT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1012461,16 +1012727,18 @@
         {
           "id": "REF-ARITH-SPECTRAL-TWO-CHENEVIER",
           "title": "Quelques courbes de Hecke se plongent dans l’espace de Colmez",
-          "citation": "Gaëtan Chenevier, arXiv:0708.2046v2, main theorem, Corollary (ii), pp. 2–3, Lemma 6.1 and §6 (4).",
+          "citation": "Gaëtan Chenevier, arXiv:0708.2046v2, main theorem, Corollary (ii), pp. 2–3, Lemma 6.1 and §6 (4). For CL2.1 see §1.1, Proposition 1.8, §5, Proposition 5.2 and Lemma 6.3.",
           "urls": [
             "https://arxiv.org/pdf/0708.2046",
             "https://arxiv.org/pdf/0708.2046#page=2",
             "https://arxiv.org/pdf/0708.2046#page=3",
-            "https://arxiv.org/pdf/0708.2046#page=17"
+            "https://arxiv.org/pdf/0708.2046#page=17",
+            "https://arxiv.org/pdf/0708.2046#page=12",
+            "https://arxiv.org/pdf/0708.2046#page=16"
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Read the strict-transform statement for tame level one at 2, 3, 5 and 7. The local algebra proof uses no blow-up comparison. For LF2 inspected special points, Corollary (ii), weight étaleness, §6 (4) and the deduction from Lemmas 6.3–6.4.",
+          "verification_basis": "Read the strict-transform statement for tame level one at 2, 3, 5 and 7. The local algebra proof uses no blow-up comparison. For LF2 inspected special points, Corollary (ii), weight étaleness, §6 (4) and the deduction from Lemmas 6.3–6.4. For CL2.1 read the definition of equal images, the pro-2 argument in §1, the geometric Frobenius convention, the noncritical special case and the statement on noncrystallinity before Lemma 6.3.",
           "local_sources": [],
           "uses": [
             {
@@ -1012496,6 +1012764,30 @@
               "nodes": [
                 "EXT-ARITH-CHENEVIER-SPECIAL-FIELDS",
                 "ARITH-L-INVARIANTS-TWO-FIELDS"
+              ]
+            },
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "locator": "Comparison after CL2, main theorem at special points",
+              "role": "context",
+              "nodes": [
+                "ARITH-THREE-FAMILY-LIMIT"
+              ]
+            },
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "locator": "CL2.1, §5, Proposition 5.2(i) and Lemma 6.3 with its preceding paragraph",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CHENEVIER-SPECIAL-REPRESENTATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+              "locator": "CL2.1, §1.1 and Proposition 1.8(ii) over finite extensions of Q₂",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CHENEVIER-INERTIA-TWO"
               ]
             }
           ]
@@ -1388772,6 +1389064,79 @@
             }
           ],
           "explanation": "Standalone classical counterexample, high precision isolation, first weights and the iterated reflection giving simple unramified factors."
+        },
+        {
+          "path": "arithmetic/THREE_FAMILY_LIMIT.md",
+          "sha256": "1f3c86fa5ef230f7d7811862abedb8f7c64a96fa36b259399021367a2315dc00",
+          "role": "proof",
+          "claims": [
+            "ARITH-THREE-FAMILY-LIMIT",
+            "ARITH-THREE-FAMILY-LIMIT-REPRESENTATION",
+            "ARITH-THREE-FAMILY-LIMIT-BRANCH",
+            "EVIDENCE-ARITH-THREE-FAMILY-LIMIT"
+          ],
+          "dependencies": [
+            "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+            "ARITH-L-INVARIANTS-TWO-FIELDS",
+            "ARITH-CONTI-GRAF-TWO-BRANCH",
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "ARITH-KRW-TWO-TRANSLATION",
+            "ARITH-KRW-TWO-QF3-DIGITS",
+            "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+            "EXT-ARITH-KRW-TWO-FROBENIUS",
+            "EXT-ARITH-CHENEVIER-SPECIAL-REPRESENTATIONS",
+            "EXT-ARITH-CHENEVIER-INERTIA-TWO",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-THREE-FAMILY-LIMIT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem CL2 (Common limit).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem CL2 (Common limit).",
+              "nodes": [
+                "ARITH-THREE-FAMILY-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary CL2.1 (Uniform convergence and inertia).",
+              "kind": "corollary",
+              "line": 235,
+              "title": "Corollary CL2.1 (Uniform convergence and inertia).",
+              "nodes": [
+                "ARITH-THREE-FAMILY-LIMIT-REPRESENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The stabilized oldform picks the reciprocal signed label. Uniform Laurent estimates, exact errors, trace and matrix convergence and the inertia image follow. The derivative tail supports a separate finite check."
+        },
+        {
+          "path": "arithmetic/check_three_family_limit.py",
+          "sha256": "905c406a9b5f994842954807f0ca42065b4d6f50228f5d036d7d3a215d507a92",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-THREE-FAMILY-LIMIT"
+          ],
+          "dependencies": [
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+            "ARITH-GHOST-TWO-FREDHOLM",
+            "ARITH-L-INVARIANTS-TWO-VALUATIONS",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-THREE-FAMILY-LIMIT"
+          ],
+          "statements": [],
+          "explanation": "Exact signed U₂ eigenspaces and the projected derivative at two weights, compared to the KR4 classical adjugate values modulo 2^20."
         },
         {
           "path": "arithmetic/GOUVEA_MAZUR.md",
