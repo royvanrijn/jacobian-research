@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25046 claim/source nodes, 19730 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1043; proved: 23637.
+The graph contains 25048 claim/source nodes, 19731 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1043; proved: 23639.
 
 The complete endpoint inventory contains 1257 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9783,7 +9783,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.
 
-**Authored scope assessment:** For a fixed K3 the maximum of the invariant geometric Brauer order through extension degree D has a leading constant. The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.
+**Authored scope assessment:** For a fixed K3 both geometric invariants and the arithmetic transcendental quotient have asymptotic equivalents. They share the good-prime product. The ratio of arithmetic to geometric constants is 1/64 for the Fermat quartic over Q(μ₈). The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.
 
 **Authored scope assessment:** For r pairwise Hodge-nonisomorphic rank-one K3 surfaces with scalar endomorphisms, the coefficient of log D / log log D after (log D)/10 in the simultaneous log maximum is (r−1) log 2 / (2100r). Only the uniform version uses the dimension-1024 input. For arbitrary fixed tuples the joint Hodge group and its maximal cover determine both coefficients.
 
@@ -14417,7 +14417,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HURWITZ-FIXED-PROJECTION-EXTRACTION | verification | open | partial | Independently review Lemma 19: literal pair gathering with A and R fixed, split-lift conjugation, edgewise-to-pointwise projection rigidity, and CBC at an active attachment. Audit the all-complementary-braid application of Lemma 18 in Theorem 20 and the degree-thirteen base, two-leaf absorption and exact marking-removal dependencies. Current proof audit and five-checker replay are internal only. | VERIFY-ARITH-HURWITZ-FIXED-PROJECTION-EXTRACTION (open) |
 | VERIFY-ARITH-INDEX-TWO-MIXTURE-PROOF | verification | open | partial | Review A1–A11: the maximum over all Ts, preservation under arbitrary complementary factors, phase containment and aligned leaves, noncircular induction/restoration, Q^5 support scope, stabilizer image S_k x S_m, pure-PB exceptions, monodromy, Fried lift convention, higher-index families and the complete nonminimal lifting split. Present audit and execution are internal only. | VERIFY-ARITH-INDEX-TWO-MIXTURE-PROOF (open) |
 | VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS | verification | open | partial | Audit the norm and good reduction arguments, the signs in the order-nine criterion, the last genus-four obstruction and the all-depth filtration for the seed. Replay both rank-zero calculations and the finite certificates independently. | VERIFY-ARITH-JOINT-CUBIC-BRANCH-RELATIONS (open) |
-| VERIFY-ARITH-K3-BRAUER-GROWTH | verification | open | partial | Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree. | VERIFY-ARITH-K3-BRAUER-GROWTH (open) |
+| VERIFY-ARITH-K3-BRAUER-GROWTH | verification | open | partial | Independently review the equality cases, Cayley counts including 2, simultaneous determinant, split-prime product, degree approximation, arithmetic support, invariant lifts, attainment and Fermat quartic constants. | VERIFY-ARITH-K3-BRAUER-GROWTH (open) |
 | VERIFY-ARITH-K3-FREY-MAZUR | verification | open | partial | Independently check the spin norm and lattice, residual projector and trace proof, span and descent of isometries, Frobenius multiplicities, absolute Hodge descent, pairing counterexamples, short Hom estimates and marked triples. | VERIFY-ARITH-K3-FREY-MAZUR (open) |
 | VERIFY-ARITH-K3-HODGE-LOCI | verification | open | partial | Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps. | VERIFY-ARITH-K3-HODGE-LOCI (open) |
 | VERIFY-ARITH-K3-ISOGENY-CLASSES | verification | open | partial | Independently review the fixed Clifford lift, principal normalization at two, Rosati determinant, similarity multiplicities and integral reconstruction for the polynomial K3 count. | VERIFY-ARITH-K3-ISOGENY-CLASSES (open) |
@@ -15248,7 +15248,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9531 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9533 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

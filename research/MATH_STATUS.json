@@ -177771,12 +177771,12 @@
           "sources": [
             {
               "path": "arithmetic/K3_BRAUER_GROWTH.md",
-              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
               "locator": "Theorem (Fixed-surface growth)."
             },
             {
               "path": "../unpublished/k3-brauer-growth/main.tex",
-              "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+              "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
               "locator": "th:main"
             }
           ],
@@ -177815,9 +177815,9 @@
         },
         {
           "id": "ARITH-K3-BRAUER-GROWTH-DESCENT",
-          "title": "The same growth exponents for the arithmetic transcendental quotient",
+          "title": "Leading constant for the arithmetic transcendental Brauer quotient of a fixed K3 surface",
           "state": "proved",
-          "scope": "For X/K fixed over a number field, the maximum of |Br(X_L)/Br₁(X_L)| over [L:K]≤D has the same two-sided order as the geometric invariant maximum. No leading constant for the quotient is deduced.",
+          "scope": "For a fixed projective K3 surface X/K over a number field, the maximum of |Br(X_L)/Br₁(X_L)| over [L:K]≤D is asymptotic to h^(−β) C_S^ar A_* D^β (log log D)^η with the geometric exponents and good-prime product. Every maximizing field eventually contains K⁰. Equations (12)–(13) identify the normalized field supremum with an attained maximum on invariant lifts at finitely many primes. Both exceptional maxima are attained. The ratio of leading constants lies in [δ₀^(−t),1] and its b-th power is rational for b the denominator of β. No effective depth bound.",
           "canonical_source": "arithmetic/K3_BRAUER_GROWTH.md",
           "checker": null,
           "artifact_hash": null,
@@ -177827,18 +177827,18 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written proof. Source statements and applications inspected. No numerical experiment, external review, formal verification or priority determination.",
+          "verification_note": "Internal written proof. Checked the descent obstruction, the cancellation of omitted prime gains, the compositum inequality, the joint Picard action and attainment. Independent review remains open.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/K3_BRAUER_GROWTH.md",
-              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
-              "locator": "Corollary (Arithmetic transcendental quotient)."
+              "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+              "locator": "Theorem (Arithmetic transcendental quotient)."
             },
             {
               "path": "../unpublished/k3-brauer-growth/main.tex",
-              "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
-              "locator": "cor:descent"
+              "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
+              "locator": "th:descent"
             }
           ],
           "bounds": [
@@ -177873,7 +177873,7 @@
           "sources": [
             {
               "path": "arithmetic/K3_BRAUER_GROWTH.md",
-              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
               "locator": "Corollary (Bounded ground-field degree)."
             }
           ],
@@ -197439,7 +197439,7 @@
         {
           "node": "VERIFY-ARITH-K3-BRAUER-GROWTH",
           "kind": "verification",
-          "question": "Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.",
+          "question": "Independently review the equality cases, Cayley counts including 2, simultaneous determinant, split-prime product, degree approximation, arithmetic support, invariant lifts, attainment and Fermat quartic constants.",
           "source": "arithmetic/K3_BRAUER_GROWTH.md"
         },
         {
@@ -198907,7 +198907,7 @@
         "The rank-one K3 bound concerns exact quadratic points over one bounded extension. The residue fields may vary. Rational potential density does not follow.",
         "For K3 surfaces the degree-only bounds concern primitive Galois-invariant geometric classes. Goel 7.1 counts K-forms via the polarized theorem. The separate norm-free deduction for Goel 8.3 counts geometric classes and uses an additional abelian theorem. Both are internal written deductions.",
         "All K3 surfaces over number fields of bounded degree have an explicit all-prime bound from a dimension-1024 endomorphism discriminant. The qualitative implication is due to Orr–Skorobogatov–Zarhin. The uniform Brauer–Manin level leaves local computations dependent on the surface and does not decide rational points.",
-        "For a fixed K3 the maximum of the invariant geometric Brauer order through extension degree D has a leading constant. The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.",
+        "For a fixed K3 both geometric invariants and the arithmetic transcendental quotient have asymptotic equivalents. They share the good-prime product. The ratio of arithmetic to geometric constants is 1/64 for the Fermat quartic over Q(μ₈). The exponent is 2/(m−1) for totally real Hodge endomorphisms and 2/m for a CM field, with an additional (log log D)^(1/m) in the latter case. Here m is the dimension over the full field. For geometric rank one and E=Q the internal joint image and discriminant estimates give uniform two-sided order D^(1/10) for bounded ground-field degree.",
         "For r pairwise Hodge-nonisomorphic rank-one K3 surfaces with scalar endomorphisms, the coefficient of log D / log log D after (log D)/10 in the simultaneous log maximum is (r−1) log 2 / (2100r). Only the uniform version uses the dimension-1024 input. For arbitrary fixed tuples the joint Hodge group and its maximal cover determine both coefficients.",
         "For every rank-zero twist of 431a by an odd fundamental d prime to 431 with finite two-primary Sha, one inclusion into a higher-level modular quotient kills that entire group. The raising primes may depend on the twist. For every doubled finite two-group a fixed list also works on a positive-density family. The proof uses the December finiteness preprint for the partners’ rational lines. At d=205 both classes split over Q(√−255) without that input.",
         "For K3^[n] and Kum_n in dimension ≥4 and for OG6 and OG10, the uniform ample bound depends only on type and field degree. The effective count uses smooth proper reduction of the underlying varieties. The geometric varying-field count imports a separate truncated Vojta consequence.",
@@ -559475,7 +559475,7 @@
           },
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Pointwise stabilizers and From the geometric group to a product of local groups"
           }
         ],
@@ -559484,7 +559484,7 @@
       {
         "id": "EXT-K3-BRAUER-MERTENS",
         "title": "Mertens sum over prime ideals of the CM field",
-        "scope": "Garcia–Lee Theorem 1 (B1)–(B2). For any fixed number field of degree at least two, the sum of reciprocal prime ideal norms up to y is log log y plus a constant and O(1/log y).",
+        "scope": "Garcia–Lee Theorem 1 (B1)–(B2). For any fixed number field of degree at least two, the sum of reciprocal prime ideal norms up to y is log log y plus a constant and O(1/log y). Theorem 1 (C1)–(C2) gives the inverse prime ideal product asymptotic e^γ κ_K log y, with κ_K the Dedekind zeta residue in (1).",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -559494,20 +559494,20 @@
           {
             "path": "arithmetic/sources/garcia-lee-2007.10313v4.pdf",
             "sha256": "cd91d1a695fd152cf36ecd3d10f817fa95dd69449a80aca8cb71710bbaaf9e2e",
-            "locator": "Theorem 1 (B1)–(B2), proof in §2.4"
+            "locator": "Theorem 1 (B1)–(B2), (C1)–(C2) and (1), proofs in §§2.4–2.6"
           },
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
-            "locator": "Maximizing with a degree budget, after (9)"
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+            "locator": "Maximizing with a degree budget after (9) and Sharpness on the Fermat quartic (14)"
           }
         ],
         "evidence_type": "external_theorem"
       },
       {
         "id": "EXT-K3-BRAUER-COKERNEL",
-        "title": "Descent index for a K3 surface over a number field",
-        "scope": "Colliot-Thélène–Skorobogatov Proposition 5.1. The index of the arithmetic image in geometric Brauer invariants divides the exponent of the geometric discriminant group raised to 22 minus the Picard rank.",
+        "title": "Descent obstruction and index for a K3 surface over a number field",
+        "scope": "Colliot-Thélène–Skorobogatov v2 Proposition 1.3(ii), (11) and Corollary 3.4 identify the obstruction for a K3 over any number field with the boundary from the 2-extension of the divisible geometric Brauer group by the torsion-free Picard lattice. Proposition 5.1 bounds the cokernel exponent by divisibility by δ₀ and its order by divisibility by δ₀^(22−ρ).",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -559517,11 +559517,11 @@
           {
             "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
             "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
-            "locator": "Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1"
+            "locator": "Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1"
           },
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Arithmetic transcendental quotient"
           }
         ],
@@ -559539,12 +559539,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Ranks and equality, (2)–(3)"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "lem:rank"
           }
         ]
@@ -559561,12 +559561,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Unequal depths at good primes and The finite factors"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "lem:flag and prop:gain"
           }
         ]
@@ -559583,12 +559583,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "The finitely many exceptional primes, (8)"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "lem:fixed"
           }
         ]
@@ -559605,12 +559605,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "From the geometric group to a product of local groups and Maximizing with a degree budget"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "lem:mertens and prop:conn"
           }
         ]
@@ -559627,12 +559627,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Which components can fix a large subgroup?"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "lem:sign and prop:strict"
           }
         ]
@@ -559649,12 +559649,12 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Rank-one uniformity criterion"
           },
           {
             "path": "../unpublished/k3-brauer-growth/main.tex",
-            "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
             "locator": "cor:uniform"
           }
         ]
@@ -559662,7 +559662,7 @@
       {
         "id": "VERIFY-ARITH-K3-BRAUER-GROWTH",
         "title": "Review the sharp Brauer growth argument",
-        "scope": "Independently review the equality cases, the Cayley counts including 2, the simultaneous determinant action and the split-prime product with the two-prime adjustment of the degree.",
+        "scope": "Independently review the equality cases, Cayley counts including 2, simultaneous determinant, split-prime product, degree approximation, arithmetic support, invariant lifts, attainment and Fermat quartic constants.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -559671,13 +559671,13 @@
         "sources": [
           {
             "path": "arithmetic/K3_BRAUER_GROWTH.md",
-            "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
             "locator": "Review scope"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the proof at each residue and flag layer, then the absolute Hodge argument for all components and the limiting constants in (9)–(10)."
+        "next_action": "Check the residue and flag layers, component action, both degree bounds, the joint image on lifts in (13) and the Gaussian Frobenius and dyadic calculations in (14)."
       },
       {
         "id": "EXT-K3-STEINBERG-B10",
@@ -585946,6 +585946,46 @@
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
             "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Corollary (Simultaneous supported orbits)."
+          }
+        ]
+      },
+      {
+        "id": "EXT-K3-BRAUER-FERMAT",
+        "title": "Fermat quartic transcendental lattice, Picard action and Frobenius",
+        "scope": "Gvirtz–Skorobogatov v2, Lemma 3.1, (21)–(24), p. 24 and Proposition 3.2. The Fermat quartic has T=⟨8⟩⊕⟨8⟩ with Gaussian action. The Picard action is trivial over Q(μ₈). At a prime of Q(i) away from 2ℓ, Frobenius acts on T_ℓ by the primary Gaussian generator divided by its conjugate.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/gvirtz-skorobogatov-1905.11869v2.pdf",
+            "sha256": "6ed7de81e73127563bcc40532f3d5b6b2c7271259c7e479d46bb045df3488c68",
+            "locator": "Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-K3-BRAUER-GROWTH-FERMAT",
+        "title": "Both growth constants for the Fermat quartic over Q(μ₈)",
+        "scope": "For the Fermat quartic over K=Q(μ₈) the arithmetic image is 8 times the fixed subgroup for every finite L/K. The arithmetic maximum equals the geometric maximum divided by 64 at every D≥1. Its leading constant at D² log log D is (π e^γ/8) times the product of 1−p^(−2) over primes p≡3 mod 4.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/K3_BRAUER_GROWTH.md",
+            "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+            "locator": "Sharpness on the Fermat quartic"
+          },
+          {
+            "path": "../unpublished/k3-brauer-growth/main.tex",
+            "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
+            "locator": "Sharpness on the Fermat quartic, eq:fermat"
           }
         ]
       }
@@ -879086,7 +879126,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Bounded ground-field degree, duality and application of the two uniform bounds"
         }
       },
@@ -879319,7 +879359,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Unequal depths at good primes, (6)–(7) and The finite factors"
         }
       },
@@ -879333,7 +879373,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "The finitely many exceptional primes, (8)"
         }
       },
@@ -879351,7 +879391,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Equations (4)–(5), (9) and the two-prime lower bound"
         }
       },
@@ -879370,7 +879410,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Cost outside the Mumford–Tate group, proof of the strict exponent"
         }
       },
@@ -879385,7 +879425,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Fixed-surface growth, (1) and (10)"
         }
       },
@@ -879393,15 +879433,19 @@
         "id": "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT",
         "premises": [
           "ARITH-K3-BRAUER-GROWTH",
-          "EXT-K3-BRAUER-COKERNEL"
+          "EXT-K3-BRAUER-COKERNEL",
+          "ARITH-K3-BRAUER-GROWTH-FLAGS",
+          "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+          "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+          "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
         ],
         "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
-          "locator": "Arithmetic transcendental quotient"
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+          "locator": "Arithmetic transcendental quotient (11)–(13), support normalization, invariant lifts and attainment"
         }
       },
       {
@@ -879418,7 +879462,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Rank-one uniformity criterion"
         }
       },
@@ -901381,6 +901425,23 @@
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
           "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "locator": "Corollary (Simultaneous supported orbits)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-K3-BRAUER-GROWTH-FERMAT",
+        "premises": [
+          "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "ARITH-K3-BRAUER-GROWTH",
+          "EXT-K3-BRAUER-FERMAT",
+          "EXT-K3-BRAUER-MERTENS"
+        ],
+        "conclusion": "ARITH-K3-BRAUER-GROWTH-FERMAT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/K3_BRAUER_GROWTH.md",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+          "locator": "Sharpness on the Fermat quartic, fixed kernel and (14)"
         }
       }
     ],
@@ -1042977,11 +1043038,12 @@
           "uses": [
             {
               "path": "arithmetic/K3_BRAUER_GROWTH.md",
-              "locator": "Maximizing with a degree budget, (9)",
+              "locator": "Maximizing with a degree budget (9) and Sharpness on the Fermat quartic (14)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-K3-BRAUER-MERTENS",
-                "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+                "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+                "ARITH-K3-BRAUER-GROWTH-FERMAT"
               ]
             },
             {
@@ -1042996,20 +1043058,21 @@
             },
             {
               "path": "../unpublished/k3-brauer-growth/main.tex",
-              "locator": "bibitem GL — Theorem 1 (B1)–(B2) and §2.4",
+              "locator": "bibitem GL — Theorem 1 (B1)–(B2), (C1)–(C2) and (1), proofs in §§2.4–2.6",
               "role": "mathematical_input",
               "nodes": [
-                "EXT-K3-BRAUER-MERTENS"
+                "EXT-K3-BRAUER-MERTENS",
+                "ARITH-K3-BRAUER-GROWTH-FERMAT"
               ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the partial summation formula and vanishing error for prime ideal norms in a fixed field of degree at least two. The application uses the CM field, counting an inert norm squared.",
+          "verification_basis": "Checked the partial summation formula and vanishing error for prime ideal norms in a fixed field of degree at least two. The application uses the CM field, counting an inert norm squared. For the Fermat quartic, checked the inverse product over Q(i), the residue π/4 and removal of the ramified and inert factors.",
           "local_sources": [
             {
               "path": "arithmetic/sources/garcia-lee-2007.10313v4.pdf",
               "sha256": "cd91d1a695fd152cf36ecd3d10f817fa95dd69449a80aca8cb71710bbaaf9e2e",
-              "locator": "Theorem 1 (B1)–(B2), proof in §2.4"
+              "locator": "Theorem 1 (B1)–(B2), (C1)–(C2) and (1), proofs in §§2.4–2.6"
             }
           ]
         },
@@ -1043034,20 +1043097,21 @@
             },
             {
               "path": "../unpublished/k3-brauer-growth/main.tex",
-              "locator": "bibitem CTS — Proposition 5.1",
+              "locator": "bibitem CTS — Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1",
               "role": "mathematical_input",
               "nodes": [
-                "EXT-K3-BRAUER-COKERNEL"
+                "EXT-K3-BRAUER-COKERNEL",
+                "ARITH-K3-BRAUER-GROWTH-DESCENT"
               ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the discriminant obstruction, the surface specialization with torsion-free Picard lattice and the number-field hypothesis on H³. The geometric discriminant group is unchanged under finite extension.",
+          "verification_basis": "Checked the number-field hypothesis on H³, the identification of the differential via the 2-extension for divisible geometric Brauer classes, and the index and exponent bounds for a surface with torsion-free geometric Picard lattice. The discriminant group stays fixed.",
           "local_sources": [
             {
               "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
               "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
-              "locator": "Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1"
+              "locator": "Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1"
             }
           ]
         },
@@ -1061677,6 +1061741,46 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-K3-GROWTH-GS",
+          "title": "Cohomology and the Brauer groups of diagonal surfaces",
+          "citation": "Damián Gvirtz and Alexei N. Skorobogatov, Duke Math. J. 171 (2022), 1299–1347. Numbering from arXiv:1905.11869v2.",
+          "urls": [
+            "https://arxiv.org/abs/1905.11869v2",
+            "https://arxiv.org/pdf/1905.11869v2",
+            "https://doi.org/10.1215/00127094-2021-0029"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "locator": "Sharpness on the Fermat quartic",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-FERMAT",
+                "ARITH-K3-BRAUER-GROWTH-FERMAT"
+              ]
+            },
+            {
+              "path": "../unpublished/k3-brauer-growth/main.tex",
+              "locator": "bibitem GS — Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-K3-BRAUER-FERMAT",
+                "ARITH-K3-BRAUER-GROWTH-FERMAT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the lattice calculation, trivial Picard action and unramified Frobenius formula. The joint image over Q(μ₈) and the optimization over degree budgets are deduced in the proof.",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/gvirtz-skorobogatov-1905.11869v2.pdf",
+              "sha256": "6ed7de81e73127563bcc40532f3d5b6b2c7271259c7e479d46bb045df3488c68",
+              "locator": "Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1062339,8 +1062443,8 @@
         },
         {
           "path": "../unpublished/k3-brauer-growth/main.tex",
-          "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
-          "bibitems": 11
+          "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
+          "bibitems": 12
         }
       ],
       "metadata_sources": [
@@ -1073203,7 +1073307,7 @@
             },
             {
               "path": "arithmetic/K3_BRAUER_GROWTH.md",
-              "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+              "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
               "locator": "Ranks and equality, (6)–(9)"
             }
           ],
@@ -1074925,6 +1075029,48 @@
               "locator": "N1–N3, (4)–(17)"
             }
           ]
+        },
+        {
+          "id": "K3-BRAUER-ARITHMETIC-CONSTANT",
+          "title": "From the descent obstruction to the arithmetic leading term",
+          "relation": "classical_method",
+          "nodes": [
+            "ARITH-K3-BRAUER-GROWTH-DESCENT",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
+          ],
+          "references": [
+            {
+              "paper_id": "REF-K3-GROWTH-CT-SK",
+              "locator": "Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1",
+              "statement": "Over a number field the K3 obstruction is a connecting map for a 2-extension and the cokernel is killed by the geometric discriminant exponent."
+            },
+            {
+              "paper_id": "REF-K3-GROWTH-GS",
+              "locator": "Corollary 1.5, Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5",
+              "statement": "The discriminant sequences give the descent obstruction. On the Fermat quartic the first sequence is multiplication by 8 on the geometric Brauer group and the transcendental action is given by Gaussian Frobenius ratios."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/sources/colliot-thelene-skorobogatov-1106.6312v2.pdf",
+              "sha256": "54839133e22bcc3e70ffca277d5ddda0ecfba09d64b08f313983dbee46a49af3",
+              "locator": "Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1"
+            },
+            {
+              "path": "arithmetic/sources/gvirtz-skorobogatov-1905.11869v2.pdf",
+              "sha256": "6ed7de81e73127563bcc40532f3d5b6b2c7271259c7e479d46bb045df3488c68",
+              "locator": "Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5"
+            },
+            {
+              "path": "arithmetic/K3_BRAUER_GROWTH.md",
+              "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
+              "locator": "Arithmetic transcendental quotient (11)–(14)"
+            }
+          ],
+          "inspection_scope": "Compared the number-field obstruction and its factorization, the integral Fermat lattice, the Picard action and the Frobenius convention.",
+          "application": "Use the exponent bound off the exceptional set and retain the actual invariant lifts there. On the Fermat quartic the kernel is fixed over Q(μ₈).",
+          "novelty_limit": "The obstruction and lattice descriptions are imported. The degree optimization requires the support normalization and simultaneous approximation. No priority claim.",
+          "remaining_obligation": "Independent review of the lift maximum and the Gaussian approximation over Q(μ₈)."
         }
       ]
     },
@@ -1081141,14 +1081287,16 @@
             "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
             "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
             "ARITH-K3-BRAUER-GROWTH-CONNECTED",
-            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [
             "EXT-ARITH-K3-KUMMER-DUALITY",
             "EXT-K3-ABSOLUTE-HODGE",
             "EXT-K3-BRAUER-MT",
             "EXT-K3-BRAUER-MERTENS",
-            "EXT-K3-BRAUER-COKERNEL"
+            "EXT-K3-BRAUER-COKERNEL",
+            "EXT-K3-BRAUER-FERMAT"
           ],
           "gaps": [
             "VERIFY-ARITH-K3-BRAUER-GROWTH"
@@ -1081165,10 +1081313,10 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "cor:descent",
-              "kind": "corollary",
-              "line": 117,
-              "title": "cor:descent",
+              "locator": "th:descent",
+              "kind": "theorem",
+              "line": 118,
+              "title": "th:descent",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-DESCENT"
               ],
@@ -1081177,7 +1081325,7 @@
             {
               "locator": "lem:rank",
               "kind": "lemma",
-              "line": 341,
+              "line": 352,
               "title": "lem:rank",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-RANKS"
@@ -1081187,7 +1081335,7 @@
             {
               "locator": "lem:flag",
               "kind": "lemma",
-              "line": 393,
+              "line": 404,
               "title": "lem:flag",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-FLAGS"
@@ -1081197,7 +1081345,7 @@
             {
               "locator": "prop:gain",
               "kind": "proposition",
-              "line": 510,
+              "line": 521,
               "title": "prop:gain",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-FLAGS"
@@ -1081207,7 +1081355,7 @@
             {
               "locator": "lem:sign",
               "kind": "lemma",
-              "line": 547,
+              "line": 558,
               "title": "lem:sign",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
@@ -1081217,7 +1081365,7 @@
             {
               "locator": "lem:fixed",
               "kind": "lemma",
-              "line": 615,
+              "line": 626,
               "title": "lem:fixed",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME"
@@ -1081227,7 +1081375,7 @@
             {
               "locator": "prop:strict",
               "kind": "proposition",
-              "line": 688,
+              "line": 699,
               "title": "prop:strict",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
@@ -1081237,7 +1081385,7 @@
             {
               "locator": "lem:mertens",
               "kind": "lemma",
-              "line": 725,
+              "line": 736,
               "title": "lem:mertens",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-CONNECTED"
@@ -1081247,7 +1081395,7 @@
             {
               "locator": "prop:conn",
               "kind": "proposition",
-              "line": 753,
+              "line": 764,
               "title": "prop:conn",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-CONNECTED"
@@ -1081257,7 +1081405,7 @@
             {
               "locator": "cor:uniform",
               "kind": "corollary",
-              "line": 866,
+              "line": 1118,
               "title": "cor:uniform",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
@@ -1081266,8 +1081414,8 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Fixed-surface geometric equivalent and eventual containment, with the arithmetic order and a conditional rank-one uniformity criterion.",
-          "sha256": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
+          "explanation": "Geometric and arithmetic leading constants, field containment, the Fermat quartic and rank-one uniformity.",
+          "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
           "unmapped_statements": []
         },
         {
@@ -1081275,14 +1081423,15 @@
           "claims": [
             "ARITH-K3-BRAUER-GROWTH",
             "ARITH-K3-BRAUER-GROWTH-DESCENT",
-            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Typeset draft of the fixed-surface growth theorem and its corollaries.",
-          "sha256": "7a482faeef05b9459d30987d12076d407914ccbdc171335753b1a70244c336da",
+          "explanation": "Typeset fixed-surface equivalents, sharp Fermat example and rank-one criterion.",
+          "sha256": "9c04488bb40a347d677bd51ea3bb299fba61480515f008d0aa422a3d574ed900",
           "unmapped_statements": []
         },
         {
@@ -1081290,14 +1081439,15 @@
           "claims": [
             "ARITH-K3-BRAUER-GROWTH",
             "ARITH-K3-BRAUER-GROWTH-DESCENT",
-            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Scope, proof sources, build instructions and outstanding review for the fixed-surface paper.",
-          "sha256": "aa69a979b644ff585614a0277bcaa762be004cef8e8abc49d95d95604053527c",
+          "sha256": "ef70a4217e5a62f2526f164f1092812c094a33d763ca5f2683db9a3e8fee53e7",
           "unmapped_statements": []
         },
         {
@@ -1081305,14 +1081455,15 @@
           "claims": [
             "ARITH-K3-BRAUER-GROWTH",
             "ARITH-K3-BRAUER-GROWTH-DESCENT",
-            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+            "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Draft metadata, source checks, reading record and build verification for the fixed-surface paper.",
-          "sha256": "7ca6c7f0c3ea590c40c9eccbfbfca72f4f4efbcbd52966d316644f83f24e7bc2",
+          "sha256": "e58d2b29420c7dc54834d30c64f6cc94611923553361a08c35150a53eb2a50e5",
           "unmapped_statements": []
         },
         {
@@ -1429396,7 +1429547,7 @@
         },
         {
           "path": "arithmetic/K3_BRAUER_GROWTH.md",
-          "sha256": "5658fb4575cd76037950b4642d0236d4c7f6aa03cb18f7d5569f2435ad792cd2",
+          "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "role": "proof",
           "claims": [
             "ARITH-K3-BRAUER-GROWTH-RANKS",
@@ -1429407,7 +1429558,8 @@
             "ARITH-K3-BRAUER-GROWTH",
             "ARITH-K3-BRAUER-GROWTH-DESCENT",
             "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
-            "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE"
+            "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [
             "EXT-ARITH-K3-KUMMER-DUALITY",
@@ -1429416,12 +1429568,13 @@
             "EXT-K3-BRAUER-MERTENS",
             "EXT-K3-BRAUER-COKERNEL",
             "ARITH-K3-UNIFORM-BRAUER",
-            "ARITH-K3-UNIFORM-IMAGE"
+            "ARITH-K3-UNIFORM-IMAGE",
+            "EXT-K3-BRAUER-FERMAT"
           ],
           "gaps": [
             "VERIFY-ARITH-K3-BRAUER-GROWTH"
           ],
-          "explanation": "Pointwise ranks, all prime powers, the leading term including the split-prime correction and the component field, descent and a separate uniformity criterion.",
+          "explanation": "Geometric and arithmetic leading constants, field containment, the Fermat quartic and rank-one uniformity.",
           "statements": [
             {
               "locator": "Theorem (Fixed-surface growth).",
@@ -1429436,7 +1429589,7 @@
             {
               "locator": "Proposition (Ranks and equality).",
               "kind": "proposition",
-              "line": 83,
+              "line": 85,
               "title": "Proposition (Ranks and equality).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-RANKS"
@@ -1429446,7 +1429599,7 @@
             {
               "locator": "Lemma (Cost of a flag).",
               "kind": "lemma",
-              "line": 181,
+              "line": 183,
               "title": "Lemma (Cost of a flag).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-FLAGS"
@@ -1429456,7 +1429609,7 @@
             {
               "locator": "Lemma (Integral cost at a fixed prime).",
               "kind": "lemma",
-              "line": 311,
+              "line": 313,
               "title": "Lemma (Integral cost at a fixed prime).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME"
@@ -1429466,7 +1429619,7 @@
             {
               "locator": "Proposition (Cost outside the Mumford–Tate group).",
               "kind": "proposition",
-              "line": 442,
+              "line": 445,
               "title": "Proposition (Cost outside the Mumford–Tate group).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-COMPONENTS"
@@ -1429474,10 +1429627,10 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary (Arithmetic transcendental quotient).",
-              "kind": "corollary",
-              "line": 521,
-              "title": "Corollary (Arithmetic transcendental quotient).",
+              "locator": "Theorem (Arithmetic transcendental quotient).",
+              "kind": "theorem",
+              "line": 524,
+              "title": "Theorem (Arithmetic transcendental quotient).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-DESCENT"
               ],
@@ -1429486,7 +1429639,7 @@
             {
               "locator": "Corollary (Rank-one uniformity criterion).",
               "kind": "corollary",
-              "line": 532,
+              "line": 785,
               "title": "Corollary (Rank-one uniformity criterion).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
@@ -1429496,7 +1429649,7 @@
             {
               "locator": "Corollary (Bounded ground-field degree).",
               "kind": "corollary",
-              "line": 560,
+              "line": 813,
               "title": "Corollary (Bounded ground-field degree).",
               "nodes": [
                 "ARITH-K3-BRAUER-GROWTH-BOUNDED-BASE"
@@ -1429726,7 +1429879,8 @@
           "role": "reference",
           "claims": [
             "EXT-K3-BRAUER-MERTENS",
-            "ARITH-K3-BRAUER-GROWTH-CONNECTED"
+            "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
           ],
           "dependencies": [],
           "gaps": [
@@ -1429747,7 +1429901,7 @@
           "gaps": [
             "VERIFY-ARITH-K3-BRAUER-GROWTH"
           ],
-          "explanation": "Jean-Louis Colliot-Thélène and Alexei N. Skorobogatov, arXiv:1106.6312v2. Proposition 5.1, Theorem 4.2(ii) and Proposition 4.1. Used for the fixed-surface argument.",
+          "explanation": "Colliot-Thélène–Skorobogatov v2, Proposition 1.3(ii), (11), Corollary 3.4, Proposition 4.1, Theorem 4.2(ii) and Proposition 5.1. Descent criterion and uniform index bound.",
           "statements": []
         },
         {
@@ -1453921,6 +1454075,21 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/sources/gvirtz-skorobogatov-1905.11869v2.pdf",
+          "sha256": "6ed7de81e73127563bcc40532f3d5b6b2c7271259c7e479d46bb045df3488c68",
+          "role": "reference",
+          "claims": [
+            "EXT-K3-BRAUER-FERMAT",
+            "ARITH-K3-BRAUER-GROWTH-FERMAT"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-K3-BRAUER-GROWTH"
+          ],
+          "explanation": "Gvirtz–Skorobogatov v2, Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5. Inputs to the Fermat quartic example.",
+          "statements": []
         }
       ]
     },
@@ -1471268,13 +1471437,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of th:main; reference prop:strict at line 836",
+          "locator": "proof of th:main; reference prop:strict at line 847",
           "conclusion": "ARITH-K3-BRAUER-GROWTH",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "prop:strict",
-          "proof_locator": "proof of th:main beginning at ../unpublished/k3-brauer-growth/main.tex:834",
+          "proof_locator": "proof of th:main beginning at ../unpublished/k3-brauer-growth/main.tex:845",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH"
           ]
@@ -1471282,13 +1471451,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of th:main; reference prop:conn at line 843",
+          "locator": "proof of th:main; reference prop:conn at line 854",
           "conclusion": "ARITH-K3-BRAUER-GROWTH",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "prop:conn",
-          "proof_locator": "proof of th:main beginning at ../unpublished/k3-brauer-growth/main.tex:834",
+          "proof_locator": "proof of th:main beginning at ../unpublished/k3-brauer-growth/main.tex:845",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH"
           ]
@@ -1471296,13 +1471465,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of prop:strict; reference lem:fixed at line 701",
+          "locator": "proof of prop:strict; reference lem:fixed at line 712",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "lem:fixed",
-          "proof_locator": "proof of prop:strict beginning at ../unpublished/k3-brauer-growth/main.tex:694",
+          "proof_locator": "proof of prop:strict beginning at ../unpublished/k3-brauer-growth/main.tex:705",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-COMPONENTS"
           ]
@@ -1471310,13 +1471479,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of prop:strict; reference lem:rank at line 696",
+          "locator": "proof of prop:strict; reference lem:rank at line 707",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-RANKS",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "lem:rank",
-          "proof_locator": "proof of prop:strict beginning at ../unpublished/k3-brauer-growth/main.tex:694",
+          "proof_locator": "proof of prop:strict beginning at ../unpublished/k3-brauer-growth/main.tex:705",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-COMPONENTS"
           ]
@@ -1471324,13 +1471493,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of prop:conn; reference prop:gain at line 769",
+          "locator": "proof of prop:conn; reference prop:gain at line 780",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-FLAGS",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "prop:gain",
-          "proof_locator": "proof of prop:conn beginning at ../unpublished/k3-brauer-growth/main.tex:759",
+          "proof_locator": "proof of prop:conn beginning at ../unpublished/k3-brauer-growth/main.tex:770",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-CONNECTED"
           ]
@@ -1471338,13 +1471507,97 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of lem:fixed; reference lem:rank at line 672",
+          "locator": "proof of th:descent; reference th:main at line 901",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "th:main",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:892",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of th:descent; reference prop:strict at line 939",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH-COMPONENTS",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "prop:strict",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:892",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of th:descent; reference lem:mertens at line 923",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "lem:mertens",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:892",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of th:descent; reference prop:conn at line 895",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "prop:conn",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:892",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of th:descent; reference prop:conn at line 912",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH-CONNECTED",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "prop:conn",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:892",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of th:descent; reference lem:fixed at line 1023",
+          "conclusion": "ARITH-K3-BRAUER-GROWTH-DESCENT",
+          "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
+          "dependency": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
+          "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
+          "reference": "lem:fixed",
+          "proof_locator": "proof of th:descent beginning at ../unpublished/k3-brauer-growth/main.tex:1004",
+          "routes": [
+            "RULE-ARITH-K3-BRAUER-GROWTH-DESCENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
+          "source_path": "../unpublished/k3-brauer-growth/main.tex",
+          "locator": "proof of lem:fixed; reference lem:rank at line 683",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-RANKS",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "lem:rank",
-          "proof_locator": "proof of lem:fixed beginning at ../unpublished/k3-brauer-growth/main.tex:624",
+          "proof_locator": "proof of lem:fixed beginning at ../unpublished/k3-brauer-growth/main.tex:635",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-FIXED-PRIME"
           ]
@@ -1471352,13 +1471605,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of prop:gain; reference lem:rank at line 521",
+          "locator": "proof of prop:gain; reference lem:rank at line 532",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-FLAGS",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-RANKS",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "lem:rank",
-          "proof_locator": "proof of prop:gain beginning at ../unpublished/k3-brauer-growth/main.tex:520",
+          "proof_locator": "proof of prop:gain beginning at ../unpublished/k3-brauer-growth/main.tex:531",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-FLAGS"
           ]
@@ -1471366,13 +1471619,13 @@
         {
           "entrypoint": "../unpublished/k3-brauer-growth/main.tex",
           "source_path": "../unpublished/k3-brauer-growth/main.tex",
-          "locator": "proof of cor:uniform; reference lem:fixed at line 893",
+          "locator": "proof of cor:uniform; reference lem:fixed at line 1145",
           "conclusion": "ARITH-K3-BRAUER-GROWTH-UNIFORMITY",
           "conclusion_path": "../unpublished/k3-brauer-growth/main.tex",
           "dependency": "ARITH-K3-BRAUER-GROWTH-FIXED-PRIME",
           "dependency_path": "../unpublished/k3-brauer-growth/main.tex",
           "reference": "lem:fixed",
-          "proof_locator": "proof of cor:uniform beginning at ../unpublished/k3-brauer-growth/main.tex:875",
+          "proof_locator": "proof of cor:uniform beginning at ../unpublished/k3-brauer-growth/main.tex:1127",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
           ]

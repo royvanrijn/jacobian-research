@@ -45,7 +45,9 @@ cost separately at every torsion depth. Equality at a positive depth
 requires whole factors. The exact orders of the finite groups on the
 first layer determine whether these equality cases yield a logarithmic
 gain. The last step accounts for the Galois action outside the connected
-group and gives the constant in (10).
+group and gives the constant in (10). For the arithmetic quotient,
+(11)–(13) below give the same asymptotic with a possibly smaller
+constant. The two constants can differ by a factor of 64.
 
 [Le Fourn–Lombardo–Zywina, v2](sources/le-fourn-lombardo-zywina-2208.02345v2.pdf)
 define the pointwise stabilizer slope in §1.1. Their Proposition 3.5
@@ -416,10 +418,11 @@ The ratio of size to cost raised to \(\beta\) gains exactly \(A(y)\),
 and \(\log y\sim\log\log D\).
 
 To spend the remaining budget, reserve two good places \(v_1,v_2\)
-over distinct rational primes. In the unitary case take split places,
-already selected for large \(D\). In the orthogonal case choose the
-two norms sufficiently large that inserting either missing block at
-level one reduces the ratio by arbitrarily little. Each subsequent
+over distinct rational primes with \(a_{v_i}<1\), already selected
+for large \(D\). In the orthogonal case all good places work. Indeed
+even in nonsplit dimension \(2s\ge4\) the first two factors satisfy
+\((1+q^{-s})(1-q^{-2})\le1-q^{-4}\). In the unitary case use split
+places. Each subsequent
 depth step multiplies cost by \(q_{v_i}^d\) at unchanged ratio.
 Their logarithms \(a=d\log q_{v_1}, b=d\log q_{v_2}\) have irrational
 ratio. For any fixed \(\epsilon>0\), finitely many nonnegative multiples
@@ -519,16 +522,266 @@ and any smaller exponent fails for some positive \(\varepsilon\).
 
 ## Descent and uniformity
 
-**Corollary (Arithmetic transcendental quotient).**
+**Theorem (Arithmetic transcendental quotient).**
 
-Replacing \(B^{G_L}\) by \(\operatorname{Br}(X_L)/\operatorname{Br}_1(X_L)\)
-gives the same \(\beta\) and the same two-sided order
-\(D^\beta(\log\log D)^\eta\) for its maximum. Indeed the latter group
-injects into the former with index dividing
-\(\delta_0^t\), where \(\delta_0=\exp(N^\vee/N)\).
-[Colliot-Thélène–Skorobogatov, v2, Proposition 5.1](sources/colliot-thelene-skorobogatov-1106.6312v2.pdf)
-applies over every number field \(L\). The geometric lattice stays fixed.
-This comparison does not identify a leading constant for the quotient.
+Write \(\mathcal A(L)\) for the image of \(\operatorname{Br}(X_L)\) in
+\(B\), isomorphic to \(\operatorname{Br}(X_L)/\operatorname{Br}_1(X_L)\),
+and put \(A_K(D)=\max_{[L:K]\le D}|\mathcal A(L)|\). Then
+\[
+ A_K(D)\sim C^{\rm ar}_{X/K}D^\beta(\log\log D)^\eta,\qquad
+ C^{\rm ar}_{X/K}=h^{-\beta}C^{\rm ar}_S A_* .                       \tag{11}
+\]
+Every maximizing field contains \(K^0\) for all sufficiently large \(D\).
+For \(\delta_0=\exp(N^\vee/N)\) the ratio of the arithmetic to the
+geometric constant lies in \([\delta_0^{-t},1]\). Its \(b\)-th power
+is rational, where \(b\) is the denominator of \(\beta\).
+
+By [Colliot-Thélène–Skorobogatov, v2, Proposition 5.1](sources/colliot-thelene-skorobogatov-1106.6312v2.pdf#page=26),
+\(B^{G_L}/\mathcal A(L)\) has exponent dividing \(\delta_0\) and
+order dividing \(\delta_0^t\). Their cohomological injectivity hypothesis
+holds over every number field \(L\), and the geometric lattice stays
+the same. This gives \(\delta_0^{-t}M_K(D)\le A_K(D)\le M_K(D)\)
+for every \(D\). Include all prime divisors of \(\delta_0\) in \(S\).
+At each prime outside \(S\), every invariant primary class descends.
+
+### Normalizing the gains already used
+
+For a finite subgroup \(H\subset B\) put
+\[
+  \mathcal P(H)=\{\ell\notin S:H_\ell\ne0\},\qquad
+  g_\ell=\prod_{v\mid\ell}\max(1,a_v^{-\beta}).
+\]
+Define
+\[
+ C^{\rm ar}_S=\sup_{\substack{L/K^0\ \mathrm{finite}\\H\subset\mathcal A(L)}}
+    \frac{|H|}{[L:K^0]^\beta\prod_{\ell\in\mathcal P(H)}g_\ell}.
+\tag{12}
+\]
+We charge the full gain at a rational prime even if \(H\) uses only
+part of one block above it. This lets us omit that prime altogether
+when extending \(L\).
+
+The trivial subgroup over \(K^0\) gives \(C^{\rm ar}_S\ge1\).
+Since \(I_{\Gamma^0}(H)\le[L:K^0]\), the index factorization in
+(5) and the good-prime estimate (7) give
+\(C^{\rm ar}_S\le C_S\). For \([L:K^0]\le D\) we have
+\[
+ \sum_{\ell\in\mathcal P(H)}\ \sum_{v\mid\ell}\log q_v
+ \le [F:\mathbb Q]\log|H|\ll_{X/K}\log D
+\]
+by (1), since each such \(\ell\) divides \(|H|\).
+Only \(O(\log D/\log\log D)\) of these places have \(q_v>\log D\),
+each contributing \(O(1/\log D)\) to the logarithm of the product.
+Taking \(H=\mathcal A(L)\) in (12) therefore gives
+\[
+ A_{K^0}(D)\le(1+o(1))C^{\rm ar}_S D^\beta A(\log D).
+\]
+
+Conversely fix a pair \(L,H\) with ratio at least
+\(e^{-\varepsilon}C^{\rm ar}_S\). Set \(D'=D/[L:K^0]\) and
+\(y=\log D'/(\log\log D')^2\). Use the lower construction in
+the degree argument following (9) with budget \(D'\), trivial exceptional
+subgroup and all primes in \(\mathcal P(H)\) omitted. Write \(U\)
+for the new subgroup and \(L_U/K^0\) for its pointwise fixing field.
+For all sufficiently large \(D\),
+\[
+ e^{-\varepsilon}D'\le [L_U:K^0]\le D',\qquad
+ \frac{|U|}{[L_U:K^0]^\beta}
+       =\frac{A(y)}{\prod_{\ell\in\mathcal P(H)}g_\ell}.
+\]
+Indeed every omitted favorable place eventually lies below the cutoff,
+and two favorable places over distinct remaining primes still suffice
+for the depth adjustment.
+
+Restriction preserves \(H\) inside \(B\), and \(U\) descends over
+\(L_U\) by the choice of \(S\). Their orders are coprime. Thus
+\[
+ H\oplus U\subset\mathcal A(LL_U),\qquad
+ [LL_U:K^0]\le[L:K^0][L_U:K^0]\le D.
+\]
+Only the product of the degrees needs to approach \(D\). Any overlap
+between the fields can only reduce the degree required. Multiplying
+the two size bounds cancels the omitted gains and gives
+\[
+ A_{K^0}(D)\ge e^{-(1+\beta)\varepsilon} C^{\rm ar}_S D^\beta A(y).
+\]
+With \(L,H\) fixed, \(\log y\sim\log\log D\). Take the lower limit
+and then let \(\varepsilon\) tend to zero. This proves the asymptotic
+over \(K^0\). The component estimate gives the same strict
+power loss as before for fields missing \(K^0\), since their arithmetic
+images lie in their geometric invariants. Hence eventually
+\(A_K(D)=A_{K^0}(D/h)\), proving (11).
+
+### An attained maximum at the exceptional primes
+
+We can eliminate the varying fields from (12). Write
+\[
+ Y_\ell=H^2_{\text{ét}}(X_{\bar K},\mathbb Z_\ell(1))
+       \otimes_{\mathbb Z_\ell}(\mathbb Q_\ell/\mathbb Z_\ell),\qquad
+ Y=\bigoplus_\ell Y_\ell,\qquad Y_S=\bigoplus_{\ell\in S}Y_\ell .
+\]
+By (4) we have an exact sequence
+\(0\to N\otimes(\mathbb Q/\mathbb Z)\to Y\xrightarrow{\pi}B\to0\).
+The criterion we need is
+\[
+                   \mathcal A(L)=\pi(Y^{G_L}).
+\]
+Indeed, \(\mathcal A(L)\) is the kernel of the Hochschild–Serre
+differential \(d_2^{0,2}:B^{G_L}\to H^2(L,N)\)
+by [Proposition 1.3(ii)](sources/colliot-thelene-skorobogatov-1106.6312v2.pdf#page=10). The geometric Picard group equals
+the torsion-free \(N\), geometric units are constant and the possible
+further obstruction vanishes since \(H^3(L,\bar K^\times)=0\).
+As \(B\) is divisible by (4), [Corollary 3.4 with (11) of the same paper](sources/colliot-thelene-skorobogatov-1106.6312v2.pdf#page=19)
+identifies this differential up to sign with the composite
+\[
+ B^{G_L}\longrightarrow H^1(L,N\otimes(\mathbb Q/\mathbb Z))
+               \longrightarrow H^2(L,N)
+\]
+of the connecting maps for the above sequence and for
+\(0\to N\to N\otimes\mathbb Q\to N\otimes(\mathbb Q/\mathbb Z)\to0\).
+The second map is an isomorphism by averaging over finite quotients
+on the discrete rational module \(N\otimes\mathbb Q\). Exactness at
+\(B^{G_L}\) gives the lift criterion, allowing lifts of larger order.
+
+Let \(\Delta\) be the finite image of \(G_{K^0}\) on \(N\).
+The joint image on \(N\) and \(B\) is open in \(\Delta\times P\)
+since it is closed, projects onto the open subgroup \(\Gamma^0\)
+and \(\Delta\) is finite. Enlarge \(S\) so the joint image is
+\[
+             \Omega_S\times\prod_{\ell\notin S}P_\ell,\qquad
+             \Omega_S\subset\Delta\times\prod_{\ell\in S}P_\ell .
+\]
+Use this \(S\) in both constant formulas. The action on \(Y_S\)
+factors through \(\Omega_S\). Indeed the actions on \(N\) and on the
+dual transcendental lattices determine the action on rational
+cohomology, hence on the original integral cohomology lattice.
+We claim that
+\[
+ C^{\rm ar}_S=\max_{U\subset Y_S\ \mathrm{finite}}
+           \frac{|\pi U|}{I_{\Omega_S}(U)^\beta}.
+\tag{13}
+\]
+For each \(U\), its pointwise fixing field over \(K^0\) gives a pair
+in (12) with \(H=\pi U\) by the lift criterion.
+Conversely, for any pair in (12), lift generators of \(H_S\)
+to fixed elements of \(Y_S\) using the lift criterion and primary
+decomposition. They generate a finite subgroup \(U\) with \(\pi U=H_S\).
+The product description of the joint image gives
+\[
+ [L:K^0]\ge I_{\Omega_S}(U)
+               \prod_{\ell\in\mathcal P(H)} I_{P_\ell}(H_\ell).
+\]
+Now (7) gives the reverse inequality for the suprema.
+
+For the geometric supremum in (9) take \(U\) in the
+\(S\)-primary part of \(B\) and use \(\pi=1\). In either problem
+the ambient group \(R=\Omega_S\) or \(\Gamma_S\) contains an open
+subgroup \(J=\prod_{\ell\in S}J_\ell\) with each \(J_\ell\) a deep
+principal congruence subgroup of \(P_\ell\). In \(\Omega_S\) take
+the identity on \(N\). The quotient
+\[
+ \frac{I_R(U)}{I_J(U)}
+    =\frac{[R:J]}{[R_{(U)}:R_{(U)}\cap J]}
+\]
+takes only finitely many values, as the denominator is at most
+\([R:J]\). Each \(J_\ell\) acts trivially on the other primary parts,
+so for \(J\) the ratio factors into
+\[
+           \frac{|\pi U_\ell|}{I_{J_\ell}(U_\ell)^\beta}
+                  \in \ell^{(1/b)\mathbb Z}\qquad(\ell\in S),
+\]
+since \(J_\ell\) is pro-\(\ell\) and \(b\) is the denominator of \(\beta\).
+Fixing \(U_\ell\) fixes its image, so (8) and
+finite index bound each factor above. Whenever the original ratio
+is at least one, all factors are therefore bounded away from zero
+as well. Each lies in a discrete set in that range. Only finitely
+many such ratios occur, and both problems admit the value one.
+Both maxima are attained, and their \(b\)-th powers are rational.
+The factor \(h^{-\beta}A_*\) cancels in the ratio of the two leading
+constants by (10) and (11).
+This gives no effective bound on the depths of the maximizing groups.
+
+### Sharpness on the Fermat quartic
+
+Let \(X\) be the surface \(\sum_{i=0}^3 x_i^4=0\) over
+\(K=\mathbb Q(\mu_8)\). Gvirtz and Skorobogatov
+[v2, Lemma 3.1, (21)–(24) and p. 24](sources/gvirtz-skorobogatov-1905.11869v2.pdf#page=22) give
+\(T=\langle8\rangle\oplus\langle8\rangle\) and trivial action on
+\(N\). For every finite \(L/K\), represent a fixed element of \(Y_\ell\)
+in rational cohomology and subtract its \(N\otimes\mathbb Q_\ell\) component.
+That component is fixed and its class maps to zero. The remaining
+class belongs to \((V\otimes\mathbb Q_\ell)/T_\ell\) by primitivity of
+\(T_\ell=T\otimes\mathbb Z_\ell\). Conversely fixed classes there give fixed
+lifts. Since \(T^\vee=\tfrac18 T\), the map to
+\((V\otimes\mathbb Q_\ell)/T_\ell^\vee\) becomes multiplication by 8 on
+\(B[\ell^\infty]\) after identifying the source by division by 8.
+Its kernel across the primes is \(B[8]\), fixed pointwise because
+\(T^\vee/T\simeq N^\vee/N\) equivariantly by unimodularity.
+Thus the lift criterion gives
+\[
+       \mathcal A(L)=8B^{G_L},\qquad
+       A_K(D)=M_K(D)/64\quad(D\ge1).
+\]
+Here \(t=2\) and \(\delta_0=8\), so the lower comparison is sharp.
+
+We can also evaluate both constants. With \(\gamma\) denoting
+Euler's constant, they are
+\[
+ C^{\rm ar}_{X/K}=\frac{\pi e^\gamma}{8}
+       \prod_{p\equiv3\bmod 4}(1-p^{-2}),\qquad
+ C_{X/K}=64 C^{\rm ar}_{X/K}.
+\tag{14}
+\]
+Indeed, put \(k=\mathbb Q(i)\) and \(\mathcal O_\ell=\mathbb Z[i]\otimes\mathbb Z_\ell\).
+Multiplying a coordinate by \(i\) gives the Gaussian action on
+\(T\simeq\mathbb Z[i]\) in their (22). Hence \(E=k\), \(m=1\)
+and \(G_K\) acts by norm-one units, so \(h=1\).
+We claim the image is the full product of the norm-one unit groups
+of \(\mathcal O_\ell\), subject only to \(u_2\equiv1\bmod 8\).
+The latter condition follows from the fixed kernel \(B[8]\).
+
+To see surjectivity, prescribe such units \(u_\ell\) at finitely many
+primes including 2. At odd primes write \(u=z/\bar z\) with \(z\)
+a local unit. Take \(z=1+u\) unless \(u\equiv-1\bmod\ell\), when
+\(z=i(1-u)\) works. In the split case the two coordinates are
+reciprocal, so the test applies to both. At 2 take \(z=(1+u)/2\),
+which is \(1\bmod4\). By the Chinese remainder theorem approximate
+these units arbitrarily closely by one \(a\in\mathbb Z[i]\) with
+\(a\equiv1\bmod4\). Factor \(a\) into primary Gaussian primes, those
+congruent to \(1\bmod(1+i)^3\). There is no residual unit, since \(a\)
+is itself primary and only the unit 1 is primary.
+For each prime factor \(\varpi\), choose a Frobenius element
+over \(k\) in the convention of [their Proposition 3.2](sources/gvirtz-skorobogatov-1905.11869v2.pdf#page=24).
+It acts by \(\varpi/\bar\varpi\) at all prescribed primes since
+\(a\) is a unit there. The product of these elements with multiplicity acts by
+\(a/\bar a\) and fixes \(\mu_8\), since \(a\bar a\equiv1\bmod8\).
+Inverting the Frobenius convention just inverts all these products
+and gives the same subgroup. Density and compactness prove the claim.
+
+At an odd prime, fixing a vector of exact order \(\ell^j\) forces
+\(u\equiv1\bmod\ell^j\). A primitive coordinate is a unit in the
+inert case, and in the split case one unit coordinate suffices.
+Thus the optimal local ratio for \(\beta=2\) is
+\((1-1/\ell)^{-2}\) at split primes and 1 at inert primes, by
+the full-level orders. At 2 the units in the image are precisely
+\[
+ u(r)=\frac{1+4ir}{1-4ir},\qquad r\in\mathbb Z_2,
+\]
+as follows by dividing the above \(z\) by its real part.
+The difference \(u(r)-u(s)\) is \(8(r-s)\) times a unit.
+Thus a unit fixing an element of exact order \(2^j\) fixes all
+of level \(j\), at index \(2^{\max(0,j-3)}\). The best ratio is 64,
+attained for every \(j\ge3\).
+Consequently (10) gives \(C_{X/K}\) as 64 times
+the limit of the product of split gains up to \(y\) divided by
+\(\log y\). The Dedekind zeta residue of \(k\) is \(\pi/4\)
+by the class number formula, since \(\mathbb Z[i]\) is Euclidean and has
+four units.
+In the inverse Mertens product [Garcia–Lee, (1) and Theorem 1 (C1)–(C2), §2.6](sources/garcia-lee-2007.10313v4.pdf#page=2)
+remove the ramified factor 2 and the inert factors
+\((1-p^{-2})^{-1}\) for \(p^2\le y\). This gives (14).
+
+## Uniformity
 
 **Corollary (Rank-one uniformity criterion).**
 
@@ -583,6 +836,7 @@ in (1). The fixed-surface proof uses neither family bound.
 
 This is an internal written argument. Independent review should test
 the component action on determinant tensors, the compactness argument
-for bad primes, equality in the split unitary calculation, and the
-passage from index to a leading constant. No numerical experiment,
+for bad primes, equality in the split unitary calculation and the
+two-prime approximation. For descent, check the support normalization
+in (12), invariant lifts, attainment in (13) and the Fermat example (14). No numerical experiment,
 formal verification, independent review or priority claim is used.

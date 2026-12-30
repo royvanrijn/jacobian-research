@@ -4,45 +4,48 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "For a fixed projective K3 surface over a number field, the maximum order of the Galois invariants of its geometric Brauer group over extensions of degree at most D is asymptotic to C D^{2/(m−1)} for totally real endomorphisms and C D^{2/m}(log log D)^{1/m} for CM endomorphisms. Here m is the dimension over the full Hodge endomorphism field. The arithmetic transcendental quotient has the same two-sided order.",
+  "summary": "For a fixed projective K3 surface over a number field, the maximum order of the Galois invariants of its geometric Brauer group over extensions of degree at most D is asymptotic to C D^{2/(m−1)} for totally real endomorphisms and C D^{2/m}(log log D)^{1/m} for CM endomorphisms. Here m is the dimension over the full Hodge endomorphism field. The arithmetic transcendental quotient has its own asymptotic equivalent with the same exponents. The ratio of leading constants is a quotient of attained exceptional maxima. It is 1/64 for the Fermat quartic over Q(μ₈).",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "k3-brauer-growth.pdf",
   "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=k3-brauer-growth -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "Fix a projective K3 surface over a number field. We determine the maximum\norder of the Galois invariants in its geometric Brauer group over extensions\nof degree at most \\(D\\). Let \\(m\\) be the dimension of the transcendental\nHodge structure over its full endomorphism field. The maximum is asymptotic\nto \\(C D^{2/(m-1)}\\) if this field is totally real and to\n\\(C D^{2/m}(\\log\\log D)^{1/m}\\) if it is CM. We express \\(C>0\\) in terms\nof the adelic image. Equality in a stabilizer dimension bound singles out\nthe local factors whose orders contribute to the leading term. For large \\(D\\), every\nmaximizing extension contains the smallest field over which the adelic\nimage lies in the Mumford--Tate group. The arithmetic transcendental\nBrauer quotient has the same two-sided order of growth.",
+  "abstract": "For a fixed projective K3 surface over a number field, we maximize\nthe order of the Galois invariants in the geometric Brauer group\nover extensions of degree at most \\(D\\). We also maximize the order\nof the arithmetic transcendental Brauer quotient. Let \\(m\\) be the dimension\nof the transcendental Hodge structure over its full endomorphism field.\nEach maximum is asymptotic to \\(C D^{2/(m-1)}\\) if this field is totally\nreal and to \\(C D^{2/m}(\\log\\log D)^{1/m}\\) if it is CM. The two\nconstants share a product over good primes. We express their ratio\nby two attained maxima at finitely many exceptional primes. On the\nFermat quartic over \\(\\mathbb Q(\\mu_8)\\) the arithmetic maximum is\nexactly \\(1/64\\) of the geometric maximum for every \\(D\\ge1\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Written argument for a fixed surface, the arithmetic comparison and the uniform criterion with both bounds assumed. No computational proof, formal verification, independent replay, external review, submission, deposit or priority claim.",
+    "scope": "Written argument for a fixed surface, both leading constants, the explicit Fermat quartic example and the uniform criterion with both bounds assumed. No computational proof, formal verification, independent replay, external review, submission, deposit or priority claim.",
     "sha256": {
-      "main.tex": "b98d330ad42e35b6bf973a6a67bb1df31d9ccccd7e43eb726a68ada2ab40e2a5",
-      "k3-brauer-growth.pdf": "7a482faeef05b9459d30987d12076d407914ccbdc171335753b1a70244c336da"
+      "main.tex": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
+      "k3-brauer-growth.pdf": "9c04488bb40a347d677bd51ea3bb299fba61480515f008d0aa422a3d574ed900"
     },
-    "proof_review": "Internal AI reading of the research proof and manuscript. Checked the split unitary equality case including m=1, the ranks for degenerate orthogonal subspaces, non-lifting stabilizers, the dyadic Cayley shift, compactness over pairs of bases and fixing elements, the determinant coordinates, the prime ideal sum and the two-prime approximation. In the nonsplit even orthogonal case the first two factors give at most 1−q⁻⁴, so two favorable places suffice in both cases.",
+    "proof_review": "Internal AI reading of the research proof and manuscript. Checked the split unitary equality case including m=1, the ranks for degenerate orthogonal subspaces, non-lifting stabilizers, the dyadic Cayley shift, compactness over pairs of bases and fixing elements, the determinant coordinates, the prime ideal sum and the two-prime approximation. In the nonsplit even orthogonal case the first two factors give at most 1−q⁻⁴, so two favorable places suffice in both cases. Checked the normalization at rational primes, omission of all their places, the order of the field and degree limits, and the compositum inequality. Checked the full integral cohomology lift, joint image with the finite Picard action, discrete local ratios for pro-ℓ groups and the Fermat calculation including the primary Gaussian generators and dyadic index. Internal review only.",
     "sources": [
       "Sections 1–2. Inspected Orr–Skorobogatov Theorem C, Colliot-Thélène–Skorobogatov Proposition 5.1, Orr–Skorobogatov–Zarhin (21)–(22) and Cadoret–Moonen Theorem 6.6 on twisted second cohomology. Used Zarhin’s classification as stated in the proof of Cadoret–Moonen Proposition 6.2. The original Zarhin scan was not consulted. Cross-checked the group description against Huybrechts, Lectures on K3 surfaces, Ch. 3 Theorems 3.7 and 3.9, and Moonen, On the Tate and Mumford–Tate conjectures in codimension one for varieties with h^{2,0}=1, §2.1 and Theorem 2.6.",
       "Compared Le Fourn–Lombardo–Zywina Theorem 1.1 and Propositions 3.5 and 5.7, Valloni Theorem 1.3, and Monnet Theorem 1.3 and its proof on p. 18. The principal-CM arithmetic upper order follows from Monnet’s inequalities and Mertens. Identifying all equality spaces, retaining the exact finite orders and ruling out maximizing fields missing the connected action are essential for the geometric equivalent.",
       "Section 5. Directly used Deligne–Milne Theorems 6.7(g) and 6.25, Proposition 6.26(d) and Corollary 6.27 in the corrected 2018 text and Deligne Proposition 2.9(b) in the 2003 text for absolute classes over the algebraic closure and their simultaneous Galois translates.",
-      "Section 6. Garcia–Lee Theorem 1 (B1)–(B2) and §2.4 apply to the CM field, whose degree is at least two. The inert prime sum converges and each split place contributes twice."
+      "Section 6. Garcia–Lee Theorem 1 (B1)–(B2) and §2.4 apply to the CM field, whose degree is at least two. The inert prime sum converges and each split place contributes twice.",
+      "Section 7. Checked Colliot-Thélène–Skorobogatov v2 Proposition 1.3(ii), (11), Corollary 3.4 and Proposition 5.1 with the proof of Theorem 4.2(ii). The obstruction is on the full geometric Brauer group since it is divisible for a K3 surface. Its kernel is the image of invariant torsion cohomology lifts. Proposition 5.1 alone suffices for the field supremum and equivalent.",
+      "Section 7.3. Inspected Gvirtz–Skorobogatov v2 Corollary 1.5, Lemma 3.1, (21)–(24), the Picard action on p. 24 and Proposition 3.2 with the Frobenius calculation in §2.5. The integral lattice and local action are inputs. The joint image follows here by Gaussian approximation. Checked Garcia–Lee v4 (1), Theorem 1 (C1)–(C2) and §2.6 for Q(i)."
     ],
     "reading": {
-      "pdf_sha256": "7b1d5ae50118de194ca270726cfc751af2e5d7b389663cb8139997f4e2ac860c",
+      "pdf_sha256": "7e05a90a0a1a70d6df671c20b619d3afa4b1b4271f7ea2e416319bc504963019",
       "reviewer": "Fresh AI reader, internal, 2026-12-30",
-      "context": "The reader was given a separate copy of the PDF, the five reading questions and instructions to use only pdftotext -layout. It reported seeing the project name and general repository instructions but no discussion of the paper or mathematical background. This reading does not satisfy full context isolation.",
-      "contribution": "The reader identified the geometric equivalent, CM factor, eventual containment and extension to arbitrary integral orders, distinguishing the principal-CM arithmetic upper estimate.",
-      "idea": "Only full blocks achieve equality. Their first levels give exact gains and varying the depths at two primes approximates the degree limit.",
-      "hardest_step": "Lemma 5.1 on p. 7 and the compactness argument on p. 8 turn one determinant sign across all places into a strict degree bound.",
-      "limitations": "The actual image and exceptional supremum are needed. The arithmetic quotient has two-sided bounds. The rank-one criterion assumes both discriminant and adelic index bounds.",
-      "obstacles": "The reader asked for the passage to absolute classes over the algebraic closure and the simultaneous comparison to be made explicit. The field-containment conclusion was hard to find.",
-      "response": "Expanded Lemma 5.1 with the ground field, full faithfulness, Galois action and comparison references. Added the precise containment and eventual equality to Theorem 1.1. Rechecked both passages in the revised PDF."
+      "context": "Only a separate copy of the 14-page PDF, the five questions and pdftotext -layout instructions were supplied for the review. The reader also saw general repository instructions and the project path. It reported no mathematical briefing or previous reviews. This is not a fully isolated reading.",
+      "contribution": "Both fixed-surface equivalents, the CM correction, eventual containment, attained exceptional constants and the exact factor 64 for the Fermat quartic. No priority determination.",
+      "idea": "Whole blocks minimize cost. Exact first-level orders give the product and two depth steps approximate the budget. The arithmetic bound retains descended classes and appends coprime blocks where descent is automatic.",
+      "hardest_step": "Lemma 5.1 on p. 7 for simultaneous component action, used in Lemma 5.2 and Proposition 5.3. The key arithmetic step is the invariant-lift identity (17) on p. 11.",
+      "limitations": "The adelic image is an input and the depth of maximizers is ineffective. The uniform criterion assumes both family bounds. Extensions may be non-Galois.",
+      "obstacles": "The reader requested a fuller explanation of (17) via the Hochschild–Serre differential and H³ vanishing, and highlighted reliance on the absolute Hodge and Frobenius inputs.",
+      "response": "Expanded the proof of (17), specifying the differential, vanishing group and both connecting maps. Clarified the Frobenius convention and the local Gaussian ring in the example. Checked the explicit comparison citations in Lemma 5.1 and reread the affected pages."
     },
-    "build_and_layout": "TeX Live 2023/Debian and latexmk 4.83, using the recorded command. A clean build from main.tex alone reproduced the PDF byte for byte. The final log had no warnings or overfull or underfull boxes. Reviewed all 11 rendered pages, the 26 embedded fonts, 65 internal link destinations and the list of 11 bibliography URLs."
+    "build_and_layout": "TeX Live 2023/Debian and latexmk 4.83. The recorded build and a clean rebuild from main.tex alone matched byte for byte. No final LaTeX warnings or overfull or underfull boxes. Reviewed all 14 rendered pages, the 27 fonts, the destination list and the 12 distinct bibliography URLs."
   },
   "next_steps": [
     "Obtain an independent specialist reading of the component argument and the exceptional-prime estimate in Section 5, including the simultaneous determinant and the depth shift at 2.",
     "Check the split unitary equality cases, the first-layer constants and the passage to an equivalent for every large degree limit in Sections 3, 4 and 6 independently.",
+    "Review the arithmetic constant independently, including mixed support in (16), descent and the integral action in (17)–(18), and the Gaussian Frobenius approximation and level costs in (19).",
     "Arrange a fully isolated PDF-only reading without repository instructions or project context."
   ]
 }

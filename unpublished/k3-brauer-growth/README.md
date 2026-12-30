@@ -5,9 +5,11 @@
 This draft studies one fixed projective K3 surface over a number field.
 Theorem 1.1 gives the leading constant for the largest group of geometric
 Brauer classes fixed over an extension of degree at most \(D\).
-Corollary 1.2 gives the same order of growth for the arithmetic
-transcendental quotient. Its leading constant remains undetermined in
-general.
+Theorem 1.2 gives the leading constant for the arithmetic
+transcendental quotient. Both maxima have the same exponents. The
+constants can differ, as the Fermat quartic over \(\mathbb Q(\mu_8)\)
+shows. There the arithmetic maximum equals the geometric maximum
+divided by 64 at every degree budget.
 
 ## Scope and proof
 
@@ -19,7 +21,15 @@ control all local determinants at once. Section 6 gives the leading
 constant in (15) and shows that every maximizing extension for
 sufficiently large \(D\) contains \(K^0\).
 
-Corollary 7.1 assumes bounds on the geometric Néron–Severi discriminant
+Section 7 proves the arithmetic equivalent. Formula (16) divides out the
+gains at all good primes in the starting subgroup's support. Coprime
+orders multiply, and any overlap of the two fields only reduces the
+degree cost. Formula (18) replaces the field supremum by an attained
+maximum on invariant lifts at the exceptional primes. The proof gives
+no general bound on the depths required. Formula (19) evaluates both
+constants for the Fermat quartic.
+
+Corollary 8.1 assumes bounds on the geometric Néron–Severi discriminant
 and the joint adelic index. The further deduction for bounded ground-field
 degree uses separate [discriminant](../../research/arithmetic/UNIFORM_K3_BRAUER.md)
 and [image](../../research/arithmetic/K3_UNIFORM_IMAGE.md) results.
@@ -36,9 +46,11 @@ The bibliography is included in the source.
 SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=k3-brauer-growth -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-A clean build reproduced all 11 pages byte for byte. The metadata
+A clean build reproduced all 14 pages byte for byte. The metadata
 records the source checks, internal reading and visual inspection.
 The reader had general repository instructions, so a fully isolated
 PDF reading remains open. Independent mathematical review should focus
-on Lemmas 3.1, 5.1 and 5.2 and both bounds in Proposition 6.2.
+on Lemmas 3.1, 5.1 and 5.2 and both bounds in Proposition 6.2,
+then on the lift criterion (17), attainment and the joint Galois image
+in the Fermat example.
 No submission or deposit has been made.
