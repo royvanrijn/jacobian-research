@@ -56,6 +56,12 @@ in the second row two primes have nonzero local cohomology.
 gives the model for twists ordered by absolute value, without a
 relative estimate on these boxes.
 
+For the first row the [law on subsets of the interval](HECKE_DYADIC_SUBSETS.md)
+gives the same estimate through each fixed height $j$ whenever
+at least $j$ eligible primes are selected and $j$ are omitted.
+When both counts tend to infinity the rank-zero proportion tends
+to one.
+
 ## The plane and the edge
 
 Use $g(z)=z^3-3z^2-136z-496$. Completing the square and scaling gives

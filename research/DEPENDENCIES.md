@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24524 claim/source nodes, 19349 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1000; proved: 23203.
+The graph contains 24526 claim/source nodes, 19351 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1000; proved: 23205.
 
 The complete endpoint inventory contains 1206 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9937,7 +9937,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
 
-**Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With that dyadic plane and four three-cycles the law reaches 1/16.
+**Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13140,6 +13140,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-FOUR-MARK-OBSTRUCTION](arithmetic/HECKE_FOUR_THIRD.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SPLIT-FOUR-EIGHTH](arithmetic/HECKE_SPLIT_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-DYADIC-FOUR-LAWS](arithmetic/HECKE_DYADIC_FOUR.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-DYADIC-SUBSETS](arithmetic/HECKE_DYADIC_SUBSETS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-JOINT](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-UNIVERSAL](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-WORDS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
@@ -14948,7 +14949,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9242 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9244 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

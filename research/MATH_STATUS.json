@@ -170939,8 +170939,40 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_FOUR.md",
-              "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+              "sha256": "6b3c879493fc2d6857c6d0ef267b9516f891ebe328869b5dffe2d2a1b60836d4",
               "locator": "Theorem (A plane at two), local calculation (2), and uniform history comparison (3)–(5)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-SUBSETS",
+          "title": "Rank zero and a geometric two-primary Sha law for subsets of one prime interval",
+          "state": "proved",
+          "scope": "For fixed A/Q with full S₃ on A[2] and dim Sel₂(A)=2, take the N good odd three-cycle primes in [X,2X] individually square at two and the bad primes. Uniform k-subsets, also translated by any fixed symmetric difference, give Sha[2∞]≅(Z/2ʲ)² with rank zero at frequency 2^(−j)+O_{A,j}(exp(−c_{A,j}√log X)) for fixed j≥1 and j≤k≤N−j. Joint convergence in total variation and rank-zero proportion one hold if min(k,N−k) tends to infinity, also for random sizes with this property in probability and uniform conditional sampling. Includes the 431 curve twisted by −1 and uniform subsets of the entire eligible interval.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The first sign uses sampling variance, higher signs use uniform cancellation on the remaining pool. Taking complements handles sizes near the full interval. No uniformity in growing depth or claim for all sizes with only the selected count growing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "sha256": "a15bcec9579c0a8d8e5bfd2c8c6bf17c8619c18dd4c3caa9bdc0bf3151e91149",
+              "locator": "Theorem (Uniform subsets of the interval), (1), Sampling without replacement and Further thinning"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Frequency of rank zero and doubled cyclic two-primary Sha of exponent 2^j",
+              "domain": "Uniform k-subsets of the N individually admissible three-cycle primes in [X,2X] for fixed A/Q with full S₃ on A[2] and dim Sel₂(A)=2. Fixed j≥1, j≤k≤N−j, arbitrary deterministic symmetric difference.",
+              "sense": "exact",
+              "expression": "2^(−j) + O_{A,j}(exp(−c_{A,j}√log X))"
             }
           ]
         },
@@ -194366,7 +194398,7 @@
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
-        "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With that dyadic plane and four three-cycles the law reaches 1/16."
+        "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -518911,6 +518943,24 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-CANCELLATION",
+        "title": "Higher pairing cancellation on arbitrary subsets of a prime interval",
+        "scope": "Fix A/Q with full S₃ on A[2] and dim Sel₂(A)=2. Let U be the N good odd three-cycle primes in [X,2X] individually square at two and all bad primes. For fixed t≥2 and arbitrary R,T⊆U, the available t-th sign of A twisted by T△{w₁,…,wₜ}, zero off survival, summed over distinct wᵢ∈R and divided by Nᵗ, is O_{A,t}(exp(−c_{A,t}√log X)). At t=1 the change is a product of prime signs balanced over U to the same accuracy.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+            "sha256": "a15bcec9579c0a8d8e5bfd2c8c6bf17c8619c18dd4c3caa9bdc0bf3151e91149",
+            "locator": "Lemma (Cancellation on arbitrary subsets), (2)–(11), including the local normalization and correlation of disjoint lists"
+          }
+        ],
+        "assessment": "Internal written proof. Check the primitive at ramified comparison primes, functoriality on orthogonal lifts, and the final squaring over disjoint lists. Fixed depth only. The bounded ramification assertion concerns the first-form tests."
       },
       {
         "id": "SRC-HECKE-SEL-RELATIVE-ORTHOGONALITY",
@@ -881010,10 +881060,53 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_FOUR.md",
-          "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+          "sha256": "6b3c879493fc2d6857c6d0ef267b9516f891ebe328869b5dffe2d2a1b60836d4",
           "locator": "Theorem (A plane at two), local calculation (2), and uniform history comparison (3)–(5)"
         },
         "assessment": "Internal written proof. Two rational points and a common local class give the dyadic plane. Compare the transposition first in the edge family and retain all enlarged spaces on the subsequent label cells. This changes the original local condition at two."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-CANCELLATION",
+        "premises": [
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-HALVING-BRAUER",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-CANCELLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+          "sha256": "a15bcec9579c0a8d8e5bfd2c8c6bf17c8619c18dd4c3caa9bdc0bf3151e91149",
+          "locator": "Lemma (Cancellation on arbitrary subsets), (2)–(11), including the local normalization and correlation of disjoint lists"
+        },
+        "assessment": "Internal written proof. Check the primitive at ramified comparison primes, functoriality on orthogonal lifts, and the final squaring over disjoint lists. Fixed depth only. The bounded ramification assertion concerns the first-form tests."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SUBSETS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-CANCELLATION",
+          "ARITH-HECKE-DYADIC-FOUR-LAWS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SUBSETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+          "sha256": "a15bcec9579c0a8d8e5bfd2c8c6bf17c8619c18dd4c3caa9bdc0bf3151e91149",
+          "locator": "Theorem (Uniform subsets of the interval), (1), Sampling without replacement and Further thinning"
+        },
+        "assessment": "Internal written proof. The first sign uses sampling variance, higher signs use uniform cancellation on the remaining pool. Taking complements handles sizes near the full interval. No uniformity in growing depth or claim for all sizes with only the selected count growing."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
@@ -916115,6 +916208,14 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "VIII.4.2, injectivity of Brauer localization for primitives in (6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -916793,6 +916894,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-UBC-ORDINARY-RATIO"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "I.2.3 and I.2.8 for the vanishing at three-cycle primes in (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
               ]
             }
           ],
@@ -979136,6 +979245,14 @@
                 "ARITH-HECKE-FINITE-FLAT-BASE-CHANGE",
                 "ARITH-HECKE-ANTI-INVARIANT-FLAT-BASE-CHANGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Proposition 2.5(d) on Kummer images away from the support in (4)–(5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -1006814,6 +1006931,14 @@
               "nodes": [
                 "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Assumption 1.1(1), Theorem 1.5 and Definition 4.19, absolute height and the identity Frobenius requirement",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-SUBSETS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1007771,6 +1007896,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FOUR-THIRD-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Theorem 1.3 and Example 1.4, higher radicals and adjunction in (9)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION",
+                "ARITH-HECKE-DYADIC-SUBSETS"
               ]
             }
           ],
@@ -1008773,6 +1008907,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Remark 3.2 and proof of Proposition 3.3, (3.5)–(3.6), adapted at primes of the common twist and the comparison pairs in (6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
               ]
             }
           ],
@@ -1011669,6 +1011811,14 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-FOUR-LAWS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Theorem 4.5, Example 4.6 and §8.2, (8.4) for the dimension bound (5) and variation (6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
+              ]
             }
           ]
         },
@@ -1013455,6 +1013605,14 @@
                 "ARITH-HECKE-SPLIT-FOUR-EIGHTH",
                 "EXT-HECKE-FAITHFUL-ARTIN",
                 "EXT-HECKE-AVERAGED-CHEBOTAREV"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+              "locator": "Definition 1.8 and Theorems 1.9 and 6.7 on composita for two disjoint lists in (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
               ]
             }
           ]
@@ -1076966,7 +1077124,7 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_FOUR.md",
-          "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+          "sha256": "6b3c879493fc2d6857c6d0ef267b9516f891ebe328869b5dffe2d2a1b60836d4",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-DYADIC-FOUR-LAWS"
@@ -1076998,6 +1077156,54 @@
               "title": "Theorem (A plane at two).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_SUBSETS.md",
+          "sha256": "a15bcec9579c0a8d8e5bfd2c8c6bf17c8619c18dd4c3caa9bdc0bf3151e91149",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-SUBSETS",
+            "ARITH-HECKE-DYADIC-CANCELLATION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-DYADIC-FOUR-LAWS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-HECKE-HALVING-BRAUER",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV"
+          ],
+          "gaps": [],
+          "explanation": "Removing the common twist from the first-form fields and comparing disjoint lists gives uniform cancellation above height one. Sample the smaller of a subset and its complement.",
+          "statements": [
+            {
+              "locator": "Theorem (Uniform subsets of the interval).",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Uniform subsets of the interval).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-SUBSETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Cancellation on arbitrary subsets).",
+              "kind": "lemma",
+              "line": 88,
+              "title": "Lemma (Cancellation on arbitrary subsets).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CANCELLATION"
               ],
               "mapping_kind": "exact-statement"
             }
