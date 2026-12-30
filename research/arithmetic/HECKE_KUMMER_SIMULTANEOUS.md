@@ -15,10 +15,11 @@ There is a single set \(S\) of primes such that
                          \qquad\text{for every }\eta>0 .
 \]
 Take any finite list of distinct primes in \(S\)
-that can be ordered so that
+that can be ordered so that for each \(j\) there is **one**
+choice \(B_j\in\{E,A\}\) with
 \[
-        p_j\nmid \prod_{B,\sigma}N_{B,\sigma}(p_i)
-                         \quad(i<j).                              \tag{1}
+        p_j\nmid \prod_{i<j}\prod_{\sigma=\pm} N_{B_j,\sigma}(p_i).
+                                                                    \tag{1}
 \]
 Every basic open meeting
 \[
@@ -31,19 +32,24 @@ omissions concerns the individual primes eligible for the list.
 
 This uses the same low-corank converse input as the theorem at the
 exceptional pair. It gives no effective cutoff. The order of the
-list need not be numerical. Equivalently, on the selected primes
-draw an arrow \(p\to q\) if \(p\ne q\) and \(p\) divides a group
-order at \(q\). Condition (1) means that this directed graph is
-acyclic. For example, increasing order works if all four orders at
-each selected prime are composite, by Hasse. The
+list need not be numerical. Draw an arrow \(p\to q\) of
+colour \(B\) if \(p\ne q\) and \(p\) divides a group order of
+\(B\) at \(q\). Condition (1) means that in every nonempty
+subset some vertex is missing at least one outgoing colour
+within the subset. Indeed take the last vertex, or conversely
+choose it by this test and recurse. This allows directed cycles.
+For example, increasing order works if at each new prime all
+collisions with earlier orders are on the same factor. The
 [density-one theorem](HECKE_KUMMER_DENSITY.md) already gives a
 product without a list condition on its own set.
 
 For [one arbitrary sufficiently large prime](#one-arbitrary-sufficiently-large-prime)
 we obtain the complete new factor with every compatible **binary**
 prescription at the old pair and reduce the remaining precision
-problem to a fixed finite list of old opens. The unrestricted
-statement with arbitrary old opens is still open.
+problem to a fixed finite list of old opens. The
+[last corollary](#binary-prescriptions-with-further-main-disks)
+allows further prescribed disks under a pairwise condition.
+The unrestricted statement with arbitrary old opens is still open.
 
 ## Operations and comparison
 
@@ -63,16 +69,17 @@ The distinction between permutation orbits and scalar preimages
 is essential. In the [individual proof](HECKE_KUMMER_ORDERS.md#preimages-in-a-missed-set)
 a point of small order may be replaced by a generator of a maximal
 cyclic subgroup containing it. The multiplier back may fail to be
-surjective at a different selected prime. The orbit proof uses only unit multiplications on
-ordinary pairs. For small orders we work with nested subsets of
-an orbit. Near the square root we count simultaneous graph signs
-on products of generators.
+surjective at a different selected prime. The orbit proof uses
+only unit multiplications on ordinary pairs. For small orders we
+work with nested subsets of an orbit. Near the square root we count
+simultaneous graph signs on products of generators.
 
 [Goel, v2, theorem and §§8–9](https://hexagonmath.org/pdf/2612.04117v2)
-proves independent alternating actions on the point sets of the
-reductions of the square of \(y^2=x^3-x\) on a set with a power
-saving, with a fixed group of automorphisms. The shears in §8.1
-use the two identical factors. Here the factors are geometrically
+proves that a fixed finitely generated automorphism group of
+\(\operatorname{Kum}(E_0^2)\), with \(E_0:y^2=x^3-x\), induces
+independent alternating actions on its prime reductions outside
+a set of power-saving size. The shears in §8.1 use the two
+identical factors. Here the factors are geometrically
 nonisogenous, and the operations on the main set commute with the
 free sign involution. This alone rules out the full alternating
 group on the signed main set of large size, since a permutation
@@ -320,6 +327,85 @@ on the first abscissa agrees on \(U\), which suffices.
 All estimates (3)–(4) and the nested subset contradiction
 apply. This proves the lemma. \(\square\)
 
+## One factor and commutators
+
+For \(B=E,A\) let \(N_B^*\) denote the normal closure in
+\(\Gamma_p\) of the characteristic units on that factor alone.
+**Either one is transitive on \(\Omega_p\).** Indeed the
+[proof of stability](HECKE_KUMMER_PENCIL.md#the-supported-orbit)
+works unchanged starting from either subgroup. The only required
+initial action is transitivity on the origin directions by ratios,
+which either side supplies. The two good fibres, separation of
+the indices of the pencil operations and the translation relation
+give stability under \(M_j,T\). All original unit scalars preserve
+the orbit by normality and invariance of the origin directions.
+The light-row rectangles then give graph stability as before.
+Thus each such orbit is the full \(\Gamma_p\)-orbit of the
+directions, hence equals \(\Omega_p\).
+
+**Proposition (Pairwise separation on the main sets).**
+For the conclusion of the first theorem restricted to the union
+of the main disks at every new place, it suffices to weaken (1)
+to
+\[
+  \text{for each }i<j\text{ there exists }B_{ij}\in\{E,A\}
+   \text{ such that }p_j\nmid\prod_{\sigma=\pm}N_{B_{ij},\sigma}(p_i).
+                                                               \tag{1a}
+\]
+In particular the side may vary with the earlier prime. We prove
+the local separation here and complete the proof by the reverse
+induction below.
+
+Put \(C=[N_E^*,N_A^*]\), normal in \(\Gamma_p\).
+On its orbits in \(\Omega_p\) the induced actions of \(N_E^*\)
+and \(N_A^*\) commute and are transitive. A permutation commuting
+with a transitive group and fixing one point fixes every point.
+Each generating conjugate on the first side fixes some point in
+\(\Omega_p\), since a characteristic unit fixes every ordinary
+reduction on the nonanomalous row used in
+[Moving inside a disk](HECKE_KUMMER_PENCIL.md#moving-inside-a-disk).
+Consequently its action on the set of \(C\)-orbits is trivial.
+By transitivity there is just one such orbit.
+
+There is also a full local digit argument using only these
+commutators. Use the same non-axis direction and its ordinary
+\(T\)-image as in the linked calculation. In this ordinary
+disk write \(x,y\in\mathbb Z_p\) for the two formal logarithms
+divided by \(p\), after subtracting the prime-to-\(p\) lifts
+of the reductions and fixing the simultaneous sign. On this
+disk a characteristic unit \(u\) on the first factor acts by
+\(D_E(u):(x,y)\mapsto(ux,y)\), and similarly on the second.
+
+Write \(F_B(c)=T D_B(1+pc)T^{-1}\), using the characteristic
+scalar on the whole surface in this formula. It preserves the
+disk. For \(h\ge0\), modulo \(p^{h+1}\) in these divided
+logarithms, \(F_B(p^h c)\) adds
+\[
+                         p^h c\,v_B
+\]
+where both entries of the constant vector \(v_B\bmod p\)
+are nonzero. Indeed in the direction chart \((h_1^2,s=h_2/h_1)\)
+of odd parameters the first coordinate stays fixed modulo
+\(p^{h+2}\), and \(s\) changes by
+\(\pm p^{h+1}c s\bmod p^{h+2}\). For either odd parameter,
+multiplication by \(1+p^{h+1}c\) divided by that parameter is
+\(1+p^{h+1}c\bmod p^{h+2}\). This follows by the formal logarithm
+and exponential at valuation at least \(1/2\), whose nonlinear
+odd terms in the logarithm divided by the parameter are in
+\(p\) for large \(p\), and by adding the resulting small multiple
+in the formal law. The formula extends to the exceptional divisor.
+The two abscissa derivatives after \(T\) are units, and so are
+the changes of parameter to formal logarithms on the ordinary
+row. This gives the stated uniform translation.
+
+Now \(D_E(u) F_A(p^h c) D_E(u)^{-1} F_A(p^h c)^{-1}\)
+adds \(p^h c((u-1)v_{A,1},0)\) modulo \(p^{h+1}\).
+Interchanging the sides gives the other axis. Taking
+\(u\not\equiv1\bmod p\) permits arbitrary adjustments, one
+digit at a time starting at \(h=0\). Thus every open in the
+disk can be reached from any lift, with no primitivity
+restriction. These words use both sides only in commutators.
+
 ## Simultaneous returns
 
 Work in the closure at the finite places. Start with a relatively
@@ -344,8 +430,9 @@ homeomorphism. The zero and nonzero parts of \(Y\) are open by
 local constancy.
 
 At the active prime \(p_j\), a central letter is a profinite unit
-on one side equal to 1 in every component except \(p_j\). It fixes
-the full factors at earlier selected places by (1). Indeed on unit
+on one side equal to 1 in every component except \(p_j\).
+It fixes a full earlier factor whenever \(p_j\) does not divide
+either earlier order on that side. Indeed on unit
 twists the local group is an extension of the reduction group by
 a pro-\(p_i\) group. On ramified twists the quotient outside the
 formal kernel has exponent dividing two by inertia. This also
@@ -355,11 +442,13 @@ divide the fixed \(D_0\) there up to powers of the old
 characteristics. Exclude all their prime divisors. Thus the
 central letter fixes the old pair as well.
 
-It follows that any conjugate returns identically there and at all
-earlier places wherever the words are defined. No constraint on
-the orders of **pencil** Jacobians at these places is needed,
-since it is the original scalar in the middle that must act
-trivially. On later main disks the word maps dense open parts
+It follows that under (1a) any commutator of a word in the
+first normal closure with one in the second returns identically
+at **every** earlier place on the common domain. At each place
+at least one of the two words is the identity. No constraint
+on the orders of pencil Jacobians is needed, since it is the
+original scalar in the middle of a conjugate that must be trivial.
+On later main disks the word maps dense open parts
 homeomorphically to dense open parts of the permuted disks.
 In particular it preserves the entire union in the sense of
 preimages of dense open conditions. For a finite word, each
@@ -369,7 +458,7 @@ inverse words. Thus closedness permits the use of full products
 of disks in this argument, including at a nodal reduction.
 
 Process the selected list **in reverse order**. Move the current
-main disk to each prescribed main disk by \(N_{p_j}^*\). At later
+main disk to each prescribed main disk by the commutator subgroup. At later
 places use preimages in the already available main unions,
 choosing them after the word. At earlier places retain the given
 disks. This proves the assertion and works unchanged on a final
@@ -403,11 +492,9 @@ To start the reverse induction from **small opens**, at the active
 prime move the given reduction into the ordinary disk in
 [Moving inside a disk](HECKE_KUMMER_PENCIL.md#moving-inside-a-disk).
 The available open meets the dense domain of this word. From any
-of its images there, the two digit adjustments and independent
-unit scalings in that argument reach arbitrary lifts in this disk.
-They use only central letters and their \(T\)-conjugates. For a
-further word to a target disk, choose an input lift in the dense
-domain mapping into the target open. At later places take preimages
+of its images there the preceding commutators reach every open
+in this disk. For a further word to a target disk, enter the open
+part of its domain mapping into the target open. At later places take preimages
 as before. This supplies every main disk with the old small opens
 retained. In particular with just one selected prime the only
 passive conditions at this step are the two old opens.
@@ -423,10 +510,12 @@ formal law at that characteristic. For a fixed integer choice
 the old images of small opens are open, by the local group laws.
 Restore all main unions from these direction disks and take
 closure. We now have \(Y\) times all the main unions.
+Adding the real place and infinitely many twists as at the end
+of the proof below proves the proposition under (1a). \(\square\)
 
 ### One full factor at a time
 
-Now proceed in the given order, retaining the whole old pair
+Now assume (1) and proceed in the given order, retaining the old pair
 \(Y\), earlier full factors and later main unions. Only the
 active place needs mixed lines at this stage.
 
@@ -443,40 +532,49 @@ active place needs mixed lines at this stage.
   fixed and the vertical derivative is \(1+12i\ne0\), so the
   chosen images contain neighborhoods by the local inverse
   function theorem. This also applies to the origin steps below.
-  At each
-  later place choose a good gluing fibre and require units on
+  At each later place choose a good gluing fibre and require units on
   its order and characteristic too. There are at most six mixed
   points on it, so some main input and output disks correspond
   by avoiding at most twelve points. These unit conditions are
-  compatible with the active congruence by (8). Central letters
-  alone sweep the active non-axis line by their ratios. Restore
+  compatible with the active congruence by (8). Scalars supported
+  on \(B_j\) alone sweep the active non-axis line by their ratios. Restore
   the later unions by reverse induction. This gives every free
   disk at the active prime.
-* At any rational torsion centre, to obtain an axis use the
+* At each rational torsion centre obtain the axis where the
+  \(B_j\)-coordinate is deeper. Use the
   [unequal depths argument](HECKE_KUMMER_BOUNDARY.md#entering-one-axis-at-a-time).
   For a dense chart target divide the deeper odd formal logarithm
   by a scalar of valuation equal to the difference of depths,
   an integer also in the ramified case. Its input has equal
   depths, hence free direction. Use an odd integer of the required
   valuation, a unit at every other selected characteristic and on
-  all earlier reduction groups and old quotients. This is possible
-  by (1). At earlier places take preimages by local units, and
-  at later places wait above the origins as before. For fixed
+  all earlier reduction groups **on this side** and old
+  quotients. This is possible by (1). At earlier places take
+  preimages by local units, and at later places wait above the
+  origins as before. For fixed
   scalar the formal image of a neighborhood of the active input
   contains a neighborhood of the desired chart target. Restore
-  the later unions and take closure. This supplies both axis
-  disks at every such centre.
-* On a finite branch use powers of \(T\) from a finite-pair
-  axis as in [the branch translation](HECKE_KUMMER_DENSITY.md#the-regions-on-a-split-or-nonsplit-reduction).
+  the later unions and take closure. Thus we have an axis
+  on every branch with the \(B_j\)-coordinate fixed at a
+  rational two-torsion point, including its origin.
+* Fill each finite branch with that side fixed, using powers of
+  \(T\) from a finite-pair axis as in
+  [the branch translation](HECKE_KUMMER_DENSITY.md#the-regions-on-a-split-or-nonsplit-reduction).
   Matching gives a rational finite root on the other side.
   The affine translation is nonzero and the point at infinity
-  is another axis. Use inverse automorphisms at the old pair
-  and earlier factors. They preserve the later main sets.
-* For the origin branches the mixed axes already account for
-  the rational shared roots. Use the [unit paths](HECKE_KUMMER_ORIGIN.md)
-  from the origin axis. Elliptic units and graph isomorphisms
-  preserve the later main sets. For each gluing power step
-  impose the same additional units as for the mixed lines and
+  is another axis already obtained. The graph exchanges the two
+  orientations of the finite branches, giving all such branches.
+  Use inverse automorphisms at the old pair and earlier factors.
+  They preserve the later main sets.
+* On the origin branch with that side fixed the mixed axes
+  account for all rational shared roots. The graph exchanges
+  the two origin branches by \(a\leftrightarrow f/a\), so
+  these roots are available on the other one as well. Use the
+  [unit paths](HECKE_KUMMER_ORIGIN.md) from the **one** axis
+  over the origins already available. They give both punctured
+  branches, including the other axis. Elliptic units and graph
+  isomorphisms preserve the later main sets. For each gluing
+  power step impose the same additional units as for the mixed lines and
   use a main-to-main pair of disks on a good fibre at each later
   place. Restore the later main unions after each step, keeping
   the active output and earlier places fixed.
@@ -570,7 +668,8 @@ Now use the fixed passive moduli lemma with this \(M\).
 All ordinary disks are obtained with \(B\) retained, one step
 at a time by taking old preimages. For mixed lines, axes and
 finite branches use the single-factor construction above, with
-the old preimages just justified. For the origin branches use
+the old preimages just justified. Here both sides satisfy (1),
+so obtain both axes directly at every centre. For the origin branches use
 [elliptic preimages away from a fixed modulus](HECKE_KUMMER_ORIGIN.md#elliptic-preimages-away-from-a-fixed-modulus)
 with the same \(M\). These arguments take dense targets in
 \(B^\circ\) first whenever smooth old fibres or the chart are
@@ -651,6 +750,56 @@ multiples and supported restoration put the old witness in
 entire old coset in \(B\) by the primitive logarithm argument.
 Thus \(B=Y\), and (6) proves sufficiency. \(\square\)
 
+## Binary prescriptions with further main disks
+
+**Corollary (Simultaneous supported orbits).**
+Take any finite ordered list \(p_1,\ldots,p_r\), \(r\ge1\),
+of distinct sufficiently large primes satisfying (1a), without
+requiring membership in \(S\). For each compatible binary pattern
+there is a nonempty product of opens in that pattern at the old
+pair on which simultaneous approximation holds with
+\[
+             X(\mathbb R)\times
+                    \prod_{i=1}^r\widetilde\Omega_{p_i}.
+\]
+If no later prime divides any of the four group orders at
+\(p_1\), the first union may be replaced by the **full**
+\(X(\mathbb Q_{p_1})\). The cutoff is independent of the list. Again
+there are infinitely many common twists of positive rank on both sides.
+
+Indeed define \(B^\circ,B\) as in (6) using the product of all
+the \(\widetilde\Omega_{p_i}\) in place of one. The commutator
+proof and reverse induction under (1a) work on exactly those
+unions. In particular any product of small opens within them
+suffices for restoration. The binary starts persist. Prescribe
+ramified zero classes at every new prime and use independent
+odd scalar multiples with the specified valuations at all those
+primes, returning at the old pair by CRT. In the switch impose
+the zero congruences simultaneously on every new characteristic
+and every chosen good ratio fibre order. Even common factors
+among these new moduli cause no conflict since the required
+residue is always zero and the old moduli are coprime to all
+of them.
+
+For the further conclusion suppose the extra coprimality at
+\(p_1\) holds. Repeat (6) with exactly the same fixed \(M\).
+Choose every elliptic multiplier used at \(p_1\) prime to all
+later characteristics. Indeed the nonunit preimages on the
+ordinary and origin disks depend only on residues modulo the
+four orders at \(p_1\), with invertible derivative at \(p_1\).
+The axis step prescribes a valuation at \(p_1\) only. Thus
+these choices are possible by CRT without enlarging \(M\) in
+the radical estimates. At the later places wait on the origin
+directions for these steps. The old inverse approximants can
+avoid all selected characteristics too. In every gluing step
+and its old inverse approximation impose the auxiliary fibre
+conditions from the proof of (6) at every selected prime.
+Each later fibre again admits a disk mapping between members
+of its supported orbit. Restore the later unions by reverse
+induction, fixing the active output and the old pair. For this
+restoration take small active and old neighborhoods first, using
+the same local openness as before. The real and infinitude
+argument applies in either case. \(\square\)
 
 ## Remaining obligations
 
@@ -668,7 +817,9 @@ The unrestricted simultaneous statement remains open here.
   \(H^{o(1)}\) distinct orders by the divisor bound on the four
   group orders. The same issue arises on the punctured origin
   branch. The height arguments bound exceptional primes in aggregate.
-* A directed cycle in (1) prevents this ordering argument. If
+* A subset with both outgoing colours at every vertex prevents
+  (1). The commutator proof still works on the main sets under
+  (1a), but the valuation steps use a common side in (1). If
   \(p\mid N_{B,\sigma}(q)\) for \(q<p\), that order equals \(p\)
   by Hasse for large \(q\). A characteristic unit at \(p\) can then
   move an ordinary point at \(q\), and a multiplier divisible

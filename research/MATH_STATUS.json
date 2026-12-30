@@ -196220,7 +196220,7 @@
           "id": "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
           "title": "Simultaneous 431 approximation with an order condition and subpower exceptional count",
           "state": "proved",
-          "scope": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if no later prime divides any of the four unit group orders at an earlier prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
+          "scope": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if for each new prime one can choose an elliptic factor whose two unit orders at every earlier prime are prime to the new characteristic. The choice may vary with the new prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
           "canonical_source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
           "checker": null,
           "artifact_hash": null,
@@ -196241,7 +196241,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-              "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+              "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
               "locator": "Theorem (Simultaneous approximation with an order condition)."
             }
           ]
@@ -196271,7 +196271,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-              "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+              "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
               "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
             }
           ]
@@ -561914,7 +561914,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Remaining obligations"
           }
         ],
@@ -585756,7 +585756,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Proposition (Unit orbits down to any fixed positive power)."
           }
         ],
@@ -585773,7 +585773,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Lemma (Fixed passive moduli)."
           }
         ],
@@ -585794,7 +585794,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Remaining obligations"
           }
         ],
@@ -585814,13 +585814,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Remaining obligations"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Remove the possible tiny unit orbits or bypass them uniformly, and handle cycles of divisibility among active characteristics and passive orders including the valuation step for axes."
+        "next_action": "Handle subsets where each vertex divides an order on each factor within the subset. The commutators work on main disks under (1a), while the axis valuation step uses (1). Exclude tiny orbits or bypass them uniformly."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
@@ -585834,13 +585834,47 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
             "locator": "Remaining obligations"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check geometric invariants and uniformity in all degree bounds, then verify the old binary starts, the fixed-modulus restriction and both orders of the prime induction."
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-COMMUTATOR",
+        "title": "Pairwise separation by commutators on the 431 main sets",
+        "scope": "On the fixed set S both Brauer diagonals, infinity and all main disks admit simultaneous approximation whenever for each ordered pair some elliptic factor has both earlier orders prime to the later characteristic. The side may vary with the pair.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "locator": "Proposition (Pairwise separation on the main sets)."
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-BINARY-ORBIT-PRODUCT",
+        "title": "Binary data and simultaneous supported orbits at large primes",
+        "scope": "Under the pairwise condition (1a) for any sufficiently large primes, some old opens in every compatible binary pattern admit simultaneous approximation with all supported orbit disks and infinity. The first prime admits the full factor if all later primes avoid its four orders.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "locator": "Corollary (Simultaneous supported orbits)."
+          }
+        ]
       }
     ],
     "implications": [
@@ -901133,6 +901167,7 @@
       {
         "id": "RULE-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
         "premises": [
+          "ARITH-HECKE-KUMMER-431-COMMUTATOR",
           "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
           "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
           "SRC-HECKE-KUMMER-431-RETURN-STEPS",
@@ -901149,7 +901184,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "locator": "Theorem (Simultaneous approximation with an order condition)."
         }
       },
@@ -901167,7 +901202,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "locator": "Proposition (Unit orbits down to any fixed positive power)."
         }
       },
@@ -901183,13 +901218,14 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "locator": "Lemma (Fixed passive moduli)."
         }
       },
       {
         "id": "RULE-ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
         "premises": [
+          "ARITH-HECKE-KUMMER-431-COMMUTATOR",
           "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
           "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
           "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
@@ -901209,8 +901245,47 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-COMMUTATOR",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+          "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+          "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-COMMUTATOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "locator": "Proposition (Pairwise separation on the main sets)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-BINARY-ORBIT-PRODUCT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-COMMUTATOR",
+          "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+          "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-BINARY-ORBIT-PRODUCT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "locator": "Corollary (Simultaneous supported orbits)."
         }
       }
     ],
@@ -1453555,13 +1453630,15 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
             "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
             "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
-            "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE"
+            "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+            "ARITH-HECKE-KUMMER-431-COMMUTATOR",
+            "ARITH-HECKE-KUMMER-431-BINARY-ORBIT-PRODUCT"
           ],
           "dependencies": [
             "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
@@ -1453588,7 +1453665,7 @@
             "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
             "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
           ],
-          "explanation": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if no later prime divides any of the four unit group orders at an earlier prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
+          "explanation": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if for each new prime one can choose an elliptic factor whose two unit orders at every earlier prime are prime to the new characteristic. The choice may vary with the new prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
           "statements": [
             {
               "locator": "Theorem (Simultaneous approximation with an order condition).",
@@ -1453603,7 +1453680,7 @@
             {
               "locator": "Proposition (Unit orbits down to any fixed positive power).",
               "kind": "proposition",
-              "line": 83,
+              "line": 90,
               "title": "Proposition (Unit orbits down to any fixed positive power).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-UNIT-ORBIT"
@@ -1453613,7 +1453690,7 @@
             {
               "locator": "Lemma (Fixed passive moduli).",
               "kind": "lemma",
-              "line": 275,
+              "line": 282,
               "title": "Lemma (Fixed passive moduli).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-FIXED-MODULI"
@@ -1453621,12 +1453698,32 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (Pairwise separation on the main sets).",
+              "kind": "proposition",
+              "line": 345,
+              "title": "Proposition (Pairwise separation on the main sets).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-COMMUTATOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens).",
               "kind": "theorem",
-              "line": 496,
+              "line": 594,
               "title": "Theorem (One extra prime with binary prescription and a finite list of old opens).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Simultaneous supported orbits).",
+              "kind": "corollary",
+              "line": 754,
+              "title": "Corollary (Simultaneous supported orbits).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BINARY-ORBIT-PRODUCT"
               ],
               "mapping_kind": "exact-statement"
             }
