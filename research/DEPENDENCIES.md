@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24832 claim/source nodes, 19567 implication rules and 157 documented equivalence components. conditional: 308; falsified: 55; open: 1022; proved: 23447.
+The graph contains 24835 claim/source nodes, 19570 implication rules and 157 documented equivalence components. conditional: 308; falsified: 55; open: 1022; proved: 23450.
 
 The complete endpoint inventory contains 1231 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10212,6 +10212,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ZETA-SIXTH-POOLED-RECIPROCITY](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-EXCHANGED-CUT](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-SHORT-SHIFTS](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
+| [ARITH-ZETA-SIXTH-UNRESTRICTED](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-GENUINE-MOMENTS](arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-FOUR-SUMS](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-TEN-SUMS](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md) | proved | partial | none in declared routes |
@@ -15108,7 +15109,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9400 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9403 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

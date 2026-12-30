@@ -185,6 +185,68 @@ def check_fourier():
     return count
 
 
+def check_reciprocity():
+    # The unstripped phases of (C51), including repeated primes and both axes.
+    count = 0
+    for p, q in product(range(1, 25), repeat=2):
+        g = gcd(p, q)
+        m, r = p // g, q // g
+        for i, j in product(range(-4, 5), repeat=2):
+            a = i*j
+            if (a*(m*pow(m, -1, r) + r*pow(r, -1, m) - 1)) % (r*m):
+                raise AssertionError(("reciprocity", p, q, i, j))
+            if ramanujan(q)[g*a % q]*len(units(r)) != (
+                    ramanujan(r)[a % r]*len(units(q))):
+                raise AssertionError(("mean", p, q, i, j))
+            count += 1
+    return count
+
+
+def check_slots():
+    # Closure on the six formal arguments, with negative labels for H/x.
+    start = tuple(range(1, 7))
+    seen = {start}
+    todo = [start]
+    while todo:
+        t = todo.pop()
+        a, b, x, z, d, e = t
+        images = [(-d, -e, -z, -x, -a, -b)]
+        for i in (0, 1, 2, 4):
+            images.append(t[:i] + (t[i+1], t[i]) + t[i+2:])
+        for image in images:
+            if image not in seen:
+                seen.add(image)
+                todo.append(image)
+    if len(seen) != 1440 or any(min(t) < 0 < max(t) for t in seen):
+        raise AssertionError("slot group")
+    return len(seen)
+
+
+def check_unfolding():
+    # Compare multiplicities of each final pair in (C56) after clearing q/(DE).
+    count = 0
+    for x, y, q in product(range(1, 33), repeat=3):
+        value = sum(mu(ell) for ell in divisors(q) for d in divisors(q // ell)
+                    if x % (ell*d) == 0 and y % (q // d) == 0)
+        if value != int(x*y % q == 0):
+            raise AssertionError(("unfolding", x, y, q))
+        count += 1
+    return count
+
+
+def check_balanced_pairs():
+    count = 0
+    for s, beta in product(range(6, 601, 6), range(2)):
+        y = 3*s**7 + 1 + beta*3*s**4 // 4
+        q = (y-2*s*s)*(y+2*s*s)
+        p = (y-s*s)*(y+s*s)
+        k = 3*s**4
+        if p-q != k or gcd(p, q) != 1 or (6*(q-1) - (3*beta-8)*k) % (6*k):
+            raise AssertionError(("balanced pair", s, beta))
+        count += 1
+    return count
+
+
 if __name__ == "__main__":
     print("Eisenstein identities", check_divisors())
     projections, fibres = check_projection()
@@ -193,3 +255,7 @@ if __name__ == "__main__":
     print("Centered double transform", check_centered_transform())
     print("Transfer", check_transfer())
     print("Finite Fourier transform", check_fourier())
+    print("Reciprocity and mean reduction", check_reciprocity())
+    print("Formal slot substitutions", check_slots())
+    print("Unrestricted divisor multiplicities", check_unfolding())
+    print("Balanced pairs", check_balanced_pairs())

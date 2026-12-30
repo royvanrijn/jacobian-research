@@ -2,7 +2,7 @@
 
 Use the normalization \(R(T)\), exact degree-19 value \(C_{19}\), selected
 scales and chamber notation of the [lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md).
-There are six distinct conclusions.
+The last three sections concern the balanced sum itself.
 
 * Every finite real polynomial certificate in [Wang v2, Proposition 7.1](sources/wang-sixth-moment-2612.15262v2.pdf)
   on the stated region gives at most \(42-6\pi/715=41.97363698\ldots\).
@@ -28,6 +28,11 @@ There are six distinct conclusions.
   of (C14). Two reciprocal modulus bounds and Pascadi’s estimate
   remove short products and a range above the square root. The
   balanced short-shift sum survives in (C48).
+* Sections 14–16 give the full reciprocal action on smooth slots.
+  Formula (C60) replaces the marked test by a nonnegative smooth
+  weight on six unrestricted integers. The centered arithmetic
+  kernel has both signs after reciprocity and frequency summation.
+  The pooled sign on the prescribed input remains open.
 
 These are internal arguments. Neither the conjectured lower bound nor
 the asymptotic follows without further arithmetic.
@@ -2014,3 +2019,621 @@ cannot be intersected termwise. The remaining obligation is (C14)
 with this signed sum in its numerator. In particular the balanced
 range above is still present. Neither the sign nor the lower
 constant 42 follows from these estimates.
+
+## 14. The six variables under reciprocity
+
+Changing which variables undergo Poisson summation gives more
+symmetry than reordering a fixed tuple of six integers. We describe
+both operations. Then §15 realizes the entire group on one arithmetic
+sum at the precision of (C14). Section 16 tests positivity.
+
+Write \(C_Q(t)=\cos(2\pi t/Q)-c_Q(t)/\varphi(Q)\). Before any
+dyads put \(v=n_1n_2n_3,\ q=de,\ t=\lambda_v,\ x=\lambda_d,\
+y=\lambda_e,\ f(t,x,y)=\rho(t)m(t,x+y,x)\) with the mark of (C7).
+Exactly,
+\[
+\begin{split}
+ \Re\Sigma_\psi(0)
+  ={}&\sum_{d,e,u,n_1,n_2,n_3\ge1}
+   \frac{\varphi(d)}{dq}1_{(u,q)=1}
+   f(t,x,y)\Phi(2\pi uv/(qT)) C_q(uv)+\mathcal P_{\rm rem},\\
+ \mathcal P_{\rm rem}
+  ={}&\sum_q\frac1q\sum_{u\ge1,\ (u,q)=1}
+  \left[\sum_v d_3(v)\frac{c_q(v)}{\varphi(q)}F_q(v,u)
+                 -\mathcal P_0(q;F_q(\cdot,u))\right].           \tag{C49}
+\end{split}
+\]
+Here \(F_q\) is summed over the partitions of §8. The unit condition
+gives \(c_q(uv)=c_q(v)\). The last summand is the **whole** common
+residue of (6), taken once. The bracket saves a power after summation
+by §8. Keep it unchanged in every formula below. Arithmetic means
+introduced by changing a modulus are separate from that residue.
+
+**Proposition SixSlotReciprocity.** Take as generators the choice of
+any two numerator factors for double Poisson, exchange of the
+remaining product with the modulus by additive reciprocity, inverse
+double Poisson, and internal reorderings. On the smooth arguments the
+complete leading family consists of \(S_6\) and its simultaneous
+reflection, with the following arithmetic and error terms.
+
+**Arithmetic labels.** First take finite smooth dyads, inserting
+lower cutoffs equal to one on the positive integers and vanishing
+below \(1/2\). Keep those cutoffs, including on the free variables
+after the following divisions, and the original polynomial bounds
+on all labels throughout a word. Expand the unit indicator in (C49) with
+\(\mu(b),\ u=bw,\ b\mid q\). Set \(b_1=(d,b), b_2=b/b_1\),
+\(d=b_1 d',e=b_2 e'\), so \((d',b_2)=1\). Use
+\[
+ \frac{\varphi(d)}d 1_{(d',b_2)=1}
+ =\frac{\varphi(b_1)}{b_1}
+ \sum_{\substack{j\mid d'\\(j,b_1)=1}}\frac{\mu(j)}j
+ \sum_{h\mid(d',b_2)}\mu(h).
+\]
+Put \(d'=[j,h]D,\ e'=E\). Cancel \(b\) by \(C_{bQ}(bN)=C_Q(N)\).
+The outer factor is \(\mu(b)\varphi(b_1)\mu(j)\mu(h)/(b b_1 j)\).
+The inner summand is
+\[
+ \frac1Q C_Q(PXZ)\,W,\qquad
+ Q=\ell DE,\quad P=c AB,\quad \ell=[j,h],\quad c=1.             \tag{C50}
+\]
+Here \(A,B,X,Z\) are the four integers \(w,n_1,n_2,n_3\) in
+any order. Evaluate **every** old weight at
+\(d=b_1\ell D,e=b_2 E,u=bw\) and the original divisor arguments.
+This includes the dyads and the mark derivative. There are no other
+unit restrictions. The two fixed multipliers \(\ell,c\) will exchange
+roles. The sum of absolute outer factors on polynomial ranges is
+\(T^{o(1)}\) by divisor bounds and two harmonic sums.
+
+**One generator.** Fix the other four variables, write
+\(G=(P,Q), R=Q/G, M=P/G\), and regard \(W=W(X,Z)\) as smooth of
+compact support in the positive quadrant. With the negative Fourier
+convention of §11,
+\[
+ \begin{split}
+ \frac1Q\sum_{X,Z} W(X,Z) C_Q(PXZ)
+ &=\frac1{GR^2}\sum_{ij\ne0}\widehat W(i/R,j/R) C_R(ij\bar M)\\
+ &=\frac1P\sum_{X',Z'} W(QX'/P,QZ'/P)\, C_P(QX'Z')+\mathcal E,\\
+ \mathcal E&=\frac1{GR^2}\sum_{ij\ne0}\widehat W(i/R,j/R)
+     \left[\cos(\delta-\theta)-\cos\theta
+              +\frac{c_M(ij)}{\varphi(M)}-\frac{c_R(ij)}{\varphi(R)}
+     \right],                                                   \tag{C51}\\
+ \delta&=2\pi ij/(MR),\qquad \theta=2\pi ij\bar R/M .
+ \end{split}
+\]
+The complete transform is (C42) for all nonprincipal characters,
+or follows by first summing \(X\bmod R\) and then averaging over
+unit multipliers. Both axes vanish. Reciprocity gives the displayed
+angle. Fourier scaling supplies \((P/Q)^2\) in the second transform.
+This proves the identity even for modulus one.
+
+In (C43) language take \(k=(ij,R),l=(ij,M)\).
+Upon exchange the labels become \(l,k\), respectively. The reduced
+arguments \(r=R/k,m=M/l,a=ij/(kl)\) obey exactly the coprimalities
+of §12, and \(\delta=2\pi a/(mr)\). Both mean terms reduce by the
+same rule as (C43). Thus one can sum the labels back **before**
+choosing another Poisson pair. If frequency cuts are retained, apply
+them as multipliers of \(\widehat W(i/R,j/R)\) on both sides of
+the kernel identity, including in \(\mathcal E\). Inverse Poisson
+then uses the scaled inverse transform of the cut weight on the
+whole real plane. In general it no longer has the old support.
+In particular (C48) is not a permutation-invariant restriction on
+the six original integers.
+
+For \(X,Z\) of scales \(U,V\), with bounded scaled derivatives and
+\(PUV/Q\asymp T\), the error per fixed four integers is
+\[
+               \mathcal E\ll_* 1/Q+1/P+1/(GT).                 \tag{C52}
+\]
+Indeed the two Fourier lengths are \(R/U,R/V\), whose product
+divided by \(MR\) is \(\asymp 1/T\). On any nonzero rectangle
+\(0<|i|\le I,0<|j|\le J\), the sum of \((ij,h_0)\) is
+\(\ll \tau(h_0)^2 IJ\), by allocating every divisor of \(h_0\)
+between \(i,j\). Apply \(|c_{h_0}(ij)|\le(ij,h_0)\) and rapid
+Fourier decay. This gives (C52) also for lengths below one.
+Summing costs
+\(O_*(AB/\ell+DE/c+ABDE/T)\) with products here denoting dyadic
+sizes. Thus if both free products are below \(T\) by powers this
+step saves a power. The estimate does not give that saving on an
+arbitrary intermediate chart.
+
+**Closure.** Put \(H=PXZ/Q\) and form the six positive slots
+\[
+                 (A,B,X,Z,H/D,H/E).                            \tag{C53}
+\]
+Their product is \((\ell/c)H^3\). The new numerator factors are
+\(D,E,PX/Q,PZ/Q\) in the forward change of real variables, and
+the denominator factors are \(A,B\). Both \(H\) and the window
+are fixed. The slots become
+\((D,E,H/Z,H/X,H/A,H/B)\), exactly reflection \(s\mapsto H/s\)
+and a permutation, with \(\ell,c\) exchanged. To evaluate the new
+weight, apply the **inverse** slot substitution and then the original
+weight rule in (C50). The integer lattices in (C51) are summed anew.
+
+To see completeness, track the two indices designated as denominator
+through the permutations. They can move to any disjoint pair, with
+all six slots reflected at each move. Any two intersecting pairs
+have a common disjoint pair, and a partition into three pairs gives
+an odd cycle. Hence either parity reaches every pair. Internal
+reorderings finish any prescribed permutation. This gives all
+\(2\cdot6!=1440\) formal substitutions and there can be no others
+from these generators. For a finite word the exact result is its
+last sum plus each (C51) error evaluated on the transported input
+at that step, with the outer factors of (C50) and the single
+remainder in (C49). \(\square\)
+
+For comparison, fix the six **frequency-side** integers after the
+splits of §12 and let \(a\) denote the signed numerator. On
+\(N=mr\), the phase divided by \(2\pi\) is
+\(a e_r/N\bmod 1\), where \(e_r\) is the idempotent equal to 1
+at the prime powers of \(r\) and 0 at those of \(m\). All allowed
+repartitions of the four denominator factors group them two and
+two without splitting a common prime. Complement replaces \(e_r\)
+by \(1-e_r\). Distinct noncomplementary partitions of prime powers
+have neither identical phases nor the reciprocal relation, since
+\(a\) is a unit. Even allowing numerator reassignments, a relabeling
+valid on **all** pairwise coprime inputs must keep the numerator
+pair for an identity with the original correction \(a/N\).
+Indeed the reduced phase denominator is \(r\), and the complementary
+phase has reduced denominator \(m\). Test on six distinct primes.
+Once the phase denominator is fixed, let one of its primes
+vary. Equality modulo that denominator for all such primes forces
+the two rational ratios of the remaining products to agree
+(up to the allowed sign). Unique factorization fixes their slots.
+Thus universal fixed-tuple relabelings for equality or reciprocity
+are just the three within-pair swaps and exchange of the two lower
+products (16 choices, ignoring signs). Accidental coincidences
+are possible. For an arbitrary relabeling of a sum all arithmetic
+indicators must be pulled back along with the weight.
+
+## 15. A nonnegative smooth weight for the entire sign test
+
+There is a way to remove **all** the marking derivatives, unit
+restrictions and totient factors together. One must change the
+normalization by two logarithms. The reason is that freeing the
+numerator integrates the mark once in each divisor variable.
+
+For real \(F(\alpha,p)\) smooth and compactly supported, require
+\(p=(x,y,z)\in(0,1)^3,\ x+y<1\) throughout its support. Write
+\(\alpha=(\lambda_{n_1},\lambda_{n_2},\lambda_{n_3})\),
+\(t=\sum\alpha_i,\ x=\lambda_d,\ y=\lambda_e,\ z=t-x-y\).
+Define
+\[
+ \begin{split}
+ S_T[F]&=\sum_{d,e,u,n_1,n_2,n_3\ge1}
+       \frac1{de}\Phi(2\pi uv/(deT))\,C_{de}(uv)\,F(\alpha,p),\\
+ F^\natural(s)&=F((s_1,s_2,s_3),(1-s_4,1-s_5,1-s_6)).
+                                                               \tag{C54}
+ \end{split}
+\]
+In particular \(u\) is **unrestricted**. On the window
+\(\lambda_u=1-z+O(1/L)\). The argument in (C54) uses \(1-z\)
+exactly for the sixth slot.
+
+**Theorem UnrestrictedPairing.** On each selected scale and window,
+\[
+       \frac{9!\,2\pi S_T[F]}{a_3 TL^9 I_\Phi}
+                        =D_T(F^\natural)+o(1).                 \tag{C55}
+\]
+Consequently any permutation and simultaneous reflection of the six
+slots gives the same normalized sum up to \(o(1)\) if the resulting
+test also satisfies the support conditions. It suffices that the two
+slot tests agree after the symmetry on the trace hyperplane, by
+Wang (2). There is no condition on intermediate modulus sizes.
+
+**Proof.** We give the proof for \(F(\alpha,p)=a(\alpha)B(p)\)
+and justify smooth superposition below. Write
+\(B_t(x,y)=B(x,y,t-x-y)\). On the support, with \(v\asymp X\)
+and \(de\asymp Q\), both \(Q<T\) and \(Q<X\) hold by powers and
+\(X\ll T^{2-\delta}\) for some \(\delta>0\).
+
+*The cosine.* Its normalized contribution without \(9!\) is
+\(\Re\langle P_a,P_B\rangle_T+o(1)\). Indeed the second cubic
+has indices \(d,e,k\). For fixed \(v,d,e\), apply Poisson on the
+multiples \(de\,k\) with spacing \(de\). This is the first transform
+[OKAF (26)](sources/oneill-kirkby-sixth-moment.pdf), with test
+\(B_{\lambda_{de\,k}}(x,y)\), all integer frequencies \(u\), and
+factor \(1/(de)\). Fourier inversion gives
+\(2\pi e(-uv/(de))B_t(x,y)\Phi(2\pi uv/(deT))\).
+Only \(u>0\) occurs. The error before normalization on a block
+is \(\ll_\eta T^\eta(X/T+Q)\) as in §4. In detail the Taylor
+error per frequency before the spacing factor is
+\(O_\eta(T^{-1+\eta}(1+|u|X/(QT))^{-3})\), and there are
+\(O_\eta(XQ T^\eta)\) divisor tuples. One may insert a trace
+plateau enclosing the second support with the same strict margins,
+by rapid decay away from the diagonal.
+
+*The mean and its exact pole.* Separate \(a\) into exponentials
+\(e^{-\mathbf u\cdot\alpha}\) with imaginary shifts. On the relevant
+trace range these give \(b_{\mathbf u}(v)\) as in (6). In the
+Ramanujan part put \(b=(u,de),\ de=bq,\ u=bw\). Now \((w,q)=1\)
+and \(c_{bq}(bwv)/\varphi(bq)=c_q(v)/\varphi(q)\). The new mark is
+\[
+ \begin{split}
+ B^\dagger(q;t)
+ &=L^{-2}\sum_{b\ge1}\frac1b\sum_{de=bq} B_t(\lambda_d,\lambda_e)\\
+ &=\sum_{\ell de=q}\frac{\mu(\ell)}{\ell}
+       \sum_{i,j\ge1}\frac{B_t(\lambda_{\ell di},\lambda_{\ell ej})}
+                            {ij L^2}.                          \tag{C56}
+ \end{split}
+\]
+For a given final pair \(D,E\) with \(q\mid DE\), the common
+weight is \(q/(DE L^2)\) times
+\(\sum_{\ell de=q,\ \ell d\mid D,\ \ell e\mid E}\mu(\ell)=1\).
+At a prime of exponent \(j_0\) in \(q\), the first count splits
+\(j_0\) within the two valuation bounds. The subtracted count
+splits \(j_0-1\) with both bounds reduced by one, counting exactly
+the adjacent pairs of possible splits in the first interval.
+This proves the formula including prime powers.
+
+Put \(Y_{qw}(v)=B^\dagger(q;\lambda_v)\Phi(2\pi wv/(qT))\).
+Before multiplication by \(2\pi\), the exact mean equals
+\[
+ L^2\sum_{q\ge1}\frac1q\sum_{w\ge1,\ (w,q)=1}
+ \left(\mathcal P_{\mathbf u}(q;Y_{qw})+
+ \frac1{\varphi(q)}\sum_{\beta\bmod q}^*
+                    E_{\mathbf u}(\beta,q;Y_{qw})\right).      \tag{C57}
+\]
+In particular there is no individual residue selection at coincident
+shifts. This is the mean of a **new sum**. The principal remainder
+of (C49) has not been substituted for it.
+
+Here is a direct uniform estimate of the error in (C57). On moving
+the Mellin line to \(1/2\), the Dirichlet series of
+\(b_{\mathbf u}(v)c_q(v)/\varphi(q)\) is a product of the three
+shifted zetas times a factor \(\ll_\eta q^{-1/2+\eta}\) there.
+For \(p^j\Vert q\) the local coefficient multiplier at valuation
+\(i\) is 0 for \(i<j-1\), \(-1/(p-1)\) for \(i=j-1\) and 1
+thereafter. The local series on the new line therefore costs
+\(O((j+1)^2p^{-j/2})\), also after removing the three zeta factors.
+The crossed poles are precisely those in (C57) by Lemma 34.
+All fixed trace derivatives of \(B^\dagger\) are
+\(O(D_0(q))\), \(D_0(q)=\sum_{\ell de=q}1/\ell\), by (C56).
+Rapid Mellin decay and polynomial growth of zeta now give a cost
+on \(q\asymp Q'\), including \(L^2\), of
+\[
+ \ll_\eta (1+|\mathbf u|)^C T^{1+\eta}\sqrt{Q'/X}.
+\]
+Indeed there are \(O(Q'T/X)\) positive \(w\) per modulus and the
+Mellin transform costs \(O_*(\sqrt X)\). Since \(Q'\le O(Q)\)
+this saves a power.
+
+*The limiting pole.* Define
+\[
+ G_t(s_1,s_2)=\int_{s_1}^\infty\!\int_{s_2}^\infty
+                      B_t(v_1,v_2)\,dv_2\,dv_1 .
+\]
+Harmonic summation twice in (C56) and translation by
+\(\lambda_\ell\) give
+\[
+ B^\dagger(q;t)=\sum_{\ell de=q}\frac{\mu(\ell)}\ell
+            G_t(\lambda_d,\lambda_q-\lambda_d)
+    +O\left(L^{-1}\sum_{\ell de=q}\ell^{-1/2}\right).           \tag{C58}
+\]
+For each variable use \(\sum_{n\le T^a}1/n=La+O(1)\) for \(a\ge0\)
+and partial summation. In the first argument the translation costs \(O(\log(\ell)/L)\).
+In the second, \(\lambda_q-\lambda_d=\lambda_{\ell e}\) already.
+Keep \(q\le T\) throughout since (C56) vanishes above that and
+the main term in (C58) does too. The error in the normalized polar integral is \(O(1/L)\) for
+fixed shifts by the harmonic square bound in the
+[lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#what-remains).
+
+There is one boundary to check before using (23). Write
+\(k=\lambda_q\). For \(k<t-1-\xi\) there are no positive \(w\)
+for large \(T\). For \(|k-t+1|\le\xi\) the normalized integral
+is \(O_{\mathbf u}(\xi)\), since the count is \(O(qT/v)\)
+even at length one. Indeed (6) bounds it by a constant times
+\[
+ L^{-4}\sum_{q\le T}\frac{D_0(q)^2}q
+            \int_{|t-1-\lambda_q|\le\xi}dt .
+\]
+Above the strip the unit count has main
+\(\varphi(q)T I_\Phi/(2\pi v)\) and error \(O_\Phi(\tau(q))\),
+saving a power at fixed \(\xi\). Thus the limit uses \(k>t-1\).
+Also \(k<t\) with a margin on the support of \(G_t\).
+The four-entry limit OKAF Lemma 28 (23) applies up to the
+nonnegative coordinate faces by smooth cutoffs and domination.
+Indeed its positive majorant with \(|\mu|\) and shifts zero has
+the same four zeta factors, since the local change starts at
+\(O(p^{-2})\) in the weighted series. The same Fourier inversion
+as for (23) gives a constant times Lebesgue measure on the four
+entries, hence no mass on a face. This also justifies smoothing
+the strip and then letting \(\xi\downarrow0\).
+
+For distinct imaginary shifts integrate out the free entry as in
+OKAF Lemma 37. With row margin \(R_1\) and first column margin
+\(s\), its length is
+\(\int_0^{k/2}1_{x<s,R_1<k-x}\,dx\), where both margins must lie
+in the interval. Integrating \(s\) gives the function
+\[
+             J_t(x,y)=\int_x^y G_t(s,x+y-s)\,ds,\qquad y=k-x .
+\]
+The remaining row integral and the three residues give the
+alternating extension of \(h_a(x,y,t-k)\) by OKAF (30).
+Consequently the normalized pole (with \(2\pi\), without \(9!\))
+is in the limit
+\[
+ \int_{\Omega} h_a(x,y,z)
+          [J_t(x,y)-J_t(x,z)+J_t(y,z)]\,dx\,dy\,dz ,
+             \qquad t=x+y+z.                                   \tag{C59}
+\]
+Here \(x<y\) before folding, and \(0<t-k<1\) is exactly the
+restriction checked above. The bracket equals \(h_B\).
+Indeed take \(\Psi(t,k,x)=-\int_0^x G_t(s,k-s)ds\) as in (C7).
+Then \(V\psi=\partial_1\partial_2 G_t=B_t\) at fixed trace.
+At each interior ordered triple one can multiply \(\psi\) by a
+compact cutoff equal to one near the entire cube between its
+extreme coordinates. This preserves the profile at that triple
+and all six values in (C3). Its alternant is the bracket.
+
+The estimates extend to collisions and smooth superpositions.
+For the normalized polar integral they cost at most a polynomial
+in the imaginary shifts. To see this in (6), apply the one-variable maximum
+principle on
+\(\mathbf u+z(1,2,3)\), choosing \(1<|z|<10\) away from the
+three moduli of the collision points. On that circle the two
+zetas are \(O(L(1+|\mathbf u|)^C)\) each and divisor and power
+factors change by bounded multiples. This last argument uses
+holomorphy of the total residue and the explicit meromorphic
+identity (6) continued over bounded real shifts. The same bound
+on a neighborhood gives equicontinuity, so the limiting formula
+extends to collisions. The physical estimate uses the smooth
+seminorm bound of Wang §5 and A.1. Thus Fourier inversion in
+\(\alpha\) against rapidly decreasing coefficients is justified,
+also with a smooth compact \(p\)-dependent amplitude \(B\), since
+only finitely many of its derivatives entered the bounds. For
+complex exponentials take the real linear combinations giving
+real symbols. Subtraction and Wang (3) prove (C55). \(\square\)
+
+**Corollary PositiveWeight.** Choose any nonnegative partition
+\(w_i\) as in §6 and put
+\[
+ F_+(\alpha,p)=3G_3(\alpha)\chi_\epsilon(t)\omega(p)w_3(p),
+       \qquad t=\sum p_i .
+\]
+Then for **every** admissible marking in (C13), even a different
+one, at fixed cutoff,
+\[
+ \frac{2\pi\Re\Sigma_{\psi_\epsilon}(0)}{a_3 TL^7 I_\Phi}
+   =\frac{2\pi S_T[F_+]}{a_3 TL^9 I_\Phi}+o(1)
+   =\|P_{G_3\sin\theta_\epsilon}\|_T^2
+                      -\int_\Omega\chi_\epsilon h_1^2+o(1).     \tag{C60}
+\]
+The trace function in the last symbol is evaluated at the sum of
+its arguments. On the arithmetic support \(G_3=1\).
+Thus the **same** open sign (C14) can be tested on (C54) with
+nonnegative smooth weights, retaining the centered cosine.
+
+Indeed the support margin for \(F_+\) is that of (C13).
+Symmetrizing the last triple gives \(G_3\chi_\epsilon\omega\)
+exactly. In \(D_T\), insert \(G_3\) on the last triple and remove
+\(\omega\) by (C5), as in §6. Apply (C55) and the pairing in §6.
+Move one sine to the first triple by the trace relation and use
+Wang (3). The positive square therefore has a subtraction of main
+order. In the **original** marked pairing the coalesced polar limit
+is \(\int_\Omega\chi_\epsilon\omega h_1^2\) by (C3), (C8).
+It is the defect, not the two terms separately, that allows removal
+of \(\omega\).
+
+There is also local independence of the choice of mark. Multiply
+(C13) by any fixed symmetric smooth function of \(p\) and take the
+difference for two partitions of unity. Its alternant vanishes,
+so (C3) kills the polar limit and the symmetrized cubic symbol.
+The latter gives a zero polynomial by relabeling its three factors.
+Hence (C8) gives \(o(TL^7)\) for the difference of the remainders.
+The derivative in (C7) acts on the entire modified test. This
+argument permits a symmetric shape localization, not a cut on an
+individual Fourier coefficient. On (C10) even the finite mark is
+fixed. Where \(\chi_\epsilon=\omega=w_3=1\) locally, it is
+\[
+        m(t,x+y,x)=\{2(z-x)(z-y)-(x-y)^2\}/4 .                  \tag{C61}
+\]
+It is strictly positive on (C10). The conclusion about the leading
+pool transfers to (C48) by §13, with the height limit first.
+\(\square\)
+
+## 16. Testing the symmetric component
+
+There are three distinct positivity questions. Does the group
+average kill the marked smooth factor? Does the arithmetic kernel
+become positive semidefinite on two-factor inputs after summing
+frequencies? Is the sum nonnegative to leading order on its one
+prescribed input? The following tests separate the last question
+from the first two.
+
+**The smooth factor.** In (C53) take all labels one and use logs
+to base \(H\), so the sum of the six coordinates is 3. In the
+height limit the three arguments of the mark are the complements
+of the two denominator slots and the slot occupied by \(u\).
+Take the uniform average over permutations and reflection of
+the mark alone. At either of
+\[
+       (X,1-X),\qquad X_+=(.45,.45,.45),\quad X_-=(.35,.50,.50),
+\]
+the multiset is reflection invariant. Both are cubic diagonals
+at trace 1.35. Take \(0<\epsilon<.01\). For \(X_+\) the only
+nonzero contributions come from permutations of \((.45,.45,.55)\)
+with the largest last. They are positive by (C61). Equal triples
+have zero derivative. For \(X_-\) only \((.35,.50,.50)\) and its
+permutations can contribute. With one of the tied maxima last,
+equivariance forces \(w_3=1/2\), and \(\Delta=0\) kills its derivative
+term. The mark is \(-(.15)^2/8\). The other orders give zero.
+Triples of trace \(3/2\) are outside the cutoff. The inequalities
+persist on neighborhoods at fixed cutoff, also for the original
+base \(T\) on the window by smoothness. Thus the group average
+neither annihilates this factor nor gives a positive semidefinite
+cubic kernel. This test alone leaves out the arithmetic weights.
+
+**The original summands.** There is also an exact reindexing test.
+Before Möbius inversion write \(H=uv/q\) and use rational slots
+\((n_1,n_2,n_3,u,H/d,H/e)\) with product \(H^3\). Sum over positive
+rational slots and \(H\), giving zero weight unless the first four
+slots and \(H/s_5,H/s_6\) are positive integers and
+\((s_4,(H/s_5)(H/s_6))=1\). On this support substitute the six
+integers in the full weight in (C49). The centered factor depends
+only on \(H\), being
+\(\cos(2\pi H)-\mu(\operatorname{den}H)/\varphi(\operatorname{den}H)\).
+Thus an orbit sum uses the same centered factor throughout. For
+integral \(H\) it vanishes. Otherwise no slot and its reflection
+can both be integers, so only permutations within the two groups
+are admissible. This explains why the change of lattice by Poisson
+in (C51) matters.
+
+For instance take \(B=2^j\) tending to infinity,
+\(d=B^7,e=B^{10},n_i=u=B^{10}+l\) with \(l\) odd,
+and \(T=2\pi H/t_0\) for \(\Phi(t_0)>0\). The denominator is
+\(B^{17}\), the mean vanishes, and both totient ratios are \(1/2\).
+The limiting marked triple is \((.35,.50,.50)\) up to the order
+of its first two entries. Its limiting derivative is strictly
+negative as above. Modulo one,
+\[
+                    H\equiv 4l^3/B^7+l^4/B^{17}.
+\]
+For \(l=1\) the cosine tends to 1, and for an odd integer nearest
+\(B^{7/3}/2\) it tends to \(-1\). Thus even summing each entire
+rational orbit permits either sign with the actual weights.
+
+**Proposition BalancedSigns.** Form the matrix indexed by ordered
+pairs of positive integers, with row \((d,e)\), column \((u,n_1)\)
+and entry the sum over \(n_2,n_3\) of the centered summand in
+(C49) for (C13). Symmetrize by transposition. For every fixed
+\(0<\epsilon<.01\), every admissible marking and every window as
+in §6, this matrix has zero diagonal and has off-diagonal entries
+of both signs at every sufficiently large height. This holds also
+
+* after averaging the two orders inside each pair,
+* on the (C48) part with \(w,n_1\) the selected pair, indexed by
+  \((u,n_1)=(bw,n_1)\) before expanding the unit condition,
+* for the entire unrestricted sum (C54) with \(F_+\), even after
+  averaging over all four numerator roles.
+
+In particular the symmetric kernels are indefinite. This includes the selected scales.
+
+**Proof.** When \(q=un_1\), the centered factor is zero. In (C42)
+each allowed \(b\) then has \(g=q/b,\ r_0=1\), giving no retained
+piece in (C48). We construct entries where both orientations have
+the **same** sign after summing all frequencies.
+
+Fix \(t_0\) with \(\Phi(t_0)>0\). For any large \(T\), let \(s\)
+be a nearest multiple of 6 to \((T t_0/(18\pi))^{1/20}\), choose
+\(\beta=0,1\), and put
+\[
+ \begin{split}
+ Y&=3s^7+1+\beta\,3s^4/4,\qquad K=3s^4,\\
+ (d,e)&=(Y-2s^2,Y+2s^2),\qquad (u,n_1)=(Y-s^2,Y+s^2),\\
+ q&=de,\qquad p=un_1=q+K,\qquad U=q/K,\qquad U'=p/K=U+1,\\
+ t_s&=2\pi pq/(K^2 T)\longrightarrow t_0.                     \tag{C62}
+ \end{split}
+\]
+Here \(pq/K^2\sim9s^{20}\).
+We have \(Y\equiv1\bmod 3s\), hence \((q,p)=1\) and the unit
+restrictions in both directions hold. Also
+\[
+ U\equiv 1/K+\beta/2-4/3\pmod 1,\qquad
+          \cos(2\pi U)\longrightarrow
+           \begin{cases}-1/2&\beta=0,\\1/2&\beta=1.\end{cases}
+\]
+Indeed \(3s^7\) and \((3s^4/4)^2\) are multiples of \(K\).
+The four individual lengths have exponent .35, both products
+have exponent .70 and \(U,U'\) have exponent .50. In the forward
+direction the cosine on integers \(X=n_2,Z=n_3\) is
+\(\cos(2\pi XZ/U)\). In reverse it is \(\cos(2\pi XZ/U')\).
+The respective windows are \(\Phi(t_s XZ/U^2)\) and
+\(\Phi(t_s XZ/(U')^2)\).
+
+For clarity, let \(W(X,Z)\) include the window and the smooth
+mark, keeping \(\varphi(d)/d\) outside. Then
+\[
+ \sum_{X,Z\ge1} W(X,Z)\cos(2\pi XZ/U)
+             =U W(U,U)\cos(2\pi U)+O(1).                      \tag{C63}
+\]
+The same calculation applies to \(F_+\) and to the reverse entry.
+Here are details covering even the elongated boxes. Insert smooth
+cutoffs equal to one on the positive integers and zero below
+\(1/2\). On a dyad of lengths \(B,C\) with \(BC\asymp U^2\),
+ordinary Poisson gives phases \(XZ/U-iX-jZ\). In scaled coordinates
+the gradient divided by \(U\) can be small only when
+\(iB/U,jC/U\) are positive and comparable to one and \(ij\) is
+close to \(XZ/U^2\). This ratio stays in a compact subinterval
+of \((1/2,2)\). Thus only \(i=j=1\) at \(X=Z=U\) is stationary.
+Away from a fixed small scaled neighborhood of this point, repeated
+integration by parts bounds the integrals by
+\(O_N(BC(U+|i|B+|j|C)^{-N})\), since all scaled derivatives of
+the amplitude are bounded and the phase has second derivatives
+\(O(U)\). These bounds sum with arbitrary saving. Near the point
+put \(X=U(1+\xi), Z=U(1+\eta)\). The phase is \(U(\xi\eta-1)\).
+For a compact smooth amplitude \(A\), integration against
+\(e(U\xi\eta)\) gives \(A(0,0)/U+O(U^{-2})\) by Fourier inversion
+in \(\eta\) and the mean value theorem in \(\xi\) with rapid
+Fourier decay. This gives (C63).
+
+The Ramanujan mean before the factor \(1/q\) is
+\(O_*(U^2/q)=o(U)\) by the rectangle count of §14. At the stationary
+point the triple tends to \((.35,.35,.65)\), with trace 1.35,
+so (C61) gives \(W(U,U)\to .045\Phi(t_0)>0\).
+The totient factor is positive. Both orderings and the reverse
+direction have the same limits for the smooth factors.
+For \(F_+\) the last coordinate can also tend to .50 if the role
+of \(u\) is played by a transformed variable. Both triples have
+strict largest last and \(F_+=3\) there. Thus averaging all numerator
+roles in (C54) preserves the signs.
+
+Finally consider the selected sector in (C48). Here \(b=g=1\)
+is forced by coprimality. On a neighborhood of the stationary point
+the two selected variables are strictly shortest by powers, so the
+sum of the corresponding physical dyad weights equals one there.
+The proof of (C63) is unchanged. For either orientation the Fourier
+length product is \(\asymp T^{.40}\). On removing the common
+factor \(BC/q^2\asymp T^{-.40}\) of §12 on a dyad of lengths \(B,C\), the main size in
+(C63) including \(1/q\) is \(\asymp T^{.20}\).
+At fixed \(k\mid q,l\mid p\), a frequency dyad has
+\(O_*(\rho T^{.40}/(kl))\) pairs by divisor multiplicity.
+Failure of the first cut requires
+\(\max(k,l)\gg\sqrt\rho\,T^{.21}\), hence costs
+\(O_*(T^{.19})\). Failure of the second requires both labels
+\(\gg T^{.17}\), costing \(O_*(T^{.06})\). Only divisor-many
+labels occur. The removed Fourier mean costs
+\(O_*(T^{.40}/q)\) by the same rectangle count. The tails allow
+arbitrary saving. These strict margins leave both signs intact.
+
+A real symmetric matrix with zero diagonal and a nonzero entry
+has a negative two-by-two principal determinant. This proves the
+claimed obstruction to a sum of squares valid on free pair vectors.
+\(\square\)
+
+**What is still missing.** Even on the level of slot tests, imposing
+all the symmetries of (C55) and positivity of the physical sixth
+moment allows the wrong sign. Use the
+[middle-third model](SIXTH_ZETA_MOMENT_POSITIVITY.md#3-what-the-support-and-projection-tests-allow)
+\(P=F_1-F_{1/3}\) from Theorem ShellMoments. Its physical-minus-model
+defect is \(-F_{1/3}\), in the convention of §3 here. It satisfies
+the permutation, reflection, support, trace and projection tests.
+The value it assigns to the left side of (C60), multiplied by \(9!\),
+is
+\[
+  -9!\int_{D_{1/3}\Omega}\chi_\epsilon h_1^2
+               \ \longrightarrow\ -7/6561 .
+\]
+Indeed the middle third lies on the plateau of \(\omega\), and
+reflection halves (C2) in the limit. This is a comparison model,
+with no assertion that its values arise from the arithmetic sums.
+
+The explicit negative entries even rule out nonnegativity on every
+nonnegative pair vector by taking the sum of the two coordinate
+vectors. They give no lower or upper sign for the all-ones vector.
+In (C54) the remaining question is whether, **summed with exactly
+\(F_+\)**, the cosine falls short of its Ramanujan mean by at most
+\(o(TL^9)\) in the iterated one-sided sense of (C14). A further
+argument must control interactions between different pairs or exploit
+an additional property of this particular input. Neither the lower
+constant 42 nor an improvement of the numerical lower bound follows
+from the transformations above.
+
+**Internal checks.** From the repository root run
+`python3 research/arithmetic/check_sixth_exchanged.py`.
+With Python 3.12.3 the integer checks include 46,656 instances of
+the phase and mean reductions for \(1\le P,Q\le24,\ |i|,|j|\le4\),
+the closure of the 1,440 slot substitutions, 32,768 divisor
+multiplicities in (C56) for \(1\le D,E,q\le32\), and the gcd and
+phase congruence in (C62) for both choices at the first 100
+positive multiples of 6. These checks do not test the analytic
+limits, stationary phase errors or the pooled sign.
