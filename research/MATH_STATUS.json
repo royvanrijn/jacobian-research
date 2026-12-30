@@ -190174,7 +190174,7 @@
           "state": "proved",
           "canonical_source": "arithmetic/MAEDA_INTERMEDIATE_ORDERS.md",
           "checker": "arithmetic/check_maeda_intermediate.py",
-          "artifact_hash": "sha256:069d2f34ff1050c96b7c8281ad76da9f4f93f9510d53eb8ee80f6c74d57f07b3",
+          "artifact_hash": "sha256:a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
           "evidence": [
             "arithmetic/check_maeda_intermediate.py",
             "arithmetic/check_maeda_projectors.py"
@@ -190193,7 +190193,7 @@
             },
             {
               "path": "arithmetic/check_maeda_intermediate.py",
-              "sha256": "069d2f34ff1050c96b7c8281ad76da9f4f93f9510d53eb8ee80f6c74d57f07b3",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
               "locator": "operators, candidates, local, nonlinear, at23, order23, controls and main"
             },
             {
@@ -190204,6 +190204,193 @@
           ],
           "verification_note": "Internal run with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Positive and negative lift controls and the local cyclicity check at 23. Ghitza–McAndrew Theorem 1.5 covers the weight.",
           "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-BLOCK-SIGNS",
+          "title": "Discriminant squareclasses and simultaneous signs on blocks",
+          "scope": "Level one, k=12d+4 with d=2^m and m≥2. For q blocks of size b=d/q with q,b≥2, (75) lists the classes allowed by real and dyadic inertia and the given support. Local generator tests and (76)–(77) give the exact joint character constraints for the data tested. For q=2 use the extra dyadic, square reduction, odd cycle and half-sum conditions. This is a necessary test for fields.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M42, quadratic tests, (75)–(77) and the dyadic action"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-CHARACTERS. The infinite-family symmetry question remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-EVEN-INERTIA",
+          "title": "Even block inertia and reciprocity of the trace form",
+          "scope": "Level one, k=12d+4 with d=2^m and m≥2. A square block discriminant forces trace corank at least 2b at any ramified prime and the product (78), including wild places by odd-degree base change. Totally real imprimitive examples with the same dyadic permutation data exist for b=2 and every q=2^a≥4, without a Hecke realization claim.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M43, the Hasse symbols, Sylow reduction, trace dual and affine examples"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-CHARACTERS. The infinite-family symmetry question remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-SIGN-CRITERION",
+          "title": "A sign criterion common to every proper block size",
+          "scope": "For m≥5, d=2^m=8h, k=12d+4, and any finite odd prime support covering block ramification, full symmetry is equivalent to a squarefree reduction of type (4h,4h) and an odd number of type (h,2h,5h) whose product is a square modulo every support prime. Only good primes outside the support are used. Existence for unbounded m remains open.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M44, (79), the product contradiction and disjointness at two"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-CHARACTERS. The infinite-family symmetry question remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-UNIFORM-SLOPES",
+          "title": "Uniform low slopes near weight 16 and residue degree one",
+          "scope": "For p≥5 prime, w≥16 congruent to 16 modulo (p−1)p^240, the cuspidal Γ₀(p) U_p slopes below 9 agree with weight 16 including multiplicities. At w=12·2^m+4 with m≥2 this gives a residue-degree-one factor of the rational level-one Hecke algebra at p, possibly ramified.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M45, (80)–(82), integral moments, annihilator, Gauss comparison and simple lines"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-CHARACTERS. The infinite-family symmetry question remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MOVING-DISCRIMINANTS",
+          "title": "Quadratic discriminants and higher field ramification on one unbounded sequence",
+          "scope": "Level one, k=12d+4 with d=2^m and m≥2. Along an unbounded sequence of m, every quadratic field embedding unitally in A has discriminant above exp(c√log m) for an absolute c>0. Every embedded field of degree q>1 satisfies (83), even for trivial sign. In bounded degree the support escapes each fixed finite set. This leaves transitivity and varying fields open.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M46, sparse simultaneous choices, (83) and derangements"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-CHARACTERS. The infinite-family symmetry question remains open.",
+          "bounds": [
+            {
+              "quantity": "quadratic-subfield-discriminant",
+              "domain": "Unbounded sequence of exponents m in M46, k=12·2^m+4, fields B of degree q>1 embedding unitally in A. Natural logarithms. q=2.",
+              "sense": "lower",
+              "expression": "exp(c√log m) for an absolute c>0"
+            },
+            {
+              "quantity": "embedded-field-ramification-radical",
+              "domain": "Unbounded sequence of exponents m in M46, k=12·2^m+4, fields B of degree q>1 embedding unitally in A. Natural logarithms. N=4q!.",
+              "sense": "lower",
+              "expression": "(c′ log m)^(1/(310N))/(6N) for an absolute c′>0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-SIGN-CERTIFICATES",
+          "title": "Joint sign certificates at weights 388 and 772",
+          "scope": "Exact sign tests give S₃₂ and S₆₄. At 772 the quadratic candidates 17, 105, 1785 are excluded by 11 and 19. For each q≥4 every proper subset of the seven negative rows admits a character under (75) with the corank support, whereas the seven rows together admit none. Both weights are in the previously verified range.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "checker": "arithmetic/check_maeda_characters.py",
+          "artifact_hash": "sha256:2c627cf2df3d11c61e4d13b08f12e2bc0d4808a079c1f79385ec03247dd2cf3f",
+          "evidence": [
+            "arithmetic/check_maeda_characters.py",
+            "arithmetic/check_maeda_intermediate.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M47, both tables of auxiliary data, coranks, packet recursion, counts and replay"
+            },
+            {
+              "path": "arithmetic/check_maeda_characters.py",
+              "sha256": "2c627cf2df3d11c61e4d13b08f12e2bc0d4808a079c1f79385ec03247dd2cf3f",
+              "locator": "DATA, induced, solutions, quadratic, check and controls"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+              "locator": "operators, trace_matrix, cofactor_gcd, reduction and factors"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "forms, hecke and require for integral Fourier operators"
+            }
+          ],
+          "verification_note": "Internal CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. Checked cofactor products, primary multiplicities, squarefree factorizations, sign relations and all seven omissions for q≥4. Replayed M41 after sharing the trace routines.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c"
+            },
             {
               "path": "arithmetic/check_maeda_projectors.py",
               "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
@@ -194000,6 +194187,18 @@
           "source": "arithmetic/MAEDA_INTERMEDIATE_ORDERS.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+          "kind": "mathematical",
+          "question": "For unbounded m≥5 with d=2^m=8h and k=12d+4, are there good primes outside the odd trace cofactor support of types (4h,4h) and (h,2h,5h), with an odd number of the latter having product square at every support prime?",
+          "source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-CHARACTERS",
+          "kind": "verification",
+          "question": "Review M42–M47, including local signs, odd-degree base change, the affine models, the moment lattice, the weight-16 annihilator, Gauss valuations and the sparse choice of primes. Replay the two sign certificates.",
+          "source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -194549,6 +194748,7 @@
         "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
+        "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
@@ -195092,6 +195292,8 @@
         "VERIFY-ARITH-MAEDA-PAIR-TRACES",
         "GAP-ARITH-MAEDA-BLOCK-UPPER",
         "VERIFY-ARITH-MAEDA-BLOCK-ORDERS",
+        "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+        "VERIFY-ARITH-MAEDA-CHARACTERS",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -566992,13 +567194,104 @@
           },
           {
             "path": "arithmetic/check_maeda_intermediate.py",
-            "sha256": "069d2f34ff1050c96b7c8281ad76da9f4f93f9510d53eb8ee80f6c74d57f07b3",
+            "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
             "locator": "operators, candidates, nonlinear, local, at23, order23 and controls"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Independently audit M36–M41, especially the dyadic interval minors, trace-dual determinant bounds, both degrees in (71), the ramification sum and the local order at 23. Replay the cofactor and all local lifts at weight 388."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+        "title": "Simultaneous Frobenius signs for infinitely many weights",
+        "scope": "For unbounded m≥5 with d=2^m=8h and k=12d+4, are there good primes outside the odd trace cofactor support of types (4h,4h) and (h,2h,5h), with an odd number of the latter having product square at every support prime?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+            "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+            "locator": "M44 and the remaining obligation after M47"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Find an unbounded source of the two shapes and an odd dependence among the triple prime rows without assuming full symmetry."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-CHARACTERS",
+        "title": "Audit the block sign and varying-weight arguments",
+        "scope": "Review M42–M47, including local signs, odd-degree base change, the affine models, the moment lattice, the weight-16 annihilator, Gauss valuations and the sparse choice of primes. Replay the two sign certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+            "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+            "locator": "M42–M47, including Replay and remaining obligation"
+          },
+          {
+            "path": "arithmetic/check_maeda_characters.py",
+            "sha256": "2c627cf2df3d11c61e4d13b08f12e2bc0d4808a079c1f79385ec03247dd2cf3f",
+            "locator": "DATA, induced, solutions, quadratic, check and controls"
+          },
+          {
+            "path": "arithmetic/check_maeda_intermediate.py",
+            "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+            "locator": "operators, trace_matrix, cofactor_gcd, reduction and factors"
+          },
+          {
+            "path": "arithmetic/check_maeda_projectors.py",
+            "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+            "locator": "forms, hecke and require for integral Fourier operators"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check both implications in M44, the low rows of (81), the exceptional slope cases and all dependencies of the character rows. Replay M47 separately."
+      },
+      {
+        "id": "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+        "title": "Eichler–Shimura comparison on full cohomology",
+        "scope": "Sahu v1 Theorem 1.1 and Proposition 4.3 for even w≥16 and Γ₀(p). Ordinary degree-one cohomology with the right polynomial action corresponds to M_w plus antiholomorphic cusp forms, compatibly with the Fourier U_p double coset.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+            "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+            "locator": "M45, integral matrices, right action, coset sum and Sahu v1 proof locators"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MAEDA-POLLACK",
+        "title": "A prime detecting a short linear combination of characters",
+        "scope": "Pollack Theorem 1.4 for an exponent-two character group of conductor f and length four, principal coefficient one, maximum positive or negative weight W. A prime away from f detects the combination through O_ε(W^(1/4) f^ε).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+            "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+            "locator": "M46, Selecting few primes, both weights 4D and modulus excluding 3"
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
@@ -877487,6 +877780,106 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-BLOCK-SIGNS",
+        "premises": [
+          "ARITH-MAEDA-BLOCK-ORDER",
+          "ARITH-MAEDA-PAIR-TRACES",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES"
+        ],
+        "conclusion": "ARITH-MAEDA-BLOCK-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M42, quadratic tests, (75)–(77) and the dyadic action"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-EVEN-INERTIA",
+        "premises": [
+          "ARITH-MAEDA-BLOCK-SIGNS",
+          "ARITH-MAEDA-BLOCK-ORDER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-MAEDA-EVEN-INERTIA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M43, the Hasse symbols, Sylow reduction, trace dual and affine examples"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-SIGN-CRITERION",
+        "premises": [
+          "ARITH-MAEDA-BLOCK-SIGNS",
+          "ARITH-MAEDA-PAIR-TRACES",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-MAEDA-SIGN-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M44, (79), the product contradiction and disjointness at two"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-UNIFORM-SLOPES",
+        "premises": [
+          "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+          "ARITH-MAEDA-PAIR-TRACES"
+        ],
+        "conclusion": "ARITH-MAEDA-UNIFORM-SLOPES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M45, (80)–(82), integral moments, annihilator, Gauss comparison and simple lines"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MOVING-DISCRIMINANTS",
+        "premises": [
+          "ARITH-MAEDA-UNIFORM-SLOPES",
+          "ARITH-MAEDA-PAIR-TRACES",
+          "EXT-ARITH-MAEDA-POLLACK",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-KADIRI-WONG-LEAST-PRIME"
+        ],
+        "conclusion": "ARITH-MAEDA-MOVING-DISCRIMINANTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M46, sparse simultaneous choices, (83) and derangements"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-SIGN-CERTIFICATES",
+        "premises": [
+          "ARITH-MAEDA-BLOCK-SIGNS",
+          "ARITH-MAEDA-SIGN-CRITERION",
+          "ARITH-MAEDA-BLOCK-ORDER",
+          "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+        ],
+        "conclusion": "ARITH-MAEDA-SIGN-CERTIFICATES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "locator": "M47, both tables of auxiliary data, coranks, packet recursion, counts and replay"
+        }
+      },
+      {
         "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "premises": [
           "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
@@ -893824,6 +894217,48 @@
               "path": "arithmetic/HECKE_THREE_PRIMARY_TWISTS.md",
               "sha256": "fcdae3653640d6a869cdeeba283d726fc153ebc62b9671c23514c486dea1f755",
               "locator": "Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument"
+            }
+          }
+        ]
+      },
+      {
+        "id": "MAEDA-CHARACTER-SEQUENCE-EQUIVALENCE",
+        "title": "Unbounded sign certificates and connectivity in the dyadic family",
+        "members": [
+          "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+          "GAP-ARITH-MAEDA-SIGN-SEQUENCE"
+        ],
+        "directions": [
+          {
+            "id": "MAEDA-SIGN-TO-PAIR-SEQUENCE",
+            "premises": [
+              "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+              "ARITH-MAEDA-SIGN-CRITERION",
+              "ARITH-MAEDA-PAIR-TRACES"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M44, disjoint proper subset sums and the product of forced signs"
+            }
+          },
+          {
+            "id": "MAEDA-PAIR-TO-SIGN-SEQUENCE",
+            "premises": [
+              "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+              "ARITH-MAEDA-SIGN-CRITERION",
+              "ARITH-MAEDA-PAIR-TRACES"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M44 converse, discard m<5 and use cyclotomic disjointness for each remaining weight"
             }
           }
         ]
@@ -920630,6 +921065,17 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-DIFFERENCE-ROW"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M43 affine examples, M44 cyclotomic disjointness and M46 prime counts, Fact 2.1 and Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-MAEDA-EVEN-INERTIA",
+                "ARITH-MAEDA-SIGN-CRITERION",
+                "ARITH-MAEDA-MOVING-DISCRIMINANTS"
               ]
             }
           ],
@@ -1013371,6 +1013817,15 @@
                 "EXT-KADIRI-WONG-LEAST-PRIME",
                 "ARITH-K3-POLYNOMIAL-PRIME"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M46, Theorem 1 for the normal closure extended by the twelfth roots of unity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KADIRI-WONG-LEAST-PRIME",
+                "ARITH-MAEDA-MOVING-DISCRIMINANTS"
+              ]
             }
           ]
         },
@@ -1034027,6 +1034482,14 @@
                 "EXT-ARITH-GHOST-TWO-COLEMAN",
                 "ARITH-GHOST-TWO-FREDHOLM"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "Before M45, Theorem B3.4 for fixed p",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-UNIFORM-SLOPES"
+              ]
             }
           ]
         },
@@ -1034515,6 +1034978,14 @@
               "nodes": [
                 "ARITH-MAEDA-BLOCK-388"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M47, Theorem 1.5 includes both weights",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-SIGN-CERTIFICATES"
+              ]
             }
           ]
         },
@@ -1034599,6 +1035070,155 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-BLOCK-ORDER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-QUADRATIC-SUBFIELDS",
+          "title": "Computing quadratic subfields of number fields",
+          "citation": "A.-S. Elsenhans and J. Klüners, arXiv:1907.13383v1, Lemma 2.1 and §§2.3–2.5.",
+          "urls": [
+            "https://arxiv.org/pdf/1907.13383"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the norm reduction at a totally ramified prime, odd degrees, half-sums and simultaneous binary equations. M42 specializes the quadratic tests.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M42, Lemma 2.1 and §§2.3–2.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-BLOCK-SIGNS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-IMPRIMITIVE-PERMUTATIONS",
+          "title": "Imprimitive permutations in primitive groups",
+          "citation": "J. Araújo, J. P. Araújo, P. J. Cameron, T. Dobson, A. Hulpke and P. Lopes, arXiv:1611.06450v1, Definition 2.4 and Theorem 2.5.",
+          "urls": [
+            "https://arxiv.org/pdf/1611.06450"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked both directions of the cycle clustering criterion. M42 gives the packet proof and keeps all resulting signs.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M42, Definition 2.4 and Theorem 2.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-BLOCK-SIGNS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-SUBFIELD-GROUPS",
+          "title": "Computing subfields of number fields and applications to Galois group computations",
+          "citation": "A.-S. Elsenhans and J. Klüners, arXiv:1610.06837v2, Algorithm 42, steps 1–4.",
+          "urls": [
+            "https://arxiv.org/pdf/1610.06837"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the multiquadratic restriction from known generating subfields with the search over possible discriminant classes.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M42, Algorithm 42, steps 1–4",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-BLOCK-SIGNS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-TRACE-INVARIANTS",
+          "title": "On the arithmetic determination of the trace",
+          "citation": "G. Mantilla-Soler, arXiv:1308.2187v2, Lemma 2.1 and Definition 2.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1308.2187"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the tame unit and scaled parts in the local Hasse computation. M43 gives its own proof including the change of base at wild primes.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M43, Lemma 2.1 and Definition 2.4",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-EVEN-INERTIA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-WAN-VARIATION",
+          "title": "Dimension variation of classical and p-adic modular forms",
+          "citation": "D. Wan, author preprint, pp. 6–9, Lemmas 2.3, 2.4 and 3.1.",
+          "urls": [
+            "https://webapps.math.uci.edu/~dwan/gm.dvi"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Read the classical range, coefficient congruences and Katz basis bound (3.1) with level-dependent dimensions. M45 gives a separate prime-uniform argument.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M45, Lemmas 2.3, 2.4 and 3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-UNIFORM-SLOPES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-SAHU",
+          "title": "Eichler-Shimura theory for general congruence subgroups",
+          "citation": "S. Sahu, arXiv:2410.20385v1, Theorem 1.1, (1.2), (2.2)–(2.3), §2.3.1, (4.3), Proposition 4.3, Theorem 5.7 and §6.",
+          "urls": [
+            "https://arxiv.org/pdf/2410.20385v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the version-specific full cohomology statement, right action, determinant multiplier and representative formula, equivariance up to coboundary and the cusp restriction proof.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M45, Theorem 1.1, (1.2), (2.2)–(2.3), §2.3.1, (4.3), Proposition 4.3, Theorem 5.7 and §6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+                "ARITH-MAEDA-UNIFORM-SLOPES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-POLLACK",
+          "title": "Prime splitting in abelian number fields and linear combinations of Dirichlet characters",
+          "citation": "P. Pollack, author PDF, Definition 1.3, Theorem 1.4 and §4.",
+          "urls": [
+            "https://www.pollack-math.net/generalsplit6.pdf#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked primitive products, weights, dependence on exponent and length, conductor exclusions and the argument with the quotient of L-products. No effective Siegel constant is assumed.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "locator": "M46, Definition 1.3, Theorem 1.4 and §4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-POLLACK",
+                "ARITH-MAEDA-MOVING-DISCRIMINANTS"
               ]
             }
           ]
@@ -1416323,10 +1416943,11 @@
         },
         {
           "path": "arithmetic/check_maeda_intermediate.py",
-          "sha256": "069d2f34ff1050c96b7c8281ad76da9f4f93f9510d53eb8ee80f6c74d57f07b3",
+          "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
           "role": "evidence",
           "claims": [
-            "ARITH-MAEDA-BLOCK-388"
+            "ARITH-MAEDA-BLOCK-388",
+            "ARITH-MAEDA-SIGN-CERTIFICATES"
           ],
           "dependencies": [
             "ARITH-MAEDA-BLOCK-ORDER",
@@ -1416335,10 +1416956,122 @@
             "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
           ],
           "gaps": [
-            "VERIFY-ARITH-MAEDA-BLOCK-ORDERS"
+            "VERIFY-ARITH-MAEDA-BLOCK-ORDERS",
+            "VERIFY-ARITH-MAEDA-CHARACTERS"
           ],
           "statements": [],
-          "explanation": "Exact cofactor and finite residue and lift calculations for M41, including the T₂ and T₅ primary decomposition at 23."
+          "explanation": "Exact cofactor and finite residue and lift calculations for M41, including the T₂ and T₅ primary decomposition at 23. M47 reuses the trace matrix, cofactor and factorization checks."
+        },
+        {
+          "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+          "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-BLOCK-SIGNS",
+            "ARITH-MAEDA-EVEN-INERTIA",
+            "ARITH-MAEDA-SIGN-CRITERION",
+            "ARITH-MAEDA-UNIFORM-SLOPES",
+            "ARITH-MAEDA-MOVING-DISCRIMINANTS",
+            "ARITH-MAEDA-SIGN-CERTIFICATES",
+            "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+            "EXT-ARITH-MAEDA-POLLACK"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-BLOCK-ORDER",
+            "ARITH-MAEDA-PAIR-TRACES",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-KADIRI-WONG-LEAST-PRIME",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+            "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
+            "VERIFY-ARITH-MAEDA-CHARACTERS"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition M42 (Squareclasses and induced permutations).",
+              "kind": "proposition",
+              "line": 68,
+              "title": "Proposition M42 (Squareclasses and induced permutations).",
+              "nodes": [
+                "ARITH-MAEDA-BLOCK-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M43 (Even inertia and trace reciprocity).",
+              "kind": "proposition",
+              "line": 147,
+              "title": "Proposition M43 (Even inertia and trace reciprocity).",
+              "nodes": [
+                "ARITH-MAEDA-EVEN-INERTIA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M44 (A common sign obstruction).",
+              "kind": "theorem",
+              "line": 279,
+              "title": "Theorem M44 (A common sign obstruction).",
+              "nodes": [
+                "ARITH-MAEDA-SIGN-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma M45 (Uniform comparison with weight 16).",
+              "kind": "lemma",
+              "line": 340,
+              "title": "Lemma M45 (Uniform comparison with weight 16).",
+              "nodes": [
+                "ARITH-MAEDA-UNIFORM-SLOPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M46 (Moving discriminants).",
+              "kind": "theorem",
+              "line": 514,
+              "title": "Theorem M46 (Moving discriminants).",
+              "nodes": [
+                "ARITH-MAEDA-MOVING-DISCRIMINANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M47 (Weights 388 and 772).",
+              "kind": "proposition",
+              "line": 631,
+              "title": "Proposition M47 (Weights 388 and 772).",
+              "nodes": [
+                "ARITH-MAEDA-SIGN-CERTIFICATES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Block characters, trace reciprocity, the common cycle criterion, a prime-uniform slope argument, moving field bounds and two exact certificates."
+        },
+        {
+          "path": "arithmetic/check_maeda_characters.py",
+          "sha256": "2c627cf2df3d11c61e4d13b08f12e2bc0d4808a079c1f79385ec03247dd2cf3f",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-SIGN-CERTIFICATES"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-BLOCK-SIGNS",
+            "ARITH-MAEDA-SIGN-CRITERION",
+            "ARITH-MAEDA-BLOCK-ORDER",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-CHARACTERS"
+          ],
+          "statements": [],
+          "explanation": "Finite support and Frobenius checks, packet enumeration and character equations for both M47 certificates."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

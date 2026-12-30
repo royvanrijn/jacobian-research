@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24554 claim/source nodes, 19365 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1002; proved: 23231.
+The graph contains 24564 claim/source nodes, 19373 implication rules and 155 documented equivalence components. conditional: 269; falsified: 52; open: 1004; proved: 23239.
 
-The complete endpoint inventory contains 1208 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1210 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 25 | 3 | 3 | 19 | 4 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 668 | 151 | 3 | 514 | 70 | 316 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 670 | 151 | 3 | 516 | 70 | 317 |
 | Combinatorics | 11 | 0 | 1 | 10 | 2 | 5 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1208 | 314 | 31 | 863 | 159 | 485 |
+| **Distinct endpoints** | 1210 | 314 | 31 | 865 | 159 | 486 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -203,6 +203,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | EQUIV-H21-DEGREE-TWELVE-FORMS | GAUSSIAN-H21-SAFETY-THROUGH-TWELVE; GAP-H21-DEGREE-TWELVE-FIVE-FORMS; GAP-H21-DEGREE-TWELVE-THREE-FORMS; GAP-H21-DEGREE-TWELVE-FOUR-ROOT-COLUMN | DERIVE-GAUSSIAN-H21-SAFETY-THROUGH-TWELVE: GAUSSIAN-H21-SAFETY-THROUGH-ELEVEN, GAUSSIAN-H21-DEGREE-TWELVE-NECESSARY-FACES; H21-TWELVE-TO-FIVE-FORMS: none; H21-FIVE-TO-THREE-FORMS: none; H21-THREE-TO-FIVE-FORMS: GAUSSIAN-ANGULAR-STATIONARY-ZERO-CHARGE, GAUSSIAN-WEIGHT-FIVE-POSITIVE-LOWEST-CHARGE; H21-THREE-TO-FOUR-ROOT-COLUMN: none; H21-FOUR-ROOT-COLUMN-TO-THREE: GAUSSIAN-ANGULAR-FIVE-THREE-ROOT-PROFILES |
 | EQUIV-ARITH-MAZUR-RUBIN-THREE-DOUBLING | GOAL-ARITH-MAZUR-RUBIN-THREE-PAIR; GOAL-ARITH-QUADRATIC-THREE-RANK-DOUBLING-GAP | RULE-THREE-MAZUR-RUBIN-TO-DOUBLING-GAP: ARITH-HECKE-THREE-NEAR-COMPANIONS; RULE-THREE-DOUBLING-GAP-TO-MAZUR-RUBIN: ARITH-HECKE-THREE-NEAR-COMPANIONS |
 | THREE-PRIMARY-PAIRING-NONIC-ESTIMATES | GAP-ARITH-HECKE-THREE-PRIMARY-PAIRING; GAP-ARITH-HECKE-THREE-PRIMARY-NONIC | RULE-THREE-PRIMARY-PAIRING-TO-NONIC: ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT; RULE-THREE-PRIMARY-NONIC-TO-PAIRING: ARITH-HECKE-THREE-PRIMARY-NONIC-COUNT |
+| MAEDA-CHARACTER-SEQUENCE-EQUIVALENCE | GAP-ARITH-MAEDA-PAIR-SEQUENCE; GAP-ARITH-MAEDA-SIGN-SEQUENCE | MAEDA-SIGN-TO-PAIR-SEQUENCE: ARITH-MAEDA-SIGN-CRITERION, ARITH-MAEDA-PAIR-TRACES; MAEDA-PAIR-TO-SIGN-SEQUENCE: ARITH-MAEDA-SIGN-CRITERION, ARITH-MAEDA-PAIR-TRACES |
 
 ## Moments and vanishing
 
@@ -9248,7 +9249,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 442 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 444 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -9913,6 +9914,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
 
 **Authored scope assessment:** For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
+
+**Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
 **Authored scope assessment:** For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.
 
@@ -13798,6 +13801,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-MAEDA-RELATIVE-TRACE](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-BLOCK-RAMIFICATION](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-BLOCK-388](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-BLOCK-SIGNS](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-EVEN-INERTIA](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-SIGN-CRITERION](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-UNIFORM-SLOPES](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-MOVING-DISCRIMINANTS](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-SIGN-CERTIFICATES](arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-ELLIPTIC-PERIOD](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-RANGE](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-WEIGHTS](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
@@ -14177,6 +14186,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-LONG-TWO-BRANCHES | verification | open | partial | Independently audit the period derivative, projected special domains, degree bound, projective saturation, Frobenius exclusions, parameter lifts and étale double covers of LT9–LT15. | VERIFY-ARITH-LONG-TWO-BRANCHES (open) |
 | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE | verification | open | partial | Specialist review of LY1–LY6: source transcription, bad-prime infinity inequalities, all good-prime valuations, four and five specialized character tests, leading cube normalization c=-2a, mirror Kummer descent, Stewart–Top in degrees10 and30, and abelianization-preserving tower cuts at the stated primes. Broader literature review is required before any priority or current-record claim. | VERIFY-ARITH-LYW-DEGREE-TEN-MIRROR-SLICE (open) |
 | VERIFY-ARITH-MAEDA-BLOCK-ORDERS | verification | open | partial | Independently audit M36–M41, especially the dyadic interval minors, trace-dual determinant bounds, both degrees in (71), the ramification sum and the local order at 23. Replay the cofactor and all local lifts at weight 388. | VERIFY-ARITH-MAEDA-BLOCK-ORDERS (open) |
+| VERIFY-ARITH-MAEDA-CHARACTERS | verification | open | partial | Review M42–M47, including local signs, odd-degree base change, the affine models, the moment lattice, the weight-16 annihilator, Gauss valuations and the sparse choice of primes. Replay the two sign certificates. | VERIFY-ARITH-MAEDA-CHARACTERS (open) |
 | VERIFY-ARITH-MAEDA-DYADIC-EXPONENT | verification | open | partial | Independently check M16–M20, including both rectangular boundaries, column scaling, precision of the upper inverse row, and descent to the full Hecke order. | VERIFY-ARITH-MAEDA-DYADIC-EXPONENT (open) |
 | VERIFY-ARITH-MAEDA-PAIR-TRACES | verification | open | partial | Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions. | VERIFY-ARITH-MAEDA-PAIR-TRACES (open) |
 | VERIFY-ARITH-MAEDA-PERIOD-FIBRES | verification | open | partial | Independently audit M7–M10 and replay the 32 partitions and two small twist ranks. | VERIFY-ARITH-MAEDA-PERIOD-FIBRES (open) |
@@ -14429,7 +14439,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GOAL-ARITH-HECKE-THREE-PRIMARY-DENSITY | goal | open | partial | For negative squarefree t ≡ 5 mod 12 does v₃(L(−1,χ_{−3t}))=1 together with r(−6t)=0 have positive lower relative density? This is the simultaneous complete three-primary outcome by (2) with the rank input on the double. | THREE-PRIMARY-PAIRING-NONIC-ESTIMATES (open); GAP-ARITH-HECKE-THREE-PRIMARY-COSINE (open); GAP-ARITH-HECKE-THREE-PRIMARY-CYCLIC-ACTION (open) |
 | GAP-ARITH-ABC-FREY-BAD-COEFFICIENT-ADJOINT-EXCESS | mathematical | proved / discharged | partial | For every primitive positive abc triple with at least two odd radical primes the excess sum over ell>=5 dividing N is identically zero. The exact equality is length S_ell + T_ell + v_ell(v_ell(Delta_E)) = v_ell(delta_1) prime by prime. | none in declared routes |
 | GAP-ARITH-ELLIPTIC-WEIGHTED-BRANCH-HAZARD | mathematical | open | partial | Prove infinite total predictable hazard for Haar-almost every vector in the positive certified K0 prefix C0 of ETP5. The exact kernel uses the actual reductions, formal depths and branch offsets, so no separate depth-one distribution hypothesis is required. This weighted divergence would imply zero intrinsic measure and A_K0=o(log B), while leaving Hasse infinitude open. ECM3 gives a sufficient conditional mean-variance route; its increasing-prime moment estimates are not established. EKX2 restricts a positive-density set to pole hazards only. | GAP-ARITH-ELLIPTIC-BRANCH-RETURN-RECURRENCE (open) |
-| GAP-ARITH-MAEDA-PAIR-SEQUENCE | mathematical | open | partial | For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂? | GAP-ARITH-MAEDA-PAIR-UPPER (open); GAP-ARITH-MAEDA-INERTIA-ORBIT (open); GAP-ARITH-MAEDA-BLOCK-UPPER (open) |
+| GAP-ARITH-MAEDA-PAIR-SEQUENCE | mathematical | open | partial | For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂? | GAP-ARITH-MAEDA-PAIR-UPPER (open); GAP-ARITH-MAEDA-INERTIA-ORBIT (open); GAP-ARITH-MAEDA-BLOCK-UPPER (open); MAEDA-CHARACTER-SEQUENCE-EQUIVALENCE (open) |
+| GAP-ARITH-MAEDA-SIGN-SEQUENCE | mathematical | open | partial | For unbounded m≥5 with d=2^m=8h and k=12d+4, are there good primes outside the odd trace cofactor support of types (4h,4h) and (h,2h,5h), with an odd number of the latter having product square at every support prime? | GAP-ARITH-MAEDA-PAIR-UPPER (open); GAP-ARITH-MAEDA-INERTIA-ORBIT (open); GAP-ARITH-MAEDA-BLOCK-UPPER (open); MAEDA-CHARACTER-SEQUENCE-EQUIVALENCE (open) |
 | GOAL-ARITH-IWASAWA-TWO | goal | open | partial | Among squarefree n > 0 congruent to 7 mod 12, ordered by n, does Q(√−n) have cyclotomic λ₃ = 2 with positive lower relative density? | GAP-ARITH-IWASAWA-TWO-SUPPORT (open); GAP-ARITH-IWASAWA-TWO-LOSS (open) |
 | GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED | mathematical | proved / discharged | complete | Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure? | none in declared routes |
 | GAP-ARITH-HURWITZ-UNIFORM-MARKED-MIXED | mathematical | proved / discharged | partial | For each integer r>=7 let N=2r+1 and fix an N-cycle P. Prove transitivity on the absolute Y_T space with the unique 3-cycle first and marked, under H=<Q_2,...,Q_(r-1),Q_1^2>. The absolute quotient uses simultaneous sheet relabeling preserving P. Powers of the full twist realize every such relabeling in the marked subgroup. | none in declared routes |
@@ -14960,7 +14971,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9250 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9260 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

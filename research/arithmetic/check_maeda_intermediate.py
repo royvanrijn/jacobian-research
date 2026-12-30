@@ -12,29 +12,39 @@ PINS = {2: 3725, 3: 1414, 5: 450, 7: 226, 11: 82, 13: 60, 17: 34,
         19: 28, 23: 21, 29: 2, 43: 26, 71: 2, 97: 14}
 
 
-def operators():
-    ops = hecke(K, [p for p in range(2, D+1) if fmpz(p).is_prime()])
-    ops[1] = fmpz_mat([[int(i == j) for j in range(D)] for i in range(D)])
-    for m in range(2, D+1):
+def operators(k=K):
+    d = k//12
+    ops = hecke(k, [p for p in range(2, d+1) if fmpz(p).is_prime()])
+    ops[1] = fmpz_mat([[int(i == j) for j in range(d)] for i in range(d)])
+    for m in range(2, d+1):
         if m not in ops:
             p = next(p for p in range(2, m) if m % p == 0)
             n = m//p
             ops[m] = ops[p]*ops[n]
             if n % p == 0:
-                ops[m] -= p**(K-1)*ops[n//p]
+                ops[m] -= p**(k-1)*ops[n//p]
         require(ops[m]*ops[2] == ops[2]*ops[m], "commutation")
     return ops
 
 
-def candidates(ops):
+def trace_matrix(ops):
+    d = len(ops)
     # trace(T_i T_j) is the dot product after transposing T_j.
-    rows = [ops[j] for j in range(1, D+1)]
+    rows = [ops[j] for j in range(1, d+1)]
     F = fmpz_mat([a.entries() for a in rows])*fmpz_mat(
         [a.transpose().entries() for a in rows]).transpose()
-    require(F == F.transpose() and F[0, 0] == D and
-            F[1, 1] == sum((ops[2]**2).entries()[::D+1]), "trace controls")
+    require(F == F.transpose() and F[0, 0] == d and
+            F[1, 1] == sum((ops[2]**2).entries()[::d+1]), "trace controls")
+    return F
+
+
+def cofactor_gcd(F):
     minor = fmpz_mat([row[1:] for row in F.tolist()[1:]])
-    c = gcd(int(F.det()), int(minor.det()))
+    return gcd(int(F.det()), int(minor.det()))
+
+
+def candidates(ops):
+    c = cofactor_gcd(trace_matrix(ops))
     require(c == prod(p**e for p, e in PINS.items()) and
             all(fmpz(p).is_prime() for p in PINS), "cofactor support")
 
