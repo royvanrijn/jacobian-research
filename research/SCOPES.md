@@ -132944,6 +132944,8 @@ A strict projective witness requires at least 28 points, rank nine or higher and
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
+The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -135705,6 +135707,20 @@ At degrees five and five or five and six a prescribed transfer can lie in a bad 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Disk Euler identity and parity transport with internal binary elimination of ranks 90 and 408. Exact rational projections and tests on two and four named extensions exclude the five remaining small candidates.
+
+### COMB-KEMPE-CHARGE
+
+[Comparing contractions at the two ends of a high-degree edge](combinatorics/KEMPE_CHARGE.md)
+
+**Exact scope:** In a least triangulated counterexample move one unit of charge from each five to each neighbour of degree at least seven, starting with 2(6−d). Positive centres have rings of length at most eleven after deleting low neighbours. A positive high vertex with just one high neighbour gives a strict increase in the sum of the two weights to the common face tips across that edge. An isolated edge in the high subgraph has at most one positive endpoint. Independent high vertices would force at least 24 fives with exactly one high neighbour.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython check of 170 cyclic degree words from the charge inequality and two exact rational projections. The three boundary tests leave 54 degree words. The resulting global inequality does not settle colourability.
 
 ### COMB-PARITY-JOINS
 

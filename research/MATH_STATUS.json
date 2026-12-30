@@ -204317,6 +204317,34 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_kempe_charge.py",
+          "artifact_hash": "sha256:a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_CHARGE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_charge.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-KEMPE-CHARGE",
+          "title": "Comparing contractions at the two ends of a high-degree edge",
+          "scope": "In a least triangulated counterexample move one unit of charge from each five to each neighbour of degree at least seven, starting with 2(6−d). Positive centres have rings of length at most eleven after deleting low neighbours. A positive high vertex with just one high neighbour gives a strict increase in the sum of the two weights to the common face tips across that edge. An isolated edge in the high subgraph has at most one positive endpoint. Independent high vertices would force at least 24 fives with exactly one high neighbour.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython check of 170 cyclic degree words from the charge inequality and two exact rational projections. The three boundary tests leave 54 degree words. The resulting global inequality does not settle colourability.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_CHARGE.md",
+              "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
+              "locator": "Theorem (Positive charge and the two ends of an edge)."
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -204836,7 +204864,8 @@
         "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.",
-        "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open."
+        "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
+        "The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components."
       ]
     },
     {
@@ -531230,6 +531259,34 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-CHARGE-TEST",
+        "title": "Positive local charges and exact contraction comparisons",
+        "scope": "Enumerate the positive cyclic degree words for one rule, test rim survival, spokes and smaller cones through length eleven and check the two comparisons on bases of the projected support systems.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_charge.py",
+            "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+            "locator": "positive_links, disk, screen, failures, possible, compare and run"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "index, signatures and projected_basis"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized, ring_words, can_fill and matchings"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -531473,9 +531530,14 @@
             "path": "combinatorics/KEMPE_SIGNED.md",
             "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
             "locator": "Replay and scope"
+          },
+          {
+            "path": "combinatorics/KEMPE_CHARGE.md",
+            "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
+            "locator": "Scope and next obstruction"
           }
         ],
-        "next_action": "Use failure at all contraction witnesses in a least counterexample. Compare the joint restrictions of the whole deletion colouring set around a common degree-five vertex, including counts on neighbouring edges.",
+        "next_action": "Use failure at all contraction witnesses. Compare shared weights along the subgraph induced by vertices of degree at least seven, and control degree-five vertices with a unique high neighbour in the charge inequality.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -851475,6 +851537,24 @@
           "path": "combinatorics/KEMPE_SIGNED.md",
           "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
           "locator": "Theorem (Signed counts and the heptagon bound)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-CHARGE",
+        "premises": [
+          "SRC-COMB-CHARGE-TEST",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-CHARGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_CHARGE.md",
+          "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
+          "locator": "Theorem (Positive charge and the two ends of an edge)."
         }
       },
       {
@@ -1441693,6 +1441773,53 @@
               "title": "Theorem (Signed counts and the heptagon bound).",
               "nodes": [
                 "COMB-SIGNED-HEPTAGON"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_charge.py",
+          "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-CHARGE-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Enumerate the positive cyclic degree words for one rule, test rim survival, spokes and smaller cones through length eleven and check the two comparisons on bases of the projected support systems.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_CHARGE.md",
+          "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-CHARGE"
+          ],
+          "dependencies": [
+            "SRC-COMB-CHARGE-TEST",
+            "SRC-COMB-ADJACENT-EQUATIONS",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-FIVE-LOCAL",
+            "COMB-CHOICE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "A single charge rule and two signed differences of contraction counts in a least triangulated counterexample.",
+          "statements": [
+            {
+              "locator": "Theorem (Positive charge and the two ends of an edge).",
+              "kind": "theorem",
+              "line": 42,
+              "title": "Theorem (Positive charge and the two ends of an edge).",
+              "nodes": [
+                "COMB-KEMPE-CHARGE"
               ],
               "mapping_kind": "exact-statement"
             }

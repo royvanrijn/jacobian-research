@@ -205,6 +205,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Prescribing a transfer fails at both degree pairs | Internal result | proved | [Source](KEMPE_CHOICE.md) |
 | One trapped class fails simultaneously at both low neighbours | Internal result | proved | [Source](KEMPE_CHOICE.md) |
 | Degree parity and a lower bound of 104 on a bad heptagon class with a transfer | Internal result | proved | [Source](KEMPE_SIGNED.md) |
+| Comparing contractions at the two ends of a high-degree edge | Internal result | proved | [Source](KEMPE_CHARGE.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -253,6 +254,7 @@ Scope limits:
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
 - At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
+- The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components.
 
 Tracked obligations (computed states):
 
