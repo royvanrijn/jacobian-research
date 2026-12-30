@@ -191654,6 +191654,174 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-MERSENNE-RANK",
+          "title": "A singleton rank and a three-line rank decide full symmetry",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. At (110), transitivity is equivalent to V=0 and full symmetry to V=0 and dim W<L in (111). In the transitive imprimitive case W is the largest proper subfield. One can take h₀=O(d log d) and h≤(3/4+o(1))d³, with h=o(d³) on (98).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open.",
+          "bounds": [
+            {
+              "quantity": "three-line-rank-precision",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Least integer h in (110) with the normalization.",
+              "sense": "upper",
+              "expression": "(3/4+o(1))d³"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-DESCENT",
+          "title": "Exact descent of block partitions with extra short traces",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. Under transitivity, (106) and dim W_π≥q at (115) give exactly the global proper equal block systems. All d lifted columns suffice. At most ∑_{i=0}^{⌊log_L d⌋} d^i pass over all sizes and there is a unique finest system if any pass.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M62, (115)–(116), trace Gram minors, product spaces and counting overgroups"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open.",
+          "bounds": [
+            {
+              "quantity": "compatible-dyadic-partitions",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Under transitivity, (106) and rank at least q in M62 at (115) over all proper sizes.",
+              "sense": "upper",
+              "expression": "∑_{i=0}^{⌊log_L d⌋} d^i"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PHASES",
+          "title": "Bounded multipliers for prescribed phases in trace lattices",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For a full lattice in the totally real algebra, n≤d², t≤d, and the support inequality in M63, targets annihilating the frequencies in (117) admit dual coefficients with the sizes and phase errors of (118).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M63, (117)–(118), torus autocorrelation, derivatives and finite approximation"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PROJECTION",
+          "title": "Two dyadic trace certificates at bounded precision",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. At (110), the vertex certificate (118) using the dual of the normalization is equivalent to transitivity. Together with its pair version (119) it is equivalent to full symmetry. The pair target uses one projection with nullity at most L−1. This allows mixed Hecke weights beyond (109).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M64, (119)–(121), targets on cross-block matrices and the common column span"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-DUAL",
+          "title": "Bounded certificates using integral Hecke operators",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For the dyadically integral part of the Hecke trace dual the M61 equivalences and field recovery hold at (122). The M64 certificates then use integral Hecke weights at 6d extra bits. Both precisions can be o(d³) on (98).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M65, (122)–(123), denominators and separate precision losses"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PRECISION",
+          "title": "Lower precision limits for the short trace spans",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. The zero singleton span of M65 requires h₀≥(6−o(1))d² log₂ d. For composite d the rank inequality at the three lines requires h≥(6−o(1))d² log₂ d for M65 and h≥(3 log₂ e−o(1))d² for M61. These are restrictions on the specified rank tests.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M66, (124)–(125), boxes on the trace dual and Hecke basis"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE-RANK. The unbounded sequence remains open.",
+          "bounds": [
+            {
+              "quantity": "singleton-rank-precision",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. If the dyadically integral Hecke trace dual in M65 gives V_𝕋=0.",
+              "sense": "lower",
+              "expression": "(6−o(1))d² log₂ d"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -195491,6 +195659,18 @@
           "source": "arithmetic/MAEDA_MERSENNE_TRACES.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+          "kind": "mathematical",
+          "question": "For unbounded odd primes m, d=2^m−1 and k=12d+10, do the spans in (111) at the least integer precisions (110) satisfy V=0 and dim W<L?",
+          "source": "arithmetic/MAEDA_MERSENNE_RANK.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-MERSENNE-RANK",
+          "kind": "verification",
+          "question": "Independently review M61–M66, including product dimensions, the common subfield, Gram minors, Fourier support and tails, projection targets, denominators and box counts.",
+          "source": "arithmetic/MAEDA_MERSENNE_RANK.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -196060,6 +196240,7 @@
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.",
         "M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.",
+        "M61–M66 reduce full symmetry to two ranks at the dyadic singleton and the ramified pair. Under transitivity the second span recovers the largest proper subfield if one is nontrivial. Mixed trace multipliers have a proved precision bound in the converse. Establishing these ranks independently in unbounded weight remains open, as does the three-coordinate precision problem of M59.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -196617,6 +196798,8 @@
         "VERIFY-ARITH-MAEDA-MERSENNE",
         "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
         "VERIFY-ARITH-MAEDA-MERSENNE-TRACES",
+        "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+        "VERIFY-ARITH-MAEDA-MERSENNE-RANK",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -570807,11 +570990,16 @@
             "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
             "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
             "locator": "M56, M58, M59 and remaining estimate"
+          },
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+            "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+            "locator": "M61, M64–M65 and final obligation"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Exclude all odd selections and proper block systems at the same weights, or establish (109) independently for unbounded prime m."
+        "next_action": "Prove both inequalities of (112) independently, exclude the odd selections and partitions at the same weights, or construct bounded multipliers in unbounded weight."
       },
       {
         "id": "GAP-ARITH-MAEDA-MERSENNE-ROWS",
@@ -570932,6 +571120,51 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check (104) before reduction of coboundaries, and both uses of subset separation. Replay (105) and M60 separately."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+        "title": "Ranks of short traces in unbounded Mersenne dimensions",
+        "scope": "For unbounded odd primes m, d=2^m−1 and k=12d+10, do the spans in (111) at the least integer precisions (110) satisfy V=0 and dim W<L?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+            "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+            "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
+          },
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+            "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+            "locator": "M66, (124)–(125), boxes on the trace dual and Hecke basis"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Bound the two spans without a Galois group hypothesis. M66 limits how far the precisions can be reduced in these tests."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-MERSENNE-RANK",
+        "title": "Audit the three-line rank and bounded multipliers",
+        "scope": "Independently review M61–M66, including product dimensions, the common subfield, Gram minors, Fourier support and tails, projection targets, denominators and box counts.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+            "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+            "locator": "M61–M66 and final obligation"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the two uses of (92) in M65 separately, and the joint rank over all frequencies in (121)."
       },
       {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
@@ -883055,6 +883288,112 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-RANK",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "ARITH-MAEDA-MERSENNE-PRIMES",
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-DESCENT",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-RANK",
+          "ARITH-MAEDA-MERSENNE-PACKING",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M62, (115)–(116), trace Gram minors, product spaces and counting overgroups"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PHASES",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-MULTIPLIER"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PHASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M63, (117)–(118), torus autocorrelation, derivatives and finite approximation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PROJECTION",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-RANK",
+          "ARITH-MAEDA-MERSENNE-PHASES",
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PROJECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M64, (119)–(121), targets on cross-block matrices and the common column span"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-DUAL",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-RANK",
+          "ARITH-MAEDA-MERSENNE-PHASES",
+          "ARITH-MAEDA-MERSENNE-PROJECTION",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "ARITH-MAEDA-MERSENNE-PRIMES",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-DUAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M65, (122)–(123), denominators and separate precision losses"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PRECISION",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-RANK",
+          "ARITH-MAEDA-MERSENNE-DUAL",
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PRECISION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "locator": "M66, (124)–(125), boxes on the trace dual and Hecke basis"
+        }
+      },
+      {
         "id": "RULE-MAEDA-SHORT-MULTIPLIER-TO-MERSENNE-SEQUENCE",
         "premises": [
           "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
@@ -900253,10 +900592,11 @@
       },
       {
         "id": "MAEDA-MERSENNE-SEQUENCE-EQUIVALENCE",
-        "title": "Two-cycle signs and full symmetry in Mersenne dimensions",
+        "title": "Dyadic ranks, two-cycle signs and full symmetry in Mersenne dimensions",
         "members": [
           "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
-          "GAP-ARITH-MAEDA-MERSENNE-ROWS"
+          "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+          "GAP-ARITH-MAEDA-MERSENNE-RANKS"
         ],
         "directions": [
           {
@@ -900287,6 +900627,36 @@
               "path": "arithmetic/MAEDA_MERSENNE.md",
               "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
               "locator": "M54 converse at a=3, disjointness and Chebotarev at each weight"
+            }
+          },
+          {
+            "id": "MAEDA-MERSENNE-RANKS-TO-SEQUENCE",
+            "premises": [
+              "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+              "ARITH-MAEDA-MERSENNE-RANK"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
+            }
+          },
+          {
+            "id": "MAEDA-MERSENNE-SEQUENCE-TO-RANKS",
+            "premises": [
+              "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+              "ARITH-MAEDA-MERSENNE-RANK"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+              "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
             }
           }
         ]
@@ -1042255,6 +1042625,48 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-MERSENNE-RESIDUAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-HOU-LEUNG-XIANG",
+          "title": "A Generalization of an Addition Theorem of Kneser",
+          "citation": "X.-D. Hou, K. H. Leung and Q. Xiang, Journal of Number Theory 97 (2002), 1–9, Theorem 2.4.",
+          "urls": [
+            "https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/a/6387/files/2017/08/Kneser-167tfeu.pdf#page=4"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the stabilizer term and separability hypothesis of Theorem 2.4 with the product-space argument over the rationals. The needed dimension facts are proved directly.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "locator": "M61, product dimension over a field with no intermediate field",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-GENERATING-SUBFIELDS",
+          "title": "Generating Subfields",
+          "citation": "J. Klüners, joint work with M. van Hoeij and A. Novocin, PARI 2013, slides 7–9.",
+          "urls": [
+            "https://pari.math.u-bordeaux.fr/Events/PARI2013/talks/Klueners-subfields.pdf#page=8"
+          ],
+          "resource_type": "slides",
+          "verification": "source_read",
+          "verification_basis": "Read the definition and principal subfields theorem on the two embeddings and their minimal block in a finite separable extension. The common block in M61 follows from M48.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+              "locator": "M61, principal subfields and equality of two embedding values",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RANK"
               ]
             }
           ]
@@ -1425757,6 +1426169,98 @@
           ],
           "statements": [],
           "explanation": "Finite inputs at 2039 for the uniform recurrence, joint traces at 382 and multiplier at 94."
+        },
+        {
+          "path": "arithmetic/MAEDA_MERSENNE_RANK.md",
+          "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-RANK",
+            "ARITH-MAEDA-MERSENNE-DESCENT",
+            "ARITH-MAEDA-MERSENNE-PHASES",
+            "ARITH-MAEDA-MERSENNE-PROJECTION",
+            "ARITH-MAEDA-MERSENNE-DUAL",
+            "ARITH-MAEDA-MERSENNE-PRECISION"
+          ],
+          "dependencies": [
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-MAEDA-MERSENNE-BLOCK",
+            "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+            "ARITH-MAEDA-MERSENNE-ORDERS",
+            "ARITH-MAEDA-MERSENNE-PACKING",
+            "ARITH-MAEDA-MERSENNE-PRIMES",
+            "ARITH-MAEDA-MERSENNE-TRIPLES",
+            "EXT-ARITH-MAEDA-DELIGNE"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+            "GAP-ARITH-MAEDA-MERSENNE-RANKS",
+            "VERIFY-ARITH-MAEDA-MERSENNE-RANK",
+            "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M61 (The singleton and the common block).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem M61 (The singleton and the common block).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M62 (Descent with additional traces).",
+              "kind": "theorem",
+              "line": 173,
+              "title": "Theorem M62 (Descent with additional traces).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma M63 (Approximating prescribed phases).",
+              "kind": "lemma",
+              "line": 245,
+              "title": "Lemma M63 (Approximating prescribed phases).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PHASES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M64 (Two bounded certificates for full symmetry).",
+              "kind": "theorem",
+              "line": 356,
+              "title": "Theorem M64 (Two bounded certificates for full symmetry).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PROJECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M65 (Integral Hecke weights).",
+              "kind": "theorem",
+              "line": 456,
+              "title": "Theorem M65 (Integral Hecke weights).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-DUAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M66 (Necessary precision for the rank inequalities).",
+              "kind": "proposition",
+              "line": 524,
+              "title": "Proposition M66 (Necessary precision for the rank inequalities).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PRECISION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rank and exact descent of block traces, bounded multiplier tests, trace dual denominators and the necessary precision of the rank inequalities."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
