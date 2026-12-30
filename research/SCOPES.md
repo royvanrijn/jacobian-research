@@ -70522,6 +70522,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument by virtual retraction onto the first three strands, finite-index specialized images, characteristic subgroups and simultaneous integral lattice matching. The remaining closure implication is open.
 
+### JONES-FOUR-BRAID-FRAME-CENTRALIZER
+
+[The centralizer of the marked four-strand translation](jones-unknot/FOUR_BRAID_ORBIT.md)
+
+**Exact scope:** Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from the integral lift and the plane shear at −1, with exact eigenframe and interchange checks. No centralizer condition in the profinite completion is assumed.
+
+### JONES-FOUR-BRAID-APARTMENT-ORBIT
+
+[The marked apartment and the four nearest neighbours at infinity](jones-unknot/FOUR_BRAID_ORBIT.md)
+
+**Exact scope:** For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exhaustion by 1459 sixth-root column candidates and 64 triples, using Python 3.12.3 and SymPy 1.14.0. No stopping bound for component nonmembership.
+
+### JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION
+
+[A finite quotient with 78,125 marked conjugacy orbits](jones-unknot/FOUR_BRAID_ORBIT.md)
+
+**Exact scope:** One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof via the order-ten specialization and the class-five pure braid quotient. Exact internal ranks modulo five include the eleven power relations at the last layer. No unrestricted orbit closedness claim.
+
 ### JONES-FOUR-BRAID-SPAN-SIX
 
 [Detection through plane span six at folded trace minus fourteen](jones-unknot/FOUR_BRAID_SPAN_SIX.md)

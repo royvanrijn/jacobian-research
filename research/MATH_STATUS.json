@@ -99462,6 +99462,60 @@
           "graph_scope_note": "For a discrete Salter element in the ambient profinite braid closure, one braid matches the determinant, jets at ±1, sixth-root values, fourth-root quotient and full matrices at orders 8, 10 and 18 of −t upstairs. Separability is equivalent to ambient closure of the corresponding subgroup of the folding kernel inside the simultaneous kernel."
         },
         {
+          "id": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+          "title": "The centralizer of the marked four-strand translation",
+          "state": "proved",
+          "scope": "Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "checker": "jones-unknot/verify_four_braid_orbit.py",
+          "artifact_hash": "sha256:f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof from the integral lift and the plane shear at −1, with exact eigenframe and interchange checks. No centralizer condition in the profinite completion is assumed.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+          "title": "The marked apartment and the four nearest neighbours at infinity",
+          "state": "proved",
+          "scope": "For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "checker": "jones-unknot/verify_four_braid_orbit.py",
+          "artifact_hash": "sha256:f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exhaustion by 1459 sixth-root column candidates and 64 triples, using Python 3.12.3 and SymPy 1.14.0. No stopping bound for component nonmembership.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+          "title": "A finite quotient with 78,125 marked conjugacy orbits",
+          "state": "proved",
+          "scope": "One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "checker": "jones-unknot/verify_four_braid_orbit.py",
+          "artifact_hash": "sha256:f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof via the order-ten specialization and the class-five pure braid quotient. Exact internal ranks modulo five include the eleven power relations at the last layer. No unrestricted orbit closedness claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀."
+        },
+        {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
           "title": "Detection through plane span six at folded trace minus fourteen",
           "state": "proved",
@@ -402513,6 +402567,42 @@
         ]
       },
       {
+        "id": "JONES-SALTER-APARTMENT-SHELL",
+        "kind": "source",
+        "title": "Frame and first neighbours in the four-strand target",
+        "scope": "The ordered frame diagonalizes A,C and x. The 64 candidate column triples leave precisely I, x, x⁻¹, z, z⁻¹ after the form, radical, determinant and lift tests.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_orbit.py",
+            "sha256": "f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+            "locator": "matrices and neighbours"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "JONES-SALTER-ORBIT-BRACKET-RANKS",
+        "kind": "source",
+        "title": "Ranks for conjugation by the difference of two twists",
+        "scope": "In characteristic five the four leading bracket ranks are 3, 4, 10 and 21. The last image is independent of all eleven fifth powers, giving rank 32.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_orbit.py",
+            "sha256": "f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+            "locator": "ranks, action, fifth and rank"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "JONES-SALTER-KERNEL-JETS",
         "kind": "source",
         "title": "First jets and small values of the correction words",
@@ -402621,11 +402711,16 @@
             "path": "jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md",
             "sha256": "3d1a9c2f4bb8b4edc574ad54dfb3a79bb7b5ae5cb0b26cce3bb3e0b3262b308a",
             "locator": "What remains open, (11)"
+          },
+          {
+            "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+            "sha256": "ab51c2b3786dcab14fc52fd1cd1a3a0f994de31cb46a506a70a2461acb1dd550",
+            "locator": "The topology on an orbit, (2), and Finite covers and the remaining topology"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Separate each element of the simultaneous kernel U₀ outside L₁ from L₁ by a finite-index normal subgroup of ker(τ,ω) invariant under the first-three-strand subgroup, or exhibit a contrary element. Equation (11) explains why this suffices."
+        "next_action": "For g in U₀ outside L₁, find a finite-index normal subgroup of J₀ invariant under S₀ whose graph cover separates the translated apartment from Lo, or show all such covers fail for some g. Relative closedness of the single x-orbit suffices. The order-ten test (8) kills U₀."
       },
       {
         "id": "JONES-SALTER-ORBIFOLDS",
@@ -735142,6 +735237,57 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+        "premises": [
+          "JONES-SALTER-IDENTITIES",
+          "JONES-SALTER-APARTMENT-SHELL",
+          "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "sha256": "ab51c2b3786dcab14fc52fd1cd1a3a0f994de31cb46a506a70a2461acb1dd550",
+          "locator": "Theorem A, Rigidity of the marked frame and (2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-APARTMENT-ORBIT",
+        "premises": [
+          "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+          "JONES-SALTER-APARTMENT-SHELL",
+          "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "sha256": "ab51c2b3786dcab14fc52fd1cd1a3a0f994de31cb46a506a70a2461acb1dd550",
+          "locator": "Theorem B, The graph at infinity through Finite covers and the remaining topology"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+        "premises": [
+          "JONES-FOUR-BRAID-ORDER-TEN",
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-FOUR-BRAID-CONGRUENCE",
+          "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
+          "JONES-SALTER-ORBIT-BRACKET-RANKS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "sha256": "ab51c2b3786dcab14fc52fd1cd1a3a0f994de31cb46a506a70a2461acb1dd550",
+          "locator": "Theorem C, A finite quotient controlling the centralizer, (3) through (8)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "PAPER-JONES-FOUR-BRAID-SMALL-ORDERS",
         "premises": [
           "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
@@ -970513,7 +970659,8 @@
             "https://arxiv.org/pdf/2412.11853v2#page=16",
             "https://arxiv.org/pdf/2412.11853v2#page=3",
             "https://arxiv.org/pdf/2412.11853v2#page=4",
-            "https://arxiv.org/abs/2412.11853v2"
+            "https://arxiv.org/abs/2412.11853v2",
+            "https://arxiv.org/pdf/2412.11853v2#page=18"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -970542,10 +970689,66 @@
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+              "locator": "The graph at infinity, comparison with §4",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-APARTMENT-ORBIT"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here. Checked the hypothesis of Theorem 1.1 and the transposed block and bar convention of Definition 2.1 against Salter."
+          "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here. Checked the hypothesis of Theorem 1.1 and the transposed block and bar convention of Definition 2.1 against Salter. Checked Theorem 4.5, Definition 4.6 and Lemma 4.7 against the simple connectivity hypothesis of Theorem 1.5. The integral orbit and its distance-two graph are computed separately."
+        },
+        {
+          "id": "REF-JONES-DARNE",
+          "title": "On the Andreadakis problem for subgroups of IAₙ",
+          "title_status": "source_title",
+          "citation": "Jacques Darné, arXiv:1809.07632, §6, equations (6.0.1) through (6.1.2) and Theorem 6.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1809.07632#page=13"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+              "locator": "The calculation in degrees one through five, pure braid action and splitting",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the Artin action and splitting for pure braids. The theorem on the integral Andreadakis filtration does not supply the required calculation modulo fifth powers."
+        },
+        {
+          "id": "REF-JONES-MINASYAN",
+          "title": "Hereditary conjugacy separability of right angled Artin groups and its applications",
+          "title_status": "source_title",
+          "citation": "Ashot Minasyan, Proposition 12.1.",
+          "urls": [
+            "https://www.personal.soton.ac.uk/am4x07/rs/RAAG-conj_sep.pdf#page=45"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+              "locator": "The topology on an orbit, (2)",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-FRAME-CENTRALIZER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the relation of profinite centralizers to the relative centralizer condition. No such condition is asserted here for the Salter target."
         },
         {
           "id": "REF-JONES-EVERITT",
@@ -970659,7 +970862,8 @@
             "https://arxiv.org/pdf/2210.06561#page=10",
             "https://arxiv.org/pdf/2210.06561#page=13",
             "https://arxiv.org/pdf/2210.06561#page=14",
-            "https://arxiv.org/abs/2210.06561v2"
+            "https://arxiv.org/abs/2210.06561v2",
+            "https://arxiv.org/pdf/2210.06561v2#page=2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -970703,6 +970907,15 @@
                 "JONES-SALTER-ORBIFOLDS",
                 "JONES-SALTER-LATTICES",
                 "JONES-FOUR-BRAID-TWELVE-FACTORS"
+              ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+              "locator": "A finite quotient controlling the centralizer, (3) and the ambient epimorphism",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+                "JONES-BURAU-SPECIALIZED-KERNEL"
               ]
             }
           ],
@@ -1255125,6 +1255338,51 @@
           ]
         },
         {
+          "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
+          "sha256": "ab51c2b3786dcab14fc52fd1cd1a3a0f994de31cb46a506a70a2461acb1dd550",
+          "role": "proof",
+          "explanation": "The centralizer, marked apartment, exact connectivity criterion and order-ten finite quotient for the orbit. Includes the remaining ambient cover condition.",
+          "claims": [
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+          ],
+          "dependencies": [
+            "JONES-SALTER-IDENTITIES",
+            "JONES-SALTER-APARTMENT-SHELL",
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-CONGRUENCE",
+            "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
+            "JONES-SALTER-ORBIT-BRACKET-RANKS"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-SEPARABILITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem A (rigidity).** For every nonzero integer \\(m\\),",
+              "nodes": [
+                "JONES-FOUR-BRAID-FRAME-CENTRALIZER"
+              ]
+            },
+            {
+              "locator": "Theorem B (building criterion).** In the affine building at the",
+              "nodes": [
+                "JONES-FOUR-BRAID-APARTMENT-ORBIT"
+              ]
+            },
+            {
+              "locator": "Theorem C (finite orbit quotient).** There is an explicit finite",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
           "path": "jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md",
           "sha256": "3d1a9c2f4bb8b4edc574ad54dfb3a79bb7b5ae5cb0b26cce3bb3e0b3262b308a",
           "role": "proof",
@@ -1255302,6 +1255560,19 @@
           "claims": [
             "JONES-CONGRUENCE-LATTICES",
             "JONES-FOUR-BRAID-CONGRUENCE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_orbit.py",
+          "sha256": "f5d77673f449bcbc5e790e65a6f181d1bb6f805426bb30424b53fd62562de726",
+          "role": "evidence",
+          "explanation": "Eigenframe, neighbour exhaustion, leading bracket ranks and fifth-power relations.",
+          "claims": [
+            "JONES-SALTER-APARTMENT-SHELL",
+            "JONES-SALTER-ORBIT-BRACKET-RANKS"
           ],
           "dependencies": [],
           "gaps": [],

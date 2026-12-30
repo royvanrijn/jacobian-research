@@ -94,6 +94,9 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | One finite Laurent test for the full four-strand congruence braid closure | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
 | The exact modular and order-ten images of the discrepancy between the braid closures | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
 | Simultaneous matching and a reduction of four-strand braid separability | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
+| The centralizer of the marked four-strand translation | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ORBIT.md) |
+| The marked apartment and the four nearest neighbours at infinity | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ORBIT.md) |
+| A finite quotient with 78,125 marked conjugacy orbits | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ORBIT.md) |
 | Detection through plane span six at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SPAN_SIX.md) |
 | Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
