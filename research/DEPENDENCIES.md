@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24694 claim/source nodes, 19462 implication rules and 156 documented equivalence components. conditional: 286; falsified: 53; open: 1016; proved: 23339.
+The graph contains 24701 claim/source nodes, 19466 implication rules and 156 documented equivalence components. conditional: 286; falsified: 53; open: 1016; proved: 23346.
 
 The complete endpoint inventory contains 1223 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -432,7 +432,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 **Authored scope assessment:** The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.
 
-**Authored scope assessment:** At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.
+**Authored scope assessment:** For Lu Question 40.4 the fixed-positive-correlation large-count comparison holds for a fixed number of equal interchangeable blocks, for many exchangeable pairs and under the bounded scaled fit hypothesis (W). TB1 separately gives local comparison at each even count at least four in the simplex space for two exchangeable blocks. General transitivity remains open.
 
 **Authored scope assessment:** Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.
 
@@ -2642,6 +2642,10 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-TWO-BLOCK-LOCAL](plurality-stability/TWO_BLOCK_SIMPLEX.md) | proved | partial | none in declared routes |
 | [PIS-TWO-BLOCK-SIMPLEX](plurality-stability/TWO_BLOCK_SIMPLEX.md) | proved | partial | none in declared routes |
 | [PIS-TWO-BLOCK-VOTING](plurality-stability/TWO_BLOCK_SIMPLEX.md) | proved | partial | none in declared routes |
+| [PIS-TRANSITIVE-MAXIMUM](plurality-stability/TRANSITIVE_MAXIMUM.md) | proved | partial | none in declared routes |
+| [PIS-EXCHANGEABLE-PAIRS](plurality-stability/PAIRED_SIMPLEX.md) | proved | partial | none in declared routes |
+| [PIS-TRANSITIVE-COVARIANCE](plurality-stability/TRANSITIVE_COVARIANCE.md) | proved | partial | none in declared routes |
+| [PIS-TRANSITIVE-LINEAR-WINNERS](plurality-stability/TRANSITIVE_COVARIANCE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -2665,7 +2669,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | GAP-PIS-FAILURE-SET-CONNECTEDNESS | mathematical | open | partial | For sufficiently large fixed m, is the set of positive correlations where the optimal balanced Gaussian stability strictly exceeds the simplex value connected? | GAP-PIS-FAILURE-SET-CONNECTEDNESS (open) |
 | GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON | mathematical | open | partial | Establish FR4 on a compact positive band reaching a remaining four- or five-cell global comparison, or prove an independent bound placing all true maximizers below the spanning-tree reflection threshold. FR2–FR3 reduce the former question to a finite balanced moment body. The copy and cross-interface tests supply necessary constraints, and the strict stationary radial example rules out an argument using only first variation and fixed-orbit flips. Raw FR4 is verified on [2^-8771,2^-8770] for four cells. The anisotropic tetrahedral cone defeats the padded comparison at degrees 1 through 3 on [1/2,1), even with the first-moment guard. | GAP-PIS-FOUR-FIVE-CELL-FINITE-REFLECTION-COMPARISON (open) |
 | GAP-PIS-GENERAL-THREE-CELL-CYCLIC-SWAPS | mathematical | open | partial | For every n>=3, 0<rho<1 and equal-measure measurable seeds B_i subset T_i for i=1,2,3, decide nonnegativity of the chosen forward-cycle loss (CY1). The permutation-equivariant S3 subfamily is proved. General seeds, including C3 orbit seeds without the stabilizer-reflection symmetry, still require control of both the linear score loss and quadratic cross-interactions in (CY2). No reduction of arbitrary competitors to cycles is assumed. | GAP-PIS-GENERAL-THREE-CELL-CYCLIC-SWAPS (open) |
-| GAP-PIS-LABEL-TRANSITIVITY | mathematical | open | partial | At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open. | GAP-PIS-LABEL-TRANSITIVITY (open) |
+| GAP-PIS-LABEL-TRANSITIVITY | mathematical | open | partial | At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? TB2, EP1 and TC cover two equal blocks, many exchangeable pairs, and all actions with uniformly positive unordered pair orbit fractions. Any sequence of exceptions requires fits with vanishing root mean square but unbounded maximum of d²-scaled off-diagonal entries. General transitive actions, including unrestricted cyclic rules, remain open. | GAP-PIS-LABEL-TRANSITIVITY (open) |
 | GAP-PIS-LEAST-FAILING-LABEL-COUNT | mathematical | open | partial | Determine the smallest m>=3 admitting strict improvement over the Gaussian simplex at some 0<rho<1. ML1 gives m<=138*10^28. | GAP-PIS-LEAST-FAILING-LABEL-COUNT (open) |
 | GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING | mathematical | open | partial | For m>=2 standard Gaussian observations with cross covariance rho I, 0<rho<1, condition on every observation lying in the same positive-Gaussian-mass convex set K. For measurable A contained in K, the conditional latent posterior of A is dominated in convex order by the unconditioned halfspace posterior at correlation rho and at mass equal to the conditional single-observation marginal of A. In particular its mth moment bounds conditional unanimous membership in A. | GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING (open) |
 | GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY | mathematical | open | partial | For fixed k>=3, 0<rho<1, d>=1 and any fixed balanced measurable partition of standard Gaussian space in dimension d, M_m/H_m converges to the number of its halfspace cells modulo null sets. Here M_m is the probability of unanimous agreement of m equicorrelated observations and H_m is the one-cell benchmark at mass 1/k. The leading optimum 2 is attained exactly when two cells are opposite halfspaces of mass 1/k, with arbitrary balanced subdivision of the complementary strip. | GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY (open) |
@@ -3253,7 +3257,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 88 routes (6114 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 88 routes (6121 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -51234,6 +51234,74 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "TB3 applies Lu v1 Lemma 35.3 to TB2 at fixed k. This is a limiting comparison under uniform independent ballots with independent resampling noise. No independent review."
+        },
+        {
+          "id": "PIS-TRANSITIVE-MAXIMUM",
+          "title": "A uniform gap for transitive Gaussian maxima at extreme heights",
+          "state": "proved",
+          "scope": "For all transitive correlation matrices R with row sums one, including singular matrices, (1) bounds the excess of the maximum cdf over the independent cdf at d+u/d on bounded u intervals for sufficiently large k. Two scales in d²‖R−I‖F/k cover the full range. This is a one-column inequality.",
+          "canonical_source": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument using the finite self-convolution comparison. The quadratic scale alone fails at small deviations. Internal review only."
+        },
+        {
+          "id": "PIS-EXCHANGEABLE-PAIRS",
+          "title": "Simplex optimality for many exchangeable pairs",
+          "state": "proved",
+          "scope": "At fixed 0<r<1 and all sufficiently large k=2n, every Gaussian probability-vector rule equivariant under S_2 wr S_n acting on n pairs with any finite dimensional orthogonal input action has stability at most s_k(r), with equality exactly for intertwining simplices. Under Lu (35.1) the corresponding limiting plurality inequality holds.",
+          "canonical_source": "plurality-stability/PAIRED_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Analytic proof including the missing row-mean representation and the singular negative endpoint. Internal audit of conditional partner errors, fitting and recovery. No external review or formal verification."
+        },
+        {
+          "id": "PIS-TRANSITIVE-COVARIANCE",
+          "title": "Simplex optimality with bounded scaled fitted correlations",
+          "state": "proved",
+          "scope": "At fixed 0<r<1 and B finite, for all sufficiently large k, any transitive equivariant Gaussian probability-vector rule with a fit (F) satisfying max off-diagonal d²|R_ij|≤B obeys the simplex bound with equality only for an intertwining simplex. In particular all groups whose unordered pair orbits each have at least εk²/2 elements for fixed ε>0 satisfy the bound and the low-influence voting consequence. This includes any fixed number of interchangeable equal blocks.",
+          "canonical_source": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal analytic argument using imported Lu results. Includes the tensor power averaging and the conditional error estimate relative to the covariance loss. Large sparse fitted correlations remain outside TC."
+        },
+        {
+          "id": "PIS-TRANSITIVE-LINEAR-WINNERS",
+          "title": "Linear Gaussian winners and cyclic covariance tests",
+          "state": "proved",
+          "scope": "For transitive linear winners at fixed 0<r<1 the exact large-count simplex comparison holds for uniformly bounded d²-scaled off-diagonal correlations in the normalized row-sum-one convention. Equations (C20)–(C22) give directional rigidity near equality, cyclic Fourier tests and the leading strict loss for fixed-degree vertex-transitive graphs with equal edge correlation in compact subintervals of (−1,0) or (0,1), assuming positive semidefiniteness.",
+          "canonical_source": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Analytic comparison. The graph calculation uses the bivariate tail estimates of the paired proof. No classification of every circulant spectrum or all cyclic rules."
         }
       ],
       "open_questions": [
@@ -51324,8 +51392,8 @@
         {
           "node": "GAP-PIS-LABEL-TRANSITIVITY",
           "kind": "mathematical",
-          "question": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.",
-          "source": "plurality-stability/TWO_BLOCK_SIMPLEX.md"
+          "question": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? TB2, EP1 and TC cover two equal blocks, many exchangeable pairs, and all actions with uniformly positive unordered pair orbit fractions. Any sequence of exceptions requires fits with vanishing root mean square but unbounded maximum of d²-scaled off-diagonal entries. General transitive actions, including unrestricted cyclic rules, remain open.",
+          "source": "plurality-stability/TRANSITIVE_COVARIANCE.md"
         },
         {
           "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -51487,7 +51555,7 @@
         "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open.",
         "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. For every polynomial W-square coefficient the five-case table now gives the scalar and purity tests by WT. Any pure unsafe phase must pass the degree restrictions of WF in both orientations.",
         "The invariant-core theorem covers arbitrary mixed parity, quadratic radial coefficients of every root multiplicity and all invariant sextics. Its proof uses the polynomial path module and EIT I. The separate four-term proof leaves higher-degree five-term orbits and denser quartics unclassified. Global relative Airy comparison and unrestricted Gaussian safety-to-purity remain open.",
-        "At each fixed positive correlation below one, two exchangeable equal blocks with all within-block permutations imply Gaussian simplex optimality for sufficiently large even label counts, with the low-influence plurality consequence. TB1 gives a separate local comparison at every even count at least four in the simplex space. The general label-transitive question remains open.",
+        "For Lu Question 40.4 the fixed-positive-correlation large-count comparison holds for a fixed number of equal interchangeable blocks, for many exchangeable pairs and under the bounded scaled fit hypothesis (W). TB1 separately gives local comparison at each even count at least four in the simplex space for two exchangeable blocks. General transitivity remains open.",
         "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.",
         "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.",
         "AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.",
@@ -550063,7 +550131,7 @@
         "id": "GAP-PIS-LABEL-TRANSITIVITY",
         "title": "Transitivity on single labels",
         "kind": "gap",
-        "scope": "At each fixed 0<rho<1 and sufficiently large m, does equivariance under a transitive label action imply the simplex bound? TB2 settles two equal blocks with independent within-block permutations and block exchange. General transitive actions remain open.",
+        "scope": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? TB2, EP1 and TC cover two equal blocks, many exchangeable pairs, and all actions with uniformly positive unordered pair orbit fractions. Any sequence of exceptions requires fits with vanishing root mean square but unbounded maximum of d²-scaled off-diagonal entries. General transitive actions, including unrestricted cyclic rules, remain open.",
         "topic": "moments",
         "status": "open",
         "origin": "internal",
@@ -550078,12 +550146,27 @@
             "path": "plurality-stability/TWO_BLOCK_SIMPLEX.md",
             "sha256": "e69e992534e20b28c6b0a5d041b07cf70c2dda28014882436b3dc764b0054834",
             "locator": "TB2 and (28), restricted answer to Question 40.4"
+          },
+          {
+            "path": "plurality-stability/PAIRED_SIMPLEX.md",
+            "sha256": "a5422a7eea80c98bb07aad8537b38ae766e37ebfa1340bd4f106ec71009f1aab",
+            "locator": "EP1, the exchangeable-pair case"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "locator": "TC, large stabilizer orbits, (C20)–(C23) and scope"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+            "sha256": "93469d6ffa723c9c666134adcf6d29e7f20ec0868bc0102ad8d097f7c3b58543",
+            "locator": "(1) and the distinction between maxima and agreement"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Test three or more interchangeable blocks. At a tie check whether the second derivatives of the conditional winning scores still cancel in the available contrast directions."
+        "next_action": "Control the two-column agreement loss and the conditional ordering error together for sparse large fitted correlations, especially many exceptional cyclic lags incident to each label. The uniform one-column maximum deficit alone does not compare agreement."
       },
       {
         "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
@@ -576813,6 +576896,60 @@
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
             "sha256": "09d2afaaee9d2833973d0435b292b30765a3acdc9e84419663c97b2dfad938cd",
             "locator": "Section 12, Proposition TwoModuli, (C41)–(C45)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-PIS-MULGUND-SELF-CONVOLUTION",
+        "title": "Dyadic comparison for log-concave Gaussian products",
+        "kind": "source",
+        "scope": "Mulgund arXiv:2607.14087v4, Appendix B, Lemmas B.1, B.3 and B.4. For a correlation matrix including the singular case and bounded nonnegative log-concave factors, the squared Gaussian product integral dominates the product integral of their normalized self-convolutions. This step requires no centering.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+            "sha256": "93469d6ffa723c9c666134adcf6d29e7f20ec0868bc0102ad8d097f7c3b58543",
+            "locator": "Reducing the correlations at exact baseline, (2)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-LU-PROJECTION-EXTREMES",
+        "title": "High projections under saturation of the Gaussian maximum bound",
+        "kind": "source",
+        "scope": "Lu arXiv:2612.31389v1, Lemma 10.1 and Theorem 17.1 under (17.1), (17.3)–(17.4). The high union bound holds for arbitrary finite families of standard normals. If the smallest scaled upper tail tends to a mean-one exponential, the extreme point process is Poisson and scaled pair correlations vanish among observed extremes.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "locator": "Locating the fit and Linear scores through (C20)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-TRANSITIVE-COVARIANCE-EXPANSION",
+        "title": "Second variation of two-column Gaussian agreement at bounded scaled correlations",
+        "kind": "source",
+        "scope": "At fixed 0<r<1, with unit diagonal, row sums one, equal row squared norms, uniformly bounded d²-scaled off-diagonals and their root mean square η tending to zero, (C1) gives the agreement deficit of linear Gaussian winners to o(η²), allowing singular endpoints.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "locator": "Covariance comparison, (C1)–(C7)"
           }
         ],
         "evidence_type": "written_proof"
@@ -887822,6 +887959,71 @@
           "locator": "Section 13, Corollary NearSquareRoot, (C46)–(C48) and the pooled conclusion"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-MAXIMUM",
+        "premises": [
+          "EXT-PIS-MULGUND-SELF-CONVOLUTION"
+        ],
+        "conclusion": "PIS-TRANSITIVE-MAXIMUM",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+          "sha256": "93469d6ffa723c9c666134adcf6d29e7f20ec0868bc0102ad8d097f7c3b58543",
+          "locator": "(1)–(5) and the negative paired example"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-EXCHANGEABLE-PAIRS",
+        "premises": [
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-EXCHANGEABLE-PAIRS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/PAIRED_SIMPLEX.md",
+          "sha256": "a5422a7eea80c98bb07aad8537b38ae766e37ebfa1340bd4f106ec71009f1aab",
+          "locator": "EP1, (1)–(20), final pair test and voting consequence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-COVARIANCE",
+        "premises": [
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES",
+          "PIS-TRANSITIVE-COVARIANCE-EXPANSION",
+          "PIS-TRANSITIVE-MAXIMUM",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-TRANSITIVE-COVARIANCE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "locator": "TC, (F), (W), (C8)–(C19), conclusion and large stabilizer orbits"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-LINEAR-WINNERS",
+        "premises": [
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES",
+          "PIS-TRANSITIVE-COVARIANCE-EXPANSION",
+          "PIS-TRANSITIVE-MAXIMUM",
+          "PIS-EXCHANGEABLE-PAIRS"
+        ],
+        "conclusion": "PIS-TRANSITIVE-LINEAR-WINNERS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "locator": "Linear scores through (C20), cyclic spectra (C21) and bounded neighbor comparison (C22)–(C23)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -993023,9 +993225,10 @@
         {
           "id": "REF-PIS-MULGUND-SMOOTHED-GAUSSIAN-MAXIMUM",
           "title": "Stochastic Domination of Gaussian Maxima: A Resolution of the Weak Simplex Conjecture",
-          "citation": "Abhijeet Mulgund, arXiv:2607.14087v2, Theorem 2.1 and equations 21–23.",
+          "citation": "Abhijeet Mulgund, arXiv:2607.14087v2, Theorem 2.1 and equations 21–23. Also v4, Appendix B, Lemmas B.1 and B.3–B.4.",
           "urls": [
-            "https://arxiv.org/pdf/2607.14087v2"
+            "https://arxiv.org/pdf/2607.14087v2",
+            "https://arxiv.org/pdf/2607.14087v4"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -993047,11 +993250,20 @@
                 "PIS-NEGATIVE-VOTING-EXPLICIT-MINIMIZER-LOCALIZATION"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+              "locator": "(2), v4 Appendix B, Lemmas B.1 and B.3–B.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-MULGUND-SELF-CONVOLUTION",
+                "PIS-TRANSITIVE-MAXIMUM"
+              ]
             }
           ],
           "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Checked the correlation-matrix comparison, common Gaussian shift and singular scope; only the smoothed comparison is used."
+          "verification_basis": "Checked the v2 comparison and common Gaussian shift for the voting application. Checked the distinct v4 finite self-convolution step, its symmetric rectangle input and the singular covariance scope for (2) of the transitive maximum proof."
         },
         {
           "id": "REF-PIS-FRIEDLAND-GUEDON-SOULI-GAUSSIAN-PROFILES",
@@ -1023159,10 +1023371,32 @@
                 "GAP-PIS-LABEL-TRANSITIVITY",
                 "PIS-TWO-BLOCK-SIMPLEX"
               ]
+            },
+            {
+              "path": "plurality-stability/PAIRED_SIMPLEX.md",
+              "locator": "EP1, Lu v1 §§5, 9–10, 16, 22 and Lemma 35.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+                "EXT-PIS-LU-BALLOT-REPLACEMENT",
+                "PIS-EXCHANGEABLE-PAIRS"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+              "locator": "TC, Lu v1 Lemma 10.1, Theorem 17.1, §22, Lemma 35.3 and Question 40.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+                "EXT-PIS-LU-PROJECTION-EXTREMES",
+                "EXT-PIS-LU-BALLOT-REPLACEMENT",
+                "PIS-TRANSITIVE-COVARIANCE",
+                "PIS-TRANSITIVE-LINEAR-WINNERS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the counterexample, first-transition and 2-homogeneous theorem statements, the distinction from negative MAX-k-CUT and the questions in Section 40. No independent replay of the classification proof. For the two-block application, checked the score inputs, pair argument and ballot replacement against v1. The underlying preprint results remain imported."
+          "verification_basis": "Read the counterexample, first-transition and 2-homogeneous theorem statements, the distinction from negative MAX-k-CUT and the questions in Section 40. No independent replay of the classification proof. For the two-block application, checked the score inputs, pair argument and ballot replacement against v1. The underlying preprint results remain imported. For EP1 and TC checked the score, voting and projection extremes inputs, including the unweighted hypothesis of Theorem 17.1."
         },
         {
           "id": "REF-PIS-GKR-GAUSSIAN-DIMENSION",
@@ -1431119,6 +1431353,60 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
+          "sha256": "93469d6ffa723c9c666134adcf6d29e7f20ec0868bc0102ad8d097f7c3b58543",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-MAXIMUM",
+            "EXT-PIS-MULGUND-SELF-CONVOLUTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY"
+          ],
+          "statements": [],
+          "explanation": "The two-scale maximum cdf bound is uniform over all normalized transitive covariances. It does not supply the two-column agreement comparison."
+        },
+        {
+          "path": "plurality-stability/PAIRED_SIMPLEX.md",
+          "sha256": "a5422a7eea80c98bb07aad8537b38ae766e37ebfa1340bd4f106ec71009f1aab",
+          "role": "proof",
+          "claims": [
+            "PIS-EXCHANGEABLE-PAIRS"
+          ],
+          "dependencies": [
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY"
+          ],
+          "statements": [],
+          "explanation": "EP1 fits the partner correlation and controls both kinds of ties, with arbitrary orthogonal inputs."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
+          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-COVARIANCE-EXPANSION",
+            "EXT-PIS-LU-PROJECTION-EXTREMES",
+            "PIS-TRANSITIVE-COVARIANCE",
+            "PIS-TRANSITIVE-LINEAR-WINNERS"
+          ],
+          "dependencies": [
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT",
+            "PIS-TRANSITIVE-MAXIMUM",
+            "PIS-EXCHANGEABLE-PAIRS"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY"
+          ],
+          "statements": [],
+          "explanation": "The bounded covariance comparison and nonlinear fit imply TC. The linear tests and Fourier formulas leave general cyclic symmetry open."
         }
       ]
     },
