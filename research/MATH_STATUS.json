@@ -197765,7 +197765,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Proposition (Vertex and edge incidences)."
             }
           ]
@@ -197791,7 +197791,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Theorem (Degree-six comparison)."
             }
           ]
@@ -197817,7 +197817,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Proposition (Reconstruction at zero)."
             }
           ]
@@ -197841,7 +197841,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Theorem (Deletion and contraction tests)."
             }
           ]
@@ -197867,7 +197867,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Theorem (Single incidence residue)."
             }
           ]
@@ -197893,7 +197893,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Theorem (Simultaneous divisibility)."
             }
           ]
@@ -197921,8 +197921,161 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_PLANAR.md",
-              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
               "locator": "Proposition (Two direct incidence counts)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-DYADIC-PACKING",
+          "title": "An exponential saving in the upper bound for four-colourings",
+          "scope": "On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, t=χ_G(4)/24 is at most 2^(n−3)(3/4)^⌈(n+18)/43⌉.",
+          "proof_type": "written",
+          "verification_note": "Written disk packing, planar degree sum and extension counts.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Theorem (Packing vertices and edges)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-DYADIC-ROWS",
+          "title": "A linear saving in the precision for rank-four row counts",
+          "scope": "On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, the rank-four count Z_a for a nonzero row a missing a face satisfies Z_a≡−t mod 2^(c_a−2), where c_a counts components on the equal-bit edges of nonconstant triangles, including isolates. The packing and two-wheel bounds recover t from this residue for every nonzero row in a subspace of dimension proportional to n.",
+          "proof_type": "written",
+          "verification_note": "Written projection and complete fibre count. This gives an upper bound on the valuation conditional on t being positive.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Proposition (A row residue)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_dyadic.py",
+          "artifact_hash": "sha256:fa1c5c5413059fc917378f2543b84ba2a84ec0fd0eea3dfe2549de30dc721859",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_dyadic.py",
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-DYADIC-SWITCHES",
+          "title": "Parity within each trapped Kempe class",
+          "scope": "On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, at degrees five through ten every trapped class of deletion colourings has even size modulo permutation, and each rim position is a singleton in evenly many members. At degrees five through seven each named rim word has even count. At degree five the two choices on any exposed triangle have equal counts conditional on any four-colour rim word.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written switch argument on the restored disk and exact binary elimination over the stated range, with integral orbit equalities at degree five.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Theorem (Parity after exposing one triangle)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-DYADIC-ZERO",
+          "title": "Extra powers of two forced by simultaneous vanishing",
+          "scope": "On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, if all homogeneous-plane incidences vanish then 2^(n−5) divides each R_v at degree five or six. Deletion counts divided by 24 are multiples of 10 at degrees five through ten and of 20 at degree six. Each adjacent cut count incident with a vertex of degree at most ten is a multiple of six. Smaller-graph colourability gives additional lower bounds.",
+          "proof_type": "written",
+          "verification_note": "Written deduction from the class parity checks and planar counts. The high-valuation possibility remains open without the Four Colour Theorem.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Corollary (Even counts on smaller graphs)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_dyadic.py",
+          "artifact_hash": "sha256:fa1c5c5413059fc917378f2543b84ba2a84ec0fd0eea3dfe2549de30dc721859",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_dyadic.py",
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-DYADIC-TUBES",
+          "title": "Exact incidence valuations on capped hexagonal cylinders",
+          "scope": "On the internally six-connected spheres S^j for j≥5 of order n=6j+8, v₂(R_v)=v₂(t)=(n−2)/6+v₂(u_j) at every vertex. Each excess l≥0 occurs on two classes modulo 2^(l+2) of j.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Integral transfer checked directly, then a written matrix argument at all powers of two.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Theorem (Valuation on a cylinder)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_dyadic.py",
+          "artifact_hash": "sha256:fa1c5c5413059fc917378f2543b84ba2a84ec0fd0eea3dfe2549de30dc721859",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_DYADIC.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_dyadic.py",
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-DYADIC-FIXED",
+          "title": "Simultaneous vanishing at fixed precision for three primes",
+          "scope": "There are four-colourable internally six-connected spheres with t and every single or paired vertex-cut count and nonspanning homogeneous-plane count divisible by 30^l for any prescribed l≥1. The labelled count can retain divisibility under vertex deletions and edge contractions involving a bounded number of original vertices.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Exact gcd of the integral word transfer and the previous disk construction. No assertion about spanning plane counts.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "locator": "Corollary (Simultaneous fixed precision)."
             }
           ]
         },
@@ -529711,22 +529864,37 @@
           },
           {
             "path": "combinatorics/PAIRING_PLANAR.md",
-            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
             "locator": "Proposition (Reconstruction at zero)."
           },
           {
             "path": "combinatorics/PAIRING_PLANAR.md",
-            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
             "locator": "Theorem (Single incidence residue)."
           },
           {
             "path": "combinatorics/PAIRING_PLANAR.md",
-            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
             "locator": "Theorem (Simultaneous divisibility)."
+          },
+          {
+            "path": "combinatorics/PAIRING_DYADIC.md",
+            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "locator": "Proposition (A row residue)."
+          },
+          {
+            "path": "combinatorics/PAIRING_DYADIC.md",
+            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "locator": "Corollary (Even counts on smaller graphs)."
+          },
+          {
+            "path": "combinatorics/PAIRING_DYADIC.md",
+            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "locator": "Theorem (Valuation on a cylinder)."
           }
         ],
-        "next_action": "Find a rank-four solution containing a homogeneous plane. On internally six-connected spheres show that 2^(n−7) fails to divide R_v at a vertex of degree five or six. At degree six one can also try to exclude equality in 21R_v≥10·2^(n−7)Σ R_vw using overlapping rims.",
-        "assessment": "All homogeneous-plane incidences vanish together in the absence of a Tait colouring. At zero the adjacent cut counts determine the entire six-rim table, but the local equations allow positive data. The vertex, adjacent pair and nonspanning plane counts can simultaneously vanish modulo any fixed power of 15 even on four-colourable internally six-connected spheres. The icosahedron rules out demanding rank-two differences on a common quotient."
+        "next_action": "On internally six-connected spheres show that 2^(n−5) fails to divide R_v at one vertex of degree five or six. A possible alternative is to violate the even counts forced on smaller planar graphs by the trapped class conditions.",
+        "assessment": "When t>0 the valuation of R_v is below n−3−⌈(n+18)/43⌉ log₂(4/3) at degree five or six. Simultaneous vanishing would force it to be at least n−5. Positive examples exceed n/6 by unbounded additive amounts. The vertex, adjacent pair and nonspanning plane counts can vanish modulo any fixed power of 30 even on four-colourable internally six-connected spheres."
       },
       {
         "id": "GAP-COMB-PARITY-CYCLE",
@@ -530074,6 +530242,42 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-DYADIC-COUNTS",
+        "title": "Exact parity restrictions and hexagonal transfers",
+        "scope": "The CPython checker lists noncrossing interval switches and imposes their binary column spans on six exposed rims. It checks integral balance at degree five, computes the hexagonal transfer and evaluates the entry gcd for the earlier word of annuli.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_pairing_dyadic.py",
+            "sha256": "fa1c5c5413059fc917378f2543b84ba2a84ec0fd0eea3dfe2549de30dc721859",
+            "locator": "check_rim and check_tubes"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-DYADIC-DISKS",
+        "title": "Packing disks around degree-five vertices and degree-six pairs",
+        "scope": "The greedy process selecting the incident faces of a vertex of degree five or two adjacent vertices of degree six gives 43r≥n+18 disks. Each disk meets the union of earlier disks in at most one vertex.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_DYADIC.md",
+            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "locator": "An exponential reduction in the number of colourings"
+          }
+        ],
+        "evidence_type": "written_proof"
       },
       {
         "id": "SRC-COMB-LOOP-VARIATIONS",
@@ -846691,7 +846895,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Proposition (Vertex and edge incidences)."
         }
       },
@@ -846706,7 +846910,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Theorem (Degree-six comparison)."
         }
       },
@@ -846721,7 +846925,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Proposition (Reconstruction at zero)."
         }
       },
@@ -846736,7 +846940,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Theorem (Deletion and contraction tests)."
         }
       },
@@ -846751,7 +846955,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Theorem (Single incidence residue)."
         }
       },
@@ -846767,7 +846971,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Theorem (Simultaneous divisibility)."
         }
       },
@@ -846786,8 +846990,103 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "locator": "Proposition (Two direct incidence counts)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-PACKING",
+        "premises": [
+          "SRC-COMB-DYADIC-DISKS"
+        ],
+        "conclusion": "COMB-DYADIC-PACKING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Theorem (Packing vertices and edges)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-ROWS",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-PLANAR-RESIDUE",
+          "COMB-DYADIC-PACKING"
+        ],
+        "conclusion": "COMB-DYADIC-ROWS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Proposition (A row residue)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-SWITCHES",
+        "premises": [
+          "SRC-COMB-DYADIC-COUNTS",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-DYADIC-SWITCHES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Theorem (Parity after exposing one triangle)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-ZERO",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-PLANAR-RECONSTRUCTION",
+          "COMB-PLANAR-CONGRUENCES",
+          "COMB-DYADIC-SWITCHES"
+        ],
+        "conclusion": "COMB-DYADIC-ZERO",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Corollary (Even counts on smaller graphs)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-TUBES",
+        "premises": [
+          "COMB-PLANAR-DIVISIBILITY",
+          "SRC-COMB-DYADIC-COUNTS",
+          "SRC-COMB-PLANAR-COUNTS",
+          "COMB-DYADIC-ROWS"
+        ],
+        "conclusion": "COMB-DYADIC-TUBES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Theorem (Valuation on a cylinder)."
+        }
+      },
+      {
+        "id": "RULE-COMB-DYADIC-FIXED",
+        "premises": [
+          "COMB-PLANAR-DIVISIBILITY",
+          "SRC-COMB-DYADIC-COUNTS",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-DYADIC-FIXED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "locator": "Corollary (Simultaneous fixed precision)."
         }
       },
       {
@@ -1025531,6 +1025830,14 @@
               "nodes": [
                 "COMB-FIVE-PHASES"
               ]
+            },
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "locator": "Parity within a trapped class",
+              "role": "context",
+              "nodes": [
+                "COMB-DYADIC-SWITCHES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1025559,6 +1025866,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the triangle growth count and sharp example allowing multiple edges. The two-wheel estimate uses stronger connectivity and is proved here."
+        },
+        {
+          "id": "REF-COMB-DYADIC-SEYMOUR",
+          "title": "Proof of a conjecture of Bowlin and Brin on four-colouring triangulations",
+          "title_status": "source_title",
+          "citation": "Paul Seymour, revised 27 June 2013, Theorems 1.1 and 1.2 and the intervening pseudo-triangulation bound.",
+          "identifiers": {},
+          "urls": [
+            "https://web.math.princeton.edu/~pds/papers/fourcolourings/paper.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_DYADIC.md",
+              "locator": "An exponential reduction in the number of colourings",
+              "role": "context",
+              "nodes": [
+                "COMB-DYADIC-PACKING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the extremal statement for simple sphere triangulations of order at least five, its non-biwheel estimate and triangle ordering argument. The restricted exponential estimate is proved directly."
         },
         {
           "id": "REF-COMB-KEMPE-DIAMOND",
@@ -1435799,7 +1436130,7 @@
         },
         {
           "path": "combinatorics/PAIRING_PLANAR.md",
-          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "sha256": "5862dab58afe50f504bf0822564419ce394de335fad73ae9aae9c8766dd79972",
           "role": "evidence",
           "claims": [
             "COMB-PLANAR-INCIDENCES",
@@ -1435815,7 +1436146,10 @@
             "SRC-COMB-LOOP-COUNTS",
             "SRC-COMB-PAIRING-COUNTS",
             "SRC-COMB-PAIRING-STARS",
-            "COMB-LOOP-PLANE"
+            "COMB-LOOP-PLANE",
+            "COMB-DYADIC-ZERO",
+            "COMB-DYADIC-ROWS",
+            "COMB-DYADIC-FIXED"
           ],
           "gaps": [
             "GAP-COMB-PAIRING-STRICT"
@@ -1435855,7 +1436189,7 @@
             {
               "locator": "Theorem (Deletion and contraction tests).",
               "kind": "theorem",
-              "line": 241,
+              "line": 243,
               "title": "Theorem (Deletion and contraction tests).",
               "nodes": [
                 "COMB-PLANAR-CONGRUENCES"
@@ -1435865,7 +1436199,7 @@
             {
               "locator": "Theorem (Single incidence residue).",
               "kind": "theorem",
-              "line": 294,
+              "line": 296,
               "title": "Theorem (Single incidence residue).",
               "nodes": [
                 "COMB-PLANAR-RESIDUE"
@@ -1435875,7 +1436209,7 @@
             {
               "locator": "Theorem (Simultaneous divisibility).",
               "kind": "theorem",
-              "line": 381,
+              "line": 383,
               "title": "Theorem (Simultaneous divisibility).",
               "nodes": [
                 "COMB-PLANAR-DIVISIBILITY"
@@ -1435885,7 +1436219,7 @@
             {
               "locator": "Proposition (Two direct incidence counts).",
               "kind": "proposition",
-              "line": 532,
+              "line": 534,
               "title": "Proposition (Two direct incidence counts).",
               "nodes": [
                 "COMB-PLANAR-EXAMPLES"
@@ -1435964,6 +1436298,108 @@
               "title": "Proposition (An isolated pair).",
               "nodes": [
                 "COMB-FIVE-ISLAND"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_dyadic.py",
+          "sha256": "fa1c5c5413059fc917378f2543b84ba2a84ec0fd0eea3dfe2549de30dc721859",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-DYADIC-COUNTS",
+            "SRC-COMB-PLANAR-COUNTS"
+          ],
+          "gaps": [],
+          "explanation": "The CPython checker lists noncrossing interval switches and imposes their binary column spans on six exposed rims. It checks integral balance at degree five, computes the hexagonal transfer and evaluates the entry gcd for the earlier word of annuli.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PAIRING_DYADIC.md",
+          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "role": "evidence",
+          "claims": [
+            "COMB-DYADIC-PACKING",
+            "COMB-DYADIC-ROWS",
+            "COMB-DYADIC-SWITCHES",
+            "COMB-DYADIC-ZERO",
+            "COMB-DYADIC-TUBES",
+            "COMB-DYADIC-FIXED"
+          ],
+          "dependencies": [
+            "SRC-COMB-DYADIC-COUNTS",
+            "SRC-COMB-DYADIC-DISKS",
+            "SRC-COMB-PLANAR-COUNTS",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-PLANAR-RECONSTRUCTION",
+            "COMB-PLANAR-CONGRUENCES",
+            "COMB-PLANAR-RESIDUE",
+            "COMB-PLANAR-DIVISIBILITY"
+          ],
+          "gaps": [
+            "GAP-COMB-PAIRING-STRICT"
+          ],
+          "explanation": "Rank-four valuation bounds, parity restrictions inside a single trapped class, a linear obstruction on hexagonal tubes and simultaneous fixed-precision examples.",
+          "statements": [
+            {
+              "locator": "Theorem (Packing vertices and edges).",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem (Packing vertices and edges).",
+              "nodes": [
+                "COMB-DYADIC-PACKING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A row residue).",
+              "kind": "proposition",
+              "line": 128,
+              "title": "Proposition (A row residue).",
+              "nodes": [
+                "COMB-DYADIC-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Parity after exposing one triangle).",
+              "kind": "theorem",
+              "line": 180,
+              "title": "Theorem (Parity after exposing one triangle).",
+              "nodes": [
+                "COMB-DYADIC-SWITCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Even counts on smaller graphs).",
+              "kind": "corollary",
+              "line": 287,
+              "title": "Corollary (Even counts on smaller graphs).",
+              "nodes": [
+                "COMB-DYADIC-ZERO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Valuation on a cylinder).",
+              "kind": "theorem",
+              "line": 344,
+              "title": "Theorem (Valuation on a cylinder).",
+              "nodes": [
+                "COMB-DYADIC-TUBES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Simultaneous fixed precision).",
+              "kind": "corollary",
+              "line": 400,
+              "title": "Corollary (Simultaneous fixed precision).",
+              "nodes": [
+                "COMB-DYADIC-FIXED"
               ],
               "mapping_kind": "exact-statement"
             }

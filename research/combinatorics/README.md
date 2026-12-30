@@ -33,6 +33,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Recovering the full colour count from a single rank-four incidence count | Internal result | proved | [Source](PAIRING_PLANAR.md) |
 | Simultaneous divisibility on internally six-connected spheres | Internal result | proved | [Source](PAIRING_PLANAR.md) |
 | Direct rank-four incidences on two triangulations | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| An exponential saving in the upper bound for four-colourings | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| A linear saving in the precision for rank-four row counts | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| Parity within each trapped Kempe class | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| Extra powers of two forced by simultaneous vanishing | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| Exact incidence valuations on capped hexagonal cylinders | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| Simultaneous vanishing at fixed precision for three primes | Internal result | proved | [Source](PAIRING_DYADIC.md) |
 | Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |

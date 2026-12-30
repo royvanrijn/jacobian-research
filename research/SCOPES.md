@@ -132856,6 +132856,90 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Internal CPython 3.12.3 replay with symplectic labellings, separate enumeration of disk colourings and exact incidence comparisons.
 
+### COMB-DYADIC-PACKING
+
+[An exponential saving in the upper bound for four-colourings](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, t=χ_G(4)/24 is at most 2^(n−3)(3/4)^⌈(n+18)/43⌉.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written disk packing, planar degree sum and extension counts.
+
+### COMB-DYADIC-ROWS
+
+[A linear saving in the precision for rank-four row counts](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, the rank-four count Z_a for a nonzero row a missing a face satisfies Z_a≡−t mod 2^(c_a−2), where c_a counts components on the equal-bit edges of nonconstant triangles, including isolates. The packing and two-wheel bounds recover t from this residue for every nonzero row in a subspace of dimension proportional to n.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written projection and complete fibre count. This gives an upper bound on the valuation conditional on t being positive.
+
+### COMB-DYADIC-SWITCHES
+
+[Parity within each trapped Kempe class](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, at degrees five through ten every trapped class of deletion colourings has even size modulo permutation, and each rim position is a singleton in evenly many members. At degrees five through seven each named rim word has even count. At degree five the two choices on any exposed triangle have equal counts conditional on any four-colour rim word.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written switch argument on the restored disk and exact binary elimination over the stated range, with integral orbit equalities at degree five.
+
+### COMB-DYADIC-ZERO
+
+[Extra powers of two forced by simultaneous vanishing](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, if all homogeneous-plane incidences vanish then 2^(n−5) divides each R_v at degree five or six. Deletion counts divided by 24 are multiples of 10 at degrees five through ten and of 20 at degree six. Each adjacent cut count incident with a vertex of degree at most ten is a multiple of six. Smaller-graph colourability gives additional lower bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the class parity checks and planar counts. The high-valuation possibility remains open without the Four Colour Theorem.
+
+### COMB-DYADIC-TUBES
+
+[Exact incidence valuations on capped hexagonal cylinders](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** On the internally six-connected spheres S^j for j≥5 of order n=6j+8, v₂(R_v)=v₂(t)=(n−2)/6+v₂(u_j) at every vertex. Each excess l≥0 occurs on two classes modulo 2^(l+2) of j.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Integral transfer checked directly, then a written matrix argument at all powers of two.
+
+### COMB-DYADIC-FIXED
+
+[Simultaneous vanishing at fixed precision for three primes](combinatorics/PAIRING_DYADIC.md)
+
+**Exact scope:** There are four-colourable internally six-connected spheres with t and every single or paired vertex-cut count and nonspanning homogeneous-plane count divisible by 30^l for any prescribed l≥1. The labelled count can retain divisibility under vertex deletions and edge contractions involving a bounded number of original vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact gcd of the integral word transfer and the previous disk construction. No assertion about spanning plane counts.
+
 ### COMB-CDC-PENROSE
 
 [Five ordered covers from the binary matroid Penrose polynomial](combinatorics/CYCLE_COVERS.md)

@@ -235,7 +235,9 @@ These linear constraints still allow positive data. For example
 \(a=b=3\) and \(y_0=y_1=y_2=2\) give \(p_i=21\) throughout.
 The degree-five formula also permits 21 on every incident edge.
 This checks consistency of these numerical conditions alone.
-It does not produce a disk realizing the table.
+Under the short-cycle assumptions the [switching parity
+test](PAIRING_DYADIC.md#consequences-of-simultaneous-vanishing)
+rules out 21. The doubled data still satisfy the new divisibilities.
 
 ## Congruences without a degree bound
 
@@ -563,10 +565,9 @@ The checker compares (1), (3), the degree-five identity, the
 single-vertex congruence in (6), and the extraction in (7).
 The finite examples supply no universal strictness.
 
-A possible next step is to impose (5) on overlapping hexagons
-using the **same** exterior counts on their union. An argument
-from strictly positive entries alone must address the displayed
-positive numerical example. An alternative is to bound the power of two
-dividing a single rank-four count from above. Equation (7) includes the case with
-no degree-six vertex. The examples for powers of 15 give no
-obstruction to this approach.
+The [dyadic bounds](PAIRING_DYADIC.md) reduce the precision
+needed in (7) for sufficiently large spheres and force extra
+divisibility at zero. Fixed powers of 30 can all miss the
+incidences in the bounded modification construction. The remaining
+question concerns divisibility at a precision growing with the
+number of vertices.
