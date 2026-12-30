@@ -131178,6 +131178,8 @@ The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd w
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 
+The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -131924,6 +131926,20 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 
 **Verification limits:** Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds.
 
+### COMB-BINARY-ELEVEN-COLUMNS
+
+[Keeping 31 columns of the eight-pair matrix requires length 36](combinatorics/BINARY_COLUMN_CHANGES.md)
+
+**Exact scope:** For a binary minimal code of dimension eleven containing at least 31 of the specified 34 columns in some generator basis, the shortest length is 36, attained at distance 12. Replacing exactly one, two or three columns with distinct new nonzero columns leaves at least 8, 10 or 9 disjoint pairs respectively, all attained.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Eliminate the last column in all 1148928 two-column systems. Test strict improvements by coverage masks and classify sets of up to four additions by singleton and doubleton intersections. Check witnesses directly on all message pairs. No unrestricted exclusion at lengths 33 or 34.
+
 ### COMB-BINARY-ONE-COLUMN
 
 [One column gives a logarithmic saving for binary minimal codes](combinatorics/BINARY_ONE_COLUMN.md)
@@ -131979,6 +131995,34 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Use the uniform parity estimate in both directions, a high moment for sparse messages and a rank-three second-moment bound. Uses the imported Dedekind ERH theorem. The finite check reads 704 edges in both directions and checks all pairs for the first eleven rows.
+
+### COMB-THETA-GREEDY-PRIMES
+
+[Deterministic minimal codes from greedy prime columns](combinatorics/THETA_DETERMINISTIC_CODES.md)
+
+**Exact scope:** For k≥8, first k eligible row primes at 431 and deterministic column primes give minimal binary codes of dimension k and length ≤ceil((2k−1)/log₂(4/3))−2. For sufficiently large k the column primes are at most 2k⁶⁵ and selection takes 2^k poly(k) bit operations. A small pool gives a [37,11,11] example.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Classical density suffices for termination. A score controls disjoint pairs and distance together. At most two remaining disjoint pairs admit a joint repair. The time and prime bounds use the 31/32 region and quantitative Chebotarev. The finite check uses exact Walsh scores and directly checks all pair gains.
+
+### COMB-THETA-FIXED-COLUMNS
+
+[Deterministic distance and intersection guarantees on the first column primes](combinatorics/THETA_DETERMINISTIC_CODES.md)
+
+**Exact scope:** For n₀(k)≤n=O(k) as in (3) and k sufficiently large, keep the first n eligible column primes at 431 and select row primes ≤2n³³ in 4^n poly(n) bit operations. The distance and pair-intersection guarantees achieve the lower binomial thresholds. Minimality holds up to limiting rate log₂(4/3)/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Balance short message sums by high moments and control dense combinations by Walsh inversion. An exact integer table derandomizes the joint bound separately at each size. Classical density suffices without the prime and time bounds.
 
 ### COMB-THETA-POOL-TEN
 

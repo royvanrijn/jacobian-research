@@ -196633,6 +196633,32 @@
           ]
         },
         {
+          "id": "COMB-BINARY-ELEVEN-COLUMNS",
+          "title": "Keeping 31 columns of the eight-pair matrix requires length 36",
+          "state": "proved",
+          "scope": "For a binary minimal code of dimension eleven containing at least 31 of the specified 34 columns in some generator basis, the shortest length is 36, attained at distance 12. Replacing exactly one, two or three columns with distinct new nonzero columns leaves at least 8, 10 or 9 disjoint pairs respectively, all attained.",
+          "canonical_source": "combinatorics/BINARY_COLUMN_CHANGES.md",
+          "checker": "combinatorics/replay/check_binary_column_changes.cpp",
+          "artifact_hash": "sha256:eb1f5cff83e1f132d59502e0fdcec61b8194da02a6c814a4969a336edaf6775b",
+          "evidence": [
+            "combinatorics/replay/check_binary_column_changes.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Eliminate the last column in all 1148928 two-column systems. Test strict improvements by coverage masks and classify sets of up to four additions by singleton and doubleton intersections. Check witnesses directly on all message pairs. No unrestricted exclusion at lengths 33 or 34.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_COLUMN_CHANGES.md",
+              "sha256": "07547403b437fdb46e9b4a1702a387364e4efe554be6b42f4aed9031f8520aea",
+              "locator": "Retained columns and exact repairs, including the minimum residual counts and the triangle test"
+            }
+          ]
+        },
+        {
           "id": "COMB-BINARY-ONE-COLUMN",
           "title": "One column gives a logarithmic saving for binary minimal codes",
           "state": "proved",
@@ -196761,6 +196787,63 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
               "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-GREEDY-PRIMES",
+          "title": "Deterministic minimal codes from greedy prime columns",
+          "state": "proved",
+          "scope": "For k≥8, first k eligible row primes at 431 and deterministic column primes give minimal binary codes of dimension k and length ≤ceil((2k−1)/log₂(4/3))−2. For sufficiently large k the column primes are at most 2k⁶⁵ and selection takes 2^k poly(k) bit operations. A small pool gives a [37,11,11] example.",
+          "canonical_source": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+          "checker": "combinatorics/replay/check_theta_greedy.py",
+          "artifact_hash": "sha256:0fd52c873c6d81ea2ee520b96047f84ea237e5686eb199765421ad7aba58ef01",
+          "evidence": [
+            "combinatorics/replay/check_theta_greedy.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written with finite examples",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Classical density suffices for termination. A score controls disjoint pairs and distance together. At most two remaining disjoint pairs admit a joint repair. The time and prime bounds use the 31/32 region and quantitative Chebotarev. The finite check uses exact Walsh scores and directly checks all pair gains.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+              "locator": "A prime pool of small bias, choosing the columns and the dimension-eleven example"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-FIXED-COLUMNS",
+          "title": "Deterministic distance and intersection guarantees on the first column primes",
+          "state": "proved",
+          "scope": "For n₀(k)≤n=O(k) as in (3) and k sufficiently large, keep the first n eligible column primes at 431 and select row primes ≤2n³³ in 4^n poly(n) bit operations. The distance and pair-intersection guarantees achieve the lower binomial thresholds. Minimality holds up to limiting rate log₂(4/3)/2.",
+          "canonical_source": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Balance short message sums by high moments and control dense combinations by Walsh inversion. An exact integer table derandomizes the joint bound separately at each size. Classical density suffices without the prime and time bounds.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+              "locator": "A prime pool of small bias and keeping every column in the prime prefix"
             }
           ]
         },
@@ -199345,7 +199428,8 @@
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.",
-        "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem."
+        "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
+        "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time."
       ]
     },
     {
@@ -571775,6 +571859,42 @@
           }
         ],
         "next_action": "Seek a binary code containing all ones of dimension 12, distance at least 11 and length 34 or 35, excluding partitions of its positions by three nonzero words."
+      },
+      {
+        "id": "EXT-COMB-CURETON-THORNER",
+        "title": "A fixed zero-free half-plane for every Dedekind zeta function",
+        "scope": "Cureton and Thorner, Theorem 1.1, v2. For every number field K, ζ_K(s) is nonzero for Re(s)>31/32 and s≠1.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+            "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+            "locator": "A prime pool of small bias, Cureton and Thorner, Theorem 1.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-FREI-SOFOS-WIDMER",
+        "title": "Chebotarev error under a fixed zero-free half-plane",
+        "scope": "Frei, Sofos and Widmer, Theorem 1.1. In a Galois number field of degree a, discriminant Δ, with no Dedekind zeta zeros in Re(s)>1−δ for 0<δ≤1/2, the unramified class count of fraction ρ has error O(ρ x^(1−δ)(δ^(-1) log |Δ| + a log x)) from ρ Li(x) for x>2.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+            "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+            "locator": "A prime pool of small bias, Frei, Sofos and Widmer, Theorem 1.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -880627,6 +880747,64 @@
           "locator": "Prefix theorem, deterministic prefixes and matching upper bounds"
         },
         "assessment": "Use the uniform parity estimate in both directions, a high moment for sparse messages and a rank-three second-moment bound. Uses the imported Dedekind ERH theorem. The finite check reads 704 edges in both directions and checks all pairs for the first eleven rows."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-COLUMNS",
+        "premises": [
+          "COMB-BINARY-ELEVEN-REPAIR",
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-COLUMNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_COLUMN_CHANGES.md",
+          "sha256": "07547403b437fdb46e9b4a1702a387364e4efe554be6b42f4aed9031f8520aea",
+          "locator": "Retained columns and exact repairs, including the minimum residual counts and the triangle test"
+        },
+        "assessment": "Eliminate the last column in all 1148928 two-column systems. Test strict improvements by coverage masks and classify sets of up to four additions by singleton and doubleton intersections. Check witnesses directly on all message pairs. No unrestricted exclusion at lengths 33 or 34."
+      },
+      {
+        "id": "RULE-COMB-THETA-GREEDY-PRIMES",
+        "premises": [
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-COMB-CURETON-THORNER",
+          "EXT-COMB-FREI-SOFOS-WIDMER",
+          "COMB-THETA-RADO",
+          "COMB-CODE-THETA-FORM",
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-THETA-GREEDY-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+          "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+          "locator": "A prime pool of small bias, choosing the columns and the dimension-eleven example"
+        },
+        "assessment": "Classical density suffices for termination. A score controls disjoint pairs and distance together. At most two remaining disjoint pairs admit a joint repair. The time and prime bounds use the 31/32 region and quantitative Chebotarev. The finite check uses exact Walsh scores and directly checks all pair gains."
+      },
+      {
+        "id": "RULE-COMB-THETA-FIXED-COLUMNS",
+        "premises": [
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-COMB-CURETON-THORNER",
+          "EXT-COMB-FREI-SOFOS-WIDMER",
+          "COMB-THETA-RADO",
+          "COMB-CODE-THETA-FORM",
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-THETA-FIXED-COLUMNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+          "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+          "locator": "A prime pool of small bias and keeping every column in the prime prefix"
+        },
+        "assessment": "Balance short message sums by high moments and control dense combinations by Walsh inversion. An exact integer table derandomizes the joint bound separately at each size. Classical density suffices without the prime and time bounds."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -918509,6 +918687,16 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
                 "ARITH-HECKE-FOUR-OPPOSITE-BASES"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "locator": "Theorem 3.1 on page 3 for the natural densities of the two parity signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "COMB-THETA-GREEDY-PRIMES",
+                "COMB-THETA-FIXED-COLUMNS"
               ]
             }
           ],
@@ -1010839,6 +1011027,15 @@
               "nodes": [
                 "COMB-BINARY-ONE-COLUMN"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "locator": "Theorem 2.11 on page 5, binary probabilistic rate",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-GREEDY-PRIMES",
+                "COMB-THETA-FIXED-COLUMNS"
+              ]
             }
           ]
         },
@@ -1035375,6 +1035572,60 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the near-extremal sphere comparison for noise stability following Corollary 1.9. Only a direct count of pairs at a prescribed distance is used."
+        },
+        {
+          "id": "REF-COMB-CURETON-THORNER",
+          "title": "Report: A quasi-Riemann hypothesis for Dedekind zeta functions",
+          "citation": "Dean Cureton and Jesse Thorner, Hexagon 2610.00200v2, Theorem 1.1.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2610.00200v2#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1.1 on page 3 gives the zero-free region Re(s)>31/32 off the pole for every number field. Checked the scope and the descent in §5.1. No local formal replay.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "locator": "A prime pool of small bias, Theorem 1.1 for the quantitative estimate (1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-CURETON-THORNER",
+                "COMB-THETA-GREEDY-PRIMES",
+                "COMB-THETA-FIXED-COLUMNS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-FREI-SOFOS-WIDMER",
+          "title": "Some applications of the quasi-Riemann hypothesis to class groups and small generators of number fields",
+          "citation": "Christopher Frei, Efthymios Sofos and Martin Widmer, arXiv:2610.18491v2, Theorem 1.1.",
+          "identifiers": {
+            "arxiv": "2610.18491"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2610.18491v2#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1.1 on page 2 and §2.2 bound the class counting error in terms of δ, degree, absolute discriminant and class fraction. Apply to the Galois parity fields with δ=1/32 supplied by Cureton and Thorner.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+              "locator": "A prime pool of small bias, Theorem 1.1 for the quantitative estimate (1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-FREI-SOFOS-WIDMER",
+                "COMB-THETA-GREEDY-PRIMES",
+                "COMB-THETA-FIXED-COLUMNS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1418949,6 +1419200,98 @@
           ],
           "role": "proof",
           "explanation": "Direct probabilistic proof via minimal dependent families of pairs, one column, and consequences for fixed prime pools and ordinary binary zero sums. The dimension-eleven matrix illustrates the obstruction only."
+        },
+        {
+          "path": "combinatorics/BINARY_COLUMN_CHANGES.md",
+          "sha256": "07547403b437fdb46e9b4a1702a387364e4efe554be6b42f4aed9031f8520aea",
+          "claims": [
+            "COMB-BINARY-ELEVEN-COLUMNS"
+          ],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-REPAIR",
+            "COMB-BINARY-MINIMAL-SPANS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Retained columns and exact repairs).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem (Retained columns and exact repairs).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-COLUMNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Exact local minima for the eight-pair generator, two-column elimination, four added columns and the length-36 optimum with 31 retained."
+        },
+        {
+          "path": "combinatorics/THETA_DETERMINISTIC_CODES.md",
+          "sha256": "edbc09f8452fa094200065a8338482a5a7c55de1902694fafbe8ed4217f378bf",
+          "claims": [
+            "COMB-THETA-GREEDY-PRIMES",
+            "COMB-THETA-FIXED-COLUMNS"
+          ],
+          "dependencies": [
+            "COMB-THETA-PARITY-FIELDS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-COMB-CURETON-THORNER",
+            "EXT-COMB-FREI-SOFOS-WIDMER",
+            "COMB-THETA-RADO",
+            "COMB-CODE-THETA-FORM",
+            "COMB-BINARY-MINIMAL-SPANS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Greedy prime columns).",
+              "kind": "theorem",
+              "line": 80,
+              "title": "Theorem (Greedy prime columns).",
+              "nodes": [
+                "COMB-THETA-GREEDY-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Fixed prime columns).** For all sufficiently large $k$ and $n_0(k)\\le n=O(k)$,",
+              "kind": "theorem",
+              "line": 228,
+              "title": "Theorem (Fixed prime columns).** For all sufficiently large $k$ and $n_0(k)\\le n=O(k)$,",
+              "nodes": [
+                "COMB-THETA-FIXED-COLUMNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Deterministic choices of either row primes or column primes, score bounds and complexity estimates. The prime bias uses the parity field calculation without the ERH estimate."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_column_changes.cpp",
+          "sha256": "eb1f5cff83e1f132d59502e0fdcec61b8194da02a6c814a4969a336edaf6775b",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-COLUMNS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Eliminate the last column and test exact residual minima and all sets of up to four new columns that cover the original eight pairs."
+        },
+        {
+          "path": "combinatorics/replay/check_theta_greedy.py",
+          "sha256": "0fd52c873c6d81ea2ee520b96047f84ea237e5686eb199765421ad7aba58ef01",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-GREEDY-PRIMES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Generate the first 11 by 1331 prime rectangle and verify the integer score, distance and first-hit counts on every pair."
         }
       ]
     },

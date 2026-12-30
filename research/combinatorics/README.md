@@ -61,10 +61,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One puncture of a cyclic [31,10] seed still cannot give length 34 | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | Every shorter projective candidate must have trivial automorphism group | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | A length-34 matrix with eight disjoint pairs resists every single row and column replacement | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| Keeping 31 columns of the eight-pair matrix requires length 36 | Internal result | proved | [Source](BINARY_COLUMN_CHANGES.md) |
 | One column gives a logarithmic saving for binary minimal codes | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A logarithmic saving in the size of universal prime pools | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A logarithmic term for the binary two-wise Davenport constant | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
+| Deterministic minimal codes from greedy prime columns | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
+| Deterministic distance and intersection guarantees on the first column primes | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -166,6 +169,7 @@ Scope limits:
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 - The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
+- The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 
 Tracked obligations (computed states):
 
