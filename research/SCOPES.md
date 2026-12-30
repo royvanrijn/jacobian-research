@@ -72103,9 +72103,9 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
 
-**Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.
-
 **Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
+
+**Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -116808,6 +116808,50 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal argument by translations on a finite quotient. The arithmetic sample does not replay the limiting prime law. No independence around cycles is assumed.
+
+### ARITH-HECKE-FOUR-SPIN
+
+[The individual second sign at four factors by opposite residue tests](arithmetic/HECKE_FOUR_SPIN.md)
+
+**Exact scope:** For every independent triple in P1 including 13,137,181, a finite union of ray classes in at most two degree-96 fields counts each first survivor twice. In a class the second sign relative to a fixed prime is a forward quadratic residue product at the moving prime times the reverse product at the fixed one. The moving product reduces to three symbols in an octic field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using actual four-Selmer lifts, the local class at p and Hilbert reciprocity. Checked 192 group elements, 96 embeddings, two normalized markings, 1024 scalar tests and the coefficient -208 at 487 by both lattice implementations. No numerical construction of the ray fields or direct global pairing replay.
+
+### ARITH-HECKE-FOUR-SPIN-LAW
+
+[Conditional density one quarter for the second stop at 13,137,181](arithmetic/HECKE_FOUR_SPIN.md)
+
+**Exact scope:** Under the short character sum conjecture, r=2 has natural density 1/4 and r>2 density 1/4 on the specified four-prime row. The instance C_1728 suffices there. The full conjecture gives a fair second bit on each fixed positive-density Frobenius refinement of the survivors.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Conditional internal proof. The first law uses a fixed power saving for shifted real characters of modulus at most B^1728 and length at most B. No unconditional individual frequency or higher law is inferred.
+
+### ARITH-HECKE-FOUR-SPIN-ALTERNATIVE
+
+[A large character sum alternative at every long length for the fixed four-prime row](arithmetic/HECKE_FOUR_SPIN.md)
+
+**Exact scope:** Either the proportions for r=1, r=2 and r>2 tend to 1/2,1/4,1/4 along common cutoffs or, for some c>0 and all sufficiently large lengths L, at least L^(96-epsilon) pairs with at least L^(48-epsilon) odd squarefree conductors between L^(64-epsilon) and L^1729 have shifted character sum larger than cL/log L in absolute value, for every fixed 0<epsilon<1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Unconditional internal alternative. The fixed-divisor cutoff and step choices are uniform over a finite list. Neither branch is selected. The unrestricted individual infinitude remains open.
 
 ### ARITH-HECKE-FOUR-EXCEPTIONS
 

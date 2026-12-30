@@ -170220,7 +170220,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
               "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
             },
             {
@@ -170263,7 +170263,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
               "locator": "Section 4, Lemma 3"
             }
           ],
@@ -170275,6 +170275,107 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
               "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_four_spin.py",
+          "artifact_hash": "sha256:dcdd44e5187648b969a7164024bd8b803deca2b3edbd9283f793e9536473200a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_SPIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_four_spin.py",
+            "../unpublished/universal-binary-codes/verify.py"
+          ],
+          "id": "ARITH-HECKE-FOUR-SPIN",
+          "title": "The individual second sign at four factors by opposite residue tests",
+          "scope": "For every independent triple in P1 including 13,137,181, a finite union of ray classes in at most two degree-96 fields counts each first survivor twice. In a class the second sign relative to a fixed prime is a forward quadratic residue product at the moving prime times the reverse product at the fixed one. The moving product reduces to three symbols in an octic field.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using actual four-Selmer lifts, the local class at p and Hilbert reciprocity. Checked 192 group elements, 96 embeddings, two normalized markings, 1024 scalar tests and the coefficient -208 at 487 by both lattice implementations. No numerical construction of the ray fields or direct global pairing replay.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+              "locator": "Theorem 1 and Sections 1–4, equations (1) and (3)–(9)"
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+              "locator": "Equation (4), cochain identity only"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Equations (5)–(6) and (9)"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-SPIN-LAW",
+          "title": "Conditional density one quarter for the second stop at 13,137,181",
+          "scope": "Under the short character sum conjecture, r=2 has natural density 1/4 and r>2 density 1/4 on the specified four-prime row. The instance C_1728 suffices there. The full conjecture gives a fair second bit on each fixed positive-density Frobenius refinement of the survivors.",
+          "proof_type": "written",
+          "verification_note": "Conditional internal proof. The first law uses a fixed power saving for shifted real characters of modulus at most B^1728 and length at most B. No unconditional individual frequency or higher law is inferred.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+              "locator": "Theorem 2 and Section 5, equation (2)"
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+              "locator": "The relation on embeddings, linear and bilinear sums, equations (6)–(8)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+          "title": "A large character sum alternative at every long length for the fixed four-prime row",
+          "scope": "Either the proportions for r=1, r=2 and r>2 tend to 1/2,1/4,1/4 along common cutoffs or, for some c>0 and all sufficiently large lengths L, at least L^(96-epsilon) pairs with at least L^(48-epsilon) odd squarefree conductors between L^(64-epsilon) and L^1729 have shifted character sum larger than cL/log L in absolute value, for every fixed 0<epsilon<1.",
+          "proof_type": "written",
+          "verification_note": "Unconditional internal alternative. The fixed-divisor cutoff and step choices are uniform over a finite list. Neither branch is selected. The unrestricted individual infinitude remains open.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+              "locator": "Theorem 3 in Section 6, equation (10)"
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+              "locator": "Fixed-divisor formula (8a), progression bound (8h), multiplicities (8i)–(8k)"
             }
           ]
         },
@@ -170301,7 +170402,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
               "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
             }
           ],
@@ -192659,8 +192760,8 @@
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
-        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.",
-        "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open."
+        "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.",
+        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -568913,11 +569014,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FIXED_FOUR.md",
-            "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+            "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
             "locator": "Section 6, Open problem"
+          },
+          {
+            "path": "arithmetic/HECKE_FOUR_SPIN.md",
+            "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+            "locator": "Section 6, formula (10) and the marked class of 487"
           }
         ],
-        "next_action": "Control the absolute second pairing for p=181. The edge observations of Section 4 allow one arbitrary sign on each component and do not by themselves exclude a fixed exceptional member."
+        "next_action": "Show that the forward and reverse symbol product (1) is +1 infinitely often in the ray class at 487. Alternatively, rule out the large character sum counts (10) along an unbounded sequence of lengths. The individual density 1/4 is conditional."
       }
     ],
     "implications": [
@@ -876406,7 +876512,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
           "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
         },
         "assessment": "Correct the old lifts by a diagonal class to kill their unramified localization. With the two entries zero their differences from orthogonal lifts lie in an isotropic space."
@@ -876424,7 +876530,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
           "locator": "Section 4, Lemma 3"
         },
         "assessment": "Ordinary commutators translate one star entry. A nested inertia commutator flips all comparison signs incident with one vertex while preserving every test."
@@ -876442,10 +876548,79 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
           "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
         },
         "assessment": "Each sign product occurs on a positive proportion of shared rows. Count components by reciprocal closed degrees and use Cauchy with cancellation of within-component products."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-SPIN",
+        "premises": [
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-PRIME-CENTRAL-LIFT"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_SPIN.md",
+          "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+          "locator": "Theorem 1 and Sections 1–4, equations (1) and (3)–(9)"
+        },
+        "assessment": "Normalize at a reference, then correct a transported lift at the moving prime by the old class at p. The correction cancels on the ray. Conjugate inertia in the four-torsion primitive reverses the fixed residue test."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-SPIN-LAW",
+        "premises": [
+          "ARITH-HECKE-FOUR-SPIN",
+          "ARITH-HECKE-SHA-ROW",
+          "SRC-HECKE-RADO-DIRECTED-SPIN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-SPIN-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_SPIN.md",
+          "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+          "locator": "Theorem 2 and Section 5, equation (2)"
+        },
+        "assessment": "Reduce each kept class to the directed relation estimate. Only the 1728 singly directed pairs contribute good odd collisions. Further fixed Frobenius conditions pull the relation back along a norm.",
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+        "premises": [
+          "ARITH-HECKE-FOUR-SPIN",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+          "ARITH-HECKE-SPIN-LARGE-VALUES",
+          "EXT-HECKE-SPIN-COMPLETE-MOMENT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_SPIN.md",
+          "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+          "locator": "Theorem 3 in Section 6, equation (10)"
+        },
+        "assessment": "Failure at all large cutoffs forces a biased block at scale (L log^22 L)^96 for every large L. Translate by a progression step times every shift through L. A complete moment and packing force many conductors and shifts."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -910780,6 +910955,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-UBC-TWO-VERTICES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "locator": "Sections 2 and 4, Milne V.3.5 and V Example 5.4 on Artin and Hilbert reciprocity",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN"
               ]
             }
           ],
@@ -1001771,6 +1001954,14 @@
                 "COMB-UBC-SECOND-BIT",
                 "ARITH-UBC-PAIRING-ROW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "locator": "Section 3, Definition 3.2 and Theorem 1.3 on the pairing and naturality",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1005731,6 +1005922,15 @@
               "nodes": [
                 "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
                 "ARITH-HECKE-RADO-FIRST-ROWS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "locator": "Theorem 2 and Section 5, §2.5 short character sum assumption and scope of Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-LAW",
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
               ]
             }
           ]
@@ -1010473,6 +1010673,14 @@
                 "EXT-HECKE-SPIN-COMPLETE-MOMENT",
                 "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
                 "ARITH-HECKE-SPIN-DIRECTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_SPIN.md",
+              "locator": "Section 6, Theorem 1.3 with l=900 and primitive Jacobi character of odd squarefree modulus",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
               ]
             }
           ],
@@ -1411373,7 +1411581,7 @@
         },
         {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-FOUR-EXCEPTIONS",
@@ -1411442,6 +1411650,86 @@
           ],
           "gaps": [],
           "explanation": "Direct lattice counts through the full row to 200000, the common witness at 367 and 64 binary lift checks.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_FOUR_SPIN.md",
+          "sha256": "46ccb3bd96fb8b933a6ef85cc0ce0e83f3d7389025e64836c3a3ff3b432f05b6",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+            "ARITH-HECKE-SPIN-LARGE-VALUES",
+            "EXT-HECKE-SPIN-COMPLETE-MOMENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Ray transport at a transposition, opposite residue tests, conditional prime law and an unconditional alternative for 181.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (the individual sign).",
+              "kind": "theorem",
+              "line": 24,
+              "title": "Theorem 1 (the individual sign).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (conditional distribution).",
+              "kind": "theorem",
+              "line": 46,
+              "title": "Theorem 2 (conditional distribution).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (an unconditional alternative).",
+              "kind": "theorem",
+              "line": 454,
+              "title": "Theorem 3 (an unconditional alternative).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_four_spin.py",
+          "sha256": "dcdd44e5187648b969a7164024bd8b803deca2b3edbd9283f793e9536473200a",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-UBC-GRAPH-KERNEL"
+          ],
+          "gaps": [],
+          "explanation": "Finite permutation, conjugate inertia and normalized marking checks with the anchor coefficient at 487.",
           "statements": []
         }
       ]

@@ -380,6 +380,10 @@ descent calculation here.
 
 Prove infinitely many $q\in\mathcal R_{181}$ with
 $c(13\cdot137\cdot181\cdot q)\equiv16\bmod32$.
+The [individual spin formula](HECKE_FOUR_SPIN.md) compares $q$ with
+a fixed prime in its ray class. It gives the predicted $1/4$
+under a short character sum conjecture and an unconditional
+alternative in terms of large character sums at every long length.
 The stronger individual distribution question asks for relative
 natural density $2^{-r}$ for each $r\ge1$. Such a law would imply
 unbounded two-primary exponent and density-one rank zero in this
