@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24614 claim/source nodes, 19406 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1009; proved: 23283.
+The graph contains 24622 claim/source nodes, 19412 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1009; proved: 23291.
 
 The complete endpoint inventory contains 1216 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15058,6 +15058,8 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 
 Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
+The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [COMB-PETERSEN-52](../unpublished/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
@@ -15195,6 +15197,9 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 | [COMB-PARITY-EXCHANGE](combinatorics/KEMPE_EXCHANGE.md) | proved | complete | none in declared routes |
 | [COMB-PARITY-BOTH](combinatorics/KEMPE_EXCHANGE.md) | proved | complete | none in declared routes |
 | [COMB-PARITY-JOINS](combinatorics/PARITY_JOINS.md) | proved | complete | none in declared routes |
+| [COMB-REPAIR-POLYNOMIAL](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
+| [COMB-REPAIR-DOUBLE](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
+| [COMB-REPAIR-CHAINS](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-SPECTRUM-GLUING](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-SPECTRUM](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-SPECTRUM-COUNTS](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
@@ -15769,7 +15774,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (219 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (227 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

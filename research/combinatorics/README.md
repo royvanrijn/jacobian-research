@@ -143,6 +143,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One alternating exchange can fail even without separating triangles | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
 | Both binary coordinates from one contraction can fail | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
+| A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
+| A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
+| Linear cost for disjoint repairs at minimum degree five | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | Two bounds for gluing split witnesses | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | Every dimension from three to ten on one snark | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | All alignments for a fixed list of local matching data | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
@@ -184,6 +187,7 @@ Scope limits:
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
+- The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
 Tracked obligations (computed states):
 

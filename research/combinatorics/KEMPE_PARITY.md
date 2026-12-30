@@ -7,6 +7,10 @@ In the dual it exchanges the two halves of one alternating cycle.
 The [universal assertion is false](KEMPE_EXCHANGE.md). It can fail
 even without separating triangles and with both choices of binary
 coordinate from one given contraction colouring.
+The [repair polynomial](REPAIR_POLYNOMIAL.md) counts the cycles
+required by a direct repair. Even at minimum degree five with every
+triangle facial, its least exponent can grow linearly for both
+coordinates. Those examples have separating quadrilaterals.
 
 ## The binary codes on the two sides
 

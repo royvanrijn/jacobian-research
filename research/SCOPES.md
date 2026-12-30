@@ -131752,6 +131752,8 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 
 Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
+The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -133645,6 +133647,48 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written construction and disk curvature proof. Internal CPython 3.12.3 controls check the local disk, averages and 24-vertex sphere. The unbounded conclusion is independent of those controls.
+
+### COMB-REPAIR-POLYNOMIAL
+
+[A joint determinant coefficient for complementary parity and alternating cycles](combinatorics/REPAIR_POLYNOMIAL.md)
+
+**Exact scope:** For a simple cubic graph and a marked matching, a coefficient of a product of matching polynomials filters even complementary cycles and counts components of the difference from the same matching candidate. In the planar dual setting it is a coefficient of a product of ordinary determinants with a formal exponent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written matching expansion and planar sign argument. No efficiency or positivity conclusion for arbitrary inputs.
+
+### COMB-REPAIR-DOUBLE
+
+[A two-by-two recurrence and the cost of incompatible turns](combinatorics/REPAIR_POLYNOMIAL.md)
+
+**Exact scope:** For every k≥1 there is a simple sphere triangulation of order 26k+3 with two odd complementary cycles joined by a marked matching edge. The least degree of Z and the minimum over all good matchings are both k+1. The double at order 29 has polynomial 640z²+592z³+64z⁴.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written gluing argument. Internal CPython 3.12.3 checks all matchings and the turn matrices by primal colouring on the block and both doubles.
+
+### COMB-REPAIR-CHAINS
+
+[Linear cost for disjoint repairs at minimum degree five](combinatorics/REPAIR_POLYNOMIAL.md)
+
+**Exact scope:** For every k≥1, simple sphere triangulations of orders 56k+3 and 130k+3 with every triangle facial admit marked contraction starts whose minimum difference counts are k+1 for good matchings omitting the mark and k for those retaining it. The latter family has minimum degree five. For k=2m another contraction colouring gives exact costs m+1 and 2m respectively for both admissible coordinates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written two-chain argument using internal CPython 3.12.3 checks of two spheres, four-edge recurrences, exact colour words and assemblies at k=1,2,4. The constructions have separating quadrilaterals.
 
 ### COMB-SPLIT-SPECTRUM-GLUING
 

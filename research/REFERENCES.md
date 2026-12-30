@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3410 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3413 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-333 scoped comparisons name 900 DAG nodes, including 403 of 9010 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+333 scoped comparisons name 900 DAG nodes, including 403 of 9013 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -994,6 +994,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Conditional upper bound for the k-th prime ideal with given Artin symbol](https://arxiv.org/pdf/1906.01994#page=2) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS, ARITH-HECKE-FOUR-LINEAR-BITS, ARITH-K3-CHEBOTAREV-EXCLUSIONS, ARITH-K3-FINITE-TRACE-COMPARISON, ARITH-K3-SHORT-OBSERVATIONS, EXT-GRENIE-MOLTENI-INTEGRATED-CLASS, EXT-GRENIE-MOLTENI-KTH-PRIME |
 | [Conductors of twisted Weil-Deligne representations](https://arxiv.org/abs/2309.02782) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-FIXED-CUBIC-ADJOINT-CONDUCTOR, ARITH-ABC-MIXED-TWIST-CONDUCTOR-CANCELLATION |
 | [Cones of Heegner divisors](https://arxiv.org/pdf/1705.05534) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-K3-NOETHER-LEFSCHETZ-LIST, ARITH-NL-TOTAL-HEEGNER-DEGREE, EXT-NL-HEEGNER-MODULARITY, EXT-NL-K3-MODULI |
+| [Conformal invariance of loops in the double-dimer model](https://arxiv.org/pdf/1105.4158v2#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-REPAIR-POLYNOMIAL |
 | [Congruence ABC implies ABC](https://people.math.wisc.edu/~ellenberg/CongruenceABC.pdf) | paper | source_read | [arithmetic/sources/ellenberg-congruence-abc.pdf](arithmetic/sources/ellenberg-congruence-abc.pdf) :: Theorem 3 and Lemmas 4–5, fixed divisibility and powering | 3 uses; ARITH-ABC-FREY-ORIENTED-FIXED-SIGNATURE-TRANSFER, ARITH-ABC-NORM-POWER-TRANSFER-TO-SMALL-SQUAREFREE-KERNEL, ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT |
 | [Congruences for modular forms mod 2 and quaternionic S-ideal classes](https://arxiv.org/abs/1701.07864) | paper | source_read | not retained; citation/application boundary recorded | 6 uses; EXT-HECKE-431-BRANDT, SRC-HECKE-ATKIN-LEHNER-FREENESS |
 | [Congruences modulo prime powers of Hecke eigenvalues in level 1](https://arxiv.org/pdf/1710.00928#page=18) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-KRW-TWO-GENERATORS |
@@ -3205,6 +3206,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The 12th roots of the discriminant of an elliptic curve and the torsion points](https://arxiv.org/pdf/1503.06449#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-TATE-MARKED-LIFT, EXT-HECKE-TWISTED-TATE-UNIFORMIZATION |
 | [The 2-adic eigencurve at the boundary of weight space](https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/annuli.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GHOST-TWO, EXT-ARITH-GHOST-TWO-HALO |
 | [The 2-adic Eigencurve is Proper](https://arxiv.org/pdf/math/0503362) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-EIGENCURVE-MONODROMY-COVER, ARITH-EIGENCURVE-TWO, ARITH-GHOST-TWO-FREDHOLM, EXT-ARITH-GHOST-TWO-OPERATOR, EXT-ARITH-SPECTRAL-TWO-FAMILY, EXT-ARITH-SPECTRAL-TWO-HECKE |
+| [The 2-factor polynomial detects even perfect matchings](https://arxiv.org/pdf/1812.10346v2#page=4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-REPAIR-POLYNOMIAL |
 | [The 2-Selmer group of a number field and heuristics for narrow class groups and signature ranks of units](https://arxiv.org/pdf/1702.00092) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-RECIPROCITY-COMPLETENESS |
 | [The 3-part of class numbers of quadratic fields](https://sites.math.duke.edu/~pierce/papers/Pierce_class_numbers.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BALANCED-IMAGINARY-THREE-TORSION-MINIMUM-IDEAL-NORM-ROW-MOMENT |
 | [The 4-D Gaussian Random Vector Maximum Conjecture and the 3-D Simplex Mean Width Conjecture](https://arxiv.org/pdf/2008.04827v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-SUN-HU-LAN-FOUR-GAUSSIAN-MAXIMUM |
@@ -3757,6 +3759,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Über eine neue Art von L-Reihen](https://public.csusm.edu/aitken_html/Translations/Artin1924.pdf#page=21) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-FAILED-PAIR-GENUS-CHARACTERS |
 | Über ganze birationale Transformationen der Ebene | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Łojasiewicz gradient inequality](https://cs.nyu.edu/~exact/pap/mesh/Kurdyka_EffectiveGradientIneq.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [α-Pfaffian, pfaffian point process and shifted Schur measure](https://arxiv.org/pdf/math/0411277v2#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-REPAIR-POLYNOMIAL |
 | [ζ(5) irrationality formalization](https://github.com/long-mathematics/zeta5-irrationality/tree/8fbb4469aec74b88946b711f15f18190cb3c880c) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-ABC-RUW1-COLLISION-ENERGY-COFACTOR-WIDTH |
 | [ℓ-adic algebraic monodromy groups, cocharacters, and the Mumford–Tate conjecture](https://people.math.ethz.ch/~pinkri/ftp/AMT-v3.pdf) | paper | source_read | not retained; citation/application boundary recorded | 8 uses; ARITH-ZHENG-PERIOD-SEPARATION, CM-NEWTON-A1-FLAT-PROJECTIVE-DENSITY-ZERO, CM-NEWTON-A1-MULTI-ACTIVE-INCIDENCE-DENSITY, CM-NEWTON-ADJOINT-TWO-ACTIVE-POTENTIAL-ORDINARY, CM-NEWTON-ADJOINT-WEIGHTED-FLAT-FACTOR-BOUND, CM-RANK-FOUR-TYPE-C2-SPECIALIZATION, CM-SPLIT-RELATIVE-FROBENIUS-NORM-BOUNDS, VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY |
 | [ℤ is Diophantine in ℚ](https://github.com/elliotglazer/diophantine-z-q/blob/975b4ad3172a5ecda36576447bbfb19f696e8a47/manuscripts/quartic_v23.tex) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KUMMER-QUARTIC |

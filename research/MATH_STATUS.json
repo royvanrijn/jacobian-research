@@ -200358,7 +200358,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
               "locator": "Theorem (Reduction to one marked edge)."
             }
           ]
@@ -200386,7 +200386,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
               "locator": "Proposition (Exact deficit)."
             }
           ]
@@ -200414,7 +200414,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
               "locator": "Theorem (One cycle on the trapped examples)."
             }
           ]
@@ -200492,6 +200492,82 @@
               "path": "combinatorics/PARITY_JOINS.md",
               "sha256": "d6c6485a946145d1dfdc52d715037e2d8d2b10ab2e280f0755a71355c48a6840",
               "locator": "Theorem (Linear gap for extendible joins)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-REPAIR-POLYNOMIAL",
+          "title": "A joint determinant coefficient for complementary parity and alternating cycles",
+          "scope": "For a simple cubic graph and a marked matching, a coefficient of a product of matching polynomials filters even complementary cycles and counts components of the difference from the same matching candidate. In the planar dual setting it is a coefficient of a product of ordinary determinants with a formal exponent.",
+          "proof_type": "written",
+          "verification_note": "Written matching expansion and planar sign argument. No efficiency or positivity conclusion for arbitrary inputs.",
+          "sources": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+              "locator": "Proposition (Joint coefficient)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_repair_polynomial.py",
+          "artifact_hash": "sha256:6c6a7cce19d5833449c38f6fd997c8b699cc8cc783c2912fcab28abc40b9b831",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_repair_polynomial.py"
+          ],
+          "id": "COMB-REPAIR-DOUBLE",
+          "title": "A two-by-two recurrence and the cost of incompatible turns",
+          "scope": "For every k≥1 there is a simple sphere triangulation of order 26k+3 with two odd complementary cycles joined by a marked matching edge. The least degree of Z and the minimum over all good matchings are both k+1. The double at order 29 has polynomial 640z²+592z³+64z⁴.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written gluing argument. Internal CPython 3.12.3 checks all matchings and the turn matrices by primal colouring on the block and both doubles.",
+          "sources": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+              "locator": "Theorem (Unbounded disjoint repairs)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_repair_polynomial.py",
+          "artifact_hash": "sha256:6c6a7cce19d5833449c38f6fd997c8b699cc8cc783c2912fcab28abc40b9b831",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_repair_polynomial.py"
+          ],
+          "id": "COMB-REPAIR-CHAINS",
+          "title": "Linear cost for disjoint repairs at minimum degree five",
+          "scope": "For every k≥1, simple sphere triangulations of orders 56k+3 and 130k+3 with every triangle facial admit marked contraction starts whose minimum difference counts are k+1 for good matchings omitting the mark and k for those retaining it. The latter family has minimum degree five. For k=2m another contraction colouring gives exact costs m+1 and 2m respectively for both admissible coordinates.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written two-chain argument using internal CPython 3.12.3 checks of two spheres, four-edge recurrences, exact colour words and assemblies at k=1,2,4. The constructions have separating quadrilaterals.",
+          "sources": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+              "locator": "Theorem (Two chains of disks)."
             }
           ]
         },
@@ -200889,7 +200965,8 @@
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
-        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open."
+        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.",
+        "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings."
       ]
     },
     {
@@ -526484,7 +526561,7 @@
           },
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
             "locator": "What would finish a direct proof"
           }
         ],
@@ -526505,7 +526582,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
             "locator": "What would finish a direct proof"
           },
           {
@@ -526543,9 +526620,19 @@
             "path": "combinatorics/replay/check_kempe_exchange.py",
             "sha256": "d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
             "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+            "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+            "locator": "Proposition (Minimum degree five)."
+          },
+          {
+            "path": "combinatorics/replay/check_repair_polynomial.py",
+            "sha256": "6c6a7cce19d5833449c38f6fd997c8b699cc8cc783c2912fcab28abc40b9b831",
+            "locator": "shore_counts and join"
           }
         ],
-        "assessment": "Refuted by COMB-PARITY-EXCHANGE. Even the number of cycles in a direct symmetric difference is unbounded on triangulations without separating triangles. COMB-PARITY-BOTH handles both available projections of a fixed contraction colouring."
+        "assessment": "Refuted by COMB-PARITY-EXCHANGE. Even the number of cycles in a direct symmetric difference is unbounded on triangulations without separating triangles. COMB-PARITY-BOTH handles both available projections of a fixed contraction colouring. COMB-REPAIR-CHAINS gives unbounded cost even at minimum degree five without separating triangles."
       },
       {
         "id": "GAP-COMB-KEMPE-PRESCRIBED",
@@ -526730,7 +526817,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
             "locator": "The binary codes on the two sides"
           }
         ],
@@ -526748,7 +526835,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
             "locator": "Lemma (Prescribing a turn)."
           }
         ],
@@ -526781,6 +526868,96 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-REPAIR-PARITY",
+        "title": "Colour interpretation of the marked repair polynomial",
+        "scope": "For any perfect matching M with a marked edge e of a simple cubic graph, the product over complementary cycles counts the labelled Tait colourings with P red. The least degree counts the minimum number of disjoint difference cycles when P omits e, provided the sum is nonzero.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+            "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+            "locator": "How many alternating cycles does a parity repair need?"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-REPAIR-TURNS",
+        "title": "Multiplication of turn counts across a marked triangle",
+        "scope": "When gluing marked pairs along incident faces, the blue-edge red-turn matrix weighted by z to the number of other difference cycles multiplies. Two marked odd cycles persist.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+            "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+            "locator": "Lemma (Gluing along a marked face)."
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-REPAIR-COUNTS",
+        "title": "Exact finite counts and colourings for the repair polynomial",
+        "scope": "The checker verifies the orders 16, 29 and 31 by dual enumeration and primal colourings. It joins the complementary and difference path pairings on the 31- and 68-vertex examples and checks the boundary words used in the chain proof.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_repair_polynomial.py",
+            "sha256": "6c6a7cce19d5833449c38f6fd997c8b699cc8cc783c2912fcab28abc40b9b831",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-REPAIR-QUADRILATERAL",
+        "title": "Incompatible boundary choices at order 31",
+        "scope": "On the specified 31-vertex sphere with all triangles facial, the two sides of a quadrilateral pass both closed-cycle tests on disjoint boundary sets. Z starts with 2672z² and the count retaining the marked edge starts with 448z.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+            "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+            "locator": "Proposition (Incompatible choices at a quadrilateral)."
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-REPAIR-FIVE",
+        "title": "Incompatible boundary choices at minimum degree five",
+        "scope": "On the 68-vertex triangulated sphere of minimum degree five with all triangles facial, the marked matching has complementary lengths 28, 51, 53. Z starts with 486264z² and the count retaining the marked edge starts with 36056z.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+            "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+            "locator": "Proposition (Minimum degree five)."
+          }
+        ],
+        "evidence_type": "written_proof"
       },
       {
         "id": "SRC-COMB-PARITY-EXCHANGE",
@@ -843989,7 +844166,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "The binary codes on the two sides"
         }
       },
@@ -844003,7 +844180,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "Lemma (Prescribing a turn)."
         }
       },
@@ -844017,7 +844194,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "Theorem (Reduction to one marked edge)."
         }
       },
@@ -844032,7 +844209,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "Proposition (Exact deficit)."
         }
       },
@@ -844051,7 +844228,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "Theorem (One cycle on the trapped examples)."
         }
       },
@@ -844100,6 +844277,97 @@
         }
       },
       {
+        "id": "RULE-SRC-COMB-REPAIR-TURNS",
+        "premises": [
+          "SRC-COMB-REPAIR-PARITY"
+        ],
+        "conclusion": "SRC-COMB-REPAIR-TURNS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Lemma (Gluing along a marked face)."
+        }
+      },
+      {
+        "id": "RULE-COMB-REPAIR-POLYNOMIAL",
+        "premises": [
+          "SRC-COMB-REPAIR-PARITY"
+        ],
+        "conclusion": "COMB-REPAIR-POLYNOMIAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Proposition (Joint coefficient)."
+        }
+      },
+      {
+        "id": "RULE-COMB-REPAIR-DOUBLE",
+        "premises": [
+          "SRC-COMB-REPAIR-TURNS",
+          "SRC-COMB-REPAIR-COUNTS"
+        ],
+        "conclusion": "COMB-REPAIR-DOUBLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Theorem (Unbounded disjoint repairs)."
+        }
+      },
+      {
+        "id": "RULE-SRC-COMB-REPAIR-QUADRILATERAL",
+        "premises": [
+          "SRC-COMB-REPAIR-PARITY",
+          "SRC-COMB-REPAIR-COUNTS"
+        ],
+        "conclusion": "SRC-COMB-REPAIR-QUADRILATERAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Proposition (Incompatible choices at a quadrilateral)."
+        }
+      },
+      {
+        "id": "RULE-SRC-COMB-REPAIR-FIVE",
+        "premises": [
+          "SRC-COMB-REPAIR-PARITY",
+          "SRC-COMB-REPAIR-COUNTS"
+        ],
+        "conclusion": "SRC-COMB-REPAIR-FIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Proposition (Minimum degree five)."
+        }
+      },
+      {
+        "id": "RULE-COMB-REPAIR-CHAINS",
+        "premises": [
+          "SRC-COMB-REPAIR-QUADRILATERAL",
+          "SRC-COMB-REPAIR-FIVE",
+          "SRC-COMB-PARITY-DUAL",
+          "COMB-PARITY-MARKED",
+          "SRC-COMB-REPAIR-COUNTS"
+        ],
+        "conclusion": "COMB-REPAIR-CHAINS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "locator": "Theorem (Two chains of disks)."
+        }
+      },
+      {
         "id": "RULE-GAP-COMB-KEMPE-TRIPLE",
         "premises": [
           "COMB-PARITY-MARKED",
@@ -844111,7 +844379,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "locator": "What would finish a direct proof"
         }
       },
@@ -1019247,6 +1019515,78 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the specified-edge alternating-cycle statement. It does not impose even complementary cycles."
+        },
+        {
+          "id": "REF-COMB-REPAIR-TWOFACTOR",
+          "title": "The 2-factor polynomial detects even perfect matchings",
+          "title_status": "source_title",
+          "citation": "Scott Baldridge, Adam M. Lowrance and Ben McCarty, arXiv:1812.10346v2, Theorem 2, Proposition 3 and Theorem 6.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1812.10346v2#page=4"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "locator": "A determinant coefficient for the joint weight",
+              "role": "context",
+              "nodes": [
+                "COMB-REPAIR-POLYNOMIAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the evaluation at 1 for a marked planar trivalent graph, its cycle count and the unrefined sum. The local proof counts the two remaining colours directly."
+        },
+        {
+          "id": "REF-COMB-REPAIR-DIMER",
+          "title": "Conformal invariance of loops in the double-dimer model",
+          "title_status": "source_title",
+          "citation": "Richard Kenyon, arXiv:1105.4158v2, §§3.2–3.3, equation (2), Theorem 2 and pp. 7–8.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1105.4158v2#page=5"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "locator": "A determinant coefficient for the joint weight",
+              "role": "context",
+              "nodes": [
+                "COMB-REPAIR-POLYNOMIAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the planar Pfaffian product, the bipartite quaternion determinant argument and the zero-trace condition for odd loops. The joint coefficient uses the ordinary Pfaffian instead."
+        },
+        {
+          "id": "REF-COMB-REPAIR-PFAFFIAN",
+          "title": "α-Pfaffian, pfaffian point process and shifted Schur measure",
+          "title_status": "source_title",
+          "citation": "Sho Matsumoto, arXiv:math/0411277v2, Theorem 2.5 and Lemma 2.6.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/0411277v2#page=6"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+              "locator": "A determinant coefficient for the joint weight",
+              "role": "context",
+              "nodes": [
+                "COMB-REPAIR-POLYNOMIAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the power series with its norm hypothesis and the cyclic trace identity. The formal coefficient here is proved directly by assigning cycles to matching choices."
         },
         {
           "id": "REF-COMB-PARITY-RECONFIGURATION",
@@ -1426574,7 +1426914,7 @@
         },
         {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
+          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
           "role": "evidence",
           "claims": [
             "COMB-PARITY-MARKED",
@@ -1426593,7 +1426933,8 @@
             "COMB-PARITY-JOINS",
             "COMB-PARITY-EXCHANGE",
             "COMB-PARITY-BOTH",
-            "SRC-COMB-KEMPE-SEPARATORS"
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-REPAIR-CHAINS"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE",
@@ -1426605,7 +1426946,7 @@
             {
               "locator": "Theorem (Reduction to one marked edge).",
               "kind": "theorem",
-              "line": 52,
+              "line": 58,
               "title": "Theorem (Reduction to one marked edge).",
               "nodes": [
                 "COMB-PARITY-MARKED"
@@ -1426615,7 +1426956,7 @@
             {
               "locator": "Proposition (Exact deficit).",
               "kind": "proposition",
-              "line": 121,
+              "line": 127,
               "title": "Proposition (Exact deficit).",
               "nodes": [
                 "COMB-PARITY-DEFICIT"
@@ -1426625,7 +1426966,7 @@
             {
               "locator": "Lemma (Prescribing a turn).",
               "kind": "lemma",
-              "line": 197,
+              "line": 203,
               "title": "Lemma (Prescribing a turn).",
               "nodes": [
                 "SRC-COMB-PARITY-TURN"
@@ -1426635,7 +1426976,7 @@
             {
               "locator": "Theorem (One cycle on the trapped examples).",
               "kind": "theorem",
-              "line": 224,
+              "line": 230,
               "title": "Theorem (One cycle on the trapped examples).",
               "nodes": [
                 "COMB-PARITY-REPAIR"
@@ -1426749,6 +1427090,113 @@
           "statements": [],
           "role": "reference",
           "explanation": "Bilinear Kloosterman estimate at the square-root length."
+        },
+        {
+          "path": "combinatorics/replay/check_repair_polynomial.py",
+          "sha256": "6c6a7cce19d5833449c38f6fd997c8b699cc8cc783c2912fcab28abc40b9b831",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-REPAIR-COUNTS"
+          ],
+          "gaps": [],
+          "explanation": "The checker verifies the orders 16, 29 and 31 by dual enumeration and primal colourings. It joins the complementary and difference path pairings on the 31- and 68-vertex examples and checks the boundary words used in the chain proof.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/REPAIR_POLYNOMIAL.md",
+          "sha256": "ec0be0ad726e1f12c69b5553fd24946c3e6e354d48c2e5fa0827166f995791ef",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-REPAIR-PARITY",
+            "COMB-REPAIR-POLYNOMIAL",
+            "SRC-COMB-REPAIR-TURNS",
+            "COMB-REPAIR-DOUBLE",
+            "SRC-COMB-REPAIR-QUADRILATERAL",
+            "SRC-COMB-REPAIR-FIVE",
+            "COMB-REPAIR-CHAINS"
+          ],
+          "dependencies": [
+            "SRC-COMB-REPAIR-COUNTS",
+            "SRC-COMB-PARITY-DUAL",
+            "COMB-PARITY-MARKED"
+          ],
+          "gaps": [
+            "GAP-COMB-PARITY-CYCLE"
+          ],
+          "explanation": "A joint determinant coefficient, turn and path recurrences, and unbounded disjoint repair costs with and without separating triangles.",
+          "statements": [
+            {
+              "locator": "Theorem (Unbounded disjoint repairs).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem (Unbounded disjoint repairs).",
+              "nodes": [
+                "COMB-REPAIR-DOUBLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Gluing along a marked face).",
+              "kind": "lemma",
+              "line": 61,
+              "title": "Lemma (Gluing along a marked face).",
+              "nodes": [
+                "SRC-COMB-REPAIR-TURNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Joint coefficient).",
+              "kind": "proposition",
+              "line": 202,
+              "title": "Proposition (Joint coefficient).",
+              "nodes": [
+                "COMB-REPAIR-POLYNOMIAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Incompatible choices at a quadrilateral).",
+              "kind": "proposition",
+              "line": 255,
+              "title": "Proposition (Incompatible choices at a quadrilateral).",
+              "nodes": [
+                "SRC-COMB-REPAIR-QUADRILATERAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Minimum degree five).",
+              "kind": "proposition",
+              "line": 335,
+              "title": "Proposition (Minimum degree five).",
+              "nodes": [
+                "SRC-COMB-REPAIR-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two chains of disks).",
+              "kind": "theorem",
+              "line": 361,
+              "title": "Theorem (Two chains of disks).",
+              "nodes": [
+                "COMB-REPAIR-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Exact costs for both projections).",
+              "kind": "corollary",
+              "line": 448,
+              "title": "Corollary (Exact costs for both projections).",
+              "nodes": [
+                "COMB-REPAIR-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },
