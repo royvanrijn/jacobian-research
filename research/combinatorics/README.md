@@ -79,7 +79,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A square-root factor for linear trifferent codes | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | No additive gain through length 115 or ternary codimension 106 | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Affine subcodes of the parity and matching families | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
-| No projective trifference gain through rank six or nullity six | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| No projective trifference gain through rank six or nullity eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Exact intersection minima for two ternary bases in ranks seven and eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Sparse rows or columns in the projective trifference test | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Affine matching families lose dimension as girth grows | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
+| Complete Tetra blocks coupled through up to 48 shared dimensions | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Trifference on projective planes joined at points | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
 | Deterministic minimal codes from greedy prime columns | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
@@ -206,7 +210,7 @@ Scope limits:
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
-- An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
+- A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
 
 Tracked obligations (computed states):
 

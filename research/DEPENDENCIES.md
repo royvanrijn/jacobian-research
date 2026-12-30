@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24701 claim/source nodes, 19466 implication rules and 156 documented equivalence components. conditional: 286; falsified: 53; open: 1016; proved: 23346.
+The graph contains 24709 claim/source nodes, 19470 implication rules and 156 documented equivalence components. conditional: 286; falsified: 53; open: 1016; proved: 23354.
 
 The complete endpoint inventory contains 1223 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15095,7 +15095,7 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
-An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
+A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15171,6 +15171,10 @@ An arbitrary ternary projective witness must have rank and nullity at least seve
 | [COMB-TRIFFERENT-SHORT](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-PARITY](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-PROJECTIVE](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-TWO-BASES](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-SPARSE](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-GIRTH](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-COUPLED](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-GLUING](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-THETA-PRIME-CODES](combinatorics/THETA_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-GREEDY-PRIMES](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | partial | none in declared routes |
@@ -15834,7 +15838,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (259 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (267 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

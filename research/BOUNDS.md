@@ -1618,7 +1618,12 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-TRIFFERENT-SIZE | proved | Maximum size of a linear trifferent code | Ternary linear codes of sufficiently large length N | lower: c√N (9/5)^(N/4), c>0 absolute |  |
 | COMB-TRIFFERENT-SHORT | proved | Minimum probability of failure to separate three draws | Additive codes over ternary pairs with n≥1 and either n≤115 or ternary codimension ≤106, independent uniform draws with replacement | exact: (25/81)^n |  |
 | COMB-TRIFFERENT-PARITY | proved | Affine dimension | Affine ternary subspaces on n≥1 pairs with covering prescribed-letter parity constraints | upper: n |  |
-| COMB-TRIFFERENT-PROJECTIVE | proved | Length of a strict projective witness | Nonempty ternary projective sets S with P(S)<(√5/3)^\|S\| | lower: 14 |  |
+| COMB-TRIFFERENT-PROJECTIVE | proved | Length of a strict projective witness | Nonempty ternary projective sets S with P(S)<(√5/3)^\|S\| | lower: 16 |  |
+| COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_7(3), two ternary rows with coordinate pairs in F | exact: 85291 |  |
+| COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_8(3), two ternary rows with coordinate pairs in F | exact: 390625 |  |
+| COMB-TRIFFERENT-SPARSE | proved | Failure probability P(S) | Projective [I A] of size m with all row weights of A at most two or all column weights at most two | lower: (√5/3)^m |  |
+| COMB-TRIFFERENT-GIRTH | proved | Affine ternary dimension | Perfect matching words of simple 9-regular bipartite graphs on 2m vertices of girth g≥6 | upper: m/(2·4^floor((g−1)/4)−1) |  |
+| COMB-TRIFFERENT-COUPLED | proved | Probability of failure to separate three draws | The specified shared-input families with d≤48 and twisted cycles, n letters over ternary pairs | lower: (25/81)^n |  |
 | COMB-TRIFFERENT-GLUING | proved | Failure probability P(S) | Subsets of ternary projective lines and planes attached at single parent points with no further span intersections, m points | lower: (√5/3)^m |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |

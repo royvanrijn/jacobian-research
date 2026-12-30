@@ -26,7 +26,11 @@ The second theorem explains a difficulty with adapting
 [Yuan and Zhu, Lemma 3.1 and Theorem 3.2](https://arxiv.org/pdf/2611.11262#page=10).
 Their length-14 inner code tests the parity of the number of copies of
 one letter. It beats $p^{14}$ without an additivity requirement.
-No priority claim is made. The proofs below are self-contained.
+For comparison, [Girardi, Della Fiore, Lami and Dalai, Theorem 2](https://arxiv.org/pdf/2612.20309#page=2)
+give an upper bound for unrestricted trifferent codes with exponential
+base strictly below $3/2$. This leaves the linear lower bound question
+open in the present argument. No priority claim is made. The proofs
+below are self-contained.
 
 ## From blocks to a ternary code
 
@@ -304,13 +308,132 @@ relabeling. It also includes the matching words of
 match among its neighbours. These obstructions concern affine subsets
 of the respective families.
 
+There is a separate issue if one tries to use an affine family of
+matching words **directly** as a linear outer code after translation.
+
+**Proposition (Matching words at large girth).** On a simple
+9-regular bipartite graph with $m$ left vertices and girth $g\ge6$,
+an affine ternary family of perfect matching words has dimension at
+most $m/(2\cdot4^t-1)$, $t=\lfloor(g-1)/4\rfloor$. The local
+bijections between incident edges and $G$ may be arbitrary.
+
+Fix a nonzero direction $\ell$ in one of the spaces $W_i$ above.
+Keep all left vertices whose $W_i$ contains it, their attained
+edges, and the touched right vertices. At a right vertex the sum
+of incident selection probabilities conditional on $\ell(x)=a$
+is one for each $a$. Terms from the discarded left vertices are
+constant, by independence. Every retained edge contributes positively
+for exactly one value of $a$, since its letter determines $\ell(x)$.
+Thus each touched right vertex has at least three retained edges.
+Left degrees are three or nine. A breadth-first tree through distance
+$2t$ has no repeated vertex since $4t<g$. It contains at least
+$1+6\sum_{j=0}^{t-1}4^j=2\cdot4^t-1$ left vertices, or
+$6\cdot4^t-5$ if started at a rank-two vertex.
+
+Choose a basis of the parameter dual from the union of the $W_i$.
+Divide a unit charge for each basis element equally among its
+occurrences. A rank-one position receives at most $1/(2\cdot4^t-1)$
+and a rank-two position at most $2/(6\cdot4^t-5)$, no larger for
+$t\ge1$. This proves the bound. In particular already at girth six
+the dimension per outer position is at most $1/7$, below
+$\log_3(9/5)$, and it tends to zero as the girth grows. This does
+not limit the non-affine thinning used by Sun and Ge.
+
+## Tetra blocks with shared linear inputs
+
+The following obstruction permits arbitrarily many overlapping
+two-dimensional spaces. All four columns of every Tetra block are used.
+
+**Theorem (Coupled blocks).** Let $H$ have dimension $d\le48$ over
+$\mathbb F_3$. Use independent uniform inputs $h\in H$ and
+$X_i\in G$. Start with any list of letters of the forms
+$$
+ A_jh,\qquad X_i+A_{ij}h,
+$$
+where the maps $H\to G$ are arbitrary and each $X_i$ may occur
+arbitrarily often. Any letter $Z$ may be retained, omitted, or used
+as a root for further letters, including when retained. At this root one may use any number of
+fresh independent $G$ inputs $Y$, with any number of children
+$Y+M_j Z$ per input and arbitrary $2\times2$ matrices $M_j$.
+Repeat at arbitrary finite depth, with private inputs in distinct
+branches. For the image code $C$ of the resulting $n$ output letters,
+$F(C)\ge p^n$. Invertible coefficients on private inputs are allowed
+since each letter may be independently relabelled by a linear
+isomorphism, absorbing the change in all subsequent maps.
+
+Use pairs $(s,x)$ as in (3). Write $E_0=\{(s,x)\in G^2:x\in\langle
+s\rangle\}$, $W={\bf1}_{E_0}/p$, $B=81{\bf1}_{\{0\}}$. The desired
+ratio is the expectation of the product of $W$ at the output pairs.
+A matrix on a letter acts on both entries and preserves $E_0$ and zero.
+Use convolution on $G^2$ normalized by the group size. Then
+$$
+ W*W=(486+125W+14B)/625.                                      \tag{9}
+$$
+Indeed $E_0$ is the union of the three slope subspaces $x=\lambda s$
+of order nine, any two complementary. For a shift $z$, expand its
+indicator as the sum of the three indicators minus twice the origin.
+The intersection count with its translate is
+$6+5{\bf1}_{E_0}(z)+14{\bf1}_{\{0\}}(z)$, giving (9).
+
+Conditioned on the root pair, the expected normalized product in
+each recursive piece dominates a convex combination of $1,W,B$.
+To see this, expand multilinearly, using nonnegativity. Products
+at a common root preserve the assertion since $W^2\ge W$, $WB\ge B$
+and $B^2\ge B$. For one private input, any $B$ child fixes its pair
+and cancels the averaging factor. The remaining factors on linear
+images of the root dominate the corresponding factors at the root.
+Without $B$, zero or one $W$ gives one after averaging, and two give
+(9) at a linear image. With $t\ge3$ copies of $W$, on $E_0$ one may
+take the private pair to have the same slope as the root, with
+probability $1/9$. This gives at least $1/(9p^t)\ge1/p$ since
+$9p^2<1$. This proves the assertion at every depth.
+
+Expand these combinations at the original letters. On each $X_i$
+a $B$ again eliminates the private input, leaving factors on $H$.
+Groups with zero or one $W$ disappear and two reduce by (9) to
+factors on $H$. Restrict both hub inputs to the common kernel of
+the remaining $B$ maps. Each such factor costs at most two dimensions
+per input, paid for by its multiplier $81$. Write $d'\le d$ for the
+remaining dimension, $l$ for the number of $W$ factors, and $a$
+for the number of remaining private inputs. Then $3a\le l$.
+
+If $l\le115$, the inner code theorem applies to these linear images,
+with the empty product immediate. Otherwise require a common slope
+on the hub and on every private input. This gives a normalized lower
+bound
+$$
+ \frac{3^{d'+1}-2}{9^{d'}}\,9^{-a}p^{-l}.
+$$
+For the first factor, the three slope subspaces in a pair of copies
+of the remaining space intersect only at zero. Choose any valid slope
+when both inputs vanish. The first factor decreases with dimension. At $d'=48$ and
+$a=\lfloor l/3\rfloor$ the bound exceeds one for $l=116,117,118$
+by $(3^{49}-2)81^l>9^{48+\lfloor l/3\rfloor}25^l$. Increasing
+$l$ by three multiplies it by $1/(9p^3)>1$. This proves the claim.
+
+A related consequence of (9) covers cycles. Use independent $G$
+letters $Z_0,\ldots,Z_l$ and output $Z_{i+1}-M_iZ_i$ around the
+cycle, indices modulo $l+1$, with invertible twists. Keep $h=Z_0$
+and change variables to the differences on the first $l$ edges.
+This triangular change is invertible. Substituting along the path
+into the closing edge gives an invertible coefficient on each of
+those differences. After separate invertible relabellings the outputs
+are independent $G$ letters $U_1,\ldots,U_l$ and $\sum U_i+Mh$
+with independent $h\in G$.
+Condition on $h$ and integrate successive $U_i$ by convolution.
+Since $B$ is its identity, $W$ has mean one and (9) is convex, the
+result is a convex combination evaluated at $Mh$, of mean at least one.
+The argument concerns the specified linear outputs. Removing individual
+ternary columns inside a Tetra block need not preserve this calculation.
+
 ## Open rate question
 
 Does $\limsup_N N^{-1}\log_3 T_L(N)>\log_3(9/5)/4$?
 The factor $\sqrt N$ makes no change to this limit superior.
 The [projective test](PROJECTIVE_TRIFFERENT.md) allows arbitrary
 ternary linear inner codes. Any strict witness needs at least seven
-dimensions and seven independent checks.
+dimensions and nine independent checks. At the first remaining length
+there are sixteen points in rank seven.
 
 In the special case of a Tetra expansion, it suffices to find an additive block with
 $F(C)<p^n$ at $n\ge116$ and $r\ge107$. A shortest witness must satisfy (4) and

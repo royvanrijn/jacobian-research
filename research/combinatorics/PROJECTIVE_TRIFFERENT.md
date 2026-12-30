@@ -14,17 +14,22 @@ $2,1,\ldots,1$. Independent direct sums multiply the probabilities.
 
 **Theorem (Projective search).** Every witness satisfies
 $$
- 7\le k,\qquad 7\le m-k,\qquad
+ 7\le k,\qquad 9\le m-k,\qquad
  \frac{3^{k+1}-2}{9^k}<\beta^m,\qquad k<2m/3 .
 $$
-In particular $m\ge14$. In a shortest witness, deleting any $b\le13$
-points lowers rank by at most $\lfloor b/2\rfloor$.
+In particular $m\ge16$, with only rank seven left at that length.
+In a deletion-minimal witness, deleting any $b\le23$ points lowers
+rank by at most $\lfloor b/2\rfloor$. If such a witness has $k>m/2$,
+then $m-k\ge12$.
 
-The small-rank proof searches arbitrary sections of projective space.
-The bound on rank loss comes from a different argument about affine
-cosets of short ternary codes. Two further restrictions below concern
-the abundance of short dependencies and configurations assembled from
-projective planes. The strict rate question remains open.
+The critical case of fourteen points reduces to two bases. The
+[intersection count](#two-bases-and-a-sharp-intersection-count)
+has exact minimum $85291$ there, strictly above $78125$. The key is
+to count dependent triples before enumerating matrices. A low count
+already forces many failures. A high count forces the second basis
+to have many columns of weight two after a suitable basis choice.
+[Two sparse cases](#sparse-matrices-in-arbitrary-dimension) admit
+uniform inequalities. The strict rate question remains open.
 
 ## Why this statistic
 
@@ -89,17 +94,34 @@ set cannot violate the bound.
 This implies projectivity of these columns. A rank-$t$ parity-check
 matrix $H$ of $J$ is also projective, since $J$ extends by zeros to
 the evaluation code on $S$. Thus $t=0,1,2$ are impossible by point
-count. We prove (3) for $3\le t\le6$.
+count. We prove (3) for $3\le t\le11$.
 
-Put $a=2/7$. For a uniform word on a coset $y+J$, expand the coset
-indicator by characters. The function $3^{-{\bf1}_{z=0}}$ on one
-scalar has mean $7/9$ and both other Fourier coefficients $-2/9$.
-Thus the ratio in (3) to $(7/9)^b$ equals one plus a sum over
-projective row combinations $v$ of $H$. Each adds
-$(-a)^w$ times $2$ if $v\cdot y=0$, or times $-1$ otherwise, where
-$w$ is its weight. Writing $h=b-w$, the loss per term is at most
-$f(h)=(1+(w\bmod 2))a^w$. Here $w\ge3$ by projectivity of the
-projected columns.
+## Weight certificates for deletion
+
+Here and below a triangle means a dependent triple. For length $n$ put
+$$
+ K_j(w)=[X^j](1+2X)^{n-w}(1-X)^w .
+$$
+For any ternary linear code $D$ and shift $y$, let
+$e(v)=1$ if $v\cdot y=0$, and $e(v)=-1/2$ otherwise. Then
+$$
+ \sum_{v\in D} e(v) K_j(w(v))
+ = |D|\,\#\{u\in y+D^\perp:w(u)=j\}.                         \tag{4}
+$$
+Indeed $K_j(w(v))$ sums the character of $v$ over all words of
+weight $j$, by expanding one coordinate at a time. Multiply by the
+character at $-y$, sum over $D$, and take real parts. This form of
+the MacWilliams identity keeps the same shift in every degree.
+
+Apply (4) with $D$ the row space of $H$, $n=b=2t+1$.
+It has minimum weight at least three. In the unshifted sum the
+degrees one and two vanish since $J=D^\perp$ also has minimum weight
+at least three. The Fourier coefficients of $3^{-{\bf1}_{z=0}}$ on
+one scalar are $7/9,-2/9,-2/9$. Expanding on the coset gives
+$$
+ \frac{\mathbb E\,3^{-Z}}{(7/9)^n}
+   =\sum_{v\in D}e(v)(-2/7)^{w(v)}.                            \tag{5}
+$$
 
 The number $T$ of weight-three directions is at most $t$. To see
 this, form the hypergraph of dependent triples of projected columns.
@@ -114,34 +136,29 @@ one of them, by counting edges in this forest. A combination with
 all $q$ coefficients nonzero thus has weight at least four. There
 are no further dependent triples.
 
-Let $Q$ be the quadratic interpolating $f$ at the indicated three
-values. The table gives upper bounds, obtained by substituting the
-integers $0\le h\le b-3$. Only $h=b-3$ can have $f(h)>Q(h)$.
-Write $M_j=(3^{t-j}-1)/2$. The sum of $Q$ uses the three moments
-$\sum 1=M_0,\ \sum h=bM_1,\ \sum h(h-1)=b(b-1)M_2$, by counting
-zero columns of row combinations singly and in ordered pairs.
+The [rational checker](replay/check_trifferent_weights.py) gives
+two linear combinations $U,V$ of $K_j(w)/K_j(0)$ for each length.
+The integer coefficients in `PRICES` are divided by $10^{12}$.
+Only degrees one and two of $U$ may have negative coefficients.
+By (4), subtracting $U(w)+eV(w)$ from each summand in (5) gives a
+lower bound. Write $L(w,e)$ for the remainder and $c$ for its
+minimum on $4\le w\le n$, $e\in\{1,-1/2\}$. The bound is at least
+$$
+ L(0,1)+(3^t-1)c+2t\min(0,\min_e L(3,e)-c).
+$$
+Indeed at most $2t$ words have weight three. For every $3\le t\le11$
+the checker verifies positivity and a square greater than $(45/49)^n$,
+which proves (3). The smallest certified squared ratio to the target
+rounds down to $1.000540$ at $t=11$.
+The coefficients were found by linear programming. Only rational
+arithmetic on the displayed finite domains is needed to verify them.
 
-| $t$ | Nodes | $\sum Q$ | Upper bound on excess at $b-3$ | Lower bound on $1-(3\sqrt5/7)^b$ |
-|---|---|---:|---:|---:|
-| 3 | 1, 2, 4 | $15136/117649$ | 0 | 0.2577 |
-| 4 | 2, 3, 6 | $204304/823543$ | 0 | 0.3183 |
-| 5 | 3, 6, 7 | $112992/823543$ | 0.03633 | 0.3739 |
-| 6 | 3, 4, 9 | $75263344/282475249$ | 0.03735 | 0.4250 |
-
-Adding $T$ times the excess suffices except possibly at $t=6$ and
-$T=5,6$. If any triple has nonzero pairing with $y$, subtract
-$3a^3>0.0699$, which suffices. Otherwise each pair of triples gives
-two projective combinations pairing to zero, distinct over all
-pairs by independence. For disjoint supports these both have weight
-six, saving $Q(7)+2a^6>0.0037$ each. For meeting supports one has
-weight four, saving at least $3a^4>0.019$. Subtracting
-$0.0074\binom T2$ suffices in both cases. This proves (3) and the
-claimed local rank bound.
-
-In particular, if $k>m/2$, the whole set violates $m\ge2d(S)$.
-An inclusion-minimal violation has $t=b-d(B)\le m-k$ by projection
-of the evaluation code onto the complement. It follows that $m-k\ge7$.
-If $k\le m/2$, the same follows once rank at most six is excluded.
+This proves the deletion bound through $b=23$. If a deletion-minimal
+witness has $k>m/2$, the whole set violates $m\ge2d(S)$. A minimal
+violation satisfies $12\le t=b-d(B)\le m-k$, since restricting the
+evaluation code to the complement gives dimension $k-d(B)\le m-b$.
+For general witnesses only conclusions monotone under deletion pass
+back automatically.
 
 ## Searching all sections through rank six
 
@@ -229,6 +246,290 @@ No count fell below threshold. Exactly one direct final count attained
 the threshold, with $k=6$, $m=12$ and $N=15625$, exactly the real
 target. Pruning can also accept equality, so this does not classify
 the extremizers.
+
+## Two bases and a sharp intersection count
+
+Write $F=\{(0,0)\}\cup(\{\pm1\}\times\mathbb F_3)$, and let a
+$k$-by-$k$ matrix act on the right on both rows of a pair of words.
+
+**Theorem (Two bases).** For $A\in\mathrm{GL}_k(3)$,
+$$
+ N(A)=|\{z\in F^k:zA\in F^k\}|
+      = |F^k\cap F^k A^{-1}|.
+$$
+The minimum is $85291$ at $k=7$ and $390625$ at $k=8$.
+
+Indeed these are the failing pairs for $[I\mid A]$. Swapping the
+two bases replaces $A$ by its inverse. Independent signed permutations
+of the rows and columns also preserve the count. We first treat
+distinct points. Repeated columns up to sign are addressed below.
+
+### A lower bound from the number of triangles
+
+Let $C$ be the evaluation code of an arbitrary spanning set of $n$
+distinct points of rank $k$, and let $A_w$ count its words of weight
+$w$. Put $B_j=3^{-k}\sum_w A_w K_j(w)$, the weight counts of $C^\perp$
+by (4). Then $B_1=B_2=0$, $B_3=2T$ for $T$ triangles, and (1) gives
+$$
+ N\ge 1+\sum_{w>0} A_w 3^{\max(1,k-n+w)}.                       \tag{6}
+$$
+In a union of two bases each nonzero word has weight at least two.
+Weight-two directions have disjoint supports, since each has one
+position on each basis and either position determines the direction.
+With $a=A_2/2$ this gives $A_4\ge4\binom a2\ge 2A_2-4$.
+
+The following bounds apply at the indicated minimum weight $d$ or
+higher. The first uses two bases. The other rows apply without that
+hypothesis.
+
+| $k$ | $n$ | $d$ | Triangle cap $h$ | Certified lower bound on $N$ |
+|---:|---:|---:|---:|---:|
+| 7 | 14 | 2 | 8 | 86006 |
+| 7 | 15 | 3 | 12 | 58478 |
+| 7 | 16 | 3 | 12 | 43958 |
+| 8 | 16 | 3 | 12 | 402762 |
+
+For a certificate put $U(w)=\sum_{j=1}^n u_jK_j(w)$ with $u_3\le0$
+and $u_j\ge0$ for $j\ge4$. Take $b=48$ in the first row and zero
+elsewhere. Subtract $U(w)+b({\bf1}_{w=4}-2{\bf1}_{w=2})$ from
+$3^{\max(1,k-n+w)}$ and let $c$ be the least remainder over
+$d\le w\le n$. For $T\le h$ we get
+$$
+ N\ge 1-U(0)+(3^k-1)c+2h\,3^k u_3-4b.
+$$
+This follows by summing the subtracted terms back in (6). The
+[checker](replay/check_trifferent_weights.py) gives the coefficients
+as the rows of `SMALL` divided by $10^{10}$ and rounds down only
+after evaluating each bound exactly.
+
+### Covering the matrices
+
+Each triangle meets one basis twice and the other once. Thus
+$T=p+q$, where $p,q$ count weight-two columns of $A,A^{-1}$
+respectively. In particular the weight bound reduces a search
+through *all* matrices to one in which almost every column is sparse.
+
+Choose the ordered complementary bases that maximize $p$. This gives
+$p\ge q$. The [matrix checker](replay/check_trifferent_bases.cpp)
+also rejects a matrix when a single exchange preserving both bases
+increases $p$ in either orientation. It tests the new first basis by
+the exchanged entry being nonzero and the second by elimination. The
+new $p$ counts triangles with two members on the new first side.
+Every configuration has a maximizing choice, so ties can be retained.
+
+The supports of the $p$ columns give a multigraph on the $k$ rows.
+Independence gives at most as many edges as vertices in each component.
+Choose a spanning forest. By row and column signs make each forest
+edge a difference of units. Any remaining edge in a component must
+be a sum, since the differences already span the coordinate-sum-zero
+subspace there. This includes a pair of parallel edges. Thus one
+signing covers the whole support graph. Generate the graphs one
+edge at a time, checking independence and retaining the least sorted
+edge list under vertex permutations ordered by degree, trying all
+ties except irrelevant permutations of isolates. Deleting any edge
+preserves independence, so this covers every graph by induction.
+The other $k-p$ columns run through all subsets of projective points
+of weight at least three. Invertibility is checked on completion.
+
+Use $T\ge9$ for rank seven and $T\ge13$ for rank eight. In rank seven
+also append every unused point giving at least thirteen triangles in
+the enlarged set. The increment is its multiplicity among the
+projectively normalized sums and differences of distinct old points.
+This last search is needed for length fifteen.
+
+| $k$ | $p$ | Graphs | Matrices scored | Enlargements scored |
+|---:|---:|---:|---:|---:|
+| 7 | 5 | 37 | 637940 | 17635 |
+| 7 | 6 | 75 | 5085 | 111158 |
+| 7 | 7 | 93 | 58 | 1282 |
+| 8 | 7 | 191 | 4300 | 0 |
+| 8 | 8 | 260 | 5 | 0 |
+
+Counts can include equivalent representations. The minima among
+the scored sets, with columns after the identity in order, were
+
+~~~text
+ 7 14   85291  0210000 0110000 0002100 0001100 0000021 0000011 1101010
+ 7 15   64375  0210000 0002100 0001100 0000021 0000011 1110000 2110000 0110000
+ 8 16  390625  21000000 11000000 00210000 00110000 00002100 00001100 00000021 00000011
+~~~
+
+The checker uses (1) and also enumerates all $9^k$ pairs directly
+for the minima. The two bit planes store coefficients $1,-1$, and
+all failure counts are at most $9^8$. The four-point line is a
+positive control with count $25$. The middle row gives no assertion
+of optimality among all length-fifteen configurations.
+
+### Returning from matrices to arbitrary sets
+
+For a deletion-minimal witness of length $m\le23$ the deletion bound
+on complements gives $|U|\le 2r(U)+m-2k$ for every subset $U$.
+At $m=2k$ this yields two bases by
+[Edmonds, Theorem 1](../arithmetic/sources/edmonds-matroid-partition-1965.pdf#page=2).
+
+Here is the argument for this use of the theorem. Maximize the size
+of the union of two disjoint independent sets. From an uncovered
+element consider all ways to insert it on either side while freeing
+one element of that side, and repeat with the freed element. Let $R$
+be the set of all elements reachable as the uncovered element,
+including the initial one. Each current uncovered element lies in
+the span of either side by maximality. Every element with a nonzero
+coefficient in its expansion on that side can be freed and so belongs
+to $R$. The span of each side's intersection with $R$ consequently
+stays fixed at every exchange, and contains all of $R$. Initially
+this would give $|R|\ge2r(R)+1$, a contradiction. Both sides must
+therefore have size $k$.
+
+The rank-six result and the deletion bound exclude lengths below
+fourteen. At fourteen a minimal witness would have rank seven, and
+the two-basis minimum $85291$ exceeds $5^7$. At fifteen only rank
+seven remains. There $T\ge13$ by the length-fifteen weight certificate.
+
+To get the required enlargement, choose an inclusion-minimal $U$
+with $|U|=2r(U)+1$. Such sets exist since the whole set qualifies.
+Any two sets with this excess have intersection and union with the
+same excess by rank submodularity and the upper bound one on excess.
+Thus every such set contains $U$. Deleting **any** point of $U$
+leaves two bases by the partition criterion. The set $U$ is closed
+in the configuration since one further point of its span would
+increase the excess. It has at least seven points by projectivity.
+
+Choose a point of $U$ on as few triangles as possible. If $|U|\ge9$
+at most $3T/9$ triangles are lost. For $|U|=7$ its plane contains
+at most ten triangles on $U$. Indeed from the plane's $52$ triples
+on lines, excluding six points removes at least $6\cdot12-2\binom62$
+by inclusion-exclusion. Each triangle outside $U$ meets it at most
+once. Thus the loss is at most $(T+20)/7$. Either way at least nine
+triangles remain, rounding up. The enlargement search therefore
+applies, and $64375>9^7\beta^{15}$.
+
+At $(k,m)=(8,16)$ a strict witness would now be deletion-minimal,
+so two bases and minimum weight three apply. The last row of the
+table and the matrix search exclude it. Four independent lines attain
+equality. Finally, a repeated column in either matrix problem gives
+a shorter set without changing $N$. The bound for shorter sets gives
+$N\ge9^k\beta^{2k-1}$, strictly larger than the indicated minimum
+in each case. This proves the intersection theorem for all invertible
+matrices. To deduce $m-k\ge9$ for general witnesses, pass to a
+deletion-minimal one. At nullity at most eight we would have
+$k\le m/2$ by deletion, hence $m\le16$, leaving only the excluded
+rank-eight case at length sixteen.
+
+## Sparse matrices in arbitrary dimension
+
+**Proposition (Sparse bases).** Suppose $S$ admits a presentation
+$[I\mid A]$, with $A$ possibly rectangular. If every column of $A$
+has weight at most two, or every row of $A$ has weight at most two,
+then $N\ge9^k\beta^m$. In particular the intersection count is at
+least $5^k$ for either type of invertible matrix.
+
+Write $b=-\ln\beta$ and $H(q)=-q\ln q-(1-q)\ln(1-q)$. A basis
+coordinate used in at most one extra column may be deleted along
+with that column if present. For fixed remaining evaluations, average
+over that scalar of $s$. The one- and two-coordinate bounds in (3)
+apply. The other columns still contain the remaining unit vectors,
+so iterating this deletion preserves the matrix presentation.
+
+For the remaining coordinates choose a random $s$ on the basis.
+Call a position active if its value is nonzero. An inactive position
+forces $x_i=0$. Each active position allows a free scalar
+$x_i/s_i$. An extra column with zero $s$ and at least one active
+position costs at most one scalar, since the equations on $x$ are
+homogeneous. For any law of $s$ the logarithm of the count is at
+least the entropy of $s$ plus the expected log number of choices of
+$x$ given $s$, by Jensen's inequality. We use this to pay for the
+equations. All numerical margins below follow by substitution using
+the [logarithm series](LINEAR_TRIFFERENT.md#a-lower-bound-on-each-correction).
+
+### Two entries per column
+
+Each extra column is an edge $e_i\pm e_j$, with at most two edges
+per pair. After the preliminary deletion every vertex has degree at
+least two. Remove each degree-two vertex joined twice to a single
+neighbour, retaining one endpoint of an isolated double pair. Given
+the neighbour's pair in $F$, the removed vertex has seven choices if
+the neighbour is inactive and three otherwise. Indeed in the active
+case the new vertex may be inactive or choose either sign with its
+slope prescribed. These factors multiply over removed vertices.
+
+Let $d_i$ be the remaining degree and $t_i$ the number of removed
+neighbours. Independently activate each vertex with probability
+$q_i=18/25$ for $d_i\le2$, and $2/3$ otherwise. On the simple
+(single-multiplicity) edges between vertices of degree at most three,
+choose a maximal matching. Give active vertices fair signs. When
+both ends of a matched edge are active, correlate their signs to make
+the edge vanish with probability $1/4$, keeping both margins fair.
+Use independent choices across pairs and singles.
+
+An unmatched edge imposes an equation with probability $q_iq_j/2$.
+On a matched edge the conditional saving after the entropy cost is
+$\ln(3)/4-(\ln2-H(1/4))=\ln(2/\sqrt3)$. Using
+$2q_iq_j\le q_i^2+q_j^2$, the log ratio to $9^k\beta^m$ is at least
+$$
+ \sum_i[-D(d_i,q_i)+t_i L(q_i)]
+  +\sum_{ij\ \mathrm{matched}} q_iq_j\ln(2/\sqrt3),
+$$
+where
+$$
+ D(d,q)=\ln(9\beta)-H(q)-q\ln6+\tfrac d2(q^2\ln3/2-b),
+ \qquad L(q)=\ln7+q\ln(3/7)-\ln(9\beta^3).
+$$
+Both choices have $L(q)>0$ and $D$ decreasing in $d$.
+At $q=18/25$, $D(0,q)=L(q)$ and $D(2,q)<0.012$.
+At $q=2/3$, $D(3,q)<0$ and $D(d,q)\le-0.006d$ for $d\ge4$.
+Thus only vertices with $d_i=2,t_i=0$ can have a deficit. Both
+their edges are simple. For any such vertex outside the matching,
+charge $0.006$ to each neighbour. By maximality each neighbour has
+degree at least four or belongs to the matching. A matched pair
+covers its own deficits and at most four charges, totalling at most
+$0.048$, from a saving of at least $(4/9)\ln(2/\sqrt3)>0.063$.
+This proves the first assertion.
+
+### Two entries per row
+
+After preliminary deletion each basis position occurs in exactly
+two extra columns. Now make the extra columns vertices, and the basis
+positions edges with signed incidences. Every vertex has degree at
+least two. Components that are cycles are covered by the column
+case, and disjoint components multiply. In every remaining component
+partition the edges into paths between vertices of degree at least
+three, with all internal degrees two. A path returning to its start
+has at least one internal vertex.
+
+Activate each edge independently with probability $q=0.83$. Along
+each path give the first active edge a fair sign, starting afresh
+after each inactive edge. At consecutive active edges choose the
+next sign to make their signed sum vanish at the intervening vertex
+with probability $1/4$. Use independent random choices on different
+paths. Each edge contributes
+$A=H(q)+q\ln6-\ln(9\beta)>0.0397$ before paying for the vertices.
+Each internal vertex contributes $b-q^2\ln(3/2)$, including its
+entropy cost. Give one edge contribution to each internal vertex
+and half to each endpoint of each path. The internal surplus per
+vertex is $B=A+b-q^2\ln(3/2)>0.0542$.
+
+At a vertex of degree $d\ge3$ let $j$ paths return to the vertex.
+A single endpoint has character mean $-c=1-3q/2=-0.245$.
+For the two signed endpoints of one returning path the character
+mean $\phi$ of their sum differs from $c^2$ by at most $3q^2/8$.
+Indeed only an entirely active path can change their independent
+law, and over $h\ge1$ transitions the sign correlation has magnitude
+$2^{-h}$. This changes the conditional probability of cancellation
+by at most $1/4$, and the real character mean by at most $3/8$.
+Thus $|\phi|<0.319$. By independence across paths the probability
+of paying an equation is
+$$
+ Q=\tfrac13(1+2(-c)^{d-2j}\prod_{\nu=1}^j\phi_\nu)-(1-q)^d.
+$$
+Spend one internal surplus from each returning path. Then
+$dA/2+b+jB-Q\ln3$ is positive. For $d=3,4,5,6$ its respective
+lower bounds are $0.003,0.005,0.027,0.046$. To check, substitute
+$j=0,\ldots,\lfloor d/2\rfloor$, using $(-c)^d$ when $j=0$,
+$c(3q^2/8-c^2)$ when $(d,j)=(3,1)$, and
+$c^{d-2j}0.319^j$ otherwise as upper bounds for the character
+product. For $d\ge7$ use $Q\le(1+2\cdot0.57^d)/3$ and check at
+seven, since this upper bound decreases thereafter. No returning path is spent twice.
+This completes the proof.
 
 ## Rank and short dependencies
 
@@ -366,13 +667,16 @@ entry was tested. This proves closure at every depth.
 ## Replay and larger point searches
 
 From the repository root with GCC 13.3.0 and Python 3.12.3, assertions
-enabled, the two checks and the separate exploratory search run as follows.
+enabled, the checks and the separate exploratory search run as follows.
 
 ~~~sh
 mkdir -p .scratch
 R=research/combinatorics/replay
 g++ -std=c++20 -O3 "$R/check_projective_trifferent.cpp" -o .scratch/check-projective
 .scratch/check-projective
+python3 "$R/check_trifferent_weights.py"
+g++ -std=c++20 -O3 -march=native "$R/check_trifferent_bases.cpp" -o .scratch/check-bases
+.scratch/check-bases
 python3 "$R/check_trifferent_gluing.py"
 g++ -std=c++20 -O3 -march=native "$R/search_projective_trifferent.cpp" -o .scratch/search-projective
 .scratch/search-projective
@@ -403,19 +707,20 @@ lines in every displayed case. To check this on the printed vectors,
 for each pair $a,b$ test whether $a+b$ and $a-b$ also occur up to
 scale and collect the resulting four-point sets. At $k=8,m=16$ the
 four lines gave equality. The closest miss at $k=9,m=20$ was about
-1.03% above target and again consisted entirely of lines. In the first
-open case $k=7,m=14$, forbidding full lines raised the observed count
-from 85291 to 114883. These experiments supply no lower bound for
-these ranks.
+1.03% above target and again consisted entirely of lines. At $k=7,m=14$, forbidding full lines raised the observed count
+from 85291 to 114883. The point swaps themselves supply no lower bound.
 
 ## Open projective question
 
 Does any ternary projective set satisfy $P(S)<\beta^{|S|}$?
-The first length left by the two dimension bounds is 14, necessarily
-at rank seven. Here (1) must give $N<5^7=78125$, hence $N\le78121$
-since $N\equiv1\pmod6$. The deletion test forces every nonempty
-subset $A$ to satisfy $|A|\le2r(A)$, by applying it to the complement
-(and using the total rank for the whole set). One next step is to
-retain the simultaneous incidence constraints on affine differences
-in the section search. The separate minima currently allow mutually
-incompatible splits on different functionals.
+The first remaining length is sixteen, necessarily at rank seven.
+Here $N<390625/9$, so $N\le43399$ by (1). Every subset $U$ satisfies
+$|U|\le2r(U)+2$. One possible next step is to remove two points
+leaving two bases and bound the simultaneous triangle losses. In
+fact two bases exist inside the set. Start the partition argument
+with *all* uncovered elements. If at least three were uncovered, the reachable set would
+have size at least $2r(R)+3$. Thus an extremal pair of independent
+sets covers at least fourteen points, as required. The weight
+certificate forces at least thirteen triangles in the full set.
+An extension search must permit fewer than nine in the two bases
+unless a stronger selection lemma is proved.
