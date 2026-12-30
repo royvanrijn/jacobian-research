@@ -6,6 +6,15 @@ corresponding Kohnen plus eigenform of weight \(w+1/2\). At every
 dyadic place normalize \(v(2)=1\). Congruence modulo \(2^b\) means
 valuation at least \(b\), including in a ramified field.
 
+For every prime \(p\equiv15\bmod16\) with \(h(-8p)\equiv8\bmod16\),
+[Theorem M76](#a-positive-density-family-beyond-the-unit-criterion)
+gives complete nonvanishing for **all four** discriminants of odd
+part \(p\). This includes 31 and half the primes in that progression.
+[M77](#composite-odd-parts) gives a second family with odd part
+\(33p\). An [independent congruence at three](MAEDA_TWIST_THREE.md)
+settles discriminant 17 and gives a positive lower density among
+positive fundamental discriminants.
+
 **Theorem M71 (Discriminant −31).**
 For every odd \(w\),
 \[
@@ -298,11 +307,12 @@ Let \(4\mid k\). If \(L(f\otimes\chi_{17},k/2)=0\), then
                   h\ge0,\quad\eta\equiv5\bmod8 .               \tag{144}
 \]
 There is a further restriction on the eigenform at every dyadic
-embedding, given below. This leaves an infinite family open.
-It has relative natural density \(1/48\) among multiples of four,
+embedding, given below. This leaves an infinite family undecided at two.
+[M78](MAEDA_TWIST_THREE.md) excludes every such zero at three.
+The set in (144) has relative natural density \(1/48\) among multiples of four,
 since for each \(h\) its contribution is \(2^{-6-2h}\), and the
 tail is contained in the multiples of an increasing power of two.
-Thus the result gives complete nonvanishing on a set of relative
+Thus the dyadic test alone gives complete nonvanishing on a set of relative
 density \(47/48\) in the admissible weights.
 
 ### Two odd eigenvalues near weight zero
@@ -554,7 +564,7 @@ admissible weight. A zero residue leaves that weight class undecided.
 
 In particular complete nonvanishing holds for **every** fundamental
 discriminant with odd part 31. For odd part 17 it holds for all
-three even discriminants, leaving only \(+17\) in (144).
+three even discriminants, and [M78](MAEDA_TWIST_THREE.md) covers \(+17\).
 
 *Proof.* The Eisenstein projection and its integrality proof in
 M72 only need \(w\ge2\), by Su's hypothesis and Xue's holomorphic
@@ -595,6 +605,210 @@ The valuations are strictly below the comparison precision in
 each row. M71 and the fundamental-discriminant condition complete
 the two lists. \(\square\)
 
+## A positive-density family beyond the unit criterion
+
+**Theorem M76 (Four twists of prime odd part).**
+Let \(p\equiv15\bmod16\) be prime and put
+\(H_p=h(-8p)=\#\operatorname{Cl}(\mathbb Q(\sqrt{-2p}))\).
+Then \(8\mid H_p\), and for each \(D\in\{-p,4p,-8p,8p\}\)
+and every normalized level-one cusp eigenform of admissible
+weight \(k=2w\ge12\), at every dyadic place,
+\[
+                 R_D(f)\equiv H_p/4\pmod4.                     \tag{148}
+\]
+In particular, for \(H_p\equiv8\bmod16\) the ratio has valuation
+one and \(L(f\otimes\chi_D,w)\ne0\) in **every** such weight.
+These primes have relative natural density \(1/2\) in the progression
+and \(1/16\) among all primes. None of their four discriminants
+belongs to [Xue's Theorem 1.2, (1.10)](https://arxiv.org/pdf/2612.44072).
+The prime odd parts there are \(3,5\bmod8\) or \(7\bmod16\).
+
+With \(M_j=M_j(-p)\) as in the proof of M71 we have
+\[
+ M_1(-p)\equiv-4H_p\pmod{64},\qquad
+ M_2(-p)\equiv-32H_p\pmod{512}.                                \tag{149}
+\]
+Thus \(v_2(M_1)=5\) is equivalent to \(16\nmid H_p\), and
+\(v_2(M_2)\ge8\) throughout the progression, with equality
+precisely on the same set. For the other half of the progression
+(148) gives a zero residue, leaving nonvanishing undecided by this test.
+
+*Proof.* The character \(\chi_8\) is constant on each of the
+progressions needed to evaluate \(B\) to low precision. We keep
+the four classes up to sign separately. Allow also \(p=7\) for the
+denominators. Write \(\chi=\chi_{-p}\), the Legendre symbol modulo
+\(p\). For \(a=1,3,\ldots,15\) set
+\[
+ F_{p,a}(x)=x^a G_a(x^{16}),\qquad
+ G_a(y)=\frac{\sum_{b=0}^{p-1}\chi(a+16b)y^b}{1-y^p},\qquad
+ \mu_a=G_a(1)=-\frac1p\sum_{b=0}^{p-1}b\chi(a+16b).
+\]
+The numerator vanishes at one, so after cancellation \(G_a\)
+is integral in \(\mathbb Z_2[[y-1]]\). The sum of the \(F_{p,a}\)
+is \(F_{-p}\). Oddness gives \(F_{p,16-a}(x)=F_{p,a}(1/x)\) by
+reversing \(b\). In particular even derivatives in \(\partial\)
+agree on a pair and odd ones have opposite signs at one. Use
+representatives \(a=1+4i\), \(0\le i\le3\), and write \(u_i=\mu_{1+4i}\).
+Then
+\[
+ \sum_i u_i=0,\qquad
+ H_p=2\sum_i(-1)^i u_i=-4(u_1+u_3).                            \tag{150}
+\]
+The first identity is \(M_0(-p)=0\), since \(\chi(2)=1\).
+For the second, weight each progression by \(\chi_8(a)\) and
+evaluate at one. This gives \(L(0,\chi_{-8p})\) by the generating
+function in (141). It equals \(H_p\) by the imaginary quadratic
+class number formula. Indeed
+[the residue formula, Theorem 19.12](sources/sutherland-analytic-class-number.pdf#page=9)
+for signature \((0,1)\), regulator one and two roots of unity
+gives \(L(1,\chi_{-8p})=\pi H_p/\sqrt{8p}\) on factoring the
+Dedekind zeta function. The primitive odd quadratic functional
+equation has sign \(+1\) and gives
+\(L(0,\chi_{-8p})=\sqrt{8p}\,L(1,\chi_{-8p})/\pi\).
+
+Now take \(p=16l-1\). Modulo two the character in \(\mu_a\)
+is one except at \(b=(16-a)l-1\), where \(a+16b=(16-a)p\).
+Consequently
+\[
+             \mu_a\equiv (p-1)/2+(16-a)l-1\equiv l\pmod2.       \tag{151}
+\]
+In particular \(8\mid H_p\). This equality of parities is the
+extra information needed after the residual coefficient vanishes.
+
+On the factor \(G_a\) of \(F_{p,a}\) the operator \(\partial\) acts through \(a+16A\)
+with \(A=y\,d/dy\). Thus \(B\) acts through
+\(a^2-1+32aA+256A^2\). The scalar here is divisible
+by eight and the other terms by 32. Squaring changes
+\((a^2-1)^2\) by an operator divisible by 512. After pairing,
+\[
+ \begin{aligned}
+ M_1/16&\equiv 3u_1+2u_2+u_3\equiv u_1+u_3\pmod4,\\
+ M_2/128&\equiv u_1+u_3\pmod4 .
+ \end{aligned}
+\]
+Indeed \((a^2-1)/8=0,3,10,21\) in order, and
+\(2(u_1+u_2)\equiv0\bmod4\) by (151). This proves (149).
+In Bernoulli notation these moments are
+\(B_{3,\chi}\) and \(3B_{5,\chi}-2B_{3,\chi}\), respectively,
+using \(L(1-j,\chi)=-B_{j,\chi}/j\) and removing even indices.
+
+For \(w=2n+1\) divide the expansion of (141) by \(16n\).
+The \(j=2\) term is divisible by four for both \(-p\) and
+\(-7\) by (149) and the table in M71. For \(j\ge3\) the
+valuation is at least \(3j-v_2(j)-4\ge5\).
+Hence \(E_{-p}\equiv(-H_p/4)/(3/7)\equiv H_p/4\bmod4\).
+The Euler factors cancel and \(H_p/4\) is even.
+
+For the other three discriminants put \(m=w-1\) and
+\(S_D=L(1-w,\chi_D)\). Their characters have the form
+\(\chi\psi\) for \(\psi=\chi_{-4},\chi_8,\chi_{-8}\),
+respectively. Since \(\psi(-1)=(-1)^m\), pairing gives
+\[
+ S_D\equiv 2\sum_{i=0}^3 \psi(1+4i)(1+4i)^m u_i\pmod{32}
+\]
+by \(\partial=a+16A\) and the same generating function.
+For \(4p\) the character factor is one and \(m\) is odd, so
+\[
+ S_{4p}\equiv8m(u_1+2u_2+3u_3)\equiv -2m H_p\pmod{32}
+\]
+by (150)–(151). For \(\pm8p\) the factor is \((-1)^i\).
+The linear correction \(8m\sum_i(-1)^i i u_i\) is zero
+modulo 16 by (151), giving \(S_{\pm8p}\equiv H_p\bmod16\).
+For the reference prime 7 direct summation gives
+\((u_0,u_1,u_2,u_3)=(0,0,1,-1)\), hence
+\(S_{28}\equiv-8m\bmod32\) and \(S_{\pm56}\equiv4\bmod8\).
+Dividing gives \(E_D\equiv H_p/4\bmod4\) in all three cases,
+since an even residue modulo four is unchanged by an odd unit.
+Equation (138) now gives (148).
+
+Finally let \(\pi(X;16,15)\) count primes in the progression.
+[Milović, Theorem 1](https://arxiv.org/pdf/1511.07127v2#page=2)
+bounds the sum there of the signs \(+1\) for \(16\mid H_p\)
+and \(-1\) otherwise by \(O(X^{199/200})\). By (150)–(151) the
+number of primes selected here is therefore
+\[
+ \tfrac12\pi(X;16,15)+O(X^{199/200})\sim\frac{X}{16\log X}
+\]
+by the [prime number theorem in fixed progressions, Theorem 2.1](../foundations/extended-geometry/sources/soprounov_pnt_arithmetic_progressions.pdf).
+This proves both densities. \(\square\)
+
+For example, the four sums at \(p=31\) are \((2,-2,0,0)\), so
+\(H_{31}=8\). At \(p=127\) they are \((6,-4,-2,0)\) and
+\(H_{127}=16\). For \(-127\) all sixteen
+residues in M75 are \(8\bmod16\), so that test still succeeds.
+
+## Composite odd parts
+
+**Corollary M77 (A class number test and a progression).**
+For any squarefree \(d\equiv7\bmod8\) outside Xue's set (1.10),
+(148)–(150) and \(8\mid H_d\) hold with \(d\) in place of \(p\),
+where \(H_d=h(-8d)\). In particular all four discriminants of odd
+part \(d=33p\), for every prime \(p\equiv287\bmod528\), give
+complete nonvanishing. This second infinite family needs only a
+fixed prime progression for infinitude.
+
+*Proof.* The only primality input to the congruences was the
+common parity in (151). For \(e\mid d\) let \(r_e(a)\) be the odd
+representative in \([1,15]\) of \(a/e\bmod16\), and put
+\(b_e(a)=(er_e(a)-a)/16\). This is the least nonnegative solution
+of \(e\mid a+16b\), since \(0\le b_e(a)<e\). Modulo two the
+character \(\chi_{-d}\) is the indicator of coprimality with \(d\).
+Inclusion-exclusion, summing \(b=b_e(a)+je\) for \(0\le j<d/e\)
+and subtracting the same sum for \(a=1\), gives
+\[
+             \mu_a-\mu_1\equiv\sum_{e\mid d}(b_e(a)-b_e(1))\pmod2.
+\]
+The summand depends only on the class \([e]\) in
+\(G=(\mathbb Z/16)^\times/\{\pm1\}\). Adding 16 to \(e\)
+changes the two \(b_e\)'s by odd numbers, and negating \(e\)
+changes both by \(-e\) in the formula with \(r_{-e}=16-r_e\).
+
+In \(\mathbb F_2[G]\) the sum of the classes of the divisors is
+\(\prod_{q\mid d}(1+[q])\) over primes \(q\). Write \(z=1+[3]\),
+so \(z^4=0\) since \(G\) is cyclic of order four with generator
+\([3]\). A prime \(\pm1\bmod16\) makes the product zero, one
+\(\pm7\bmod16\) contributes \(z^2\), and any other contributes
+a multiple of \(z\). The number of the last kind is even since
+\((2/d)=1\). Total degree below four would require either a
+single prime \(7\bmod16\) or two primes \(3,5\bmod8\), using
+\(d\equiv7\bmod8\). Both are excluded. Thus each divisor class
+occurs evenly and the four parities agree, as required.
+
+For the asserted progression \(p\equiv15\bmod16\),
+\(p\equiv2\bmod3\), \(p\equiv1\bmod11\). Put \(N=2d=66p\).
+We show that the 2-part of the class group of \(\mathbb Q(\sqrt{-N})\)
+is elementary of order eight. Its two-torsion is generated by
+the ramified prime ideals over \(2,3,11,p\). Indeed conjugation
+inverts ideal classes, so for a class of order dividing two
+one has \(I/\bar I=(\alpha)\) with \(\alpha\bar\alpha=1\).
+Write \(\alpha=\beta/\bar\beta\) with \(\beta=1+\alpha\)
+unless \(\alpha=-1\), when \(\beta=\sqrt{-N}\) works.
+Then \(I/(\beta)\) is invariant under conjugation. Factoring it
+and removing rational principal ideals leaves a product of distinct
+ramified primes. Their full product is \((\sqrt{-N})\).
+
+If the product of those over \(n\mid N\) is a square in
+the class group, its norm \(n\) is the norm of a field element
+times the square of a rational ideal norm. Clearing denominators gives
+\(nz^2=x^2+Ny^2\) for primitive integers \(x,y,z\), \(z\ne0\).
+For \(q=3,11,p\) with \(q\nmid n\), reduction gives \((n/q)=1\).
+Indeed if both \(x,z\) were divisible by \(q\), squarefreeness
+of \(N\) would force \(q\mid y\) too. For \(q\mid n\) one has
+\(q\mid x\), and dividing by \(q\) and reducing gives
+\(((N/n)/q)=1\), again by primitivity. In the order \(2,3,11,p\)
+quadratic reciprocity gives the following rows annihilating the
+exponent vector of \(n\) over \(\mathbb F_2\).
+\[
+                  (1,1,1,1),\quad (1,0,1,0),\quad (0,0,1,1).
+\]
+Here each off-diagonal entry records a nonsquare modulo \(q\)
+and the diagonal entry is the sum of the others. The kernel
+consists only of the empty and full products. Thus there are
+exactly eight two-torsion classes, and no nonidentity one is a
+square. This proves \(v_2(H_d)=3\), so (148) applies. Finally
+\(\gcd(287,528)=1\), giving infinitude by the same prime number
+theorem. \(\square\)
+
 ## Scope and checks
 
 The comparison proves complete nonvanishing whenever the rational
@@ -606,8 +820,8 @@ use \(M_j(D)\) above. If \(v(M_1(D))=a\le10\) and
 uniformly in \(n\). Indeed \(M_0(D)=0\) by even-index removal,
 and \(3j-v(j)>10\) for \(j\ge5\). Then \(v(E_D)=a-4<7\)
 in all admissible weights. This is a finite sufficient test.
-It leaves open the remaining cancellation in (144) and eventual
-nonvanishing for every fixed fundamental discriminant.
+Eventual nonvanishing for every fixed fundamental discriminant
+remains open.
 
 The [exact arithmetic check](check_maeda_twist_nonvanishing.py)
 replays the displayed small derivatives, representation counts,
@@ -624,7 +838,13 @@ classes. It checks the fundamental-discriminant condition by factoring
 the odd part, evaluates the quadratic character by its prime
 discriminants and takes each rational ratio modulo 128. For 17 the
 undecided half-weights in this test are 0 and 16 modulo 32.
-M74 sharpens these using the actual Hecke eigenvalues.
+M74 sharpens these using the actual Hecke eigenvalues, and M78
+settles them independently. The same checker compares (148)–(150)
+with reduced-form counts and Bernoulli sums at odd parts
+\(31,47,119,127,223,231,271\), including both classes modulo 16
+of the class number. At \(33\cdot1871\) it checks just the four
+sums and class number 392. The common-parity test fails as expected
+for 7 and 15 in Xue's list.
 
 The separate [KRW check](check_krw_two.py) supplies the finite
 differences in (8) of KR1–KR3. Both ran internally, the latter

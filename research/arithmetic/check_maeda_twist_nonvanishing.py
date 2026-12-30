@@ -1,8 +1,8 @@
-"""Exact finite arithmetic for M71–M75. CPython 3.12.3, standard library."""
+"""Exact finite arithmetic for M71–M77. CPython 3.12.3, standard library."""
 
 from fractions import Fraction as Q
 from functools import cache
-from math import comb, isqrt
+from math import comb, isqrt, prod
 
 
 def require(ok, *data):
@@ -194,6 +194,49 @@ def even_twists():
         raise ArithmeticError("accepted invalid discriminant", d)
 
 
+def class_number(d):
+    """Count reduced primitive forms of fundamental discriminant -8d."""
+    total = 0
+    for a in range(1, isqrt(8*d//3)+1):
+        for b in range(-a, a+1):
+            c, rem = divmod(b*b + 8*d, 4*a)
+            if rem == 0 and a <= c and (b >= 0 or (-b < a < c)):
+                total += 1
+    return total
+
+
+def four_sums(d):
+    _, _, primes = components(-d)
+    chi = [prod(character(p, a) for p in primes) for a in range(d)]
+    return [Q(-sum(b*chi[(a+16*b) % d] for b in range(d)), d)
+            for a in (1, 5, 9, 13)]
+
+
+def families():
+    require(four_sums(7) == [0, 0, 1, -1])
+    require(four_sums(31) == [2, -2, 0, 0])
+    require(four_sums(127) == [6, -4, -2, 0])
+    # Negative controls for the common-parity step, both in Xue's list.
+    for d in (7, 15):
+        require(len({residue(u, 2) for u in four_sums(d)}) == 2, d)
+    for d in (31, 47, 127, 223, 271, 119, 231, 33*1871):
+        h = class_number(d)
+        u = four_sums(d)
+        require(len({residue(x, 2) for x in u}) == 1 and sum(u) == 0, d, u)
+        require(h == -4*(u[1]+u[3]) and h % 8 == 0, d, h)
+        if d == 33*1871:
+            require(1871 % 528 == 287 and h == 392)
+            continue  # large progression example only checks (150) and the class number
+        a = -3*special(-d, 3)
+        b = -15*special(-d, 5) - 2*a
+        require(residue(a+4*h, 64) == residue(b+32*h, 512) == 0, d, a, b)
+        if len(components(-d)[2]) == 1:
+            require(moments(d)[:3] == [0, a, b], d)
+        for D in (-d, 4*d, -8*d, 8*d):
+            require({r % 4 for r in classes(D).values()} == {h//4 % 4}, D)
+    require(set(classes(-127).values()) == set(range(8, 128, 16)))
+
+
 def report(d):
     rows = classes(d)
     print(f"D={d}   w mod 32 -> Eisenstein ratio mod 128")
@@ -209,8 +252,9 @@ if __name__ == "__main__":
     import sys
 
     even_twists()
+    families()
     tangent()
     calibration(eisenstein())
-    print("M71–M75 arithmetic passed. Moments, tangent, diagonal, calibration and weight classes agree.")
+    print("M71–M77 arithmetic passed. Moments, tangent, diagonal, calibration, weight classes and class numbers agree.")
     for value in sys.argv[1:]:
         report(int(value))
