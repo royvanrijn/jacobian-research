@@ -1,4 +1,4 @@
-# Infinite index in Salter’s four-strand targets
+# Triangle quotients and finite separation in Salter’s four-strand targets
 
 The answer to [Salter’s Question 1.1](https://nsalter.science.nd.edu/research/burauapprox.pdf)
 is negative for both four-strand maps. The obstruction comes from two
@@ -6,6 +6,10 @@ ways to recover a projective three-braid matrix. On braids they agree.
 On the exceptional commutator one is trivial and the other is a
 product of rotations about different points of a disk. Their centres
 are far enough apart to distinguish every word in four generators.
+At order ten the comparisons give a quotient of the whole
+ambient group. This separates the exceptional words from
+braids in finite groups even though braids match them in every
+finite Laurent reduction.
 
 Let \(\Lambda=\mathbb Z[t,t^{-1}]\). Write \(M\) for reduced Burau
 on \(B_4\), \(A,B,C\) for the consecutive generators or their
@@ -35,6 +39,57 @@ in both representations. Thus a single free subgroup of braid
 matrices matches **all words at once** for the prescribed tests.
 The approximating subgroup may depend on the tests.
 
+The key to finite separation is that a braid gives a diagonal
+pair. The extra element \(W_0\) gives the identity in one
+coordinate and the square of a standard generator in the other.
+Conjugating it by braids produces a whole triangle group in
+that second coordinate.
+
+Write \(\mathcal G\) for either target, \(\mathcal B\) for its braid
+image and \(F_m\) for a free group of rank \(m\). The group conclusions
+below also hold after quotienting by the centre. Write
+\(t_d=-\exp(2\pi i/d)\), so the order in the subscript refers to
+\(-t_d\). For the reduced form \(G\) below put
+\[
+ \mathcal U_d=\{D\in\mathrm{GL}_3(\mathbb Z[t_d]):
+                 D^*G(t_d)D=G(t_d)\},\qquad H_d=M(B_4)(t_d).
+\]
+
+**Theorem 3.** At order ten the braid image has index ten in
+\(\mathcal U_{10}\) and index five after projectivizing both groups.
+It is exactly the inverse image of the permutation subgroup \(S_4\)
+under reduction modulo \(1-t_{10}\). In particular
+\(\Gamma'(t_{10})=H_{10}\). At orders eight and eighteen the braid
+image also has finite index in \(\mathcal U_d\).
+
+**Theorem 4.** Both order-ten comparisons extend to \(\mathcal G\).
+Their joint image is exactly
+\[
+ \mathcal T\times_{S_3}\mathcal T,\qquad
+ \mathcal T=\Delta(2,3,10),\qquad
+ \ker(\mathcal T\to S_3)=\Delta(5,5,5),
+\]
+of index six in the direct product. Here \(\Delta(p,q,r)\) denotes
+the orientation-preserving triangle group. There is a subgroup of
+index \(3750\) containing \(\mathcal F\) with an epimorphism onto
+\(\mathcal F\times\mathcal F\) taking \(f\in\mathcal F\) to \((1,f)\)
+and the braids in its domain onto the diagonal. In particular
+\(\mathcal F\) is a virtual retract and \(\mathcal G\) virtually
+surjects onto \(F_2\times F_2\).
+
+**Theorem 5.** For every homomorphism \(\psi:\mathcal F\to E\) to
+a finite group, one finite quotient of \(\mathcal G\) separates
+**every** \(f\) with \(\psi(f)\ne1\) from **all** braids. In the
+profinite completion the closure of \(\mathcal F\) is a copy of
+\(\widehat F_4\) meeting the braid closure only at \(1\). In the
+completion for finite Laurent congruences its image lies entirely
+in the braid closure. The kernel from the first completion to the
+second contains a closed copy of \(\widehat F_4\).
+
+**Theorem 6.** A finite-index subgroup of \(\mathcal G\) surjects
+onto the direct product of twelve copies of \(F_2\). This uses
+strand deletion in addition to the fold. No maximality is asserted.
+
 [Lee, Theorems 1.1 and 1.2](https://arxiv.org/pdf/2412.11853v2#page=3)
 obtains counterexamples under generic faithfulness. The
 [Main Theorem of Bharathram, Birman and Brendle, v2](https://arxiv.org/html/2607.05283v2#S1)
@@ -42,7 +97,11 @@ states that faithfulness, so nonsurjectivity alone also follows by
 combining those results. Neither is used in the proofs here.
 The only external theorem used in Theorem 1 is Dlugie’s
 specialization kernel theorem. Theorem 2 also uses the all-depth
-congruence theorem. We make no priority claim.
+congruence theorem. Theorems 3–6 use the orbifold comparison and
+the projective triangle presentation specified below. The
+order-ten integral descent and the basic finite separation
+argument are independent of that triangle presentation. We make
+no priority claim.
 
 ## The two conventions and the integral lift
 
@@ -487,6 +546,535 @@ match the four \(D_j\), which gives the required injective map
 on the entire free group. This proves Theorem 2. It gives no
 density assertion for the whole unitary target.
 
+## Finite index from the other embeddings
+
+We first prove finite index for all three specializations in
+Theorem 3. The exact indices at ten will follow separately by
+integral reduction. Write \(\mathfrak h_d=G(t_d)/(1+t_d)\)
+for the Hermitian form. The basis \(S\) above takes it to
+\(\operatorname{diag}(1,1,t_d+t_d^{-1})\). Here is the full list
+of embeddings up to complex conjugation, writing
+\(\zeta_m=\exp(2\pi i/m)\). The weights are curvatures divided by
+\(2\pi\). The last two columns give denominators of the collision
+angles as fractions of \(2\pi\).
+
+| \(d\) | \(t_d\) | Other representatives | Weights | Half twist | Mixed full twist \(j\) |
+|---|---|---|---|---|---|
+| 8 | \(\zeta_8^5\) | \(\zeta_8\) | \((3,3,3,3,4)/8\) | 8 | 8 |
+| 10 | \(\zeta_5^3\) | \(\zeta_5\) | \((2,2,2,2,2)/5\) | 10 | 5 |
+| 18 | \(\zeta_9^5\) | \(\zeta_9,\zeta_9^2\) | \((4,4,4,4,2)/9\) | 18 | 3 |
+
+In each row the displayed form has signature \((2,1)\) at the
+chosen place and is positive definite at every other place in the
+table. Hence the other images of an integral isometry are bounded.
+If its projective image ranges over a compact set, the original
+matrix is bounded too, since the quotient of the complex unitary
+group by its compact scalar circle is proper. An element of
+\(\mathbb Z[t_d]\) bounded at every embedding has only finitely
+many possibilities for a fixed bound. Indeed the Vandermonde
+matrix on all conjugates recovers its integral power-basis
+coefficients. Thus the projective integral group is discrete and
+the integral scalar kernel is finite.
+
+For the other half of the argument, write \(\mu,\nu\) for the
+first and last weight. They satisfy \(4\mu+\nu=2\) and
+\(\exp(i(\pi-2\pi\mu))=-t_d\). By
+[Dlugie, Corollary 1.2 and §§3–4](https://arxiv.org/pdf/2210.06561#page=2)
+the projective representation is the monodromy pulled back by
+capping the disk. Capping maps onto the mapping classes fixing
+the fifth point, with kernel generated by the boundary twist.
+The collision fractions are \(1/2-\mu\) and \(1-\mu-\nu\).
+At ten the fifth point is distinguished even though all weights
+coincide, as in [Remark 5.3](https://arxiv.org/pdf/2210.06561#page=13).
+Interchanging it with a moving point is unavailable, so its
+collision uses a full turn. Equivalently one can take the
+index-five point stabilizer before applying monodromy.
+
+By [Thurston, Theorem 0.2](https://arxiv.org/pdf/math/9801088#page=3)
+the completed orbifolds have finite volume. At ten the cover
+marking the fifth point inherits finite volume from the orbifold
+of five interchangeable points. The maps onto the completed
+orbifold groups and the identification with the holonomy groups
+are [Dlugie, Lemmas 4.4–4.5](https://arxiv.org/pdf/2210.06561#page=10).
+Thus \(PH_d\) is a lattice. To match the form, pull the area form
+back to the Burau basis. Each generator preserves it up to a
+positive scalar, necessarily one by absolute determinant. Its
+ratio with \(\mathfrak h_d\) commutes with the three generators and hence
+is scalar by the eigenline argument used for the centre. A small
+ball about a point with trivial stabilizer in the larger discrete
+projective group has disjoint translates. Its copies in the
+lattice quotient, one per coset, have positive volume, so there
+are only finitely many. The finite scalar kernel gives the linear
+index assertion as well.
+
+We will also use the projective kernel inclusion from this
+argument. By the same Lemmas 4.4–4.5 and
+[Dlugie, §5.1](https://arxiv.org/pdf/2210.06561#page=13),
+it is contained in the normal closure in \(B_4\) of
+\[
+                   A^d,\qquad (AB)^{3j},\qquad (ABC)^4 .
+\]
+Indeed the two collision meridians lift to a half twist and
+a twist surrounding the other three moving points, and the
+last generator accounts for capping. At eight we use only
+this inclusion. The linear table in Theorem 1.3 of v2 prints
+\(\ell=4\) for \(n=4,d=8\), whereas the scalar \(t_8^4=-1\)
+has order two. The projective argument kills the entire boundary
+twist and needs no linear exponent.
+
+## The exact integral image at ten
+
+The arithmetic model for five equal weights is classical.
+[Koike, Theorem 3.1 and §3](https://arxiv.org/pdf/math/0009200#page=7)
+describes the ordered monodromy as a congruence group and the
+permutation quotient as \(S_5\), citing Yamazaki and Yoshida.
+We give a direct calculation in the Burau lattice. This will
+also decide the scalar and the distinguished-point conditions
+for the linear image.
+
+In this section put \(t=t_{10}\), \(\mathcal O=\mathbb Z[t]\),
+\(\phi=-t-t^{-1}=(1+\sqrt5)/2\) and \(F=G/(1+t)\).
+To the three simple roots \(e_1,e_2,e_3\) adjoin a fourth vector
+\[
+  d_4=-\eta/h,\qquad h=1+t+t^2+t^3=-t^4,\qquad
+  D=I-d_4d_4^*G .
+\]
+Both \(h\) and \(1+t\) are units, with
+\((1+t)^{-1}=-t-t^3\). We have \(Fd_4=-e_3/(1+t)\) and
+\(d_4^*Fd_4=1\). Thus the four roots have the same tridiagonal
+Gram pattern as the original three, and \(D\) is an integral
+unitary reflection with eigenvalue \(-t\). It commutes with
+\(A,B\) and satisfies \(CDC=DCD\). Indeed on adjacent roots
+the two reflections have the displayed two-dimensional Burau
+matrices and fix the common orthogonal complement. Moreover
+\[
+                         D^2=t^2(AB)^3\in H_{10}.
+\]
+On the span of \(e_1,e_2\) the twist acts by \(t^3\), and on
+its orthogonal line \(\mathbb C d_4\) by one. The scalar \(t^2\)
+is a power of the full-twist scalar \(t^4\).
+
+### Descent on the negative coordinate
+
+We claim that \(\mathcal U_{10}=\langle A,B,C,D,-I\rangle\).
+Set \(w=d_4+e_3/(1+t)\). In the basis \([e_1,e_3,w]\) of
+determinant \((1+t)/h\) the form is
+\(\operatorname{diag}(1,1,-\phi)\), since
+\(|1+t|^{-2}=\phi^2\). The first two coordinates can be rotated
+independently by tenth roots using \(A,C\). The braid \((ACB)^2\)
+interchanges their lines by conjugating \(A,C\) to each other.
+
+Here is a useful integral bound. If \(u=\sum_{i=0}^4 n_i t^i\)
+has modulus at most one at both places, then it is zero or
+\(\pm t^i\). With a prime denoting the other embedding,
+\[
+  2|u|^2+2|u'|^2=\sum_{i<j}(n_i-n_j)^2\le4
+\]
+by summing over the four nontrivial fifth roots. A nonconstant
+integer tuple has at least four unequal pairs, with equality in
+this bound only for one entry differing by one from four equal
+entries. This proves the claim about \(u\). In particular the
+stabilizer of the negative line consists of monomial matrices
+on the first two coordinates and a phase on the last, all
+nonzero entries tenth roots. Indeed each positive column has
+norm one at both places, so only one entry can be nonzero.
+The rotations, interchange and scalar tenth roots above
+therefore generate this stabilizer.
+
+For \(g\in\mathcal U_{10}\) write \(gw=(x,y,z)\) in this basis.
+Then
+\[
+  R=|z|^2\ge1,\qquad |x|^2+|y|^2=\phi(R-1),\qquad 0<R'\le1 .
+\]
+The last bound uses definiteness and \(z\ne0\).
+Write \(R=a+b\phi\) with \(a,b\in\mathbb Z\), possible by
+expanding \(z\bar z\) in the sums \(t^i+t^{-i}\).
+If \(R>1\), then \(R-R'=b\sqrt5>0\) and
+\(a-b/\phi>0\), so \(R\ge1+\phi=\phi^2\).
+Use the interchange to ensure \(|y|\ge |x|\). Thus
+\[
+                    1/\sqrt2\ \le r=|y/z|\le\sqrt\phi .
+\]
+The last coordinate after \(D\) is
+\(t y+(1+\phi(1+t))z\), with coefficient moduli \(1,\phi\).
+First rotate \(y\) so the two summands are within \(\pi/10\)
+of opposite directions. The new squared modulus divided by
+\(R\) is at most
+\[
+           \phi^2+r^2-2\phi r\cos(\pi/10)<1 .
+\]
+Indeed \(c_0^2=\cos^2(\pi/10)=(2+\phi)/4>1/\phi\), so the
+quadratic decreases throughout this interval. At the left
+endpoint the strict inequality follows from
+\(2\phi^2c_0^2-(\phi+1/2)^2=1/4\).
+The decreasing values of \(R\) belong to a finite set since
+\(R,R'\) are bounded. At \(R=1\) the matrix stabilizes the
+negative line. This proves generation.
+
+### Counting the cosets
+
+Let \(s_1,s_2,s_3,s_4=A,B,C,D\) in that order and
+\(\mathcal L=\langle s_1,s_2,s_3,s_4\rangle\). There are at most
+five right cosets of \(H_{10}\) in \(\mathcal L\), represented by
+\(r_i=s_4\cdots s_i\) for \(1\le i\le4\) and \(r_5=1\).
+Indeed \(r_i s_k\) equals \(s_k r_i\) for \(k<i-1\),
+equals \(r_{i-1}\) for \(k=i-1\), and is \(s_{k-1}r_i\) for
+\(k>i\) by the braid relation. For \(k=i\) use
+\(r_i s_i=r_{i+1}s_i^2\). The element
+\(c_i=r_{i+1}s_i^2 r_{i+1}^{-1}\) belongs to \(H_{10}\), since
+\(c_4=D^2\) and \(c_i=s_i^{-1}c_{i+1}s_i\) for \(i<4\).
+This suffices since the letters have finite order.
+
+Modulo \(\mathfrak p=(1-t)\) the residue field is \(\mathbb F_5\).
+The four roots become the successive differences of the five
+coordinate vectors in
+\[
+ \{v\in\mathbb F_5^5:\textstyle\sum v_i=0\}/
+                    \langle(1,1,1,1,1)\rangle .
+\]
+Indeed the relation has coefficients \(1,2,3,4\) and the form
+is half the dot product. The reflections are the adjacent
+transpositions. The permutation action is projectively faithful.
+If a permutation acts as a scalar, each difference goes to a
+multiple of itself up to a constant vector. A coordinate outside
+both supports forces that constant to vanish, so every pair
+is fixed setwise. Hence the reductions of \(\mathcal L,H_{10}\)
+are \(S_5,S_4\), respectively, with \(-I\) outside \(S_5\).
+The five cosets are distinct and adjoining \(-I\) doubles the
+index. The scalar subgroup consists exactly of the tenth roots
+and \(H_{10}\) contains precisely the fifth roots among them.
+This gives the two asserted indices and
+\[
+      H_{10}=\{g\in\mathcal U_{10}:g\bmod\mathfrak p\in S_4\}.
+\]
+Every Salter restriction reduces to its \(t=1\) permutation
+on the difference lattice modulo five. Conversely all braids
+belong to Salter’s target. This proves Theorem 3.
+
+## The image in the two triangle groups
+
+At \(t=-1\) the matrix \(G\) is the pullback of
+\(\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\)
+by \(\pi(z)=(z_1-z_3,z_2)\). Any Salter restriction preserves
+the radical and acts on the integral quotient by an element of
+\(\mathrm{SL}_2(\mathbb Z)\). The elementary matrices \(a(-1)\)
+and \(b(-1)\) generate it by the Euclidean algorithm. Thus the
+construction of \(\alpha_{10}\) works on all of \(\mathcal G\).
+So does \(\beta_{10}\) by Theorem 3 and the well-defined fold
+on \(H_{10}\). Both kill the centre.
+
+For \(d=8,10,18\) use \(\mathcal T_d=\langle a,b\rangle\)
+projectively at \(t_d\), and set \(X=a^2,\ Y=b^2,\ k=d/2\)
+locally in the group calculations. We use exactly the
+**projective squared-generator** presentation of
+[Funar and Kohno, Definition 3.1 and Proposition 3.4](https://arxiv.org/pdf/0907.0568#page=13).
+Their \(m=1\), \(k=4,5,9\) give rotations through \(2\pi/k\)
+at vertices of the triangle with angles \(\pi/k\), and
+\[
+  \mathcal K_d=\langle X,Y\rangle
+     =\langle X,Y\mid X^k=Y^k=(XY)^k=1\rangle .
+\]
+This is the image of the pure three-braid group. Indeed
+\[
+        aYa^{-1}=Y^{-1}X^{-1},\qquad
+        bXb^{-1}=X^{-1}Y^{-1}
+\]
+by the braid relation and \((ab)^3=1\). Hence the squares
+generate a normal subgroup, and killing them gives at most
+\(S_3\). To see the full presentation without any inference
+from a linear kernel, take the abstract group
+\[
+  \langle a,b\mid aba=bab,\ (ab)^3=a^d=1\rangle
+       =\langle s,z\mid s^2=z^3=(z^{-1}s)^d=1\rangle
+       =\Delta(2,3,d),
+\]
+where \(s=aba,\ z=ab\), so \(a=z^{-1}s,\ b=sz^{-1}\).
+In this abstract group let \(J=\langle a^2,b^2\rangle\).
+The conjugation identities above imply normality and
+\((a^2b^2)^k=1\), since \(a^2b^2\) is conjugate to \(b^{-2}\).
+Thus the abstract triangle presentation for the two squares
+maps onto \(J\), which maps onto \(\mathcal K_d\). The composite
+is an isomorphism by Funar and Kohno, so \(J\to\mathcal K_d\)
+is injective. The quotient by \(J\) is \(S_3\) by the usual
+presentation with two transpositions.
+
+If \(g\) maps to the identity matrix projectively, then
+\([g,J]\) is contained in \(J\) and maps trivially, so \(g\)
+centralizes \(J\). It therefore acts trivially on the
+abelianization \((\mathbb Z/k)^2\) of \(J\). But \(a,b\)
+act there as the two transpositions of the three distinct
+vectors \([X],[Y],-[X]-[Y]\) fixing the first and second,
+respectively. This action detects \(S_3\), so the kernel lies
+in \(J\) and is trivial. Thus
+\(\mathcal T_d=\Delta(2,3,d)\) and the permutation quotient
+\(\epsilon_d:\mathcal T_d\to S_3\) has kernel \(\mathcal K_d\),
+normally generated by \(b^2\). Pure braids map into the kernel
+and their images include both squares.
+
+Now take \(d=10\) and omit the subscript from \(\epsilon\).
+On the first coordinate \(\epsilon\alpha_{10}\) is the reduction
+of the integral quotient action modulo two. Indeed the two
+elementary matrices act as distinct transpositions on the
+three nonzero vectors, giving the same identification with
+\(S_3\). For any element of the target choose a braid realizing
+its order-ten specialization. By reduction modulo \(\mathfrak p\)
+and faithfulness of the \(S_4\) action, their permutations at
+one coincide. Hence their reduced matrices at \(-1\) agree
+modulo two and so do the induced actions via \(\pi\).
+Since the comparisons agree on that braid, this proves
+\(\epsilon\alpha_{10}=\epsilon\beta_{10}\) everywhere.
+
+Conversely braids supply the entire diagonal and
+\[
+             (\alpha_{10},\beta_{10})(W_0)=(1,b^{-48})=(1,Y).
+\]
+Conjugating by the diagonal gives \(1\times\mathcal K_{10}\).
+Together these generate the whole fibre product, already on
+\(\mathcal E\). This proves the image assertion of Theorem 4.
+
+## A retraction retaining the exceptional generators
+
+Still at ten, rewrite the word \(L\) in \(\mathcal K_{10}\). We get
+\[
+  L=(aYa^{-1})^2XY^{-2}=Y^{-1}X^{-1}Y^{-3}.
+\]
+In \(\mathcal K_{10}\) take the index-five kernel of
+\(X\mapsto1,\ Y\mapsto0\) in \(\mathbb Z/5\). It has presentation
+\[
+  \mathcal R=\langle Y_i\ (i\bmod 5)\mid Y_i^5=1,\
+              Y_0Y_1Y_2Y_3Y_4=1\rangle,\qquad Y_i=X^iYX^{-i}.
+\]
+Indeed adjoining \(X\) of order five acting by cyclic shift
+gives back exactly the triangle presentation, since
+\((XY)^5=Y_1Y_2Y_3Y_4Y_0\). The shift preserves the relation
+by cyclic permutation, so this is a semidirect product.
+
+Here \(P=Y_0\) and \(Q=Y_0^{-1}Y_4Y_0\). The free product
+\(\mathcal V=\langle P,Q\rangle=\langle Y_0,Y_4\rangle\)
+is a retract of \(\mathcal R\). Fix the two end generators
+and send \(Y_1,Y_2,Y_3\) respectively to \(Y_0^{-1},1,Y_4^{-1}\).
+This respects the product relation and the fifth powers.
+The same formulas into the abstract free product on the end
+generators prove there are no other relations there.
+
+In \(\mathcal V\) take the index-five kernel of
+\(P,Q\mapsto1\) in \(\mathbb Z/5\). Write
+\(h_i=P^i Q P^{-i-1}\) for \(i\bmod 5\). It has presentation
+\(\langle h_i\mid h_0h_1h_2h_3h_4=1\rangle\), by the same
+cyclic shift argument with \(Q=h_0P\). Thus the first four
+\(h_i^{-1}\) are a free basis. They are exactly
+\(\beta_{10}(D_i)\), so the kernel is \(\beta_{10}(\mathcal F)\).
+
+Let \(\mathcal H\) be its preimage under the retraction
+\(\mathcal R\to\mathcal V\). We have
+\([\mathcal K_{10}:\mathcal H]=25\) and
+\([\mathcal T_{10}:\mathcal H]=150\).
+Composing the restricted retraction with the inverse of
+\(\beta_{10}|_{\mathcal F}\) gives \(r:\mathcal H\to\mathcal F\).
+In particular \(\beta_{10}^{-1}(\mathcal H)\) already retracts
+onto \(\mathcal F\) at index \(150\). To retain the braids on
+the diagonal take
+\[
+ \mathcal J=(\alpha_{10},\beta_{10})^{-1}(\mathcal H\times\mathcal H),
+ \qquad \Theta=(r\alpha_{10},r\beta_{10}):\mathcal J
+                   \longrightarrow\mathcal F\times\mathcal F .
+\]
+The fibre product calculation gives index \(6\cdot25^2=3750\)
+and surjectivity. The full braid diagonal gives
+\(\Theta(\mathcal B\cap\mathcal J)=\operatorname{diag}\mathcal F\),
+whereas \(\Theta(f)=(1,f)\) on \(\mathcal F\). Killing two
+basis elements in each factor gives the requested rank-two
+quotients. This finishes Theorem 4.
+
+## Finite group quotients and the two closures
+
+For the basic separation one can use just the two comparisons.
+If \(1\ne f\in\mathcal F\), its second matrix is nonscalar by
+Theorem 1. Reduce both comparisons modulo a rational prime
+preserving a nonzero off-diagonal entry or diagonal difference
+of a representative in \(\mathrm{GL}_2(\mathcal O)\).
+Such primes exist by the integral power basis. Projective
+reduction is well defined since two integral invertible lifts
+differ by a scalar unit. In the finite product of matrix groups
+modulo scalar units, \(f\) lands off the diagonal and every
+braid lands on it.
+
+For example, reduction modulo two suffices simultaneously for
+\(D_0,\ldots,D_3\). The field is \(\mathbb F_{16}\) since
+\(2\) has order four modulo five. The eigenvalues of \(P\)
+remain distinct with ratio of order five, so a projective
+centralizer must fix both eigenlines individually. But
+\(L_{12}=(t-1)/t^2\ne0\) there, so \(L\) moves the \(e_2\)
+line. This detects \([P,L]\) and its three conjugates.
+The finite reduction is applied **after folding**. Reducing
+the original Laurent entries alone would miss every one of
+these exceptions by Theorem 2.
+
+For the uniform assertion in Theorem 5 put
+\[
+  U_\psi=\ker((\psi\times\psi)\Theta),\qquad
+  V_\psi=\bigcap_{g\in\mathcal G} gU_\psi g^{-1}.
+\]
+The latter is the kernel of the permutation action on the
+finitely many cosets of \(U_\psi\). If \(f\in\mathcal F\) and
+a braid \(b_0\) agree modulo \(V_\psi\), then \(b_0\) belongs
+to \(\mathcal J\). Comparing \((1,\psi(f))\) with the diagonal
+forces \(\psi(f)=1\). This handles all braids, including those
+outside the subgroup on which \(\Theta\) was defined. The
+quotient may depend on \(\psi\). No single finite quotient is
+injective on the infinite group \(\mathcal F\).
+
+Write \(\widehat{\mathcal G}\) for the profinite completion.
+The preceding construction gives
+\(\mathcal F\cap V_\psi\subseteq\ker\psi\) for every finite
+quotient of \(\mathcal F\). Thus the induced profinite topology
+is full and the map \(\widehat{\mathcal F}\to\widehat{\mathcal G}\)
+is injective with image the closure of \(\mathcal F\).
+Any nonidentity point of \(\widehat{\mathcal F}\) survives
+some \(\psi\). In the finite quotient by \(V_\psi\) its image
+is represented by an element of \(\mathcal F\) with the same
+nontrivial \(\psi\)-value, so it misses the braid closure.
+
+For the congruence completion use the inverse limit of the
+images in all finite Laurent reductions, dividing those images
+by the images of the centre when working modulo the centre.
+Theorem 2 puts the entire image of \(\widehat{\mathcal F}\)
+there in the closure of \(M(N)\), using the corresponding
+lifts in the unreduced case. Let \(\mathcal C\) be the kernel
+of the natural map from \(\widehat{\mathcal G}\) onto this
+completion. For each \(D_j\) choose a point \(n_j\) in the
+**profinite** closure of \(M(N)\) with the same congruence image.
+This is possible by compactness, since the image of that
+closure is closed and contains \(M(N)\) in the inverse limit.
+
+Both comparisons kill \(M(N)\) because its braid fold is
+trivial. Thus \(D_j n_j^{-1}\in\mathcal C\cap\overline{\mathcal J}\)
+and the extended second coordinate of \(\Theta\) takes it to
+\(D_j\). Here \(\overline{\mathcal J}=\widehat{\mathcal J}\)
+inside \(\widehat{\mathcal G}\), since any finite-index subgroup
+of \(\mathcal J\) has finite-index core in \(\mathcal G\).
+Sending the four free generators to \(D_j n_j^{-1}\) extends
+to a continuous map from \(\widehat{\mathcal F}\), by taking
+the compatible maps into all finite quotients. The second
+coordinate is a left inverse, so this gives the claimed closed
+copy in the congruence kernel. Its generators are corrected
+profinite elements. The original \(D_j\) remain nonidentity
+in some Laurent reductions. Indeed a nonzero entry of \(D_j-I\)
+survives modulo a suitable prime and \(t^m-1\) for \(m\) larger
+than its exponent span. In the central quotient use a diagonal
+difference or an off-diagonal entry since \(D_j\) is nonscalar.
+This proves Theorem 5.
+
+## More factors from deleting a strand
+
+For Theorem 6 use the three orders \(8,10,18\) together.
+The numbers \(k=d/2\) are pairwise coprime. Pass to the
+intersection of the preimages of \(M(PB_4)(t_d)\) in
+\(\mathcal G\), where \(PB_4\) denotes the pure braids.
+This has finite index by Theorem 3 and contains all pure
+braid matrices. It also contains \(W_0\). The formula for the
+lift of \(U\) works at eight as well since \(Y^{d/2}=-E\)
+in the earlier two-dimensional block notation. In \(S_4\),
+\(T\) has permutation \((14)\), commuting with the permutation
+\((14)(23)\) of \(\Delta\), so the realizing braid for \(W_0\)
+is pure. At ten every member of this domain has trivial
+permutation at one by reduction modulo \(\mathfrak p\), hence
+\(\alpha_{10}\) lands in \(\mathcal K_{10}\).
+
+For each specialization choose a realizing pure braid.
+Folding it gives \(\beta_d\) into \(\mathcal K_d\). For eight
+and ten we have four more maps into \(\mathcal K_d\), obtained
+by deleting any specified strand of that pure braid and taking
+the projective three-braid image at \(t_d\).
+
+Here are the descent details. Deletion on pure braids respects
+products by tracking the same label. In a conjugated pure twist
+the conjugating paths cancel up to conjugation after deletion,
+with the label at the twist determined by the first path.
+A full twist on a disk of strands remains a full twist on
+the surviving strands in that disk, as seen by rotating the
+disk. Thus a conjugate of a \(d\)-th power of a half twist
+deletes to the identity or to a conjugate of another such power.
+A three-strand full twist to power \(j\) deletes either to
+a central power or to a two-strand twist to power \(j\).
+The latter is killed since \(d\mid 2j\) at eight and ten.
+A boundary twist remains central. This proves well-definedness
+by the projective kernel inclusion in the finite-index proof.
+For the fold the same inclusion works since the two full twists
+fold to scalars. All these maps kill the Laurent centre. At
+eighteen the divisibility fails, so we use only the fold.
+
+The resulting twelve coordinates comprise five at eight, five
+at ten, \(\alpha_{10}\) and \(\beta_{18}\). Their image projects
+onto every pair of factors.
+
+* On pure braids each coordinate is onto. For a deletion lift
+  the two generating squares on three strands by adjoining a
+  stationary strand, moving the labels into place. For a fold
+  use \(A^2,B^2\). For two different orders the same generating
+  twists can be chosen as conjugates of squares of half twists.
+  In the other coordinate their orders divide its \(k\), so
+  raising to that \(k\)-th power kills the other coordinate and
+  still generates the desired cyclic subgroup. This works in
+  each direction.
+* For a fold and a deletion at the same order, delete strand
+  four. The pure braids \(C^2,BC^2B^{-1}\) disappear but fold
+  to \(X,bXb^{-1}=X^{-1}Y^{-1}\), respectively.
+  Thus we generate the fold while the deletion is trivial. For
+  deletions of strands four and three, use \(B^2,A^{-1}B^2A\).
+  They disappear when deleting three and give \(Y,a^{-1}Ya\)
+  when deleting four. These generate because
+  \(X(a^{-1}Ya)Y=(ab)^3=1\). Conjugating the inputs by a
+  four-braid permutes the labels and changes each resulting
+  map only by conjugacy in the three-braid image, by tracking
+  the deleted strand through the conjugating paths. This
+  covers every pair of these types, including \(\alpha_{10}\)
+  in place of the fold since they agree on braids.
+* For \(\alpha_{10},\beta_{10}\), pure braids supply the
+  diagonal of \(\mathcal K_{10}\). Conjugates of \(W_0\)
+  by arbitrary braids are in the domain since each specialized
+  pure image is normal in its braid image. They supply
+  \(1\times\mathcal K_{10}\) as before.
+
+In each case containing one entire factor and projecting
+onto the other gives surjectivity to the pair.
+
+For clarity, the step from pairs to a finite-index image uses
+the finite abelianizations. Fix one coordinate and prescribe
+eleven arbitrary elements there. Lift each with a trivial
+entry in a different one of the other eleven coordinates.
+Their left-nested commutator is supported on the chosen
+coordinate alone. Such commutators generate \(\gamma_{11}\)
+of that factor, where \(\gamma_1=\mathcal K_d,\ \gamma_{i+1}=[\gamma_i,\mathcal K_d]\).
+Indeed they are closed under simultaneous conjugation and
+commutators of products expand into products of conjugates.
+Each \(\gamma_{11}\) has finite index. Indeed the commutator
+from \(\gamma_i\times\mathcal K_d\) to
+\(\gamma_{i+1}/\gamma_{i+2}\) is additive in either entry,
+since conjugation of the values disappears in that layer.
+It therefore factors through \(\gamma_i/\gamma_{i+1}\) and
+the abelianization of \(\mathcal K_d\), and its values
+generate the next layer. Starting with the finite
+abelianization \((\mathbb Z/k)^2\), induction gives finite
+layers through degree ten. The joint image contains the
+product of these twelve finite-index subgroups.
+
+Finally the cyclic shift proof in the retraction argument
+works for every \(k=4,5,9\). The index-\(k\) kernel has
+generators \(Y_0,\ldots,Y_{k-1}\) of order \(k\) with ordered
+product one. Map them onto \(C_k*C_k\) by sending them to
+\(u,u^{-1},v,v^{-1},1,\ldots,1\) for the two standard
+generators \(u,v\). The kernel of \(u,v\mapsto1\) modulo
+\(k\) is free of rank \(k-1\) by the second cyclic shift
+calculation. Hence each factor virtually surjects onto a
+nonabelian free group, as does each of its finite-index
+subgroups. Indeed the latter give finite-index images after
+intersection, and an index-\(m\) subgroup of \(F_s\) has
+rank \(1+m(s-1)\) by collapsing a spanning tree in its
+\(m\)-vertex coset covering of the \(s\)-loop graph. Pulling
+back the product of the twelve domains and mapping each
+free group onto \(F_2\) proves Theorem 6.
+
 ## Evidence and scope
 
 With Python 3.12.3 and SymPy 1.14.0, run from the repository root
@@ -498,9 +1086,19 @@ With Python 3.12.3 and SymPy 1.14.0, run from the repository root
 The [checker](verify_four_braid_salter.py) verifies the two block
 conventions, form and lift identities, scalar test, reflection
 formula, even-order lifts, folded disk and trace calculations,
-and the eigenrows and cross terms for the approximants. The
+and the eigenrows and cross terms for the approximants.
+It also checks the fourth root vector, integral basis,
+descent coefficients and strict endpoint bound modulo
+\(\Phi_5\), the two permutation images of sizes 24 and 120,
+the folded word for \(L\), the three orders of the relevant
+twist tests and the example over \(\mathbb F_{16}\). The
 [congruence replay](FOUR_BRAID_CONGRUENCE.md#scope-and-replay)
 checks the earlier finite inputs. Both sets of checks passed
-internally. The kernel theorem is an external input. The group,
-limit and all-word arguments are written proofs. No independent
-replay, formal verification or external review is claimed.
+internally. The kernel, monodromy and triangle results cited
+above are external inputs. The descent, coset count, retractions,
+separation, limits and all-word arguments are written proofs.
+The internal proof review checked the two scalar indices, the
+distinguished point, the order-eight exponent discrepancy, the
+cyclic presentations and descent of deletion through the
+specialized kernels. No independent replay, formal verification
+or external review is claimed.

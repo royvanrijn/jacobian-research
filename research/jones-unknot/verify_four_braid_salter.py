@@ -1,4 +1,4 @@
-"""Laurent identities for Salter's targets and the two rotation tests."""
+"""Exact controls for Salter’s targets, specializations and triangle quotients."""
 
 from math import gcd
 
@@ -77,12 +77,12 @@ def check_reflection():
     equal(delta*S, t**2*S*sp.diag(-1, Z))
     for value in (1, -1):
         equal(B.subs(t, value)**-14*T.subs(t, value)**-35*U.subs(t, value), I)
-    for d in (10, 18):
+    for d in (8, 10, 18):
         # The conjugating braid sends the root of T to a unit multiple of p.
         modulus = sp.cyclotomic_poly(d, -t)
         diff = T**(d//2)*delta*S[:, 1]+t**2*p
         assert all(remainder(f, modulus) == 0 for f in diff)
-    print("Integral reflection, normalized conjugator at ±1 and both specialized lifts passed")
+    print("Integral reflection, normalized conjugator at ±1 and three specialized lifts passed")
 
 
 def check_disk():
@@ -90,6 +90,7 @@ def check_disk():
     pi = sp.Matrix([[1, 0, -1], [0, 1, 0]])
     for g, folded in ((A, a), (B, b), (C, a)):
         equal(pi*g.subs(t, -1), folded.subs(t, -1)*pi)
+    equal(pi.T*sp.Matrix([[0, -1], [1, 0]])*pi, G.subs(t, -1))
     equal((a*b)**3, t**3*sp.eye(2))
     equal((a*a*b)**2, t**3*sp.eye(2))
     q = -t
@@ -114,6 +115,88 @@ def check_disk():
     print("Projective folds, disk coordinates, rotation orders and traces passed")
 
 
+def check_order_ten():
+    """Work over Q[t]/Phi_5, checking integral basis changes separately."""
+    modulus = sp.cyclotomic_poly(5, t)
+
+    def reduce_entries(m):
+        return m.applyfunc(lambda f: remainder(f, modulus))
+
+    def same(m, n):
+        assert reduce_entries(m-n).is_zero_matrix
+
+    h = 1+t+t**2+t**3
+    phi = -t-1/t
+    form = G/(1+t)
+    assert remainder(h+t**4, modulus) == 0
+    assert remainder((1+t)*(-t-t**3)-1, modulus) == 0
+    d = -sp.Matrix([1, 1+t, 1+t+t**2])/h
+    w = d+I[:, 2]/(1+t)
+    basis = sp.Matrix.hstack(I[:, 0], I[:, 2], w)
+    zero(basis.det()-(1+t)/h)
+    same(star(basis)*form*basis, sp.diag(1, 1, -phi))
+    same(star(d)*form*d, sp.eye(1))
+    same(form*d, -I[:, 2]/(1+t))
+    D = reduce_entries(I-d*star(d)*G)
+    same(star(D)*form*D, form)
+    same(A*D, D*A)
+    same(B*D, D*B)
+    same(C*D*C, D*C*D)
+    same(D**2, t**2*(A*B)**3)
+    same(delta*A, C*delta)
+    same(delta*C, A*delta)
+    same(basis.inv()*D*basis, sp.Matrix([
+        [1, 0, 0], [0, 1-t/(1+t), -phi], [0, t, 1+phi*(1+t)]]))
+    assert remainder((1+phi*(1+t))*(1+phi*(1+1/t))-phi**2, modulus) == 0
+    cosine_sq = (2+phi)/4
+    assert remainder(2*phi**2*cosine_sq-(phi+sp.Rational(1, 2))**2, modulus) == sp.Rational(1, 4)
+    assert remainder(phi*cosine_sq-1-3*(phi-1)/4, modulus) == 0
+
+    # Generate the actual reductions, and check that -I gives a separate coset.
+    def size(generators):
+        gens = [g.subs(t, 1) % 5 for g in generators]
+        seen = {tuple(I)}
+        todo = [I]
+        while todo:
+            u = todo.pop()
+            for g in gens:
+                v = u*g % 5
+                if tuple(v) not in seen:
+                    seen.add(tuple(v))
+                    todo.append(v)
+        assert tuple(-I % 5) not in seen
+        return len(seen)
+
+    assert size([A, B, C]) == 24 and size([A, B, C, D]) == 120
+    print("Order-ten basis, descent, fourth reflection and mod-five images 24, 120 passed")
+
+
+def check_triangle():
+    a, b = A[:2, :2], B[:2, :2]
+    X, Y = a**2, b**2
+    L = a*b**4*a*b**-4
+    equal(a*Y*a.inv(), t**3*Y.inv()*X.inv())
+    equal(b*X*b.inv(), t**3*X.inv()*Y.inv())
+    equal(L, t**6*Y.inv()*X.inv()*Y**-3)
+    equal(X*(a.inv()*Y*a)*Y, t**3*sp.eye(2))
+    for d, j in ((8, 8), (10, 5), (18, 3)):
+        assert (2*j % d == 0) == (d in (8, 10))
+        modulus = sp.cyclotomic_poly(d, -t)
+        assert all(remainder(f, modulus) == 0 for f in (A**d-I))
+        assert all(remainder(f, modulus) == 0 for f in ((A*B)**(3*j)-I))
+        assert (remainder(t**4+1, modulus) == 0) == (d == 8)
+        for g in (X, Y, X*Y):
+            m = g**(d//2)
+            assert all(remainder(f, modulus) == 0 for f in (m[0, 1], m[1, 0], m[0, 0]-m[1, 1]))
+    # A finite separation example. In characteristic two Phi_5 is irreducible.
+    modulus = sp.cyclotomic_poly(5, t)
+    assert sp.Poly(modulus, t, modulus=2).is_irreducible
+    m = Y*L*Y.inv()*L.inv()
+    assert any(not sp.Poly(remainder(f, modulus), t, modulus=2).is_zero
+               for f in (m[0, 1], m[1, 0], m[0, 0]-m[1, 1]))
+    print("Triangle relations, word for L and detection of the four generators over F16 passed")
+
+
 def check_limits():
     for i, sign in ((0, -1), (2, 1)):
         equal(x*I[:, i], (-t)**sign*I[:, i])
@@ -131,3 +214,5 @@ if __name__ == "__main__":
     check_reflection()
     check_disk()
     check_limits()
+    check_order_ten()
+    check_triangle()

@@ -99212,7 +99212,7 @@
           "scope": "In both of Salter’s four-strand targets the centre lies in the braid image. The matrices B^(−48j) D_* B^(48j) for 0≤j≤3 generate a free group of rank four embedding modulo the centre with trivial intersection with the braid image. Order ten detects all four and order eighteen detects the first two. For D_* and M_* separately all integral powers have distinct left and right cosets, and even nonnegative powers have distinct double cosets. No generic faithfulness is assumed.",
           "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
           "checker": "jones-unknot/verify_four_braid_salter.py",
-          "artifact_hash": "sha256:ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
           "evidence": [],
           "proof_type": "written proof with symbolic controls",
           "independent_replay": false,
@@ -99230,7 +99230,7 @@
           "scope": "For every finite list of finite-index Laurent ideals and every r≥1, the rank-four subgroup from the Salter theorem admits an injective homomorphism to M([K,[K,K]]) agreeing on every word modulo those ideals and (t−1)^r. The same braids work for reduced and unreduced Burau. The approximating subgroup may depend on the tests.",
           "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
           "checker": "jones-unknot/verify_four_braid_salter.py",
-          "artifact_hash": "sha256:ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
           "evidence": [],
           "proof_type": "written proof with symbolic controls",
           "independent_replay": false,
@@ -99240,6 +99240,78 @@
           "verification_note": "Internal replay with Python 3.12.3 and SymPy 1.14.0. The image, jet and congruence checkers and the new eigenrow and cross term controls passed. The integral jet induction and freeness of the approximants are written arguments.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For every finite list of finite-index Laurent ideals and every r≥1, the rank-four subgroup from the Salter theorem admits an injective homomorphism to M([K,[K,K]]) agreeing on every word modulo those ideals and (t−1)^r. The same braids work for reduced and unreduced Burau. The approximating subgroup may depend on the tests."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-ORDER-TEN",
+          "title": "Exact order-ten integral and projective Burau indices",
+          "state": "proved",
+          "scope": "For t=−exp(2πi/10), the four-braid image in the full unitary group of G(t) over ℤ[t] is the preimage of S₄ modulo 1−t. The linear index is 10 and the projective index is 5. The specialized reduced Salter target equals the specialized braid image.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal integral descent and coset proof. Python 3.12.3 and SymPy 1.14.0 checked the basis, fourth reflection, descent constants and reduction groups of orders 24 and 120. The exact indices do not require a monodromy generation theorem.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For t=−exp(2πi/10), the four-braid image in the full unitary group of G(t) over ℤ[t] is the preimage of S₄ modulo 1−t. The linear index is 10 and the projective index is 5. The specialized reduced Salter target equals the specialized braid image."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "title": "The triangle fibre product and a virtual retraction onto the exceptional free group",
+          "state": "proved",
+          "scope": "On each four-strand Salter target and its central quotient the two order-ten comparisons have joint image Δ(2,3,10) ×_{S₃} Δ(2,3,10), of index six. The exceptional free group F of rank four is a retract at index 150. An index-3750 subgroup maps onto F × F with F on the second axis and its braids mapping onto the diagonal.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using Dlugie and the projective squared-generator presentation of Funar and Kohno. Checked the common permutation map and both cyclic shift presentations. Exact folded identities replayed with Python 3.12.3 and SymPy 1.14.0.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "On each four-strand Salter target and its central quotient the two order-ten comparisons have joint image Δ(2,3,10) ×_{S₃} Δ(2,3,10), of index six. The exceptional free group F of rank four is a retract at index 150. An index-3750 subgroup maps onto F × F with F on the second axis and its braids mapping onto the diagonal."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+          "title": "Finite group separation from braids and a free profinite subgroup in the congruence kernel",
+          "state": "proved",
+          "scope": "For each finite quotient of the exceptional F₄, one finite quotient of either Salter target or its central quotient separates every element surviving that test from every braid. The profinite closure is a full free profinite group of rank four disjoint from the braid closure except at 1. Its Laurent congruence image lies in the braid closure. The congruence kernel contains a closed copy of the free profinite group of rank four.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by normal cores and compactness using the simultaneous congruence theorem. The four generators are detected together over 𝔽₁₆ after comparison. The all-word assertion uses varying finite quotients. The Salter, image, jet and congruence checkers passed internally.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each finite quotient of the exceptional F₄, one finite quotient of either Salter target or its central quotient separates every element surviving that test from every braid. The profinite closure is a full free profinite group of rank four disjoint from the braid closure except at 1. Its Laurent congruence image lies in the braid closure. The congruence kernel contains a closed copy of the free profinite group of rank four."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-TWELVE-FACTORS",
+          "title": "A virtual quotient onto twelve nonabelian free factors",
+          "state": "proved",
+          "scope": "In both four-strand Salter targets and modulo their centres a finite-index subgroup surjects onto the direct product of twelve copies of F₂. The twelve triangle coordinates use five pure maps at each of orders eight and ten, the order-ten comparison through −1 and the order-eighteen fold. No upper bound on the number of factors.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checked the specialized pure lifts, strand deletions, all types of coordinate pairs and the lower central series argument. Order eight uses the projective collision kernel independently of the printed boundary exponent in Dlugie v2. The checker verifies matrix identities, not the group arguments.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In both four-strand Salter targets and modulo their centres a finite-index subgroup surjects onto the direct product of twelve copies of F₂. The twelve triangle coordinates use five pure maps at each of orders eight and ten, the order-ten comparison through −1 and the order-eighteen fold. No upper bound on the number of factors."
         },
         {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
@@ -400490,7 +400562,7 @@
         "id": "JONES-SALTER-IDENTITIES",
         "kind": "source",
         "title": "Integral Burau lifts, folded disk coordinates and limiting projections",
-        "scope": "The two four-dimensional form conventions, lift denominator, central scalar residues, sign reflection, folded lifts at orders ten and eighteen, determinant-one trace and coordinate identities, extremal eigenrows of x and nonzero cross terms.",
+        "scope": "The two four-dimensional form conventions, lift denominator, central scalar residues, sign reflection, folded lifts at orders ten and eighteen, determinant-one trace and coordinate identities, extremal eigenrows of x and nonzero cross terms. At order ten the extra reflection, descent constants and reduced groups have the stated identities and sizes. The three specialized lifts, triangle words and detection over 𝔽₁₆ hold.",
         "status": "proved",
         "topic": "meridional-rank",
         "origin": "internal",
@@ -400498,8 +400570,8 @@
         "sources": [
           {
             "path": "jones-unknot/verify_four_braid_salter.py",
-            "sha256": "ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
-            "locator": "check_targets, check_reflection, check_disk and check_limits"
+            "sha256": "57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
+            "locator": "check_targets, check_reflection, check_disk, check_limits, check_order_ten and check_triangle"
           },
           {
             "path": "jones-unknot/verify_four_braid_image.py",
@@ -400512,6 +400584,60 @@
             "locator": "A, B, C, I, t and equal"
           }
         ]
+      },
+      {
+        "id": "JONES-SALTER-ORBIFOLDS",
+        "kind": "source",
+        "title": "Complex hyperbolic monodromy with the fifth point fixed",
+        "scope": "Dlugie v2, Corollary 1.2, Lemmas 4.2–4.5, §5.1 and Remark 5.3 with Thurston Theorem 0.2. At weights (3,3,3,3,4)/8, (2,2,2,2,2)/5 and (4,4,4,4,2)/9 the projective Burau image is finite-volume monodromy. The projective kernel lies in the normal closure of a half twist to power d, a three-strand twist to power j and the boundary twist for (d,j)=(8,8),(10,5),(18,3).",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+            "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+            "locator": "Finite index from the other embeddings, collision angles and capping"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "JONES-SALTER-LATTICES",
+        "kind": "claim",
+        "title": "Integral discreteness and finite index at three orders",
+        "scope": "For d=8,10,18 and t=−exp(2πi/d), the projective integral unitary group for G(t) over ℤ[t] is discrete with finite linear scalar kernel. The four-braid image has finite index both linearly and projectively.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+            "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+            "locator": "Finite index from the other embeddings"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "JONES-SALTER-TRIANGLES",
+        "kind": "source",
+        "title": "Projective three-braid squares at three even orders",
+        "scope": "Funar and Kohno v4, Definition 3.1 and Proposition 3.4 with m=1, k=4,5,9. At t=−exp(2πi/(2k)), X=a² and Y=b² generate the projective triangle group with complete relations X^k=Y^k=(XY)^k=1.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+            "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+            "locator": "The image in the two triangle groups, presentation of the subgroup generated by the two squares"
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
@@ -730979,7 +731105,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_SALTER.md",
-          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
           "locator": "Theorem 1, The two conventions and the integral lift through Powers and double cosets"
         },
         "dependency_coverage": "partial"
@@ -730995,8 +731121,89 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_SALTER.md",
-          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
           "locator": "Theorem 2, Simultaneous approximation with integral Taylor coefficients and Making the approximating matrices free"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-SALTER-LATTICES",
+        "premises": [
+          "JONES-SALTER-ORBIFOLDS",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-SALTER-LATTICES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+          "locator": "Finite index from the other embeddings"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-ORDER-TEN",
+        "premises": [
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-ORDER-TEN",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+          "locator": "Theorem 3, The exact integral image at ten and the integral lift condition"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-SALTER-PRODUCT",
+        "premises": [
+          "JONES-FOUR-BRAID-ORDER-TEN",
+          "JONES-FOUR-BRAID-SALTER",
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-SALTER-TRIANGLES",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SALTER-PRODUCT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+          "locator": "Theorem 4, Two projective comparisons, The image in the two triangle groups and A retraction retaining the exceptional generators"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+        "premises": [
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+          "locator": "Theorem 5, Finite group quotients and the two closures"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-TWELVE-FACTORS",
+        "premises": [
+          "JONES-SALTER-LATTICES",
+          "JONES-SALTER-ORBIFOLDS",
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-SALTER-TRIANGLES",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-TWELVE-FACTORS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+          "locator": "Theorem 6, More factors from deleting a strand"
         },
         "dependency_coverage": "partial"
       },
@@ -964317,10 +964524,20 @@
                 "JONES-BURAU-SPECIALIZED-KERNEL",
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "Finite index from the other embeddings and More factors from deleting a strand",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SALTER-ORBIFOLDS",
+                "JONES-SALTER-LATTICES",
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the generator convention at Lemma 3.2 and monodromy comparison, kernel table for n=4, collision argument and distinguished fifth point at order ten. Checked the two rows at 10 and 18, the collision angles in §5.1 and the scope of the correction in §5.2."
+          "verification_basis": "Read the generator convention at Lemma 3.2 and monodromy comparison, kernel table for n=4, collision argument and distinguished fifth point at order ten. Checked the two rows at 10 and 18, the collision angles in §5.1 and the scope of the correction in §5.2. Checked the three capping and collision cases against Corollary 1.2 and Lemmas 4.2–4.5. At order eight the boundary scalar has order two. Only the projective kernel inclusion from the proof is used there."
         },
         {
           "id": "REF-JONES-FUNAR-KOHNO",
@@ -964329,7 +964546,8 @@
           "citation": "Louis Funar and Toshitake Kohno, arXiv:0907.0568v4, Definition 3.1, Lemma 3.1 and Proposition 3.4, pp. 11–14.",
           "urls": [
             "https://arxiv.org/pdf/0907.0568#page=11",
-            "https://arxiv.org/abs/0907.0568v4"
+            "https://arxiv.org/abs/0907.0568v4",
+            "https://arxiv.org/pdf/0907.0568#page=13"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -964350,10 +964568,20 @@
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "The image in the two triangle groups, Definition 3.1 and Proposition 3.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SALTER-TRIANGLES",
+                "JONES-FOUR-BRAID-SALTER-PRODUCT",
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the projective squared generators and the even-order triangle. The free product for the two conjugate rotations is proved directly."
+          "verification_basis": "Checked the projective squared generators and the even-order triangle. The free product for the two conjugate rotations is proved directly. For the product quotients the complete projective presentation is used with m=1 at k=4,5,9. Checked the triangle fundamental domain argument in Proposition 3.4, without using the linear presentation."
         },
         {
           "id": "REF-JONES-THURSTON-POLYHEDRA",
@@ -964375,10 +964603,43 @@
               "nodes": [
                 "JONES-BURAU-DISCRETE-MONODROMY"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "Finite index from the other embeddings, finite volume and the equal-weight cover",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SALTER-ORBIFOLDS",
+                "JONES-SALTER-LATTICES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the cone angles and the discrete quotient criterion with the equal-point interchange. The local calculation verifies the weights without relying on exhaustiveness of the table."
+          "verification_basis": "Checked the cone angles and the discrete quotient criterion with the equal-point interchange. The local calculation verifies the weights without relying on exhaustiveness of the table. Theorem 0.2 gives finite volume for the three displayed weight systems, inherited by the cover marking the fifth point at order ten."
+        },
+        {
+          "id": "REF-JONES-KOIKE-PENTAGONAL",
+          "title": "On the Family of Pentagonal curves of genus 6 and associated modular forms on the Ball",
+          "title_status": "source_title",
+          "citation": "Kenji Koike, arXiv:math/0009200v1, Theorem 3.1 and §3, pp. 7–9.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0009200#page=7"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "The exact integral image at ten, ordered monodromy and permutation quotient",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-ORDER-TEN"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the congruence and projective permutation statements credited to Yamazaki and Yoshida and the adjacent reflection formulas. The lattice calculation here proves generation and the scalar and linear indices directly."
         },
         {
           "id": "REF-JONES-BRUNAT-MARIN",
@@ -1063178,7 +1063439,7 @@
           "proof_sources": [
             {
               "path": "jones-unknot/FOUR_BRAID_SALTER.md",
-              "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+              "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
               "locator": "Theorems 1 and 2 and their proofs"
             }
           ],
@@ -1063186,6 +1063447,50 @@
           "novelty_limit": "Nonsurjectivity alone follows by combining Lee with the generic faithfulness statement. No worldwide priority claim.",
           "remaining_obligation": "Independent review and replay remain separate. No description of the entire congruence closure is asserted.",
           "inspection_scope": "Compared the target definitions, hypothesis and independent faithfulness statement. Checked the required even-order kernels and triangle conventions. The proof uses the kernel input without generic faithfulness."
+        },
+        {
+          "id": "ANT-JONES-SALTER-PRODUCT",
+          "title": "Five equal weights, triangle presentations and the two closures",
+          "nodes": [
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
+          ],
+          "relation": "classical_method",
+          "references": [
+            {
+              "paper_id": "REF-JONES-DLUGIE-BURAU",
+              "locator": "Corollary 1.2, Lemmas 4.4–4.5, Theorem 1.3, §5.1 and Remark 5.3",
+              "statement": "Monodromy after capping and the orders of the collision meridians. The fifth point stays marked at ten."
+            },
+            {
+              "paper_id": "REF-JONES-THURSTON-POLYHEDRA",
+              "locator": "Theorem 0.2",
+              "statement": "Finite volume and the orbifold criterion for pair collisions."
+            },
+            {
+              "paper_id": "REF-JONES-KOIKE-PENTAGONAL",
+              "locator": "Theorem 3.1(1) and §3",
+              "statement": "The ordered five-point monodromy is a congruence group and the projective permutation quotient is S₅."
+            },
+            {
+              "paper_id": "REF-JONES-FUNAR-KOHNO",
+              "locator": "Definition 3.1 and Proposition 3.4",
+              "statement": "The projective squares have the equilateral triangle presentation for m=1 and k=4,5,9."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
+              "locator": "Theorems 3–6, from Finite index from the other embeddings through More factors from deleting a strand"
+            }
+          ],
+          "application": "Integral descent identifies the exact linear braid subgroup and the condition at t=1 puts every Salter specialization in it. The comparison pair, the retraction preserving the four exceptional generators, normal cores and pure-strand deletions yield the group conclusions.",
+          "novelty_limit": "The five-point arithmetic monodromy and the triangle presentations have classical antecedents. No priority claim or maximal number of virtual factors.",
+          "remaining_obligation": "Specialist review and independent replay remain separate. The argument does not assert profinite closedness of the entire braid image.",
+          "inspection_scope": "Checked the actual angle hypotheses, the marked cover, the full-twist scalar and the projective square conventions. At eight the boundary exponent printed in the linear table differs from the scalar order, so only the projective argument is used."
         },
         {
           "id": "REVIEW-HECKE-DYADIC-ZEROS",
@@ -1247104,17 +1247409,24 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_SALTER.md",
-          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "sha256": "3376d43a7c5b1dc3288a55f5f898b78583cdee06986de53a7cc59076256551c0",
           "role": "proof",
-          "explanation": "Integral lifts and centres, projective comparisons and free subgroups outside the image, with simultaneous free approximants inside it.",
+          "explanation": "Integral targets, comparison and approximation, exact order-ten indices, triangle products, profinite separation and the twelve-factor quotient.",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [
             "JONES-BURAU-SPECIALIZED-KERNEL",
             "JONES-SALTER-IDENTITIES",
-            "JONES-FOUR-BRAID-CONGRUENCE"
+            "JONES-FOUR-BRAID-CONGRUENCE",
+            "JONES-SALTER-ORBIFOLDS",
+            "JONES-SALTER-TRIANGLES"
           ],
           "gaps": [],
           "statements": [
@@ -1247128,6 +1247440,31 @@
               "locator": "Theorem 2.** For any finite list of finite-index ideals of",
               "nodes": [
                 "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+              ]
+            },
+            {
+              "locator": "Theorem 3.** At order ten the braid image has index ten in",
+              "nodes": [
+                "JONES-FOUR-BRAID-ORDER-TEN",
+                "JONES-SALTER-LATTICES"
+              ]
+            },
+            {
+              "locator": "Theorem 4.** Both order-ten comparisons extend to \\(\\mathcal G\\).",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER-PRODUCT"
+              ]
+            },
+            {
+              "locator": "Theorem 5.** For every homomorphism \\(\\psi:\\mathcal F\\to E\\) to",
+              "nodes": [
+                "JONES-FOUR-BRAID-PROFINITE-SEPARATION"
+              ]
+            },
+            {
+              "locator": "Theorem 6.** A finite-index subgroup of \\(\\mathcal G\\) surjects",
+              "nodes": [
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
               ]
             }
           ]
@@ -1247199,13 +1247536,17 @@
         },
         {
           "path": "jones-unknot/verify_four_braid_salter.py",
-          "sha256": "ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "sha256": "57f21614e4f6a2f77b1be2e750461305bee2cdf51390f2efdaaa210b265936bc",
           "role": "evidence",
-          "explanation": "Salter and Lee forms, lift denominator and centre, root vector, even-order disk and trace formulas, and projective limiting data.",
+          "explanation": "Salter and Lee forms, lift denominator and centre, root vector, even-order disk and trace formulas, and projective limiting data. Order-ten integral basis and descent, reduction groups, triangle words and the finite example over 𝔽₁₆.",
           "claims": [
             "JONES-SALTER-IDENTITIES",
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [],
           "gaps": [],

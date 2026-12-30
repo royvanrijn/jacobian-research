@@ -70345,6 +70345,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay with Python 3.12.3 and SymPy 1.14.0. The image, jet and congruence checkers and the new eigenrow and cross term controls passed. The integral jet induction and freeness of the approximants are written arguments.
 
+### JONES-FOUR-BRAID-ORDER-TEN
+
+[Exact order-ten integral and projective Burau indices](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** For t=−exp(2πi/10), the four-braid image in the full unitary group of G(t) over ℤ[t] is the preimage of S₄ modulo 1−t. The linear index is 10 and the projective index is 5. The specialized reduced Salter target equals the specialized braid image.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integral descent and coset proof. Python 3.12.3 and SymPy 1.14.0 checked the basis, fourth reflection, descent constants and reduction groups of orders 24 and 120. The exact indices do not require a monodromy generation theorem.
+
+### JONES-FOUR-BRAID-SALTER-PRODUCT
+
+[The triangle fibre product and a virtual retraction onto the exceptional free group](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** On each four-strand Salter target and its central quotient the two order-ten comparisons have joint image Δ(2,3,10) ×_{S₃} Δ(2,3,10), of index six. The exceptional free group F of rank four is a retract at index 150. An index-3750 subgroup maps onto F × F with F on the second axis and its braids mapping onto the diagonal.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using Dlugie and the projective squared-generator presentation of Funar and Kohno. Checked the common permutation map and both cyclic shift presentations. Exact folded identities replayed with Python 3.12.3 and SymPy 1.14.0.
+
+### JONES-FOUR-BRAID-PROFINITE-SEPARATION
+
+[Finite group separation from braids and a free profinite subgroup in the congruence kernel](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** For each finite quotient of the exceptional F₄, one finite quotient of either Salter target or its central quotient separates every element surviving that test from every braid. The profinite closure is a full free profinite group of rank four disjoint from the braid closure except at 1. Its Laurent congruence image lies in the braid closure. The congruence kernel contains a closed copy of the free profinite group of rank four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by normal cores and compactness using the simultaneous congruence theorem. The four generators are detected together over 𝔽₁₆ after comparison. The all-word assertion uses varying finite quotients. The Salter, image, jet and congruence checkers passed internally.
+
+### JONES-FOUR-BRAID-TWELVE-FACTORS
+
+[A virtual quotient onto twelve nonabelian free factors](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** In both four-strand Salter targets and modulo their centres a finite-index subgroup surjects onto the direct product of twelve copies of F₂. The twelve triangle coordinates use five pure maps at each of orders eight and ten, the order-ten comparison through −1 and the order-eighteen fold. No upper bound on the number of factors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checked the specialized pure lifts, strand deletions, all types of coordinate pairs and the lower central series argument. Order eight uses the projective collision kernel independently of the printed boundary exponent in Dlugie v2. The checker verifies matrix identities, not the group arguments.
+
 ### JONES-FOUR-BRAID-SPAN-SIX
 
 [Detection through plane span six at folded trace minus fourteen](jones-unknot/FOUR_BRAID_SPAN_SIX.md)
@@ -71371,6 +71427,7 @@ Tracked obligations from the catalogue:
 | MRC-THREE-SEED-DIAGRAM-IMPLIES-THREE-BRIDGE | claim | proved / partial | A valid three-seed Wirtinger coloring of any classical knot diagram gives minimum Wirtinger number at most three and hence b(K)<=3. This limited generation method cannot certify a generating triple for a four-bridge counterexample. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Generation certificates and a fixed-tuple lifting failure, Blair–Kjuchukova–Velazquez–Villanueva Theorem 1.3 |
 | JONES-FOUR-BRAID-LARGE-ORDERS | claim | proved / partial | On every finite list of finite local Laurent quotients with ord(−a)≥5, K and [K,[K,K]] have the same perfect image containing the joint reduction of every determinant-one Laurent isometry. | [../unpublished/four-strand-burau/ordinary.tex](../unpublished/four-strand-burau/ordinary.tex): prop:large with lem:ordinary-groups, lem:ordinary-residue and lem:ordinary-additive; [../unpublished/four-strand-burau/main.tex](../unpublished/four-strand-burau/main.tex): Section 5, folding kernel and local tests |
 | JONES-FOUR-BRAID-SMALL-ORDERS | claim | proved / partial | For a determinant-one Laurent isometry H congruent to I modulo ((t²−1)(t²−t+1))² and acting by a translation at i, one word in [K,[K,K]] matches H in every member of any prescribed finite list of finite local quotients at orders ord(−a)≤4. | [../unpublished/four-strand-burau/exceptional.tex](../unpublished/four-strand-burau/exceptional.tex): prop:small with lem:smallP, lem:smallfour and lem:smalltwo; [../unpublished/four-strand-burau/main.tex](../unpublished/four-strand-burau/main.tex): Section 5, folding kernel, local tests and leading coefficients |
+| JONES-SALTER-LATTICES | claim | proved / partial | For d=8,10,18 and t=−exp(2πi/d), the projective integral unitary group for G(t) over ℤ[t] is discrete with finite linear scalar kernel. The four-braid image has finite index both linearly and projectively. | [jones-unknot/FOUR_BRAID_SALTER.md](jones-unknot/FOUR_BRAID_SALTER.md): Finite index from the other embeddings |
 | MRC-FIXED-TUPLE-FINITE-POSITIVE-AND-NEGATIVE-CERTIFICATES | claim | proved / partial | For a fixed tuple in a finitely presented subgroup-separable group, if it generates there are finite original-relator identities for every presentation generator. Otherwise there is a finite quotient in which the tuple has proper image. For a fixed tuple these two certificate types give a terminating decision by enumeration. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Other cone orders and finite-index subgroups, finite certificates on both sides |
 | MRC-HOMOLOGICAL-ORIGINAL-GENERATION-CERTIFICATE | claim | proved / partial | For a finite-volume orientable hyperbolic classical knot group G, any finitely generated noncyclic subgroup H generated by ambient meridians with b1(H;Q)=1 equals G. In particular, for a triple of positive meridians, two identity words certified using only original group relators and with independent exponent-sum vectors, together with a finite quotient witnessing noncommutation, certify H=G. Tameness gives finite index from the homology condition and the finite-index meridional lemma gives equality. The T(4,5;2,2) input is excluded by the separate direct trace certificate. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A homological positive certificate in the hyperbolic case, complete proof and two-identity criterion |
 | MRC-DOUBLE-COVER-DECK-MINUS-IDENTITY-ON-HOMOLOGY | claim | proved / partial | For every classical knot the actual deck involution acts by −1 on H_1 of its double branched cover. When the cover group Π is cyclic or trivial, the deck action is inversion on Π and preserves all SL_2 traces. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): Exact orbifold generation and the deck marking, apply the parity criterion to a full meridional generating set |

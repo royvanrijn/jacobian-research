@@ -86,6 +86,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Finite congruences do not recognize the four-strand Burau image | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE.md) |
 | Infinite index in Salter’s four-strand central quotients | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
 | Free braid subgroups matching all words in finite congruences and integral Taylor coefficients | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
+| Exact order-ten integral and projective Burau indices | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
+| The triangle fibre product and a virtual retraction onto the exceptional free group | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
+| Finite group separation from braids and a free profinite subgroup in the congruence kernel | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
+| A virtual quotient onto twelve nonabelian free factors | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
 | Detection through plane span six at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SPAN_SIX.md) |
 | Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
