@@ -731,3 +731,10 @@ and coefficient extraction in the joint theorem. Beyond the stated
 microscopic supports, the absolute nonsquare estimates no longer
 give the needed saving. The mesoscopic limit does not remove that
 restriction at fixed mean spacing.
+
+For the 431 curve the [Fourier support analysis](HECKE_DYADIC_FOURIER.md)
+supplies (S) from Taylor’s Theorem B, gives an exact criterion at
+positive real shifts, and isolates the signed prime sums at arbitrary
+bandwidth. The sharp obstruction to termwise absolute values for
+each sign is unconditional. Unrestricted microscopic densities remain
+open.

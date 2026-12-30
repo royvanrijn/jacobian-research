@@ -171338,7 +171338,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Analytic rank tail (1), explicit formula (7) and A bound for growing orders"
             }
           ]
@@ -171362,7 +171362,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Analytic Goldfeld moments (2) and the truncation following (7)"
             }
           ]
@@ -171386,7 +171386,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Orthogonal densities (3), (4)–(11) and the closed support argument"
             }
           ]
@@ -171410,7 +171410,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Removing the Dedekind input from the zero estimates, (12)–(13) replacing (10), (7)–(11)"
             }
           ]
@@ -171434,7 +171434,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "A large sieve alternative for growing subsets, (2) and truncation"
             }
           ]
@@ -171458,7 +171458,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Conditioning on Selmer dimensions, (14)–(15) and G(11)–G(15)"
             }
           ]
@@ -171482,8 +171482,80 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Mesoscopic fluctuations, (16) and the cutoff argument"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+          "title": "Exact total Fourier support from real logarithmic derivatives",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k primes in [X,2X], k→∞ and k=X^{o(1)}, separately at either root sign, under (E), orthogonal densities through N at total support B are equivalent to (1) with base ≤exp(−B) for all levels up to N and distinct positive integer offsets βᵢ=i+n aᵢ, aᵢ≥0. B=∞ requires base zero.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Weighted moment limits and inversion of a Cauchy transform in the total frequency. The stronger decay is open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+              "locator": "Real shifts and total support, (1)–(3)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+          "title": "Sharp absolute prime sums for each root sign",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k primes in [X,2X], k→∞ and k=X^{o(1)}, separately at either root sign, unconditionally for each even Schwartz test with compact Fourier support of radius σ>1/2, (7) holds with any fixed ε>0 for all but at most three subset sizes per fixed-length block eventually, hence for density one in growing subpower blocks.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Four offsets of two normalized elementary symmetric recurrences. Vaughan’s mean value estimate, a Gaussian limit and Hasse’s bound leave positive prime weight off small determinants. The lower bound concerns absolute values after subset averaging.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+              "locator": "Absolute prime sums, (7)–(10)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS",
+          "title": "Smooth orthogonal countermodels at the half-support cutoff",
+          "state": "proved",
+          "scope": "For each parity a simple positive-half-line process has all the orthogonal densities for even tests with individual bandwidths ≤1/2 and the prescribed forced multiplicity after reflection and adjoining central copies, yet fails the one-level comparison for every larger support.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "A high-frequency perturbation preserves the projection identity. This is a counterexample to inference from restricted statistics, with no conclusion against the arithmetic conjecture.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+              "locator": "Smooth processes with the same restricted densities"
             }
           ]
         },
@@ -196005,7 +196077,7 @@
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
-        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements.",
+        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally.",
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
@@ -522134,7 +522206,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "Inputs (E) and (7), including Lemma 11.13 for the order bound"
           }
         ],
@@ -522155,7 +522227,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "Inputs (S) and The diagonal and the orthogonal kernels"
           }
         ],
@@ -522176,7 +522248,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "A large sieve alternative for growing subsets, (12)–(13)"
           }
         ]
@@ -522194,7 +522266,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "The diagonal and the orthogonal kernels, comparison following (11)"
           }
         ]
@@ -522212,7 +522284,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "A character average without replacement, local signs at (4)"
           }
         ]
@@ -522229,7 +522301,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "Subset cancellation and (5)–(6)"
           }
         ],
@@ -522247,7 +522319,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "A large sieve alternative for growing subsets, (12)–(13) and growing-order estimate"
           }
         ],
@@ -522265,7 +522337,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "A bound for growing orders, separate power-moment argument"
           }
         ],
@@ -522283,13 +522355,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Status, especially (1) and (7)–(10)"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Audit (6), (7), (10)–(16) and their precise support and normalization, including the separate external inputs."
+        "next_action": "Audit (6), (7), (10)–(16) and their precise support and normalization, including the separate external inputs. Check the shift inversion (1), ratio recovery (4), sign in (8) and transfer determinant for (7)."
       },
       {
         "id": "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
@@ -522303,13 +522380,144 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
             "locator": "Orthogonal densities (3) and Evidence and limits"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Real shifts and total support, (4)–(7) and Status"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "stronger_theorem",
-        "next_action": "Control nonsquares past total support 1/2 without taking absolute values term by term. Beyond support one the Haar moment calculation also changes."
+        "next_action": "Prove the signed prime limit (6) first on 1/2<|u|<1. For all levels use (5), the real shift rate (1) or the bounded ratios (4). The absolute sums in (7) grow exponentially for density one of the subset sizes."
+      },
+      {
+        "id": "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
+        "title": "Existence of a determinantal process for a projection",
+        "scope": "A locally trace class self-adjoint orthogonal projection with the kernels used here defines a determinantal process. Hough–Krishnapur–Peres–Virág, arXiv:math/0503110v2, Theorem 22.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "What the restricted laws cannot determine, projection argument"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-MASON-SNAITH-TWIST-SIGN",
+        "title": "Root number of the coprime fundamental twist",
+        "scope": "For a fundamental discriminant d coprime to the prime conductor M, the twisted root number is W(E)χ_d(−M). Mason–Snaith arXiv:1509.05250v2, (4.32)–(4.38).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Transfer between subset sizes, sign before (8)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+        "title": "Symmetric square for a curve of multiplicative reduction",
+        "scope": "Taylor, Theorem B(2) for the rational curve of conductor 431 with multiplicative reduction there. For m=2 the symmetric power L-function is holomorphic and nonzero at s=2.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Introduction, verification of (S)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SEDUNOVA-VAUGHAN",
+        "title": "A mean over primitive character sums",
+        "scope": "Sedunova, Proposition 1.6, p. 103. For Q≤y^{1/10}, summing the maximal absolute twisted von Mangoldt sum up to y over primitive characters of conductor ≤Q gives O(y log³ y).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Finding primes where the transfer is invertible, proof after (10)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+        "title": "Restricted densities for 431 under elliptic RH alone",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k primes in [X,2X], k→∞ and k=X^{o(1)}, separately at either root sign, under (E) the laws through total Fourier support 1/2 and the weighted moment bounds Z(8) and formula Z(9) hold.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Introduction, Taylor Theorem B and Z(7)–Z(13)"
+          }
+        ],
+        "assessment": "Apply the zero sieve proof with Taylor supplying the fixed symmetric-square input for 431."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-ZERO-RATIOS",
+        "title": "A bounded ratios criterion with a common denominator",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k primes in [X,2X], k→∞ and k=X^{o(1)}, separately at either root sign, under (E), the unrestricted densities at all orders are equivalent to (4) for all finite lists from any countable set of real numerator shifts in (0,1) accumulating there.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "A single denominator shift, (4)"
+          }
+        ],
+        "assessment": "Paired Hadamard product, Bonferroni bounds and reconstruction of a random finite measure. No ratios conjecture assumed."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+        "title": "Distinct prime sums at unrestricted bandwidth",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k primes in [X,2X], k→∞ and k=X^{o(1)}, separately at either root sign, under (E), all unrestricted orthogonal densities are equivalent to the distinct-prime limits (5) for arbitrary finite bandwidths. At level one the required prime main term is (6).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+            "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+            "locator": "Distinct primes, (5)–(6)"
+          }
+        ],
+        "assessment": "Remove all repeated primes by taking a formal logarithm and using fixed-order moment bounds even outside the proven support."
       },
       {
         "id": "SRC-HECKE-SEL-RELATIVE-ORTHOGONALITY",
@@ -887351,7 +887559,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Subset cancellation and (5)–(6)"
         },
         "assessment": "The coefficient bound is elementary. The cell bias uses bounded-degree Chebotarev with log discriminant O(k log X).",
@@ -887370,7 +887578,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Analytic rank tail (1), explicit formula (7) and A bound for growing orders"
         },
         "assessment": "Use the exact nonsquare bound before summing a moment of order proportional to the tail threshold. No symmetric square or rank converse required."
@@ -887386,7 +887594,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Analytic Goldfeld moments (2) and the truncation following (7)"
         },
         "assessment": "Truncate with (1) before taking the rank limit. The exponential transform converges locally uniformly."
@@ -887405,7 +887613,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Orthogonal densities (3), (4)–(11) and the closed support argument"
         },
         "assessment": "Both signs and conductor scales. Transfer paired mixed moments to orthogonal trace moments, then invert on set partitions. No unrestricted microscopic limit."
@@ -887421,7 +887629,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "A large sieve alternative for growing subsets, (12)–(13) and growing-order estimate"
         },
         "assessment": "Repeated prime products require the square-pair norm. Keep the sieve exponent fixed."
@@ -887440,7 +887648,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Removing the Dedekind input from the zero estimates, (12)–(13) replacing (10), (7)–(11)"
         },
         "assessment": "Average over squarefree kernels with two large sieves. This proof has no direct Dedekind ERH premise."
@@ -887456,7 +887664,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "A large sieve alternative for growing subsets, (2) and truncation"
         },
         "assessment": "The separate subpower Selmer proof and the weaker tail suffice without a direct Dedekind ERH input."
@@ -887472,7 +887680,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "A bound for growing orders, separate power-moment argument"
         },
         "assessment": "Only this alternative route imports rank equality in high corank.",
@@ -887493,7 +887701,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Conditioning on Selmer dimensions, (14)–(15) and G(11)–G(15)"
         },
         "assessment": "Square with the analytic weights in place, then use coefficient extraction only on the last bundle. Rank and Sha interpretations additionally require the pointwise converse."
@@ -887509,10 +887717,111 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "locator": "Mesoscopic fluctuations, (16) and the cutoff argument"
         },
         "assessment": "Center by the individual log conductor. Every fixed product has total microscopic bandwidth tending to zero."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+        "premises": [
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+          "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+          "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+          "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "Introduction, Taylor Theorem B and Z(7)–Z(13)"
+        },
+        "assessment": "Apply the zero sieve proof with Taylor supplying the fixed symmetric-square input for 431."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+          "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "Real shifts and total support, (1)–(3)"
+        },
+        "assessment": "Weighted moment limits and inversion of a Cauchy transform in the total frequency. The stronger decay is open."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-RATIOS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+          "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-RATIOS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "A single denominator shift, (4)"
+        },
+        "assessment": "Paired Hadamard product, Bonferroni bounds and reconstruction of a random finite measure. No ratios conjecture assumed."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+          "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "Distinct primes, (5)–(6)"
+        },
+        "assessment": "Remove all repeated primes by taking a formal logarithm and using fixed-order moment bounds even outside the proven support."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+        "premises": [
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "EXT-ARITH-SEDUNOVA-VAUGHAN",
+          "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+          "EXT-ARITH-MASON-SNAITH-TWIST-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "Absolute prime sums, (7)–(10)"
+        },
+        "assessment": "Four offsets of two normalized elementary symmetric recurrences. Vaughan’s mean value estimate, a Gaussian limit and Hasse’s bound leave positive prime weight off small determinants. The lower bound concerns absolute values after subset averaging."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS",
+        "premises": [
+          "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "locator": "Smooth processes with the same restricted densities"
+        },
+        "assessment": "A high-frequency perturbation preserves the projection identity. This is a counterexample to inference from restricted statistics, with no conclusion against the arithmetic conjecture."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
@@ -940619,6 +940928,15 @@
                 "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
                 "ARITH-HECKE-DYADIC-ZERO-SIEVE",
                 "ARITH-HECKE-DYADIC-SIEVE-TAIL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Corollary 2, p. 238, square-pair norm for sign-restricted products",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
               ]
             }
           ],
@@ -1045750,6 +1046068,148 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+          "title": "Automorphy for some l-adic lifts of automorphic mod l Galois representations. II",
+          "citation": "R. Taylor, Publ. Math. IHÉS 108 (2008), author PDF.",
+          "urls": [
+            "https://virtualmath1.stanford.edu/~rltaylor/twugkfin.pdf#page=3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Theorem B(2), m=2 over the rationals",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+                "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SEDUNOVA-VAUGHAN",
+          "title": "A partial Bombieri–Vinogradov theorem with explicit constants",
+          "citation": "A. Sedunova, Publications mathématiques de Besançon (2018), 101–110.",
+          "urls": [
+            "https://www.numdam.org/item/10.5802/pmb.24.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Proposition 1.6, p. 103, with Q≤y^{1/10}",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SEDUNOVA-VAUGHAN",
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HKPV-DETERMINANTAL-PROCESSES",
+          "title": "Determinantal processes and independence",
+          "citation": "J. B. Hough, M. Krishnapur, Y. Peres and B. Virág, Probability Surveys 3 (2006), arXiv:math/0503110v2.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0503110v2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Theorem 22, locally trace class self-adjoint projections",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
+                "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+                "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MASON-SNAITH-DENSITIES",
+          "title": "Orthogonal and symplectic n-level densities",
+          "citation": "A. M. Mason and N. C. Snaith, arXiv:1509.05250v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1509.05250v2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "(4.32)–(4.38) for the coprime fundamental twist sign",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MASON-SNAITH-TWIST-SIGN",
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Conjecture 5.1 and Theorem 5.11, full even family",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+                "ARITH-HECKE-DYADIC-ZERO-RATIOS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FIORILLI-PARKS-SODERGREN-LOW-ZEROS",
+          "title": "Low-lying zeros of elliptic curve L-functions: beyond the Ratios Conjecture",
+          "citation": "D. Fiorilli, J. Parks and A. Södergren, arXiv:1405.5110v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1405.5110v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Theorem 1.10 and Lemmas 4.1–4.2, smooth squarefree average",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+                "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LAGARIAS-RODGERS-MIMICRY",
+          "title": "Band-limited mimicry of point processes by point processes supported on a lattice",
+          "citation": "J. C. Lagarias and B. Rodgers, arXiv:1907.03391v3.",
+          "urls": [
+            "https://arxiv.org/pdf/1907.03391v3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the indicated statements and checked scope of application. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "locator": "Theorem 1.8(i), lattice mimicry for the sine kernel",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1058460,8 +1058920,47 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
               "locator": "Inputs and comparison, (7) and (10)–(13)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-DYADIC-FOURIER",
+          "title": "Support in the interval twist family",
+          "nodes": [
+            "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+            "ARITH-HECKE-DYADIC-ZERO-RATIOS",
+            "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+            "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS"
+          ],
+          "relation": "classical_method",
+          "application": "Use coprime twist signs, compare real shifts with complex ratios, and perturb each parity projection with a high-frequency multiplier.",
+          "novelty_limit": "The complete squarefree average and the conjectural ratios formula give no estimate for the signed prime sums here. No priority claim.",
+          "remaining_obligation": "Establish (6) beyond half support and (5) at all orders, or the real shift estimate (1) with base zero. Review transfer of adjacent subset sizes.",
+          "inspection_scope": "Checked the squarefree inversion, the sign identity, the family and assumptions in the ratios argument, and the lattice sine mimicry bandwidth.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-FIORILLI-PARKS-SODERGREN-LOW-ZEROS",
+              "locator": "Theorem 1.10 and Lemmas 4.1–4.2",
+              "statement": "Under RH and elliptic curve RH, one-level support below one for a smooth squarefree average."
+            },
+            {
+              "paper_id": "REF-ARITH-MASON-SNAITH-DENSITIES",
+              "locator": "(4.38), Conjecture 5.1 and Theorem 5.11",
+              "statement": "Coprime twist sign and a separate ratios conjecture for a density formula on positive fundamental discriminants with even sign."
+            },
+            {
+              "paper_id": "REF-ARITH-LAGARIAS-RODGERS-MIMICRY",
+              "locator": "Theorem 1.8(i)",
+              "statement": "Lattice mimicry of the translation-invariant sine process through bandwidth 1/a−1 for spacing a≤1."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+              "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+              "locator": "Comparison with previous work, (1)–(10) and the smooth processes"
             }
           ]
         }
@@ -1086227,7 +1086726,7 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
-          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
@@ -1086333,6 +1086832,87 @@
               "title": "Corollary (Mesoscopic fluctuations).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-MESOSCOPIC"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_FOURIER.md",
+          "sha256": "5233f25f20fc3737e45be10cafd486af421b193b4677694786169f0b958089ae",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+            "ARITH-HECKE-DYADIC-ZERO-RATIOS",
+            "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+            "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS",
+            "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+            "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+            "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+            "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+            "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+            "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
+            "EXT-ARITH-SEDUNOVA-VAUGHAN",
+            "EXT-ARITH-MASON-SNAITH-TWIST-SIGN"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+          ],
+          "explanation": "Real shifts, ratios and distinct primes characterize the missing estimates. The absolute-value obstruction and the smooth countermodels leave the arithmetic target open.",
+          "statements": [
+            {
+              "locator": "Theorem (Real shifts and total support).",
+              "kind": "theorem",
+              "line": 94,
+              "title": "Theorem (Real shifts and total support).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A single denominator shift).",
+              "kind": "corollary",
+              "line": 218,
+              "title": "Corollary (A single denominator shift).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-RATIOS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Distinct primes).",
+              "kind": "proposition",
+              "line": 289,
+              "title": "Proposition (Distinct primes).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Absolute prime sums).",
+              "kind": "theorem",
+              "line": 338,
+              "title": "Theorem (Absolute prime sums).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Smooth processes with the same restricted densities).",
+              "kind": "proposition",
+              "line": 533,
+              "title": "Proposition (Smooth processes with the same restricted densities).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS"
               ],
               "mapping_kind": "exact-statement"
             }
