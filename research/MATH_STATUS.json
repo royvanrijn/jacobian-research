@@ -190157,6 +190157,70 @@
           "verification_note": "Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion."
         },
         {
+          "id": "ARITH-NL-PRIMITIVE-PERIOD",
+          "title": "Primitive elliptic periods on the rank-one boundary",
+          "state": "proved",
+          "scope": "Over C at level one, g ≥ 5, h=g−1, the rank-one pullback of Z_{g,d} is the image of C_{h,d}=P_{h,d}−(d/h)Θπ*Z_{h,d} for d>0. A compact test killing the theta ideal evaluates it at −2 times the z^(2g−4) period of T_d f for any cusp form f of weight 2g. In genus nine a Manin polynomial has value 1 on the primitive product on X₈.",
+          "canonical_source": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "checker": "arithmetic/check_primitive_elliptic_periods.py",
+          "artifact_hash": "sha256:5054d41dd9ba0c4318a3ea086751704a8f36ca29623b3378177268987703d6a8",
+          "evidence": [
+            "arithmetic/check_primitive_elliptic_periods.py",
+            "arithmetic/check_even_genus_periods.py",
+            "arithmetic/check_genus_eight_period.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+              "locator": "N1–N2, (1)–(16) and the genus-nine polynomial"
+            }
+          ],
+          "verification_note": "Internal written proof. CPython 3.12.3 checked three Manin inputs through degree eight, a mixed normal determinant at 17 slopes, isotropy and negative controls. These finite checks do not prove the geometric comparison.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_even_genus_periods.py",
+              "sha256": "649e4a57e49e59d50ad4fc6cf19c63bc98169fc79b34310e67bfb99bda9bf2ea",
+              "locator": "coefficient, edges, manin and require"
+            },
+            {
+              "path": "arithmetic/check_genus_eight_period.py",
+              "sha256": "0900258ceca4ec0c7e66bf713f203f8700b0b6c61f512c2d955c37ea137d8633",
+              "locator": "S, U, congruence, determinant, multiply and transpose"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-NL-DIMENSION",
+          "title": "Elliptic Noether–Lefschetz dimension in every genus",
+          "state": "proved",
+          "scope": "For every g ≥ 2 the rational level-one weight-2g modular dual maps isomorphically to the span of all degree-d elliptic homomorphism classes including Z₀ in H^(2g−2)(A_g,Q). For g ≥ 5 the primitive restriction realizes the full cusp dual. The first dim M_{2g} coefficients form a basis. This gives the dimension in García–Greer–Iribar López Conjecture 2.",
+          "canonical_source": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+              "locator": "N3, The full rank argument, (16)–(17)"
+            }
+          ],
+          "verification_note": "Internal proof using cohomological modularity and the top Hodge pairing. The Euler product is absolutely convergent at 2g−3 for g ≥ 5. No central-value assumption, Chow modularity, Torelli conclusion or external review."
+        },
+        {
           "id": "ARITH-MAEDA-PERIOD-ORDERS",
           "title": "Signed twist ratios generate the odd Hecke order at two",
           "state": "proved",
@@ -197720,6 +197784,12 @@
           "source": "arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md"
         },
         {
+          "node": "VERIFY-ARITH-NL-PRIMITIVE-PERIOD",
+          "kind": "verification",
+          "question": "Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.",
+          "source": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md"
+        },
+        {
           "node": "GAP-ARITH-MAEDA-ONE-ORBIT",
           "kind": "mathematical",
           "question": "Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?",
@@ -198273,6 +198343,7 @@
         }
       ],
       "scope_notes": [
+        "The primitive elliptic period detects the genus-nine product modulo the rank-one normal class and yields the full level-one Noether–Lefschetz dimension for every g ≥ 2 in ordinary cohomology. The proof uses cohomological modularity. Independent mathematical review remains open.",
         "For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.",
         "Companion preprints published on Hexagon on 2026-11-19: Pointwise Correlations of Quadratic Form Values and Splitting Semigroups (hexagon:2611.00672v1) and Exact Sumsets of Primitive Quadratic Norms (hexagon:2611.00673v1), with current editions in results/ and verified public deposits preserved under published/. The flagship contains CK/Smilansky ordinary fixed-shift asymptotics, shared arithmetic-model comparison, subgroup/coset sums, independent classical genus comparison and explicit primitive-form leading terms for fixed discriminants in one common quadratic field. The exact companion independently classifies all four discriminants -3,-7,-8,-11 with its existing certificates. Its proof does not depend on the flagship or the recent zero-free/graph inputs. Reciprocal companion citations express context rather than a proof implication. Public deposit does not establish external mathematical review, independent replay, formal verification or historical priority; the reserved Zenodo DOIs remain separately scoped until their public records are verified.",
         "For every fixed imaginary quadratic order, with arbitrary class group, primitive principal norm self-sums contain every sufficiently large pair-primitive locally admissible target. The local set is periodic with an explicit conductor-sensitive modulus; PL3All gives a closed table for every maximal order. Within fixed genera, finer class data leave the full leading coordinate convolution unchanged, with O_epsilon(N^(4/5+epsilon)) difference. This is an explicit consequence of the existing quaternary theorem. This coordinate-count route supplies no numerical general cutoff or unweighted leading constant. The separate value-correlation source records the latter conclusion using its stated analytic imports.",
@@ -199137,6 +199208,8 @@
         "GOAL-ARITH-OBERDIECK-WEIGHT-36",
         "VERIFY-ARITH-OBERDIECK",
         "VERIFY-ARITH-EVEN-NL-PERIOD",
+        "GOAL-ARITH-ODD-NL-DIMENSION",
+        "VERIFY-ARITH-NL-PRIMITIVE-PERIOD",
         "GAP-ARITH-MAEDA-ONE-ORBIT",
         "VERIFY-ARITH-MAEDA-PERIOD-ORDERS",
         "VERIFY-ARITH-MAEDA-PERIOD-FIBRES",
@@ -576629,6 +576702,99 @@
         "next_action": "Reconstruct the transverse pullback on neat level for imprimitive data, check the sign quotient at elliptic points and replay the exact arithmetic."
       },
       {
+        "id": "SRC-ARITH-NL-RANK-ONE",
+        "title": "Elliptic maps on the rank-one link",
+        "scope": "At h=g−1 ≥ 2 and d>0 the two branches on the oriented rank-one link give P_{h,d} and m copies of the ℓ-torsion locus for mℓ=d. Only the primitive part (1) remains after the circle pullback. This pullback is injective on the V(1,1) summand.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "locator": "N1, (4)–(7), metric bound, lift criterion and contraction"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-NL-PRIMITIVE-CURRENT",
+        "title": "Compact period with primitive fibre coefficient",
+        "scope": "For h=g−1 ≥ 4, every degree-2g−2 Manin polynomial defines a closed height-independent current on A_h with exterior-square coefficients, annihilating the polarization line.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "locator": "A compact current on the rank-two parabolic, (8)–(12)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-NL-PRIMITIVE-WALLS",
+        "title": "Marked elliptic lattices in a rank-two cusp",
+        "scope": "In (8) at fixed d>0 and sufficiently large height on compact lifts, for g ≥ 5 the signed contracted wall density for each label modulo sign is (14), also for imprimitive generators.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "locator": "Elliptic lattices and the signed wall, (13)–(14)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GOAL-ARITH-ODD-NL-DIMENSION",
+        "title": "Odd-genus elliptic Noether–Lefschetz dimension",
+        "scope": "For every odd g ≥ 3 the rational span of the level-one elliptic homomorphism coefficients including the constant in H^(2g−2)(A_g,Q) has dimension dim M_{2g}.",
+        "topic": "arithmetic",
+        "kind": "goal",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "locator": "N3, odd genera, including the zero cusp spaces in genera 3, 5 and 7"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal"
+      },
+      {
+        "id": "VERIFY-ARITH-NL-PRIMITIVE-PERIOD",
+        "title": "Review of primitive elliptic periods and the all-genus dimension",
+        "scope": "Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "locator": "Evidence and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct the normal orientation and all-degree lattice count on marked charts and compare the induced primitive period with the Hecke series at 2g−3."
+      },
+      {
         "id": "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
         "title": "Intersection cohomology with symplectic coefficients in low weights",
         "scope": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
@@ -888517,6 +888683,52 @@
         }
       },
       {
+        "id": "RULE-ARITH-NL-PRIMITIVE-PERIOD",
+        "premises": [
+          "SRC-ARITH-NL-RANK-ONE",
+          "SRC-ARITH-NL-PRIMITIVE-CURRENT",
+          "SRC-ARITH-NL-PRIMITIVE-WALLS"
+        ],
+        "conclusion": "ARITH-NL-PRIMITIVE-PERIOD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "locator": "N1–N2, (12)–(16), coefficient Gysin, labelled unfolding and substitution"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-DIMENSION",
+        "premises": [
+          "ARITH-NL-PRIMITIVE-PERIOD",
+          "EXT-ARITH-G8-MODULARITY",
+          "EXT-ARITH-HODGE-CMOP"
+        ],
+        "conclusion": "ARITH-NL-DIMENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "locator": "N3, (16)–(17), invertible Hecke series, primitive restriction, top Hodge pairing and the low genera"
+        }
+      },
+      {
+        "id": "RULE-GOAL-ARITH-ODD-NL-DIMENSION",
+        "premises": [
+          "ARITH-NL-DIMENSION"
+        ],
+        "conclusion": "GOAL-ARITH-ODD-NL-DIMENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "locator": "N3 restricted to odd g ≥ 3"
+        }
+      },
+      {
         "id": "RULE-ARITH-MAEDA-TWIST-FUNCTIONALS",
         "premises": [
           "ARITH-EVEN-NL-PERIOD",
@@ -1050900,6 +1051112,15 @@
               "nodes": [
                 "EXT-ARITH-HODGE-CMOP"
               ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N3, Theorem 3 and §3.2, (19) and the top Hodge integral",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HODGE-CMOP",
+                "ARITH-NL-DIMENSION"
+              ]
             }
           ]
         },
@@ -1051191,7 +1051412,9 @@
           "title": "Symplectic Noether–Lefschetz modularity",
           "citation": "L. García, F. Greer and A. Iribar López, arXiv:2611.37860v1, Theorem A, Conjecture 2, §§3–4 and Theorem D.",
           "urls": [
-            "https://arxiv.org/pdf/2611.37860"
+            "https://arxiv.org/pdf/2611.37860",
+            "https://arxiv.org/pdf/2611.37860#page=3",
+            "https://arxiv.org/pdf/2611.37860#page=16"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1051262,6 +1051485,37 @@
               "role": "context",
               "nodes": [
                 "ARITH-LEHMER-SHELLS"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N3, Theorem A, (2), pushforward of (25) and Conjecture 2 at all g ≥ 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY",
+                "ARITH-NL-DIMENSION",
+                "GOAL-ARITH-ODD-NL-DIMENSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NL-RANK-ONE-NORMAL",
+          "title": "Some intersection numbers of divisors on toroidal compactifications of A_g",
+          "citation": "C. Erdenberger, S. Grushevsky and K. Hulek, arXiv:0707.1274v1, (8).",
+          "urls": [
+            "https://arxiv.org/pdf/0707.1274#page=5"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Equation (8) uses the symmetric rigidified theta on the universal family. The link quotient in N1 also follows from the displayed connection.",
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N1, comparison of the rank-one connection with (8)",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-NL-RANK-ONE"
               ]
             }
           ]
@@ -1054119,7 +1054373,8 @@
           "title": "The low degree cohomology of compactifications of A_g",
           "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4.",
           "urls": [
-            "https://arxiv.org/pdf/2601.05888"
+            "https://arxiv.org/pdf/2601.05888",
+            "https://arxiv.org/pdf/2601.05888#page=13"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1054132,6 +1054387,14 @@
               "nodes": [
                 "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
                 "ARITH-UNIVERSAL-PRODUCT-WEIGHTS"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "Statements, Table 3, the Δ₁₇ rows in genera eight and nine",
+              "role": "context",
+              "nodes": [
+                "ARITH-NL-PRIMITIVE-PERIOD"
               ]
             }
           ]
@@ -1054254,6 +1054517,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HOMOMORPHISM-THETA-PERIOD"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "Statements, comparison with §§3–4, capping at elliptic cusps",
+              "role": "context",
+              "nodes": [
+                "ARITH-NL-PRIMITIVE-PERIOD"
               ]
             }
           ]
@@ -1071885,6 +1072156,50 @@
               "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
               "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
               "locator": "Lattice projection (1)–(4)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-PRIMITIVE-ELLIPTIC-PERIODS",
+          "title": "Rank-one restriction and elliptic Noether–Lefschetz modularity",
+          "nodes": [
+            "SRC-ARITH-NL-RANK-ONE",
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "GOAL-ARITH-ODD-NL-DIMENSION"
+          ],
+          "relation": "classical_method",
+          "application": "Use the normal class to isolate the primitive kernel coefficient and cohomological modularity to bound the rank. Evaluate this coefficient by a rank-two parabolic period.",
+          "novelty_limit": "The cited modularity theorem gives the upper bound. The intersection cohomology table alone does not detect an ordinary product cycle. No priority claim.",
+          "remaining_obligation": "Audit both marked pullbacks and the comparison of the compact current with the Hecke series.",
+          "inspection_scope": "Compared the constant and all-homomorphism convention, the full coefficient map, the genus-eight and genus-nine rows, the rank-one normalization and the scope of the cap construction.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-G8-MODULARITY",
+              "locator": "Theorem A, (2), §3, (25), Lemma 4.1 and Corollary 4.5",
+              "statement": "At g ≥ 2 the cohomological series including the constant has weight 2g. The cusp kernel is Hecke invariant."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-RANK-ONE-NORMAL",
+              "locator": "Equation (8), p. 5",
+              "statement": "The boundary divisor pulls back to −2Θ on the universal family with rigidified polarization."
+            },
+            {
+              "paper_id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
+              "locator": "Theorem 2.4 and Table 3, p. 13",
+              "statement": "The Δ₁₇[2] rows include a Tate term of weight 16 for (8,(1,1)) and (9,0)."
+            },
+            {
+              "paper_id": "REF-ARITH-GW-YAO",
+              "locator": "§§3–4, Lemmas 3.4 and 4.4",
+              "statement": "The capping construction gives the modularity test in an orthogonal quotient."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+              "locator": "N1–N3, (4)–(17)"
             }
           ]
         }
@@ -1437090,6 +1437405,75 @@
           ],
           "statements": [],
           "explanation": "Exact Manin, Fourier and mixed normal determinant controls, including the genus-14 matrix and imprimitive test. Uses the pinned N8.1 matrix utilities."
+        },
+        {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-NL-RANK-ONE",
+            "SRC-ARITH-NL-PRIMITIVE-CURRENT",
+            "SRC-ARITH-NL-PRIMITIVE-WALLS",
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "GOAL-ARITH-ODD-NL-DIMENSION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-HODGE-CMOP"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition N1 (Rank-one restriction).",
+              "kind": "proposition",
+              "line": 40,
+              "title": "Proposition N1 (Rank-one restriction).",
+              "nodes": [
+                "SRC-ARITH-NL-RANK-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem N2 (Primitive period).",
+              "kind": "theorem",
+              "line": 51,
+              "title": "Theorem N2 (Primitive period).",
+              "nodes": [
+                "ARITH-NL-PRIMITIVE-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem N3 (Every genus).",
+              "kind": "theorem",
+              "line": 63,
+              "title": "Theorem N3 (Every genus).",
+              "nodes": [
+                "ARITH-NL-DIMENSION",
+                "GOAL-ARITH-ODD-NL-DIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rank-one restriction, primitive period, genus-nine witness and full Hecke rank for the elliptic Noether–Lefschetz conjecture."
+        },
+        {
+          "path": "arithmetic/check_primitive_elliptic_periods.py",
+          "sha256": "5054d41dd9ba0c4318a3ea086751704a8f36ca29623b3378177268987703d6a8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "SRC-ARITH-NL-PRIMITIVE-WALLS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Rational Manin, Fourier and signed determinant checks for the primitive period. Uses the pinned Manin and matrix utilities."
         },
         {
           "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",

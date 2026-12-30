@@ -72051,7 +72051,9 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 470 open; 107 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 471 open; 108 proved / discharged.
+
+**Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class and yields the full level-one Noether–Lefschetz dimension for every g ≥ 2 in ordinary cohomology. The proof uses cohomological modularity. Independent mathematical review remains open.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -126955,6 +126957,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the imported preprint theorems of García–Greer–Iribar López and Jin. No Maeda hypothesis, Chow modularity, odd-genus or Torelli conclusion.
 
+### ARITH-NL-PRIMITIVE-PERIOD
+
+[Primitive elliptic periods on the rank-one boundary](arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** Over C at level one, g ≥ 5, h=g−1, the rank-one pullback of Z_{g,d} is the image of C_{h,d}=P_{h,d}−(d/h)Θπ*Z_{h,d} for d>0. A compact test killing the theta ideal evaluates it at −2 times the z^(2g−4) period of T_d f for any cusp form f of weight 2g. In genus nine a Manin polynomial has value 1 on the primitive product on X₈.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. CPython 3.12.3 checked three Manin inputs through degree eight, a mixed normal determinant at 17 slopes, isotropy and negative controls. These finite checks do not prove the geometric comparison.
+
+### ARITH-NL-DIMENSION
+
+[Elliptic Noether–Lefschetz dimension in every genus](arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md)
+
+**Exact scope:** For every g ≥ 2 the rational level-one weight-2g modular dual maps isomorphically to the span of all degree-d elliptic homomorphism classes including Z₀ in H^(2g−2)(A_g,Q). For g ≥ 5 the primitive restriction realizes the full cusp dual. The first dim M_{2g} coefficients form a basis. This gives the dimension in García–Greer–Iribar López Conjecture 2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using cohomological modularity and the top Hodge pairing. The Euler product is absolutely convergent at 2g−3 for g ≥ 5. No central-value assumption, Chow modularity, Torelli conclusion or external review.
+
 ### ARITH-MAEDA-PERIOD-ORDERS
 
 [Signed twist ratios generate the odd Hecke order at two](arithmetic/MAEDA_PERIOD_ORDERS.md)
@@ -133075,6 +133105,8 @@ Tracked obligations from the catalogue:
 - **GOAL-ARITH-OBERDIECK-WEIGHT-36** (mathematical; proved / discharged): The tautologically projected genus-three quotient series on complex A₆ in Oberdieck’s convention (3.1), including degree zero, is a holomorphic modular form of weight 36 for SL₂(Z).
 - **VERIFY-ARITH-OBERDIECK** (verification; open): Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.
 - **VERIFY-ARITH-EVEN-NL-PERIOD** (verification; open): Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.
+- **GOAL-ARITH-ODD-NL-DIMENSION** (mathematical; proved / discharged): For every odd g ≥ 3 the rational span of the level-one elliptic homomorphism coefficients including the constant in H^(2g−2)(A_g,Q) has dimension dim M_{2g}.
+- **VERIFY-ARITH-NL-PRIMITIVE-PERIOD** (verification; open): Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.
 - **GAP-ARITH-MAEDA-ONE-ORBIT** (mathematical; open): Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?
 - **VERIFY-ARITH-MAEDA-PERIOD-ORDERS** (verification; open): Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.
 - **VERIFY-ARITH-MAEDA-PERIOD-FIBRES** (verification; open): Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.
@@ -133466,6 +133498,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-COMPACT-DELTA — verification; open.** [Independently review D1–D5, especially the fixed-curve restrictions and the conversion of Pixton coefficients to descendant integrals.](arithmetic/COMPACT_TYPE_DELTA.md)
 - **VERIFY-ARITH-OBERDIECK — verification; open.** [Independently audit the surface family and Torelli comparisons, discriminants 12 and 49, the HT zero frequency and uniform localization estimate, the compact Hodge test and both counts of (15). Replay the Fourier and Hermite tests.](arithmetic/OBERDIECK_GENUS_THREE.md)
 - **VERIFY-ARITH-EVEN-NL-PERIOD — verification; open.** [Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.](arithmetic/EVEN_GENUS_ELLIPTIC_PERIODS.md)
+- **VERIFY-ARITH-NL-PRIMITIVE-PERIOD — verification; open.** [Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.](arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md)
 - **GAP-ARITH-MAEDA-ONE-ORBIT — mathematical; open.** [Do all normalized level-one cusp eigenforms of each weight k divisible by four with d>0 form one Galois orbit? Equivalently, does the global trace lattice always satisfy the exclusion in (9)?](arithmetic/MAEDA_PERIOD_ORDERS.md)
 - **VERIFY-ARITH-MAEDA-PERIOD-ORDERS — verification; open.** [Independently audit M1–M5, including the twist normalization, saturation at two, binary recursion, trace dual and the scope of local approximation. Replay the weight-24 and leading determinant controls.](arithmetic/MAEDA_PERIOD_ORDERS.md)
 - **VERIFY-ARITH-MAEDA-PERIOD-FIBRES — verification; open.** [Independently audit M7–M10 and replay the 32 partitions and two small twist ranks.](arithmetic/MAEDA_PERIOD_FIBRES.md)
