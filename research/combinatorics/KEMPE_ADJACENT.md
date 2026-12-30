@@ -350,48 +350,23 @@ single cut. This argument would close the direct three-cut goal
 without requiring a marked alternating cycle. It uses no cyclic
 implication from the known colouring theorem.
 
-A sharper working conjecture asks this for the exterior class of
-**every** transfer on the two edge types. First try to falsify that
-strengthening. A negative certificate must close the entire exterior
-class under all switches and reject both lists at every member in
-the sense of distinct representatives. Failure of a fixed search
-depth, of transfers alone, or of a starting class on \(G-v\) is
-insufficient. If the strengthening fails, retain the choice of
-class. For instance, different smaller planar caps in the hole
-may force different supports. Their witnesses need not belong to
-the same class.
+The stronger assertion for **every** transfer is
+[false at both edge types](KEMPE_CHOICE.md), even with the separator
+conditions and four-colourable contractions. At a fixed pentagon
+a single trapped class can fail simultaneously at its two low
+neighbours. In the examples the same edges also support successful
+classes. The [signed equations](KEMPE_SIGNED.md) imply even word
+counts and a lower bound of 104 on a bad heptagon class containing
+a transfer. The 72 bound above concerns the hexagon.
 
-The next proof steps have different tests.
-
-1. **Hexagon.** At X retain the three numbers \(m_h\) of interior
-   components in the two palettes for direction \(h\) together on
-   each extension. For fixed \(h\) these extensions partition into
-   cubes of size \(2^{m_h}\) by flipping arbitrary interior components.
-   They preserve the pairing and \(m_h\). Refine each support variable
-   by this integer and match the three distributions at the same
-   word. At a lift with distinct path ends, \(J=8+\sum_h m_h\)
-   by the argument above, valid at every size. Use the parity counts
-   at each apex and the fixed-apex interior switches. Test \(k=4\)
-   first. A feasible table is a warning that more information about
-   individual switches is needed. A proof must rule out all scales
-   or force an escape in some other class. The triangle argument
-   alone does not extend to an arbitrary number of vertices.
-2. **Heptagon.** Begin with the fourteen shared patterns and
-   \(b+d=2\). Keep the pentagon parity on the \(W\)-side and impose
-   [parity after exposing a triangle](PAIRING_DYADIC.md#parity-within-a-trapped-class)
-   separately on each class on the six-sided \(V\)-side, under the
-   short-separator hypotheses. The test is whether the same interior
-   component data can support both lifts. Allow both choices of an
-   inserted colour whenever a list has size two. An argument for all
-   even \(b+d>0\) is required.
-3. **Choice across edges.** If individual classes survive, count them
-   at the actual rank-four witnesses. For fixed \(v\), a whole class
-   on \(G-v\) restricts into one exterior class for each neighbour
-   \(w\). Its five contributions to the incidence graph cannot be
-   assigned independently. Look for an incompatibility of these
-   restrictions around a common pentagon. A contradiction for every
-   system arising under minimality suffices. Separate numerical
-   solutions for the five spokes would leave this step open.
+The open issue is how to use the **whole collection** of contraction
+colourings. In a least counterexample every deletion class would
+be trapped and every exterior class bad. Each deletion class at
+a five-vertex restricts into one exterior class per neighbour, and
+its five contributions to the incidence graph cannot be assigned
+independently. A useful test for an argument here is whether it
+uses failure at all classes, since failure at a prescribed class
+survives the restrictions proved so far.
 
 ## Replay
 

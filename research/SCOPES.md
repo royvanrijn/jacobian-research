@@ -132942,7 +132942,7 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 
 A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
 
-Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
+At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
 ### COMB-PETERSEN-52
 
@@ -135663,6 +135663,48 @@ Moving the uncoloured vertex escapes each of eight stored trapped classes. At tw
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The rational equations project to dimension six before nonnegativity. The checker verifies the counts on a basis. Evenness uses the trapped pentagon theorem.
+
+### COMB-CHOICE-TRANSFER
+
+[Prescribing a transfer fails at both degree pairs](combinatorics/KEMPE_CHOICE.md)
+
+**Exact scope:** On internally six-connected spheres of orders 201 and 217 with all contractions four-colourable, two transfers on the same edge of type 5,5 or 5,6 agree on the rim and its neighbours and on the rim intersections of every two-colour component, including multiplicities. One lies in a bad class of size 288 or 576 and the other fills in two switches.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython check of both graphs, every contraction, all switches from each negative orbit and both explicit repairs.
+
+### COMB-CHOICE-SPOKES
+
+[One trapped class fails simultaneously at both low neighbours](combinatorics/KEMPE_CHOICE.md)
+
+**Exact scope:** On an internally six-connected sphere of order 315 with four-colourable contractions, a vertex of degree five has just two neighbours of degree at most six. A trapped class of size 320 restricts at each to a bad exterior class of size 1152, with a simultaneous transfer witness. Another colouring agreeing on both exterior rims succeeds at each in one switch.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython check of the graph and contractions, the three closed classes and the two completed colourings.
+
+### COMB-SIGNED-HEPTAGON
+
+[Degree parity and a lower bound of 104 on a bad heptagon class with a transfer](combinatorics/KEMPE_SIGNED.md)
+
+**Exact scope:** After deleting adjacent vertices of degrees 5,5 or 5,6 from a simple sphere triangulation of minimum degree five with all triangles facial, in a bad exterior class every named rim count is even. For the hexagon each degree parity part is even. For the heptagon this holds at 0101023, 0102012 and 0102021, with the first count divisible by four. A bad heptagon class containing a transfer has at least 104 members up to renaming.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Disk Euler identity and parity transport with internal binary elimination of ranks 90 and 408. Exact rational projections and tests on two and four named extensions exclude the five remaining small candidates.
 
 ### COMB-PARITY-JOINS
 

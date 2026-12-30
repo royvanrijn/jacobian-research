@@ -202,6 +202,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Switch distances after moving the uncoloured vertex on eight examples | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
 | A lower bound of 72 for an unfillable hexagon class | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
 | Shared transfer counts for adjacent vertices of degrees five and six | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
+| Prescribing a transfer fails at both degree pairs | Internal result | proved | [Source](KEMPE_CHOICE.md) |
+| One trapped class fails simultaneously at both low neighbours | Internal result | proved | [Source](KEMPE_CHOICE.md) |
+| Degree parity and a lower bound of 104 on a bad heptagon class with a transfer | Internal result | proved | [Source](KEMPE_SIGNED.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -249,7 +252,7 @@ Scope limits:
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
-- Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
+- At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
 Tracked obligations (computed states):
 

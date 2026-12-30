@@ -204138,7 +204138,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_ADJACENT.md",
-              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
               "locator": "Proposition (Leaving the singleton condition)."
             }
           ]
@@ -204167,7 +204167,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_ADJACENT.md",
-              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
               "locator": "Proposition (Distances on the eight examples)."
             }
           ]
@@ -204196,7 +204196,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_ADJACENT.md",
-              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
               "locator": "Theorem (Size of a bad hexagon class)."
             }
           ]
@@ -204225,8 +204225,94 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_ADJACENT.md",
-              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
               "locator": "Proposition (Shared heptagon counts)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_choice.py",
+          "artifact_hash": "sha256:bce0663da66cf2845ce17f11bc4158cbfa4e26fda9b8bb05766f827badde9a5e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_CHOICE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_choice.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-CHOICE-TRANSFER",
+          "title": "Prescribing a transfer fails at both degree pairs",
+          "scope": "On internally six-connected spheres of orders 201 and 217 with all contractions four-colourable, two transfers on the same edge of type 5,5 or 5,6 agree on the rim and its neighbours and on the rim intersections of every two-colour component, including multiplicities. One lies in a bad class of size 288 or 576 and the other fills in two switches.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython check of both graphs, every contraction, all switches from each negative orbit and both explicit repairs.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_CHOICE.md",
+              "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+              "locator": "Theorem (Two transfers with identical contacts)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_choice.py",
+          "artifact_hash": "sha256:bce0663da66cf2845ce17f11bc4158cbfa4e26fda9b8bb05766f827badde9a5e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_CHOICE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_choice.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-CHOICE-SPOKES",
+          "title": "One trapped class fails simultaneously at both low neighbours",
+          "scope": "On an internally six-connected sphere of order 315 with four-colourable contractions, a vertex of degree five has just two neighbours of degree at most six. A trapped class of size 320 restricts at each to a bad exterior class of size 1152, with a simultaneous transfer witness. Another colouring agreeing on both exterior rims succeeds at each in one switch.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython check of the graph and contractions, the three closed classes and the two completed colourings.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_CHOICE.md",
+              "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+              "locator": "Theorem (Simultaneous failure at both low neighbours)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_signed.py",
+          "artifact_hash": "sha256:d87dd39a83b96bd0c13c4825ad307e9b9e380a1ecd2a173d8c5d8052af5b5c9b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_SIGNED.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_signed.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-SIGNED-HEPTAGON",
+          "title": "Degree parity and a lower bound of 104 on a bad heptagon class with a transfer",
+          "scope": "After deleting adjacent vertices of degrees 5,5 or 5,6 from a simple sphere triangulation of minimum degree five with all triangles facial, in a bad exterior class every named rim count is even. For the hexagon each degree parity part is even. For the heptagon this holds at 0101023, 0102012 and 0102021, with the first count divisible by four. A bad heptagon class containing a transfer has at least 104 members up to renaming.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Disk Euler identity and parity transport with internal binary elimination of ranks 90 and 408. Exact rational projections and tests on two and four named extensions exclude the five remaining small candidates.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_SIGNED.md",
+              "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
+              "locator": "Theorem (Signed counts and the heptagon bound)."
             }
           ]
         },
@@ -204750,7 +204836,7 @@
         "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.",
-        "Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open."
+        "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open."
       ]
     },
     {
@@ -531025,7 +531111,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_ADJACENT.md",
-            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
             "locator": "A switch that changes the deletion problem"
           }
         ],
@@ -531043,7 +531129,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_ADJACENT.md",
-            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
             "locator": "Equations within one exterior class"
           }
         ],
@@ -531078,6 +531164,67 @@
             "path": "combinatorics/replay/check_kempe_span.py",
             "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
             "locator": "fixture and modified_disk"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-CHOICE-TEST",
+        "title": "Closure at two adjacent deletions on three specified spheres",
+        "scope": "The exact graph, switch, filling and contraction checks on orders 201, 217 and 315.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_choice.py",
+            "sha256": "bce0663da66cf2845ce17f11bc4158cbfa4e26fda9b8bb05766f827badde9a5e",
+            "locator": "disks, check_sphere, closed, contractions, double and two_spokes"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "valid"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "DATA[87], graph, components, vertices and canonical"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-SIGNED-TEST",
+        "title": "Binary orbit equations and the small heptagon cases",
+        "scope": "The signed support system over the binary field at lengths six and seven, rational heptagon projection and elimination of five small candidates.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_signed.py",
+            "sha256": "d87dd39a83b96bd0c13c4825ad307e9b9e380a1ecd2a173d8c5d8052af5b5c9b",
+            "locator": "columns, binary, small and heptagon"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "index, survivors and projected_basis"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized, ring_words and matchings"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -531293,7 +531440,7 @@
           },
           {
             "path": "combinatorics/KEMPE_ADJACENT.md",
-            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
             "locator": "What would finish the induction"
           }
         ],
@@ -531314,12 +531461,22 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_ADJACENT.md",
-            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
             "locator": "What would finish the induction"
+          },
+          {
+            "path": "combinatorics/KEMPE_CHOICE.md",
+            "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+            "locator": "What remains possible"
+          },
+          {
+            "path": "combinatorics/KEMPE_SIGNED.md",
+            "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
+            "locator": "Replay and scope"
           }
         ],
-        "next_action": "Refine the support equations by numbers of interior components in the held direction. Test k=4 for adjacent pentagons and b+d=2 for the heptagon before seeking an argument at arbitrary scale.",
-        "assessment": "The eight transfer searches are finite. The hexagon obstruction starts at 72 members and the heptagon has six dimensions of count data before inequalities. Neither observation forces a filling."
+        "next_action": "Use failure at all contraction witnesses in a least counterexample. Compare the joint restrictions of the whole deletion colouring set around a common degree-five vertex, including counts on neighbouring edges.",
+        "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
         "id": "GAP-COMB-PARITY-FIVE",
@@ -851214,7 +851371,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "locator": "Proposition (Leaving the singleton condition)."
         }
       },
@@ -851231,7 +851388,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "locator": "Proposition (Distances on the eight examples)."
         }
       },
@@ -851250,7 +851407,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "locator": "Theorem (Size of a bad hexagon class)."
         }
       },
@@ -851268,8 +851425,56 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "locator": "Proposition (Shared heptagon counts)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CHOICE-TRANSFER",
+        "premises": [
+          "SRC-COMB-CHOICE-TEST",
+          "SRC-COMB-ADJACENT-TRANSFER"
+        ],
+        "conclusion": "COMB-CHOICE-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_CHOICE.md",
+          "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+          "locator": "Theorem (Two transfers with identical contacts)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CHOICE-SPOKES",
+        "premises": [
+          "SRC-COMB-CHOICE-TEST",
+          "SRC-COMB-ADJACENT-TRANSFER"
+        ],
+        "conclusion": "COMB-CHOICE-SPOKES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_CHOICE.md",
+          "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+          "locator": "Theorem (Simultaneous failure at both low neighbours)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SIGNED-HEPTAGON",
+        "premises": [
+          "SRC-COMB-SIGNED-TEST",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "COMB-ADJACENT-HEPTAGON",
+          "COMB-ADJACENT-HEXAGON",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-SIGNED-HEPTAGON",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_SIGNED.md",
+          "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
+          "locator": "Theorem (Signed counts and the heptagon bound)."
         }
       },
       {
@@ -851284,7 +851489,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "locator": "What would finish the induction"
         }
       },
@@ -1028940,6 +1029145,15 @@
               "nodes": [
                 "COMB-ADJACENT-EXAMPLES"
               ]
+            },
+            {
+              "path": "combinatorics/KEMPE_CHOICE.md",
+              "locator": "Checking the certificates",
+              "role": "context",
+              "nodes": [
+                "COMB-CHOICE-TRANSFER",
+                "COMB-CHOICE-SPOKES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1029039,6 +1029253,14 @@
               "role": "context",
               "nodes": [
                 "SRC-COMB-ADJACENT-EQUATIONS"
+              ]
+            },
+            {
+              "path": "combinatorics/KEMPE_SIGNED.md",
+              "locator": "Transport between words",
+              "role": "context",
+              "nodes": [
+                "COMB-SIGNED-HEPTAGON"
               ]
             }
           ],
@@ -1441300,7 +1441522,7 @@
         },
         {
           "path": "combinatorics/KEMPE_ADJACENT.md",
-          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "sha256": "b7102d8806d03fe29758468e3cee0092bb34a4c293bb20c908875aadb6624761",
           "role": "evidence",
           "claims": [
             "COMB-ADJACENT-TRANSFER",
@@ -1441367,6 +1441589,110 @@
               "title": "Proposition (Shared heptagon counts).",
               "nodes": [
                 "COMB-ADJACENT-HEPTAGON"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_choice.py",
+          "sha256": "bce0663da66cf2845ce17f11bc4158cbfa4e26fda9b8bb05766f827badde9a5e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-CHOICE-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-KEMPE-CUTS",
+            "SRC-COMB-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "The exact graph, switch, filling and contraction checks on orders 201, 217 and 315.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_signed.py",
+          "sha256": "d87dd39a83b96bd0c13c4825ad307e9b9e380a1ecd2a173d8c5d8052af5b5c9b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-SIGNED-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "The signed support system over the binary field at lengths six and seven, rational heptagon projection and elimination of five small candidates.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_CHOICE.md",
+          "sha256": "c74745ca35c510e98cd0d01c38be587cfdb17234c518812413ce34a021dcb73e",
+          "role": "evidence",
+          "claims": [
+            "COMB-CHOICE-TRANSFER",
+            "COMB-CHOICE-SPOKES"
+          ],
+          "dependencies": [
+            "SRC-COMB-ADJACENT-TRANSFER",
+            "SRC-COMB-CHOICE-TEST",
+            "COMB-KEMPE-PAIRINGS",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-SIGNED-HEPTAGON"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "The choice of exterior class under the separator and contraction hypotheses, with two indistinguishable transfers and simultaneous failure at two low neighbours.",
+          "statements": [
+            {
+              "locator": "Theorem (Two transfers with identical contacts).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem (Two transfers with identical contacts).",
+              "nodes": [
+                "COMB-CHOICE-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous failure at both low neighbours).",
+              "kind": "theorem",
+              "line": 86,
+              "title": "Theorem (Simultaneous failure at both low neighbours).",
+              "nodes": [
+                "COMB-CHOICE-SPOKES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/KEMPE_SIGNED.md",
+          "sha256": "868738f860239155a3cafc68a2863ff79a19fe32498374a5058c9e43f6edf3a7",
+          "role": "evidence",
+          "claims": [
+            "COMB-SIGNED-HEPTAGON"
+          ],
+          "dependencies": [
+            "SRC-COMB-ADJACENT-EQUATIONS",
+            "SRC-COMB-SIGNED-TEST",
+            "COMB-ADJACENT-HEPTAGON",
+            "COMB-ADJACENT-HEXAGON",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-SWITCH-TWENTY",
+            "COMB-CHOICE-TRANSFER"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Degree parities in one exterior class and an exclusion of small heptagon classes with a transfer.",
+          "statements": [
+            {
+              "locator": "Theorem (Signed counts and the heptagon bound).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Signed counts and the heptagon bound).",
+              "nodes": [
+                "COMB-SIGNED-HEPTAGON"
               ],
               "mapping_kind": "exact-statement"
             }
