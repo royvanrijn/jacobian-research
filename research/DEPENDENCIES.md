@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24909 claim/source nodes, 19622 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1035; proved: 23509.
+The graph contains 24910 claim/source nodes, 19623 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1035; proved: 23510.
 
 The complete endpoint inventory contains 1244 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9971,7 +9971,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.
 
-**Authored scope assessment:** M71–M74 give nonvanishing for −31 in every admissible weight and a necessary weight class for a zero at 17. The Eisenstein comparison applies to arbitrary fundamental discriminants. The remaining cases at 17 and eventual nonvanishing for every fixed discriminant stay open.
+**Authored scope assessment:** M71–M75 give complete nonvanishing for odd part 31 and a necessary weight class for a zero at 17. The Eisenstein comparison gives a sixteen-value test for any fundamental discriminant. The residual cases at 17 and the general fixed-discriminant target stay open.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
@@ -13975,6 +13975,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-MAEDA-TWIST-COMPARISON](arithmetic/MAEDA_TWIST_NONVANISHING.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-TWIST-MERSENNE](arithmetic/MAEDA_TWIST_NONVANISHING.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-TWIST-17](arithmetic/MAEDA_TWIST_NONVANISHING.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-WEIGHT-PERIOD](arithmetic/MAEDA_TWIST_NONVANISHING.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-ELLIPTIC-PERIOD](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-RANGE](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-WEIGHTS](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
@@ -14379,7 +14380,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-MAEDA-PROJECTORS | verification | open | partial | Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices. | VERIFY-ARITH-MAEDA-PROJECTORS (open) |
 | VERIFY-ARITH-MAEDA-SQUARE-ZERO | verification | open | partial | Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors. | VERIFY-ARITH-MAEDA-SQUARE-ZERO (open) |
 | VERIFY-ARITH-MAEDA-TRACE-SIEVE | verification | open | partial | Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions. | VERIFY-ARITH-MAEDA-TRACE-SIEVE (open) |
-| VERIFY-ARITH-MAEDA-TWISTS | verification | open | partial | Independently review M71–M74, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation and the cancellation test at 17. | VERIFY-ARITH-MAEDA-TWISTS (open) |
+| VERIFY-ARITH-MAEDA-TWISTS | verification | open | partial | Independently review M71–M75, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation, the cancellation test at 17 and the weight period. | VERIFY-ARITH-MAEDA-TWISTS (open) |
 | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT | verification | open | partial | Specialist proof review of MO1–MO2 and Corollary MO2a: three specialized virtual classes locally cubic at 3, unramified mirror descent, Stewart–Top fixed-congruence degree-eight squarefree-part count, and injective -3D discriminants. Compare the resulting imaginary-quadratic rank-three bound with Kulkarni–Levin Theorem 1.5 and later literature before any current-record or priority claim. | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT (open) |
 | VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO | verification | open | partial | Independently audit MC2 and MC2.1. Check both character spaces, period action, weighted reordering, boundary reductions at 16 and 32, the four-value sharpness example and the modularity and conductor inputs. Replay both checks. | VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO (open) |
 | VERIFY-ARITH-MIXED-HODGE-FLAGS | verification | open | partial | Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags. | VERIFY-ARITH-MIXED-HODGE-FLAGS (open) |
@@ -15165,7 +15166,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9441 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9442 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

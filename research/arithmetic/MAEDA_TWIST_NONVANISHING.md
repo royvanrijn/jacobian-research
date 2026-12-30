@@ -537,6 +537,64 @@ Vanishing requires (144) and, at **every** dyadic embedding,
 the unit-coordinate condition \(2v(j)=t-3\) of the lemma.
 This proves M74. \(\square\)
 
+## A finite test for a fixed discriminant
+
+**Corollary M75 (Period in the weight).**
+For any fixed fundamental \(D\), write \(E_D(w)\) for the rational
+number in M72, now allowing \(w\ge2\) of the required parity.
+For distinct such \(w,w'\),
+\[
+             v(E_D(w)-E_D(w'))\ge 2+v(w-w').                   \tag{147}
+\]
+Thus modulo 128 the period divides 32 in the half-weight. If
+none of the sixteen values at \(2\le w\le33\) of the required
+parity is zero modulo 128, the twisted central value is nonzero
+for **every** normalized level-one cusp eigenform in every
+admissible weight. A zero residue leaves that weight class undecided.
+
+In particular complete nonvanishing holds for **every** fundamental
+discriminant with odd part 31. For odd part 17 it holds for all
+three even discriminants, leaving only \(+17\) in (144).
+
+*Proof.* The Eisenstein projection and its integrality proof in
+M72 only need \(w\ge2\), by Su's hypothesis and Xue's holomorphic
+level and reduction lemmas. Suppose \(w>w'\), put \(a=2+v(w-w')\)
+and multiply the lower normalized projection by
+\(\theta(q^{16})^{2(w-w')}\). This raises the weight to \(w+1/2\)
+at level 64 with the same character. The multiplier is 1 modulo
+\(2^a\) by successive squaring and has no positive terms below
+degree 16. Thus it preserves the progression and the normalization.
+For \(p=3,5\), \(p^{w-w'}\equiv1\bmod 2^a\) by the same squaring
+argument starting at \(p^2\equiv1\bmod8\). Both (140) and the
+Eisenstein eigenvalues therefore agree modulo \(2^a\) between
+the two weights. The difference in the common weight has coefficient
+zero at \(r\) and satisfies both homogeneous equations modulo \(2^a\).
+If any coefficient had valuation below \(a\), scaling to a primitive
+series and using Xue's Lemma 4.4 would contradict the common kernel
+as in M72. This proves (147). Apply (138) to the sixteen classes.
+
+For the additional discriminants it suffices to use precision
+three, except at \(-68\) where we use four. Here are all the
+required inputs and the resulting valuations in all admissible
+weights.
+\[
+\begin{array}{r|r|c|c|c}
+ D&D_0&w'&E_D(w')&v(R_D(f))\\\hline
+ 124&28&2&10&1\\
+ -248&-56&3&1346/33&1\\
+ 248&56&2&42/5&1\\
+ -68&-4&3,5&1272,\ 1735176/5&3\\
+ -136&-8&3&3388/3&2\\
+ 136&8&2&92&2
+\end{array}
+\]
+Use \(L(1-w,\chi_D)=-d^{w-1}\sum_{a=1}^d\chi_D(a)B_w(a/d)/w\)
+for \(d=|D|\), by the same generating function as (141) without
+even-index removal. For \(-68\) choose \(w'\equiv w\bmod4\).
+The valuations are strictly below the comparison precision in
+each row. M71 and the fundamental-discriminant condition complete
+the two lists. \(\square\)
+
 ## Scope and checks
 
 The comparison proves complete nonvanishing whenever the rational
@@ -553,8 +611,21 @@ nonvanishing for every fixed fundamental discriminant.
 
 The [exact arithmetic check](check_maeda_twist_nonvanishing.py)
 replays the displayed small derivatives, representation counts,
-reference calibration and the extra diagonal digit. Run from the
-repository root with CPython 3.12.3, using the standard library.
+reference calibration, extra diagonal digit and even-discriminant
+table. To test any list of fundamental discriminants, run for example
+from the repository root with CPython 3.12.3 and the standard library.
+
+```sh
+python3 research/arithmetic/check_maeda_twist_nonvanishing.py -31 17
+```
+
+The program uses the exact generalized Bernoulli sum for all sixteen
+classes. It checks the fundamental-discriminant condition by factoring
+the odd part, evaluates the quadratic character by its prime
+discriminants and takes each rational ratio modulo 128. For 17 the
+undecided half-weights in this test are 0 and 16 modulo 32.
+M74 sharpens these using the actual Hecke eigenvalues.
+
 The separate [KRW check](check_krw_two.py) supplies the finite
 differences in (8) of KR1–KR3. Both ran internally, the latter
 with python-flint 0.9.0 and FLINT 3.6.0. The uniform claims use the

@@ -1,4 +1,4 @@
-"""Exact finite arithmetic for M71–M74. CPython 3.12.3, standard library."""
+"""Exact finite arithmetic for M71–M75. CPython 3.12.3, standard library."""
 
 from fractions import Fraction as Q
 from functools import cache
@@ -109,7 +109,108 @@ def calibration(ratio):
     require(residue((Q(bracket(17), bracket(1))-ratio)/128) == 1)
 
 
+
+def components(d):
+    """Factor a fundamental discriminant into coprime prime discriminants."""
+    require(d != 0, "zero discriminant")
+    odd = abs(d)
+    while odd % 2 == 0:
+        odd //= 2
+    even = d // (odd if odd % 4 == 1 else -odd)
+    require(even in (1, -4, 8, -8), "not fundamental", d)
+    factors = []
+    m = odd
+    p = 3
+    while p*p <= m:
+        if m % p == 0:
+            factors.append(p)
+            m //= p
+            require(m % p, "not fundamental", d)
+        p += 2
+    if m > 1:
+        factors.append(m)
+    return odd, even, factors
+
+
+@cache
+def bernoulli(n):
+    if n == 0:
+        return Q(1)
+    return -sum(comb(n+1, j)*bernoulli(j) for j in range(n))/(n+1)
+
+
+@cache
+def power_sums(d):
+    _, even, factors = components(d)
+    sums = [0]*34
+    for a in range(1, abs(d)+1):
+        if even != 1 and a % 2 == 0:
+            continue
+        value = (-1)**((a-1)//2) if even < 0 else 1
+        if abs(even) == 8:
+            value *= (-1)**((a*a-1)//8)
+        for p in factors:
+            value *= character(p, a)
+        for j in range(34):
+            sums[j] += value
+            value *= a
+    return tuple(sums)
+
+
+def special(d, w):
+    """L(1-w, chi_d) by the generalized Bernoulli formula."""
+    require(2 <= w <= 33 and w % 2 == int(d < 0), d, w)
+    m = abs(d)
+    sums = power_sums(d)
+    return -sum(comb(w, j)*bernoulli(j)*m**j*sums[w-j] for j in range(w+1))/(w*m)
+
+
+def classes(d):
+    odd, _, _ = components(d)
+    ref = (d // odd)*(odd % 8)
+    return {w % 32: residue(special(d, w)/special(ref, w), 128)
+            for w in range(2 + int(d < 0), 34, 2)}
+
+
+def even_twists():
+    for d, ref, w, ratio, v in [
+            (124, 28, 2, 10, 1), (-248, -56, 3, Q(1346, 33), 1),
+            (248, 56, 2, Q(42, 5), 1), (-68, -4, 3, 1272, 3),
+            (-68, -4, 5, Q(1735176, 5), 3), (-136, -8, 3, Q(3388, 3), 2),
+            (136, 8, 2, 92, 2)]:
+        actual = special(d, w)/special(ref, w)
+        require(actual == ratio and residue(actual/2**v, 2) == 1, d, w, actual)
+    for d, v in [(-31, 1), (124, 1), (-248, 1), (248, 1), (-68, 3), (-136, 2), (136, 2)]:
+        rows = classes(d)
+        require(len(rows) == 16 and all(x % (2 << v) == 1 << v for x in rows.values()), d)
+    require(set(classes(-31).values()) == {42})
+    require({w for w, x in classes(17).items() if x == 0} == {0, 16})
+    require(set(classes(1).values()) == {1})
+    for d in (0, -1, 4, -9, 45, 80):
+        try:
+            components(d)
+        except ArithmeticError:
+            continue
+        raise ArithmeticError("accepted invalid discriminant", d)
+
+
+def report(d):
+    rows = classes(d)
+    print(f"D={d}   w mod 32 -> Eisenstein ratio mod 128")
+    print("  ".join(f"{w}->{x}" for w, x in sorted(rows.items())))
+    left = sorted(w for w, x in rows.items() if not x)
+    if left:
+        print("Undecided by M75 for w mod 32 in", left)
+    else:
+        print("M75 gives complete nonvanishing in all admissible weights.")
+
+
 if __name__ == "__main__":
+    import sys
+
+    even_twists()
     tangent()
     calibration(eisenstein())
-    print("M71–M74 passed. Moments, tangent, diagonal and weight-16 calibration agree.")
+    print("M71–M75 arithmetic passed. Moments, tangent, diagonal, calibration and weight classes agree.")
+    for value in sys.argv[1:]:
+        report(int(value))
