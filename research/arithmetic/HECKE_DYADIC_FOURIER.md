@@ -602,3 +602,9 @@ between $1/2$ and one, where the proposed main term is zero.
 Independent review should check the two limits in (1), the
 conditional sign in (8) and the use of fixed offsets before
 passing to growing blocks in (7).
+
+For the first missing signed estimate, [the reflection and balanced
+product argument](HECKE_DYADIC_SIGNED.md) evaluates the contribution
+from a single long coefficient. It also gives lower bounds at
+separated frequencies in odd sign and, with the additional strong
+BSD hypothesis, an asymptotic on moving bands of exponential width.
