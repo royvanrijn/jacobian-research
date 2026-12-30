@@ -129568,6 +129568,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument using the enlarged ratio-pencil group, a graph sign bound, jet descent and unit paths on the origin branches. The inherited finite certificates cover only their stated tests. No independent review or effective prime cutoff.
 
+### ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH
+
+[A directed graph for initialization at one further prime on the 431 surface](arithmetic/HECKE_KUMMER_INITIALIZATION.md)
+
+**Exact scope:** For every sufficiently large p, entry in 114 regular sources and eight further old opens is necessary and sufficient for both complete diagonals with the full p-adic and real factors. Sixteen sources suffice on the nonzero diagonal. Ramified initialization gives both odd ratios modulo four with full digits on attained lifts modulo eight when 269 divides the second long index. If neither unit twist of A at p has a point of order four, the nonzero diagonal and all compatible regular V pairs work. If also 61 divides neither A order, both diagonals work. The low-corank converse is used. General entry remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact finite graph and unit tests in Python 3.12.3. The checker uses the diagonal group tables. It does not check the local dynamics, Selmer argument or approximation implications. Independent review is outstanding.
+
 ### ARITH-GENUS-TWO-PIXTON
 
 [The 3-spin presentation on compact type in genus two for every number of markings](arithmetic/GENUS_TWO_PIXTON.md)

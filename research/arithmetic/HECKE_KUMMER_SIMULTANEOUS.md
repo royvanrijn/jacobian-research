@@ -805,13 +805,13 @@ argument applies in either case. \(\square\)
 
 The unrestricted simultaneous statement remains open here.
 
-* For a single additional prime the finite list above reduces the
-  problem to **initialization**. Binary classes alone leave
-  [higher labels at the old pair](HECKE_KUMMER_DIAGONAL.md#filling-the-first-disks)
-  uncontrolled. The fixed-modulus argument enlarges the available
-  set starting *from* \(\Omega_p\). Its preimage closure is a
-  property of missed targets and does not place an arbitrary
-  rational seed in that orbit.
+* For a single additional prime the [initialization graph](HECKE_KUMMER_INITIALIZATION.md)
+  reduces the test to 114 regular sources and eight additional opens.
+  The ramified starts give both odd ratios modulo four on the slice
+  with zero 269-component. The graph still needs entry with nonzero
+  269-component. A [sufficient order test](HECKE_KUMMER_INITIALIZATION.md#a-sufficient-test-at-the-new-prime)
+  forces entry for both diagonals without requiring \(p\in S\).
+  Forward reachability from \(\Omega_p\) alone gives no such entry.
 
 * A disjoint ordinary orbit with \(H=p^{o(1)}\) need not have
   \(H^{o(1)}\) distinct orders by the divisor bound on the four

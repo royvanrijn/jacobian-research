@@ -196418,7 +196418,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-              "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+              "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
               "locator": "Theorem (Simultaneous approximation with an order condition)."
             }
           ]
@@ -196448,8 +196448,34 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-              "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+              "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
               "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH",
+          "title": "A directed graph for initialization at one further prime on the 431 surface",
+          "state": "proved",
+          "scope": "For every sufficiently large p, entry in 114 regular sources and eight further old opens is necessary and sufficient for both complete diagonals with the full p-adic and real factors. Sixteen sources suffice on the nonzero diagonal. Ramified initialization gives both odd ratios modulo four with full digits on attained lifts modulo eight when 269 divides the second long index. If neither unit twist of A at p has a point of order four, the nonzero diagonal and all compatible regular V pairs work. If also 61 divides neither A order, both diagonals work. The low-corank converse is used. General entry remains open.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_initialization_431.py",
+          "artifact_hash": "sha256:c749557c53bc3d2596310d6fbecf120a2bf55a03ca938ad4cfb081682462b990",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_initialization_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof and exact finite graph and unit tests in Python 3.12.3. The checker uses the diagonal group tables. It does not check the local dynamics, Selmer argument or approximation implications. Independent review is outstanding.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+              "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+              "locator": "Theorem (Old labels with one further full factor)."
             }
           ]
         },
@@ -562466,7 +562492,7 @@
           },
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Remaining obligations"
           }
         ],
@@ -586799,7 +586825,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Proposition (Unit orbits down to any fixed positive power)."
           }
         ],
@@ -586816,7 +586842,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Lemma (Fixed passive moduli)."
           }
         ],
@@ -586824,6 +586850,29 @@
         "kind": "claim",
         "status": "proved",
         "origin": "internal"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-INITIALIZATION",
+        "title": "Finite regular graph, ordinate ratios and residue tests for initialization",
+        "scope": "128 regular vertices and 114 sources with nonzero 269-component, 24 vertices reached from the odd sources, auxiliary doubling and translation types, unit indices 2 and 8 or 24 on the zero component, exceptional residues and two nodal signs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+            "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+            "locator": "Finite replay and remaining question"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_initialization_431.py",
+            "sha256": "c749557c53bc3d2596310d6fbecf120a2bf55a03ca938ad4cfb081682462b990",
+            "locator": "check_graph, check_zero_component and check_digits"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
@@ -586837,13 +586886,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Remaining obligations"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+            "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+            "locator": "Finite replay and remaining question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Test the old higher labels and the 269-component in the initialization. Forward reachability from the large orbit does not imply entry into it."
+        "next_action": "Force entry for the 16 odd and 98 even regular sources with nonzero 269-component and the eight special starts outside the sufficient order test. The ramified starts give both odd ratios modulo four on the zero component. Regular edges alone cannot create a nonzero component or change the odd ratio modulo eight."
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
@@ -586857,7 +586911,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Remaining obligations"
           }
         ],
@@ -586877,13 +586931,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Remaining obligations"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+            "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+            "locator": "Finite replay and remaining question"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check geometric invariants and uniformity in all degree bounds, then verify the old binary starts, the fixed-modulus restriction and both orders of the prime induction."
+        "next_action": "Check geometric invariants and uniformity in all degree bounds, then verify the old binary starts, the fixed-modulus restriction and both orders of the prime induction. Audit the initialization graph, signed count, formal digit argument and fixed mixed-line returns."
       },
       {
         "id": "ARITH-HECKE-KUMMER-431-COMMUTATOR",
@@ -586897,7 +586956,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Proposition (Pairwise separation on the main sets)."
           }
         ]
@@ -586914,7 +586973,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-            "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+            "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
             "locator": "Corollary (Simultaneous supported orbits)."
           }
         ]
@@ -903117,7 +903176,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Theorem (Simultaneous approximation with an order condition)."
         }
       },
@@ -903135,7 +903194,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Proposition (Unit orbits down to any fixed positive power)."
         }
       },
@@ -903151,7 +903210,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Lemma (Fixed passive moduli)."
         }
       },
@@ -903178,8 +903237,43 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+          "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+          "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+          "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+          "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+          "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+          "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
+          "SRC-HECKE-KUMMER-431-DIAGONAL",
+          "SRC-HECKE-KUMMER-431-ZERO",
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "SRC-HECKE-KUMMER-431-TRACE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+          "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "SRC-HECKE-KUMMER-431-INITIALIZATION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+          "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+          "locator": "Theorem (Old labels with one further full factor)."
         }
       },
       {
@@ -903199,7 +903293,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Proposition (Pairwise separation on the main sets)."
         }
       },
@@ -903217,7 +903311,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "locator": "Corollary (Simultaneous supported orbits)."
         }
       },
@@ -1457297,7 +1457391,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
-          "sha256": "0defbfcb697d49b9aec8dc9df1e41bff54f3094c10579f2342f71d76a05df3d3",
+          "sha256": "dd60af3d5d6d8e5d86719f14cc17319d3ccf072bacf3abd6bbd1d190a1cfce41",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
@@ -1457395,6 +1457489,72 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_INITIALIZATION.md",
+          "sha256": "5a6e03aa5dd1ca097565054f3f171c8d6501161563dbfc4e91dca46591a3564a",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH",
+            "SRC-HECKE-KUMMER-431-INITIALIZATION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+            "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+            "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+            "ARITH-HECKE-KUMMER-431-MARKED-FOUR",
+            "ARITH-HECKE-KUMMER-431-RELAXED-LAW",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+            "ARITH-HECKE-KUMMER-431-NONZERO-DENSITY",
+            "ARITH-HECKE-KUMMER-431-ZERO-REGIONS",
+            "ARITH-HECKE-KUMMER-431-RAMIFIED-PAIRS",
+            "SRC-HECKE-KUMMER-431-DIAGONAL",
+            "SRC-HECKE-KUMMER-431-ZERO",
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "SRC-HECKE-KUMMER-431-TRACE",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "SRC-HECKE-KUMMER-431-DENSITY",
+            "SRC-HECKE-KUMMER-431-PAIRING-TEST",
+            "EXT-ARITH-FINITE-MODULE-PAIRING-DUALITY-AND-SUM",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "For every sufficiently large p, entry in 114 regular sources and eight further old opens is necessary and sufficient for both complete diagonals with the full p-adic and real factors. Sixteen sources suffice on the nonzero diagonal. Ramified initialization gives both odd ratios modulo four with full digits on attained lifts modulo eight when 269 divides the second long index. If neither unit twist of A at p has a point of order four, the nonzero diagonal and all compatible regular V pairs work. If also 61 divides neither A order, both diagonals work. The low-corank converse is used. General entry remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Old labels with one further full factor).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem (Old labels with one further full factor).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_initialization_431.py",
+          "sha256": "c749557c53bc3d2596310d6fbecf120a2bf55a03ca938ad4cfb081682462b990",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-KUMMER-431-INITIALIZATION",
+            "ARITH-HECKE-KUMMER-431-INITIALIZATION-GRAPH"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-DIAGONAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "Exact old reduction graph, zero-component ordinate ratios and local residue tests.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_kempe_chain.py",

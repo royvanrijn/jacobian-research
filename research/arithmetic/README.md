@@ -4047,6 +4047,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Simultaneous 431 approximation with an order condition and subpower exceptional count | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
 | One arbitrary sufficiently large prime with old binary data and a criterion for full precision | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
+| A directed graph for initialization at one further prime on the 431 surface | Internal result | proved | [Source](HECKE_KUMMER_INITIALIZATION.md) |
 | The 3-spin presentation on compact type in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
 | The exact stable range for the joint 3-spin equality in genus two | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
 | Odd coefficients separate level-one eigenform squares | Internal result | proved | [Source](HECKE_EIGENFORM_SQUARES.md) |
