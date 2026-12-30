@@ -120,3 +120,16 @@ fixed = reading(POOLS[0], 7)
 This gives the seven fixed primes for the sum of the first three bits
 in dimension five. Multiply by the same admissible moving prime in
 each coordinate and use equation (1) with the actual factor count.
+
+## Next bit
+
+Run `python3 second.py` with Python 3.10 or later. The program uses
+all the nonzero columns as a blocking set. It builds each selected
+graph, tests its kernel, then evaluates the plane wedges on every
+alternating form on the kernel of the row. The total numbers of
+row and form pairs are 184, 3,008 and 97,280 for dimensions 2, 3
+and 4. Each row has equal weight despite different numbers of forms.
+Of the 455 triples of distinct three-spaces in four dimensions,
+420 have one compatible row out of sixteen and 35 have twelve.
+This tests finite linear algebra. The choice of primes and the
+identification of the second bit with a pairing use Section 8.

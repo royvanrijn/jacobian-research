@@ -239,3 +239,38 @@ examples for the sufficient condition. It does not decide which
 shortest blocking sets have enough independent lines or which can
 realize prescribed reading sizes. We make no priority claim for the
 finite geometric exclusions or the general criteria.
+
+## The next bit
+
+Reviewed 30 December 2026. A second question requires the matching
+parity to vanish for every prime. The next normalized bit then measures
+a first Cassels–Tate pairing on a surviving plane.
+
+* Morgan and Smith, *The Cassels–Tate pairing for finite Galois modules*,
+  arXiv:2103.08530v3, Theorem 1.3, Example 1.4 and Definition 3.2.
+  Apply the two successive multiplication-by-two maps with Kummer
+  conditions. The radical on two-Selmer is the image of four-Selmer.
+  The cochain definition requires a local cocycle lift.
+* Poonen and Stoll, *The Cassels–Tate pairing on polarized abelian
+  varieties*, arXiv:math/9911267, §6, Corollary 7. The obstruction
+  vanishes for the origin divisor on an elliptic curve.
+* Morgan and Smith, *Field change for the Cassels–Tate pairing and
+  applications to class groups*, arXiv:2206.13403, Example 4.6 and
+  §8.2, (8.2)–(8.4). The comparison of two twists on common inputs
+  uses the induced module with Kummer condition over the quadratic
+  extension. This also handles the bad place of the reference twist.
+* Morgan, *Hasse principle for Kummer varieties in the case of generic
+  2-torsion*, arXiv:2309.02374, Proposition 3.3 and (3.5)–(3.6).
+  The proposition assumes no fixed vectors at the new ramified primes.
+  Here the transpositions have a fixed line. The proof in Section 8
+  instead uses local vanishing of the two classes being compared.
+  Theorem 1.14 (Theorem 5.8) prescribes an admissible pairing with
+  the two-Selmer space unchanged under its hypotheses. The coding
+  construction needs a collection of auxiliary vertices cutting
+  different planes, each preserving the restriction of one common
+  form even after inserting the message prime. Lemma 8.3 proves
+  this by comparing the local lifts in the two insertions.
+
+The upper bound 3/4 is for unions of adjacency rows refined by
+fixed congruences, with the three-coordinate parity code as witness.
+The paper makes no optimality claim for the new pool or factor count.

@@ -42,13 +42,15 @@ Optimizing separately, the least
 possible maximum number of prime factors per index is
 $2\lceil3h/4\rceil$ for $h\ge2$. The two minima hold together
 in dimensions four through eight. In dimensions nine and ten the
-optimal factor limit costs one extra prime. The coefficient bit counts perfect
-matchings modulo two. Expanding at the moving vertex gives linear
-forms in a uniformly distributed column of adjacencies. Several
-moving primes give a uniform binary matrix and all its minors.
-With no edges among them, twice the corank of each square submatrix
-is the two-Selmer dimension of the corresponding twist. We prove
-the joint law even with a common prime bound.
+optimal factor limit costs one extra prime. Matching parity makes each bit linear in a uniform adjacency
+column. Several moving primes give a uniform binary matrix
+and all its minors, even with a common prime bound. When
+the moving vertices are pairwise nonadjacent, twice each
+square submatrix's corank gives a two-Selmer dimension. When the first
+bit always vanishes, the next bit also gives every code uniformly
+on a set of primes of relative density $3/4$. The parity code
+$(x,y,x+y)$ makes this sharp for selection by adjacencies and
+congruences.
 \end{abstract}
 \maketitle
 
@@ -155,6 +157,14 @@ uniform law on binary Grassmannians and prescribes simultaneous
 two-Selmer dimensions. Choosing primes successively only requires
 the one-prime law. For a common bound on all primes we also prove
 a bilinear estimate in the cubic field of a two-torsion point.
+
+Section~\ref{sec:next} returns to one moving prime and asks
+what the next bit can do when the matching parity is always zero.
+On a two-dimensional kernel this bit measures a Cassels--Tate
+pairing. We choose auxiliary primes that preserve one pairing on
+all the required planes. This gives linear words directly.
+One coordinate now has probability $7/16$ of being one if it
+ever is, so uniformity requires a restriction on the moving prime.
 
 \subsection*{Related results}
 Smith \cite[Theorems 2.1--2.2 and Table 2]{Smith} expresses parity
@@ -1191,6 +1201,308 @@ Expanding the indicator of a prescribed pattern as a product of
 half-sums of signs proves the formula.
 \end{proof}
 
+\section{Codes in the next bit}\label{sec:next}
+
+Suppose the bit in \eqref{eq:bit} is identically zero. Can the
+next bit carry a whole code? For such an odd set $S$ put
+\[
+ d_S(q)=\frac{c(q\prod_{p\in S}p)}{2^{(|S|+3)/2}}\pmod2 .
+\]
+The condition is on each coordinate for every $q\in\PP_3$.
+We still read a single coefficient. In particular there is no
+subtraction of a value at another prime.
+
+\begin{theorem}[Uniform words in the next bit]\label{thm:next}
+For each $h\ge2$ there is a pool of $h+2+m(h,2)$ primes in
+$\PP_1$ with two distinguished vertices $a,b$. Every binary
+linear code $C$ of dimension at most $h$ can be read by the
+$d_S$, using exactly $2h+2$ factors per index. The outputs
+belong to $C$ for every $q\in\PP_3$. They are uniform on $C$
+when $q$ meets at least one of $a,b$, a set of relative density
+$3/4$. On all of $\PP_3$ the law is
+\[
+                 \tfrac78\,\mathrm{Unif}(C)+\tfrac18\,\delta_0 .
+\]
+Both laws persist in every compatible fixed reduced progression.
+
+For any pool, a single such bit is either identically zero or
+equal to one with frequency $7/16$. For the code $(x,y,x+y)$ no selection
+by the adjacency row and fixed congruences giving uniform words
+can have relative density greater than $3/4$.
+\end{theorem}
+
+For example, at $h=2$ take four pairwise nonadjacent vertices
+$a,b,u,v$. Three further vertices have neighbourhoods $\{v\}$,
+$\{u\}$ and $\{u,v\}$ on these four. The arithmetic choice of these
+last primes matters. Use the four vertices together with each
+of the three in turn and $q$. The tests $c(n)\equiv16\bmod32$
+will give $x,y,x+y$. The two edges tested to select the uniform
+law can themselves be read from $c(aq)/2,c(bq)/2$.
+
+\subsection{The form on a surviving plane}
+
+Identify the vertex space with the span of the classes $a(p)$
+in Section~\ref{sec:switch}. For any vertex set $U$ use the twist
+by $D_U=\prod_{p\in U}((-1/p)p)$, where $(-1/p)$ is the Legendre
+symbol. Its two-Selmer space is $\ker A[U]$ for either parity
+of $|U|$. Indeed $D_U$ is an odd fundamental discriminant
+or $1$, and the local line argument works without any condition
+on the sign or the parity of the number of switches. Write $B_U$
+for the Cassels--Tate pairing on this space, pulled back from
+the Tate--Shafarevich group and valued in
+$\tfrac12\Z/\Z=\F$. It is alternating for an elliptic curve
+\cite[Corollary 7]{PS}, and its radical is $2\Sel_4$ by
+\cite[Theorem 1.3 and Example 1.4]{MSct}.
+
+For $U=S\cup\{q\}$ write $z$ for the adjacency functional of
+$q$ on the old vertices and $K=\ker A[S]$. Since the first
+bit always vanishes, $\dim K\ge3$ by the simplex test and the uniform row law.
+When $z|_K\ne0$, the bordered matrix has kernel $K\cap\ker z$
+with zero new coordinate. Indeed pairing the old equations with
+a vector of $K$ detected by $z$ kills the new coordinate.
+When $z|_K=0$, the border column is in the image of $A[S]$,
+so alternation gives nullity $\dim K+1$.
+
+By Section~\ref{sec:switch}, $d_S=1$ precisely when the
+two-primary Selmer length is two. A kernel of dimension at least
+four forces zero. On a plane $d_S$ is the value of $B_U$ on
+any basis. In fact the two-primary Selmer group has this plane
+as its subgroup killed by two, and its subgroup killed by four
+is $\Sel_4$ by Kummer and absence of rational two-torsion.
+Thus length two is equivalent to zero radical, even allowing
+infinite length.
+
+\subsection{Varying a vertex}
+
+We give the pairing argument since new primes here have a
+fixed line on $V$. The fixed-point-free hypothesis of
+\cite[Proposition 3.3]{Morgan} fails. We use its cochain
+calculation on classes vanishing locally at the varying primes.
+
+\begin{lemma}[First pairings in a row]\label{lem:rowform}
+Fix old vertices and a row $z$ for a new prime $t$ in either
+$\PP_i$. For old subsets $S_j$ put $R_j=\ker A[S_j]\cap\ker z$.
+These classes belong to the two-Selmer spaces after adjoining
+$t$. In each compatible progression fixing the residues modulo
+$8\cdot431$ and the old primes, the restrictions of
+$B_{S_j\cup\{t\}}$ to $R_j$ are uniform on a translate of
+the restrictions of one arbitrary alternating form on $\sum R_j$.
+In particular on a single space the law is uniform, also without
+the congruence restrictions.
+\end{lemma}
+
+\begin{proof}
+Write $e$ for the additive Weil pairing. For a pair of classes
+$x,y$ in one $R_j$ choose cocycles linearly on $\sum R_j$.
+Choose a continuous cochain $\gamma_{xy}$ with
+\[
+ d\gamma_{xy}(g,h)=e(x(g),g y(h)).
+\]
+It exists by local Kummer isotropy and injectivity of Brauer
+localization. Make it unramified outside $2,431$ and the old
+vertices. At any further odd prime the restriction to inertia
+is a character. If nonzero subtract the character of the square
+root of that prime. This removes its inertia without introducing
+other odd ramification. The coboundary equation gives descent
+there and only finitely many adjustments are needed.
+
+For clarity recall the comparison for two quadratic twists
+differing by a character $\chi$. On common classes the sum of
+the two forms is the pairing for the diagonal and sum sequence
+\[
+  0\longrightarrow V\xrightarrow{\ i\ }
+   \operatorname{Ind}_{\ker\chi}^{G_{\Q}} V
+   \longrightarrow V\longrightarrow0
+\]
+with sum, induced Kummer and intersection local conditions,
+respectively \cite[\S8.2, (8.2)--(8.4)]{MSfield}.
+The induced condition is Kummer over the quadratic extension
+by Shapiro \cite[Example 4.6]{MSfield}. In geometric coordinates
+the lift $f=(x,0)$ has $df=i(\chi\cup x)$. With a local
+cocycle lift $f_v$ satisfying that condition, the contribution is
+\[
+ \operatorname{inv}_v\big(
+       i^{-1}(f-f_v)\cup_e y+\chi\cup\gamma_{xy}\big).
+\]
+Here the correction has differential $\chi\cup(x\cup_e y)$.
+This is \cite[Definition 3.2]{MSct}, as in
+\cite[(3.5)--(3.6)]{Morgan}. At split places take $f_v=f$.
+At good odd unramified places lift the value of $x$ on
+Frobenius through the sum map to define an unramified cocycle
+$f_v$. It satisfies the induced Kummer condition. When $\gamma_{xy}$
+is unramified there, the whole local two-cocycle factors through
+the residue group and has zero invariant.
+
+Compare $t$ with a fixed $t_0$ in the same row and progression,
+using the character of $tt_0$. All old places including two
+and infinity split. At $t,t_0$ both inputs vanish locally by
+the row condition. Write $x=dP$ locally and use $f_v=d(P,0)$,
+whose class is zero even at the bad prime of the reference twist.
+The difference is $i(\chi\cup P)$, giving the cup of $\chi$
+with the unramified character $\gamma_{xy}+e(P,y)$.
+Thus the change is the sum at the two Frobenius elements of
+\[
+ \psi_{xy}(\sigma)=\gamma_{xy}(\sigma)+e(P,y(\sigma)),
+                 \qquad (\sigma-1)P=x(\sigma).
+\]
+The choice of $P$ is immaterial as $y(\sigma)\in(\sigma-1)V$.
+This is a class function on the stated locus. Under conjugation
+by $g$ replace $P$ by $gP+x(g)$, and the coboundary equation
+cancels the change of the second term.
+
+For any relation $\sum x_j\wedge y_j=0$ the tensor sum is a
+sum of squares $w\otimes w$. The invariant quadratic form $Q$
+equal to one off zero on $V$ polarizes to $e$. A primitive
+for a square is $Q(w(g))$, and $e(P,(\sigma-1)P)=Q((\sigma-1)P)$.
+Choose the local solutions linearly. The primitives on the two
+sides of the tensor identity differ in sum by a quadratic
+character unramified outside the old places. Its two Frobenius
+values agree by the congruences. Hence the changes respect
+every wedge relation.
+
+Conversely, for $g,h$ fixing $V$ the commutator kills every
+old cocycle and every cyclotomic label. The coboundary equation
+gives
+\[
+ \gamma_{xy}([g,h])=e(x(g),y(h))+e(x(h),y(g)).
+\]
+The evaluation argument of Section~\ref{sec:switch} allows the
+two evaluations on $\sum R_j$ to be arbitrary linear maps to
+$V$. Taking values on two complementary lines realizes all
+decomposable dual wedges. Multiplying Frobenius by the commutator
+fixes the row and adds that wedge to the evaluations of $\psi$.
+These translations span all alternating forms. All data factor
+through one finite Galois quotient by continuity. Multiplication
+permutes its elements, and the conditions and values are
+conjugacy invariant. Chebotarev gives equal frequencies.
+\end{proof}
+
+\subsection{Choosing the fixed primes}
+
+A translate of a code need not be the code. We choose the
+auxiliary primes so that all forms used in a word are
+restrictions of one actual pairing.
+
+\begin{lemma}[Preserving a pairing]\label{lem:keepform}
+Let $X$ be a set of pairwise nonadjacent fixed vertices in
+$\PP_1$, also denoting its vertex space by $X$. For any finite
+list of linear forms $\lambda_i$ on $X$ one can choose distinct
+auxiliary vertices $p_i\in\PP_1$ with these rows on $X$ and
+no edges among themselves. For every $q\in\PP_3$ and every subset
+$I$ of the list, the form on $X\cup\{q\}\cup\{p_i:i\in I\}$
+agrees with $B_{X\cup\{q\}}$ on
+\[
+             X\cap\ker z\cap\bigcap_{i\in I}\ker\lambda_i ,
+\]
+where $z$ is the row of $q$ on $X$.
+\end{lemma}
+
+\begin{proof}
+Choose the primes in order. Require $p=p_i$ to be $1$ modulo
+eight, every prime of $X$ and every earlier auxiliary prime,
+and $13$ modulo $431$. Prescribe its row including zeroes at
+earlier auxiliaries. By Theorem~\ref{thm:graph} and
+Lemma~\ref{lem:rowform} we can require
+\[
+              B_{X\cup\{p\}}|_{\ker\lambda_i}
+                         =B_X|_{\ker\lambda_i}.
+\]
+Indeed $\ker A[X]=X$ and the single-space law applies.
+
+Now insert $p$ in the presence of $q$ and any selected earlier
+auxiliaries. Take $x,y$ in the displayed space of the lemma.
+In the comparison above use the character of $p$ for both
+insertions, with the same cocycles, primitive and global lift.
+We check that the local contributions agree. At two, infinity,
+the vertices of $X$ and the earlier auxiliaries the character
+splits. At $p$ and $q$ the inputs are locally zero, so the same
+coboundary lift works for both insertions, regardless of reduction.
+At $431$ the quadratic extension is unramified of degree two.
+All twisting parameters are units there, hence squares over that
+extension. The induced Kummer conditions thus agree under the
+common marking on $V$ and we may use the same local lift.
+Everywhere else both conditions are good and unramified.
+This proves equality of the changes, so the second insertion
+also changes nothing on these inputs. Insert the chosen primes
+in order.
+\end{proof}
+
+\subsection{The word and the density bound}
+
+\begin{proof}[Proof of Theorem~\ref{thm:next}]
+Take $X=U\oplus W$ on $h+2$ pairwise nonadjacent primes,
+where $U=\langle a,b\rangle$ and $\dim W=h$. Use a smallest
+strong blocking set in $W^\vee$ and extend its forms by zero
+on $U$. Choose their auxiliary vertices by
+Lemma~\ref{lem:keepform}. For a nonzero generator column
+$w\in W$ choose $h-1$ of the forms spanning $w^\perp$ in
+$W^\vee$. Use all of $X$ and just these auxiliaries for $S_w$.
+Their independent columns force the auxiliary coordinates in
+the kernel to vanish. Thus
+\[
+                 \ker A[S_w]=U\oplus\langle w\rangle .
+\]
+For the zero column use $a,b$ and any $2h-1$ auxiliaries, all
+pairwise nonadjacent. There are enough since every nonzero
+word of a minimal code has weight at least $h$ by Lemma~\ref{lem:marker}
+and the Singleton bound gives $m(h,2)\ge2h-1$.
+This kernel has dimension at least five.
+
+Let $B$ be the restriction of $B_{X\cup\{q\}}$ to $\ker z$
+in $X$. For each nonzero column detected in the sense that
+$z$ is nonzero on $U\oplus\langle w\rangle$, the bit is $B$
+evaluated on a basis of the surviving plane by
+Lemma~\ref{lem:keepform}. Otherwise the bit is zero.
+If $z|_U\ne0$, let $u$ generate $U\cap\ker z$ and choose
+$v\in U$ with $z(v)=1$. Then
+\[
+                 d_{S_w}(q)=B(u,w+z(w)v).
+\]
+This is a linear functional of $w$, uniform in $W^\vee$ for
+each such row by Lemma~\ref{lem:rowform}. Indeed the corrected
+copies of a basis of $W$ together with $u$ form a basis of
+$\ker z$. If $z|_U=0$, the formula instead is
+\[
+                 d_{S_w}(q)=z(w)B(a,b).
+\]
+In this case $z|_W$ is uniform and $B(a,b)$ is a fair bit
+for each row. Both formulas include the zero coordinate.
+The two cases have probabilities $3/4,1/4$. Applying the resulting
+functional to generator columns padded to height $h$ proves
+both laws and membership for every prime.
+
+For an arbitrary pool, only $\dim K=3$ can give a nonzero bit.
+The row detects this space with probability $7/8$, and then
+the bit is fair by Lemma~\ref{lem:rowform}. This proves the
+single-coordinate assertion.
+
+Finally suppose a union of rows, possibly refined by fixed
+congruences, gives the uniform law on $(x,y,x+y)$. Let $K_i$
+be the three old kernels in the full vertex space. Each has
+dimension three. Every selected row of positive density must
+detect all three, since each conditional bit frequency is at
+most $1/2$. Let $\tau_i$ be the wedge of a basis of $K_i$.
+Contraction $\iota_z\tau_i$ is the basis wedge of the surviving
+plane, as seen by choosing two basis vectors in $\ker z$.
+The parity relation and the full translation law of
+Lemma~\ref{lem:rowform} force
+\[
+                 \iota_z(\tau_1+\tau_2+\tau_3)=0
+\]
+on every selected row. If the selection has relative density
+greater than $3/4$, its rows span the dual by uniformity of
+rows. Thus $\tau_1+\tau_2+\tau_3=0$. The three spaces are
+distinct. Contract by a functional vanishing on $K_1$ but
+nonzero on $K_2$. The equal nonzero contractions on $K_2,K_3$
+represent the same plane, so $K_2\cap K_3$ has dimension two.
+For a row annihilating this plane, the contractions of
+$\tau_2,\tau_3$ are multiples of its basis wedge. Their sum,
+the contraction of $\tau_1$, lies on the same line. Three
+nonzero elements of a binary line cannot sum to zero. Thus
+each such row misses at least one of the kernels. This excludes
+a quarter of all rows, a contradiction.
+\end{proof}
+
 \appendix
 \section{Proof of the ordinary comparison}\label{sec:appendix}
 
@@ -1724,6 +2036,13 @@ support. Edges among helpers can be arbitrary by the basis argument.
 The finite exclusions in Appendix~\ref{sec:jointproof} use
 \texttt{joint.cpp} and \texttt{pools.py}.
 
+For Section~\ref{sec:next}, \texttt{second.py} tests the binary
+linear algebra at $h=2,3,4$ over all rows and alternating forms
+on the surviving space. It also checks the sharp bound on
+triples of three-spaces in dimension four. These tests use no
+sampling of primes. The pairing comparison and the choice of
+the auxiliary primes are proved in Section~\ref{sec:next}.
+
 \section{Proof of the joint bounds}\label{sec:jointproof}
 
 \subsection{An exact test for both costs}
@@ -2053,6 +2372,15 @@ second edition, BookSurge, 2006.
 version 3.08, 2020.
 \bibitem{CFT} J. S. Milne, \emph{\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Class Field Theory}},
 version 4.03, 2020.
+\bibitem{Morgan} A. Morgan, Hasse principle for Kummer varieties
+in the case of generic $2$-torsion,
+\href{https://arxiv.org/abs/2309.02374}{arXiv:2309.02374}.
+\bibitem{MSct} A. Morgan and A. Smith, The Cassels--Tate pairing
+for finite Galois modules,
+\href{https://arxiv.org/abs/2103.08530v3}{arXiv:2103.08530v3}.
+\bibitem{MSfield} A. Morgan and A. Smith, Field change for the
+Cassels--Tate pairing and applications to class groups,
+\href{https://arxiv.org/abs/2206.13403}{arXiv:2206.13403}.
 \bibitem{Nek} J. Nekov\'a\v r, \emph{\href{https://www.numdam.org/item/AST_2006__310__R1_0/}{Selmer complexes}},
 Ast\'erisque \textbf{310} (2006).
 \bibitem{PT} A. Pacetti and G. Tornar\'ia, Shimura correspondence
@@ -2061,6 +2389,9 @@ for level $p^2$ and the central values of $L$-series,
 \bibitem{PanTian} J. Pan and Y. Tian, On the distribution of $2$-Selmer ranks of
 quadratic twists of elliptic curves over $\Q$,
 \href{https://arxiv.org/abs/2503.21462v1}{arXiv:2503.21462v1}.
+\bibitem{PS} B. Poonen and M. Stoll, The Cassels--Tate pairing on
+polarized abelian varieties,
+\href{https://arxiv.org/abs/math/9911267}{arXiv:math/9911267}.
 \bibitem{Smith} A. Smith, The congruent numbers have positive natural
 density, \href{https://arxiv.org/abs/1603.08479v2}{arXiv:1603.08479v2}.
 \bibitem{SmithI} A. Smith, The distribution of $\ell^\infty$-Selmer groups in

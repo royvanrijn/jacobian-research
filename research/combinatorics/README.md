@@ -45,6 +45,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Rank criterion for simultaneous attainment on a shortest blocking set | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Exclusion of three independent lines at lengths 26 and 29 | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Jointly optimal fixed primes and factor limits through dimension ten | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| First pairing restrictions for any transposition row | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Fixed auxiliary primes preserving an actual pairing | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Uniform binary codes from the next coefficient bit | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | A locality obstruction for four-vertex Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Two-term Pfaffian identities for equal readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Simultaneous four-term checks on distinct coefficient readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
@@ -150,6 +153,7 @@ Scope limits:
 - Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
+- When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 
 Tracked obligations (computed states):
 

@@ -204,10 +204,12 @@ conditions. This comparison allows bad reduction at $q_0$.
 In the two geometric coordinates use the global cochain lift
 $f=(x,0)$. Its differential is the diagonal of $\chi\cup x$.
 Thus $\chi\cup\gamma_{xy}$ supplies the correction cochain for
-the Cassels–Tate formula. Use $f$ locally where $\chi$ splits
-and at all remaining good odd unramified places. At the latter
-places it is an unramified cocycle in the Kummer condition and the
-unramified correction has zero invariant. At $v=q,q_0$ choose
+the Cassels–Tate formula. Use $f$ locally where $\chi$ splits.
+At all remaining good odd unramified places lift the Frobenius
+value of $x$ through the sum map to define an unramified cocycle
+$f_v$. This satisfies the induced Kummer condition. The entire
+local two-cocycle factors through the residue group and has zero
+invariant. The global cochain $f$ itself need not be a cocycle there. At $v=q,q_0$ choose
 $P$ with $x=dP$ locally and use $d(P,0)$. This lift has zero
 class, hence always satisfies the local condition. Its difference
 from $f$ is the diagonal of $\chi\cup P$. The local term is

@@ -130163,6 +130163,8 @@ Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs gi
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 
+When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -130684,6 +130686,48 @@ Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.
+
+### ARITH-UBC-PAIRING-ROW
+
+[First pairing restrictions for any transposition row](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For a moving prime in either eligible class the first pairings on the old kernel intersections with the row annihilator are uniform on the affine restrictions of one alternating form in each refined progression. On one such space the law is uniform also without the refinement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal comparison on common classes vanishing locally at both primes. Uses unramified cocycle lifts at nonsplit good odd places.
+
+### ARITH-UBC-KEEP-PAIRING
+
+[Fixed auxiliary primes preserving an actual pairing](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** On an independent core any finite list of rows can be realized by independent auxiliary vertices that preserve the initial pairing on each surviving intersection, simultaneously for every message prime and subset of the list.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal local comparison. At 431 all unit twists agree over the unramified quadratic extension. At the two new primes the inputs vanish locally.
+
+### COMB-UBC-SECOND-BIT
+
+[Uniform binary codes from the next coefficient bit](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For h at least two a pool of h+2+m(h,2) fixed primes realizes every code of dimension at most h with 2h+2 factors per index, first bit always zero and no reference correction. Every output lies in the code. Its law is seven eighths uniform and one eighth a point mass at zero, uniform on the three quarters meeting either distinguished vertex. This fraction is optimal for the parity code under selection by rows and fixed congruences.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and finite binary replay on 100472 row and form pairs and 455 triples of three-spaces. No claim of optimal new pool size or factor count.
 
 ### COMB-PFAFFIAN-LOCALITY
 

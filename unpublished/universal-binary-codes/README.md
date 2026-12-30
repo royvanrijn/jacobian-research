@@ -35,9 +35,19 @@ moving vertices. Theorem 7.4 proves the full edge law with a common
 prime bound for fixed dimensions and progressions. The proofs require
 no other manuscript from this project.
 
+Section 8 asks what can be read when the first bit vanishes at every
+prime. Theorem 8.1 reads every code from the next bit of each coefficient
+with no reference correction. Every output is a codeword. The law is
+uniform on the three quarters of admissible primes meeting at least one
+of two designated vertices. The three-coordinate parity code makes
+that fraction sharp for selection by adjacency rows and congruences.
+Without selection the law is seven eighths uniform and one eighth a
+point mass at zero. The new construction uses h + 2 + m(h,2) fixed
+primes and exactly 2h + 2 factors per reading for h at least two.
+
 ## Verification and review
 
-The current PDF has 27 pages. The [metadata](metadata.json) pins the
+The current PDF has 31 pages. The [metadata](metadata.json) pins the
 edition and supplement. The following internal checks were performed by
 Codex on 29–30 December 2026.
 
@@ -129,10 +139,35 @@ Codex on 29–30 December 2026.
   steps in Appendices A and C and recognized the remaining limits.
   It reported no further specific error. Neither reader could verify
   the external inputs or replay the finite programs from the PDF.
+* **Next bit.** Verified the plane test via the four-Selmer radical,
+  the full translation action on a fixed row, and preservation of the
+  actual pairing by comparing auxiliary insertions. The local argument
+  at 431 uses the unramified quadratic extension. The proof at odd
+  good places uses an unramified cocycle lift on Frobenius. The
+  separate program second.py checked all 100,472 row and form pairs
+  in dimensions two through four, and all 455 triples of distinct
+  three-spaces in four dimensions. These are binary checks only.
+* **PDF-only reading of Section 8.** Each isolated Codex reader received
+  only a 31-page PDF and the five reader questions. The first read
+  SHA-256 fcfe176962cc15fa3068e05005ee538e16ca4e9209e6585487a6b393f481599f.
+  It found two errors. The global cochain need not be a local cocycle
+  at a nonsplit good prime. Also a row killing a common plane can
+  contract two of the three wedges differently. Revised Lemma 8.2
+  and the last paragraph of Section 8 to use an unramified lift and
+  the sum of three contractions on a binary line. The second read
+  SHA-256 82f3f67a241e87ae877c1fe4f4fe8a0165df922c96cf28f7c75df9258caed193
+  and reported no definite further error. Both identified the uniform
+  coding and cost results, the matching and blocking-set mechanism,
+  the new pairing argument and the main difficulty in Appendix A.
+  They distinguished the restricted selection optimum and the open
+  constant count at nine. Neither could check the external inputs or
+  reproduce the computational evidence from the PDF. On the second
+  reader's suggestion the final abstract names the parity code as
+  witness to sharpness. Rechecked the abstract and rendered pages.
 * **Build and layout.** The clean archive rebuild reproduced the PDF
   byte for byte. There were no unresolved references, citation or box
   warnings. Checked all rendered pages, the tables, appendix displays
-  and all 21 bibliography link targets.
+  and the placement of the 25 bibliography entries.
 
 The review is internal. There has been no independent replay, formal
 verification, external human review, submission or public deposit.
