@@ -90,6 +90,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | The triangle fibre product and a virtual retraction onto the exceptional free group | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
 | Finite group separation from braids and a free profinite subgroup in the congruence kernel | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
 | A virtual quotient onto twelve nonabelian free factors | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SALTER.md) |
+| Countably infinite rank free profinite quotients of both four-strand kernels | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
+| One finite Laurent test for the full four-strand congruence braid closure | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
+| The exact modular and order-ten images of the discrepancy between the braid closures | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
+| Simultaneous matching and a reduction of four-strand braid separability | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) |
 | Detection through plane span six at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SPAN_SIX.md) |
 | Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
@@ -157,7 +161,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Uniform rank bounds for cyclic branched covers of the protected knots | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 | Smooth concordance separation for fixed bridge number | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 
-**Computed obligations:** 15 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 16 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -225,5 +229,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?](../jones-unknot/RATIONAL_HOPF_MAPS.md) — GAP-JONES-NONZERO-FLOER-SLOPE
 - **mathematical / open:** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](representations/EFFECTIVE_PROTECTED_FILLINGS.md) — GAP-MRC-PROTECTED-UNIT-IDEAL
 - **mathematical / open:** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](representations/PROTECTED_RANK_AND_COVERS.md) — GAP-MRC-PROTECTED-ORDINARY-FOUR
+- **mathematical / open:** [Is the full braid image closed in the ambient profinite topology of the four-strand Salter target, equivalently in either central quotient?](../jones-unknot/FOUR_BRAID_CONGRUENCE_KERNEL.md) — GAP-JONES-FOUR-BRAID-SEPARABILITY
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
