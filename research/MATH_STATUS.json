@@ -173051,6 +173051,103 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TWO-SHA-COMPARISON",
+          "title": "Isolating a higher pairing on one edge of a simple graph at 431",
+          "state": "proved",
+          "scope": "In (6) at fixed height t and bounded graph size, take λ<ν<1/2, X^a/2≤R≤exp(exp((log X)^(2λ))), m squarefree with ω(m)≤(log log X)^2, t prime boxes U_i≥exp((log X)^(2ν)) with m∏U_i≤X. Outside O(R^1/4) vertex primes, for distinct transpositions in (R,4R] in a common cell, each nonempty sum of surviving edge bits at t on a prescribed history has signed mean O(exp(−c(log X)^ν)) over the boxes. Use the fixed labels giving d∈Z, and zero off admissible distinct three-cycle choices and the history. Normalize by all box primes.",
+          "canonical_source": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof with one auxiliary prime per position. Vertex inertia isolates one edge after every comparison. The first forms at the last prime use a local correction at bad places. No lower bound on label sizes is used.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+              "locator": "Lemma 3, (6)–(12), including the two inertia groups and faithful quotients"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Local switches and the old classes, and Proposition 4 on ramification and discriminants"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+              "locator": "Higher pairings on the varying kernel, (9)–(15), especially the local calculation for (15)"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+              "locator": "Section 1, the 431 residual representation and its sign field"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-SHA-COLOURS",
+          "title": "Independent splitting of the lifting colour at every fixed depth",
+          "state": "proved",
+          "scope": "Fix a>0, 0<λ<1/2 and 0<A<(1−2λ)/3. Outside O(X/(log X)^A) bases d≤X in Z at 431, sample distinct labelled transpositions in any one cell of the three-colour theorem, uniformly for X^a≤Y≤exp(exp((log X)^λ)). For one common Y with exceptions allowed to depend on Y the upper bound is exp(exp((log X)^(2λ))). For fixed h≥1 the colours 0,1,…,h,>h marking the first nonzero lifting form (0 for zero two-Selmer) have probabilities 2^(−j−1) through h and 2^(−h−1) for the tail. Each k-vertex pattern has product frequency up to O_h(k² exp(−(log X)^λ)), with total variation o(1) through k≤(log X)^λ.",
+          "canonical_source": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Count every marked base before expanding the four-cycle. Cell normalization comes after averaging. On fixed old patterns each L pair independently stops at (ℤ/4)² or lifts to eight-Selmer with asymptotic probability one half.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+              "locator": "Theorem 2, the signed matrices (4)–(5), the nonnegative majorization (13) and cut estimates (14)"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Theorem 1, Proposition 4 for the adjacency sign, cell sizes and conversion of cut bounds to total variation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-SHA-GRAPH",
+          "title": "A random graph of entire two-primary Tate–Shafarevich groups at 431",
+          "state": "proved",
+          "scope": "Fix a>0, 0<λ<1/2 and 0<A<(1−2λ)/3. Outside O(X/(log X)^A) bases d≤X in Z at 431, sample distinct labelled transpositions in any one cell of the three-colour theorem, uniformly for X^a≤Y≤exp(exp((log X)^λ)). For one common Y with exceptions allowed to depend on Y the upper bound is exp(exp((log X)^(2λ))). For each fixed sample size, the array of Mordell–Weil ranks and Sha[2∞] of E^(dpq) converges in total variation to independent pairs (0,(ℤ/2^j)²) of mass 2^(−j−1) for j≥0, with trivial group at zero. This also holds up to some unspecified sample size tending to infinity. One relative density-one subset of Z works for all fixed sizes and ranges (1) in d, including Y=d.",
+          "canonical_source": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The model tail bounds every nonterminating path. No assumption on divisible Sha or rank converse is needed. The fixed-base limit and a rate for growing sample size with the full groups remain outside the proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+              "locator": "Theorem 1, Kummer interpretation of (3) and coupling after (14)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Section 1, (2) and the Kummer interpretation at a finite stop"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-TWO-FIXED-DIFFERENCES",
           "title": "Independent differences across fixed 431 bases in arbitrary fibres",
           "state": "proved",
@@ -195299,6 +195396,12 @@
           "source": "arithmetic/HECKE_RADO_COLOURS.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH",
+          "kind": "verification",
+          "question": "Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.",
+          "source": "arithmetic/HECKE_TWO_SHA_GRAPH.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
           "kind": "mathematical",
           "question": "Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?",
@@ -196922,7 +197025,8 @@
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
-        "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors."
+        "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
+        "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -197268,6 +197372,7 @@
         "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
         "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+        "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH",
         "GAP-ARITH-HECKE-TWO-FIXED-BASE",
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
@@ -553878,6 +553983,26 @@
         "next_action": "At H=1 remove the short-sum assumption. At H=2 control the second bit on a moving four-Selmer lift after the first bit vanishes. Nine rows are certified for a single prefix."
       },
       {
+        "id": "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH",
+        "title": "Review the random graph of two-primary groups at 431",
+        "scope": "Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+            "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+            "locator": "Evidence and limits"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (9)–(12) on all four twists with common labels, then the order of summation in (13) and the exceptional-set quantifiers after (14)."
+      },
+      {
         "id": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
         "title": "Individual limits of the three-colour prime graph at 431",
         "scope": "Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?",
@@ -869784,6 +869909,69 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-TWO-SHA-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-HALVING-BRAUER",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-SHA-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+          "locator": "Lemma 3, (6)–(12), including the two inertia groups and faithful quotients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-SHA-COLOURS",
+        "premises": [
+          "ARITH-HECKE-TWO-SHA-COMPARISON",
+          "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+          "ARITH-HECKE-TWO-RANDOM",
+          "EXT-HECKE-CHEBOTAREV-MERTENS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-SHA-COLOURS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+          "locator": "Theorem 2, the signed matrices (4)–(5), the nonnegative majorization (13) and cut estimates (14)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-SHA-GRAPH",
+        "premises": [
+          "ARITH-HECKE-TWO-SHA-COLOURS",
+          "ARITH-HECKE-TWO-TWIST-DENSITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-SHA-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+          "locator": "Theorem 1, Kummer interpretation of (3) and coupling after (14)"
+        }
+      },
+      {
         "id": "RULE-ARITH-HECKE-TWO-FIXED-DIFFERENCES",
         "premises": [
           "ARITH-HECKE-TWO-FOUR-PAIRINGS",
@@ -1018035,6 +1018223,14 @@
                 "EXT-HECKE-SMITH-TEMPERED",
                 "ARITH-HECKE-TWO-TEMPERED"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Remark 3.7, Theorem 4.18 and Definition 4.19, comparison with active indices",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1019035,6 +1019231,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-CUBIC-REDEI"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Theorem 1.3 and Example 1.4, radicals and adjunction in (3) and (10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON",
+                "ARITH-HECKE-TWO-SHA-GRAPH"
               ]
             }
           ],
@@ -1020061,6 +1020266,14 @@
               "role": "context",
               "nodes": [
                 "COMB-PAIRING-SLICE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Remark 3.2 and proof of Proposition 3.3, (3.5)–(3.6), used with the additional local calculation in (12)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON"
               ]
             }
           ],
@@ -1023010,6 +1023223,14 @@
                 "EXT-HECKE-SHAPIRO-LOCAL-CUP",
                 "ARITH-HECKE-TWO-CUBIC-REDEI"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Theorem 4.5, Example 4.6 and (8.4), Kummer conditions and pairings in (3), (8) and (12)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON"
+              ]
             }
           ]
         },
@@ -1024882,6 +1025103,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-FIXED-DIFFERENCES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Definition 1.8 and Theorem 1.9 after (12), with discriminant bounded in the vertex scale and prime sums in the last auxiliary box",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON"
               ]
             }
           ]
@@ -1049322,6 +1049551,14 @@
               "nodes": [
                 "ARITH-HECKE-TWO-WIDE-WINDOW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "locator": "Theorem A (1.6) for the three-cycle class and the product over all classes before (13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COLOURS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1063203,6 +1063440,43 @@
               "path": "arithmetic/HECKE_DYADIC_MIXED.md",
               "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
               "locator": "Growing orders (1)–(7), two groups and translations (8)–(12)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-TWO-SHA-GRAPH",
+          "title": "Higher pairings with shared vertices and a growing base",
+          "nodes": [
+            "ARITH-HECKE-TWO-SHA-COMPARISON",
+            "ARITH-HECKE-TWO-SHA-COLOURS"
+          ],
+          "relation": "classical_method",
+          "application": "The local first-form comparison and the faithful character estimate apply in different prime boxes. The two vertex inertia groups keep ramification in every relevant quotient.",
+          "novelty_limit": "Volume IV, Theorem H already treats independent wedges for fixed lists in conductor order. Smith’s active indices require identity Frobenius class. No priority claim.",
+          "remaining_obligation": "Independent review of the simultaneous comparison on formal histories and the uniform exceptional set.",
+          "inspection_scope": "Checked the active-index hypothesis, local lift formula and faithful character threshold. The reference prime requires the local calculation in (12).",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHA-SMITH",
+              "locator": "Remark 3.7, Theorem 4.18 and Definition 4.19",
+              "statement": "Potential active indices require a nonsingleton coordinate of identity Frobenius class, excluded here by the three-cycle coinvariants."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-MORGAN-TWIST",
+              "locator": "Remark 3.2 and proof of Proposition 3.3, (3.5)–(3.6)",
+              "statement": "Class invariance and the local lift formula for the change of the first pairing. Splitting at all bad places is a hypothesis of the proposition."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-FAITHFUL-ARTIN",
+              "locator": "Definition 1.8 and Theorem 1.9",
+              "statement": "Sparsity for bad bounded-degree Galois fields and the prime sum threshold for a faithful character."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+              "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+              "locator": "Why shared vertices can be separated and Lemma 3, (9)–(12)"
             }
           ]
         }
@@ -1393440,6 +1393714,74 @@
               "title": "Proposition 3 (At most two exceptions per fibre).",
               "nodes": [
                 "ARITH-HECKE-TWO-THREE-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
+          "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TWO-SHA-COMPARISON",
+            "ARITH-HECKE-TWO-SHA-COLOURS",
+            "ARITH-HECKE-TWO-SHA-GRAPH"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-HECKE-HALVING-BRAUER",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+            "ARITH-HECKE-TWO-RANDOM",
+            "EXT-HECKE-CHEBOTAREV-MERTENS",
+            "ARITH-HECKE-TWO-TWIST-DENSITY"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH"
+          ],
+          "explanation": "Endpoint inertia isolates one edge at every comparison. Nonnegative four-cycle averages give cut bounds for each fixed depth and a geometric tail gives the entire group law.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Entire groups on the pairs).",
+              "kind": "theorem",
+              "line": 22,
+              "title": "Theorem 1 (Entire groups on the pairs).",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Fixed depth).",
+              "kind": "theorem",
+              "line": 133,
+              "title": "Theorem 2 (Fixed depth).",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COLOURS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (A sign on a simple graph).",
+              "kind": "lemma",
+              "line": 194,
+              "title": "Lemma 3 (A sign on a simple graph).",
+              "nodes": [
+                "ARITH-HECKE-TWO-SHA-COMPARISON"
               ],
               "mapping_kind": "exact-statement"
             }

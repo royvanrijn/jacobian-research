@@ -3279,6 +3279,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Weighted cancellation of two-prime pairing differences in a single interval | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
 | Independent colours for random two-prime twists at almost all 431 bases | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
 | Probabilistic universality of the three-colour graph on prime twists | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
+| Isolating a higher pairing on one edge of a simple graph at 431 | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
+| Independent splitting of the lifting colour at every fixed depth | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
+| A random graph of entire two-primary Tate–Shafarevich groups at 431 | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
 | Independent differences across fixed 431 bases in arbitrary fibres | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
 | Positive frequencies of all finite colours for one of two fixed bases | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
 | Random prime subsequences realize all countable graphs outside at most two bases at 431 | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
@@ -3984,7 +3987,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 457 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 458 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4346,6 +4349,7 @@ Scope limits:
 - For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.
 - For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 - The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
+- For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
 
 Tracked obligations (computed states):
 
@@ -4519,6 +4523,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
 - **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
 - **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
+- **verification / open:** [Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.](HECKE_TWO_SHA_GRAPH.md) — VERIFY-ARITH-HECKE-TWO-SHA-GRAPH
 - **mathematical / open:** [Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?](HECKE_TWO_RANDOM.md) — GAP-ARITH-HECKE-TWO-FIXED-BASE
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
